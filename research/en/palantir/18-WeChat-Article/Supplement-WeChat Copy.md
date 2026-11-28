@@ -6,7 +6,7 @@
 
 ## Notes
 
-Every figure in this note ties to the main report: revenue RMB 1.935 billion (+93%), GAAP operating margin 47.1%, FCF margin 63.1%, US commercial +149%, US government +90%, TCV +49%, 1,049 customers (+24%), SBC RMB 265 million (13.7%), market cap RMB 456 billion, PS 74x and 2.41 billion shares. The methodology behind the 2032 scenario and the three-scenario valuation is set out in the notes to m01 and m04.
+Every figure in this note ties to the main report: revenue RMB 1.935 billion (+93%), GAAP operating margin 47.1%, FCF margin 63.1%, US commercial +149%, US government +90%, TCV +49%, 1,049 customers (+24%), SBC RMB 265 million (13.7%), market cap RMB 456 billion, P/S 74x and 2.41 billion shares. The methodology behind the 2032 scenario and the three-scenario valuation is set out in the notes to m01 and m04.
 
 ## Main text (ready to copy and publish)
 
@@ -78,6 +78,6 @@ And if it never gets there? Then keep waiting. Investing does not require answer
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR) quote and share data from stockanalysis.com/stocks/pltr/, with market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers, of which 870 were commercial, for 2026Q2 (reported August 31, 2026)
+- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
+- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
 - Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)

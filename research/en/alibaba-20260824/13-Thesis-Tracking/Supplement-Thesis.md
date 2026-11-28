@@ -6,7 +6,7 @@
 
 ## Notes
 
-The assumptions and verification indicators in this report are our own and do not reflect company guidance. The earnings calendar is inferred from Alibaba's historical disclosure cadence (FY2027Q2 typically in mid-to-late November); actual dates are subject to company announcements. The 90-day lock-up runs from the placement announcement (2026/08/23).
+The assumptions and verification indicators in this report are our own and do not reflect company guidance. The earnings date is inferred from Alibaba's historical disclosure cadence (FY2027Q2 typically in mid-to-late November); the actual date is subject to company announcement. The 90-day lock-up runs from the placement announcement (2026/08/23).
 
 ## Core assumptions and validation status (2026/08/24)
 
@@ -16,13 +16,13 @@ The assumptions and verification indicators in this report are our own and do no
 | Cloud margin can reach 12% | EBITA RMB 5.63 billion, 11.6%, up 133% YoY | Two consecutive quarters ≥12% | To be verified |
 | AI application losses will narrow | Loss of RMB 13.86 billion, loss ratio -415%, widened 330% YoY | Quarterly loss narrowed quarter over quarter | Unverified |
 | E-commerce monetization rate stops deteriorating | Customer management revenue -7%, +1% like-for-like | Two consecutive quarters of positive like-for-like growth | Unverified |
-| Capex will decelerate | Quarterly RMB 67.68bn, +75%; FY27 plan discloses no upper limit | Quarterly capex fell quarter over quarter | Reverse |
+| Capex will decelerate | Quarterly RMB 67.68bn, +75%; FY27 plan sets no upper limit | Quarterly capex fell quarter over quarter | Reverse |
 
-> "Partially confirmed" means a single quarter of data supports the thesis but is not enough to establish a trend; "contrary" means the evidence currently points against the hypothesis.
+> "Partially confirmed" means one quarter of data supports the thesis without establishing a trend; "contrary" means the evidence currently points against the hypothesis.
 
 ## Hypotheses 1 and 2: the cloud story, half supported by the evidence
 
-Cloud is the whole investment case this round (48% of the neutral valuation), and it needs two things to hold at once: growth does not falter and profit does not collapse. Growth has data (RMB 48.44 billion, +45%) and margin has one quarter of data (11.6%, +133%), but both rest on a single quarter of sample.
+Cloud is the entire investment case this round (48% of the neutral valuation), and it must deliver on two fronts simultaneously: growth does not falter and profit does not collapse. Growth has data behind it (RMB 48.44 billion, +45%) and margin has one quarter of data (11.6%, +133%), but both rest on a single quarter of sample.
 
 Verification is simple: FY2027Q2 (released in November) — watch two numbers: is growth ≥40%, and is EBITA margin ≥12%? If both are met, the assumption holds, the cloud multiple rises from 6x PS to 8x and the target price goes from HKD 129 to above HKD 150; if either misses, the assumption is void, the multiple reverts to 4x and the target price falls below HKD 95.
 
@@ -30,7 +30,7 @@ Falsification line: quarterly growth  Once either number appears, cloud reverts 
 
 ## Assumption 3: AI applications will narrow losses — currently zero evidence
 
-This is the most fragile assumption of all, and the current evidence points the other way: a RMB 13.86 billion loss, a -415% loss ratio and a 330% YoY widening. Management offered no path to narrowing losses, no timetable and no target loss ratio.
+This is the most fragile assumption of all, and the evidence currently points the other way: a RMB 13.86 billion loss, a -415% loss ratio and a 330% YoY widening. Management offered no path to narrowing losses, no timetable and no target loss ratio.
 
 What would count as "starting to narrow losses"? Three signals: 1) a sequential decline in the quarterly loss, even just 5%; 2) the loss ratio narrowing from -415% to within -300%; 3) revenue growth rising from +16% to above +30%, evidence that commercialisation is scaling. Two of the three must appear before this segment can be valued at 0x rather than -3x.
 
@@ -46,7 +46,7 @@ Falsification line: capex rising quarter-on-quarter for three consecutive quarte
 
 ## Watch calendar: what to watch over the next 12 months
 
-October–November 2026 (FY2027Q2 results): the year's single most important checkpoint, testing three hypotheses — cloud growth and margins, QoQ losses in AI applications, and like-for-like customer management growth. January–February 2027 (FY2027Q3 results): watch for capex peaking and narrowing instant retail losses. March 2027 (FY2027 annual report): watch full-year free cash flow, a possible second round of financing, and the scale of depreciation.
+October–November 2026 (FY2027Q2 results): the year's single most important checkpoint, testing three hypotheses — cloud growth and margins, QoQ losses in AI applications, and like-for-like customer management growth. January–February 2027 (FY2027Q3 results): watch for capex peaking and instant retail losses narrowing. March 2027 (FY2027 annual report): watch full-year free cash flow, a possible second round of financing, and the scale of depreciation.
 
 Beyond earnings, three unscheduled events warrant attention: 1) expiry of the 90-day lock-up on placed shares (late November) — concentrated selling by placees would create overhang; 2) changes to Nvidia export controls, which directly affect the substitution value of Pingtouge; 3) Alibaba Cloud's quarterly share data (Omdia, every quarter) — if 38.1% falls below 35%, the cloud pricing logic changes.
 

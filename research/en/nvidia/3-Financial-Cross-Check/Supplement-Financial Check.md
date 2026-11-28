@@ -25,7 +25,7 @@ Reconciliation method: Source A draws on the company's original disclosures (pre
 
 ## Seven items with zero variance; workpapers are clean
 
-This is the simplest reconciliation of the three: the company filed its quarterly report, the media copied the same press release, both trace to a single source, and the only discrepancy is rounding. The real work is checking the three error-prone spots item by item, which I have done:
+The simplest reconciliation of the three is this: the company filed its quarterly report, the media copied the same press release, both trace to a single source, and the only discrepancy is rounding. The real work is checking the three error-prone spots item by item, which I have done:
 
 - The 75.0% gross margin is both GAAP and non-GAAP. From FY2027Q1 the company's non-GAAP measure no longer excludes stock-based compensation, so the two gross margins are fully identical this time, and the prior-year gap of 75.0% versus 75.7% has disappeared. Many quick takes omitted this, making it easy to misread as "higher on an adjusted basis."
 
@@ -35,7 +35,7 @@ This is the simplest reconciliation of the three: the company filed its quarterl
 
 ## The only 2.5% deviation: that Q4 hole
 
-FY2027 full-year revenue is not knowable, since the company guides only through Q3. The model assumes USD 400.8 billion: Q1 81.615 + Q2 96.221 + Q3 guidance 108.0 + Q4 115.0 = 400.836 billion, with Q4 up 6.5% QoQ.
+FY2027 full-year revenue is not knowable, since the company guides only through Q3. Our model assumes USD 400.8 billion: Q1 81.615 + Q2 96.221 + Q3 guidance 108.0 + Q4 115.0 = 400.836 billion, implying Q4 growth of 6.5% QoQ.
 
 That +6.5% is conservative on three counts: Q4 is the quarter when gross margin bottoms (71%–72%) and the company typically clears out old architecture; Vera Rubin contributes only 20% of data center revenue in Q3, so Q4 should be the main ramp quarter; and historical median Q4 QoQ growth is above +10%.At Q4 of 125.0 billion (+15.7% QoQ), FY2027 comes to 410.8 billion, and FY2028 at +70% reaches 698.4 billion, 8.9% above the base model.
 
@@ -43,13 +43,13 @@ Treatment: the main text and valuation use 400.8 billion throughout, with a 410.
 
 ## Two easily misread points in the media roundup
 
-Point one: When "revenue of RMB 96.2 billion, doubled YoY" and "up 18% QoQ" appear together, it is easy to read as acceleration. The opposite is true. Data center revenue over the last four quarters was USD 51.2 billion → 62.3 billion → 75.2 billion → 89.0 billion, with QoQ growth of 21.7%, 20.7% and 18.4%, converging downward throughout; YoY growth of +117% is still so high only because of the low base last year. The absolute amount is growing while the growth rate is slowing — the standard curve for a large platform entering its mature volume-ramp phase, not acceleration.
+Point one: "Revenue of RMB 96.2 billion, doubled YoY" and "up 18% QoQ" sitting side by side read all too easily as acceleration. The opposite is true. Data center revenue over the last four quarters ran USD 51.2 billion → 62.3 billion → 75.2 billion → 89.0 billion, with QoQ growth of 21.7%, 20.7% and 18.4%, converging downward throughout; YoY growth of +117% still looks so high only because of last year's low base. Absolute revenue is growing while the growth rate slows — the standard curve for a large platform entering its mature volume-ramp phase, not acceleration.
 
-Point two: "Gross margin 75%" without a time dimension is misleading. The company also gave a path of 74% in Q3, 71%–72% in Q4 and a return to 72%–73% in FY2028. In other words, 75.0% is the peak of this cycle, not the norm. The draft's summary_rows correctly flags gross margin as yellow, but it only says "Q3 guidance 74%"; I added Q4's 71%–72% in m07 — the most easily overlooked line in the entire earnings report, because it determines the starting point for FY2028 EPS.
+Point two: A "75% gross margin" without a time dimension misleads. The company also laid out a path of 74% in Q3, 71%–72% in Q4 and a return to 72%–73% in FY2028. In other words, 75.0% is the peak of this cycle, not the norm. The draft's summary_rows correctly flags gross margin as yellow, but notes only "Q3 guidance 74%"; I added Q4's 71%–72% in m07 — the most easily overlooked line in the entire earnings report, because it sets the starting point for FY2028 EPS.
 
 ## I changed one methodology point: "five of six gates passed" for the six gates
 
-The draft's gate_verdict states "five gates passed, one gate failed on margin of safety," yet the six-gate table on the same page reads, item by item: pass, pass, pass, questionable, fail, questionable. Three passes, two questionables, one fail, 42 points in total. "Five gates passed" contradicts the table itself, so I corrected it in m01 to state the position accurately, without changing a single number in the total score or rating.
+The draft's gate_verdict reads "five gates passed, one gate failed on margin of safety," yet the six-gate table on the same page runs pass, pass, pass, questionable, fail, questionable. Three passes, two questionables, one fail, 42 points in total. "Five gates passed" contradicts the table itself, so I corrected it in m01 to state the position accurately, without changing a single number in the total score or rating.
 
 A second discrepancy: the draft body says the company "provides credit guarantees of up to USD 105 billion for data center projects, plus USD 3.5 billion for some AI cloud customers, for a maximum total exposure of USD 108.5 billion" — the three figures reconcile (105 + 3.5 = 108.5). I carried this forward in m07 and flagged it in m09 as a reminder to readers: the USD 108.5 billion is a guarantee ceiling, not an incurred liability.
 
@@ -60,6 +60,6 @@ A third discrepancy merits separate mention: the "off-balance-sheet commitments 
 - NVIDIA FY2027 Q2 results and business update (released after the US close on 2026/08/26)
 - Jiemian News, "NVIDIA FY2027 Q2: The AI Capex Cycle Has Not Peaked, but It Has Become More Expensive" (2026/08/27)
 - AAStocks earnings snapshot (2026/08/26): Q2 revenue USD 96.2 billion, adjusted EPS USD 2.22, gross margin 75%
-- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion; data center USD 75.2 billion
+- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion, data center USD 75.2 billion
 - Share price vs 52-week range: daily data as of the August 31, 2026 close (52-week high USD 235.74, low USD 165.17)
 - Total shares 24.15 billion; market cap per financecharts.com and market data terminals (late August 2026)

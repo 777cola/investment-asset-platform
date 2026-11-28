@@ -6,19 +6,19 @@
 
 ## Notes
 
-This note restates the analysis in this report through the lens of Duan Yongping's publicly stated investment principles — circle of competence, benfen, stop doing list, rough estimation — and does not quote his personal views. Financial data are sourced from Meta's 2026Q3 earnings report; dilution calculations are in the m01 note.
+This note restates the report's analysis through the lens of Duan Yongping's publicly stated investment principles — circle of competence, benfen, stop doing list, rough estimation — and does not quote his personal views. Financial data are sourced from Meta's 2026Q3 earnings report; dilution calculations are in the m01 note.
 
 ## Q1: Is this a good business?
 
-Good — on two counts: users return unprompted, and advertisers bid unprompted. Few businesses worldwide can do both. A 79.3% gross margin, a 30.6% net margin (adjusted) and 3.64 billion daily active users: put those three numbers together and you have a top-tier business.
+Good — on two counts: users return unprompted, and advertisers bid unprompted. Few businesses worldwide can do both. A 79.3% gross margin, a 30.6% adjusted net margin and 3.64 billion daily active users: those three numbers together make a top-tier business.
 
-One caveat, though: a good business is not the same as a good investment. A business is a business; a price is a price. Many investors lose money not because they bought the wrong business but because they bought it too expensive.
+One caveat, though: a good business is not the same as a good investment. A business is a business; a price is a price. Many investors lose money not because they bought the wrong business but because they paid too much for it.
 
 The comparison with Apple makes the point. Apple's business also runs on "users return unprompted, suppliers queue up", but Apple does not need to plough all its earnings back in every year, so free cash flow exceeds 90% of profit. Meta's is negative this year. The two businesses are of similar quality; their cash quality differs by a notch. Business quality determines whether you can hold for the long term; cash quality determines what it is worth.
 
 ## Q2: Will it still be around in ten years?
 
-Yes. People need to deal with people, and that need will not disappear. Facebook may grow old, Instagram may be diverted by other products, but "connecting people to people" will still be there ten years from now.
+Yes. People need to deal with people, and that need will not disappear. Facebook may grow old and Instagram may be diverted by other products, but "connecting people to people" will still be there ten years from now.
 
 What is uncertain is whether it will still be the one collecting the toll. Ten years from now, if everyone uses agents to find things and buy things, the feed goes from being the front door to being a corridor. That change will not happen overnight, but once it does, it is hard to turn back. So the company is spending RMB 140 billion to buy a ticket to "keep standing at the door." I understand the logic; I make no judgment on the price.
 
@@ -36,7 +36,7 @@ So my price is roughly below 500. I will buy a little if it gets there, and wait
 
 ## Question 5: What is the biggest fear
 
-The biggest fear is not that AI fails, but that the money gets spent and the habits change anyway. What does that mean? It means that in the pursuit of saving compute and building agents, the company damages its advertising products — users find them less usable, and advertisers find them less cost-effective. At that point it has lost on both fronts.
+The biggest fear is not that AI fails, but that the money gets spent and the habits change anyway. What does that mean? In the pursuit of saving compute and building agents, the company damages its advertising products — users find them less usable, and advertisers find them less cost-effective. At that point it has lost on both fronts.
 
 The second fear is people. When a company spends RMB 140 billion a year, there must be a very strong rationale, but only a handful of people know what it is. If those few people judge wrong, no one can stop it. I look closely at this in a company — not whether the boss is smart, but whether anyone dares to say "no".
 
@@ -56,9 +56,9 @@ But if your cost basis is above 700, think one thing through clearly: did you bu
 
 ## Sources
 
-- Meta Platforms Q3 2026 earnings: released after the close on 2026/10/21
+- Meta Platforms Q3 2026 results: due after the close on 2026/10/21
 - 21st Century Business Herald, "Meta Bets Tomorrow on Muse—Do the AI Numbers Add Up?" (October 22, 2026)
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
-- Cailianshe key takeaways from Meta's earnings call, October 21, 2026
+- Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
 - Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)

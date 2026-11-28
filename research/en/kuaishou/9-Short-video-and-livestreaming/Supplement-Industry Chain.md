@@ -6,9 +6,9 @@
 
 ## Notes
 
-Kuaishou's 51.6% gross margin in the value-distribution table is taken from its 2026Q2 results announcement. The other gross-margin ranges reflect common levels in publicly reported industry financials for 2025–2026 and are intended as order-of-magnitude comparisons rather than precise same-period data. The "5x growth in half a year" for short-drama supply is the company's own figure, and the judgments on the three cycles are the analyst's views.
+Kuaishou's 51.6% gross margin in the value-distribution table is taken from its 2026Q2 results announcement. The other gross-margin ranges reflect levels commonly seen in publicly reported industry financials for 2025–2026 and are intended as order-of-magnitude comparisons rather than precise same-period data. The "5x growth in half a year" for short-drama supply is the company's own figure; the judgments on the three cycles are the analyst's views.
 
-## Value distribution across the short-video and livestreaming value chain (2026)
+## Value distribution across the short-video and livestreaming value chain, 2026
 
 | Segment | Representative companies | Value/ gross margin | Bargaining power |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Kuaishou's 51.6% gross margin in the value-distribution table is taken from its 
 | Downstream: advertisers and merchants | Brands, white-label factories, local-services merchants and game companies | Budget owners, ROI-sensitive | Diversified but voting with their feet |
 | Downstream: AI video customers | Content studios, advertising agencies and corporate marketing departments | Pay-per-use, price-sensitive | China (tool replaceable) |
 
-> Gross margin ranges reflect levels commonly reported in public filings and industry coverage for 2025–2026 and serve only as an order-of-magnitude comparison. Kuaishou's 51.6% is taken from its Q2 2026 results announcement; the others are range estimates and not precise like-for-like comparisons for the same period.
+> Gross margin ranges are drawn from levels commonly disclosed in public filings and industry coverage for 2025–2026 and are intended only as an order-of-magnitude comparison. Kuaishou's 51.6% comes from its Q2 2026 results announcement; the remaining figures are range estimates, not precise like-for-like comparisons for the same period.
 
 ## Who makes money in the chain: three layers split the pie
 
@@ -34,15 +34,15 @@ The third layer is content and fulfilment. Short-drama producers run 20%–30% g
 
 In one sentence: Kuaishou is China's third-largest attention wholesaler, buying from creators and selling to advertisers. Its position beats JD.com's (no inventory) and iQiyi's (no content rights to buy), but trails Douyin's (lower-spending audience, weaker ad products).
 
-Upstream shifts work against it: creators demand ever-higher revenue shares as Douyin and Hongguo poach them, and AI training is pushing up compute costs. Downstream shifts are no friendlier: advertiser budgets are concentrating on platforms with higher ROI, and Kuaishou's ROI data trails Douyin's.
+Upstream shifts work against it: creators demand ever-higher revenue shares as Douyin and Hongguo poach them, and AI training is pushing up compute costs. Downstream is no friendlier: advertiser budgets are concentrating on platforms with higher ROI, and Kuaishou's ROI data trails Douyin's.
 
-The one change in its favour is content-format iteration: short dramas, livestream e-commerce and AI-generated content each reshuffle creator supply once more.Kuaishou has kept pace well in short dramas (supply up 5x in six months), but Hongguo has poached its talent with higher revenue shares.
+The one change in its favour is content-format iteration: short dramas, livestream e-commerce and AI-generated content each reshuffle creator supply once more. Kuaishou has kept pace well in short dramas (supply up 5x in six months), but Hongguo has poached its talent with higher revenue shares.
 
 ## Another shift in the chain: e-commerce is moving from livestreaming to shelf-based retail
 
-Value distribution in livestream e-commerce is shifting toward the "shelf" side. Livestreaming requires merchants to pay hosts slot fees and commissions — a high-cost model — whereas shelf e-commerce incurs only advertising and commission costs, a low-cost model. Douyin and Kuaishou are both redirecting traffic from livestream rooms to their malls, an industry-wide move.
+Value distribution in livestream e-commerce is shifting toward the "shelf" side. Livestreaming is a high-cost model: merchants pay hosts slot fees and commissions. Shelf e-commerce incurs only advertising and commission costs, making it a low-cost model. Douyin and Kuaishou are both redirecting traffic from livestream rooms to their malls — an industry-wide move.
 
-For Kuaishou, the shift cuts both ways: it lowers merchants' fulfillment costs and aids retention, but livestream slot fees and tipping commissions are its high-margin revenue sources, and the migration to shelf-based commerce tilts the revenue mix toward lower-margin commissions. This is one of the structural reasons behind "other services +18.5%, gross margin -4.1pct."
+For Kuaishou the shift cuts both ways. It lowers merchants' fulfillment costs and aids retention, but livestream slot fees and tipping commissions are its high-margin revenue sources, and the migration to shelf-based commerce tilts the revenue mix toward lower-margin commissions. This is one of the structural reasons behind "other services +18.5%, gross margin -4.1pct."
 
 ## The only path upward: from distribution to tools
 
@@ -64,7 +64,7 @@ With the three cycles overlapping, Kuaishou's position is: the core business wai
 
 ## Sources
 
-- Kuaishou Technology: Q2 and Interim 2026 Results Announcement (2026/08/18, kuaishou.gcs-web.com)
+- Kuaishou Technology: 2026 Q2 and Interim Results Announcement (2026/08/18, kuaishou.gcs-web.com)
 - CMS: Kuaishou-W Q2 2026 review (2026/08/23) — segment revenue and margins
 - Daily Economic News: Kling AI revenue up more than 200% (August 23, 2026; R&D and Kling data)
 - Kuaishou announcement: Beijing Keling capital increase and share expansion at a post-money valuation of about USD 18 billion (2026/07/02)

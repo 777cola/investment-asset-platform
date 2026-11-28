@@ -12,19 +12,19 @@ Score matches the working papers (39/60). All financial data are sourced from JD
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
-| Gate one: circle of competence | Through | 9/10 | Self-operated procurement and sales, warehousing and fulfilment, and platform commissions are each disclosed separately, making revenue predictable |
+| Gate one: circle of competence | Through | 9/10 | Self-operated procurement and sales, warehousing and fulfilment, and platform commissions are each disclosed separately, which makes revenue predictable |
 | Stage two: a good business | Fails to pass | 5/10 | Group operating margin 1.3%, retail 4.6% — achieved only by cutting marketing spend 24.8% |
-| Stage three: the moat | Passed | 7/10 | JD.com has more than 1,500 warehouses, 211 delivery time slots and leading 3C mindshare, yet it is leaking at both ends: price and instant retail |
-| Stage 4: Management | Questionable | 6/10 | Cost control and execution pass muster; the 2025 all-in food delivery push was a capital allocation misstep |
+| Stage three: the moat | Passed | 7/10 | JD.com operates more than 1,500 warehouses and 211 delivery time slots, and leads on 3C mindshare, yet it is leaking at both ends: price and instant retail |
+| Stage 4: Management | Questionable | 6/10 | Cost control and execution pass muster, though the 2025 all-in food delivery push was a capital allocation misstep |
 | Gate 5: Margin of safety | Through | 8/10 | 7.5x 2026E adjusted P/E; cash and short-term investments of RMB 235.1 billion ≈ 90% of market cap |
-| Level six: discipline | Does not pass | 4/10 | The buy case rests on food delivery as a gateway, but share has collapsed from 31% to 7% and no new premise has emerged to replace it |
-| Consensus | Fails to pass | 39/60 | Cheap assets, mediocre business, management with an expansion bias: watchlist, awaiting price or events |
+| Level six: discipline | Does not pass | 4/10 | The buy case rests on food delivery as a gateway, yet share has collapsed from 31% to 7% and no new premise has emerged to replace it. |
+| Consensus | Fails to pass | 39/60 | Cheap assets, a mediocre business and management with an expansion bias: watchlist, awaiting price or events |
 
-> Scoring: 10 points per level on a 60-point scale. Financial data sourced from JD.com's 2026Q2 results announcement (2026/08/13); share price and market cap as of the HKEX close on 2026/10/26.
+> Scoring: 10 points per level on a 60-point scale. Financials from JD.com's 2026Q2 results announcement (2026/08/13); share price and market cap as of the HKEX close on 2026/10/26.
 
 ## Gate 1: Circle of competence (9/10, pass)
 
-JD.com's business breaks into three reporting segments: JD Retail at RMB 295.4 billion, JD Logistics at RMB 64.1 billion and New Business at RMB 7.26 billion. These sum to RMB 366.8 billion, RMB 20.4 billion above consolidated revenue of RMB 346.4 billion; the gap is intersegment elimination, as logistics fulfils for retail and the revenue is eliminated on consolidation. Without visibility on this layer, one would assume segment revenue should sum to the group total.
+JD.com reports three segments: JD Retail at RMB 295.4 billion, JD Logistics at RMB 64.1 billion and New Business at RMB 7.26 billion. These sum to RMB 366.8 billion, RMB 20.4 billion above consolidated revenue of RMB 346.4 billion; the gap is intersegment elimination, as logistics fulfils for retail and the revenue is eliminated on consolidation. Without visibility on this layer, one would assume segment revenue should sum to the group total.
 
 Retail monetises three ways: direct-sales margin, platform commissions and advertising (Q2 platform advertising RMB 30.9 billion, +8.3%). Logistics earns fulfilment fees plus revenue from external customers (Q2 revenue +24.3%, now increasingly serving third-party merchants directly). New Business spans food delivery, Jingxi, JD Property and Europe's Joybuy, all currently loss-making.
 
@@ -40,9 +40,9 @@ The mark of a good business is raising prices without losing customers. JD canno
 
 ## Gate 3: Moat (7/10, Pass)
 
-JD.com has three things rivals cannot build in the short term: its warehousing and delivery network (over 1,500 warehouses, 900,000 ecosystem employees, 1,000 autonomous delivery vehicles in routine operation, 211 same-day/next-day delivery); its 3C and home-appliance mindshare (buying expensive big-ticket items on JD.com is one of Chinese consumers' most stable habits); and its supply-chain payment terms and rebates (an implicit profit source from brands).
+JD.com has three assets rivals cannot replicate quickly: its warehousing and delivery network (over 1,500 warehouses, 900,000 ecosystem employees, 1,000 autonomous delivery vehicles in routine operation, 211 same-day/next-day delivery); its 3C and home-appliance mindshare (buying expensive big-ticket items on JD.com is one of Chinese consumers' most entrenched habits); and its supply-chain payment terms and rebates (an implicit profit pool funded by brands).
 
-But the moat is leaking at both ends. On price, Pinduoduo's white-label supply has peeled away price-sensitive users in whole cohorts; on immediacy, Meituan and Taobao Shangou have made 30-minute delivery the default expectation. JD.com is stuck in the middle: it cannot out-cheapen Pinduoduo or out-run Meituan, so it can only defend authentic goods plus next-day delivery. That position holds the existing base (3C, home appliances, essential supermarket goods) but not the incremental base (daily necessities, fresh food, instant retail).
+Yet the moat is leaking at both ends. On price, Pinduoduo's white-label supply has peeled away price-sensitive users cohort by cohort; on immediacy, Meituan and Taobao Shangou have made 30-minute delivery the default expectation. JD.com is stuck in the middle: it can neither undercut Pinduoduo nor out-run Meituan, leaving it to defend authentic goods plus next-day delivery. That position holds the existing base (3C, home appliances, essential supermarket goods) but not the incremental base (daily necessities, fresh food, instant retail).
 
 A score of 7 means the moat is real, verifiable and able to keep out new entrants, but cannot keep out the two rivals already on the field.
 
@@ -64,7 +64,7 @@ Two reasons this scores 8 out of 10 rather than full marks. First, the RMB 235.1
 
 ## Level 6: Discipline (4/10, fail)
 
-The bull case for JD over the past two years rested on a single sentence: food delivery is a high-frequency entry point that pulls users back into retail, so high frequency drives low frequency. That assumption is now testable, and it fails.
+The JD bull case over the past two years rested on one sentence: food delivery is a high-frequency entry point that pulls users back into retail, so high frequency drives low frequency. That assumption is now testable, and it fails.
 
 The evidence chain: delivery order volume share fell from a peak of about 31% in Q2 2025 to 7%–10% (7% on UBS order-volume basis, 15% on iResearch blended basis); over the same period JD Retail revenue fell -4.7% YoY in 2026Q2, with the group at -2.9%; new business revenue was RMB 7.26 billion, -47.6% YoY. The entry point was never built, the money is spent, and the core business has gone backwards.
 
@@ -72,9 +72,9 @@ The discipline test is not whether the company is good, but whether my reason fo
 
 ## Veto items and items to be verified
 
-Veto: discipline. This is a logic veto, not a valuation veto. On 7.5x P/E with 90% of market cap in cash, the only reason the stock stays cheap is that management keeps destroying value. Until that is disproven, any purchase is a bet on management's self-restraint, not on the business.
+Veto: discipline. This is a logic veto, not a valuation veto. At 7.5x P/E with 90% of market cap in cash, the only reason the stock stays cheap is management's continued value destruction. Until that is disproven, any purchase is a bet on management's self-restraint, not on the business.
 
-To verify 1: the slope of food-delivery losses. New-business operating loss of RMB 9.85 billion (Q1: RMB 10.35 billion; Q2 last year: RMB 14.78 billion) narrowed by just RMB 500 million in the quarter. At that pace, it reaches RMB 8 billion only by mid-2027. A sequential quarterly narrowing of more than RMB 1 billion is needed to confirm losses are truly being stemmed.
+To verify 1: the slope of food-delivery losses. New-business operating loss of RMB 9.85 billion (Q1: RMB 10.35 billion; Q2 last year: RMB 14.78 billion) narrowed by just RMB 500 million in the quarter. At that pace, it reaches RMB 8 billion only by mid-2027. A sequential narrowing of more than RMB 1 billion per quarter is needed to confirm losses are truly being stemmed.
 
 To verify 2: whether retail revenue turns positive. Q2 was -4.7%, and management guides Q3 back to positive. If Q3 is still negative, the wound from the fading national subsidy runs deeper than expected, and the HKD 125 neutral-case target must be cut by 20%.
 
@@ -84,8 +84,8 @@ To verify 3: the intensity of Double 11 spending. In-stock launch at 20:00 on Oc
 
 - JD.com Q2 and Interim 2026 Results Announcement (2026/08/13)
 - JD.com Q1 2026 Results Announcement (2026/05/11)
-- Wall Street CN, "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
+- Wall Street CN: "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
 - iResearch 2026Q2 food-delivery market blended share (published 2026/08/11, cited via Sina Finance); UBS instant-retail monthly tracker (2026/03)
 - BofA Securities on JD.com (2026/10/13): target price HKD 145, 11x 2026 adjusted P/E. JPMorgan (2026/10/04): HKD 148. Morgan Stanley (2026/10/12): underweight
-- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running to November 14 (100EC.CN, 2026/10/11)
-- Share price, 52-week range and market cap: HKEX daily chart, as of the 26 October 2026 close; total share capital 2.818 billion shares
+- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running through November 14 (100EC.CN, 2026/10/11)
+- Share price, 52-week range and market cap: HKEX daily chart, based on the 26 October 2026 close; total share capital 2.818 billion shares

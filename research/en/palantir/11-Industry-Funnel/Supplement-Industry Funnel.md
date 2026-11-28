@@ -19,27 +19,27 @@
 | Booz Allen | About USD 18 billion | Approximately +8% | Approximately 22% | — (PE 15x) | Approximately 10% | Eliminated: not software |
 | C3.ai | About USD 3 billion | Approximately +20% | About 60% | About 3x | Loss | Eliminated: losing on both scale and profitability |
 
-> Market cap, growth, gross margin and multiples are ranges drawn from public reports and market data for September–October 2026 rather than precise values. Booz Allen is valued on P/E because it is a services company, so price-to-sales does not apply.
+> Market cap, growth, gross margin and multiples are ranges drawn from public reports and market data for September–October 2026, not precise values. Booz Allen is valued on P/E as a services company, so price-to-sales does not apply.
 
 ## First-round screen: three hard cutoffs eliminate half
 
-Three criteria: revenue growth >25%, gross margin >60%, and GAAP profitability. These are not onerous—they simply separate out companies that are "not the same kind of business."
+Three criteria: revenue growth >25%, gross margin >60% and GAAP profitability. None is onerous—they simply separate companies that are "not the same kind of business."
 
-Booz Allen is the first to drop out. Gross margin 22%, growth 8%—a consulting firm that charges by the person-day, with no software leverage. It competes with Palantir for government budgets, but it is not the same asset class, and its valuation logic is entirely different (15x P/E versus 74x price-to-sales).
+Booz Allen is the first to drop out. Gross margin 22%, growth 8%—a consulting firm billing by the person-day, with no software leverage. It competes with Palantir for government budgets, but it is not the same asset class and its valuation logic is entirely different (15x P/E versus 74x price-to-sales).
 
-C3.ai is the second to drop out. Growth 20%, gross margin 60%, persistently loss-making, and only one-hundredth of Palantir's scale. It tells the same story but cannot produce the same numbers—which shows that Palantir's moat is not conferred by the "AI application" category, but by the qualifications and customer relationships it built up over fifteen years.
+C3.ai is the second to drop out. Growth 20%, gross margin 60%, persistently loss-making and only one-hundredth of Palantir's scale. It tells the same story but cannot produce the same numbers—evidence that Palantir's moat comes not from the "AI application" category but from the qualifications and customer relationships it built over fifteen years.
 
-Snowflake is the third to drop out. Growth of 25% just clears the bar, gross margin of 68% clears the bar, but adjusted operating margin is only 5%, and it remains GAAP loss-making. It is a good company, but its position (data cloud) is too far from decision-making to capture the excess profits of AI deployment.
+Snowflake is the third to drop out. Growth of 25% just clears the bar and gross margin of 68% clears the bar, but adjusted operating margin is only 5% and it remains GAAP loss-making. A good company, but its position (data cloud) sits too far from decision-making to capture the excess profits of AI deployment.
 
 ## Second-round picks: three companies competing for "who captures AI deployment spending"
 
-That leaves Microsoft, Databricks and Palantir. All three clear the quality bar; the difference lies in "who captures the excess share of enterprise AI budgets."
+That leaves Microsoft, Databricks and Palantir. All three clear the quality bar; the difference lies in who captures the excess share of enterprise AI budgets.
 
-Microsoft has the strongest distribution, but AI is "a little added on top of a USD 3.5 trillion market cap" — however fast Azure AI grows, it cannot move the overall valuation. Buying Microsoft is buying a good company, not buying AI leverage.
+Microsoft has the strongest distribution, but AI is a marginal add-on to a USD 3.5 trillion market cap — however fast Azure AI grows, it cannot move the overall valuation. Buying Microsoft is buying a good company, not buying AI leverage.
 
 Databricks has the best position (the data entry point) and 50% growth, but it is unlisted and ordinary investors cannot buy it; its private valuation has already reached the USD 100 billion level, and its post-IPO pricing will most likely not be cheap either.
 
-Palantir is the only name that is "listed + high growth + high profit + embedded at the decision layer." Its 93% growth is six times Microsoft's, its 47% operating margin is nine times Snowflake's, and its position sits closer to the money than Databricks. Purely from the angle of "why this one," the answer is clear.
+Palantir is the only name that is listed, high-growth, highly profitable and embedded at the decision layer. Its 93% growth is six times Microsoft's, its 47% operating margin is nine times Snowflake's, and its position sits closer to the money than Databricks. Purely on the question of "why this one," the answer is clear.
 
 ## Round three: price turns the final pick into a watch
 
@@ -55,6 +55,6 @@ So the funnel's conclusion must be stated in full: It is the best company in thi
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR) quote and share data from stockanalysis.com/stocks/pltr/, with market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers, of which 870 were commercial, for 2026Q2 (reported August 31, 2026)
+- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
+- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
 - Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)

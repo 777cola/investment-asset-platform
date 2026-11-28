@@ -6,7 +6,7 @@
 
 ## Notes
 
-Four independent analyses, each starting from the same underlying dataset, reached conclusions separately before being consolidated; disagreements were adjudicated using the SOTP framework in this report. See individual pages for details.
+Four independent analyses drew on the same underlying dataset and reached their conclusions separately before consolidation; disagreements were adjudicated using the SOTP framework in this report. See individual pages for details.
 
 ## Sources
 

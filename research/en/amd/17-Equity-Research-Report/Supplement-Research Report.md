@@ -6,7 +6,7 @@
 
 ## Notes
 
-This report has 12 chapters; data as of 2026/08/07. 2026E revenue is built from Q1 of about RMB 10.3 billion (public quarterly report basis), Q2 of 11.536 billion, Q3 guidance of 13 billion and Q4 of about 14 billion; the assumptions behind the three 2027E scenarios are set out in Chapter 9. EPS is calculated on 1.66 billion shares and excludes potential dilution from the OpenAI warrant (capped at 160 million shares). The EBIT multiples used in the sum-of-the-parts valuation are the report's own. All derived figures are marked and are not company-disclosed data.
+This report runs to 12 chapters; data as of 2026/08/07. 2026E revenue is built from Q1 of about RMB 10.3 billion (public quarterly report basis), Q2 of 11.536 billion, Q3 guidance of 13 billion and Q4 of about 14 billion; the assumptions behind the three 2027E scenarios are set out in Chapter 9. EPS is calculated on 1.66 billion shares and excludes potential dilution from the OpenAI warrant (capped at 160 million shares). The EBIT multiples used in the sum-of-the-parts valuation are the report's own. All derived figures are marked and are not company-disclosed data.
 
 ## Financial summary (USD billion)
 
@@ -19,7 +19,7 @@ This report has 12 chapters; data as of 2026/08/07. 2026E revenue is built from 
 | EPS (USD) | Approximately 1.0 | About 2.4 | Approximately 6.2 | 19 |
 | P/E (corresponding to USD 483.36) | — | — | 78x | 25x |
 
-> 2024A is taken from the company's annual report; 2025E, 2026E and 2027E are our estimates (2026E = approximately 103 in Q1 + 115.36 in Q2 + 130 guided for Q3 + approximately 140 in Q4; 2027E is the base case). EPS is calculated on 1.66 billion shares. All estimates are marked "approximately" and do not constitute company guidance.
+> 2024A is from the company's annual report; 2025E, 2026E and 2027E are our estimates (2026E = approximately 103 in Q1 + 115.36 in Q2 + 130 guided for Q3 + approximately 140 in Q4; 2027E is the base case). EPS is based on 1.66 billion shares. All estimates are approximate and do not constitute company guidance.
 
 ## Three-scenario valuation
 
@@ -29,7 +29,7 @@ This report has 12 chapters; data as of 2026/08/07. 2026E revenue is built from 
 | Neutral | 19 USD | 25x | USD 475 | -2% |
 | Optimistic | 24 USD | 30x | USD 720 | +49% |
 
-> Probability-weighted target price of USD 442 (35/45/20), 8.6% below the current price. Multiples reference the 20–30x range for PHLX Semiconductor Index leaders.
+> Probability-weighted target price of USD 442 (35/45/20), 8.6% below the current price, with multiples referenced to the 20–30x range for PHLX Semiconductor Index leaders.
 
 ## Chapter 1 Company Overview
 
@@ -59,25 +59,25 @@ On demand, the gauge is token consumption. Global inference token consumption gr
 
 ## Chapter 3 Business model
 
-AMD's business model: use TSMC capacity to sell compute cheaper than Nvidia. Revenue splits across three customer types—hyperscalers (~45%), model companies (~25%), and OEM and sovereign customers (~30%).
+AMD's business model: leverage TSMC capacity to sell compute cheaper than Nvidia. Revenue splits across three customer types—hyperscalers (~45%), model companies (~25%), and OEM and sovereign customers (~30%).
 
 Cost structure: materials at 44% of revenue (HBM and GPU dies the largest components), R&D 21%, sales and administrative 9%, operating margin 17.3%. Data Center carries a 31.3% operating margin, making it the company's most profitable segment.
 
-The difference versus Nvidia is what gets sold: Nvidia sells complete racks (GPU + networking + software + services), while AMD sells GPUs and reference designs, leaving OEMs to assemble the racks. As a result, AMD's pricing is 20%–30% lower and its gross margin 19 percentage points lower.
+The difference versus Nvidia lies in what gets sold: Nvidia sells complete racks (GPU + networking + software + services), while AMD sells GPUs and reference designs, leaving OEMs to assemble the racks. As a result, AMD's pricing is 20%–30% lower and its gross margin 19 percentage points lower.
 
 Unit economics: the MI450 sells for around USD 30,000 per card, against material cost of RMB 1.6–1.8 million, for a 40%–45% gross margin; a single EPYC chip sells for USD 8,000–15,000 at a 60%–70% gross margin. The company-wide 56% is the weighted blend of the two. Revenue recognition runs through delivery, racking and acceptance—a 3–6 month cycle.
 
-The customer mix offers another lens: AMD's top five customers contribute about half of revenue, versus about one-third for Nvidia. Higher concentration means greater elasticity—AMD rises faster when demand climbs and falls harder when it turns. This, not the trading structure, is the fundamental reason its beta exceeds 1.
+Customer mix offers another lens: AMD's top five customers contribute about half of revenue, versus about one-third for Nvidia. Higher concentration means greater elasticity—AMD rises faster when demand climbs and falls harder when it turns. This, not the trading structure, is the fundamental reason its beta exceeds 1.
 
 ## Chapter 4 Financial Analysis
 
 2026Q2 revenue RMB 11.536 billion, +50.1% YoY; gross profit RMB 6.463 billion, gross margin 56.0%; operating income RMB 1.990 billion, margin 17.3%; GAAP net income RMB 2.297 billion, EPS USD 1.39, non-GAAP EPS USD 1.66.
 
-Cash flow: operating cash flow about RMB 3 billion (rough estimate), capex RMB 808 million, free cash flow about RMB 2.2 billion. Balance sheet is clean: long-term debt in the RMB 3 billion range, net cash positive, goodwill RMB 24 billion with no impairment.
+Cash flow: operating cash flow of roughly RMB 3 billion (approximate), capex RMB 808 million, free cash flow of roughly RMB 2.2 billion. The balance sheet is clean: long-term debt in the RMB 3 billion range, net cash positive, goodwill RMB 24 billion with no impairment.
 
-Returns: TTM net income about RMB 6.4 billion, net assets about RMB 63 billion, ROE 10% — below top-tier semiconductor companies (NVIDIA 80%, TSMC 35%), because the 2022 Xilinx acquisition was paid in stock, inflating net assets.
+Returns: TTM net income of roughly RMB 6.4 billion on net assets of roughly RMB 63 billion, ROE 10% — below top-tier semiconductor companies (NVIDIA 80%, TSMC 35%), because the 2022 Xilinx acquisition was paid in stock, inflating net assets.
 
-Costs and tax: R&D about RMB 2.4 billion (21% of revenue), SG&A about RMB 1.1 billion (9%), 30% combined — high for a fabless company, because it must support CPU, GPU and FPGA lines at once. Effective tax rate this quarter about 12%, below the 15% statutory rate, aided by R&D credits and an overseas structure; likely back to 15% in 2027.
+Costs and tax: R&D of roughly RMB 2.4 billion (21% of revenue) and SG&A of roughly RMB 1.1 billion (9%), 30% combined — high for a fabless company, because it must support CPU, GPU and FPGA lines at once. The effective tax rate this quarter was about 12%, below the 15% statutory rate, aided by R&D credits and an overseas structure; likely back to 15% in 2027.
 
 The YoY comparison shows the quality: 2025Q2 revenue RMB 7.685 billion, gross margin 43.2%, operating loss RMB 134 million; 2026Q2 revenue RMB 11.536 billion, gross margin 56.0%, operating income RMB 1.990 billion. In one year, from a loss to a 17.3% operating margin — a pace of improvement rarely seen in semiconductor history.
 
@@ -131,7 +131,7 @@ Sensitivity: every 1-point decline in gross margin cuts EPS by 3%; every 3-point
 
 ## Chapter 9 Earnings Forecast
 
-2026E: revenue of about RMB 49 billion (Q1 about 10.3 + Q2 11.536 + Q3 guidance 13 + Q4 about 14), net profit of about RMB 10 billion, EPS of about USD 6.2.
+2026E: revenue of about RMB 49 billion (Q1 about 10.3 + Q2 11.536 + Q3 guidance 13 + Q4 about 14), net profit of about RMB 10 billion and EPS of about USD 6.2.
 
 2027E, three scenarios: bear case revenue RMB 70 billion, net profit RMB 20 billion, EPS 12; base case revenue RMB 130 billion, net profit RMB 31.5 billion, EPS 19; bull case revenue RMB 160 billion, net profit RMB 40 billion, EPS 24.
 
@@ -171,7 +171,7 @@ Conversely, if the price reaches 350 first while fundamentals deteriorate (gross
 
 Share price and 52-week range: batchdata daily, close of 2026/08/07 at USD 483.36; 52-week high 580.91, low 190.95. Market cap = 483.36 × 1.66 billion shares = USD 802.4 billion.
 
-Financial data: AMD 2026Q2 results and 8-K (after market close on 2026/08/04), earnings call (same day). Competitor data: NVIDIA FY2027Q1 (2026/05/20), Broadcom FY26Q3 (2026/09, after the report date, for landscape reference only).
+Financial data: AMD 2026Q2 results and 8-K (after market close on 2026/08/04), earnings call (same day). Competitor data: NVIDIA FY2027Q1 (2026/05/20); Broadcom FY26Q3 (2026/09, after the report date, for landscape reference only).
 
 Derived figures: TTM net income USD 6.4 billion, TTM revenue about USD 40 billion, 2025–2027 forecasts, operating cash flow about USD 3 billion, per-card bill of materials cost, market share. All marked "about" or "estimated".
 
@@ -185,4 +185,4 @@ Data sources: AMD 2026Q2 results, 8-K, earnings call transcript (2026/08/04); NV
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

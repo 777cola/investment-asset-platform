@@ -6,7 +6,7 @@
 
 ## Notes
 
-All figures are sourced from Meituan's 2026Q2 and interim results announcement (2026/08/28) and its 2026Q1 results announcement (2026/06/01). Gross profit, merchandise sales and the Q2 loss on unallocated items are netted or back-calculated and are flagged in the tables. 2025 operating and financing cash flows are taken from the 2025 annual results announcement. Net cash of RMB 120 billion is an estimate, not an announced figure. The amounts implied by a 0.6pp decline each in the marketing expense ratio and the cost of sales ratio are derived by multiplying current-period revenue and are rough estimates.
+All figures are sourced from Meituan's 2026Q2 and interim results announcement (2026/08/28) and its 2026Q1 results announcement (2026/06/01). Gross profit, merchandise sales and the Q2 loss on unallocated items are netted or back-calculated, and are flagged in the tables. 2025 operating and financing cash flows are taken from the 2025 annual results announcement. Net cash of RMB 120 billion is an estimate, not an announced figure. The amounts implied by a 0.6pp decline each in the marketing expense ratio and the cost of sales ratio are derived by multiplying current-period revenue and are rough estimates.
 
 ## Key income statement line items (RMB 100 million)
 
@@ -21,7 +21,7 @@ All figures are sourced from Meituan's 2026Q2 and interim results announcement (
 | Profit for the period | 21.55 | 2.1% | -68.27 | 3.65 |
 | Adjusted net profit | 25.24 | 2.4% | -49.68 | 14.9 (back-solved) |
 
-> 2025Q2 revenue of RMB 91.47 billion and R&D of RMB 6.26 billion, derived from YoY growth rates of +14.4% and +22.5%; 2025Q2 adjusted net profit of approximately RMB 1.49 billion, derived from "up 69% YoY". Gross profit is not separately disclosed in the announcement and is calculated as revenue less cost of sales. Sources: Meituan 2026Q2 and interim results announcement (2026/08/28); 2026Q1 results announcement (2026/06/01).
+> 2025Q2 revenue of RMB 91.47 billion and R&D of RMB 6.26 billion, derived from YoY growth of +14.4% and +22.5%; 2025Q2 adjusted net profit of approximately RMB 1.49 billion, derived from "up 69% YoY". Gross profit is not separately disclosed in the announcement and is calculated as revenue less cost of sales. Sources: Meituan 2026Q2 and interim results announcement (2026/08/28); 2026Q1 results announcement (2026/06/01).
 
 ## Segment operating performance (RMB 100 million)
 
@@ -35,7 +35,7 @@ All figures are sourced from Meituan's 2026Q2 and interim results announcement (
 | Unallocated items | — | — | Approximately -12.4 | -35.6 |
 | Group total | 1,046.4 | +14.4% | 26.9 | -37.8 |
 
-> Merchandise sales are a derived figure, with Q2 unallocated items as the balancing item (26.9 - 56.7 + 17.4). Core local commerce operating margin was 7.9%, up 2.2pp YoY, while the new initiatives operating loss margin narrowed from 7.1% to 5.3%. The unallocated items loss widened 57.2% YoY, mainly on AI investment.
+> Merchandise sales is a derived figure, with Q2 unallocated items as the balancing item (26.9 - 56.7 + 17.4). Core local commerce operating margin reached 7.9%, up 2.2pp YoY, while the new initiatives operating loss margin narrowed from 7.1% to 5.3%. Unallocated items loss widened 57.2% YoY, mainly on AI investment.
 
 ## Cash flow and balance sheet (RMB 100 million)
 
@@ -104,5 +104,5 @@ Third, merchant services revenue growth. Q2 was only +4.0%; a turn negative woul
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

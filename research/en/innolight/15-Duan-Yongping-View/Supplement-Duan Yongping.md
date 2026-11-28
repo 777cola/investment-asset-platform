@@ -16,7 +16,7 @@ This note restates the report's conclusions through Duan Yongping's investment f
 
 ## Question 2: Will it still be around in ten years?
 
-"It is, but I can't say it still will be. I've watched optical modules for years, and the leader has changed hands before. At 100G it was one group of companies; at 400G and 800G it was another. It only got a seat at the table by acquiring Suzhou InnoLight in 2017; then it bet right twice, on 800G and 1.6T, and that is how it got to where it is today."
+"It is, but I can't say it still will be. I've followed optical modules for years, and the leadership has changed hands before. At 100G it was one set of companies; at 400G and 800G it was another. It only got a seat at the table by acquiring Suzhou InnoLight in 2017, then bet right twice, on 800G and 1.6T, and that is how it got to where it is today."
 
 "Ask me whether it will still be making money ten years from now and my answer is: if converting electrical signals into optical signals is still needed then, the business will exist; but whether Zhongji Innolight is the one making that money depends on whether it can keep betting right once every two years. I would look at a company like this, but I wouldn't hold it for ten years."
 
@@ -30,13 +30,13 @@ This note restates the report's conclusions through Duan Yongping's investment f
 
 ## Question 4: At what price to buy?
 
-"At 925 yuan and 53x P/E (TTM), I won't buy. Not because it's outrageously expensive, but because this price demands that everything go right. On a neutral case — RMB 35 billion net profit in 2027 at 26x — it's worth 772 yuan, below today's price. To make money you have to bet on the optimistic scenario: cloud capex beating expectations again."
+At 925 yuan and 53x P/E (TTM), I won't buy. Not because it's outrageously expensive, but because this price demands that everything go right. On a neutral case — RMB 35 billion net profit in 2027 at 26x — it's worth 772 yuan, below today's price. To make money you have to bet on the optimistic scenario: cloud capex beating expectations again.
 
-"When would I look at it? Not when it's down 30%, but when nobody is talking about optical modules. By then gross margin may be back to 35%, net profit may be halved, and the P/E may be just 12x — but the business is still there, the share is still there, the customers are still there. That's the level where I'd be willing to act. Buy good companies when they run into trouble, not when they run into a frenzy."
+So when would I look at it? Not when it's down 30%, but when nobody is talking about optical modules. By then gross margin may be back to 35%, net profit may be halved and the P/E may be just 12x — but the business is still there, the share is still there, the customers are still there. That's the level where I'd be willing to act. Buy good companies when they run into trouble, not when they run into a frenzy.
 
 ## Question 5: What is the biggest fear?
 
-"Two things worry me most. The first: customers walk away. Five customers account for 81.9%, the largest 25.1%. They do not walk away — they simply will not grant exclusivity. They are wired to dual-source, non-negotiable, so you never gain pricing power."
+"Two things worry me most. The first: customers walk away. Five customers account for 81.9% of revenue, the largest 25.1%. They do not walk away — they simply will not grant exclusivity. They are wired to dual-source, non-negotiable, so you never gain pricing power."
 
 "The second: cash does not come back. First-half profit of RMB 13.651 billion, operating cash flow of RMB 1.8 billion, inventory of RMB 19.8 billion and receivables of RMB 15 billion. I understand this — stocking materials, meeting delivery schedules, doing the right thing. But stocking out to 160 days starts to look like a bet. Betting on demand, betting customers will not cut orders, betting 3.2T still commands a price in 2027. Three bets stacked on one quarter — that is not equanimity."
 
@@ -53,6 +53,6 @@ This note restates the report's conclusions through Duan Yongping's investment f
 - Zhongji Innolight 2026 Interim Report (released August 21, 2026)
 - Shanghai Securities News: "Zhongji Innolight 2025 Net Profit Up 108.78% YoY" (2026/03/30)
 - BT Finance, "Zhongji Innolight net profit RMB 13.65 billion, cash flow RMB 1.8 billion: where is the optical-module money tied up?" (2026/09/07)
-- 21st Century Business Herald: "First-half net profit tops full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
-- Sina Finance broker commentary: "Zhongji Innolight: sustained high earnings growth, global optical interconnect leadership remains solid" (2026/09/08)
-- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the September 18, 2026 close
+- 21st Century Business Herald: "First-half net profit exceeds full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
+- Sina Finance broker commentary: "Zhongji Innolight: high earnings growth sustained; global optical interconnect leadership intact" (2026/09/08)
+- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the 18 September 2026 close

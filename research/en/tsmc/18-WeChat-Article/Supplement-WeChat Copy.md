@@ -14,13 +14,13 @@ Alternative headline 1: The world's best manufacturer — buy now and you might 
 
 Alternative headline 2: 67.7% gross margin — and still I would not chase TSMC
 
-Lead: TSMC has just posted its best quarter ever: revenue up 36%, net profit up 77%, gross margin a record 67.7%. Then the company said it itself — gross margin falls next quarter. That line matters more than the whole report.
+Lead: TSMC has just delivered its best quarter ever: revenue up 36%, net profit up 77%, gross margin a record 67.7%. Then the company said it itself — gross margin falls next quarter. That line matters more than the whole report.
 
 ## Part 1: Lay out the numbers first (about 350 words)
 
 TSMC's 2026Q2 revenue reached TWD 1.27 trillion, up 36% YoY, with net profit after tax of TWD 706.56 billion, up 77% YoY, and earnings per share of TWD 27.25. Gross margin came in at 67.7%, 9 percentage points above the prior-year period. August revenue was TWD 514.806 billion, up 53.3% YoY, breaking TWD 500 billion for the first time and setting a record high for the fourth consecutive month.
 
-By any industry standard these numbers are monstrous. Net profit growth running at twice revenue growth is operating leverage at work: with capacity fully loaded, incremental revenue flows almost entirely to the bottom line.
+By any industry standard these numbers are monstrous. Net profit growing at twice the rate of revenue is operating leverage at work: with capacity fully loaded, incremental revenue flows almost entirely to the bottom line.
 
 The mix is more telling still. High-performance computing accounted for 66% of revenue, up 20% QoQ, while smartphones made up just 22% and are still shrinking. TSMC's growth is now fully tied to AI servers and no longer hinges on whether consumers upgrade their phones.
 
@@ -42,9 +42,9 @@ At the same time, full-year capital expenditure was raised from USD 52 billion t
 
 ## Part Four: Crunching the Numbers (approx. 350 words)
 
-At TWD 2,410, the stock trades on 2026 EPS of roughly TWD 106, or 22.7x. Expensive? Depends on the comparison.
+At TWD 2,410 the stock trades on 2026 EPS of roughly TWD 106, or 22.7x. Expensive? It depends on the comparison.
 
-Base case: 2027 EPS of TWD 125 at 21x gives TWD 2,625, 9% upside. Bear case: AI capex stalls, 2027 EPS only TWD 95 at 18x gives TWD 1,710, 29% downside. Bull case: demand extends into 2028, EPS TWD 140 at 24x gives TWD 3,360, 39% upside.
+Base case: 2027 EPS of TWD 125 at 21x gives TWD 2,625, or 9% upside. Bear case: AI capex stalls, 2027 EPS of only TWD 95 at 18x gives TWD 1,710, or 29% downside. Bull case: demand extends into 2028, EPS of TWD 140 at 24x gives TWD 3,360, or 39% upside.
 
 9% upside against 29% downside. That risk/reward does not justify a new position.
 
@@ -54,7 +54,7 @@ One more number worth remembering: the dividend yield is only 1.0%. While you wa
 
 ## Closing: in plain terms (about 150 words)
 
-A good company is not the same as a good price. TSMC is the most certain AI business in the world, but that certainty is already in the price — at 22x forward P/E, the market has already paid you for 2027 growth in advance.
+A good company is not the same as a good price. TSMC is the most certain AI business in the world, but that certainty is already in the price — at 22x forward P/E, the market has already paid you in advance for 2027 growth.
 
 At 2,410, TSMC is a hold, not a chase. If you want to buy, wait for below 2,000 — or wait for a genuinely bad headline.In the stock market, patience is not a virtue; it is the only free lunch.
 
@@ -62,7 +62,7 @@ One last point that may not be popular: anyone who bought TSMC over the past two
 
 ## Sources
 
-- TSMC Q2 2026 Earnings Conference: Presentation and Press Release (2026/07/16)
+- TSMC Q2 2026 Earnings Call: Presentation and Press Release (2026/07/16)
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)

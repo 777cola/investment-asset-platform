@@ -12,16 +12,16 @@ Event dates and details are drawn from public reports (August–November 2026). 
 
 | Date | Event | Share price reaction (qualitative) | Nature |
 |---|---|---|---|
-| 08/18—08/21 | Q2 results: revenue -6.1%, adjusted net profit -42.6%; shares closed at HKD 29.02 on August 21, +4.5% | Relief rally after negative news is fully priced in | Fundamentals (already priced in) |
-| Mid-September | Q4 memory contract prices up another 10%–15%; handset cost pressure persists | As Hang Seng Tech weakens | Fundamentals (upstream, negative) |
-| Late September | Apple unveils its next-generation iPhone as competition intensifies in China's above-RMB 6,000 price band | No clear reaction | Noise |
+| 08/18—08/21 | Q2 results: revenue -6.1%, adjusted net profit -42.6%; shares closed at HKD 29.02 on August 21, up 4.5% | Relief rally after negative news is fully priced in | Fundamentals (already priced in) |
+| Mid-September | Q4 memory contract prices up another 10%–15%, keeping handset cost pressure in place | As Hang Seng Tech weakens | Fundamentals (upstream, negative) |
+| Late September | Apple unveils its next-generation iPhone as competition heats up in China's above-RMB 6,000 price band | No clear reaction | Noise |
 | Mid-October | Xiaomi launched its extended-range SUV, the Pengcheng, and opened pre-orders, securing more than 70,000 locked orders in the first month | Rebound, trading volume expands | Fundamentals (positive, genuine signal) |
 | 11/17—11/20 | Global AI trade unwinds; Hang Seng Tech slumps, Xiaomi falls in tandem | Sharp decline | Noise (systematic) |
 | 11/23 | Global tech rebounds, Hong Kong stocks recover in tandem | Rebound | Noise (systematic) |
-| November 24, after hours | Q3 results: revenue RMB 107.239 billion (-5.2%, modestly ahead of consensus), adjusted net profit RMB 4.884 billion (-56.8%); autos profitable in a single quarter for the first time | November 25–26: broadly flat (November 26 close 26.60, +0.15%) | Fundamentals (genuine signal, already priced in quickly) |
+| November 24, after hours | Q3 results: revenue RMB 107.239 billion (-5.2%, modestly ahead of consensus) and adjusted net profit RMB 4.884 billion (-56.8%); autos profitable in a single quarter for the first time | November 25–26: broadly flat (November 26 close 26.60, +0.15%) | Fundamentals (genuine signal, already priced in quickly) |
 | 11/25 | Lu Weibing calls it "the toughest quarter in my career" and confirms entry into Europe in 2027 | No independent reaction | Sentiment (management framing) |
 
-> The only precise data points are the closes of HKD 26.60 (+0.15%) on 2026/11/26 and HKD 29.02 (+4.54%) on 8/21; single-day percentage moves for the remaining days were not obtained, so share-price reactions are described by direction only and are not cited quantitatively.
+> Only two precise data points are available: the HKD 26.60 (+0.15%) close on 2026/11/26 and HKD 29.02 (+4.54%) on 8/21. Single-day percentage moves for the remaining days were not obtained, so share-price reactions are described by direction only and are not cited quantitatively.
 
 ## Real signal one: Pengcheng locks in 70,000 orders
 
@@ -33,7 +33,7 @@ The market reaction at the time was a rebound on heavier volume, but nothing lik
 
 ## Real signal two: Q3 results drew almost no market reaction
 
-The post-close print on November 24 was ugly: net profit -68.4%, adjusted net profit -56.8%. Yet the stock was essentially flat on 11/25–11/26, closing at 26.60 on 11/26 (+0.15%). That is the key takeaway from these results — the bad news was already priced in by the selloff.
+The post-close print on November 24 was ugly: net profit -68.4%, adjusted net profit -56.8%. Yet the stock was essentially flat on 11/25–11/26, closing at 26.60 on 11/26 (+0.15%). That is the key takeaway from these results — the selloff had already priced in the bad news.
 
 The August quarter offers the comparison: Q2 net profit fell -42.6%, yet the stock rose 4.5% on 8/21. Both times the pattern was "bad news out, stock doesn't fall." Two conclusions follow. First, the market had fully anticipated the memory-cycle hit. Second, the share price no longer embeds any "Xiaomi is a growth stock" premium — 32x annualised doesn't sound cheap, but it sits on a price that has already been cut 38%.
 
@@ -49,7 +49,7 @@ The November 23 rebound was noise as well. The right response to this kind of vo
 
 ## Which ones can be ignored
 
-- Apple event: Xiaomi does not compete head-on in the above-RMB 6,000 price band, so the impact falls on the premiumisation narrative rather than current-period revenue.
+- Apple event: Xiaomi does not compete head-on in the above-RMB 6,000 price band, so the impact is to the premiumisation narrative rather than current-period revenue.
 
 - Broker rating changes: 5 target price cuts against 3 hikes in three months nets to zero — a lagging indicator that follows the share price.
 
@@ -63,9 +63,9 @@ One countervailing observation: in three months there has not been a single nega
 
 - Xiaomi Corporation Q3 2026 results announcement (HKEX, released after market close on 24 November 2026)
 - Xiaomi 2026Q3 Earnings Call Transcript (2026/11/24, remarks by Lu Weibing and Alain Lam)
-- Yicai: Xiaomi Q3 revenue RMB 107.2bn, adjusted net profit RMB 4.88bn (2026/11/25)
-- Cailianshe: Memory price rises squeeze smartphone gross margin; Xiaomi EV delivers first quarterly profit (2026/11/25)
+- Yicai: Xiaomi Q3 revenue RMB 107.2bn; adjusted net profit RMB 4.88bn (2026/11/25)
+- Cailianshe: memory price inflation squeezes smartphone gross margin; Xiaomi EV posts first quarterly profit (2026/11/25)
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741 billion shares, based on the share capital disclosed in the company's Q3 2026 announcement
+- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -54,7 +54,7 @@ li{margin-bottom:0.3rem}
   <h1>財務數據交叉驗證報告</h1>
   <div class="subtitle">阿里巴巴集團控股有限公司</div>
   <div class="ticker">Alibaba Group Holding Ltd. (NYSE: BABA)</div>
-  <div class="meta">股價：$98.40（2026/07/07）&nbsp;|&nbsp; 市值：~$224.58B<br>報告日期：2026/07/07 &nbsp;|&nbsp; 財年：4月-3月 &nbsp;|&nbsp; 資料來源：StockAnalysis + 邏輯驗算</div>
+  <div class="meta">股價：$98.40（2026/07/07）&nbsp;|&nbsp; 市值：~$224.58B<br>報告日期：2026/07/07 | 財年：4月-3月 | 資料來源：StockAnalysis 及邏輯驗算</div>
   <div class="rating-wrap">
     <span class="rating pass">✅ 營收數據一致</span>
     <span class="rating pass">✅ PE 驗算一致</span>
@@ -69,7 +69,7 @@ li{margin-bottom:0.3rem}
 <div class="section">
 <div class="section-title"><span class="num">1</span>網路資料驗證結果</div>
 
-<p>嘗試透過 CURL 直接抓取 Macrotrends 和 Yahoo Finance 的 BABA 財務數據進行線上驗證，結果如下：</p>
+<p>嘗試以 CURL 直接抓取 Macrotrends 與 Yahoo Finance 的 BABA 財務數據進行線上驗證，結果如下：</p>
 
 <table>
 <tr><th>目標來源</th><th>URL</th><th>HTTP 狀態</th><th>結果</th></tr>
@@ -81,7 +81,7 @@ li{margin-bottom:0.3rem}
 <div class="highlight-red">
 <strong>結論：</strong>所有網路驗證路徑均被阻斷。Macrotrends部署了Cloudflare/WAF防護，Yahoo Finance已封鎖中國IP。本報告<strong>100% 基於已採集的 StockAnalysis 資料 + Macrotrends 歷史可比資料 + 邏輯推算驗算</strong>完成。</div>
 
-<p>但已有資料中包含了Macrotrends的歷史營收數據（美元口徑），可與StockAnalysis的人民幣數據做交叉對比：</p>
+<p>現有資料已包含 Macrotrends 的歷史營收數據（美元口徑），可與 StockAnalysis 的人民幣數據交叉對比：</p>
 
 <table>
 <tr><th>會計年度</th><th>StockAnalysis（百萬CNY）</th><th>@7.0匯率（百萬美元）</th><th>@7.2匯率（百萬美元）</th><th>Macrotrends（百萬美元）</th><th>最佳匹配率</th></tr>
@@ -90,7 +90,7 @@ li{margin-bottom:0.3rem}
 <tr><td>FY2026</td><td>1,023,670</td><td>146,239</td><td>142,176</td><td>148,401</td><td><span class="badge neutral">⚠️ 1.45%(@7.0)</span></td></tr>
 </table>
 
-<p><strong>差異解釋：</strong>FY2026 的 1.45-4.19% 差異完全由匯率波動解釋。阿里巴巴使用各財年的實際平均匯率，而非固定匯率轉換美元報表。1-4% 的差異在匯率波動的合理範圍內。<strong>營收數據高度一致。</strong></p>
+<p><strong>差異解釋：</strong>FY2026 的 1.45-4.19% 差異完全由匯率波動解釋。阿里巴巴採用各財年的實際平均匯率，而非以固定匯率換算美元報表。1-4% 的差異處於匯率波動的合理區間。<strong>營收數據高度一致。</strong></p>
 </div>
 
 <!-- ===== 二、逻辑验算 ===== -->
@@ -111,7 +111,7 @@ li{margin-bottom:0.3rem}
 <div class="section-h2">2.2 營業利益拆解說明</div>
 
 <div class="highlight">
-<strong>注意：</strong>毛利 - 銷售及管理費用 - 研發 = 407,534 - 278,105 - 66,533 = ¥62,896M，但報告營業利益為¥50,150M，差額¥12,746M。此差額為其他營業費用（含資產減值、重組費用等），已在損益表中被扣除。這是正常會計處理，非資料錯誤。</div>
+<strong>注意：</strong>毛利減銷售及管理費用減研發費用等於407,534減278,105減66,533，即¥62,896M，惟報告營業利益為¥50,150M，差額¥12,746M。該差額屬其他營業費用（包括資產減值、重組費用等），已於損益表中扣除，屬正常會計處理，並非資料錯誤。</div>
 
 <div class="section-h2">2.3 資產負債表內部驗算</div>
 
@@ -167,7 +167,7 @@ li{margin-bottom:0.3rem}
 </table>
 
 <div class="highlight-green">
-<strong>✅ PE 驗算通過：</strong>偏差僅0.07%，完全一致。隱含有效匯率7.24 CNY/USD在合理範圍內。¥105,904M稅後淨利 / 2,400M稀釋股 = ¥44.13 ≈ ¥44.00（報告值），EPS計算吻合。</div>
+<strong>✅ PE 驗算通過：</strong>偏差僅0.07%，完全一致。隱含有效匯率7.24 CNY/USD處於合理區間。以稅後淨利¥105,904M除以2,400M稀釋股數，得¥44.13，約等於報告值¥44.00，EPS計算吻合。</div>
 
 <div class="section-h2">3.2 PB 驗算 — ⚠️ 發現資料問題</div>
 
@@ -183,7 +183,7 @@ li{margin-bottom:0.3rem}
 
 <div class="highlight-red">
 <strong>❌ PB嚴重不一致：</strong>計算 PB 約 1.53x，但報告值僅 0.22x。<br><br>
-<strong>最可能的解釋：</strong>報告時將$224.58B市值誤作為CNY代入計算——¥224.58B / ¥1,060.9B = 0.212 ≈ 0.22。但市值實際為<strong>$224.58B</strong>（≈¥1,626B），不是¥224.58B。<br><br>
+<strong>最可能的解釋：</strong>報告時將224.58B美元市值誤作人民幣代入計算——¥224.58B / ¥1,060.9B = 0.212 ≈ 0.22。但市值實際為<strong>$224.58B</strong>（≈¥1,626B），不是¥224.58B。<br><br>
 <strong>建議修正：</strong>阿里巴巴實際PB應為<strong>~1.5x</strong>。0.22x意味著市值僅約$32.5B（與當前$224.58B嚴重矛盾）。</div>
 
 <div class="section-h2">3.3 EV/EBITDA 驗算</div>
@@ -197,7 +197,7 @@ li{margin-bottom:0.3rem}
 </table>
 
 <div class="highlight">
-<strong>EV/EBITDA 差異解釋：</strong>報告8-10x是基於FY2025的EBITDA（¥1,834億）計算。FY2026 EBITDA驟降47%至¥973億，使得16.1x計算值合理。兩個值不同是因為EBITDA大幅波動，而非數據錯誤。</div>
+<strong>EV/EBITDA 差異解釋：</strong>報告8-10倍是基於FY2025的EBITDA（¥1,834億）計算。FY2026 EBITDA驟降47%至¥973億，使16.1倍計算值合理。兩個數值不同是因為EBITDA大幅波動，而非數據錯誤。</div>
 </div>
 
 <!-- ===== 四、SG&A暴增分析 ===== -->
@@ -224,7 +224,7 @@ li{margin-bottom:0.3rem}
   <td><strong>~300-350</strong></td>
   <td><strong>~38%</strong></td>
   <td><span class="badge bear">結構性</span></td>
-  <td>Lazada／AliExpress／Trendyol 對抗 Temu——行銷推廣、倉儲物流、本地團隊擴張</td>
+  <td>Lazada、AliExpress 與 Trendyol 對抗 Temu：行銷推廣、倉儲物流與本地團隊擴張</td>
 </tr>
 <tr>
   <td>② 員工薪酬及福利</td>
@@ -282,7 +282,7 @@ li{margin-bottom:0.3rem}
 </table>
 
 <div class="highlight">
-<p><strong>關鍵判斷：</strong>AIDC 燒錢是 SG&A 暴增的<strong>第一大驅動因素（約 38%）</strong>，且短期內不會緩解——Temu 的持續進攻迫使阿里保持高強度的行銷投入。任何一方的撤退都意味著市場份額的丟失。</p>
+<p><strong>關鍵判斷：</strong>AIDC 燒錢是 SG&A 暴增的<strong>第一大驅動因素（約 38%）</strong>且短期內難以緩解：Temu 持續進攻，迫使阿里維持高強度行銷投入；任何一方退縮，都意味著市場份額流失。</p>
 </div>
 
 <div class="section-h2">4.4 分季度SG&A演變（逐季惡化模式）</div>
@@ -300,18 +300,18 @@ li{margin-bottom:0.3rem}
 </table>
 
 <div class="highlight-red">
-<strong>核心發現：</strong>銷售及管理費用逐季惡化，Q4達極端水準（銷售及管理費用／營收約31%）。<strong>沒有任何季節性回落跡象</strong>——說明增量不是一次性事件，而是系統性、結構性的費用擴張。FY2026 Q1 的 SG&A（¥580 億）甚至超過了 FY2025 全年的基線水準，標誌著費用結構發生了永久性上移。</div>
+<strong>核心發現：</strong>銷售及管理費用逐季惡化，Q4達極端水準（銷售及管理費用／營收約31%）。<strong>沒有任何季節性回落跡象</strong>說明增量並非一次性事件，而是系統性、結構性的費用擴張。FY2026 Q1 的 SG&A（¥580 億）甚至超過 FY2025 全年的基線水準，標誌費用結構已發生永久性上移。</div>
 
 <div class="section-h2">4.5 結構性與一次性判斷</div>
 
 <ul>
-  <li><strong>結構性（持續，~60%）：</strong>AIDC 海外競爭（最大單項）、AI 人才薪酬上漲、雲端運算營運成本——不會自然消失</li>
+  <li><strong>結構性（持續，~60%）：</strong>AIDC 海外競爭（最大單項）、AI 人才薪酬上漲、雲端運算營運成本，均不會自然消失</li>
   <li><strong>一次性（可回撤，約20%）：</strong>裁員補償、辦公室調整、管理層變更的法律／諮詢費——短期內會消退</li>
   <li><strong>待觀察（~20%）：</strong>部分行銷費用和壞帳準備——取決於競爭強度和宏觀經濟</li>
 </ul>
 
 <div class="highlight">
-<strong>FY2027展望：</strong>即使阿里努力降本，SG&A也難以回到FY2025的~¥1,883億水準。最可能落在<strong>¥2,200-2,500億</strong>區間，對應SG&A／營收比率約22-25%。營業利潤率的修復將是<strong>漸進且緩慢</strong>的過程。</div>
+<strong>FY2027展望：</strong>即使阿里持續推進降本，SG&A亦難以回到FY2025約人民幣1,883億元的水準，最可能落在<strong>¥2,200-2,500億</strong>區間，對應SG&A／營收比率約22-25%。營業利潤率的修復將是<strong>漸進且緩慢</strong>的過程。</div>
 </div>
 
 <!-- ===== 五、误差率总结 ===== -->
@@ -381,17 +381,17 @@ li{margin-bottom:0.3rem}
 
 <div class="highlight-red">
 <p><strong>1. PB 0.22x 疑似資料引用錯誤</strong></p>
-<p>報告 PB 0.22x 與實際計算值 1.53x 嚴重不符。根源可能是在資料記錄時將 $224.58B 市值誤按 CNY 單位記錄（¥224.58B / ¥1,060.9B = 0.212 ≈ 0.22）。<strong>建議修正為~1.5x。</strong></p>
+<p>報告顯示 PB 0.22x 與實際計算值 1.53x 嚴重不符。根源可能在於資料記錄時將 224.58B 美元市值誤按人民幣單位記錄（¥224.58B / ¥1,060.9B = 0.212 ≈ 0.22）。<strong>建議修正為~1.5x。</strong></p>
 </div>
 
 <div class="highlight">
 <p><strong>2. EV/EBITDA 需註明口徑</strong></p>
-<p>報告8-10x基於FY2025的EBITDA（¥1,834億）。若使用FY2026 EBITDA（¥973億），則為16.1x。使用時需明確註明所屬財年。</p>
+<p>報告8-10倍基於FY2025的EBITDA（¥1,834億）。若使用FY2026 EBITDA（¥973億），則為16.1倍。使用時需明確註明所屬財年。</p>
 </div>
 
 <div class="highlight">
 <p><strong>3. 利息收入875億的異常特徵</strong></p>
-<p>FY2026利息收入¥875億（同比+321%）是淨利潤不下滑的關鍵，但也嚴重掩蓋了經營惡化。當利率下行時，這一「安全墊」將快速變薄。評估阿里時應關注「剔除利息收入後的營業利益」。</p>
+<p>FY2026利息收入人民幣875億元（同比+321%）是稅後淨利不下滑的關鍵，但也嚴重掩蓋了經營惡化。當利率下行時，這一「安全墊」將快速變薄。評估阿里時應關注「剔除利息收入後的營業利益」。</p>
 </div>
 
 <div class="section-h2">6.3 銷售及管理費用暴增根源總結</div>
@@ -413,20 +413,20 @@ li{margin-bottom:0.3rem}
 <div class="section-h2">6.4 對投資者的含義</div>
 
 <ol>
-  <li><strong>FY2026不是「常態年」：</strong>營業費用一次性衝擊＋資本支出投資高峯＋利息收入異常偏高——三重因素使財報失真。但失真的方向是「表面比實際好看」（利息託底）與「表面比實際難看」（營業費用新高）並存。</li>
-  <li><strong>關注FY2027的邊際變化：</strong>營業利益率（看能否回到8-10%）、自由現金流（看能否轉正）、SG&A／營收（看能否降至25%以下）是最重要的三個指標。</li>
-  <li><strong>PB資料已經修正：</strong>阿里實際PB約1.5倍，而非此前記錄的0.22倍。意味著「破淨」的判斷是資料錯誤。</li>
-  <li><strong>網路擷取不可行：</strong>Macrotrends 和 Yahoo Finance 已全面阻斷自動化資料擷取，後續須依賴手動擷取或付費資料終端。</li>
+  <li><strong>FY2026不是「常態年」：</strong>營業費用一次性衝擊、資本支出投資高峯及利息收入異常偏高，三重因素使財報失真。惟失真方向並存：利息收入託底使表面優於實際，營業費用創新高則使表面遜於實際。</li>
+  <li><strong>關注FY2027的邊際變化：</strong>營業利益率能否回升至8-10%、自由現金流能否轉正，以及SG&A佔營收比重能否降至25%以下，為最重要的三項觀察指標。</li>
+  <li><strong>PB資料已經修正：</strong>阿里實際市淨率約1.5倍，而非此前記錄的0.22倍，意味著「破淨」的判斷屬於資料錯誤。</li>
+  <li><strong>網路擷取不可行：</strong>Macrotrends 與 Yahoo Finance 已全面阻斷自動化資料擷取，後續須依賴手動擷取或付費資料終端。</li>
 </ol>
 
 </div>
 
 <div class="disclaimer">
-  <strong>免責聲明：</strong>本報告基於已採集的財務數據進行邏輯驗算與口徑分析。網路抓取路徑（Macrotrends、Yahoo Finance）均被WAF/區域限制阻斷。財務數據來源於StockAnalysis.com，部分分項數據為基於公開資訊趨勢的估算值。本報告為投資研究用途，不構成投資建議。數據日期：2026/07/07。</div>
+  <strong>免責聲明：</strong>本報告依據已採集之財務數據進行邏輯驗算與口徑分析。網路抓取路徑（Macrotrends、Yahoo Finance）均遭WAF或區域限制阻斷。財務數據來源為StockAnalysis.com，部分分項數據係基於公開資訊趨勢之估算值。本報告僅供投資研究用途，不構成投資建議。數據日期：2026/07/07。</div>
 
 </div><!-- /container -->
 
-<div class="footer">© 2026 阿里巴巴專題研究 · 財務數據交叉驗證 · 生成於 2026/07/07</div>
+<div class="footer">2026 阿里巴巴專題研究 財務數據交叉驗證 生成於 2026/07/07</div>
 
 <style>
 .lang-switch{position:fixed;top:12px;right:16px;z-index:9999;display:flex;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;padding:3px}
@@ -435,5 +435,5 @@ li{margin-bottom:0.3rem}
 .lang-switch .full{display:inline-grid;grid-template-columns:0fr;transition:grid-template-columns .3s ease;margin-left:2px}
 .lang-switch a.active .full{grid-template-columns:1fr}
 .lang-switch .full>span{overflow:hidden;white-space:nowrap}
-</style><div class="lang-switch"><a class="lang zh" href="/research/index.html"><span>簡</span><span class="full"><span>簡體中文</span></span></a><a class="lang hant active" href="/research/hant/index.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" href="/research/en/index.html"><span>EN</span><span class="full"><span>English</span></span></a></div></body>
+</style><div class="lang-switch"><a class="lang zh" href="/research/alibaba/3-%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81/%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81-%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4.html"><span>簡</span><span class="full"><span>簡體中文</span></span></a><a class="lang hant active" href="/research/hant/alibaba/3-%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81/%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81-%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" href="/research/en/alibaba/3-%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81/%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81-%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4.html"><span>EN</span><span class="full"><span>English</span></span></a></div></body>
 </html>

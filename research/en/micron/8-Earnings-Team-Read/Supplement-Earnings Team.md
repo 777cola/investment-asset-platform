@@ -2,7 +2,7 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion (on a rough estimate of 1.13 billion shares)
+- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
@@ -14,10 +14,10 @@ The first four pages are close readings by each of the four masters, each taking
 
 ## Sources
 
-- Micron FY2026 Q3 results and earnings call (after the close on 2026/06/24)
+- Micron FY2026 Q3 results and earnings call, after the close on 2026/06/24
 - Chip Insight, "Micron gross margin climbs to 85%; USD 100bn of long-term contracts locked in through 2030" (2026/06/25)
 - TrendForce: Micron fiscal Q3 revenue well above consensus (2026/06/25)
 - Jinshi Data, "After Micron Surged 226%, Wall Street Starts Reworking Its Math" (2026/09/16)
-- Counterpoint Research: Q2 2026 global HBM market share (2026/09/02)
+- Counterpoint Research: global HBM market share, Q2 2026 (2026/09/02)
 - Micron to report FY2026 fourth-quarter results on 2026/09/30 (2026/08/25)
 - Share price vs 52-week range: batchdata daily data (as of the September 25, 2026 close)

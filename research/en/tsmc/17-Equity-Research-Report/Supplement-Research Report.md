@@ -19,13 +19,13 @@ Data cut-off 2026/09/11; information after the report date is excluded. 2024A/20
 | ROE | About 30% | About 30% | About 33% | About 30% |
 | Dividend per share (RMB) | 18 | 18 | 24 | 28 (estimated) |
 
-> 2024A/2025A follow the company's annual report basis (the disclosed 2025 EPS is RMB 66.25; other figures are rough calculations using disclosed ratios). 2026E/2027E are our estimates, not company guidance. 2026E net profit assumes EPS of RMB 106 × 25.93 billion shares = RMB 2.75 trillion; 2027E uses the scenario midpoint of RMB 125.
+> 2024A/2025A are on the company's annual report basis (disclosed 2025 EPS of RMB 66.25; other figures are rough calculations using disclosed ratios). 2026E/2027E are our estimates, not company guidance. 2026E net profit assumes EPS of RMB 106 × 25.93 billion shares = RMB 2.75 trillion; 2027E uses the scenario midpoint of RMB 125.
 
 ## Chapter 1 Company Overview
 
-Taiwan Semiconductor Manufacturing Company (2330.TW), founded in 1987, is the world's largest wafer foundry, operating two businesses: wafer manufacturing (foundry by process node) and advanced packaging (CoWoS, SoIC, InFO). 2026Q2 revenue was TWD 1,270.38 billion and net profit after tax TWD 706.56 billion, with a market cap of about TWD 62.5 trillion (about USD 1.95 trillion).
+Taiwan Semiconductor Manufacturing Company (2330.TW), founded in 1987, is the world's largest wafer foundry and runs two businesses: wafer manufacturing (foundry by process node) and advanced packaging (CoWoS, SoIC, InFO). 2026Q2 revenue was TWD 1,270.38 billion with net profit after tax of TWD 706.56 billion, and the market cap is about TWD 62.5 trillion (about USD 1.95 trillion).
 
-Capacity footprint spans Taiwan (Hsinchu, Taichung and Tainan, including the main 2nm site), Arizona in the US, Kumamoto in Japan, Dresden in Germany (production starts 2027) and Nanjing in China. Headcount is about 80,000. Chairman and CEO is C.C. Wei.
+Capacity spans Taiwan (Hsinchu, Taichung and Tainan, including the main 2nm site), Arizona in the US, Kumamoto in Japan, Dresden in Germany (production starts 2027) and Nanjing in China. Headcount is about 80,000. Chairman and CEO is C.C. Wei.
 
 Revenue mix (2026Q2): HPC 66%, smartphones 22%, IoT 5%, automotive 4%, digital consumer 1%. Process mix: 7nm and below accounted for 77% (5nm 33%, 3nm 30%, 7nm 11%, 2nm 3%).
 
@@ -33,7 +33,7 @@ Ownership and governance: there is no controlling shareholder. Taiwan's Executiv
 
 ## Chapter 2 Industry Analysis
 
-The global semiconductor market is roughly USD 700–800 billion, of which foundry accounts for about 25%. Foundry is a highly concentrated industry: TSMC holds about 70%, Samsung Foundry about 8%, UMC about 6%, SMIC about 5%, GlobalFoundries about 5%, and Intel Foundry under 3%.
+The global semiconductor market is worth roughly USD 700–800 billion, of which foundry accounts for about 25%. Foundry is a highly concentrated industry: TSMC holds about 70%, Samsung Foundry about 8%, UMC about 6%, SMIC about 5%, GlobalFoundries about 5%, and Intel Foundry under 3%.
 
 That concentration reflects economies of scale and the learning curve: larger output lowers cost, lower cost makes pricing more competitive, and this positive feedback loop, sustained over a decade, creates a chasm. Advanced nodes (below 7nm) sit almost entirely in TSMC's hands, while mature nodes are a price war.
 
@@ -77,9 +77,9 @@ Incentives and constraints: director and executive compensation is less than 0.1
 
 ## Chapter 6 Growth Drivers
 
-Driver 1: AI compute capex. HPC is 66% of revenue, up 20% QoQ, with customer order visibility extending to 2027. The four major North American cloud providers sharply raised 2026 capex, a direct source of TSMC's revenue growth.
+Driver 1: AI compute capex. HPC accounts for 66% of revenue and grew 20% QoQ, with customer order visibility extending to 2027. The four major North American cloud providers sharply raised 2026 capex, a direct source of TSMC's revenue growth.
 
-Driver 2: ASP uplift from process upgrades. 2nm was 3% of revenue in Q2, ramps rapidly in the second half and is on track for a double-digit percentage in 2027; A16 (1.6nm) enters risk production in the second half of 2026. Each generation lifts ASP by more than 30%.
+Driver 2: ASP uplift from process upgrades. 2nm was 3% of revenue in Q2 and ramps rapidly in the second half, on track for a double-digit percentage in 2027; A16 (1.6nm) enters risk production in the second half of 2026. Each generation lifts ASP by more than 30%.
 
 Driver 3: Advanced packaging. CoWoS is the second bottleneck for AI chips; capacity keeps doubling yet remains in short supply, with the market estimating gross margins above 50%. TSMC does not disclose this business separately, but it is a key source of gross-margin mix improvement.
 
@@ -87,7 +87,7 @@ Quantifying the three drivers: of the roughly TWD 400 billion in 2026 revenue gr
 
 ## Chapter 7 Competitive Landscape
 
-Samsung Foundry: the only rival not lagging on node, with 2nm in volume production, but yield is estimated 20 percentage points behind, the foundry business is loss-making, and the structural obstacle of competing with customers remains unresolved.
+Samsung Foundry: the only rival keeping pace on node, with 2nm in volume production, but yields are estimated 20 percentage points behind, the foundry business is loss-making, and the structural obstacle of competing with customers remains unresolved.
 
 Intel Foundry: 18A ramps in 2026 with US government backing, but it lacks customer trust and scale, and the foundry business is still loss-making. The threat comes after 2028.
 
@@ -133,27 +133,27 @@ On the historical valuation range: 12–18x P/E in 2016–2019 (single-digit gro
 
 Rating: Hold. Existing positions stay; those with no position should wait for a pullback. Rationale: business quality scores 9–10 (top tier), but a 22.7x forward P/E already prices in 2027 growth, leaving only 9% upside in the base case.
 
-Entry: build the first tranche at 2,000 (19x 2026 EPS), the second at 1,800, and fill to the cap at 1,600. Exit: thesis invalidated — quarterly gross margin falls below 60%, or monthly revenue turns negative month-on-month for two consecutive months while capex is raised again.
+Entry: build the first tranche at 2,000 (19x 2026 EPS), the second at 1,800, and fill to the cap at 1,600. Exit: thesis invalidated if quarterly gross margin falls below 60%, or if monthly revenue turns negative MoM for two consecutive months while capex is raised again.
 
 Position: core holding 8%–12%; calculate AI exposure combined with NVIDIA and ASML to avoid looking diversified while actually being concentrated.
 
-Advice by investor type: long-term allocators (five years or more) can hold within an 8% position and ignore short-term volatility; swing traders should wait for below 2,000, because the risk-reward at the current price is unattractive; conservative investors (who cannot tolerate a 30% drawdown) should not allocate, because annualized volatility exceeds 30%.The same company gets different answers from different money.
+Advice by investor type: long-term allocators (five years or more) can hold within an 8% position and ignore short-term volatility; swing traders should wait for below 2,000, because risk-reward at the current price is unattractive; conservative investors (who cannot tolerate a 30% drawdown) should not allocate, because annualised volatility exceeds 30%.The same company gets different answers from different money.
 
-Finally, a watch list in chronological order: mid-October Q3 earnings call (actual gross margin, Q4 guidance, preliminary 2027 capex framework) → around November 10, October revenue → January 2027, final full-year capex → April 2027 Q1 earnings call (2nm share of revenue). If any two of these four checkpoints turn unfavorable, cut the position from 10% to 6%.
+Finally, a watch list in chronological order: mid-October Q3 earnings call (actual gross margin, Q4 guidance, preliminary 2027 capex framework) → around November 10, October revenue → January 2027, final full-year capex → April 2027 Q1 earnings call (2nm share of revenue). If any two of these four checkpoints turn unfavourable, cut the position from 10% to 6%.
 
 ## Chapter 12 Appendix: Data Sources and Definitions
 
-Primary sources: TSMC 2026Q2 earnings call presentation and press release (2026/07/16), August 2026 consolidated revenue announcement (2026/09/09), 2026Q1 financial report (2026/04/16), Q4 2025 financial report (2026/01/15).
+Primary sources: TSMC 2026Q2 earnings call presentation and press release (2026/07/16); August 2026 consolidated revenue announcement (2026/09/09); 2026Q1 financial report (2026/04/16); Q4 2025 financial report (2026/01/15).
 
 Secondary sources: Commercial Times, "TSMC August Revenue Rises Double Digits on Both Measures to RMB 514.806 billion, Fourth Consecutive Record" (2026/09/09); TrendForce 2026Q2 foundry share estimates; disclosed mass-production progress at each company.
 
-Basis of presentation: market cap of TWD 2,410 × 25.93 billion shares = TWD 62.5 trillion (about USD 1.95 trillion at the 32 exchange rate); the P/E denominator is TTM net income of TWD 2.24 trillion (EPS TWD 86.3); 2025Q2 figures for each company are back-solved from YoY growth rates; cash flow and balance sheet line items are rough calculations. All derived values are labelled "rough calculation/derived/estimated."
+Basis of presentation: market cap of TWD 2,410 × 25.93 billion shares = TWD 62.5 trillion (about USD 1.95 trillion at the 32 exchange rate). The P/E denominator is TTM net income of TWD 2.24 trillion (EPS TWD 86.3). 2025Q2 figures for each company are back-solved from YoY growth rates; cash flow and balance sheet line items are rough calculations. All derived values are labelled "rough calculation/derived/estimated."
 
 Disclaimer: This report draws on public information only and contains no information after the report date (2026/09/11). All forecasts are analyst assumptions and do not constitute investment advice. The data verification method is set out in m03 (dual-source cross-check); items deviating by more than 1% are explained in the body. Where readers find figures that differ from company announcements, the company announcements prevail.
 
 ## Sources
 
-- TSMC Q2 2026 Earnings Conference: Presentation and Press Release (2026/07/16)
+- TSMC Q2 2026 Earnings Call: Presentation and Press Release (2026/07/16)
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)

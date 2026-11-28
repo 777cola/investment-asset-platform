@@ -6,7 +6,7 @@
 
 ## Notes
 
-Operating data — over 1,500 warehouses, 900,000 ecosystem employees, 1,000-plus autonomous delivery vehicles and 211 delivery time limits — is drawn from JD.com's 2026Q2 results announcement and public disclosures. The moat score weights (network 30%, mindshare 25%, switching 15%, cost 20%, licence 10%) are subjective and differ in basis from the line-item scores in the underlying moat_detail file (logistics 8, mindshare 8, supply chain 7, price 4, instant retail 3); this page re-aggregates them into five categories with consistent conclusions. See the competitor table notes for the share basis.
+Operating data — over 1,500 warehouses, 900,000 ecosystem employees, 1,000-plus autonomous delivery vehicles and 211 delivery time limits — is drawn from JD.com's 2026Q2 results announcement and public disclosures. The moat score weights (network 30%, mindshare 25%, switching 15%, cost 20%, licence 10%) are subjective and differ in basis from the line-item scores in the underlying moat_detail file (logistics 8, mindshare 8, supply chain 7, price 4, instant retail 3); this page re-aggregates them into five categories, with consistent conclusions. See the competitor table notes for the share basis.
 
 ## Moat scorecard, item by item
 
@@ -16,10 +16,10 @@ Operating data — over 1,500 warehouses, 900,000 ecosystem employees, 1,000-plu
 | Brand and mindshare | 8/10 | For big-ticket purchases, shop on JD.com, where authenticity and after-sales service set the industry benchmark | Stable but limited to 3C home appliances |
 | Switching costs | 5/10 | Membership perks, address books and after-sales habits build stickiness, yet price comparison is only a click away | Decline |
 | Cost advantage | 5/10 | Procurement scale drives rebates, but the fixed costs of self-operated plus self-built logistics run above those of platforms and the Tongda system | Decline |
-| Licences and market access | 4/10 | Logistics and retail carry no licensing barriers; payments require a licence but are not core | No change |
+| Licences and market access | 4/10 | Logistics and retail face no licensing barriers; payments require a licence but are not core | No change |
 | Weighted | 6.4/10 | Network 30%, mindshare 25%, switching 15%, cost 20%, licensing 10% | — |
 
-> Scores reflect analyst judgment, with weights set subjectively. Operating data underpinning the scores is drawn from JD.com's 2026Q2 results announcement and public disclosures.
+> Scores reflect analyst judgment, with weights assigned subjectively. The operating data underpinning them is drawn from JD.com's 2026Q2 results announcement and public disclosures.
 
 ## Competitive landscape (October 2026)
 
@@ -35,21 +35,21 @@ Operating data — over 1,500 warehouses, 900,000 ecosystem employees, 1,000-plu
 
 ## Industry chain position (1): Cargo rights and the last mile
 
-JD.com's position in the industry chain comes down to two "onlys": it is the only national retailer in China that controls both ownership of goods and last-mile delivery capability. Ownership of goods gives it control over quality, after-sales service and gross-margin structure; last-mile delivery gives it control over experience, delivery speed and return costs. Together they form the material basis for "buy expensive, bulky items on JD.com."
+JD.com's position in the industry chain rests on two "onlys": it is the only national retailer in China that controls both ownership of goods and last-mile delivery capability. Ownership of goods gives it control over quality, after-sales service and gross-margin structure; last-mile delivery gives it control over experience, delivery speed and return costs. Together these underpin the case for buying expensive, bulky items on JD.com.
 
 Versus peers: Pinduoduo has ownership of goods (partly self-operated) but no fulfillment network; Meituan has a fulfillment network but no ownership of goods (instant retail relies on forward warehouses and merchants); Alibaba has both but neither runs deep (primarily a platform, with Cainiao as a collaborative network). JD.com is the only one doing both ends itself, at the cost of having to invest at both ends.
 
 ## Industry-chain position (2): strong bargaining power upstream, weak downstream
 
-Upstream, JD.com's bargaining power is strong. Annual procurement of 3C and home appliances runs at the RMB 100 billion level, making it one of the largest single online channels in China for Apple, Xiaomi, Midea and Haier — which underpins its payment terms, rebates and exclusive models. The -11.8% in electronics and home appliances in Q2 reflected the high base from national subsidies rather than share loss, an important distinction: JD.com's upstream position remains intact.
+Upstream, JD.com's bargaining power is strong. Annual procurement of 3C and home appliances runs at the RMB 100 billion level, making it one of the largest single online channels in China for Apple, Xiaomi, Midea and Haier — which underpins its payment terms, rebates and exclusive models. The -11.8% in electronics and home appliances in Q2 reflected the high base from national subsidies rather than share loss — an important distinction: JD.com's upstream position remains intact.
 
 Downstream, its bargaining power is weak. Consumers can compare prices at any time and switch to Pinduoduo at the first price increase; the commission and advertising it can charge merchants are constrained by traffic, and traffic is constrained by category breadth. That is what "stuck in the middle" means in concrete terms: it can squeeze prices upstream but not downstream, so in between it can only rely on efficiency.
 
 ## Three real pillars of the moat, two real gaps
 
-Three supports: network (a time barrier that money cannot compress), mindshare (the default option for 3C appliances) and payment terms (supplier float that keeps operating cash flow at 3–5x net profit year after year). None can be copied, because all three are functions of time.
+Three supports: network (a time barrier that money cannot compress), mindshare (the default option for 3C appliances) and payment terms (supplier float that keeps operating cash flow at 3–5x net profit year after year). None can be replicated, because all three are functions of time.
 
-Two gaps: price (the cost structure of self-operated retail plus self-built logistics rules out absolute low pricing — a matter of math, not resolve) and immediacy (rider density and merchant coverage start from zero, so per-order fulfilment cost is inherently higher than the leader's).
+Two gaps: price (the cost structure of self-operated retail plus self-built logistics rules out absolute low pricing — a matter of math, not resolve) and immediacy (rider density and merchant coverage start from zero, so per-order fulfilment cost is structurally higher than the leader's).
 
 The 2025–2026 food delivery war was essentially JD.com trying to buy its way past the second gap. The outcome proved the gap cannot be bought: RMB 40 billion over two years for a 7%–10% share. This is a live test of moat theory — anything you can buy is not a moat; moats are precisely what cannot be bought.
 
@@ -65,8 +65,8 @@ Worse, Meituan's flywheel is self-reinforcing: order density → fulfillment cos
 
 - JD.com Q2 and Interim 2026 Results Announcement (2026/08/13)
 - JD.com Q1 2026 Results Announcement (2026/05/11)
-- Wall Street CN, "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
+- Wall Street CN: "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
 - iResearch 2026Q2 food-delivery market blended share (published 2026/08/11, cited via Sina Finance); UBS instant-retail monthly tracker (2026/03)
 - BofA Securities on JD.com (2026/10/13): target price HKD 145, 11x 2026 adjusted P/E. JPMorgan (2026/10/04): HKD 148. Morgan Stanley (2026/10/12): underweight
-- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running to November 14 (100EC.CN, 2026/10/11)
-- Share price, 52-week range and market cap: HKEX daily chart, as of the 26 October 2026 close; total share capital 2.818 billion shares
+- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running through November 14 (100EC.CN, 2026/10/11)
+- Share price, 52-week range and market cap: HKEX daily chart, based on the 26 October 2026 close; total share capital 2.818 billion shares

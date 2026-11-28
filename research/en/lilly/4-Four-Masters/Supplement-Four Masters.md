@@ -12,13 +12,13 @@ The four scenarios are inferences drawn under this report's framework, not the v
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
-| Pessimistic | A full-scale GLP-1 price war, with US net prices tracking overseas and Medicare expansion adding further pressure on pricing; the Foundayo launch has failed to gain traction; 2027 Non-GAAP EPS of about USD 33, apply 25x | $825 | -42% |
-| Neutral | Tirzepatide holds share and Foundayo ramps steadily to USD 0.8–1.0 billion annualized, with 2027 EPS of about USD 42 supporting 32x | $1,344 | -5% |
-| Optimistic | Oral drug ahead of consensus expectations (Hims & Hers channel ramp), retatrutide filing in 2027Q1, new indication approval in sleep apnea, 2027 EPS of about USD 47 at 38x | $1,786 | +26% |
+| Pessimistic | A full-scale GLP-1 price war, with US net prices converging on overseas levels and Medicare expansion adding further pressure on pricing; the Foundayo launch has failed to gain traction; 2027 Non-GAAP EPS of about USD 33, apply 25x | $825 | -42% |
+| Neutral | Tirzepatide holds share while Foundayo ramps steadily to USD 0.8–1.0 billion annualized; 2027 EPS of about USD 42 supports 32x | $1,344 | -5% |
+| Optimistic | Oral drug tracking ahead of consensus (Hims & Hers channel ramp), retatrutide filing in 2027Q1, new sleep apnea indication approval, 2027 EPS of about USD 47 at 38x | $1,786 | +26% |
 
 > EPS is my own estimate, not company-disclosed: it is based on 2026 guidance of USD 35.00–36.00 and assumes 2027 revenue growth of 15%–30% with a broadly flat net margin. The multiple range references Eli Lilly's 30–60x historical distribution over the past five years, using the more conservative lower half. The target price is on a 12-month horizon and excludes dividends (dividend yield 0.3%, immaterial).
 
-## Duan Yongping: a good company still needs a good price, and this price does not qualify
+## Duan Yongping: a good company still needs a good price, and this one does not qualify
 
 Buying a stock is buying a company. Is Eli Lilly a good company? Yes, and the easiest kind to understand: it sells "eat less, bring blood sugar down," and patients pay because their bodies need it, not because the advertising is good. This kind of business does not need to re-persuade customers every year, nor does it need to worry that its technology roadmap will be upended tomorrow—the only thing you need to worry about is one thing: when the patent expires. The answer is May 2036, nine and a half years away.
 
@@ -38,38 +38,38 @@ So he never pays 40x for a pharma stock—not because he disbelieves in growth, 
 
 He also noticed a detail: Eli Lilly booked USD 4.2 billion of acquired in-process R&D as a one-time charge in Q3 2026 and duly cut its Non-GAAP EPS guidance. That accounting treatment shows management treats "buying pipelines" as routine spending, not an occasional event—to him, that is honest, but it also means the company must keep buying pipelines to sustain growth.
 
-## Munger: There is no money to be made where consensus is too strong
+## Munger: there is no money to be made where consensus is too strong
 
 Think in reverse: under what circumstances would buying Eli Lilly lose money? Not because the company turns bad, but because it becomes "less good." A 48x P/E does not price "good," it prices "better." Revenue growth slipping from 39% to 25% leaves the income statement still handsome, yet the valuation has to be cut by a third.
 
-He would list the risks: Foundayo oral ramp fails (Q3 only RMB 184 million, 63,000 weekly prescriptions vs 183,000 for oral Wegovy); price war in Europe and emerging markets (overseas pricing -29%); US Medicare coverage at a net price of USD 245 per month, with price cuts not yet finished; USD 27 billion of capacity becomes an impairment if demand slows; the 2036 patent cliff.Each of the five risks has a low probability on its own, but if any one lands, 48x will not hold.
+He would list the risks: Foundayo oral ramp fails (Q3 only RMB 184 million, 63,000 weekly prescriptions vs 183,000 for oral Wegovy); a price war in Europe and emerging markets (overseas pricing -29%); US Medicare coverage at a net price of USD 245 per month, with price cuts not yet finished; USD 27 billion of capacity becoming an impairment if demand slows; the 2036 patent cliff.Each of the five risks has a low probability on its own, but if any one lands, 48x will not hold.
 
-There is another layer he rarely states but cares about most: buying at an all-time high (-0.4% from the 52-week high) and the opportunity cost of being forced to hold for five years once trapped. Today the FDA required a GLP-1 eye-disease warning, and the stock rose 4.28% anyway—the market reads even bad news as good, a signal that consensus is so strong it has no cracks. Where consensus is that strong, there is no excess return.
+There is another layer he rarely states but cares about most: buying at an all-time high (-0.4% from the 52-week high), and the opportunity cost of being forced to hold for five years once trapped. Today the FDA required a GLP-1 eye-disease warning, and the stock rose 4.28% anyway—the market reads even bad news as good, a signal that consensus is so strong it has no cracks. Where consensus is that strong, there is no excess return.
 
-He has also said: "If you aren't willing to hold a stock for ten years, don't hold it for ten minutes." Almost no one buying at this level intends to hold for ten years—they are betting on a guidance raise next quarter. That is not investing, it is trading, and trading requires stop-loss discipline, which is a different matter from the framework of this report.
+He has also said: "If you aren't willing to hold a stock for ten years, don't hold it for ten minutes." Almost no one buying at this level intends to hold for ten years—they are betting on a guidance raise next quarter. That is not investing but trading, and trading requires stop-loss discipline, which is a different matter from the framework of this report.
 
 ## Li Lu: civilisation-scale demand does not equal permanent excess profit
 
-Demographically, this is the biggest breakthrough in metabolic disease in thirty years. More than 2 billion people worldwide are obese or overweight, and GLP-1 has turned a "willpower problem" into a "pharmacology problem" — demand that is real, transnational and non-cyclical. In terms of civilisational progress, the social value of these drugs is no less than that of antibiotics.
+Demographically, this is the biggest breakthrough in metabolic disease in thirty years. More than 2 billion people worldwide are obese or overweight, and GLP-1 has turned a "willpower problem" into a "pharmacology problem" — demand that is real, transnational and non-cyclical. In civilisational terms, these drugs carry as much social value as antibiotics.
 
-But he would caution that being in the right sector does not mean any single company captures excess profit forever. The oral era begins in 2026: Novo Nordisk's oral Wegovy launched in January and had already reached USD 811 million by Q3, with weekly prescriptions three times those of Foundayo; semaglutide's China patent expires in 2026, with generics and improved new drugs in pursuit; and generic applications are already under FDA review in the US. In five years this market will most likely still be enormous, but unit profit will certainly be thinner than today.
+But he would caution that being in the right sector does not mean any single company captures excess profit forever. The oral era begins in 2026: Novo Nordisk's oral Wegovy launched in January and had already reached USD 811 million by Q3, with weekly prescriptions running at three times those of Foundayo; semaglutide's China patent expires in 2026, with generics and improved new drugs in pursuit; and generic applications are already under FDA review in the US. In five years this market will most likely still be enormous, but unit profit will certainly be thinner than today.
 
 His question would be plain: on a USD 1.33 trillion market cap, how many years of free cash flow does it take to earn that back? On a rough 2026 estimate of USD 25 billion GAAP net profit and 20% average annual growth over the next decade, the cumulative total is only USD 600 billion — not even the principal comes back, and the remaining USD 700 billion rests entirely on the assumption that "the tax can keep being collected after 2036." That assumption may hold, but it should not be prepaid in full at today's price.
 
 ## Odds assessment: 0.6 to 1, reversed
 
-Bear case -42%, base case -5%, bull case +26%. At a 1/3 probability on each scenario, expected return is -7%. For that to turn positive the base case needs a probability above 55%, and the base case itself requires three things to hold at once: Foundayo ramps, pricing stays under control and share does not slip.
+Bear case -42%, base case -5%, bull case +26%. At a 1/3 probability on each scenario, the expected return is -7%. For that to turn positive the base case needs a probability above 55%, and the base case itself requires three things to hold at once: Foundayo ramps, pricing stays under control and share does not slip.
 
-Put another way, buying at the current price means paying 48x P/E for an asset growing 18% in 2027 and decelerating every year after. At this price, the tolerance for slower growth is zero. A single quarter of revenue below the 5% consensus would compress the multiple from 48x to 38x and knock 20% off the stock price — this is not alarmism; every time Eli Lilly missed consensus in a single quarter over the past two years, this was the script.
+Put another way, buying at the current price means paying 48x P/E for an asset growing 18% in 2027 and decelerating every year after. At this price, the tolerance for slower growth is zero. A single quarter of revenue below the 5% consensus would compress the multiple from 48x to 38x and knock 20% off the stock price — not alarmism; every time Eli Lilly missed consensus in a single quarter over the past two years, this was the script.
 
-When does the risk-reward flip? Below USD 1,200 (28.6x 2027, risk-reward about 1.4 to 1), or when Foundayo sells past USD 500 million in a single quarter, proving the oral drug can carry the franchise (at which point 35x is acceptable). Buy only after one of these two conditions is met.
+So when does the risk-reward flip? Below USD 1,200 (28.6x 2027, risk-reward about 1.4 to 1), or once Foundayo sells past USD 500 million in a single quarter, proving the oral drug can carry the franchise — at which point 35x is acceptable. Buy only after one of these two conditions is met.
 
 ## Sources
 
 - Eli Lilly Q3 2026 earnings (released October 29, 2026)
-- Cailianshe: "Blockbuster Weight-Loss Drug Demand Surges Again; Eli Lilly Beats Consensus by a Wide Margin, Lifts Full-Year Revenue Guidance" (2026/10/29)
+- Cailianshe: Blockbuster obesity drug demand surges again; Eli Lilly beats consensus by a wide margin and lifts full-year revenue guidance (2026/10/29)
 - Zhitong Finance: Eli Lilly Q3 beats; FY revenue guidance raised to USD 91–92bn (2026/10/28)
-- PharmCube: "Lilly Delivers 39% Q3'26 Growth as Tirzepatide Approaches USD 44bn" (2026/10/30)
+- PharmCube: Lilly posts 39% Q3'26 growth as tirzepatide nears USD 44bn (2026/10/30)
 - BT Finance: "FDA Adds Warning for Eye-Disease Risk—Why Did the Weight-Loss Drug Giant Rise Against the Trend" (2026/11/11, citing the 2026/11/09 closing price of USD 1,411.95)
-- East Money page for Eli Lilly: 941 million shares outstanding; EPS (TTM) USD 29.32 (as of 2026/11/23)
+- Eli Lilly (LLY) East Money page: 941 million shares outstanding; EPS (TTM) USD 29.32 as of 2026/11/23
 - Share price vs 52-week range: batchdata daily data (as of the 2026/11/09 close)

@@ -6,19 +6,19 @@
 
 ## Notes
 
-Competitor data: TSMC 2026Q2 earnings call (revenue USD 40.2 billion, gross margin 67.7%); UMC 2026Q2 (NTD 68.73 billion, gross margin 32.5%); GlobalFoundries 2026Q2 (USD 1.786 billion, gross margin 28.3%); Hua Hong 2026Q1 (USD 661 million, gross margin 13.0%). Valuations are estimated at early-August 2026 levels. Moat scores are subjective ratings by this report.
+Competitor data: TSMC 2026Q2 earnings call (revenue USD 40.2 billion, gross margin 67.7%); UMC 2026Q2 (NTD 68.73 billion, gross margin 32.5%); GlobalFoundries 2026Q2 (USD 1.786 billion, gross margin 28.3%); Hua Hong 2026Q1 (USD 661 million, gross margin 13.0%). Valuations are as of early August 2026. Moat scores are subjective ratings assigned in this report.
 
 ## Moat scorecard by factor
 
 | Dimension | Rating | Based on | Sustainability |
 |---|---|---|---|
-| Licences and capacity quotas | 9/10 | Equipment licences, capacity quotas and Big Fund capital injections form barriers to entry, with no new entrants within five years | Strong (policy decision) |
+| Licences and capacity quotas | 9/10 | Equipment licences, capacity quotas and Big Fund capital injections create barriers to entry, with no new entrants within five years | Strong (policy decision) |
 | Customer switching costs | 8/10 | Automotive and industrial qualification takes 18–24 months and, for advanced-node customers, is the only option | Strong |
 | Scale | 8/10 | Equivalent to 1.078 million 8-inch wafers per month, ranking third globally and first in mainland China | China (peers expanding) |
 | Cost | 5/10 | Depreciation runs at 43.4% of revenue, twice TSMC's level, and the company has no bargaining power in materials procurement | Weak (structural) |
 | Brand | 3/10 | Foundry is B2B: customers buy capacity and yield, not brand | Weak |
-| Technology | 5/10 | N+2 is in mass production and N+3 is underway, but SMIC remains two generations behind TSMC and has no EUV access | China (equipment-constrained) |
-| Weighted | 6.6/10 | Wide river, shallow pool: a moat secures revenue, not profit | — |
+| Technology | 5/10 | N+2 is in mass production and N+3 is underway, yet SMIC remains two generations behind TSMC and has no access to EUV | China (equipment-constrained) |
+| Weighted | 6.6/10 | A wide river but a shallow pool: the moat protects revenue, not profit | — |
 
 > The score is a subjective rating under this report's framework, drawing on company disclosures and public industry-chain information.
 
@@ -37,27 +37,27 @@ Competitor data: TSMC 2026Q2 earnings call (revenue USD 40.2 billion, gross marg
 
 ## Position in the value chain: stuck in the middle, squeezed at both ends yet indispensable at both ends
 
-Upstream sit equipment and materials, where SMIC has no pricing power. EUV is unobtainable and DUV was added to the proposed ban list in April 2026; 12-inch wafers are up 15%–25%, and SMIC can only absorb the increase. Costs at this end are rigid and do not bend to the company's operating efforts.
+Upstream sit equipment and materials, where SMIC has no pricing power. EUV is unobtainable, DUV was added to the proposed ban list in April 2026, and 12-inch wafers are up 15%–25% — an increase SMIC can only absorb. Costs at this end are rigid and do not bend to the company's operating efforts.
 
-Downstream sit the design companies, where SMIC has pricing power—but only when capacity is tight. In February–March 2026 the company negotiated price increases customer by customer, covering only categories in short supply; mobile phones and panel drivers have "seen no price increase to date" because those customers are struggling too. Pricing power is therefore "conditional," and the condition is shortage.
+Downstream sit the design companies, where SMIC has pricing power — but only when capacity is tight. In February–March 2026 the company negotiated price increases customer by customer, covering only categories in short supply; mobile phones and panel drivers have "seen no price increase to date" because those customers are struggling too. Pricing power is therefore "conditional," and the condition is shortage.
 
 The middle segment's value lies in irreplaceability: for domestic design companies pursuing advanced process nodes, SMIC is the only outlet; in automotive-grade BCD, SMIC has the largest capacity and the most complete certifications. Irreplaceability means "they must place orders with you," not "they must accept your price." The gap between those two is the gap between a 20% and a 67.7% gross margin.
 
 ## Why moats cannot stop depreciation
 
-A moat means "competitors cannot get in, customers cannot get out." SMIC satisfies both tests: a new fab takes three years, USD 10 billion and equipment licences, and no second domestic player will emerge within five years; customer qualification takes 18–24 months, and switching fabs means redoing the entire validation chain.
+A moat means "competitors cannot get in, customers cannot get out." SMIC passes both tests: a new fab takes three years, USD 10 billion and equipment licences, and no second domestic player will emerge within five years; customer qualification takes 18–24 months, and switching fabs means redoing the entire validation chain.
 
 But a moat protects revenue, not profit. Depreciation does not care whether you have a moat—once equipment enters the fab it is amortised over five years, USD 5 billion a year, not a cent less. In 2026 depreciation grows 30% YoY against revenue growth of 11.5%; that gap between the two slopes is why gross margin falls.
 
-A counter-check: if the moat protected profit, then with 2026 capacity utilisation at 93.1% and 8-inch prices up 10%, gross margin should improve sharply; in reality it rises only 0.9 points QoQ. The "scarcity premium" is being eaten by depreciation—the moat's returns all flow to equipment vendors.
+A counter-check: if the moat protected profit, then with 2026 capacity utilisation at 93.1% and 8-inch prices up 10%, gross margin should improve sharply; in reality it rises only 0.9 points QoQ. Depreciation is eating the "scarcity premium"—the moat's returns all flow to equipment vendors.
 
 The scoring weights confirm this. Licences and switching costs together carry half the weight, and both protect revenue; cost and technology together carry 30%, and only these determine profit—and they happen to be SMIC's two weakest items. A high moat score and a low profit score are not contradictory; they describe two sides of the same company.
 
 ## Supply chain: three bottlenecks, none bypassable
 
-The first bottleneck is lithography. With no EUV, SMIC's N+2 and N+3 nodes rely entirely on DUV multi-patterning, exposing the same layer three or four times over, which multiplies mask costs, tool occupancy time and yield loss. That is why its advanced-node capacity has never scaled, and why it has shifted focus to mature nodes and specialty processes.
+The first bottleneck is lithography. With no EUV access, SMIC's N+2 and N+3 nodes depend entirely on DUV multi-patterning, exposing the same layer three or four times over, which multiplies mask costs, tool occupancy time and yield loss. That is why advanced-node capacity has never scaled, and why the company has pivoted to mature nodes and specialty processes.
 
-The second bottleneck is spare parts and maintenance. Buying the equipment does not mean it can run indefinitely: original manufacturers' spare parts, software upgrades and on-site engineers all require licences. Since the Entity List, this line has been sustained by inventory and third-party channels, with no public data on supply stability, but it is a hidden risk widely acknowledged in the industry.
+The second bottleneck is spare parts and maintenance. Owning the tool does not mean it can run indefinitely: original manufacturers' spare parts, software upgrades and on-site engineers all require licences. Since the Entity List, this line has been sustained by inventory and third-party channels, with no public data on supply stability, but it is a hidden risk widely acknowledged in the industry.
 
 The third bottleneck is materials. Silicon wafers, photoresists, electronic specialty gases and CMP polishing pads remain dominated by Japan and the US in high-end categories. In the 2026 wafer price increase, SMIC has no choice but to accept; if controls extend to materials, utilization will feel the impact immediately. Of the three bottlenecks, lithography sets the ceiling, spare parts set stability, and materials set cost.
 
@@ -73,7 +73,7 @@ The second opponent is equipment controls. This is not competition but a supply 
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

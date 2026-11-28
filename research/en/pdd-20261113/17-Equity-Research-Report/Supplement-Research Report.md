@@ -20,7 +20,7 @@ Financials: 2026Q2 revenue RMB 112.36 billion, advertising RMB 57.6 billion, tra
 | Non-GAAP net margin | 31.1% | 24.9% | 21.6% | 18.4% |
 | Cash and short-term investments | Around 3,300 | 4,223 | 4,900 | 5,300 |
 
-> 2024 revenue is derived from 2025 revenue of RMB 431.8bn and +10% YoY (reported: RMB 393.8bn, a 0.3% difference). 2025 figures are from the company's annual report (March 25, 2026); 2026E/2027E are my own forecasts, not company guidance. 2024 Non-GAAP net profit and cash are derived/approximate and may carry relatively large errors.
+> 2024 revenue is derived from 2025 revenue of RMB 431.8bn and +10% YoY (reported: RMB 393.8bn, a 0.3% difference). 2025 figures are taken from the company's annual report (March 25, 2026); 2026E/2027E are my own forecasts, not company guidance. 2024 Non-GAAP net profit and cash are derived/approximate and may carry relatively large errors.
 
 ## Revenue breakdown and assumptions (RMB 100 million)
 
@@ -30,7 +30,7 @@ Financials: 2026Q2 revenue RMB 112.36 billion, advertising RMB 57.6 billion, tra
 | Transaction services | Approximately 2,028 | 2,270 | 2,523 | 2026 +12%, 2027 +11%; Temu localization offsets tariffs |
 | Total | 4,318 | 4,600 | 4,900 | — |
 
-> The 2025 breakdown is an approximation, back-solved from the 2026Q2 structure (advertising 51.3%, transaction services 48.7%) and full-year growth rates. The company did not disclose the full-year split separately, so the margin of error may reach 3%.
+> The 2025 split is an approximation, back-solved from the 2026Q2 structure (advertising 51.3%, transaction services 48.7%) and full-year growth rates. PDD did not disclose the full-year breakdown separately, so the margin of error may reach 3%.
 
 ## Three-scenario valuation (sum of the parts)
 
@@ -64,9 +64,9 @@ Industry concentration is rising: the top four together hold about 90% share, an
 
 ## III. Business model
 
-The platform runs two revenue streams: online marketing services (advertising) and transaction services (commission). It holds no inventory and no warehousing, and logistics is outsourced, hence a 57.3% gross margin, a 24.2% net margin and minimal capex.
+The platform has two revenue streams: online marketing services (advertising) and transaction services (commission). It carries no inventory and no warehousing, and logistics is outsourced — hence a 57.3% gross margin, a 24.2% net margin and minimal capex.
 
-Temu operates two models: fully managed, where the platform bears line-haul, customs clearance, last-mile delivery and pricing, and semi-managed/local warehouse, where merchants or local warehouses handle fulfilment. The 2026 strategy is to cut the US fully-managed share from about 70% to below 30%, with 80% of US orders fulfilled from local warehouses by the end of 2026. The company is thus migrating from an asset-light platform toward a quasi-retailer: gross margin will be diluted, but access risk falls.
+Temu runs two models: fully managed, where the platform bears line-haul, customs clearance, last-mile delivery and pricing; and semi-managed/local warehouse, where merchants or local warehouses handle fulfilment. The 2026 strategy is to cut the US fully-managed share from about 70% to below 30%, with 80% of US orders fulfilled from local warehouses by the end of 2026. The company is thus migrating from an asset-light platform toward a quasi-retailer: gross margin will be diluted, but access risk falls.
 
 Rough unit economics: on an order with a RMB 40 average ticket, the platform collects about RMB 2 in commission and about RMB 6 in allocated advertising, fulfilment sits with the merchant, and the platform's marginal cost is under RMB 1. Gross profit per order exceeds RMB 7. This structure explains the 57% gross margin and why its bargaining power over merchants matters so much.
 
@@ -74,7 +74,7 @@ The mix of advertising and commission determines resilience. Advertising tracks 
 
 ## IV. Financial analysis
 
-Revenue rose 8% in Q2 2026, with advertising +3.5% and transaction services +13%. The domestic market has peaked, leaving overseas as the only source of incremental growth; the mix is now close to half and half.
+Revenue rose 8% in Q2 2026, with advertising +3.5% and transaction services +13%. With the domestic market having peaked, overseas is the only source of incremental growth, and the mix is now close to half and half.
 
 Net profit attributable to shareholders was RMB 27.18 billion, down 12% YoY and the third consecutive quarterly decline. Half the cause is deliberate investment (the RMB 100 billion support program, supply chain), half is regulatory cost (the EUR 200 million EU fine turned other income into a RMB 7.4 billion loss). Gross margin actually rose 1.4 percentage points, showing that monetisation quality has not deteriorated.
 
@@ -88,17 +88,17 @@ Putting the four layers of financials together, the conclusion is: the income st
 
 ## V. Management
 
-Huang Zheng (founder, ~26% stake, super-voting rights) sets direction; Chen Lei (CEO since 2020) runs execution; Zhao Jiazhen (co-CEO since 2023) runs supply. All three have technical or operational backgrounds; no outside professional managers were parachuted in.
+Huang Zheng (founder, ~26% stake, super-voting rights) sets direction; Chen Lei (CEO since 2020) runs execution; Zhao Jiazhen (co-CEO since 2023) runs supply. All three have technical or operational backgrounds, and no outside professional managers were parachuted in.
 
-Capital allocation track record: eight years with almost no M&A and no goodwill impairment; in 2020 Huang Zheng donated 2.37% of shares and transferred 3.77%; from 2022 capital went into Temu; in 2025 the "RMB 100 billion support" program cut net profit by 12%; five years of zero dividends and zero buybacks. This is the main reason for the valuation discount, and why this report caps the position at 3%.
+Capital allocation track record: eight years with almost no M&A and no goodwill impairment; in 2020 Huang Zheng donated 2.37% of shares and transferred 3.77%; from 2022 capital went into Temu; in 2025 the "RMB 100 billion support" program cut net profit by 12%; five years of zero dividends and zero buybacks. This is the main reason for the valuation discount and why this report caps the position at 3%.
 
-Governance also has a structural feature: the company has no publicly disclosed CFO, gives no full-year guidance, and does not disclose Temu or Duoduo Grocery as separate segments. For institutional investors, this opacity is itself a reason for a discount, and it will not change with performance.
+Governance also has a structural feature: the company has no publicly disclosed CFO, gives no full-year guidance and does not disclose Temu or Duoduo Grocery as separate segments. For institutional investors this opacity is itself a reason for a discount, and it will not change with performance.
 
 The succession question is about depth, not ability. Chen Lei and Zhao Jiazhen can both deliver, but no one at the third layer has emerged who can carry things independently. For a company of 15,000 people earning RMB 100 billion a year, this bench is thin.
 
 ## VI. Growth drivers
 
-Driver one: Temu localisation. Swapping cross-border small parcels for local warehouses and local sourcing hedges tariffs, shortens fulfilment and lifts repurchase. Success hinges on two metrics: the share of orders shipped from local warehouses, and transaction services growth.
+Driver one: Temu localisation. Replacing cross-border small parcels with local warehouses and local sourcing hedges tariffs, shortens fulfilment and lifts repurchase. Success hinges on two metrics: the share of orders shipped from local warehouses, and transaction services growth.
 
 Driver two: monetisation rate on the main site. At about 5% now, it has theoretical room to rise, but pushing higher would drive merchants away. Driver three: Duoduo Maicai and the agricultural supply chain — small in scale, but a differentiated moat.
 
@@ -110,7 +110,7 @@ Duoduo Maicai's value lies in frequency. Fresh produce is the only category that
 
 ## VII. Competitive landscape
 
-Alibaba (June 2026 quarter revenue RMB 268.953 billion, +9%, operating profit −57%) competes on brand and ecosystem; JD.com (2026Q2 revenue −2.9%, net margin 2.0%) on fulfilment; Douyin (share ~10%) on content and recommendation. Pinduoduo's position is "lowest cost, slowest cash burn," but content e-commerce is eroding its gateway status.
+Alibaba (June 2026 quarter revenue RMB 268.953 billion, +9%, operating profit −57%) competes on brand and ecosystem, JD.com (2026Q2 revenue −2.9%, net margin 2.0%) on fulfilment, and Douyin (share ~10%) on content and recommendation. Pinduoduo's position is "lowest cost, slowest cash burn," but content e-commerce is eroding its gateway status.
 
 The overseas rivals are not Amazon but SHEIN, AliExpress and national discount retailers. What they share is that none rely on brand premium—they rely on supply-chain efficiency. Temu leads on this track, but by a smaller margin than in China.
 
@@ -130,7 +130,7 @@ One risk that is rarely mentioned: data and algorithm regulation. Recommendation
 
 ## IX. Earnings forecast
 
-2026E revenue RMB 460 billion (+6.5%), split between advertising at RMB 233 billion (+1.7%) and transaction services at RMB 227 billion (+12%); non-GAAP net profit RMB 99.5 billion (−7.3%). 2027E revenue RMB 490 billion (+6.5%) and non-GAAP net profit RMB 90 billion (−9.5%).
+2026E revenue of RMB 460 billion (+6.5%), comprising advertising of RMB 233 billion (+1.7%) and transaction services of RMB 227 billion (+12%); non-GAAP net profit RMB 99.5 billion (−7.3%). 2027E revenue RMB 490 billion (+6.5%) and non-GAAP net profit RMB 90 billion (−9.5%).
 
 The forecast rests on three assumptions: (1) advertising growth slows to 1%–2% in 2026 before a modest recovery in 2027; (2) transaction services grow 12% in 2026 and 11% in 2027 as localisation hedges tariffs; (3) gross margin drifts from 57.3% to 57.0% as localisation lifts fulfilment costs. A 5-percentage-point deviation in any one of the three moves net profit by 8%–12%.
 
@@ -166,7 +166,7 @@ Financial reports: 2026Q2 (2026/8/24), 2026Q1 (2026/5/27), 2025 annual report (2
 
 Basis: market cap = 78.97 × 1.423 billion ADS = USD 112.4 billion; RMB conversion at 7.1; P/E (TTM) about 8.2x (TTM GAAP net profit RMB 93.49 billion, calculated as 2025's RMB 99.4 billion minus 2025H1's RMB 45.59 billion plus 2026H1's RMB 39.68 billion). All forecasts are my own assumptions and do not constitute investment advice.
 
-This report explicitly does three things it does not do: it does not forecast Q3's specific numbers (only verification indicators), it does not give Temu a standalone valuation (insufficient data), and it does not assume the company will change its dividend policy (five years without one, so no assumption of one next year). These three constraints limit the report's "sharpness," but they also limit its room for error.
+This report deliberately stops short on three fronts: it does not forecast Q3's specific numbers (only verification indicators), it does not give Temu a standalone valuation (insufficient data), and it does not assume the company will change its dividend policy (five years without one, so no assumption of one next year). These three constraints limit the report's "sharpness," but they also limit its room for error.
 
 Data discipline: any figure labeled "back-solved," "rough calculation" or "approximately" is not a company-disclosed value; any Temu scale and share figures are third-party estimates. Readers doing secondary analysis should use only figures with a labeled source.
 
@@ -176,7 +176,7 @@ Data discipline: any figure labeled "back-solved," "rough calculation" or "appro
 - Economic Observer: "Pinduoduo Q2 2026 revenue RMB 112.36 billion, up 8% YoY" (August 25, 2026)
 - Gelonghui China Concept Research Institute, "PDD Holdings 2Q26 Update Report" (2026/8/25)
 - Shenwan Hongyuan, "PDD 26Q2 profit above expectations" (2026/8/25); Soochow Securities, "Earnings forecast cut to RMB 99.50 billion" (2026/8/29)
-- AMZ123: "US Customs announces tighter rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)
+- AMZ123: "US Customs tightens rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)
 - Yahoo Finance, "Europe Wants €6 Billion From Cheap Parcels" (November 7, 2026; notes the share price at the time of USD 83, 7.2x forward P/E, and Q3 results expected in late November)
-- East Money Pinduoduo stock page: 1.423 billion ADSs (as of 2026/11/24)
+- East Money Pinduoduo stock page: 1.423 billion ADSs as of 2026/11/24
 - Share price vs 52-week range: batchdata daily data (as of the 13 November 2026 close)

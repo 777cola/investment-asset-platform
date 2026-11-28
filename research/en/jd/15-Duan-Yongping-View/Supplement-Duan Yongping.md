@@ -20,7 +20,7 @@ On this point I am not worried. JD holds two things no one can take away: first,
 
 But "still here" and "better than now" are two different things. In ten years it may still be the best place to buy home appliances and 3C, except that market's growth rate is in the single digits. It is like a very good grocery store: it will never collapse, but it will never become a chain either. Do you want "won't collapse" or "will get bigger"? Settle that first, then talk about price.
 
-What I am less sure about is instant retail. If 30-minute delivery really becomes infrastructure, JD's "next-day delivery" will go from fast to slow. I can see the direction of that change, but not the speed, and not whether JD can hold its ground in it — judging by the past two years' results, it cannot.
+Instant retail is where I am less sure. If 30-minute delivery really becomes infrastructure, JD's "next-day delivery" will go from fast to slow. I can see the direction of that change, but not the speed, and not whether JD can hold its ground in it — judging by the past two years' results, it cannot.
 
 ## Q: Can you understand it?
 
@@ -30,7 +30,7 @@ The only thing I cannot calculate accurately is profit. I can estimate revenue, 
 
 ## Q: At what price would you buy?
 
-Quick maths: market cap HKD 280 billion against cash and short-term investments of RMB 235.1 billion — roughly 90% of market cap. Put another way, of the HKD 99.4 you pay, HKD 91 is cash; the remaining HKD 8 buys you retail, logistics and food delivery plus 600 million users.
+Quick maths: a HKD 280 billion market cap against RMB 235.1 billion of cash and short-term investments — roughly 90% of market cap. Put another way, of the HKD 99.4 you pay, HKD 91 is cash; the remaining HKD 8 buys you retail, logistics and food delivery plus 600 million users.
 
 That price is already cheap. But cheap alone is no reason to buy — "cheap and won't get worse" is. The problem is that "will it get worse" has no answer: RMB 40 billion poured into food delivery over two years, share falling from 31% to 7% — who can guarantee there won't be a next time?
 
@@ -54,8 +54,8 @@ Wait for two things: the numbers (Q3 retail revenue turning positive, food-deliv
 
 - JD.com Q2 and Interim 2026 Results Announcement (2026/08/13)
 - JD.com Q1 2026 Results Announcement (2026/05/11)
-- Wall Street CN, "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
+- Wall Street CN: "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
 - iResearch 2026Q2 food-delivery market blended share (published 2026/08/11, cited via Sina Finance); UBS instant-retail monthly tracker (2026/03)
 - BofA Securities on JD.com (2026/10/13): target price HKD 145, 11x 2026 adjusted P/E. JPMorgan (2026/10/04): HKD 148. Morgan Stanley (2026/10/12): underweight
-- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running to November 14 (100EC.CN, 2026/10/11)
-- Share price, 52-week range and market cap: HKEX daily chart, as of the 26 October 2026 close; total share capital 2.818 billion shares
+- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running through November 14 (100EC.CN, 2026/10/11)
+- Share price, 52-week range and market cap: HKEX daily chart, based on the 26 October 2026 close; total share capital 2.818 billion shares

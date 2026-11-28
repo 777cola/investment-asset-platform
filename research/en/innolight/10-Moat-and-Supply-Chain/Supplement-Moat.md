@@ -14,7 +14,7 @@ Moat scores are subjective; weights are set out in the table notes. Competitor d
 |---|---|---|---|
 | First-mover in technology | 7/10 | 1.6T silicon photonics ramped 2–3 quarters ahead of competitors; 3.2T NPO and 6.4T NPO completed development; 2.4T silicon photonics + lithium niobate iterable | Decay (peers catch up in 2026H2) |
 | Scale and cost | 7/10 | 1H: 18.99 million units; 2025: 21.09 million units; procurement bargaining and yield learning curve; per-unit cost below second-tier manufacturers | Maintain |
-| Switching costs | 6/10 | Switching suppliers requires 12–18 months of recertification for cloud providers. Dual sourcing is common, however, so stickiness has a ceiling | Maintain |
+| Switching costs | 6/10 | Recertifying a new supplier takes 12–18 months for cloud providers. Dual sourcing is common, however, so stickiness has a ceiling | Maintain |
 | Network effects | 3/10 | B2B hardware: a larger customer base does not improve the product; the only word-of-mouth effect is a weak one, from "delivery track record" | Unchanged |
 | Brand | 4/10 | Customers care only about specs, price and lead times. Brand helps with hiring and fundraising, not with orders. | Unchanged |
 | Licences and market access | 2/10 | No licensing barrier; export controls are a negative variable, not a barrier | Unchanged |
@@ -34,7 +34,7 @@ Moat scores are subjective; weights are set out in the table notes. Competitor d
 
 > Cash flow to net profit ratio = operating cash flow/net profit attributable to shareholders: Zhongji 18.00/136.51 = 13.2%; Eoptolink 16.16/75.29 = 21.5%. Coherent and Lumentum report on different fiscal year conventions (June/September year-end), so we do not list specific figures and make only a qualitative comparison.
 
-## Position in the value chain: confined to the "design and packaging" layer
+## Position in the value chain: confined to the design and packaging layer
 
 Zhongji Innolight's position in the chain, in one sentence: it buys chips, designs, controls packaging and sells modules. It makes neither optical chips (EML, CW lasers) nor electrical chips (DSP), which together account for more than 50% of material cost. What it does is optical path design, optical coupling, packaging processes and delivery management—precisely the two metrics customers care about most: yield and lead time.
 
@@ -48,9 +48,9 @@ The same holds upstream: RMB 950 million of prepayments and RMB 5.06 billion of 
 
 ## Moat score: two hard, one medium, three soft
 
-Two moats are hard: technology lead and scale. Technology lead is worth 2–3 quarters, or roughly 6–8 percentage points of gross margin—of the 46.59% in 2026H1, half is estimated to come from this time gap. Scale buys procurement bargaining power and a yield learning curve; shipments of 18.99 million units make chip procurement cheaper than for second-tier players and speed up yield ramp on new products.
+Two moats are durable: technology lead and scale. A technology lead is worth 2–3 quarters, or roughly 6–8 percentage points of gross margin—of the 46.59% posted in 2026H1, half is estimated to come from this time gap. Scale buys procurement bargaining power and a yield learning curve; shipments of 18.99 million units make chip procurement cheaper than for second-tier players and accelerate yield ramp on new products.
 
-Switching cost is a moderate moat. A cloud provider changing suppliers needs 12–18 months of re-certification, and that time cost is real; but cloud providers are institutionally required to dual-source, so any single vendor's share has a ceiling. The three soft moats—network effects, brand and licences—should not be counted on in a B2B hardware industry in the first place.
+Switching costs are a moderate moat. A cloud provider changing suppliers needs 12–18 months of re-certification, and that time cost is real; but cloud providers are institutionally required to dual-source, so any single vendor's share has a ceiling. The three soft moats—network effects, brand and licences—should not be counted on in a B2B hardware industry in the first place.
 
 A combined 6.5/10 means: this moat is enough to capture the 1.6T cycle's gains, not enough to guarantee it is still the one at 3.2T. It must be re-dug every year, rather than dug deeper.
 
@@ -67,6 +67,6 @@ The third threat is CPO. NVIDIA's Spectrum-X CPO switches were announced for ful
 - Zhongji Innolight 2026 Interim Report (released August 21, 2026)
 - Shanghai Securities News: "Zhongji Innolight 2025 Net Profit Up 108.78% YoY" (2026/03/30)
 - BT Finance, "Zhongji Innolight net profit RMB 13.65 billion, cash flow RMB 1.8 billion: where is the optical-module money tied up?" (2026/09/07)
-- 21st Century Business Herald: "First-half net profit tops full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
-- Sina Finance broker commentary: "Zhongji Innolight: sustained high earnings growth, global optical interconnect leadership remains solid" (2026/09/08)
-- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the September 18, 2026 close
+- 21st Century Business Herald: "First-half net profit exceeds full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
+- Sina Finance broker commentary: "Zhongji Innolight: high earnings growth sustained; global optical interconnect leadership intact" (2026/09/08)
+- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the 18 September 2026 close

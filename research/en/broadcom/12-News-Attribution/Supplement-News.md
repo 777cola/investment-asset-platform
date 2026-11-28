@@ -2,11 +2,11 @@
 
 - Research date：2026/10/02
 - Price：355.14 USD
-- Market cap：About USD 1.69 trillion (rough estimate on 4.77 billion shares)
+- Market cap：Roughly USD 1.69 trillion (based on 4.77 billion shares)
 
 ## Notes
 
-Stock price data: batchdata daily bars, 2026/07/06–2026/10/02, 64 trading days in total. Period high 427.76 (2026/08/07), low 339.27 (2026/09/15); 52-week high 481.57, low 293.41 (the 52-week high predates the report date; the exact date is not marked in the data). Event sources: Broadcom FY26Q3 earnings (2026/09/02), Yicai (2026/09/03), Dongdong AI Shidai (2026/09/16). No causal attribution is made for moves on days without announcements.
+Stock price data: batchdata daily bars, 2026/07/06–2026/10/02, 64 trading days in total. Period high 427.76 (2026/08/07), low 339.27 (2026/09/15); 52-week high 481.57, low 293.41 (the 52-week high predates the report date; the exact date is not marked in the data). Event sources: Broadcom FY26Q3 earnings (2026/09/02), Yicai (2026/09/03), Dongdong AI Shidai (2026/09/16). We do not attribute moves on days without announcements to any cause.
 
 ## Key moves, July 2026–October 2026 (10.0)
 
@@ -17,10 +17,10 @@ Stock price data: batchdata daily bars, 2026/07/06–2026/10/02, 64 trading days
 | 08/04 | No company announcements; AI capex expectations revised upward | +6.6%（392.23→418.16） | Weak signal: industry expectations |
 | 08/14 | No company announcements; AI trade cools | −5.9%（417.82→392.99） | Noise: tracking the sector |
 | 09/02—09/03 | FY26Q3 results: revenue +86%, AI +221%; Q4 guidance 1% below consensus | −2.7%（367.24→357.16） | Signal: guidance below consensus |
-| 09/14—09/15 | Media questions the divergence between AI chip orders and the share price, and the opacity of the financing arrangements | After a −4.8% move, the stock fell to 339.27, the low end of its 52-week range | Signal: financing exposure is priced in |
+| 09/14—09/15 | Media are questioning why AI chip orders and the share price have diverged, and flagging the opacity of the financing arrangements | After a −4.8% move, the stock fell to 339.27, the low end of its 52-week range | Signal: financing exposure is priced in |
 | 10/01—10/02 | No company announcements; AI sector rebounds | +3.35%（343.64→355.14） | Noise: tracking the sector |
 
-> Share price data from batchdata daily bars through the 2026/10/02 close. 52-week range USD 293.41–481.57, down 26.3% from the high. Event descriptions follow company announcements and public reports; days without announcements are marked "no company announcement".
+> Share price data from batchdata daily bars through the 2026/10/02 close. 52-week range USD 293.41–481.57, 26.3% below the high. Event descriptions follow company announcements and public reports; days without announcements are marked "no company announcement".
 
 ## The only informative one: the September 2 earnings report
 
@@ -30,7 +30,7 @@ The stock reaction was telling: it fell after the close on September 2, closed a
 
 The move is a signal: demand is not the worry — the size of the beat is. An 18x stock depends on beating consensus every quarter; once it merely meets expectations, the valuation cannot hold.
 
-## The second time carries information: mid-September financing doubts
+## Mid-September financing doubts add a second layer of information
 
 The stock fell 4.8% on September 14 and slid to USD 339.27 on September 15, a three-month low. Over the same stretch, the media began questioning two things: why AI chip orders were surging while the stock kept sliding, and why the financing platform built for AI customers was so opaque.
 
@@ -56,7 +56,7 @@ Broadcom this time "recovered halfway": from 367 down to 357, back to 368, then 
 
 ## What is the market worried about, judging by the unusual moves
 
-Lined up chronologically, the seven unusual moves trace a clear narrative: from July to August the market traded "how strong is AI demand"; after September it traded "how high is the quality of AI orders."
+Read in sequence, the seven unusual moves tell a clear story: from July to August the market traded "how strong is AI demand"; from September onward it traded "how high is the quality of AI orders."
 
 The August 7 high of USD 427.76 priced in an optimistic "FY27 AI revenue of USD 115 billion"; the September 15 level of USD 339.27 priced in a cautious "73% gross margin + unclear financing exposure." Same fundamentals, two prices — the difference is how many turns the market is willing to pay.
 
@@ -68,5 +68,5 @@ At USD 355.14 today, the stock trades at 18.3x FY27. That level signals the mark
 - Yicai: Broadcom guides AI revenue to double for a second straight fiscal year, yet the stock closed lower (2026/09/03)
 - Sinolink Securities reiterates Buy on Broadcom (2026/09/04)
 - Understanding the AI Era: "Broadcom's AI Chip Orders Surge, So Why Does the Stock Keep Falling" (2026/09/16)
-- Securities Star, "Revenue Surges 86%, AI Revenue Up 221%, So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
+- Securities Star, "Revenue Surges 86%, AI Revenue Up 221% — So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
 - Share price vs. 52-week range: batchdata daily data (as of the October 2, 2026 close)

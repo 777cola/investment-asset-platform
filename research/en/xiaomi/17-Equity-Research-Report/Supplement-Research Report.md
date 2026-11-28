@@ -6,7 +6,7 @@
 
 ## Notes
 
-Research views are as of 21 August 2026, and all data are as of that date. Financial data are sourced from Xiaomi's 2026Q2 results announcement (18 August 2026) and 2026Q1 results announcement (26 May 2026); share price and market cap are from the batchdata snapshot. Earnings forecasts are rough calculations based on scenario assumptions rather than a full three-statement model; the sum-of-the-parts valuation serves only as cross-validation and does not underpin a target price.
+Views are as of 21 August 2026, as is all data. Financials are sourced from Xiaomi's 2026Q2 results announcement (18 August 2026) and 2026Q1 results announcement (26 May 2026); share price and market cap are from the batchdata snapshot. Earnings forecasts are rough calculations based on scenario assumptions rather than a full three-statement model, and the sum-of-the-parts valuation serves only as cross-validation rather than the basis for a target price.
 
 ## Earnings forecast (rough estimate, not company guidance)
 
@@ -19,21 +19,21 @@ Research views are as of 21 August 2026, and all data are as of that date. Finan
 | Earnings per share (RMB) | 0.96 | 1.17 | 0.78 |
 | Corresponding PE (current price) | 28x | 23x | 34x |
 
-> 2026E net profit = RMB 12.3 billion for 1H × 2; 2026E revenue is a rough estimate annualising Q2; 2027E figures are rough estimates under scenario assumptions, without a full three-statement model. EPS = net profit ÷ 25.741 billion shares; P/E is converted at HKD 29.02 and an exchange rate of 0.92.
+> 2026E net profit = RMB 12.3bn for 1H × 2. 2026E revenue is a rough estimate, annualising Q2; 2027E figures are rough estimates under scenario assumptions, without a full three-statement model. EPS = net profit ÷ 25.741bn shares. P/E is converted at HKD 29.02 and an exchange rate of 0.92.
 
 ## Three-scenario valuation
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
 | Pessimistic | Memory upcycle extends; autos cut prices again. 2027 net profit RMB 20bn, 15x | HK$12.7 | -56% |
-| Neutral | Xiaomi: phone gross margin back to 10%, auto held at 19%, RMB 30 billion, 20x | HK$25.3 | -13% |
-| Optimistic | Memory pullback, Pengcheng volume ramp and auto turnaround, RMB 38 billion, 25x | HK$40.1 | +38% |
+| Neutral | Xiaomi: handset gross margin back to 10%, auto held at 19%, RMB 30 billion, 20x | HK$25.3 | -13% |
+| Optimistic | Memory correction, Pengcheng volume ramp and auto turnaround, RMB 38 billion, 25x | HK$40.1 | +38% |
 
 > Target price = net profit × multiple ÷ 0.92 ÷ 25.741 billion shares. Multiples are anchored to Xiaomi's historical range: 15–20x for manufacturing, 25–30x for ecosystem growth.
 
 ## I. Company Overview
 
-Xiaomi (01810.HK), founded in 2010 and listed in July 2018, is the world's third-largest smartphone maker. It reports three segments: smartphones (RMB 42.1 billion revenue in 2026Q2), IoT and lifestyle products (RMB 31.3 billion), and smart EV and AI innovative businesses (RMB 24.896 billion, of which RMB 23.9 billion from EVs). Internet services (advertising, gaming, fintech) carry a historical gross margin above 70%, but scale is small and the company did not disclose standalone figures for the segment this quarter.
+Xiaomi (01810.HK), founded in 2010 and listed in July 2018, is the world's third-largest smartphone maker. It reports three segments: smartphones (RMB 42.1 billion revenue in 2026Q2), IoT and lifestyle products (RMB 31.3 billion), and smart EV and AI innovative businesses (RMB 24.896 billion, of which RMB 23.9 billion from EVs). Internet services (advertising, gaming, fintech) have historically carried a gross margin above 70%, but scale is small and the company did not disclose standalone figures for the segment this quarter.
 
 Xiaomi announced its car-making push in March 2021, launched its first model, the SU7, in March 2024, rolled out the YU7 SUV in June 2025, and surpassed 100,000 units delivered in a single quarter in 2026. The stock closed at HKD 29.02 on 2026/08/21, implying a market cap of HKD 747 billion on 25.741 billion shares, down 51.2% from its 52-week high of HKD 59.45.
 
@@ -53,9 +53,9 @@ Pace of auto consolidation: China has more than 50 NEV brands, and institutions 
 
 ## III. Business model
 
-Xiaomi's model — acquire customers through hardware, monetise through internet services, retain through the ecosystem — runs thin hardware margins against fat services margins. In 2026 that model is under strain. On hardware, smartphone gross margin is 8.5% and the auto business lost RMB 2.6 billion; on services, revenue tracks the smartphone shipment decline (shipments -26.5%) and cannot offset it.
+Xiaomi's model — acquire customers through hardware, monetise through internet services, retain through the ecosystem — pairs thin hardware margins with fat services margins. In 2026 that model is under strain. Smartphone gross margin stands at 8.5% and the auto business lost RMB 2.6 billion, while services revenue tracks the smartphone shipment decline (shipments -26.5%) and cannot offset it.
 
-The new auto business changes the asset profile of the model: from asset-light (contract manufacturing plus channel) to asset-heavy (self-built plants plus direct delivery). The upside is control over manufacturing and quality; the downside is that fixed costs and capacity utilisation become new profit variables.
+The new auto business changes the asset profile of the model: from asset-light (contract manufacturing plus channel) to asset-heavy (self-built plants plus direct delivery). Upside: control over manufacturing and quality. Downside: fixed costs and capacity utilisation become new profit variables.
 
 The unit economics comparison is telling: gross profit of RMB 112 per phone and RMB 44,000 per car (against a net loss of RMB 25,000), versus annual ARPU per internet service user in the low hundreds of RMB at a gross margin above 70%. The "margin rates" of the three businesses differ 10-fold, yet their revenue shares are 39% / 22% / under 10%.
 
@@ -63,7 +63,7 @@ This structure dictates that the larger the hardware scale, the more overall gro
 
 ## IV. Financial analysis
 
-2026Q2: revenue RMB 108.92 billion (-6.1%), gross profit RMB 21.57 billion (gross margin 19.8%, -2.7pct), net profit RMB 9.46 billion (-20.3%), adjusted net profit RMB 6.22 billion (-42.6%), R&D RMB 9.2 billion (+18.9%). Gross profit fell RMB 4.52 billion and adjusted net profit fell RMB 4.61 billion, passing through almost one-for-one — there is no buffer on the cost side.
+2026Q2: revenue RMB 108.92 billion (-6.1%), gross profit RMB 21.57 billion (gross margin 19.8%, -2.7pct), net profit RMB 9.46 billion (-20.3%), adjusted net profit RMB 6.22 billion (-42.6%), R&D RMB 9.2 billion (+18.9%). Gross profit fell RMB 4.52 billion and adjusted net profit fell RMB 4.61 billion, passed through almost one-for-one — there is no buffer on the cost side.
 
 Balance sheet: interest-bearing debt is minimal and cash is ample, but inventory rose on memory stockpiling and vehicle inventory, operating cash flow conversion declined, and free cash flow is close to breakeven. The company has paid no dividend in the eight years since listing; shareholder returns rely on buybacks (HKD 20 billion in 2026Q1).
 
@@ -75,7 +75,7 @@ Financial comparison with peers: Xiaomi's blended gross margin of 19.8% is below
 
 ## V. Management
 
-Lei Jun is chairman and CEO, holds roughly 23% and controls more than half the voting rights, and directly oversees autos and chips. Lu Weibing is president and president of the phone division, and is the executor of the premiumisation push. Capital allocation record: a HKD 42.5 billion share placement at a high in March 2025 and a HKD 20 billion buyback at a low in Q1 2026 — selling high and buying low worked once; but eight years without a dividend, and the buyback amounts to only 2.7% of market cap.
+Chairman and CEO Lei Jun holds roughly 23% and controls more than half the voting rights, and directly oversees autos and chips. President Lu Weibing, who also heads the phone division, is the executor of the premiumisation push. Capital allocation record: a HKD 42.5 billion share placement at a high in March 2025 and a HKD 20 billion buyback at a low in Q1 2026 — selling high and buying low worked once; but eight years without a dividend, and the buyback amounts to only 2.7% of market cap.
 
 Governance risk centres on "one-man decision-making": four business lines advance simultaneously, there is no credible second-in-command to provide checks and balances, and succession planning is blank (Lu Weibing is the same age as Lei Jun). Execution scores 9, governance scores 5.
 
@@ -87,7 +87,7 @@ Capital allocation assessment: a HKD 42.5 billion placement in March 2025 (800 m
 
 Three drivers, ranked by certainty:
 
-- Vehicle scale (highest certainty): Q2 104,200 units, 417,000 annualized; after the Pengcheng launch, 500,000 units is within reach in 2027. Scale is the only path to turning the vehicle business profitable.
+- Vehicle scale (highest certainty): Q2 104,200 units, 417,000 annualised; after the Pengcheng launch, 500,000 units is within reach in 2027. Scale is the only path to profitability in vehicles.
 
 - Premiumisation (medium certainty): Domestic mix above RMB 3,000 reached 32.1% and ASP hit a record RMB 1,322, but premiumisation rescues revenue, not gross margin.
 
@@ -101,7 +101,7 @@ Overseas markets are the second front: Xiaomi phones rank among the leaders in E
 
 ## VII. Competitive landscape
 
-Smartphones: Samsung, Apple, Xiaomi, Transsion and OPPO/vivo carve the market five ways. Xiaomi holds a top-three share but has no pricing power, and Apple and Huawei keep it suppressed in the high end. Autos: BYD presses costs through vertical integration (18% gross margin) while Huawei commands a premium on brand and ADAS, leaving Xiaomi squeezed in between and able to respond only with "3–5 million cheaper for the same spec."
+Smartphones: Samsung, Apple, Xiaomi, Transsion and OPPO/vivo carve the market five ways. Xiaomi holds a top-three share but has no pricing power, and Apple and Huawei keep it suppressed in the high end. Autos: BYD presses costs through vertical integration (18% gross margin), while Huawei commands a premium on brand and ADAS — leaving Xiaomi squeezed in between, able to respond only with "3–5 million cheaper for the same spec."
 
 The truly most dangerous competitor is the upstream memory makers: Samsung, SK hynix and Micron set prices, and a single quarter can strip 3 points of gross margin from Xiaomi — more damaging than any automaker grabbing share.
 
@@ -131,17 +131,17 @@ Key assumptions in detail: 2026E handset revenue of about RMB 170 billion (-8% Y
 
 ## X. Valuation
 
-Cross-check on a sum-of-the-parts basis: phones + IoT + services on 2027 net profit of RMB 20 billion at 15x = RMB 300 billion; autos on 2027 deliveries of 500,000 units and net profit per vehicle of RMB 50,000 (turnaround assumption) = RMB 2.5 billion at 30x = RMB 75 billion; total RMB 375 billion ≈ HKD 407.6 billion ≈ HKD 15.8 per share.
+Cross-check on a sum-of-the-parts basis: phones + IoT + services at 15x 2027 net profit of RMB 20 billion = RMB 300 billion; autos at 30x 2027 net profit of RMB 2.5 billion, based on 500,000 deliveries and net profit per vehicle of RMB 50,000 (turnaround assumption) = RMB 75 billion; total RMB 375 billion ≈ HKD 407.6 billion ≈ HKD 15.8 per share.
 
-Blended P/E: 2027 neutral case of RMB 30 billion × 20x ÷ 0.92 ÷ 257.41 = HKD 25.3. The two methods differ by 60%, which shows that "what the auto business is worth" is the core valuation disagreement. We adopt the blended P/E method because it captures group-level expenses more conservatively.
+Blended P/E: 2027 neutral case of RMB 30 billion × 20x ÷ 0.92 ÷ 257.41 = HKD 25.3. The two methods differ by 60%, underscoring that "what the auto business is worth" is the core valuation disagreement. We adopt the blended P/E method as it captures group-level expenses more conservatively.
 
-Historical valuation range: Xiaomi's P/E swung between 15x and 45x in 2021–2025, with a midpoint of about 25x; the 2025 high was 57x (on 2026 net profit) and the 2024 low was 15x. At 28x today it sits near the historical midpoint, but profit is on a downtrend — "midpoint valuation plus declining profit" is the worst combination.
+Historical valuation range: Xiaomi traded between 15x and 45x P/E in 2021–2025, a midpoint of about 25x; the 2025 high was 57x (on 2026 net profit) and the 2024 low was 15x. At 28x today the stock sits near the historical midpoint, but profit is on a downtrend — "midpoint valuation plus declining profit" is the worst combination.
 
-Peer comparison: Apple 30x (5% growth), BYD 20x (15% growth), Li Auto 18x (negative growth). Xiaomi at 28x with negative growth of 43% is the worst mismatch between valuation and growth among the four.
+Peer comparison: Apple 30x (5% growth), BYD 20x (15% growth), Li Auto 18x (negative growth). Xiaomi at 28x on negative growth of 43% shows the worst mismatch between valuation and growth among the four.
 
 ## XI. Investment recommendation
 
-Neutral rating, target price HKD 25.3. Rationale: execution and ecosystem scarcity justify long-term coverage, but 28x 2026E already prices in the optimistic scenario and earnings remain in a downgrade cycle. Odds 1:0.68 (bull case +38%, bear case -56%), expected value HKD 22.6, below the current price.
+Neutral rating, target price HKD 25.3. Execution and ecosystem scarcity justify long-term coverage, but at 28x 2026E the optimistic scenario is already in the price and earnings remain in a downgrade cycle. Odds 1:0.68 (bull case +38%, bear case -56%), expected value HKD 22.6, below the current price.
 
 Action: do not build a position at the current price. Open a 3% initial position below HKD 24 and add to 6% below HKD 19; add to 8% if handset gross margin holds at ≥10% for two consecutive quarters.Red line: exit fully if handset gross margin 
 
@@ -167,7 +167,7 @@ Basis of presentation: revenue and segment data from company announcements; prof
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

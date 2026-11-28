@@ -6,7 +6,7 @@
 
 ## Notes
 
-Gross margin ranges are based on levels commonly disclosed in public industry filings and are intended solely for order-of-magnitude comparison; Tencent figures are the announced values for 2026Q2. The upstream compute cycle view is the analyst's opinion, drawing on cloud providers' capital expenditure and delivery lead times. Supply-chain companies named are illustrative only and do not constitute recommendations.
+Gross margin ranges reflect levels typically disclosed in public industry filings and serve only as an order-of-magnitude comparison; Tencent figures are the announced 2026Q2 values. The upstream compute cycle view is the analyst's opinion, based on cloud providers' capex and delivery lead times. Named supply-chain companies are illustrative only and do not constitute recommendations.
 
 ## Value distribution across the internet value chain (2026)
 
@@ -20,7 +20,7 @@ Gross margin ranges are based on levels commonly disclosed in public industry fi
 | Advertising agencies and marketing services | BlueFocus, Focus Media, various agencies | Gross margin 5%–15% | Weak: substitutable |
 | Merchants and brands | Consumer companies | Gross margin 10%–60% | Divergence: strong brands, weak white-label |
 
-> Gross margin ranges are typical levels drawn from public filings for 2025–2026 and are intended for order-of-magnitude comparison rather than precise same-period data; Tencent's 57.8% is the announced figure for Q2 2026. Bargaining power is a qualitative judgement.
+> Gross margin ranges are typical levels from public filings for 2025–2026, intended for order-of-magnitude comparison rather than precise same-period data; Tencent's 57.8% is the announced Q2 2026 figure. Bargaining power is a qualitative judgement.
 
 ## Upstream: compute shifts from a cost line to a bottleneck
 
@@ -36,7 +36,7 @@ The midstream is itself stratified: Tencent and ByteDance form the first tier (o
 
 ## Downstream: advertisers are getting poorer, and smarter
 
-Downstream sits advertisers, merchants and developers, and what they share in 2026 is tighter budgets and a sharper focus on ROI. That favours platforms with a closed loop that can drive transactions directly, and penalises those that only sell impressions.
+Downstream sit advertisers, merchants and developers, and what they share in 2026 is tighter budgets and a sharper focus on ROI. That favours platforms with a closed loop that can drive transactions directly, and penalises those that only sell impressions.
 
 Tencent's advertising grew 22% this quarter, capturing precisely this shift: WeChat Mini Shops, Mini Programs and Channels complete the "see-click-order" path, and advertisers pay a premium for it. Pure brand budgets (splash screens, pre-roll) are migrating to short video and e-commerce.
 
@@ -46,17 +46,17 @@ Another downstream change: AI has cut creative production costs by 80% (company 
 
 Tencent plays two roles at once. Rent collector: it takes money from advertisers (RMB 43.57 billion/quarter), from gamers (RMB 65.9 billion/quarter) and fees from merchants (included in RMB 60.29 billion). Rent payer: it buys compute from chipmakers (RMB 52.78 billion/quarter), racks from IDCs and content from copyright holders.
 
-In 2026 the ratio between these two roles shifts: the rent-paying portion rises from 10% of revenue (RMB 19.11 billion in 2025Q2) to 25.8%. This is not a deteriorating business model; it is buying land for the next stretch of rent collection. But the land is paid for out of current cash flow, and shareholders bear the gap in the interim.
+In 2026 the balance between these two roles shifts: the rent-paying portion rises from 10% of revenue (RMB 19.11 billion in 2025Q2) to 25.8%. This is not a deteriorating business model; it is buying land for the next stretch of rent collection. But the land is paid for out of current cash flow, and shareholders bear the gap in the interim.
 
 ## Cycle position: upstream at the top, midstream at the bottom
 
-Upstream compute: late-cycle peak. Chip prices, lead times and cloud capex all sit at highs, and history says that when everyone is scrambling for cards, surplus follows two years later. Midstream platforms: valuation trough. The Hang Seng Tech Index is down more than 25% year to date, Tencent 35%, and 13x P/E marks the bottom of a ten-year range.
+Upstream compute: late-cycle peak. Chip prices, lead times and cloud capex all sit at highs, and history says surplus follows two years after everyone starts scrambling for cards. Midstream platforms: valuation trough. The Hang Seng Tech Index is down more than 25% year to date and Tencent 35%, with 13x P/E marking the bottom of a ten-year range.
 
 The dislocation is striking: upstream gross margins come from midstream heavy spending; midstream low valuations come from upstream high costs. If compute turns surplus and prices fall in 2027, profit flows back to the midstream — by then Tencent's depreciation will already be booked, procurement costs will drop, and gross margin and cash flow will improve together. This is the most underappreciated thread in the investment case.
 
 ## Content and IP: Tencent's second upstream
 
-Beyond compute, Tencent owns a second upstream layer: content — in-house studios (TiMi, Lightspeed, Aurora), stakes in Supercell, Riot and Epic, and film, TV and music rights. Tencent has pricing power at this layer: it both buys and produces content, and can steer traffic to content owners through its distribution platforms.
+Beyond compute, Tencent owns a second upstream layer: content. That spans in-house studios (TiMi, Lightspeed, Aurora), stakes in Supercell, Riot and Epic, and film, TV and music rights. Tencent has pricing power at this layer: it both buys and produces content, and can steer traffic to content owners through its distribution platforms.
 
 The evidence this quarter: domestic games RMB 47.3 billion, +17%, with four titles live simultaneously, three of them self-developed. The content upstream needs no external sourcing and keeps gross profit in-house. A constrained compute upstream versus a self-sufficient content upstream — two entirely different moats.
 

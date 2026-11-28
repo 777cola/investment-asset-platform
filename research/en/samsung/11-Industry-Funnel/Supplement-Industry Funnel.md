@@ -6,7 +6,7 @@
 
 ## Notes
 
-Market cap and financials: Samsung at KRW 1,793 trillion, SK hynix at KRW 1,291 trillion and TSMC at TWD 6.25 trillion are taken from company filings and market data; Micron's USD 1.22 trillion is a rough calculation of 1.13 billion shares × USD 1,082.28. SK hynix figures are for 2026Q1 (revenue KRW 52.58 trillion, operating profit KRW 37.61 trillion, P/E 17.2x TTM), with Q2 results due on 7/29. Micron figures are for FY26Q3 (revenue USD 41.46 billion, gross margin 84.9%, net profit USD 28.24 billion, P/E 2027E 6.5x); TSMC figures are for 2026Q2 (revenue TWD 1.27 trillion, gross margin 67.7%, P/E 27.9x).
+Market cap and financials: Samsung KRW 1,793 trillion, SK hynix KRW 1,291 trillion and TSMC TWD 6.25 trillion, sourced from company filings and market data; Micron's USD 1.22 trillion is a rough calculation of 1.13 billion shares × USD 1,082.28. SK hynix figures are for 2026Q1 (revenue KRW 52.58 trillion, operating profit KRW 37.61 trillion, P/E 17.2x TTM), with Q2 results due on 7/29. Micron figures are for FY26Q3 (revenue USD 41.46 billion, gross margin 84.9%, net profit USD 28.24 billion, P/E 2027E 6.5x); TSMC figures are for 2026Q2 (revenue TWD 1.27 trillion, gross margin 67.7%, P/E 27.9x).
 
 ROE is a rough calculation: latest quarterly net profit annualised ÷ estimated net assets. Full data on the net asset basis was unavailable for SK hynix and Micron, so only qualitative ranges are given.
 
@@ -35,9 +35,9 @@ TSMC passes all three, but it is a different business — the foundry moat is pr
 
 ## Final pick: Samsung vs SK hynix vs Micron
 
-SK hynix: elasticity is the strength, an expensive multiple the weakness. 2026Q1 operating margin was 71.5%, the highest of the three, and its 50% HBM share is tied to Nvidia. But at 17.2x P/E (TTM) it is the most expensive of the three, and the stock has already fallen 37.8% in July — the market is pricing in a cyclical peak; the price simply has not fallen far enough yet.
+SK hynix: elasticity is the strength, an expensive multiple the weakness. 2026Q1 operating margin of 71.5% was the highest of the three, and its 50% HBM share is tied to Nvidia. But at 17.2x P/E (TTM) it is the most expensive of the three, and the stock has already fallen 37.8% in July — the market is pricing in a cyclical peak; the price simply has not fallen far enough yet.
 
-Micron: purity is the strength, the absence of a buffer the weakness. FY26Q3 gross margin 84.9%, revenue +346% YoY — the pure-play memory name with the greatest elasticity, and at 6.5x P/E (2027E) it looks the cheapest. But with no foundry and no end market, profit falls vertically once prices turn down; and the stock has already risen 226% in 2026, carrying the greatest drawdown risk.
+Micron: purity is the strength, the absence of a buffer the weakness. FY26Q3 gross margin of 84.9% and revenue +346% YoY make it the pure-play memory name with the greatest elasticity, and at 6.5x P/E (2027E) it looks the cheapest. But with no foundry and no end market, profit falls vertically once prices turn down; and the stock has already risen 226% in 2026, carrying the greatest drawdown risk.
 
 Samsung: longevity is the strength, low elasticity the weakness. P/E 7.5x, P/B 1.8x, net cash, four divisions backstopping one another. In its best years it earns less than SK hynix (dragged by end markets); in its worst years it loses the least (cushioned by end markets). If the call is that the cycle is near a top, this trait is worth more than elasticity.
 
@@ -53,17 +53,17 @@ One precondition: this choice only holds when "the cycle is judged to be near a 
 
 ## The two eliminated players deserve a spot on the watchlist
 
-CXMT is worth watching — not as a secondary-market buy (it is unlisted), but for its capacity and pricing. Every DDR5 line it adds lowers the price floor for consumer-grade DRAM by one notch and shaves a slice off Samsung's ordinary DRAM profit, making it a "short indicator" for Samsung's earnings.
+CXMT is worth watching — not as a secondary-market buy (it is unlisted), but for its capacity and pricing. Each DDR5 line it adds lowers the price floor for consumer-grade DRAM by a notch and shaves a slice off Samsung's ordinary DRAM profit, making it a short indicator for Samsung's earnings.
 
 Kioxia is also worth watching as a pure read on NAND prices. Samsung does not disclose NAND profit separately, but Kioxia's quarterly results serve as a proxy — the moment Kioxia's gross margin turns down, Samsung's NAND runs into trouble first.
 
-Neither is an investment candidate; both are "information sources." The funnel screens out "what to buy," but what remains includes "what to watch."
+Neither is an investment candidate; both are information sources. The funnel screens out what to buy, but what remains includes what to watch.
 
 ## Sources
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

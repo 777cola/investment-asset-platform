@@ -18,9 +18,9 @@ Third, smartphone gross margin: 8.5%, against 11.5% a year earlier.A phone selli
 
 Put the three together and the answer emerges:selling more (+28.2%), earning less (-42.6%).This is no contradiction; two things are happening at once.
 
-## 2. Where the money went: upstream and downstream both reaching for it
+## 2. Where the money went: both upstream and downstream reaching for it
 
-The first squeeze is upstream: memory prices are rising. DRAM contract prices rose 60%–70% in early 2026, and NAND more than 100%. Memory accounts for 15%–25% of handset costs, and against that headwind an 8.5% gross margin leaves almost no buffer.
+The first squeeze is upstream: memory prices are rising. DRAM contract prices rose 60%–70% in early 2026 and NAND by more than 100%. Memory accounts for 15%–25% of handset costs, and against that headwind an 8.5% gross margin leaves almost no buffer.
 
 The second squeeze is downstream: the auto price war. Xiaomi's average vehicle price fell 9.6%, from RMB 253,700 (RMB 25.37 million) to RMB 229,300 (RMB 22.93 million), while gross margin dropped 7.2 points and the operating loss widened from RMB 300 million to RMB 2.6 billion.
 
@@ -30,7 +30,7 @@ So don't blame management. R&D spending rose 18.9% to RMB 9.2 billion; expenses 
 
 ## III. Why the market is still rising: expectations are already very low
 
-On earnings day the stock rose just 1.2%, then 4.8%, 1.2% and 4.5% over the following three sessions — a gain of 11% in four days.
+On earnings day the stock rose just 1.2%, then added 4.8%, 1.2% and 4.5% over the following three sessions — a gain of 11% in four days.
 
 The reason is simple: sell-side analysts had already cut their 2026 net profit forecast to around RMB 24 billion ahead of the results, and the actual number came in no worse, so the bad news was fully priced in. The stock had also already rebounded from its June low of HKD 21.42, and shorts needed to cover.
 
@@ -74,7 +74,7 @@ Either signal can come first. Until then, the best action is no action.
 
 ## 6. Final sentence
 
-Xiaomi's earnings report proves one thing: "success" and "making money" are two different things.
+Xiaomi's results prove one thing: "success" and "making money" are two different things.
 
 Moving 100,000 vehicles in a single quarter is real success; a -43% profit is also real. The stock rose 11% in four days as the market bet on a cycle reversal, but at 28x 2026 expectations that bet is no longer cheap.
 
@@ -86,7 +86,7 @@ The hardest part of investing isn't understanding a company, it's holding back f
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

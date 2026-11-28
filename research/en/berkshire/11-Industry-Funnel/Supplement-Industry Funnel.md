@@ -6,7 +6,7 @@
 
 ## Notes
 
-Peer data are order-of-magnitude estimates (rough calculations): market cap rounded to the nearest USD 10 billion, P/E on approximate consensus, growth on the order of magnitude of the latest quarter's YoY rate. Berkshire data are from the 2026Q3 financial report. ROE varies widely with leverage and buyback policy, so cross-sectional comparison is for reference only.
+Peer data are order-of-magnitude estimates (rough calculations): market cap rounded to the nearest USD 10 billion, P/E on approximate consensus, growth in line with the latest quarter's YoY rate. Berkshire data are from the 2026Q3 financial report. ROE varies widely with leverage and buyback policy, so cross-sectional comparison is for reference only.
 
 ## Peer comparison (November 2026, order-of-magnitude estimates)
 
@@ -19,7 +19,7 @@ Peer data are order-of-magnitude estimates (rough calculations): market cap roun
 | Markel | USD 25 billion | Premium +8% | Underwriting margin of about 7% | 15x | 10% |
 | Loews | USD 20 billion | Revenue +3% | Consolidated, not comparable | 12x | 10% |
 
-> Berkshire figures are from the 2026Q3 financial report; all others are order-of-magnitude estimates based on mid-November 2026 consensus (rough calculations, for horizontal positioning only). The wide ROE gap mainly reflects differing leverage and buyback policies, so the figures are not directly comparable.
+> Berkshire figures are taken from the 2026Q3 financial report; all other figures are order-of-magnitude estimates based on mid-November 2026 consensus (rough calculations, for horizontal positioning only). The wide ROE gap mainly reflects differences in leverage and buyback policy, so the figures are not directly comparable.
 
 ## First-pass screen: scale and structure
 
@@ -37,7 +37,7 @@ Berkshire: negative-cost float, no net debt at the parent, RMB 377.4 billion in 
 
 ## Final pick: why it is still the one, but not now
 
-If you could own only one company for ten years, the answer is Berkshire — not because it offers the highest return, but because it is the least likely to force you to sell within those ten years. No debt maturities, no customer concentration, no technological substitution and no single-industry collapse can kill it.
+If you could own only one company for ten years, the answer is Berkshire — not because it offers the highest return, but because it is the least likely to force you to sell within those ten years. No debt maturity wall, no customer concentration, no technological substitution and no single-industry collapse can kill it.
 
 But if the question is "which one to buy now," the answer may not be Berkshire. Chubb trades at 12x P/E; Progressive at 18x P/E with a 25% ROE — both offer similar cash flow at lower valuations. The extra 4x P/E you pay for Berkshire buys "optionality in a crisis."
 
@@ -46,9 +46,9 @@ The funnel therefore concludes in two sentences: on a ten-year horizon, it is th
 ## Sources
 
 - Berkshire Hathaway Q3 2026 results and 10-Q (released November 7, 2026)
-- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion repurchased in the first three quarters)
+- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion of stock repurchased in the first three quarters)
 - Zhitong Finance, "Outperforming the S&P by 19.2 Percentage Points in One Month" (2026/11/12)
-- Securities Times / East Money: "Record Cash Plus Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
+- Securities Times / East Money: "Record Cash and Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
 - 21st Century Business Herald, "Berkshire's Latest Holdings Revealed" (2026/11/16, Q3 13F)
-- stockanalysis.com/stocks/brk.b/statistics/ (market cap USD 1.23 trillion, P/E 16.11, P/B 1.61, mid-November data)
-- Share price vs 52-week range: batchdata B9.json (close of USD 592.85 on 2026/11/16)
+- Berkshire Hathaway (BRK.B) trades on 16.11x P/E and 1.61x P/B against a USD 1.23 trillion market cap, per stockanalysis.com/stocks/brk.b/statistics/ (mid-November data)
+- Share price vs 52-week range: batchdata B9.json (close USD 592.85, 2026/11/16)

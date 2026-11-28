@@ -6,7 +6,7 @@
 
 ## Notes
 
-The buy case is framed as propositions that quarterly reports can falsify, then reconciled one by one. The thresholds (gross margin 6.0%/6.5%, receivables turnover +15 days, revenue growth 30%) are set by this framework, not by company guidance. The 2026Q3 earnings call date is estimated from past practice (mid-November in 2025); the actual date is subject to the company's announcement.
+The buy case is framed as propositions that quarterly reports can falsify, then reconciled one by one. The thresholds (gross margin 6.0%/6.5%, receivables turnover +15 days, revenue growth 30%) come from this framework, not from company guidance. The 2026Q3 earnings call date is estimated from past practice (mid-November in 2025); the actual date is subject to the company's announcement.
 
 ## Core assumptions and validation status
 
@@ -14,7 +14,7 @@ The buy case is framed as propositions that quarterly reports can falsify, then 
 |---|---|---|---|
 | AI rack shipments to multiply through 2026, with VR200 taking over in 2027 | Q3 revenue TWD 3.03 trillion, +47.1%; September alone TWD 1.16 trillion, topping TWD 1 trillion | Monthly revenue YoY, shipment commentary from earnings call | Established |
 | Scale drives operating margin expansion (expense leverage) | Operating margin 3.75%, up 0.6pct YoY, with the expense ratio down to 2.36% | Quarterly operating margin, operating expense ratio | Established, but close to the upper limit |
-| Gross margin improves with product mix / VR200 moves up | 6.12%, down 0.21pct YoY, its second consecutive quarterly decline | Quarterly gross margin (threshold 6.5%) | Not established |
+| Gross margin improves with product mix / VR200 moves up | 6.12%, down 0.21pct YoY — a second consecutive quarterly decline | Quarterly gross margin (threshold 6.5%) | Not established |
 | Free cash flow turns positive | H1 2026 negative, with working capital and capex both expanding | FCF, operating cash flow/net profit | Not established |
 | Customer base has diversified toward CSPs, now at 60%, with no deterioration in collections | Share of decline underway, with Neocloud and sovereign cloud filling the gap | Days sales outstanding, customer concentration | To be verified |
 
@@ -28,19 +28,19 @@ The second point also holds: operating margin was 3.75%, up 0.6pct YoY, with ope
 
 ## Two claims that do not hold: gross margin and cash flow
 
-Gross margin is the core issue. 2026Q1 came in at 6.18% and Q2 at 6.12%, down for two consecutive quarters and -0.21pct YoY. Management has now said twice that "the product mix will improve in the second half" and has delivered neither time. On discipline grounds we downgrade this assumption from "pending verification" to "partially falsified" — not overturned by the data, but drained of credibility by repeated statements.
+Gross margin is the core issue. 2026Q1 came in at 6.18% and Q2 at 6.12%, down two quarters in a row and -0.21pct YoY. Management has now twice guided to "product mix improvement in the second half" and has missed it both times. On discipline grounds we downgrade this assumption from "pending verification" to "partially falsified" — the data does not overturn it, but repeated statements have drained it of credibility.
 
-Cash flow does not hold up either: free cash flow was negative in the first half, driven by receivables and inventory swelling as revenue doubled, plus capex from capacity expansion at four locations. Only two paths turn it positive — revenue growth slows (working capital stops expanding), or customer payment terms shorten (pricing power improves). The first would hit the share price; the second requires gross margin to improve in tandem.
+Cash flow does not hold up either. Free cash flow was negative in the first half, driven by receivables and inventory swelling as revenue doubled, plus capex on capacity expansion at four locations. Only two paths turn it positive: revenue growth slows, so working capital stops expanding; or customer payment terms shorten, reflecting improved pricing power. The first would hit the share price, while the second requires gross margin to improve in tandem.
 
 ## One point still to verify: the "quality" of the customer mix
 
-The share of full-rack purchases by North America's five largest CSPs falls from about 70% in 2025 to about 60% in 2026 — an improving mix. But the gap is filled by Neoclouds and sovereign clouds: the former buy GPUs on debt financing, the latter on fiscal budgets. More customers and lower bargaining power per customer is good; worse credit quality among new customers and collection that depends more on financing progress is bad.
+The share of full-rack purchases by North America's five largest CSPs falls from about 70% in 2025 to about 60% in 2026 — an improving mix. The gap, however, is filled by Neoclouds and sovereign clouds: the former buy GPUs on debt financing, the latter on fiscal budgets. More customers and lower bargaining power per customer is good; worse credit quality among new customers and collection that depends more on financing progress is bad.
 
 Days sales outstanding is the way to verify this: if revenue grows 40% while receivables grow more than 50%, customers are using their own payment terms to tie up Hon Hai's capital. This metric can be calculated from the interim report and is more reliable than what is said on the earnings call.
 
 ## Falsification conditions: when to walk away outright
 
-Three hard triggers; any one removes the stock from the watchlist: ① gross margin below 5.8% for two consecutive quarters, signalling structural dilution from the full-cabinet model beyond expectations; ② quarterly revenue falling QoQ with no guidance cut and no explanation on the earnings call, signalling a break in order visibility; ③ receivables turnover days up more than 15 days YoY, signalling deteriorating customer credit.
+Three hard triggers, any one of which removes the stock from the watchlist: ① gross margin below 5.8% for two consecutive quarters, signalling structural dilution from the full-cabinet model beyond expectations; ② quarterly revenue falling QoQ with no guidance cut and no explanation on the earnings call, signalling a break in order visibility; ③ receivables turnover days up more than 15 days YoY, signalling deteriorating customer credit.
 
 Conversely, any one of three improvements warrants an upgrade: gross margin above 6.5% for two consecutive quarters, free cash flow turning positive, or the share price falling below RMB 180 (a valuation trigger, not a fundamental one). Why fix these conditions in writing: no need to agonise anew each quarter—just watch the metrics.
 

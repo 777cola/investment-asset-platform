@@ -10,7 +10,7 @@ Read the eight pieces in order, from ① Cognitive Reset through ⑧ Decision Fr
 
 ## Sources
 
-- TSMC Q2 2026 Earnings Conference: Presentation and Press Release (2026/07/16)
+- TSMC Q2 2026 Earnings Call: Presentation and Press Release (2026/07/16)
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)

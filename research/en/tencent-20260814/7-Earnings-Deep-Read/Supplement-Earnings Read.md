@@ -6,7 +6,7 @@
 
 ## Notes
 
-Data sources: Tencent 2026Q2 results announcement and interim results (2026/08/12, HKEX); Securities Times (2026/08/12) on first-half capex of RMB 84.72 billion, net cash of RMB 58.19 billion, buybacks of 50.03 million shares for HKD 24.4 billion, capex payments of RMB 59.3 billion and dividend payments of RMB 41.6 billion; Caixin (2026/08/12) on free cash flow of -RMB 13.8 billion, adjusted +RMB 37.6 billion, operating cash flow of RMB 52.71 billion versus RMB 74.376 billion a year earlier and RMB 101.351 billion in the prior quarter. The 2025Q2 base is derived by reversing the growth rate. The Q2 buyback of about HKD 12 billion is a rough estimate.
+Sources: Tencent 2026Q2 results announcement and interim results (2026/08/12, HKEX); Securities Times (2026/08/12) on 1H26 capex of RMB 84.72 billion, net cash of RMB 58.19 billion, buybacks of 50.03 million shares for HKD 24.4 billion, capex payments of RMB 59.3 billion and dividend payments of RMB 41.6 billion; Caixin (2026/08/12) on free cash flow of -RMB 13.8 billion, adjusted +RMB 37.6 billion, and operating cash flow of RMB 52.71 billion versus RMB 74.376 billion a year earlier and RMB 101.351 billion in the prior quarter. The 2025Q2 base is derived by reversing the growth rate. The Q2 buyback of about HKD 12 billion is a rough estimate.
 
 ## Income statement line items (RMB 100 million)
 
@@ -22,7 +22,7 @@ Data sources: Tencent 2026Q2 results announcement and interim results (2026/08/1
 | Non-IFRS net profit attributable to shareholders | 684.15 | 628 | +9% | Closer to the true profitability of the core business |
 | Basic earnings per share | 6.207 yuan | — | — | Based on a rough calculation using 9.103 billion shares |
 
-> Tencent 2026Q2 results announcement (2026/08/12). 2025Q2 figures are back-calculated from the YoY growth rates disclosed by the company, not originally reported figures; the RMB 27.28 billion R&D spend is the company figure cited by media.
+> Tencent 2026Q2 results (12 August 2026). 2025Q2 comparatives are back-calculated from the YoY growth rates disclosed by the company rather than as originally reported; the RMB 27.28 billion R&D figure is the company number cited by media.
 
 ## Segment revenue and gross margin (Q2 2026, RMB 100 million)
 
@@ -36,7 +36,7 @@ Data sources: Tencent 2026Q2 results announcement and interim results (2026/08/1
 | Fintech and business services | 602.86 | +9% | 52% | Cloud growth was lower by twenty-plus points |
 | Total | 2,047.85 | +11% | 57.8% | Sum of segments matches total revenue |
 
-> Segment revenue and gross margin are sourced from company disclosures. Tencent does not break out gross margin for gaming and social networks, so the "high/medium" labels are qualitative. Social networks' RMB 32.514 billion is derived as value-added services of RMB 98.414 billion less gaming of RMB 65.9 billion.
+> Segment revenue and gross margin are taken from company disclosures. Tencent does not break out gross margin for gaming or social networks, so the "high/medium" labels are qualitative. Social networks' RMB 32.514 billion is derived as value-added services of RMB 98.414 billion less gaming of RMB 65.9 billion.
 
 ## Cash flow and balance sheet (RMB 100 million)
 
@@ -60,15 +60,15 @@ The main thread deserves clarity: Tencent's growth has switched from game-driven
 
 ## Second layer: gross profit — mix improvement offsets cost inflation
 
-Gross profit RMB 118.43 billion, +13%; gross margin 57.8%, +1.0pct. With R&D up 35%, G&A up 22% and depreciation only starting to climb, a higher gross margin can only be explained by an improving revenue mix: a rising share from marketing services (segment gross margin 57%) and domestic games (high margin), and a falling share from low-margin live-streaming tips and music licensing.
+Gross profit RMB 118.43 billion, +13%; gross margin 57.8%, +1.0pct. With R&D up 35%, G&A up 22% and depreciation only starting to climb, the gross margin expansion can only be explained by an improving revenue mix: a rising share from marketing services (segment gross margin 57%) and domestic games (high margin), and a falling share from low-margin live-streaming tips and music licensing.
 
 Gross margin is the hardest metric to fake. Accounting policy can move it (depreciation lives, revenue recognition), but four consecutive quarters of expansion on a consistent basis points to real pricing power. Tencent has consistently been more restrained than peers on ad load, which means there is a second leg to the gross margin story.
 
 ## Layer three: costs and profit — the RMB 10.5 billion consumed by AI
 
-Non-IFRS operating profit of RMB 75.64 billion, +9%; excluding the revenue, costs and expenses of new AI products, RMB 86.1 billion, +19%. The RMB 10.46 billion gap is the net drag from new AI products this quarter, or over RMB 40 billion annualised. One report, two measures, two stories: the core business is accelerating while new products burn cash.
+Non-IFRS operating profit came in at RMB 75.64 billion, +9%; excluding the revenue, costs and expenses of new AI products, it was RMB 86.1 billion, +19%. The RMB 10.46 billion gap is the net drag from new AI products this quarter, or more than RMB 40 billion annualised. One report, two measures, two stories: the core business is accelerating while new products burn cash.
 
-Further down: net profit attributable to shareholders RMB 56.022 billion, +0.7%, RMB 12.4 billion below Non-IFRS net profit attributable to shareholders of RMB 68.415 billion; the difference is fair value changes and impairments on the investment portfolio. This line swings every quarter; valuing Tencent's profit requires looking past it.
+Further down, net profit attributable to shareholders was RMB 56.022 billion, +0.7%, RMB 12.4 billion below Non-IFRS net profit attributable to shareholders of RMB 68.415 billion; the difference is fair value changes and impairments on the investment portfolio. This line swings every quarter; valuing Tencent's profit requires looking past it.
 
 One detail: basic earnings per share of RMB 6.207 implies net profit of about RMB 56.5 billion on 9.103 billion shares, slightly above the RMB 56.022 billion reported. The gap reflects weighted average versus period-end share count—buybacks are shrinking the share base, so the weighted figure runs below the period-end figure.
 
@@ -88,35 +88,35 @@ But one thing needs to be clear: if Q3 capex stays at RMB 50 billion and dividen
 
 3. Capex of RMB 52.784 billion is an accrual; cash payment was RMB 59.3 billion. Accruals hit the income statement (starting point for depreciation); payments hit the cash flow statement. The RMB 6.5 billion gap is timing between payables and prepayments. Use 59.3 for cash flow, 52.784 for depreciation.
 
-## Quarterly and 1H results: the trend matters more than any single data point
+## 1H26 results: the trend matters more than any single data point
 
 1H26: revenue RMB 401.24 billion, +10%; gross profit RMB 229.70 billion, +12%; gross margin up from 57% to 58%; Non-IFRS net profit attributable to shareholders RMB 136.32 billion, +10%; capex RMB 84.72 billion, +82%. The half-year gross margin sits above the single-quarter figure (58% vs 57.8%), pointing to a better mix in Q1 and a slight drag in Q2 from low-margin categories during 618.
 
-Taken together, the two quarters tell a clear story: revenue growth accelerated from +9% in Q1 to +11% in Q2, Non-IFRS net profit growth decelerated from +11% to +8.5%, and capex jumped from RMB 31.94 billion to RMB 52.78 billion. One acceleration, one deceleration, one jump — read together, these three lines are the textbook shape of trading profit for the future.
+The two quarters together tell a clear story: revenue growth accelerated from +9% in Q1 to +11% in Q2, Non-IFRS net profit growth decelerated from +11% to +8.5%, and capex jumped from RMB 31.94 billion to RMB 52.78 billion. One acceleration, one deceleration, one jump — read together, these three lines are the textbook shape of trading profit for the future.
 
-## Gross margin by segment: what explains the 57% versus 52% gap
+## Segment gross margin: what drives the 57% versus 52% gap
 
-Marketing services gross margin 57%, fintech and business services 52%, overall 57.8%. The overall figure exceeds both segments, implying games and social networks carry gross margins above 60% — the true source of Tencent's profit.
+Marketing services gross margin 57%, fintech and business services 52%, overall 57.8%. The blended figure sits above both segments, implying games and social networks earn gross margins above 60% — the true engine of Tencent's profit.
 
 Run the numbers: marketing services RMB 43.565 billion × 57% = RMB 24.8 billion gross profit; fintech and business services RMB 60.286 billion × 52% = RMB 31.4 billion; combined RMB 56.2 billion. Against total gross profit of RMB 118.433 billion, that leaves RMB 62.2 billion from value-added services of RMB 98.414 billion, implying a 63% gross margin. Games were the highest-margin segment this quarter, which is why domestic games +17% drove profit far more than their revenue share would suggest.
 
 ## What happens if Q3 replicates this quarter?
 
-Assume Q3 revenue of RMB 210 billion (+9%), gross margin of 57.5%, capex of RMB 50 billion, operating cash flow of RMB 65 billion and no large dividend payment. Free cash flow = 650 − 560 (payments) ≈ +RMB 9 billion, turning positive.
+Assume Q3 revenue of RMB 210 billion (+9%), a 57.5% gross margin, capex of RMB 50 billion, operating cash flow of RMB 65 billion and no large dividend payment. Free cash flow = 650 − 560 (payments) ≈ +RMB 9 billion, turning positive.
 
-The scenario makes one point: half of the -RMB 13.8 billion reflects dividend timing (RMB 41.6 billion paid in Q2) rather than capex alone. A second consecutive negative quarter is therefore unlikely—absent a large Q3 dividend, FCF should return to around 0. Any market pricing of "permanently negative FCF" would be a mispricing.
+The scenario makes one point: half of the -RMB 13.8 billion reflects dividend timing (RMB 41.6 billion paid in Q2), not capex alone. A second consecutive negative quarter is therefore unlikely—absent a large Q3 dividend, FCF should return to around 0. Any market pricing of "permanently negative FCF" would be a mispricing.
 
 ## Accounting quality score: four good, two to watch
 
-Four positives: revenue was not recognised early (operating cash flow trails net profit, indicating no channel stuffing); receivables did not balloon abnormally; non-IFRS adjustments were disclosed in full; and segment data reconcile to total revenue (984.14 + 435.65 + 602.86 = 2,022.65, a RMB 2.52 billion gap versus 2,047.85 that sits in "other").
+Four positives: revenue was not recognised early, with operating cash flow trailing net profit, which points to no channel stuffing; receivables did not balloon abnormally; non-IFRS adjustments were disclosed in full; and segment data reconcile to total revenue (984.14 + 435.65 + 602.86 = 2,022.65, a RMB 2.52 billion gap versus 2,047.85 that sits in "other").
 
 Two items to watch: first, depreciation lives — computing-power assets are rising fast as a share of the total, so any change in depreciation policy moves profit; second, the RMB 6.5 billion gap between capital expenditure "accrued" and "paid" — prepayments are up, and future quarters' cash flow will be locked in by earlier periods. Neither is a problem, but both warrant checking every quarter.
 
 ## Reverse inference: where the RMB 12.4 billion non-operating loss sits
 
-Net profit attributable to shareholders of RMB 56.02 billion versus Non-IFRS net profit attributable to shareholders of RMB 68.42 billion — a gap of RMB 12.4 billion. Three components drive it: fair value changes on the investment portfolio, impairment provisions and share-based compensation expense. None of the three enters Non-IFRS; all three enter IFRS.
+Net profit attributable to shareholders of RMB 56.02 billion against Non-IFRS net profit attributable to shareholders of RMB 68.42 billion — a gap of RMB 12.4 billion. Three components drive it: fair value changes on the investment portfolio, impairment provisions and share-based compensation expense. None of the three enters Non-IFRS; all three enter IFRS.
 
-That explains the divergence between 0.7% growth in net profit attributable to shareholders and 9% growth in Non-IFRS: these three items were likely a positive contribution last year (investment gains) and a negative one this year. Investment-related volatility will persist, so Tencent's profit trend must be read on a Non-IFRS basis.
+That accounts for the divergence between 0.7% growth in net profit attributable to shareholders and 9% growth in Non-IFRS: these three items were likely a positive contribution last year (investment gains) and a negative one this year. Investment-related volatility will persist, so Tencent's profit trend must be read on a Non-IFRS basis.
 
 IFRS still cannot be ignored entirely: if non-operating items stay negative for four consecutive quarters, the investment portfolio is shrinking systematically — a real loss, not accounting noise.
 

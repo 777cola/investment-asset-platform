@@ -6,7 +6,7 @@
 
 ## Notes
 
-Correlations are rough estimates based on weekly returns over the past two years, not strict regressions. Position sizing reflects this report's scenario valuations and risk exposure (China 23%) and is not investment advice. Price tiers correspond to 25x and 22x 2027 EPS of EUR 46, at an exchange rate of 1.16.
+Correlations are rough estimates based on two years of weekly returns, not strict regressions. Position sizing reflects this report's scenario valuations and risk exposure (China 23%) and is not investment advice. Price tiers correspond to 25x and 22x 2027 EPS of EUR 46, at an exchange rate of 1.16.
 
 ## Positioning recommendation (by price tier)
 
@@ -14,7 +14,7 @@ Correlations are rough estimates based on weekly returns over the past two years
 |---|---|---|---|
 | Current price | Above USD 1,600 | 0% | 2027 PE 31x, 4% upside in base case, asymmetric risk-reward |
 | Tier 1 | USD 1,300–1,400 | 2% | 2027 PE 25x; risk-reward turns to 19% downside, 83% upside |
-| Tier 2 | USD 1,150–1,250 | 4%–5% | 2027 P/E of 22x, close to the valuation trough of the 2022 cycle |
+| Tier 2 | USD 1,150–1,250 | 4%–5% | A 2027 P/E of 22x sits close to the valuation trough of the 2022 cycle |
 | Cap | — | 6% | Export-control exposure 23%; a single policy risk caps upside |
 
 ## Correlation (rough calculation; weekly returns over the past two years)
@@ -43,29 +43,29 @@ Stop-loss: no price stop — an event stop instead. If gross margin falls below 
 
 ## Correlation: don't make the same bet three times
 
-Correlation with the SOX is roughly 0.85, with TSMC 0.75 and with Applied Materials 0.80 (our calculation). A portfolio already holding Nvidia, TSMC and ASML does not carry three positions; it carries one AI capex bet at triple leverage.
+Correlation with the SOX is roughly 0.85, with TSMC 0.75 and with Applied Materials 0.80 (our calculation). A portfolio already holding Nvidia, TSMC and ASML does not hold three positions; it holds one AI capex bet at triple leverage.
 
 Discipline: cap total semiconductor exposure at 20%, of which ASML no more than 6%. If already overweight, trim something else before buying ASML — do not add.
 
 ## If already holding: how to manage
 
-No add, no trim; use an event-based stop-loss. Rationale: nothing suggests the business has deteriorated. Trimming is a bet on the cycle, and the cycle is unpredictable; adding doubles the same bet at 31x P/E, where the odds are unattractive.
+No add, no trim; use an event-based stop-loss. Nothing suggests the business has deteriorated. Trimming is a bet on the cycle, and the cycle is unpredictable; adding doubles the same bet at 31x P/E, where the odds are unattractive.
 
-The specific triggers for the event-based stop-loss are set out in Folder 13 (thesis tracking): gross margin below 55% for two consecutive quarters, order growth turning negative YoY, and China's share falling below 10%. These are signals that the thesis has been falsified, not that the share price has fallen. A price-based stop-loss would have washed you out in a normal pullback such as 2022.
+The specific triggers for the event-based stop-loss are set out in Folder 13 (thesis tracking): gross margin below 55% for two consecutive quarters, order growth turning negative YoY, and China's share falling below 10%. These signal that the thesis has been falsified, not that the share price has fallen. A price-based stop-loss would have washed you out in a normal pullback such as 2022.
 
 One further discipline: if ASML rises to USD 2,380 (bull case), trim to 2%–3%. Not on a bearish view, but because the odds have reversed by then—upside is eaten by valuation, downside is amplified by the cycle.
 
 ## Rebalancing: a semi-annual mechanical move
 
-The rule is fixed: check weights every six months. If ASML rises above 8% of the portfolio, trim back to 6%; if it falls below 2% and the thesis is unchanged, top back up to 4%. The action ignores views and looks only at weights—its purpose is to stop winners becoming heavy positions and heavy positions becoming risks.
+The rule is fixed: review weights every six months. If ASML exceeds 8% of the portfolio, trim back to 6%; if it falls below 2% and the thesis is unchanged, top back up to 4%. The action ignores views and looks only at weights—its purpose is to stop winners becoming heavy positions and heavy positions becoming risks.
 
 For high-beta cyclicals like this, rebalancing pays more reliably than timing. An investor who bought at the 2021 peak would have seen drawdowns halved by rebalancing mechanically; one who dared not buy at the 2022 low would have been forced to buy at the bottom by a "top back up below 2%" rule.
 
 ## Sources
 
-- ASML Q3 2026 results and earnings call (released October 13, 2026; net sales, gross margin, guidance)
+- ASML Q3 2026 results and earnings call: net sales, gross margin and guidance (released October 13, 2026)
 - ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue of EUR 3.289 billion; China at 23% of net system sales; one-off equity revaluation gain of about EUR 500 million
-- AWP/Alliance News: ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
+- ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
 - China Electronics News, "ASML: Quarterly Sales Hit Record High" (2026/10/13): China at 20% of guidance; EUV and non-EUV growth rates
 
 Zhitong Finance (2026/10/13): EUV system sales EUR 4.1 billion, up 94% YoY

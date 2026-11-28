@@ -12,23 +12,23 @@ The RMB 25 billion free cash flow threshold in Assumption ① is analyst-set (RM
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| ① Sustainable free cash flow ≥ RMB 25 billion per year | Trailing 12 months RMB 31.4 billion, versus RMB 10.1 billion a year earlier; Q2 alone RMB 31.8 billion | Quarterly free cash flow of at least RMB 5.4 billion (250÷4 plus a buffer) | Incorporated |
+| ① Sustainable free cash flow ≥ RMB 25 billion per year | Trailing 12 months RMB 31.4 billion versus RMB 10.1 billion a year earlier, with Q2 alone at RMB 31.8 billion | Quarterly free cash flow of at least RMB 5.4 billion (250÷4 plus a buffer) | Incorporated |
 | ② Net cash underpins the valuation floor | Cash and short-term investments of RMB 235.1bn equate to 91.5% of market cap, or roughly HKD 91 per share | Price-to-cash-per-share ratio ≤ 1.0 (i.e. HKD 91) | Establishment (conditional) |
 | ③ Food-delivery losses narrow one-sidedly | 147.8 → 103.5 → 98.5 billion, a 0.5 billion narrowing in a single quarter | Quarterly narrowing of at least RMB 1 billion QoQ, to no more than RMB 7 billion before 2027Q1 | Barely holds up |
 | ④ Retail revenue turns positive in Q3 | Q2 -4.7%; management said it is "on track to return to positive growth"; daily consumer goods +5.6% | Q3 JD Retail revenue up ≥0% YoY | To be verified |
-| ⑤ No further large-scale investment | No positive evidence; roughly RMB 40 billion already invested over two years; clear commitment to ramp up investment at Double 11 | No major capex or M&A announcements; whether the food-delivery team will be downsized | Unconfirmed |
+| ⑤ No further large-scale investment | No positive read-across; roughly RMB 40 billion already invested over two years, with a clear commitment to step up investment at Double 11 | No major capex or M&A announcements; whether the food-delivery team will be downsized | Unconfirmed |
 
 > Data sources: JD.com 2026Q2 results announcement (2026/08/13) and 2026Q1 announcement (2026/05/11); HKEX close on 2026/10/26. The RMB 25 billion free cash flow threshold is analyst-set, a 20% haircut to the 2026 trailing twelve-month figure of RMB 31.4 billion.
 
 ## Two conditions for establishment: cash and cash flow
 
-Only the first and second criteria can be checked off for now. Operating cash flow of RMB 37.8 billion, free cash flow of RMB 31.8 billion and RMB 31.4 billion on a trailing 12-month basis have been verified across three consecutive financial reports — not a single-quarter fluctuation. Cash plus short-term investments of RMB 235.1 billion against a market cap of RMB 256.9 billion gives 91.5% coverage.
+Only the first and second criteria can be checked off for now. Operating cash flow of RMB 37.8 billion and free cash flow of RMB 31.8 billion and RMB 31.4 billion on a trailing 12-month basis have been verified across three consecutive financial reports — not a single-quarter fluctuation. Cash plus short-term investments of RMB 235.1 billion against a market cap of RMB 256.9 billion gives 91.5% coverage.
 
 The second criterion, however, comes with a condition: a "valuation floor" holds only if cash is no longer being deployed in large amounts. If food delivery loses another RMB 30 billion next year, cash falls below RMB 200 billion, coverage drops to 78% and the floor shifts down by 13%. Both criteria therefore hold, but they protect against "losing big money," not against "failing to make money."
 
 ## A marginal one: the slope of food delivery
 
-147.8 → 103.5 → 98.5: three numbers tracing a flattening curve. The first quarter's loss narrowed by 4.4 billion (seasonality plus deliberate contraction); the second narrowed by just 0.5 billion. If the third quarter narrows by a similar 0.5 billion, full-year 2027 losses still exceed 35 billion and the 36 billion net profit in our base case is simply unattainable.
+147.8 → 103.5 → 98.5: three numbers tracing a flattening curve. The loss narrowed by 4.4 billion in the first quarter (seasonality plus deliberate contraction), then by just 0.5 billion in the second. If the third quarter narrows by a similar 0.5 billion, full-year 2027 losses still exceed 35 billion and our base-case net profit of 36 billion is simply unattainable.
 
 The question is therefore not whether losses are shrinking but whether the pace of shrinkage is accelerating. Verifiable thresholds: sequential quarterly narrowing of more than 1 billion, and below 7 billion before 2027Q1. Absent these, the base-case target price must be cut from 125 to 105.
 
@@ -50,8 +50,8 @@ Three observable behavioural indicators: whether the food-delivery team is downs
 
 - JD.com Q2 and Interim 2026 Results Announcement (2026/08/13)
 - JD.com Q1 2026 Results Announcement (2026/05/11)
-- Wall Street CN, "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
+- Wall Street CN: "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
 - iResearch 2026Q2 food-delivery market blended share (published 2026/08/11, cited via Sina Finance); UBS instant-retail monthly tracker (2026/03)
 - BofA Securities on JD.com (2026/10/13): target price HKD 145, 11x 2026 adjusted P/E. JPMorgan (2026/10/04): HKD 148. Morgan Stanley (2026/10/12): underweight
-- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running to November 14 (100EC.CN, 2026/10/11)
-- Share price, 52-week range and market cap: HKEX daily chart, as of the 26 October 2026 close; total share capital 2.818 billion shares
+- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running through November 14 (100EC.CN, 2026/10/11)
+- Share price, 52-week range and market cap: HKEX daily chart, based on the 26 October 2026 close; total share capital 2.818 billion shares

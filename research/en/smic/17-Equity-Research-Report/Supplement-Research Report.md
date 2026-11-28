@@ -20,7 +20,7 @@ Data sources: SMIC 2025 annual report (2026/03/25), Q1 2026 results announcement
 | Capital expenditure | — | — | 8,100 | 1,563 |
 | EBITDA | — | 4,380 | 5,256 | — |
 
-> 2023–2025 figures are on an annual report basis; 2026Q1 is on a Q1 report basis. The YoY decline in net profit in 2024 reflects a sharp rise in depreciation and falling prices. Items marked "—" are single-year data that were unavailable.
+> 2023–2025 figures are on an annual report basis; 2026Q1 is on a Q1 report basis. The YoY decline in 2024 net profit reflects a sharp rise in depreciation and falling prices. Items marked "—" are single-year data that were unavailable.
 
 ## Earnings forecasts and valuation (estimates in this report)
 
@@ -33,7 +33,7 @@ Data sources: SMIC 2025 annual report (2026/03/25), Q1 2026 results announcement
 | Target PB | — | 5.5x | 4.0x |
 | Target price (RMB) | — | 120 | 88 |
 
-> 2026E revenue is built from Q1 actuals, the midpoint of Q2 guidance and 2%–3% QoQ growth in Q3/Q4; net profit uses the average consensus of 8 institutions at RMB 6.255 billion. 2027E is a scenario assumption, not company guidance.
+> 2026E revenue is built from Q1 actuals, the midpoint of Q2 guidance and 2%–3% QoQ growth in Q3/Q4. Net profit uses the average consensus of 8 institutions at RMB 6.255 billion. 2027E is a scenario assumption, not company guidance.
 
 ## Chapter 1 Company Overview
 
@@ -51,7 +51,7 @@ On share structure, H shares total about 5.94 billion and A shares about 2.62 bi
 
 Global pure-play foundry share in Q1 2026: TSMC 73%, Samsung Foundry 6.4%, SMIC 5%, UMC 4%, GlobalFoundries 3%. The industry is worth about USD 200 billion a year and grew roughly 30% YoY in Q1 2026.
 
-Demand: AI servers absorb advanced-node and memory capacity, pushing orders for power management, interface, driver and power discrete devices back to mature nodes, while 8-inch capacity is barely expanding globally, creating a structural shortage. Supply: China's mature-node capacity is expected to reach 33% of the global total by 2027, with four major new fabs ramping in concentrated fashion.
+Demand: AI servers are absorbing advanced-node and memory capacity, pushing orders for power management, interface, driver and power discrete devices back to mature nodes, while 8-inch capacity is barely expanding globally, creating a structural shortage. Supply: China's mature-node capacity is expected to reach 33% of the global total by 2027, with four major new fabs ramping in concentrated fashion.
 
 Cycle position: this upcycle began in the second half of 2023, and 2026 is its third year. Of the three top-of-cycle markers, record capex and recovering gross margins have appeared, while customer order cuts have not, pointing to a "late-stage upcycle".
 
@@ -65,7 +65,7 @@ Revenue = capacity × utilisation × ASP. In 2026Q1 the three inputs were 1.078 
 
 Pricing power stems from shortage rather than technology: 8-inch BCD prices rose about 10%, with some orders up 20%, while smartphone and panel driver prices were flat. The company negotiates with each customer individually rather than applying uniform increases.
 
-On costs: depreciation is 43.4% of revenue (2026Q1), materials about 20%, and the balance labour, energy and R&D (R&D at 8.3% of revenue). Gross margin sensitivity to depreciation is close to 1:1.
+On costs, depreciation is 43.4% of revenue (2026Q1) and materials about 20%, with the balance labour, energy and R&D (R&D at 8.3% of revenue). Gross margin sensitivity to depreciation is close to 1:1.
 
 By customer mix, advanced-node customers are mainly HiSilicon and Cambricon, while mature-node customers include Will Semiconductor, GigaDevice, SG Micro, Silan and BYD Semiconductor. Order visibility is about one quarter and the company gives no long-term order commitments, so revenue forecasts can only roll forward quarter by quarter.
 
@@ -73,15 +73,15 @@ An easily overlooked detail: price increases are negotiated customer by customer
 
 ## Chapter 4 Financial Analysis
 
-Revenue: RMB 6.322 billion in 2023, RMB 8.030 billion in 2024 and RMB 9.327 billion in 2025, a three-year CAGR of 21%; RMB 2.506 billion in Q1 2026, +11.5% YoY. Growth is driven by capacity expansion and domestic substitution rather than price increases.
+Revenue: RMB 6.322 billion in 2023, RMB 8.030 billion in 2024 and RMB 9.327 billion in 2025, a three-year CAGR of 21%; RMB 2.506 billion in Q1 2026, +11.5% YoY. Growth comes from capacity expansion and domestic substitution rather than price increases.
 
-Profit: net profit of USD 685 million in 2025, +39% YoY, though off a 2024 base of USD 493 million (-45% YoY), so on a two-year view profit remains at a low level. Q1 2026 net profit USD 197 million, +5% YoY; under A-share accounting, RMB 1.361 billion, +0.36% YoY.
+Profit: net profit of USD 685 million in 2025, +39% YoY, though off a 2024 base of USD 493 million (-45% YoY), leaving profit at a low level on a two-year view. Q1 2026 net profit USD 197 million, +5% YoY; under A-share accounting, RMB 1.361 billion, +0.36% YoY.
 
 Cash flow: 2025 EBITDA USD 5.256 billion, capex USD 8.1 billion, free cash flow net outflow of roughly USD 2.8–4.0 billion; Q1 2026 operating cash flow RMB 5.132 billion, capex RMB 10.871 billion, net financing inflow RMB 16.044 billion.
 
 Balance sheet: total assets USD 52.271 billion, total liabilities USD 17.250 billion, debt ratio 33%, net debt USD 660 million, net debt-to-equity 1.9%. ROE about 2.7%, ROA about 1.3%.
 
-The relationship between depreciation and EBITDA merits separate mention: 2025 EBITDA USD 5.256 billion less depreciation USD 3.81 billion leaves about USD 1.45 billion; deduct interest and tax and you get net profit of USD 685 million. So "EBITDA looks good" and "net profit looks bad" can both be true at once; the key is how heavy the depreciation cut is.
+The relationship between depreciation and EBITDA merits separate mention: 2025 EBITDA of USD 5.256 billion less depreciation of USD 3.81 billion leaves about USD 1.45 billion; deduct interest and tax and net profit comes to USD 685 million. So "EBITDA looks good" and "net profit looks bad" can both be true at once; the key is how heavy the depreciation cut is.
 
 R&D spending USD 774 million in 2025, 8.3% of revenue, down 1.2 points YoY. Trimming R&D during a capacity build-out is common practice, but for a company that must catch up via N+3, this is a signal to track.
 
@@ -89,7 +89,7 @@ R&D spending USD 774 million in 2025, 8.3% of revenue, down 1.2 points YoY. Trim
 
 Liu Xunfeng is chairman (age 61), with Zhao Haijun and Liang Mong Song as co-CEOs. Zhao oversees operations and customers; Liang oversees advanced-process technology (age 74, 2025 compensation RMB 28.81 million). Wu Junfeng is finance head.
 
-Guidance delivery is strong: both Q4 2025 and Q1 2026 guidance landed within range or above the upper bound, and Q2 guidance was raised by 2 points. Disclosure is candid: the company proactively explains depreciation pressure without spin.
+Guidance delivery is strong: Q4 2025 and Q1 2026 guidance both landed within range or above the upper bound, and Q2 guidance was raised by 2 points. Disclosure is candid: the company proactively explains depreciation pressure without spin.
 
 Capital allocation: RMB 53.2 billion STAR Market IPO in 2020, USD 8.1 billion capex in 2025, RMB 40.6 billion acquisition of 49% of SMIC North in 2026 (share issuance, 7% dilution), no dividend for fiscal 2025, no buyback.
 
@@ -99,19 +99,19 @@ On related-party transactions, the counterparties in the RMB 40.6 billion acquis
 
 ## Chapter 6 Growth Drivers
 
-Four drivers: capacity (four new 12-inch lines at 100,000 wafers/month each, ramping in 2026–2027), price hikes (8-inch BCD +10%; TSMC plans to raise mature-node quotes in early 2027), domestic substitution (China revenue at 88.9%, share rising to 5%) and advanced nodes (Huawei takes about 43% of N+2 capacity, Cambricon about 11%).
+Four drivers: capacity (four new 12-inch lines at 100,000 wafers/month each, ramping through 2026–2027), price hikes (8-inch BCD +10%; TSMC plans to raise mature-node quotes in early 2027), domestic substitution (China revenue at 88.9%, share rising to 5%) and advanced nodes (Huawei takes about 43% of N+2 capacity, Cambricon about 11%).
 
-Of the four, capacity and substitution are certain medium-term trends, price hikes are cyclical and advanced nodes are constrained by equipment controls. 2026 revenue growth rests mainly on the first two; 2027 profit elasticity depends on price hikes and advanced nodes.
+Capacity and substitution are certain medium-term trends; price hikes are cyclical and advanced nodes remain constrained by equipment controls. 2026 revenue growth rests mainly on the first two, while 2027 profit elasticity depends on price hikes and advanced nodes.
 
-On structural opportunities, the divergence between 8-inch and 12-inch merits attention: globally there is almost no new 8-inch capacity, and this round of price hikes is steepest there, while new 12-inch lines release capacity in clusters, with potential oversupply in 2027. Revenue is 23.6% 8-inch and 76.4% 12-inch, so the company benefits near term from 8-inch and comes under pressure medium term from 12-inch.
+On structural opportunities, the 8-inch/12-inch divergence merits attention. Globally there is almost no new 8-inch capacity and this round of price hikes is steepest there, whereas new 12-inch lines release capacity in clusters, with potential oversupply in 2027. With revenue split 23.6% 8-inch and 76.4% 12-inch, the company benefits near term from 8-inch and comes under pressure medium term from 12-inch.
 
 The barrier in automotive-grade business deserves separate mention: AEC-Q100 certification, zero-defect requirements and 18–24 month qualification; once in the supply chain, replacement is very difficult. Industrial and automotive revenue is 14.0% of the total, +62.6% YoY — the business at SMIC that most resembles a moat.
 
 ## Chapter 7 Competitive Landscape
 
-TSMC's 2nm mass production and 67.7% gross margin are the technology anchor. Samsung Foundry holds 6.4% share with yield under pressure, while UMC and GlobalFoundries stick to mature nodes at 32.5% and 28.3% gross margins respectively; Hua Hong pursues specialty processes at a 13.0% gross margin, trading capacity expansion for share.
+TSMC's 2nm mass production and 67.7% gross margin are the technology anchor. Samsung Foundry holds 6.4% share with yields under pressure, while UMC and GlobalFoundries stay on mature nodes at 32.5% and 28.3% gross margins respectively; Hua Hong chases specialty processes at a 13.0% gross margin, trading capacity expansion for share.
 
-SMIC ranks third by scale, with mid-range growth and a lower-middle gross margin of 20.1%. Its advantage is being "the only mainland player"; its disadvantage is "highest cost, two generations behind". Its real competitors are domestic peers (Hua Hong, Nexchip), not TSMC.
+SMIC ranks third by scale, with mid-range growth and a lower-middle 20.1% gross margin. Its edge is being "the only mainland player"; its handicap is "highest cost, two generations behind". Its real competitors are domestic peers (Hua Hong, Nexchip), not TSMC.
 
 On cross-sectional valuation, UMC trades at about 12x P/E, GlobalFoundries about 20x, TSMC about 25–28x and SMIC 205x. Even allowing for a "domestic substitution premium" and an "A-share liquidity premium", fundamentals cannot explain this gap — only capital structure can.
 
@@ -127,7 +127,7 @@ The risks are not independent: depreciation and cutthroat competition amplify ea
 
 ## Chapter 9 Earnings Forecast
 
-2026E: revenue of about USD 11.4 billion (Q1 actual 25.06 + Q2 guidance midpoint 28.85 + Q3/Q4 up 2%–3% QoQ), gross margin of about 21% and net profit of about RMB 6 billion, against a consensus mean of RMB 6.255 billion.
+2026E: revenue of about USD 11.4 billion (Q1 actual 25.06 plus Q2 guidance midpoint 28.85 plus Q3/Q4 up 2%–3% QoQ), gross margin of about 21% and net profit of about RMB 6 billion, against a consensus mean of RMB 6.255 billion.
 
 2027E: base case revenue of USD 13.5 billion, gross margin of 26% and net profit of RMB 15 billion; bear case revenue of USD 11.8 billion, gross margin of 20% and net profit of RMB 10 billion. The gap comes mainly from ASP and depreciation.
 
@@ -141,33 +141,33 @@ The forecast's credibility rests on how stable the three assumptions are. The fi
 
 ## Chapter 10 Valuation
 
-We use P/B: net assets per share of RMB 20.19 in Q1 2026, against a current 6.3x P/B. Applying 5.5x (neutral), 4x (bearish) and 7x (bullish) to expected 2027 net assets per share of RMB 21.8 gives target prices of RMB 120, RMB 88 and RMB 155.
+We value on P/B: Q1 2026 net assets per share of RMB 20.19 against a current 6.3x P/B. Applying 5.5x (base case), 4x (bear case) and 7x (bull case) to expected 2027 net assets per share of RMB 21.8 gives target prices of RMB 120, RMB 88 and RMB 155.
 
-Why not P/E: 2026 depreciation of USD 5 billion compresses net profit to around RMB 6 billion, distorting the P/E denominator; using 205x P/E as a valuation denominator and then multiplying by another multiple amplifies the error tenfold. P/B reflects "how much it costs to rebuild a production line", a closer anchor to a foundry's true value.
+Why not P/E: 2026 depreciation of USD 5 billion compresses net profit to around RMB 6 billion, distorting the P/E denominator; using 205x P/E as a valuation denominator and then multiplying by another multiple amplifies the error tenfold. P/B captures "how much it costs to rebuild a production line", a closer anchor to a foundry's true value.
 
 Cross-check: H shares at HKD 66.20 convert to RMB 57.2, implying an A-share premium of 121%; UBS's H-share target price of HKD 96.2 (3.3x average 2027–2028 P/B) converts to about RMB 83.
 
-Valuation sensitivity: moving P/B from 4x to 7x implies a share price of RMB 81 to RMB 155, a span of nearly 100%. This is why we use P/B as the primary anchor—it acknowledges valuation uncertainty rather than pretending a precise P/E can settle the matter.
+Valuation sensitivity: moving P/B from 4x to 7x implies a share price of RMB 81 to RMB 155, a span of nearly 100%. That is why we use P/B as the primary anchor—it acknowledges valuation uncertainty rather than pretending a precise P/E can settle the matter.
 
 The H-share comparison is the valuation ceiling: as long as the A/H premium holds near 120%, A shares will struggle to decouple, because any rally would push the premium to more extreme levels and draw arbitrageurs to sell A shares.
 
 ## Chapter 11 Investment Recommendations
 
-Rating: Watch, wait for a pullback. Neutral target price RMB 120, 5% below the current price of RMB 126.25; bear case RMB 88 (-30%), bull case RMB 155 (+23%). Weighted 30/50/20, expected return -6.9%.
+Rating: Watch — wait for a pullback. Neutral target price RMB 120, 5% below the current RMB 126.25; bear case RMB 88 (-30%), bull case RMB 155 (+23%). Probability-weighted 30/50/20, expected return -6.9%.
 
-Buy conditions: share price below RMB 100 (5x PB), or gross margin above 24% for two consecutive quarters with capex falling below USD 5 billion. Abandon conditions: DUV ban enacted, utilization falling below 85%, or gross margin below 18% for two consecutive quarters.
+Buy triggers: share price below RMB 100 (5x P/B), or gross margin above 24% for two consecutive quarters with capex below USD 5 billion. Abandon triggers: DUV ban enacted, utilisation below 85%, or gross margin below 18% for two consecutive quarters.
 
-Existing holders: hold, as selling incurs an opportunity cost, but trim in tranches above RMB 155. No position: do not chase, wait for the price.
+Existing holders: hold, as selling carries an opportunity cost, but trim in tranches above RMB 155. No position: do not chase; wait for the price.
 
-Advice by investor type: long-term capital (three years or more) can wait to build positions in tranches below RMB 100 and accept two years of low returns; short-term capital should stay out, as daily swings often run 6%–19%; existing holders should not add and should trim in tranches above RMB 155.
+Advice by investor type: long-term capital (three years or more) can wait to build in tranches below RMB 100 and accept two years of low returns; short-term capital should stay out, as daily swings often run 6%–19%; existing holders should not add and should trim in tranches above RMB 155.
 
 A final note on timing: all judgments in this report rest on information available before 2026/08/10. Q2 results are due on August 13; if the figures deviate materially from guidance, the forecasts in this report will need to be recalculated in full.
 
 ## Chapter 12 Appendix: Definitions and Sources
 
-Currency: the company reports in USD and our financial analysis is in USD. A-share valuation is translated into RMB at the 2026/08/10 midpoint rate of 6.7367; HKD is converted to USD at 7.80, implying HKD 1 ≈ RMB 0.865.
+Currency: the company reports in USD and our analysis is in USD. A-share valuation is translated into RMB at the 2026/08/10 midpoint rate of 6.7367; HKD is converted to USD at 7.80, implying HKD 1 ≈ RMB 0.865.
 
-Market cap: A-share price of 126.25 × 8.561 billion total shares = RMB 1.08 trillion; pricing A and H shares separately gives roughly RMB 690 billion (approximate). The 205x P/E is the quote-software basis; on TTM net profit attributable to shareholders of RMB 4.94 billion it recalculates to 219x.
+Market cap: A-share price of 126.25 × 8.561 billion total shares = RMB 1.08 trillion; pricing A and H shares separately gives roughly RMB 690 billion (approximate). The 205x P/E is on the quote-software basis; on TTM net profit attributable to shareholders of RMB 4.94 billion it recalculates to 219x.
 
 Note: the RMB 40.6 billion share-issue acquisition completed in July 2026 raised total shares from about 7.96 billion to 8.561 billion, so per-share data spanning July are not directly comparable. The Q2 report is scheduled for disclosure on 2026/08/13 and this report does not cite its data.
 
@@ -179,7 +179,7 @@ One further technical point: the company's fiscal year is the calendar year, wit
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

@@ -26,25 +26,25 @@ Verification method: benchmark against the consolidated income statement and cas
 
 ## Deviation 1: RMB 77.26 billion vs RMB 75.9 billion — the gap sits between "commitment" and "cash"
 
-"Purchases of property and equipment" in the consolidated cash flow statement is USD 77,260 million, while "cash capital expenditure" cited by the CFO on the earnings call is USD 75,900 million — a gap of USD 1.36 billion, or 1.8%. The difference is timing between accruals and cash: equipment delivery, invoice booking and payment do not move in sync, and the financial statements are prepared on an accrual basis while the call speaks on a cash basis.
+"Purchases of property and equipment" in the consolidated cash flow statement is USD 77,260 million, against "cash capital expenditure" of USD 75,900 million cited by the CFO on the earnings call — a gap of USD 1.36 billion, or 1.8%. The difference is timing between accruals and cash: equipment delivery, invoice booking and payment do not move in sync, and the financial statements are prepared on an accrual basis while the call speaks on a cash basis.
 
 Approach: use RMB 77.26 billion as the primary figure, directly comparable with RMB 35.1 billion in the year-ago period (+120% YoY), and use the RMB 75.9 billion cash basis wherever free cash flow is involved, since free cash flow is denominated in cash. Neither number alone supports a claim on "how much it beat expectations" — the RMB 57.5 billion consensus is a cash-basis expectation, and any comparison must make that explicit.
 
 ## Deviation two: -RMB 42.4 billion vs -RMB 46.9 billion, the gap reflecting leases and interest
 
-Company-reported free cash flow = operating cash flow of RMB 168.3 billion − purchases of property and equipment of RMB 210.7 billion (TTM) = −RMB 42.4 billion. StoneX's "leveraged free cash flow" comes in at −RMB 46.9 billion, deducting a further RMB 4.5 billion—typically finance lease principal and some capitalised interest. The leveraged basis is the more conservative measure and better suited to assessing debt-service capacity; the company basis is used to gauge cash available for distribution to shareholders.
+Company-reported free cash flow = operating cash flow of RMB 168.3 billion − purchases of property and equipment of RMB 210.7 billion (TTM) = −RMB 42.4 billion. StoneX's "leveraged free cash flow" is −RMB 46.9 billion, deducting a further RMB 4.5 billion—typically finance lease principal and some capitalised interest. The leveraged basis is the more conservative measure and better suited to assessing debt-service capacity; the company basis gauges cash available for distribution to shareholders.
 
-This article uses the company basis of −RMB 42.4 billion, because the question at hand is "where did shareholders' money go," not "are creditors safe." When discussing debt risk, however (long-term debt of RMB 173.1 billion, quarterly interest expense of RMB 1.69 billion), note that the leveraged basis is worse. The RMB 4.5 billion gap between the two bases is almost exactly one quarter of interest expense—that is no coincidence.
+We use the company basis of −RMB 42.4 billion here because the question at hand is "where did shareholders' money go," not "are creditors safe." On debt risk, however (long-term debt of RMB 173.1 billion, quarterly interest expense of RMB 1.69 billion), the leveraged basis is worse. The RMB 4.5 billion gap between the two bases is almost exactly one quarter of interest expense—no coincidence.
 
 ## Deviation three: 20.8x vs 19.4x, with a third number hidden behind it — 34x
 
-The 19.4x uses the October 29 close of USD 243.79; the 20.8x uses the November 6 close of USD 259.30. The prices differ but EPS is TTM USD 12.46 in both cases, so the gap is purely a matter of timing and needs no explanation. What does need explaining is the third number: strip out the Anthropic unrealized gain and the P/E is about 34x.
+The 19.4x is based on the October 29 close of USD 243.79; the 20.8x on the November 6 close of USD 259.30. The prices differ, but EPS is TTM USD 12.46 in both cases, so the gap is purely a matter of timing and needs no explanation. What does need explaining is the third number: strip out the Anthropic unrealized gain and the P/E is about 34x.
 
 Other income for the first nine months of 2026 was USD 68.359 billion, 46% of pre-tax profit, mainly from appreciation of the Anthropic stake. Grossed down at a 23% effective tax rate, that is about USD 52.6 billion after tax; deduct it from TTM net profit and EPS falls from USD 12.46 to about USD 7.6, lifting the P/E from 20.8x to about 34x. So "20x P/E is not expensive" is a conclusion that includes unrealized gains, and that must be made clear when presenting to clients.
 
 Approach: use 20.8x in the headline (consistent with the working papers and with market convention), but wherever a valuation judgment is made, give 34x alongside it, and add the 2027 forward P/E (about 17x, on neutral-scenario EPS of USD 15) as a third reference line. Put the three numbers together and readers can judge for themselves whether it is expensive.
 
-## One discrepancy is not captured in the table: two versions of the order book
+## One discrepancy sits outside the table: two versions of the order book
 
 At the company level, AWS backlog stands at USD 578 billion, up triple digits YoY. Chinese media carries a second figure, "RMB 3.85 trillion" — the USD 578 billion converted at the exchange rate (about RMB 4.1 trillion) and circulated as "RMB 3.85 trillion." The same fact, one in USD and one in RMB, leads readers to mistake it for two metrics.
 
@@ -56,5 +56,5 @@ This is the most dangerous kind of discrepancy: not a deviation, but a unit erro
 - Amazon Q3 2026 Earnings Call Transcript (compiled by GuruFocus, 2026/10/30)
 - East Money: "Amazon Follows Google With After-Hours Plunge as Free Cash Flow Turns Negative at USD 42.4 billion" (2026/10/30)
 - 36Kr, "Amazon Adds 60,000 Staff as AWS Cloud Backlog Hits USD 3.85 Trillion" (2026/10/28)
-- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13)
-- Share price vs 52-week range: batchdata daily data (as of the November 6, 2026 close)
+- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13).
+- Share price vs 52-week range: batchdata daily data (as of the 6 November 2026 close)

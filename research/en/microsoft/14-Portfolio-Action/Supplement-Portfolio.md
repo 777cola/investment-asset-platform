@@ -15,8 +15,8 @@ Sources: Microsoft FY2026Q4 earnings release (2026/07/29); share price USD 464.7
 | First tranche (now) | USD 464.72 (current price) | 2% | 25.8x TTM, 23x FY2027 — fairly priced. Build a base position first to avoid the risk of holding no position |
 | Second tranche | Below USD 430 (about 21x FY2027) | 4% | Risk/reward has improved to 2.1:1: at this price, downside to the bear-case 400 is just 7% |
 | Third tranche | FY2027Q1 results confirm Azure ≥40% | 5% | Size positions on trade data, not price; once the data confirms, a full position is acceptable |
-| No adding to positions | Above USD 560 (about 27x FY2027) | Maintain 5% | Above the neutral target price of near 564, risk-reward is below 1:1, leaving no value in adding to the position |
-| Review | Below USD 400 | Pause adding to positions | Before adding to positions as the bear case breaks down, stress-test your assumptions first |
+| No adding to positions | Above USD 560 (about 27x FY2027) | Maintain 5% | Above our neutral target price of near 564, risk-reward is below 1:1, leaving no value in adding to the position |
+| Review | Below USD 400 | Pause adding to positions | Stress-test your assumptions before adding to positions as the bear case breaks down |
 
 > Position sizing is expressed as a percentage of the equity portfolio. USD 430 equates to 21.3x FY2027 EPS of about USD 20.2, and USD 560 to 27.7x; the risk-reward calculation is set out below.
 
@@ -32,7 +32,7 @@ If the stock falls back to 430, the payoff becomes (564−430)÷(430−400) = 4.
 
 - Trim: above USD 600 (30x FY2027), cut half the position — not because the company has deteriorated, but because the risk-reward is gone. Or, if the thesis is disproven (Azure below 30% for two consecutive quarters), cut to below 1%.
 
-- Stop-loss: no price stop. Microsoft is not a company that blows up on liquidity or leverage; a price stop would only ensure you sell at the best price. Use a "thesis stop": if any one of the three disproof conditions (see thesis tracking) is met, trim.
+- Stop-loss: no price stop. Microsoft is not a company that blows up on liquidity or leverage; a price stop would only guarantee you sell at the best price. Use a "thesis stop": if any one of the three disproof conditions (see thesis tracking) is met, trim.
 
 This discipline sounds soft, but it is in fact harder — a price stop only requires you to read candlesticks; a thesis stop requires you to read financial statements.
 
@@ -40,19 +40,19 @@ This discipline sounds soft, but it is in fact harder — a price stop only requ
 
 Microsoft's correlation structure is unusual: it is simultaneously a software stock, a cloud stock and an AI infrastructure stock.
 
-- With Nvidia, AMD and Broadcom: positive correlation of 0.6–0.7. Microsoft's capex is their revenue — two sides of the same coin.
+- Versus Nvidia, AMD and Broadcom: positive correlation of 0.6–0.7. Microsoft's capex is their revenue — two sides of the same coin.
 
-- With Amazon and Alphabet: positive correlation above 0.7. All three share the "AI capex" narrative and rise and fall together.
+- Versus Amazon and Alphabet: positive correlation above 0.7. All three share the "AI capex" narrative and rise and fall together.
 
-- With Apple and steady-state consumer names such as Coca-Cola: low correlation of 0.2–0.3. This sleeve stabilizes the portfolio.
+- Versus Apple and steady-state consumer names such as Coca-Cola: low correlation of 0.2–0.3. This sleeve stabilizes the portfolio.
 
-- With A-shares and Hong Kong stocks: low correlation. But if the portfolio already holds China internet AI names (Alibaba, Tencent), note that an "AI narrative drawdown" would hit both sides at once.
+- Versus A-shares and Hong Kong stocks: low correlation. But if the portfolio already holds China internet AI names (Alibaba, Tencent), an "AI narrative drawdown" would hit both sides at once.
 
 ## If the portfolio already holds the AI chain, size the exposure first
 
-Many investors buying Microsoft already hold Nvidia, AMD, TSMC or a cloud-provider ETF. At that point, buying Microsoft is not "adding a position" — it is "leveraging a bet on the same thing."
+Many investors buying Microsoft already own Nvidia, AMD, TSMC or a cloud-provider ETF. At that point Microsoft is not "adding a position" — it is "leveraging a bet on the same thing."
 
-A rough method: sum the market value of all "AI infrastructure"-related holdings and see what share of the portfolio they represent. If that is already above 25%, Microsoft's 2% should come out of that 25%, not be added on top. Because when the AI capex narrative collapses, these holdings fall together — correlations rise in a selloff, the common trap of every diversification strategy.
+A rough method: sum the market value of all "AI infrastructure"-related holdings to see what share of the portfolio they represent. If that is already above 25%, Microsoft's 2% should come out of that 25%, not be added on top. Because when the AI capex narrative collapses, these holdings fall together — correlations rise in a selloff, the common trap of every diversification strategy.
 
 ## The discipline of rebalancing
 
@@ -62,8 +62,8 @@ The third rule runs most against human nature, but it is the most useful. With a
 
 ## Sources
 
-- Microsoft FY2026Q4 and full-year results, released after the market close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
+- Microsoft FY2026Q4 and full-year results, released after the close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
 - Microsoft FY2026Q4 earnings call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
-- Citi lifted its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026); the post-earnings sell-side average target sits at about USD 561
+- Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561
 - stockanalysis.com/stocks/msft/financials/ (quarterly income statement and free cash flow, through FY2026Q4); share price and 52-week range as of the 2026/07/31 close

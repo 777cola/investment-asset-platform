@@ -21,7 +21,7 @@ Data source: Xiaomi 2026Q3 results announcement (2026/11/24) and earnings call; 
 | Adjusted net margin | 4.6% | 5.7% | 10.0% | -5.4pct | -1.1pct |
 | R&D investment (approx.) | Above 90 | 92 | Approximately 77 | +17% or more | Broadly flat |
 
-> For each company in 2025Q3, figures are back-solved from the announced YoY growth rates: revenue ÷0.948, net profit ÷0.316, adjusted net profit ÷0.432, gross profit = 1,131.2×22.9%. R&D is stated approximately as "above RMB 9 billion" (Q2 was RMB 9.2 billion, +18.9% YoY); the company did not disclose a precise Q3 figure in the summary.
+> For each company in 2025Q3, figures are back-solved from the announced YoY growth rates: revenue ÷0.948, net profit ÷0.316, adjusted net profit ÷0.432, and gross profit = 1,131.2×22.9%. R&D is given only as "above RMB 9 billion" (Q2: RMB 9.2 billion, +18.9% YoY); the company disclosed no precise Q3 figure in the summary.
 
 ## Segment (RMB 100 million / vehicles / RMB 10,000)
 
@@ -34,7 +34,7 @@ Data source: Xiaomi 2026Q3 results announcement (2026/11/24) and earnings call; 
 | Smartphone × AIoT revenue | Approximately 836 | 840.26 | Approximately 841 | Year-on-year -0.6%, month-on-month -0.5% |
 | Other income | Around 7 | Around 7 | Approximately 7 | Broadly flat |
 
-> Derive automotive revenue of RMB 22.9 billion from "-19% YoY", using a 2025Q3 base of approximately RMB 28.3 billion (public figure). Phone × AIoT revenue = total revenue − automotive − others (derived, not the original segment table figure). Average selling price per vehicle = segment revenue ÷ deliveries. 2025Q3 automotive deliveries taken at approximately 108,800 units, broadly flat with 2026Q3.
+> Derive automotive revenue of RMB 22.9 billion from "-19% YoY" on a 2025Q3 base of approximately RMB 28.3 billion (public figure). Phone × AIoT revenue = total revenue − automotive − others (derived, not the original segment table figure). Average selling price per vehicle = segment revenue ÷ deliveries. 2025Q3 automotive deliveries taken at approximately 108,800 units, broadly flat with 2026Q3.
 
 ## Unit economics (estimated, to gauge profit per vehicle sold)
 
@@ -42,16 +42,16 @@ Data source: Xiaomi 2026Q3 results announcement (2026/11/24) and earnings call; 
 |---|---|---|
 | Average revenue per vehicle | Approximately RMB 211,000 (RMB 21.1 million) | RMB 22.9 billion ÷ 10.88 million vehicles |
 | Gross profit per bike | About RMB 4.6 million | Back-solve from the segment gross margin of 21.5%–22% |
-| Operating profit per bike | Approximately RMB 5,000 | Segment operating profit of approximately RMB 500 million ÷ 10.88 |
+| Operating profit per bike | Approximately RMB 5,000 | Segment operating profit of approximately RMB 500mn ÷ 10.88 |
 | Operating cost per bike | Approximately RMB 41,000 (RMB 41,000) | Gross profit per bike − operating profit per bike |
 | R&D expense ratio | 8.4% | RMB 9 billion ÷ RMB 107.239 billion |
 | Net profit per RMB 100 of revenue | RMB 3.6 | 38.76 ÷ 1,072.39 |
 
-> All figures are arithmetic estimates: the company has not disclosed the automotive segment's gross margin or absolute operating profit. Per-vehicle gross and operating profit are back-solved from directional disclosure on the segment reaching profitability, with error potentially as wide as ±50%, and are intended only to gauge magnitude.
+> All figures are arithmetic estimates. Xiaomi has not disclosed the automotive segment's gross margin or absolute operating profit; per-vehicle gross and operating profit are back-solved from directional disclosure that the segment reached profitability. Error may be as wide as ±50%, and the figures are intended only to gauge magnitude.
 
-## Layer one: the revenue mix is shifting, but the top line cannot hold it up
+## Layer one: revenue mix is shifting, but the top line cannot hold it up
 
-Total revenue RMB 107.24 billion, -5.2% YoY, -1.5% QoQ. By segment: automotive about RMB 22.9 billion (-19%), smartphones × AIoT about RMB 83.6 billion (-0.6%), other about RMB 0.7 billion. Automotive, not smartphones, is the real drag — the first time this has happened in 2026.
+Total revenue RMB 107.24 billion, -5.2% YoY and -1.5% QoQ. By segment: automotive about RMB 22.9 billion (-19%), smartphones × AIoT about RMB 83.6 billion (-0.6%), other about RMB 0.7 billion. Automotive, not smartphones, is the real drag — the first time this has happened in 2026.
 
 Why it matters. Xiaomi's 2024–2025 growth story rested entirely on automotive, with the segment up more than 30% YoY each quarter and masking the decline in smartphones. In Q3 2026 the roles reversed: automotive -19%, smartphones roughly flat, and total revenue only -5.2%. The "automotive drives growth" narrative ends this year, and the company has entered a phase of defending all four businesses at once.
 
@@ -59,11 +59,11 @@ Revenue quality sends another signal: 0.8% above consensus. That sounds like goo
 
 ## Layer two: gross margin — the whole story is here
 
-Blended gross margin was 20.2%, down 2.7pp from 22.9% a year earlier, with gross profit falling RMB 4.24 billion in revenue terms. The cause of this shortfall is singular and exogenous: memory price increases.
+Blended gross margin was 20.2%, down 2.7pp from 22.9% a year earlier, with gross profit falling RMB 4.24 billion in revenue terms. The shortfall has a single, exogenous cause: memory price increases.
 
-In early 2026, DRAM contract prices rose 60%–70% and NAND by more than 100%, with memory accounting for 15%–25% of a phone's BOM. Xiaomi responded on three fronts: pre-building inventory to lock in prices, annual supply-chain cost reductions, and price increases on some models. All three were deployed, yet 2.7pp were still lost — showing that the magnitude of the price increases exceeded what any handset maker could absorb. Transsion and Honor also saw gross margins decline over the same period; this is not a Xiaomi-specific operating problem.
+In early 2026, DRAM contract prices rose 60%–70% and NAND by more than 100%, with memory accounting for 15%–25% of a phone's BOM. Xiaomi responded on three fronts: pre-building inventory to lock in prices, annual supply-chain cost reductions, and price increases on some models. All three were deployed, yet 2.7pp were still lost — evidence that the magnitude of the price increases exceeded what any handset maker could absorb. Transsion and Honor also saw gross margins decline over the same period, so this is not a Xiaomi-specific operating problem.
 
-One sequential detail stands out: Q3 gross margin of 20.2% was 0.4pp higher than Q2's 19.8%, with gross profit edging up from RMB 21.57 billion to RMB 21.66 billion. The reason is a sequential recovery in the automotive segment's gross margin (as annual supply-chain cost reductions landed), which offset the continued decline in handsets. The read-across: handsets have not yet bottomed, but the automotive improvement is real.
+One sequential detail stands out: Q3 gross margin of 20.2% was 0.4pp higher than Q2's 19.8%, with gross profit edging up from RMB 21.57 billion to RMB 21.66 billion. The driver was a sequential recovery in the automotive segment's gross margin as annual supply-chain cost reductions landed, which offset the continued decline in handsets. The read-across: handsets have not yet bottomed, but the automotive improvement is real.
 
 ## Layer 3: Costs and profit — R&D intact, store expansion underway
 
@@ -77,9 +77,9 @@ Net profit was RMB 3.876 billion, -68.4% YoY and RMB 1.008 billion below adjuste
 
 ## Layer four: cash flow and balance sheet — the murkiest layer
 
-This layer carries the least information. The company does not disclose quarterly operating cash flow in its summary, so only semi-annual data is available for reference: in 1H26, operating cash flow coverage of net profit fell below 1x as memory stockpiling converted cash into inventory.
+This layer carries the least information. The company does not disclose quarterly operating cash flow in its summary, so only semi-annual data is available: in 1H26, operating cash flow coverage of net profit fell below 1x as memory stockpiling converted cash into inventory.
 
-The balance sheet is clean: interest-bearing debt is minimal, the company holds net cash, and interest coverage is well above 10x. Even if profit continues to decline in 2027, there is no solvency risk—one of the grounds for "watching" rather than "avoiding."
+The balance sheet is clean—interest-bearing debt is minimal, the company holds net cash, and interest coverage is well above 10x. Even if profit continues to decline in 2027, there is no solvency risk—one of the grounds for "watching" rather than "avoiding."
 
 Inventory is the real concern. Stockpiling ahead to lock in costs is the right call, but if memory prices fall back in 2027, this batch of high-cost inventory will require impairment provisions. Rough estimate: if memory-related inventory accounts for 30% of the total and prices fall 20%, the potential impairment is RMB 3–5 billion, equivalent to one quarter's net profit. This can only be verified once the annual report's inventory breakdown is available.
 
@@ -93,7 +93,7 @@ Inventory is the real concern. Stockpiling ahead to lock in costs is the right c
 
 ## Appendix: What actually changed in the quarter, QoQ
 
-The YoY comparison is distorted by last year's base; the QoQ view better reveals the trend. Revenue RMB 108.922 billion → RMB 107.239 billion (-1.5%), gross profit RMB 21.57 billion → RMB 21.66 billion (+0.4%), gross margin 19.8% → 20.2% (+0.4pct), yet adjusted net profit RMB 6.219 billion → RMB 4.884 billion (-21.5%). Gross profit up slightly while net profit falls sharply — the problem is not on the production side but in expenses and investments.
+The YoY comparison is distorted by last year's base; the QoQ view better reveals the trend. Revenue fell from RMB 108.922 billion to RMB 107.239 billion (-1.5%) and gross profit rose from RMB 21.57 billion to RMB 21.66 billion (+0.4%), with gross margin up 0.4pct to 20.2% from 19.8%, yet adjusted net profit dropped from RMB 6.219 billion to RMB 4.884 billion (-21.5%). Gross profit up slightly while net profit falls sharply — the problem is not on the production side but in expenses and investments.
 
 Work it backwards: gross profit rose RMB 0.09 billion while adjusted net profit fell RMB 1.335 billion; the RMB 1.425 billion in between is the swing in expenses, tax and minority interests. R&D was roughly flat (above RMB 9 billion vs RMB 9.2 billion), so the increase sits mainly in selling expenses (auto store expansion) and taxes. A textbook quarter of scale expanding while efficiency lags.
 
@@ -103,9 +103,9 @@ The net profit line is more dramatic QoQ: RMB 9.463 billion → RMB 3.876 billio
 
 - Xiaomi Corporation Q3 2026 results announcement (HKEX, released after market close on 24 November 2026)
 - Xiaomi 2026Q3 Earnings Call Transcript (2026/11/24, remarks by Lu Weibing and Alain Lam)
-- Yicai: Xiaomi Q3 revenue RMB 107.2bn, adjusted net profit RMB 4.88bn (2026/11/25)
-- Cailianshe: Memory price rises squeeze smartphone gross margin; Xiaomi EV delivers first quarterly profit (2026/11/25)
+- Yicai: Xiaomi Q3 revenue RMB 107.2bn; adjusted net profit RMB 4.88bn (2026/11/25)
+- Cailianshe: memory price inflation squeezes smartphone gross margin; Xiaomi EV posts first quarterly profit (2026/11/25)
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741 billion shares, based on the share capital disclosed in the company's Q3 2026 announcement
+- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement

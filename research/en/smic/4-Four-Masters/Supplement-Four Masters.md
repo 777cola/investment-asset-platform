@@ -6,7 +6,7 @@
 
 ## Notes
 
-The fourth paragraph is a framework-based projection, not a statement by the author. TSMC's 2022 position and valuation range follow publicly reported figures. SMIC's ROE is a rough calculation: 2025 net profit attributable to shareholders of USD 685 million ÷ period-end equity attributable to shareholders of about USD 25 billion. The target price uses the price-to-book method because 2026 depreciation of nearly USD 5 billion makes net profit unrepresentative; net assets per share of RMB 20.19 is on the 2026Q1 A-share reporting basis.
+The fourth paragraph is a framework-based projection, not a statement by the author. TSMC's 2022 position and valuation range are based on publicly reported figures. SMIC's ROE is a rough calculation: 2025 net profit attributable to shareholders of USD 685 million ÷ period-end equity attributable to shareholders of about USD 25 billion. The target price uses the price-to-book method because 2026 depreciation of nearly USD 5 billion makes net profit unrepresentative; net assets per share of RMB 20.19 is on the 2026Q1 A-share reporting basis.
 
 ## Three-scenario valuation (12 months, P/B method)
 
@@ -14,7 +14,7 @@ The fourth paragraph is a framework-based projection, not a statement by the aut
 |---|---|---|---|
 | Pessimistic | Price hikes peak in 2027, depreciation keeps climbing, 2027 net profit RMB 10 billion, 4x PB | ¥88 | -30% |
 | Neutral | Full capacity sustained, ASP rising 5% annually, 2027 net profit RMB 15 billion, 5.5x PB | ¥120 | -5% |
-| Optimistic | Domestic substitution accelerating, with price hikes ahead of consensus; 2027 net profit of RMB 18bn, 7x P/B | ¥155 | +23% |
+| Optimistic | Domestic substitution accelerating; price hikes ahead of consensus; 2027 net profit of RMB 18bn, 7x P/B | ¥155 | +23% |
 
 > Net asset value per share RMB 20.19 (2026Q1). Net profit is our rough estimate, derived from Q1 growth and company guidance; it is neither company guidance nor sell-side consensus (2026 consensus: RMB 6.255 billion).
 
@@ -27,7 +27,7 @@ The fourth paragraph is a framework-based projection, not a statement by the aut
 | H-share valuation comparison | The H-share price of HKD 66.20 converts to RMB 57.2, implying an A/H premium of 121% | ¥57 | -55% |
 | Sell-side target price | A-share average across 8 institutions: RMB 160.14 (May 2026 basis) | ¥160 | +27% |
 
-> Absolute and relative valuation account for the first three lines; the fourth is the sell-side consensus target price — the only method that supports the current price and the only one that factors in 2028 capacity.
+> Absolute and relative valuation account for the first three lines. The fourth is the sell-side consensus target price — the only method that supports the current price, and the only one that factors in 2028 capacity.
 
 ## Duan Yongping: who ultimately captures the economics of this business?
 
@@ -43,9 +43,9 @@ So his conclusion is roughly this: a good asset, a hard business, waiting for a 
 
 Buffett would concede this is the kind of asset he likes: capacity that cannot be replicated, long customer qualification cycles, government backing. His Q3 2022 purchase of TSMC ADRs rested on the same logic — roughly 13–15x P/E and 3x P/B at the time, with TSMC's ROE at 30%.
 
-Apply the same yardstick to SMIC: ROE 2.7%, P/B 6.3x. Run it through his framework — a company with long-term ROE of 3% warrants a fair P/B of roughly 1.5x; to justify 6.3x, you must assume ROE triples to 20% within three years. That assumption may prove right, but it is not a margin of safety — it is optimism.
+Apply the same yardstick to SMIC: ROE 2.7%, P/B 6.3x. Run it through his framework and a company with long-term ROE of 3% warrants a fair P/B of roughly 1.5x; to justify 6.3x, you must assume ROE triples to 20% within three years. That assumption may prove right, but it is not a margin of safety — it is optimism.
 
-He would also fixate on depreciation. Depreciation is real cash outlay brought forward, not an accounting game — 2026 depreciation of USD 5 billion is 6x 2025 net profit. When depreciation dominates a company's income statement, the P/E ratio loses its meaning, and he never pays for "profits that haven't happened yet."
+He would also fixate on depreciation, which is real cash outlay brought forward, not an accounting game — 2026 depreciation of USD 5 billion is 6x 2025 net profit. When depreciation dominates a company's income statement, the P/E ratio loses its meaning, and he never pays for "profits that haven't happened yet."
 
 He held TSMC for just two quarters before selling, and the reason was not valuation but geopolitical risk. SMIC's geopolitical risk exceeds TSMC's, and its valuation is twice as expensive — put the two together, and Buffett would not hesitate.
 
@@ -61,15 +61,15 @@ Munger would say: of these three, the first two require waiting, and the third i
 
 ## Li Lu: Who holds pricing power in a civilisation-scale shift
 
-Li Lu would assign it the highest strategic rating. Semiconductor localisation is not a cycle but a two-decade structural realignment: China imports over USD 300 billion of chips annually, domestic manufacturing self-sufficiency remains low, and SMIC is the only node on this chain with scale capacity. Such a position has historically captured excess profit—TSMC grew exactly this way in the 1980s.
+Li Lu would give it the highest strategic rating. Semiconductor localisation is not a cycle but a two-decade structural realignment: China imports over USD 300 billion of chips a year, domestic manufacturing self-sufficiency remains low, and SMIC is the only player in the chain with scale capacity. Positions like this have historically captured excess profit—TSMC grew in exactly this way in the 1980s.
 
-But he would press one question: does the excess profit go to the company, or to the state? If prices are regulated, capacity expansion follows state planning, and profit must be reinvested, then "industry success" and "shareholder returns" will diverge for a long time. He bought BYD because he was betting on the product of the entrepreneur and the industry's upside; SMIC's management are not entrepreneurs but executors, which his framework discounts.
+But he would press one question: does the excess profit accrue to the company, or to the state? If prices are regulated, capacity expansion follows state planning and profit must be reinvested, then industry success and shareholder returns will diverge for a long time. He bought BYD because he was betting on the entrepreneur's product and the industry's upside; SMIC's management are not entrepreneurs but executors, a distinction his framework discounts.
 
-His approach is typically to buy the segment where "the industry succeeds and shareholders get paid": wait for the company to start paying dividends, wait for free cash flow to turn positive, wait for capex as a share of revenue to fall from 87% to below 50%. Until those three signals appear, he would concede this is a good company but would not pay 205x P/E for a "national project."
+His approach is typically to buy the segment where the industry succeeds and shareholders get paid: wait for the company to start paying dividends, wait for free cash flow to turn positive, wait for capex as a share of revenue to fall from 87% to below 50%. Until those three signals appear, he would concede this is a good company but would not pay 205x P/E for a national project.
 
 ## A realistic choice: if you really want to buy, A-shares or H-shares?
 
-All four say "wait," but for those already holding A-shares the question is more concrete: for the same SMIC, the A-share trades at RMB 126.25 against HKD 66.20 (RMB 57.2) for the H-share — a 121% premium. Why not switch into the H-share?
+All four say "wait," but for those already holding A-shares the question is more concrete: the same SMIC trades at RMB 126.25 in A-shares against HKD 66.20 (RMB 57.2) in H-shares — a 121% premium. Why not switch into the H-share?
 
 The case for switching is hard-nosed. Same shares, same rights, same financials, same dividend policy (no dividend at all); what the H-share collects each year is a price discount, not compensation for risk. Historically the premium has ranged between 50% and 150%, so "twice as expensive" is the norm rather than a one-off mispricing — but at 121% it sits toward the upper end of the range, with more room down than up.
 
@@ -79,7 +79,7 @@ The compromise: if you can only buy A-shares, write the 121% premium into your e
 
 ## The neutral scenario already sits below the current price
 
-The probability-weighted expected return across the three scenarios is negative. Applying weights of 30% pessimistic, 50% neutral and 20% optimistic: 0.3×(-30%) + 0.5×(-5%) + 0.2×(+23%) = -6.9%. This is less a precise forecast than a judgment on magnitude — 23% upside against 30% downside, odds below 1:1.3, with the probability distribution clearly skewed to the downside.
+The probability-weighted expected return across the three scenarios is negative: applying weights of 30% pessimistic, 50% neutral and 20% optimistic gives 0.3×(-30%) + 0.5×(-5%) + 0.2×(+23%) = -6.9%. This is less a precise forecast than a judgment on magnitude — 23% upside against 30% downside, odds below 1:1.3, with the distribution clearly skewed to the downside.
 
 The optimistic scenario requires three conditions to hold simultaneously: price increases extending into 2027, depreciation growth peaking in 2027, and the A/H premium not converging. Two of the three lie outside the company's control. The neutral scenario requires only "full-load utilization sustained + 5% ASP growth per year"; even on such mild assumptions the target price sits 5% below the current price, implying the current price already discounts optimism beyond the neutral scenario.
 
@@ -87,7 +87,7 @@ The optimistic scenario requires three conditions to hold simultaneously: price 
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

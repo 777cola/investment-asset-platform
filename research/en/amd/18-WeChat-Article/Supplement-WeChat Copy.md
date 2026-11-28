@@ -26,9 +26,9 @@ In one sentence, this earnings report: the money was genuinely earned, and earne
 
 ## Part Two: So why is it still falling?
 
-The market is not buying this quarter's USD 11.5 billion; it is buying the doubling in 2027. And that doubling will only show up in the financials in Q4 this year and Q1 next year.
+The market is not paying for this quarter's USD 11.5 billion; it is paying for the doubling in 2027. And that doubling will only show up in the financials in Q4 this year and Q1 next year.
 
-The more direct reason is expectations. The day before the earnings release, the stock had already risen 7% as some funds bet ahead of the print; the next day it fell 7%, giving back the entire gain. Nothing changed at the company between the rise and the fall — what changed was who holds the stock at what price.
+The more direct driver is expectations. The day before the earnings release, the stock had already risen 7% as some funds positioned ahead of the print; the next day it fell 7%, giving back the entire gain. Nothing changed at the company between the rise and the fall — what changed was who holds the stock at what price.
 
 One detail worth remembering: on the day Nvidia reported in May, AMD rose 8.1%; in August, when its own results came in above consensus, it fell 7% instead. The same good news produces opposite reactions at different valuations. In May, AMD traded at 90x earnings; in August, at 125x.
 
@@ -38,7 +38,7 @@ Another comparison: AMD's data center revenue was USD 6.7 billion, versus Nvidia
 
 A 125x P/E means paying USD 125 for every USD 1 of annual earnings. That price is justified in only one case: profits growing at a high rate for several years running.
 
-AMD's problem is that its growth is not up to AMD. It sells "the second option after Nvidia," and customers buy for three reasons — 20% cheaper, half the lead time, and a second-source policy — none of which is "because it is better."
+AMD's problem is that its growth is not up to AMD. It sells as "the second option after Nvidia," and customers buy for three reasons — 20% cheaper, half the lead time, and a second-source policy — none of which is "because it is better."
 
 Nvidia's gross margin is 74.9%; AMD's is 56%. The 19-point gap reflects pricing power, not manufacturing efficiency. Whoever holds pricing power holds the profit.
 
@@ -46,9 +46,9 @@ One harder fact: the company says "data center revenue doubles" and also says "E
 
 ## Part Four: What price is worth waiting for
 
-We ran three scenarios. Bear case: share stays in the single digits, 2027 EPS of USD 12, 20x multiple, USD 240. Base case: the doubling materializes but the multiple compresses, EPS of USD 19, 25x, USD 475. Bull case: upside surprise, EPS of USD 24, 30x, USD 720.
+We ran three scenarios. Bear case: share stays in the single digits, 2027 EPS of USD 12 at a 20x multiple, implying USD 240. Base case: the doubling materialises but the multiple compresses, EPS of USD 19 at 25x, implying USD 475. Bull case: upside surprise, EPS of USD 24 at 30x, implying USD 720.
 
-Weighted at 35%, 45% and 20%, the expected price is USD 442, 8.6% below the current price. The upside requires a 49% gain and needs the company to beat its own targets; the downside requires a 50% drop and only needs the industry to normalize. At those odds, this is not a position to size up.
+Weighted at 35%, 45% and 20%, the expected price is USD 442, 8.6% below the current price. The upside requires a 49% gain and needs the company to beat its own targets; the downside requires a 50% drop and only needs the industry to normalise. At those odds, this is not a position to size up.
 
 Our conclusion is therefore watch, not avoid. The execution deserves a place on the watchlist: Lisa Su's twelve years, exiting manufacturing, acquiring Xilinx, betting on chiplet, winning OpenAI's 6GW and Anthropic's 2GW — every step right. What it lacks is not capability but position.
 
@@ -58,7 +58,7 @@ One risk not to overlook: customer concentration. The top five customers account
 
 ## Conclusion
 
-Final word: AMD made money this quarter, but has not yet earned its position. At 125x, you are paying for "the position will change" — and a change in position cannot be verified by any earnings report.
+Final word: AMD made money this quarter, but has not yet earned its position. At 125x, you are paying for "the position will change" — and no earnings report can verify a change in position.
 
 Wait for USD 350, or wait for MI450 revenue. Until then, the best move is to do nothing.
 
@@ -68,4 +68,4 @@ Wait for USD 350, or wait for MI450 revenue. Until then, the best move is to do 
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

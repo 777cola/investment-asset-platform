@@ -6,7 +6,7 @@
 
 ## Notes
 
-Names and tenure dates are drawn from Samsung Electronics executive appointment announcements and corporate governance reports. The 2017 bribery case ruling, the 2021 parole, the 2022 special pardon and the February 2025 acquittal on appeal are all matters of public judicial record, while the KRW 10 trillion buyback plan of November 2024 and the policy of no less than KRW 9.8 trillion in dividends for 2024–2026 are company announcements.
+Names and tenure dates are drawn from Samsung Electronics executive appointment announcements and corporate governance reports. The 2017 bribery ruling, the 2021 parole, the 2022 special pardon and the February 2025 acquittal on appeal are all matters of public judicial record; the KRW 10 trillion buyback plan of November 2024 and the policy of no less than KRW 9.8 trillion in dividends for 2024–2026 are company announcements.
 
 Shareholding and compensation: the company discloses only the combined amount for its top five compensated executives, not individual figures, so this table uses qualitative descriptions rather than specific numbers.
 
@@ -16,7 +16,7 @@ First-half 2026 net profit of KRW 118.7 trillion and a full-year payout ratio of
 
 | Name | Position | Tenure | Background and responsibilities | Shareholding/compensation (public disclosure basis) |
 |---|---|---|---|---|
-| Lee Jae-yong | Chairman | Took office in October 2022 | Joined in 1991; led the 2016 Harman acquisition and the 2021 US trip that finalised the Taylor plant | Direct stake below 1%; control derives from the Samsung C&T—Samsung Life—Samsung Electronics ownership chain |
+| Lee Jae-yong | Chairman | Took office in October 2022 | Joined in 1991; led both the 2016 Harman acquisition and the 2021 US trip that finalised the Taylor plant | Direct stake below 1%; control derives from the Samsung C&T—Samsung Life—Samsung Electronics ownership chain |
 | Jeon Young-hyun | Head of the DS Division (Vice Chairman) | Took office in May 2024 | Rose from the memory business, the former head of the Future Technology Research Institute and the executive directly responsible for the HBM catch-up | Executive ownership is below 1% in every case, and compensation is not disclosed separately |
 | Lu Taiwen | Head of MX Division (President) | From 2020 onward | Rose through the mobile phone business, overseeing the Galaxy S/A/Z product lines | Same as above |
 | Park Xuekui | CFO (President) | From 2024 onward | Finance background; oversees capital allocation and shareholder return policy | Same as above |
@@ -25,7 +25,7 @@ First-half 2026 net profit of KRW 118.7 trillion and a full-year payout ratio of
 
 ## Lee Jae-yong: the man who sets direction, not the man who runs the day-to-day
 
-Lee Jae-yong formally became chairman in October 2022, after effectively running the company for a decade as vice chairman. He does not run day-to-day operations—professional managers across the three divisions handle those—but owns two things: sign-off on major capital expenditure, and external relations (the US government, customers, labour unions).
+Lee Jae-yong formally became chairman in October 2022, after effectively running the company for a decade as vice chairman. He does not run day-to-day operations—professional managers across the three divisions handle those—but he owns two things: sign-off on major capital expenditure, and external relations (the US government, customers, labour unions).
 
 The 2021 US trip that secured the Taylor fab, the post-2024 ramp-up of dedicated HBM lines and the 2026 push into 2nm were all decided at chairman level. Such decisions share three traits—long cycles, large sums and no way to measure them by quarterly results—so one person must own them. That is the rationale for the chairman system: memory-industry capex demands the courage to bet against the cycle, whereas professional managers are typically appraised on a one-year horizon.
 
@@ -33,15 +33,15 @@ The risk sits in the same place. The flipside of the chairman system is that no 
 
 ## Jeon Young-hyun and the 2026 correction
 
-Jun Young-hyun took over as head of the DS division in May 2024, replacing Kye Hyun Kyung. The leadership change came against a backdrop of Samsung trailing SK hynix comprehensively on HBM3E qualification, with Nvidia orders going almost entirely to its rival. In the 18 months after the change, Samsung lifted its HBM share from just over 20% to 33% and became the first to mass-produce HBM4.
+Jun Young-hyun took over as head of the DS division in May 2024, replacing Kye Hyun Kyung. The leadership change came with Samsung trailing SK hynix comprehensively on HBM3E qualification and Nvidia orders going almost entirely to its rival. In the 18 months since, Samsung has lifted its HBM share from just over 20% to 33% and become the first to mass-produce HBM4.
 
-He got three things right. First, he elevated HBM yield improvement from a divisional project to a company-wide one, giving HBM priority on R&D resources. Second, he changed the qualification process from "complete internal validation, then send to the customer" to "parallel validation with the customer", compressing the cycle from 12 months to 8. Third, he traded capacity for trust — expanding HBM-dedicated lines as the customer requested first, then negotiating price.
+He got three things right. First, he elevated HBM yield improvement from a divisional project to a company-wide one, giving HBM priority on R&D resources. Second, he moved the qualification process from "complete internal validation, then send to the customer" to "parallel validation with the customer", compressing the cycle from 12 months to 8. Third, he traded capacity for trust — expanding HBM-dedicated lines as the customer requested first, then negotiating price.
 
 But note: the cost of this playbook is front-loaded capex. Investment in HBM-dedicated lines is booked intensively in 2025–2026, and depreciation will weigh on profit in 2027–2028. If prices turn down by then, this round of capacity expansion will become a burden.
 
 ## Capital allocation: buybacks, dividends and capacity expansion
 
-Samsung's capital allocation breaks into three lines. The first is capacity expansion: Pyeongtaek P4/P5, the Taylor fab's 2nm line and dedicated HBM lines. Equipment investment in 2026 is the highest in its history, aimed at "grabbing share with the cost advantage of a downcycle." This line determines competitiveness over the next five years, and it also determines current free cash flow.
+Samsung's capital allocation breaks into three lines. The first is capacity expansion: Pyeongtaek P4/P5, the 2nm line at the Taylor fab and dedicated HBM lines. Equipment investment in 2026 is the highest in its history, aimed at "grabbing share with the cost advantage of a downcycle." This line determines competitiveness over the next five years, and it also determines current free cash flow.
 
 The second is shareholder returns: in November 2024 the company announced a KRW 10 trillion buyback (including share cancellation) and committed to annual dividends of no less than KRW 9.8 trillion for 2024-2026. The problem is that this is a "fixed amount that does not float with profit": on 2024 net profit of KRW 34 trillion the payout ratio was 29%, while on net profit of KRW 118.7 trillion in the first half of 2026 the full-year payout ratio falls to 4%.
 
@@ -71,7 +71,7 @@ The other thread is the professional-manager system. Samsung's three division he
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

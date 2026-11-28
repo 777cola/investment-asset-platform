@@ -13,12 +13,12 @@ Assumptions are the report's own, not company guidance. Sources: 2026Q3 results 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
 | Online marketing decline narrows to within -10% in the first half of 2027 | Marketing segment -22% this quarter; AI-native marketing RMB 2.4 billion, -15% | Quarterly online marketing YoY | Weakening |
-| AI cloud revenue to reach RMB 50 billion in 2027, approaching break-even | RMB 8.2 billion per quarter, +94%, GPU cloud +191% | Cloud segment revenue and segment operating profit | Partially validated |
-| Net cash conversion into shareholder returns via dividends and stepped-up buybacks | USD 373 million buyback; dividend "expected to be announced before year-end" | Dividend announcement amount, buyback mandate size | Unverified |
+| AI cloud revenue to reach RMB 50 billion in 2027, nearing break-even | RMB 8.2 billion per quarter, +94%, GPU cloud +191% | Cloud segment revenue and segment operating profit | Partially validated |
+| Net cash conversion into shareholder returns through dividends and stepped-up buybacks | USD 373 million buyback; dividend "expected to be announced before year-end" | Dividend announcement amount, buyback mandate size | Unverified |
 | Gross margin held above 30% | 35.4%; depreciation and amortization at 9% of revenue | Gross margin, depreciation/revenue ratio | Holds for now |
-| Baidu Apollo Go to reach per-vehicle break-even in 3–5 cities by 2027 | 30 cities, 390 million km cumulative; safety officers remain mandatory, with a human-to-vehicle ratio no lower than 1:3 | Cost per ride, safety driver-to-vehicle ratio | Unverified |
+| Baidu Apollo Go to reach per-vehicle break-even in 3–5 cities by 2027 | 30 cities and 390 million km cumulative; safety officers remain mandatory, with a human-to-vehicle ratio no lower than 1:3 | Cost per ride, safety driver-to-vehicle ratio | Unverified |
 
-> Assumptions are the report's own, not company guidance. Status definitions: Confirmed (target met), Partially validated (direction correct but magnitude insufficient), Weakening (contrary to assumption), Not yet validated (data not yet available).
+> Assumptions are the report's own, not company guidance. Status definitions: Confirmed (target met), Partially validated (direction correct, magnitude insufficient), Weakening (contrary to assumption), Not yet validated (data not yet available).
 
 ## Assumption 1: narrowing decline in advertising — the most critical assumption, now weakening
 
@@ -26,17 +26,17 @@ This is the foundation of the entire thesis. The logic is simple: as long as the
 
 The evidence now points the other way: online marketing -22%, AI-native marketing -15%. The company frames the latter as "the advertising format of the AI era," yet it is falling too, which shows the decline reflects a shrinking total inventory of ad slots rather than ad-spend pacing. Status: weakening. The next checkpoint is the Q4 earnings report in February 2027.
 
-## Assumption 2 and Assumption 4: cloud growth continues, and gross margin holds up
+## Assumption 2 and Assumption 4: cloud growth continues and gross margin holds
 
-Hypothesis two (AI cloud at RMB 50 billion in 2027, near break-even) is the only one currently "pointed in the right direction." At RMB 8.2 billion/quarter, +94%, or RMB 32.8 billion annualized, getting to RMB 50 billion by 2027 requires average growth of only about 40% over the next four quarters—a low bar. The hard part is "near break-even": the cloud segment's operating profit has never been disclosed separately, and this is the biggest information gap.
+Hypothesis two (AI cloud at RMB 50 billion in 2027, near break-even) is the only one currently "pointed in the right direction." At RMB 8.2 billion/quarter, +94%, or RMB 32.8 billion annualized, reaching RMB 50 billion by 2027 requires average growth of just ~40% over the next four quarters—a low bar. The hard part is "near break-even": the cloud segment's operating profit has never been disclosed separately, and this is the biggest information gap.
 
-Hypothesis four (gross margin holding at 30%) holds for now, at 35.4% this quarter. But depreciation and amortization is RMB 2.8 billion, 9% of revenue, while capex is RMB 29.2 billion annualized, so depreciation will keep rising over the next 8–12 quarters. The gross margin cushion is only 5 percentage points; two more quarters of decline could break 30%. This hypothesis requires tracking the depreciation-to-revenue ratio every quarter.
+Hypothesis four (gross margin holding at 30%) holds for now, at 35.4% this quarter. But D&A is RMB 2.8 billion, 9% of revenue, while capex is RMB 29.2 billion annualized, so depreciation will keep rising over the next 8–12 quarters. The gross margin cushion is only 5pp; two more quarters of decline could break 30%. This hypothesis requires tracking the depreciation-to-revenue ratio every quarter.
 
 ## Assumption 3 and Assumption 5: two "unverified" options
 
-Assumption three (converting net cash into shareholder returns) offers the most direct route to a re-rating, but is also the most uncertain. The USD 373 million buyback amounts to less than 2% of market cap, and the first dividend appears only in media citations, with no company announcement. Whether this assumption holds determines whether the HKD 85 base-case target is achievable — absent a dividend, the SOTP discount will persist.
+Assumption three — converting net cash into shareholder returns — offers the most direct route to a re-rating, but is also the most uncertain. The USD 373 million buyback amounts to less than 2% of market cap, and the first dividend appears only in media citations, with no company announcement. Whether this assumption holds determines whether the HKD 85 base-case target is achievable — absent a dividend, the SOTP discount will persist.
 
-Assumption five (Apollo Go per-vehicle profitability) is a pure option. 30 cities and 390 million cumulative kilometers represent genuine operating leadership, but vehicles still require safety operators, and the regulatory minimum human-to-vehicle ratio of no less than 1:3 means labor costs cannot be diluted with scale. With no disclosure of per-ride cost, this assumption must be treated as "unverified" and assigned no valuation.
+Assumption five — Apollo Go per-vehicle profitability — is a pure option. 30 cities and 390 million cumulative kilometers represent genuine operating leadership, but vehicles still require safety operators, and the regulatory minimum human-to-vehicle ratio of no less than 1:3 means labor costs cannot be diluted with scale. With no disclosure of per-ride cost, this assumption must be treated as "unverified" and assigned no valuation.
 
 ## Falsification conditions and monitoring calendar
 
@@ -55,9 +55,9 @@ Four falsification conditions; exit on any one: ① online marketing YoY decline
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

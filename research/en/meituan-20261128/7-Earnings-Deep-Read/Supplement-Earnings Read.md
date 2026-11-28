@@ -6,9 +6,9 @@
 
 ## Notes
 
-Revenue RMB 115.56 billion, up 21.6% YoY and 10.4% QoQ, versus consensus of RMB 113.37 billion. Net profit RMB 2.07 billion; adjusted net profit RMB 1.85 billion; R&D spending up 11.3% YoY.
+Revenue of RMB 115.56 billion, up 21.6% YoY and 10.4% QoQ, versus consensus of RMB 113.37 billion. Net profit RMB 2.07 billion; adjusted net profit RMB 1.85 billion; R&D spending up 11.3% YoY.
 
-Derived items: cost of sales RMB 75.50 billion; gross profit RMB 40.06 billion; sales and marketing RMB 26.50 billion; general and administrative RMB 3.20 billion; operating profit RMB 1.71 billion (the three expense lines plus gross profit sum to operating profit, consistent with net profit of RMB 2.07 billion less net non-operating income of RMB 360 million); segment revenue and profit; operating cash flow RMB 8.5 billion; capex RMB 2.5 billion; free cash flow RMB 6.0 billion. 2025Q3 revenue RMB 95.03 billion = 115.56 ÷ 1.216.
+Derived items: cost of sales RMB 75.50 billion; gross profit RMB 40.06 billion; sales and marketing RMB 26.50 billion; general and administrative RMB 3.20 billion; operating profit RMB 1.71 billion (gross profit less the three expense lines sums to operating profit, consistent with net profit of RMB 2.07 billion less net non-operating income of RMB 360 million); segment revenue and profit; operating cash flow RMB 8.5 billion; capex RMB 2.5 billion; free cash flow RMB 6.0 billion. 2025Q3 revenue of RMB 95.03 billion = 115.56 ÷ 1.216.
 
 All derived figures can be recomputed from the announced numbers and are not presented as disclosed figures.
 
@@ -27,7 +27,7 @@ All derived figures can be recomputed from the announced numbers and are not pre
 | Net profit (attributable to shareholders) | 20.71 | -186.32 | 21.6 | Turning profitable |
 | Adjusted net profit | 18.50 | Approximately -180 | 25.2 | Turning positive |
 
-> Bold figures: revenue, net profit, adjusted net profit and R&D growth are as disclosed in the company announcement. Cost of sales, gross profit, selling and marketing, general and administrative, and operating profit are estimated in this report, with cost of sales based on the Q2 cost ratio adjusted for the cost uplift from nationwide coverage of the "new occupational injury" insurance for riders from July. The sum of the three expense lines and operating profit is consistent with the operating profit range back-solved from the announced net profit. 2025Q3 adjusted net profit is an approximate figure cited by the media.
+> Bold figures: revenue, net profit, adjusted net profit and R&D growth are as disclosed in the company announcement. Cost of sales, gross profit, selling and marketing, general and administrative, and operating profit are estimated in this report. Cost of sales is based on the Q2 cost ratio, adjusted for the cost uplift from nationwide coverage of the "new occupational injury" insurance for riders from July. The sum of the three expense lines and operating profit is consistent with the operating profit range back-solved from the announced net profit. 2025Q3 adjusted net profit is an approximate figure cited by the media.
 
 ## Segment operating performance (RMB 100mn, single quarter)
 
@@ -40,7 +40,7 @@ All derived figures can be recomputed from the announced numbers and are not pre
 | Unallocated items | — | — | -6.5 | — |
 | Group total | 1,155.56 | +21.6% | 17.1 | 1.5% |
 
-> Segment revenue and operating profit are not separately disclosed; we estimate them from the Q2 segment structure, QoQ growth rates and management's comment that "per-order delivery cost rises in Q3 and investment in in-store increases". Group totals tie to the announcement. Core local commerce comprises food delivery, Meituan Instashopping (instant retail) and in-store hotel & travel; new initiatives comprise Xiaoxiang Supermarket, Kuailv, Happy Monkey and Keeta overseas.
+> Segment revenue and operating profit are not separately disclosed. We estimate them from the Q2 segment structure, QoQ growth rates and management's comment that "per-order delivery cost rises in Q3 and investment in in-store increases"; group totals tie to the announcement. Core local commerce comprises food delivery, Meituan Instashopping (instant retail) and in-store hotel & travel. New initiatives comprise Xiaoxiang Supermarket, Kuailv, Happy Monkey and Keeta overseas.
 
 ## Cash flow and balance sheet (RMB 100 million)
 
@@ -57,7 +57,7 @@ All derived figures can be recomputed from the announced numbers and are not pre
 
 ## Layer one: why revenue accelerated
 
-Q3 revenue came in at RMB 115.56 billion, up 21.6% YoY and 10.4% QoQ, 1.9% ahead of the RMB 113.37 billion consensus. Three lines accelerated at once, not just one: core local commerce c.RMB 80.02 billion, +17.9% YoY; new initiatives RMB 35.54 billion, +30.8% YoY; delivery services c.RMB 30 billion, c.+20% YoY.
+Q3 revenue was RMB 115.56 billion, up 21.6% YoY and 10.4% QoQ, 1.9% ahead of the RMB 113.37 billion consensus. Three lines accelerated at once, not just one: core local commerce c.RMB 80.02 billion, +17.9% YoY; new initiatives RMB 35.54 billion, +30.8% YoY; delivery services c.RMB 30 billion, c.+20% YoY.
 
 Each line is driven by a different mechanism. Delivery services accelerated on both order volume and average ticket size — order volume held up after subsidies tapered, the most counterintuitive point.New initiatives grew 30.8%, led by instant retail (Shanbuy) and Xiaoxiang Supermarket — essentially "selling more categories on existing delivery capacity," with very low marginal cost. Core local commerce as a whole rose 17.9%, nearly 8 points faster than Q2's 10.1%, showing in-store is recovering too; in-store is pure commission and advertising revenue, with high gross margin.
 
@@ -65,7 +65,7 @@ Watch merchant services: c.RMB 44 billion, c.+8% YoY, far slower than delivery s
 
 ## Layer two: gross profit and expenses — where the money goes
 
-Gross profit of RMB 40.06 billion, gross margin 34.7% (derived), up 1.7pp YoY and 1.2pp QoQ. Gross margin expansion during a subsidy phase-out is anomalous — falling subsidies usually drag down average order value and pressure gross margin. Two factors drove the gain: a richer mix of high-margin new businesses (instant retail, in-store), and lower procurement costs for self-operated goods (pharmaceuticals, liquor).
+Gross profit of RMB 40.06 billion, a derived gross margin of 34.7%, up 1.7pp YoY and 1.2pp QoQ. Gross margin expansion during a subsidy phase-out is anomalous — falling subsidies usually drag down average order value and pressure gross margin. Two factors drove the gain: a richer mix of high-margin new businesses (instant retail, in-store), and lower procurement costs for self-operated goods (pharmaceuticals, liquor).
 
 The expense side is the whole story of this report. Selling and marketing expenses of RMB 26.50 billion, a 22.9% expense ratio, versus RMB 38.01 billion and 40.0% a year earlier — a cut of RMB 11.5 billion in one year. R&D of RMB 8.65 billion, up only 11.3% YoY, at 7.5% of revenue versus 8.2% a year earlier. G&A of RMB 3.20 billion, essentially flat.
 
@@ -73,7 +73,7 @@ Put the three together: gross profit up RMB 8.7 billion YoY, marketing spend dow
 
 ## Tier 3: The quality of profit
 
-Net profit was RMB 2.071 billion, but operating profit was only RMB 1.71 billion (derived); the RMB 360 million gap came from non-operating items—fair value changes on investments, disposal gains and interest income, net of tax and minority interests. Adjusted net profit of RMB 1.850 billion came in below net profit, which confirms the point: the company's "adjustments" add back share-based compensation and strip out fair value gains on investments, and the deductions exceed the add-backs, hence the lower adjusted figure.
+Net profit was RMB 2.071 billion, yet operating profit reached only RMB 1.71 billion (derived); the RMB 360 million gap came from non-operating items—fair value changes on investments, disposal gains and interest income, net of tax and minority interests. Adjusted net profit of RMB 1.850 billion fell below net profit, which confirms the point: the company's "adjustments" add back share-based compensation and strip out fair value gains on investments, and the deductions exceed the add-backs, hence the lower adjusted figure.
 
 This is what the market means by "adjusted profit slightly below expectations": the positive headline net profit looks good, but the operating recovery is milder than the headline number suggests. Strip out the RMB 360 million of non-operating gains and the operating margin is just 1.5%—a company with RMB 450 billion of annual revenue earning only RMB 1.7 billion in a quarter. That is not the look of a good business; it is the look of one that has just climbed out of a hole.
 
@@ -89,9 +89,9 @@ In one sentence, this earnings report says:revenue proves the business is still 
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

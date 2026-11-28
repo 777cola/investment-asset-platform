@@ -33,17 +33,17 @@ A side note: for a software company with very low capex, free cash flow and oper
 
 ## Three framing traps more common than numerical misstatement
 
-Type 1: Adjusted vs GAAP. The company reports both GAAP operating profit of 912 million (47.1%) and adjusted operating profit of 1.194 billion (61.7%); the 283 million gap is mainly 265 million of stock-based compensation. Many sell-side reports cite only the 62% figure, which makes the margin look a notch higher than it actually is. Stock-based compensation is a real cost here — 2% dilution a year is the evidence — so this report uses GAAP throughout.
+Type 1: Adjusted vs GAAP. Palantir reports GAAP operating profit of 912 million (47.1%) alongside adjusted operating profit of 1.194 billion (61.7%); the 283 million gap is mostly 265 million of stock-based compensation. Many sell-side reports cite only the 62% figure, which flatters the margin by a notch. Stock-based compensation is a real cost here — 2% dilution a year is the evidence — so this report uses GAAP throughout.
 
-Type 2: Net income includes interest. Q2 net income of 1.062 billion exceeds operating profit of 912 million; the extra 150 million comes from interest and investment income on USD 9.2 billion of cash. At a rough 4% short-end rate, that implies annual interest income of about USD 370 million. If rates fall, this profit disappears.
+Type 2: Net income includes interest. Q2 net income of 1.062 billion exceeds operating profit of 912 million; the extra 150 million is interest and investment income on USD 9.2 billion of cash. At a rough 4% short-end rate, that implies annual interest income of about USD 370 million. If rates fall, this profit disappears.
 
-Type 3: TCV treated as revenue. Q2 total contract value was 3.373 billion, up 49% YoY, while revenue was 1.935 billion, up 93% YoY. The growth rates differ by 44 percentage points, and comparing the two directly yields completely opposite conclusions. TCV is signed contract value, recognised over multiple years; revenue is the amount recognised in the period. Read their relationship through the trend in the TCV / revenue ratio, not the absolute value in a single quarter.
+Type 3: TCV treated as revenue. Q2 total contract value was 3.373 billion, up 49% YoY, while revenue was 1.935 billion, up 93% YoY. The growth rates differ by 44 percentage points, so comparing the two directly yields completely opposite conclusions. TCV is signed contract value, recognised over multiple years; revenue is the amount recognised in the period. Read their relationship through the trend in the TCV / revenue ratio, not the absolute value in a single quarter.
 
 ## Final basis adopted: three decisions
 
-Revenue is recognised on a GAAP basis; TTM sums four quarters. TTM revenue of RMB 6.162 billion = FY2025 RMB 4.480 billion − H1 2025 RMB 1.886 billion + H1 2026 RMB 3.569 billion. The two 2025 half-year figures are back-solved from company-disclosed YoY growth rates (Q1 +85%, Q2 +93%) rather than reconciled line by line to the original statements; the error is within 0.5% and does not affect the multiple assessment.
+Revenue is recognised on a GAAP basis; TTM sums four quarters. TTM revenue of RMB 6.162 billion = FY2025 RMB 4.480 billion − H1 2025 RMB 1.886 billion + H1 2026 RMB 3.569 billion. The two 2025 half-year figures are back-solved from company-disclosed YoY growth (Q1 +85%, Q2 +93%) rather than reconciled line by line to the original statements; the error is within 0.5% and does not affect the multiple assessment.
 
-Margin is based on GAAP operating profit, not adjusted profit or net income. Rationale: stock-based compensation is a real cost, and interest income is not sustainable. The two adjustments pull in opposite directions, so using GAAP operating profit avoids both at once.
+Margin is based on GAAP operating profit, not adjusted profit or net income. Rationale: stock-based compensation is a real cost, and interest income is not sustainable. Because the two adjustments pull in opposite directions, using GAAP operating profit avoids both at once.
 
 Valuation uses P/S, not P/E. GAAP net income is distorted at both ends by interest income and stock-based compensation, so the 140x P/E carries too much variance. P/S is clean in both numerator and denominator, and Palantir's margin structure is stable, making P/S more comparable. The trade-off is that it ignores margin changes—so the scenario valuation sets out both revenue assumptions and net margin assumptions.
 
@@ -51,6 +51,6 @@ Valuation uses P/S, not P/E. GAAP net income is distorted at both ends by intere
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR) quote and share data from stockanalysis.com/stocks/pltr/, with market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers, of which 870 were commercial, for 2026Q2 (reported August 31, 2026)
+- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
+- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
 - Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)

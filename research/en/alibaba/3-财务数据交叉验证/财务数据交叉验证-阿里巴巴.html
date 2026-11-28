@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -54,7 +54,7 @@ li{margin-bottom:0.3rem}
   <h1>Financial Data Cross-Validation Report</h1>
   <div class="subtitle">Alibaba Group Holding Limited</div>
   <div class="ticker">Alibaba Group Holding Ltd. (NYSE: BABA)</div>
-  <div class="meta">Share price: $98.40 (2026/07/07) &nbsp;|&nbsp; Market cap: ~$224.58B<br>Report date: 2026/07/07 &nbsp;|&nbsp; Fiscal year: April-March &nbsp;|&nbsp; Source: StockAnalysis + logic verification</div>
+  <div class="meta">Share price: $98.40 (2026/07/07) | Market cap: ~$224.58B<br>Report date: 2026/07/07 &nbsp;|&nbsp; Fiscal year: April–March &nbsp;|&nbsp; Source: StockAnalysis + logic verification</div>
   <div class="rating-wrap">
     <span class="rating pass">✅ Revenue in line with consensus</span>
     <span class="rating pass">✅ PE cross-check consistent</span>
@@ -69,19 +69,19 @@ li{margin-bottom:0.3rem}
 <div class="section">
 <div class="section-title"><span class="num">1</span>Network data validation results</div>
 
-<p>Attempted to fetch BABA financial data directly from Macrotrends and Yahoo Finance via CURL for online verification. Results:</p>
+<p>Attempted to pull BABA financials directly from Macrotrends and Yahoo Finance via CURL for online verification. Results:</p>
 
 <table>
 <tr><th>Target sources</th><th>URL</th><th>HTTP status</th><th>Results</th></tr>
 <tr><td>Macrotrends revenue</td><td><code>/stocks/charts/BABA/alibaba/revenue</code></td><td><strong>403 Forbidden</strong></td><td><span class="badge bear">❌ Blocked by WAF</span></td></tr>
-<tr><td>Macrotrends income statement</td><td><code>/stocks/charts/BABA/alibaba/income-statement</code></td><td><strong>403 Forbidden</strong></td><td><span class="badge bear">❌ Blocked by WAF</span></td></tr>
+<tr><td>Macrotrends income statement</td><td><code>Alibaba (BABA) income statement</code></td><td><strong>403 Forbidden</strong></td><td><span class="badge bear">❌ Blocked by WAF</span></td></tr>
 <tr><td>Yahoo Finance</td><td><code>/quote/BABA/key-statistics/</code></td><td><strong>200 (redirect)</strong></td><td><span class="badge bear">❌ Regional restrictions</span></td></tr>
 </table>
 
 <div class="highlight-red">
-<strong>Conclusion:</strong>All online verification paths were blocked. Macrotrends has Cloudflare/WAF protection deployed, and Yahoo Finance has blocked Chinese IPs. This report<strong>100% based on collected StockAnalysis data + Macrotrends historical comparable data + logical calculation and verification</strong>Done.</div>
+<strong>Conclusion:</strong>All online verification paths were blocked: Macrotrends sits behind Cloudflare/WAF protection, and Yahoo Finance blocks Chinese IPs. This report<strong>100% based on collected StockAnalysis data, comparable historical data from Macrotrends, and logical calculation and verification</strong>Done.</div>
 
-<p>However, the available materials include Macrotrends' historical revenue data (in USD), which can be cross-checked against StockAnalysis' RMB data:</p>
+<p>That said, the available materials include Macrotrends' historical revenue data (in USD), which can be cross-checked against StockAnalysis' RMB data:</p>
 
 <table>
 <tr><th>Fiscal year</th><th>StockAnalysis (RMB million)</th><th>@7.0 exchange rate (USD million)</th><th>@7.2 Exchange rate (USD million)</th><th>Macrotrends (USD million)</th><th>Best match rate</th></tr>
@@ -90,7 +90,7 @@ li{margin-bottom:0.3rem}
 <tr><td>FY2026</td><td>1,023,670</td><td>146,239</td><td>142,176</td><td>148,401</td><td><span class="badge neutral">⚠️ 1.45%(@7.0)</span></td></tr>
 </table>
 
-<p><strong>Explaining the variance:</strong>The 1.45-4.19% difference in FY2026 is fully explained by exchange-rate fluctuations. Alibaba uses the actual average exchange rate for each fiscal year, rather than a fixed rate, to translate its USD statements. A 1-4% difference falls within the reasonable range of exchange-rate fluctuation.<strong>Revenue figures are highly consistent.</strong></p>
+<p><strong>Explaining the variance:</strong>The 1.45-4.19% difference in FY2026 is fully explained by FX fluctuations. Alibaba translates its USD statements at the actual average exchange rate for each fiscal year rather than a fixed rate. A 1-4% difference falls within the reasonable range of FX fluctuation.<strong>Revenue figures are highly consistent.</strong></p>
 </div>
 
 <!-- ===== 二、逻辑验算 ===== -->
@@ -111,7 +111,7 @@ li{margin-bottom:0.3rem}
 <div class="section-h2">2.2 Operating profit breakdown</div>
 
 <div class="highlight">
-<strong>Note:</strong>Gross profit - SG&A - R&D = 407,534 - 278,105 - 66,533 = RMB 62,896 million, but reported operating profit is RMB 50,150 million, a difference of RMB 12,746 million. This difference is other operating expenses (including asset impairment, restructuring charges, etc.), which have already been deducted in the income statement. This is normal accounting treatment, not a data error.</div>
+<strong>Note:</strong>Gross profit − SG&A − R&D = 407,534 − 278,105 − 66,533 = RMB 62,896mn, versus reported operating profit of RMB 50,150mn — a gap of RMB 12,746mn. That gap reflects other operating expenses (asset impairment, restructuring charges, etc.), which are already deducted in the income statement. This is standard accounting treatment, not a data error.</div>
 
 <div class="section-h2">2.3 Internal verification of the balance sheet</div>
 
@@ -119,7 +119,7 @@ li{margin-bottom:0.3rem}
 <tr><th>Checklist</th><th>Formula</th><th>Calculate</th><th>Deviation</th></tr>
 <tr><td>Net cash</td><td>Cash - interest-bearing debt</td><td>316,894 - 259,996 = 56,898</td><td><span class="badge bull">✅ Fully in line</span></td></tr>
 <tr><td>Total assets = Total liabilities + Total equity</td><td>1,909,570 = 783,300 + 1,126,270</td><td>1,909,570 = 1,909,570</td><td><span class="badge bull">✅ 0%</span></td></tr>
-<tr><td>Equity attributable to owners of the parent + minority interests = total equity</td><td>1,060,890 + 65,384 = 1,126,274</td><td>≈1,126,270</td><td><span class="badge bull">✅ Minimal residual difference</span></td></tr>
+<tr><td>Equity attributable to owners of the parent plus minority interests equals total equity</td><td>1,060,890 + 65,384 = 1,126,274</td><td>≈1,126,270</td><td><span class="badge bull">✅ Minimal residual difference</span></td></tr>
 </table>
 </div>
 
@@ -167,9 +167,9 @@ li{margin-bottom:0.3rem}
 </table>
 
 <div class="highlight-green">
-<strong>✅ PE cross-check passed:</strong>Deviation of just 0.07%, fully in line. The implied effective rate of 7.24 CNY/USD is within a reasonable range. RMB 105,904M net profit / 2,400M diluted shares = RMB 44.13 ≈ RMB 44.00 (reported), EPS calculation checks out.</div>
+<strong>✅ PE cross-check passed:</strong>Deviation of just 0.07%, fully in line. The implied effective rate of 7.24 CNY/USD sits within a reasonable range. RMB 105,904M net profit / 2,400M diluted shares = RMB 44.13 ≈ RMB 44.00 (reported); EPS calculation checks out.</div>
 
-<div class="section-h2">3.2 PB cross-check — ⚠️ data issue found</div>
+<div class="section-h2">3.2 PB cross-check — ⚠️ data issue identified</div>
 
 <table>
 <tr><th>Project</th><th>Calculate</th><th>Results</th></tr>
@@ -182,9 +182,9 @@ li{margin-bottom:0.3rem}
 </table>
 
 <div class="highlight-red">
-<strong>❌ Severe PB inconsistency:</strong>The calculated PB is about 1.53x, but the reported figure is only 0.22x.<br><br>
-<strong>Most likely explanation:</strong>The report mistakenly substituted the USD 224.58 billion market cap into the calculation as CNY—RMB 224.58 billion / RMB 1,060.9 billion = 0.212 ≈ 0.22. But the market cap is actually<strong>$224.58B</strong>(≈RMB 1,626B), not RMB 224.58B.<br><br>
-<strong>Suggested correction:</strong>Alibaba's actual PB should be<strong>~1.5x</strong>. 0.22x implies a market cap of only about $32.5B (sharply at odds with the current $224.58B).</div>
+<strong>❌ Severe PB inconsistency:</strong>The calculated P/B is approximately 1.53x, versus a reported figure of just 0.22x.<br><br>
+<strong>Most likely explanation:</strong>The report mistakenly substituted the USD 224.58 billion market cap into the calculation as CNY—RMB 224.58 billion / RMB 1,060.9 billion = 0.212 ≈ 0.22. But the market cap is in fact<strong>$224.58B</strong>(≈RMB 1,626B), not RMB 224.58B.<br><br>
+<strong>Suggested correction:</strong>Alibaba's actual PB should be<strong>~1.5x</strong>At 0.22x, the implied market cap is only about $32.5B, sharply at odds with the current $224.58B.</div>
 
 <div class="section-h2">3.3 EV/EBITDA cross-check</div>
 
@@ -197,12 +197,12 @@ li{margin-bottom:0.3rem}
 </table>
 
 <div class="highlight">
-<strong>EV/EBITDA variance explained:</strong>The reported 8-10x is calculated on FY2025 EBITDA (RMB 183.4 billion). FY2026 EBITDA plunges 47% to RMB 97.3 billion, making the 16.1x calculated value reasonable. The two values differ because EBITDA fluctuates sharply, not because of a data error.</div>
+<strong>EV/EBITDA variance explained:</strong>The reported 8-10x is based on FY2025 EBITDA of RMB 183.4 billion. FY2026 EBITDA plunges 47% to RMB 97.3 billion, which makes the calculated 16.1x reasonable. The gap between the two values reflects sharp EBITDA volatility, not a data error.</div>
 </div>
 
 <!-- ===== 四、SG&A暴增分析 ===== -->
 <div class="section">
-<div class="section-title"><span class="num">4</span>In-depth analysis of the reasons behind the surge in SG&A</div>
+<div class="section-title"><span class="num">4</span>In-depth analysis of the drivers behind the SG&A surge</div>
 
 <div class="section-h2">4.1 Data at a glance</div>
 
@@ -215,7 +215,7 @@ li{margin-bottom:0.3rem}
 <tr><td>SG&A growth / revenue growth</td><td>—</td><td>3.4x</td><td><strong>17.4x</strong></td><td><span class="badge bear">Out of control</span></td></tr>
 </table>
 
-<div class="section-h2">4.2 Breakdown of the RMB 89.9 billion increment</div>
+<div class="section-h2">4.2 Breakdown of the RMB 89.9bn increment</div>
 
 <table>
 <tr><th>Drivers</th><th>Estimated incremental (RMB 100 million)</th><th>Share</th><th>Nature</th><th>Detailed explanation</th></tr>
@@ -224,7 +224,7 @@ li{margin-bottom:0.3rem}
   <td><strong>~300-350</strong></td>
   <td><strong>~38%</strong></td>
   <td><span class="badge bear">Structural</span></td>
-  <td>Lazada/AliExpress/Trendyol versus Temu — marketing spend, warehousing and logistics, local team expansion</td>
+  <td>Lazada/AliExpress/Trendyol vs Temu — marketing spend, warehousing and logistics, local team expansion</td>
 </tr>
 <tr>
   <td>② Employee compensation and benefits</td>
@@ -234,11 +234,11 @@ li{margin-bottom:0.3rem}
   <td>AI/cloud talent expansion, reorganization compensation, performance adjustments</td>
 </tr>
 <tr>
-  <td>③ Taobao Tmall price-competitiveness marketing</td>
+  <td>③ Taobao Tmall: price-competitiveness marketing</td>
   <td>~100-150</td>
   <td>~15%</td>
   <td><span class="badge neutral">Potential drawdown</span></td>
-  <td>Subsidies, rebates and tens of billions in subsidies to counter Pinduoduo/Douyin encroachment</td>
+  <td>Subsidies and rebates, plus tens of billions in subsidies, to counter Pinduoduo/Douyin encroachment</td>
 </tr>
 <tr>
   <td>④ AI/cloud operating costs</td>
@@ -252,7 +252,7 @@ li{margin-bottom:0.3rem}
   <td>~60-80</td>
   <td>~8%</td>
   <td><span class="badge bull">One-off</span></td>
-  <td>Severance, office restructuring, management change costs</td>
+  <td>Severance, office restructuring and management change costs</td>
 </tr>
 <tr>
   <td>⑥ Other (bad debt/IT, etc.)</td>
@@ -266,7 +266,7 @@ li{margin-bottom:0.3rem}
   <td><strong>~899</strong></td>
   <td><strong>100%</strong></td>
   <td>—</td>
-  <td>From RMB 188.3 billion in FY2025 to RMB 278.1 billion</td>
+  <td>From RMB 188.3bn in FY2025 to RMB 278.1bn</td>
 </tr>
 </table>
 
@@ -275,17 +275,17 @@ li{margin-bottom:0.3rem}
 <table>
 <tr><th>Dimension</th><th>AIDC (Alibaba International)</th><th>Temu (PDD)</th></tr>
 <tr><td>Core market</td><td>Southeast Asia (Lazada), Turkey (Trendyol), Europe</td><td>US/Europe/Asia/Latin America, 30+ countries</td></tr>
-<tr><td>Competitive strategy</td><td>Full-managed plus semi-managed hybrid</td><td>Full-managed model at rock-bottom prices</td></tr>
-<tr><td>Logistics model</td><td>Cainiao overseas warehouses — self-built heavy assets</td><td>J&T + third parties — asset-light</td></tr>
+<tr><td>Competitive strategy</td><td>Full-managed plus semi-managed hybrid</td><td>Fully integrated model at rock-bottom prices</td></tr>
+<tr><td>Logistics model</td><td>Cainiao overseas warehouses: self-built heavy-asset model</td><td>J&T + third parties — asset-light</td></tr>
 <tr><td>Profit schedule</td><td>Uncertain (CEO expects 2-3 years)</td><td>Near breakeven in 2026</td></tr>
 <tr><td>Impact on Alibaba's SG&A</td><td>Triple investment in marketing, logistics and team</td><td>Indirect pressure (Alibaba forced to follow)</td></tr>
 </table>
 
 <div class="highlight">
-<p><strong>Key takeaway:</strong>AIDC cash burn is what caused the SG&A surge.<strong>Largest driver (~38%)</strong>, and it will not ease in the short term—Temu's sustained offensive forces Alibaba to maintain high-intensity marketing spending. Any retreat by either side means a loss of market share.</p>
+<p><strong>Key takeaway:</strong>The SG&A surge was driven by AIDC cash burn.<strong>Largest driver (~38%)</strong>, and it will not ease in the short term—Temu's sustained offensive forces Alibaba to maintain high-intensity marketing spending. Any retreat by either side means a loss of market share.</p>
 </div>
 
-<div class="section-h2">4.4 Quarterly SG&A trend (sequential deterioration pattern)</div>
+<div class="section-h2">4.4 Quarterly SG&A trend (sequential deterioration)</div>
 
 <table>
 <tr><th>Quarterly</th><th>SG&A (RMB million)</th><th>SG&A/revenue</th><th>Year-on-year growth rate</th><th>Trend</th></tr>
@@ -300,18 +300,18 @@ li{margin-bottom:0.3rem}
 </table>
 
 <div class="highlight-red">
-<strong>Key findings:</strong>SG&A deteriorated quarter by quarter, reaching an extreme level in Q4 (SG&A/revenue ~31%).<strong>No sign of any seasonal pullback</strong>— This shows the increase is not a one-off event but a systematic, structural expense expansion. FY2026 Q1 SG&A (RMB 58 billion) even exceeded the full-year FY2025 baseline, marking a permanent upward shift in the cost structure.</div>
+<strong>Key findings:</strong>SG&A deteriorated each quarter, reaching an extreme in Q4 (SG&A/revenue ~31%)<strong>No sign of any seasonal pullback</strong>— This points to a systematic, structural expense build rather than a one-off increase. FY2026 Q1 SG&A (RMB 58 billion) already exceeded the full-year FY2025 baseline, marking a permanent upward shift in the cost structure.</div>
 
 <div class="section-h2">4.5 Structural vs one-off assessment</div>
 
 <ul>
-  <li><strong>Structural (persistent, ~60%):</strong>AIDC overseas competition (the single largest item), rising AI talent compensation, cloud computing operating costs — these will not disappear on their own</li>
-  <li><strong>One-off (reversible, ~20%):</strong>Severance pay, office adjustments, legal/advisory fees for management changes — will fade in the short term</li>
-  <li><strong>Watchlist (~20%):</strong>Some marketing expenses and bad debt provisions depend on competitive intensity and the macroeconomy</li>
+  <li><strong>Structural (persistent, ~60%):</strong>AIDC overseas competition (the single largest item), rising AI talent compensation and cloud computing operating costs will not disappear on their own</li>
+  <li><strong>One-off (reversible, ~20%):</strong>Severance pay, office adjustments and legal/advisory fees tied to management changes should fade in the near term</li>
+  <li><strong>Watchlist (~20%):</strong>Marketing expenses and bad-debt provisions are sensitive to competitive intensity and the macroeconomy</li>
 </ul>
 
 <div class="highlight">
-<strong>FY2027 outlook:</strong>Even if Alibaba pushes cost cuts, SG&A will struggle to return to the ~RMB 188.3 billion level of FY2025. The most likely outcome falls at<strong>RMB 220–250 billion</strong>range, corresponding to an SG&A/revenue ratio of ~22-25%. The recovery in operating margin will be<strong>Gradual and slow</strong>the process.</div>
+<strong>FY2027 outlook:</strong>Even with Alibaba pushing cost cuts, SG&A will struggle to return to the ~RMB 188.3 billion level of FY2025. The most likely outcome falls at<strong>RMB 220–250 billion</strong>range, corresponding to an SG&A/revenue ratio of ~22-25%. The recovery in operating margin will be<strong>Gradual and slow</strong>the process.</div>
 </div>
 
 <!-- ===== 五、误差率总结 ===== -->
@@ -349,15 +349,15 @@ li{margin-bottom:0.3rem}
 
 <table>
 <tr><th>Data dimensions</th><th>Rating</th><th>Explanation</th></tr>
-<tr><td>Revenue data</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>Cross-validated across multiple sources; FX differences fully explain it</td></tr>
-<tr><td>Profit data</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>Internally consistent logic, no contradictions</td></tr>
-<tr><td>EPS</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>Calculated value RMB 44.13 ≈ reported RMB 44.00</td></tr>
-<tr><td>Market cap</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>The calculation differs from the reported figure by only 0.1%</td></tr>
+<tr><td>Revenue data</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>Cross-validated across multiple sources; FX differences fully account for the variance</td></tr>
+<tr><td>Profit data</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>Internally consistent logic with no contradictions</td></tr>
+<tr><td>EPS</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>Calculated value RMB 44.13 vs reported RMB 44.00</td></tr>
+<tr><td>Market cap</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>The calculated figure differs from the reported figure by just 0.1%</td></tr>
 <tr><td>PE</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>15.34x vs 15.35x, an exact match</td></tr>
-<tr><td><strong>PB</strong></td><td><span class="badge bear">⭐⭐</span></td><td><strong>0.22x appears to be a data error; should be ~1.5x</strong></td></tr>
+<tr><td><strong>PB</strong></td><td><span class="badge bear">⭐⭐</span></td><td><strong>0.22x looks like a data error; should be ~1.5x</strong></td></tr>
 <tr><td>EV/EBITDA</td><td><span class="badge neutral">⭐⭐⭐</span></td><td>The variance is explained by the sharp drop in EBITDA, which is logical.</td></tr>
-<tr><td>SG&A</td><td><span class="badge bull">⭐⭐⭐⭐</span></td><td>Absolute values are reliable; the breakdowns are estimates</td></tr>
-<tr><td>FCF</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>Operating CF - CapEx checks out consistently</td></tr>
+<tr><td>SG&A</td><td><span class="badge bull">⭐⭐⭐⭐</span></td><td>Absolute values are reliable; breakdowns are estimates</td></tr>
+<tr><td>FCF</td><td><span class="badge bull">⭐⭐⭐⭐⭐</span></td><td>Operating CF – CapEx checks out consistently</td></tr>
 </table>
 </div>
 
@@ -369,35 +369,35 @@ li{margin-bottom:0.3rem}
 
 <table>
 <tr><th>#</th><th>Project</th><th>Conclusion</th></tr>
-<tr><td>1</td><td>StockAnalysis revenue vs Macrotends</td><td>Highly consistent (FX explains the 1-4% difference)</td></tr>
-<tr><td>2</td><td>PE 15.35x</td><td>Fully self-consistent (market cap/net profit/exchange rate all match)</td></tr>
-<tr><td>3</td><td>Operating margin 4.90%</td><td>Explained directly by the surge in SG&A (RMB 188.3 billion → RMB 278.1 billion)</td></tr>
-<tr><td>4</td><td>Net profit vs operating profit decoupling</td><td>Interest income of RMB 87.5 billion provides a floor; non-operating items distort</td></tr>
-<tr><td>5</td><td>Negative FCF of -RMB 49.85 billion</td><td>Operating cash flow halved (-53.4%) plus CapEx surged (+46.6%) — a double blow</td></tr>
-<tr><td>6</td><td>Core SG&A drivers</td><td>~38% comes from AIDC overseas cash burn to counter Temu</td></tr>
+<tr><td>1</td><td>StockAnalysis revenue vs Macrotends</td><td>Highly consistent (FX accounts for the 1-4% difference)</td></tr>
+<tr><td>2</td><td>PE 15.35x</td><td>Fully self-consistent (market cap, net profit and FX all reconcile)</td></tr>
+<tr><td>3</td><td>Operating margin 4.90%</td><td>This is explained directly by the surge in SG&A (RMB 188.3 billion → RMB 278.1 billion)</td></tr>
+<tr><td>4</td><td>Net profit and operating profit decoupled</td><td>Interest income of RMB 87.5 billion provides a floor; non-operating items distort the picture</td></tr>
+<tr><td>5</td><td>Negative FCF of -RMB 49.85 billion</td><td>Operating cash flow halved (-53.4%) while CapEx surged (+46.6%) — a double hit</td></tr>
+<tr><td>6</td><td>Core SG&A drivers</td><td>~38% stems from AIDC's overseas cash burn to counter Temu</td></tr>
 </table>
 
 <div class="section-h2">6.2 Data issues identified ⚠️</div>
 
 <div class="highlight-red">
-<p><strong>1. PB 0.22x appears to be a data citation error</strong></p>
-<p>The reported PB of 0.22x is severely inconsistent with the calculated value of 1.53x. The root cause may be that the USD 224.58 billion market cap was mistakenly recorded in CNY units during data entry (CNY 224.58 billion / CNY 1,060.9 billion = 0.212 ≈ 0.22).<strong>Recommend revising to ~1.5x.</strong></p>
+<p><strong>1. PB of 0.22x appears to be a data citation error</strong></p>
+<p>The reported PB of 0.22x is severely inconsistent with the calculated 1.53x. The likely cause: the USD 224.58 billion market cap was mistakenly entered in CNY units during data entry (CNY 224.58 billion / CNY 1,060.9 billion = 0.212 ≈ 0.22).<strong>Recommend revising to ~1.5x.</strong></p>
 </div>
 
 <div class="highlight">
 <p><strong>2. EV/EBITDA must state the calculation basis</strong></p>
-<p>The report's 8-10x is based on FY2025 EBITDA (RMB 183.4 billion). Using FY2026 EBITDA (RMB 97.3 billion), it is 16.1x. When using it, the fiscal year must be clearly stated.</p>
+<p>The 8-10x in the report is based on FY2025 EBITDA (RMB 183.4 billion). On FY2026 EBITDA (RMB 97.3 billion), it is 16.1x. When using it, the fiscal year must be clearly stated.</p>
 </div>
 
 <div class="highlight">
-<p><strong>3. The anomalous features of RMB 87.5 billion in interest income</strong></p>
-<p>FY2026 interest income of RMB 87.5 billion (+321% YoY) is the key to net profit not declining, but it also severely masks the deterioration in operations. When interest rates fall, this "safety cushion" will thin rapidly. Alibaba should be assessed on "operating profit excluding interest income".</p>
+<p><strong>3. What stands out in the RMB 87.5bn interest income</strong></p>
+<p>FY2026 interest income of RMB 87.5 billion (+321% YoY) is what keeps net profit from declining, but it also heavily masks the deterioration in operations. As interest rates fall, this "safety cushion" will thin rapidly. Alibaba should be assessed on "operating profit excluding interest income".</p>
 </div>
 
-<div class="section-h2">6.3 Summary of the root causes of the SG&A surge</div>
+<div class="section-h2">6.3 Root causes of the SG&A surge: summary</div>
 
 <div class="highlight-red">
-<p><strong>Core call: the roughly 60% surge in SG&A is structural deterioration and will not fade on its own.</strong></p>
+<p><strong>Core call: the ~60% surge in SG&A reflects structural deterioration and will not reverse on its own.</strong></p>
 </div>
 
 <table>
@@ -413,20 +413,20 @@ li{margin-bottom:0.3rem}
 <div class="section-h2">6.4 Implications for investors</div>
 
 <ol>
-  <li><strong>FY2026 is not a "normal year":</strong>A one-off SG&A hit, a peak in CapEx, and abnormally high interest income — three factors distort the reported results. But the distortion cuts both ways: the surface looks better than reality (interest income propping up the bottom line) and worse than reality (record-high SG&A) at the same time.</li>
-  <li><strong>Focus on the marginal changes in FY2027:</strong>Operating margin (whether it can return to 8-10%), FCF (whether it can turn positive) and SG&A/revenue (whether it can fall below 25%) are the three most important metrics.</li>
-  <li><strong>The PB data has been revised:</strong>Alibaba's actual PB is ~1.5x, not the 0.22x previously recorded. This means the "below book value" call was a data error.</li>
+  <li><strong>FY2026 is not a "normal year":</strong>A one-off SG&A hit, peak CapEx and abnormally high interest income distort the reported results. The distortion cuts both ways: the surface looks better than reality (interest income propping up the bottom line) and worse than reality (record-high SG&A) at the same time.</li>
+  <li><strong>Focus on the marginal changes in FY2027:</strong>Operating margin (can it return to 8-10%), FCF (can it turn positive) and SG&A/revenue (can it fall below 25%) are the three metrics that matter most.</li>
+  <li><strong>The PB data has been revised:</strong>Alibaba's actual P/B is ~1.5x, not the 0.22x previously recorded. The "below book value" call was therefore a data error.</li>
   <li><strong>Web scraping is not feasible:</strong>Macrotrends and Yahoo Finance have fully blocked automated data collection; future data gathering will depend on manual collection or paid data terminals.</li>
 </ol>
 
 </div>
 
 <div class="disclaimer">
-  <strong>Disclaimer:</strong>This report performs logical verification and accounting-basis analysis based on the financial data collected. Web-scraping routes (Macrotrends, Yahoo Finance) were blocked by WAF/regional restrictions. Financial data comes from StockAnalysis.com; certain line items are estimates based on trends in public information. This report is for investment research purposes and does not constitute investment advice. Data date: 2026/07/07.</div>
+  <strong>Disclaimer:</strong>This report provides logical verification and accounting-basis analysis based on the financial data collected. Web-scraping routes (Macrotrends, Yahoo Finance) were blocked by WAF/regional restrictions. Financial data is sourced from StockAnalysis.com; certain line items are estimates based on trends in public information. This report is intended for investment research purposes only and does not constitute investment advice. Data date: 2026/07/07.</div>
 
 </div><!-- /container -->
 
-<div class="footer">© 2026 Alibaba Special Research · Cross-Validation of Financial Data · Generated on 2026/07/07</div>
+<div class="footer">© 2026 Alibaba Special Research · Cross-Validation of Financial Data · Generated 2026/07/07</div>
 
 <style>
 .lang-switch{position:fixed;top:12px;right:16px;z-index:9999;display:flex;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;padding:3px}
@@ -435,5 +435,5 @@ li{margin-bottom:0.3rem}
 .lang-switch .full{display:inline-grid;grid-template-columns:0fr;transition:grid-template-columns .3s ease;margin-left:2px}
 .lang-switch a.active .full{grid-template-columns:1fr}
 .lang-switch .full>span{overflow:hidden;white-space:nowrap}
-</style><div class="lang-switch"><a class="lang zh" href="/research/index.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" href="/research/hant/index.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" href="/research/en/index.html"><span>EN</span><span class="full"><span>English</span></span></a></div></body>
+</style><div class="lang-switch"><a class="lang zh" href="/research/alibaba/3-%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81/%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81-%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" href="/research/hant/alibaba/3-%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81/%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81-%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" href="/research/en/alibaba/3-%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81/%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81-%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4.html"><span>EN</span><span class="full"><span>English</span></span></a></div></body>
 </html>

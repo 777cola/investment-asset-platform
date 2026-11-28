@@ -29,7 +29,7 @@ This is the full 12-chapter broker-grade report. Sources: (1) Netflix 2026Q3 res
 | Neutral | +10% | 32% | 3.6 | 22x | $79 | +20% |
 | Optimistic | +14% | 33% | 4.1 | 26x | $107 | +62% |
 
-> EPS is our own estimate: revenue × operating margin − interest and taxes − share buyback cancellation. The P/E range sits at the low end of Netflix's actual 18–45x trading band since 2023. Target price is on a 12-month horizon.
+> EPS is our own estimate, derived as revenue × operating margin − interest and taxes − share buyback cancellation. The P/E range sits at the low end of Netflix's actual 18–45x trading band since 2023. Target price is on a 12-month horizon.
 
 ## Segment revenue and 2026 guidance (USD million)
 
@@ -56,9 +56,9 @@ Shareholding and trading: listed on NASDAQ under NFLX, with 4.11 billion shares 
 
 ## Chapter 2 Industry Analysis
 
-Global streaming has moved from land-grab to price increases, advertising and consolidation. The three battlegrounds have already diverged: YouTube leads on watch time (14% US share vs Netflix's 7.8%), Netflix leads on subscriptions, and the advertising battle has only just begun.
+Global streaming has shifted from land-grab to price increases, advertising and consolidation. The three battlegrounds have already diverged: YouTube leads on watch time (14% US share vs Netflix's 7.8%), Netflix leads on subscriptions, and the advertising battle has only just begun.
 
-Industry size and migration: roughly USD 170 billion a year of global TV advertising is shifting from linear TV to streaming. Traditional pay-TV subscribers keep churning, streaming penetration is near saturation in mature markets, and growth comes mainly from emerging markets and ad-supported tiers.
+Industry size and migration: roughly USD 170 billion a year of global TV advertising is migrating from linear TV to streaming. Traditional pay-TV subscribers keep churning, streaming penetration is near saturation in mature markets, and growth comes mainly from emerging markets and ad-supported tiers.
 
 Competitive landscape: in February 2026 Paramount acquired Warner Bros. Discovery for about USD 110 billion, marking the industry's entry into a consolidation phase. Mid-sized players are exiting because they lack the scale to spread content costs, leaving four leaders — Netflix, Disney, Amazon and YouTube — each with a different monetisation structure. The industry is weakly cyclical (subscriptions are a necessity) but sensitive to content quality and macro advertising budgets.
 
@@ -68,7 +68,7 @@ Netflix's position in this industry can be summed up in one sentence: it is not 
 
 Revenue: subscriptions (tiered pricing, billed in local currency by region) plus advertising (low-priced ad-supported tier). Costs: content production and licensing (the largest line item), technology (self-built CDN, Open Connect) and marketing. Profit mechanism: content costs are fixed and amortised across the user base, creating a virtuous cycle in which scale lowers unit cost.
 
-Key operating moves: the 2023 password-sharing crackdown, which converted shared accounts into paid accounts, drove a one-time step-up in paid users; a 5%–8% price increase in 2026, with churn down YoY; and advertising shifting from direct sales to programmatic, with MercadoLibre and AdForm integrated in 2026Q3.
+Key operating moves: the 2023 password-sharing crackdown, which converted shared accounts into paid accounts and drove a one-time step-up in paid users; a 5%–8% price increase in 2026, with churn down YoY; and advertising shifting from direct sales to programmatic, with MercadoLibre and AdForm integrated in 2026Q3.
 
 The model's weakness: content spending cannot stop. Pause content investment for a year and subscribers fall the next. Part of free cash flow is therefore maintenance capex and cannot be treated entirely as distributable cash. This is the core difference from software subscription companies — gross margin is constrained by content costs rather than approaching software's high-margin structure.
 
@@ -76,7 +76,7 @@ An easily overlooked detail is regional pricing differences. The US standard tie
 
 ## Chapter 4 Financial Analysis
 
-2026Q3: revenue USD 12.874 billion (+11.8%), operating profit USD 4.459 billion (+37.3%), operating margin 34.6% (+6.4pct), net income USD 3.664 billion (+43.9%), diluted EPS USD 0.87 (+47.5%), operating cash flow USD 3.162 billion, free cash flow USD 2.884 billion. Profit beat consensus across the board, but the 34.6% margin includes a "change in expense recognition timing"; full-year guidance of 31.5% is the sustainable level.
+2026Q3: revenue USD 12.874 billion (+11.8%), operating profit USD 4.459 billion (+37.3%), operating margin 34.6% (+6.4pct), net income USD 3.664 billion (+43.9%), diluted EPS USD 0.87 (+47.5%), operating cash flow USD 3.162 billion, free cash flow USD 2.884 billion. Profit beat consensus across the board, though the 34.6% margin includes a "change in expense recognition timing"; full-year guidance of 31.5% is the sustainable level.
 
 Balance sheet: debt USD 15.3 billion, cash USD 8.2 billion, net debt USD 7.1 billion, 0.44x 2026E operating profit. The company previously held net cash; after buybacks scaled up in 2026 it swung to slight net debt, still within a safe range.
 
@@ -86,7 +86,7 @@ Quarterly breakdown: Q3 revenue USD 12.874 billion, Q4 guidance USD 13.442 billi
 
 ## Chapter 5 Management
 
-Governance structure: a dual leadership model with Ted Sarandos (co-CEO, content) and Greg Peters (co-CEO, product and technology), and Reed Hastings as executive chairman. Spencer Neumann is CFO. The dual-CEO setup gives a clear division of labour; the drawback is the absence of a clear arbitration mechanism when views diverge.
+Governance structure: a dual leadership model, with Ted Sarandos (co-CEO, content) and Greg Peters (co-CEO, product and technology), and Reed Hastings as executive chairman. Spencer Neumann is CFO. The dual-CEO setup gives a clear division of labour; the drawback is the absence of a clear arbitration mechanism when views diverge.
 
 Capital allocation record: the 2023 password-sharing crackdown, a stock split in November 2025, the February 2026 abandonment of the USD 82.7 billion acquisition of Warner Bros. Discovery (Paramount won at USD 31 per share, about USD 110 billion), and continued large-scale buybacks in 2026. "No M&A, no dividend, buybacks only" is clear discipline.
 
@@ -104,7 +104,7 @@ Conclusion: revenue growth over the next three years centres on 8%–12%, not 15
 
 ## Chapter 7 Competitive Landscape
 
-Four types of player, four ways to survive. Netflix: subscriptions plus advertising, global distribution, 31.5% operating margin — the only player combining high margins with global scale. Disney has the strongest IP, but streaming profits are thin and pricing headroom is only 2%–3%. At Amazon, video is a Prime membership giveaway rather than a standalone profit centre, and it does not engage in price wars. YouTube offers zero marginal-cost supply and holds 14% US viewing share — the winner in the watch-time battlefield.
+Four types of player, four ways to survive. Netflix: subscriptions plus advertising, global distribution, 31.5% operating margin — the only player combining high margins with global scale. Disney owns the strongest IP, but streaming profits are thin and pricing headroom is only 2%–3%. At Amazon, video is a Prime membership giveaway rather than a standalone profit centre, and it does not engage in price wars. YouTube offers zero marginal-cost supply and holds 14% US viewing share — the winner in the watch-time battlefield.
 
 Netflix's competitive position: a winner in the subscription battlefield, a loser in the watch-time battlefield, a novice in the advertising battlefield. How these three battlefields are weighted determines its valuation centre of 18–22x, not the 40x of a growth stock.
 
@@ -122,17 +122,17 @@ FX risk also applies (Latin American currency depreciation weighing on reported 
 
 ## Chapter 9 Earnings Forecast
 
-Base case: 2026 revenue USD 51.1 billion (+13%, company guidance), operating margin 31.5%, free cash flow USD 12 billion; 2027 revenue USD 56.2 billion (+10%), operating margin 32%, net income about USD 14 billion, EPS USD 3.6.
+Base case: 2026 revenue of USD 51.1 billion (+13%, company guidance), operating margin 31.5%, free cash flow USD 12 billion; 2027 revenue USD 56.2 billion (+10%), operating margin 32%, net income of about USD 14 billion, EPS USD 3.6.
 
-Assumption breakdown: revenue growth comes from price increases (+5%–6%), advertising (+2 percentage points) and user count (+2%–3%); margin expansion comes from a higher advertising revenue mix (gross margin above subscriptions) and cost savings after layoffs, offsetting higher sports rights costs; share count falls from 4.11 billion to 3.9 billion (roughly USD 19 billion of annual buybacks at an average price of USD 75).
+Assumption breakdown: revenue growth of +5%–6% from price increases, +2pp from advertising and +2%–3% from user count; margin expansion from a higher advertising revenue mix (gross margin above subscriptions) and post-layoff cost savings, offsetting higher sports rights costs; share count falls from 4.11 billion to 3.9 billion (roughly USD 19 billion of annual buybacks at an average price of USD 75).
 
-Bear case: revenue USD 55.2 billion (+8%), margin 30%, EPS USD 3.0. Bull case: revenue USD 58.5 billion (+14%), margin 33%, EPS USD 4.1. The three cases differ mainly in advertising (USD 2.7 billion vs USD 4.0 billion) and the intensity of sports investment, not in the subscription core.
+Bear case: revenue USD 55.2 billion (+8%), margin 30%, EPS USD 3.0. Bull case: revenue USD 58.5 billion (+14%), margin 33%, EPS USD 4.1. The three cases differ mainly on advertising (USD 2.7 billion vs USD 4.0 billion) and the intensity of sports investment, not on the subscription core.
 
-Sensitivity: each 1 percentage point change in operating margin moves 2027 EPS by about USD 0.12 (about 3.3%); each 2 percentage point change in revenue growth moves EPS by about USD 0.07 (about 2%). Margin sensitivity is nearly twice growth sensitivity — which is why this report sets "operating margin falling below 30%" as the exit line rather than making "growth" the sole condition.
+Sensitivity: each 1pp change in operating margin moves 2027 EPS by about USD 0.12 (about 3.3%); each 2pp change in revenue growth moves EPS by about USD 0.07 (about 2%). Margin sensitivity is nearly twice growth sensitivity — which is why this report sets "operating margin falling below 30%" as the exit line rather than making "growth" the sole condition.
 
 ## Chapter 10 Valuation
 
-Methodology: 2027 EPS × P/E. We do not use DCF because capitalising and amortising content spend makes free cash flow volatile across periods and poorly comparable; we do not use EV/EBITDA because content cost is a core cost item and EBITDA systematically overstates profitability.
+Methodology: 2027 EPS × P/E. We avoid DCF because capitalising and amortising content spend makes free cash flow volatile across periods and poorly comparable; we avoid EV/EBITDA because content cost is a core cost item and EBITDA systematically overstates profitability.
 
 P/E selection: Netflix's P/E has ranged between 18x and 45x since 2023. With current growth of 12%, margin of 31.5% and buyback cancellation rate of 6%–7%, the warranted P/E is 18x–24x: 22x in the neutral case, 15x in the bear case (close to the 2022 low) and 26x in the bull case (the level when growth returns to 14%).
 
@@ -160,9 +160,9 @@ Undisclosed items: content cash spend, paid membership count and detailed execut
 
 ## Sources
 
-- Netflix Q3 2026 earnings and shareholder letter (released after the US close on October 20, 2026)
+- Netflix Q3 2026 results and shareholder letter, released after the US close on October 20, 2026
 - Netflix Q3 2026 earnings call transcript (2026/10/20)
-- Zhitong Finance: Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut (2026/10/21)
-- Netflix 10-for-1 stock split: board approval 2025/10/30, record date 2025/11/10, effective 2025/11/17 (TheStreet, Nasdaq)
+- Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut
+- Netflix 10-for-1 stock split: board approval 2025/10/30; record date 2025/11/10; effective 2025/11/17 (TheStreet, Nasdaq)
 - Netflix layoffs and restructuring: co-CEOs' internal memo, 2026/10/13, cutting roughly 6% of staff (nearly 1,000 people), per AP and SETN
-- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all on a post-split basis
+- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all post-split

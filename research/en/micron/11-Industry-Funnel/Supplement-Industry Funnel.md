@@ -2,11 +2,11 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion (on a rough estimate of 1.13 billion shares)
+- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
-The comparison table is grouped by how purely each company expresses the memory cycle, not by overall strength ranking. Market caps are converted at KRW 1,400/USD (mid-September 2026, rough calculation); reliable public market-cap data was unavailable for the two Taiwan-listed companies, so they are marked "—" rather than estimated. SK hynix P/E is cited from Bloomberg's consensus broker forecasts.
+The comparison table groups companies by how purely each expresses the memory cycle, not by overall strength ranking. Market caps are converted at KRW 1,400/USD (mid-September 2026, rough calculation); reliable public market-cap data was unavailable for the two Taiwan-listed companies, so they are marked "—" rather than estimated. SK hynix P/E is cited from Bloomberg's consensus broker forecasts.
 
 ## Global memory peer comparison (2026Q2 data; September 2026 valuation)
 
@@ -39,7 +39,7 @@ Fourth, investability. USD 1.22 trillion market cap, US equity liquidity, a sing
 
 Scale: DRAM share 23.3% versus Samsung's 39.4%; HBM share 18% versus SK hynix's 50% and Samsung's 33%. Micron ranks third of the three, not first. Owning it is a bet on elasticity and cost, not on leadership.
 
-Technology gap: HBM4 12-layer mass production trailed Samsung, which got there first globally in February 2026; only Micron's ramp is faster. HBM5 resets the race, with no first-mover advantage carried over.
+Technology gap: Micron trailed Samsung in HBM4 12-layer mass production—Samsung got there first globally in February 2026—and only its ramp is faster. HBM5 resets the race, with no first-mover advantage carried over.
 
 Valuation: 6.5x 2027E, an 80% premium to SK hynix at 3.6x. On pure cheapness, SK hynix wins; the case for Micron rests on purer elasticity, more transparent disclosure and better liquidity—a preference, not a mathematical conclusion.
 
@@ -51,10 +51,10 @@ The trade-off is less upside: equipment makers will not earn 85% gross margins i
 
 ## Sources
 
-- Micron FY2026 Q3 results and earnings call (after the close on 2026/06/24)
+- Micron FY2026 Q3 results and earnings call, after the close on 2026/06/24
 - Chip Insight, "Micron gross margin climbs to 85%; USD 100bn of long-term contracts locked in through 2030" (2026/06/25)
 - TrendForce: Micron fiscal Q3 revenue well above consensus (2026/06/25)
 - Jinshi Data, "After Micron Surged 226%, Wall Street Starts Reworking Its Math" (2026/09/16)
-- Counterpoint Research: Q2 2026 global HBM market share (2026/09/02)
+- Counterpoint Research: global HBM market share, Q2 2026 (2026/09/02)
 - Micron to report FY2026 fourth-quarter results on 2026/09/30 (2026/08/25)
 - Share price vs 52-week range: batchdata daily data (as of the September 25, 2026 close)

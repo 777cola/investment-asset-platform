@@ -6,21 +6,21 @@
 
 ## Notes
 
-All four scenarios use only public information available on or before 2026/08/17; no financials or events after the report date are incorporated. Valuation: 2027E revenue/net profit are rough estimates (pessimistic 13.0/4.2, neutral 17.5/6.5, optimistic 22.0/8.5 billion), and the 60x/80x/110x multiples reflect the growth-stock range set for this report rather than consensus; market cap = target price × 628.29 million shares. Expected return is probability-weighted at 25/50/25: 0.25×25% + 0.5×(−28%) + 0.25×(−65%) = −24%. Key financials: 2026H1 revenue RMB 5.996 billion, net profit RMB 2.311 billion, OCF RMB 311 million, inventory RMB 8.248 billion, prepayments RMB 2.914 billion, gross margin 55.25%; 2025 revenue RMB 6.497 billion, net profit RMB 2.059 billion; incentive targets RMB 13.5 billion for 2026 and RMB 40.5 billion cumulative for 2026–2027 (implying RMB 27.0 billion for 2027).
+All four scenarios draw solely on public information available on or before 2026/08/17; no financials or events after the report date are incorporated. Valuation: 2027E revenue/net profit are rough estimates (pessimistic 13.0/4.2, neutral 17.5/6.5, optimistic 22.0/8.5 billion), and the 60x/80x/110x multiples reflect the growth-stock range set for this report rather than consensus; market cap = target price × 628.29 million shares. Expected return is probability-weighted at 25/50/25: 0.25×25% + 0.5×(−28%) + 0.25×(−65%) = −24%. Key financials: 2026H1 revenue RMB 5.996 billion, net profit RMB 2.311 billion, OCF RMB 311 million, inventory RMB 8.248 billion, prepayments RMB 2.914 billion, gross margin 55.25%; 2025 revenue RMB 6.497 billion, net profit RMB 2.059 billion; incentive targets RMB 13.5 billion for 2026 and RMB 40.5 billion cumulative for 2026–2027 (implying RMB 27.0 billion for 2027).
 
 ## Three-scenario valuation (anchored on 2027E net profit)
 
 | Scenario | Core assumptions | Target price | Relative to current |
 |---|---|---|---|
 | Pessimistic | Ascend supply squeeze and deferred orders; 2027E revenue RMB 13bn, net profit RMB 4.2bn, at 60x | ¥400 | −65% |
-| Neutral | Revenue is on track to reach RMB 17.5 billion and net profit RMB 6.5 billion, at 80x | ¥830 | −28% |
-| Optimistic | Domestic compute supply gap persists; revenue RMB 22 billion, net profit RMB 8.5 billion, at 110x | ¥1,450 | +25% |
+| Neutral | Revenue is on track to reach RMB 17.5 billion, with net profit of RMB 6.5 billion, at 80x | ¥830 | −28% |
+| Optimistic | Domestic compute supply remains short of demand; revenue RMB 22 billion and net profit RMB 8.5 billion put the stock at 110x | ¥1,450 | +25% |
 
 > Total share capital 628.29 million shares. Net profit is our rough calculation from each scenario's net margin (32.3%/37.1%/38.6%) and revenue path, not company guidance. PEG not applicable (small base, growth not sustainably extrapolable). Price-to-sales cross-check: the neutral scenario of RMB 17.5 billion revenue implies about 41x PS at the current price.
 
 ## Duan Yongping: who ultimately pockets the money from this business?
 
-Duan Yongping would start with a fair concession: AI chips are among the most certain tracks of the next decade, and Cambricon's position in domestic substitution is scarce — that much is not in dispute. Then he would turn to the line he cares about most — "the essence of a business is whether it can keep generating cash."
+Duan Yongping would begin with a fair concession: AI chips are among the most certain tracks of the next decade, and Cambricon's position in domestic substitution is scarce — that much is not in dispute. Then he would turn to the line he cares about most — "the essence of a business is whether it can keep generating cash."
 
 Look at the numbers: 1H net profit of RMB 2.311 billion, operating cash flow of RMB 311 million, inventories up RMB 3.304 billion, prepayments of RMB 2.914 billion. Where did the profit go? Stuck in the warehouse and with suppliers. He would say this could be a great business, but you cannot pay 218x P/E for profit that has not yet turned into cash. All his life he has talked about "benfen" — doing one's duty. Benfen means not making money you do not understand — and a 218x P/E requires you to understand 2028, which is not benfen.
 
@@ -34,9 +34,9 @@ His stance on semiconductors has always been cautious: fast technology cycles, c
 
 He would offer a balanced verdict: this is a company with a moat but no water in it. A moat keeps out new entrants, but it does not stop customers from wanting a second supplier, nor does it stop valuation from reverting.
 
-## Munger: invert the question — what would have to happen for the stock to fall 60%?
+## Munger's inversion: what would have to happen for the stock to fall 60%?
 
-Munger does not forecast upside; he only lists the ways to die. First, if Huawei's Ascend opens up capacity and fills out its ecosystem, customers will have no incentive to keep a second supplier — Ascend has cloud, policy resources and full-stack solutions; Cambricon has only a single card. Second, if cloud providers slow capex by one quarter, orders are recognized later; Q2's 7.84% sequential decline was already a preview. Third, a 10% writedown on RMB 8.2 billion of inventory would wipe RMB 820 million off profit, cutting half-year earnings by 30%.
+Munger does not forecast upside; he only lists the ways to die. First, if Huawei's Ascend opens up capacity and fills out its ecosystem, customers will have no incentive to keep a second supplier — Ascend has cloud, policy resources and full-stack solutions; Cambricon has only a single card. Second, if cloud providers slow capex by one quarter, orders are recognised later; Q2's 7.84% sequential decline was already a preview. Third, a 10% writedown on RMB 8.2 billion of inventory would wipe RMB 820 million off profit, cutting half-year earnings by 30%.
 
 The fourth is the easiest: market style rotates from the "AI narrative" back to "cash flow," and the multiple goes from 218x back to 80x. This one requires the company to do nothing wrong — only for capital to change direction. From June 30 to August 17, the stock fell from RMB 1,595.55 to RMB 1,156, a 27.6% drawdown, and the P/E compressed from 369x to 218x — the market has already run this playbook once.
 
@@ -60,7 +60,7 @@ One sensitivity must be spelled out:if the incentive assessment line is fully me
 
 ## Odds assessment: 20% upside, 60% downside
 
-Put the three scenarios side by side: bull +25%, base −28%, bear −65%. Weighted 25/50/25, that gives an expected return of 6.25 − 14 − 16.25 = −24%. Even lifting the bull probability to 40% and cutting the bear to 20% still leaves −13%.
+Three scenarios side by side: bull +25%, base −28%, bear −65%. Weighted 25/50/25, that gives an expected return of 6.25 − 14 − 16.25 = −24%. Even lifting the bull probability to 40% and cutting the bear to 20% still leaves −13%.
 
 Only two paths turn this into positive expectancy: the price falls below RMB 800 (the base case alone then offers 4% upside), or 2027 revenue actually reaches RMB 23.6 billion (what the current price's 80x multiple requires). The first is waited for, the second is worked for — neither requires buying now.
 
@@ -73,6 +73,6 @@ One more angle for self-check: if you bought around RMB 200 in 2024, what would 
 - Cambricon 2026 Interim Report (disclosed August 7, 2026, SSE)
 - Sina Finance/China Securities Network: Cambricon 1H revenue RMB 5.996 billion, net profit RMB 2.311 billion (2026/08/07)
 - Guosheng Securities, "Cambricon: 26H1 results accelerate; supply ramp supports order delivery" (2026/08/11)
-- 21st Century Business Herald: Cambricon sets RMB 100 billion three-year revenue target in equity incentive assessment (2026/07/28)
-- East Money: shares fell 6.33% on the first trading day after the interim report, wiping about RMB 48 billion off market cap (2026/08/10)
+- 21st Century Business Herald: Cambricon sets RMB 100bn three-year revenue target in equity incentive assessment (2026/07/28)
+- East Money: the stock fell 6.33% on the first trading day after the interim results, wiping roughly RMB 48 billion off its market cap (2026/08/10)
 - Share price, 52-week range and market cap: batchdata quote snapshot (2026/08/17 close); total share capital 629 million shares

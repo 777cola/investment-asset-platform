@@ -6,19 +6,19 @@
 
 ## Notes
 
-Correlation is a rough estimate — a qualitative judgment based on 2026 year-to-date price action, not a rigorous regression. At HKD 100, market cap is 100 × 2.64 billion shares ≈ HKD 264 billion, or about RMB 240.5 billion at HKD 1 ≈ RMB 0.911 — below cash and investments of RMB 276.6 billion. Position sizing uses total portfolio market value as the denominator.
+Correlation is a rough estimate — a qualitative judgment based on 2026 year-to-date price action rather than a rigorous regression. At HKD 100, market cap is 100 × 2.64 billion shares ≈ HKD 264 billion, or about RMB 240.5 billion at HKD 1 ≈ RMB 0.911 — below cash and investments of RMB 276.6 billion. Position sizing uses total portfolio market value as the denominator.
 
 ## Positioning recommendations (tiered by status)
 
 | Status | Position | Rationale |
 |---|---|---|
-| Current (not triggered) | 0–2% | Cheap assets, but the core business is shrinking. The tracking position exists only to stay informed and keep a feel for the name. |
+| Current (not triggered) | 0–2% | Cheap assets, but the core business is shrinking. We hold the tracking position purely to stay informed and keep a feel for the name. |
 | Trigger 1: Advertising decline narrows to within -10% | 3% | Total revenue to return to growth; valuation to normalise from recession discount |
-| Trigger 2: AI cloud quarterly revenue tops RMB 10 billion, operating profit turns positive | 3%–5% | Growth is translating into profit; on an SOTP basis, the core business can support 15–20x |
+| Trigger 2: AI cloud quarterly revenue tops RMB 10 billion, operating profit turns positive | 3%–5% | Growth is translating into profit, and on an SOTP basis the core business can support 15–20x |
 | Dual trigger | 5%–6% | Both legs now stand firm, close to the neutral scenario of HKD 85 |
-| Any falsification condition triggered | 0% | The thesis has been overturned, and we will not hold a position waiting for a rebound. |
+| Any falsification condition triggered | 0% | The thesis has been overturned; we will not hold the position waiting for a rebound. |
 
-> Position is measured as a share of total portfolio market value rather than as an absolute per-stock cap. Trigger conditions must be confirmed over two consecutive quarters to filter out single-quarter noise.
+> Position is measured as a share of total portfolio market value, not as an absolute per-stock cap. Trigger conditions must hold for two consecutive quarters to filter out single-quarter noise.
 
 ## Buy and sell price levels and conditions (HKD)
 
@@ -29,7 +29,7 @@ Correlation is a rough estimate — a qualitative judgment based on 2026 year-to
 | Reduce position | Rebound above HKD 100 | Near neutral at 1.2x HKD 85, half realized |
 | Liquidate (falsified) | Advertising -30% / capex > RMB 10 billion and cloud growth < 40% / gross margin < 30% | No price-based stop-loss; only falsification conditions |
 
-> At HKD 100 the market cap is about HKD 264 billion (roughly RMB 240.5 billion), still below cash and investments of RMB 276.6 billion — close to asset value rather than overvalued.
+> At HKD 100 the market cap is about HKD 264 billion (roughly RMB 240.5 billion), still below cash and investments of RMB 276.6 billion — closer to asset value than to overvaluation.
 
 ## Why not build a heavy position: it is an option, not a bond
 
@@ -49,7 +49,7 @@ This rule matters more than the entry price: if neither trigger appears for thre
 
 Conversely, if the dividend materialises and is meaningful (say, an annual payout ratio above 2%), the position can go to 3% even with advertising still falling. A change in capital allocation is itself worth pricing, because it turns an "asset" into "cash flow"—the definition of a value stock.
 
-## If the portfolio already holds China ADRs, start with the aggregate exposure before discussing individual names
+## If the portfolio already holds China ADRs, start with aggregate exposure before discussing individual names.
 
 Most portfolios that allocate to Baidu already hold Tencent or Alibaba. In that case the first step is not deciding how much Baidu to buy, but calculating total China ADR exposure. Suppose the portfolio is 100%, with Tencent at 8%, Alibaba at 5% and Baidu at 2%, for a combined China exposure of 15% — already at the cap. Any further addition to Baidu can only come from trimming Tencent or Alibaba.
 
@@ -60,9 +60,9 @@ One more angle, cash: if the portfolio's cash ratio is below 10%, skip the 2% in
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

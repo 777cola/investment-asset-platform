@@ -6,7 +6,7 @@
 
 ## Notes
 
-The eight long-form pieces follow the structure of the AI Berkshire deep-dive series; each stands alone but reaches consistent conclusions. Data is drawn from Tencent's 2026Q2 results announcement (2026/08/12) and interim results, the 2025 annual report and the 2026/08/14 closing quotes; valuations are rough calculations, not company guidance. Throughout the series, "billion" refers to RMB, while share price and market cap are in HKD.
+The eight long-form pieces follow the structure of the AI Berkshire deep-dive series. Each stands alone but reaches consistent conclusions. Data is drawn from Tencent's 2026Q2 results announcement (2026/08/12) and interim results, the 2025 annual report and the 2026/08/14 closing quotes; valuations are rough calculations, not company guidance. Throughout the series, "billion" refers to RMB, while share price and market cap are in HKD.
 
 ## Sources
 

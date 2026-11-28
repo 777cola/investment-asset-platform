@@ -6,7 +6,7 @@
 
 ## Notes
 
-This report reflects research as of 24 August 2026 and uses no information after that date. Financial data are sourced from company announcements; the earnings forecast section cites Soochow Securities (26 August 2026) with attribution; the SOTP calculation is set out in the valuation chapter and module notes. Ratings and target prices are consistent with the underlying workpapers.
+This report reflects research as of 24 August 2026 and uses no information after that date. Financial data are sourced from company announcements. The earnings forecast section cites Soochow Securities (26 August 2026) with attribution, and the SOTP calculation is set out in the valuation chapter and module notes. Ratings and target prices are consistent with the underlying workpapers.
 
 ## Financial summary (RMB 100 million)
 
@@ -22,7 +22,7 @@ This report reflects research as of 24 August 2026 and uses no information after
 | Free cash flow | — | -446.7 | The gap widened 1.4x |
 | Cash and liquid investments | 3,168（3/31） | 4,745.05（6/30） | — |
 
-> FY2026 spans April 2025 to March 2026, while FY2027Q1 covers April to June 2026. Data are sourced from the company's annual and quarterly reports.
+> FY2026 runs from April 2025 to March 2026; FY2027Q1 covers April to June 2026. Data are drawn from the company's annual and quarterly reports.
 
 ## Earnings forecast (Non-GAAP, RMB billion)
 
@@ -33,7 +33,7 @@ This report reflects research as of 24 August 2026 and uses no information after
 | FY2028E | 1,418.7 | +34% | 14.9x |
 | FY2029E | 1,853.7 | +31% | 11.4x |
 
-> Forecasts are from the Soochow Securities note dated 2026/08/26 (non-GAAP net profit of RMB 105,811 / 141,873 / 185,367 million). P/E is calculated on a market cap of HKD 2.30 trillion, converted at 0.92 to RMB 2.12 trillion.
+> Forecasts are from the Soochow Securities note dated 2026/08/26, which puts non-GAAP net profit at RMB 105,811 / 141,873 / 185,367 million. P/E is based on a market cap of HKD 2.30 trillion, converted at 0.92 to RMB 2.12 trillion.
 
 ## SOTP valuation
 
@@ -63,7 +63,7 @@ By cycle, e-commerce sits at the tail of maturity (zero customer management grow
 
 ## Chapter 3 Business model
 
-Three revenue streams, three economic models. Commission (customer management RMB 82.55 billion, gross margin 70%+, zero inventory and zero fulfillment) is the best business, but it has lost pricing power (+1% like-for-like). Selling compute (RMB 48.44 billion, 11.6% EBITA margin) is a build-first-then-lease heavy business with strong scale effects, dependent on utilization and unit price. Selling fulfillment (instant retail RMB 53.3 billion, gross margin 10%–15%) is a defensive battle, sustaining share through subsidies.
+Three revenue streams, three economic models. Commission (customer management, RMB 82.55 billion, gross margin 70%+, zero inventory and zero fulfillment) is the best business, but it has lost pricing power (+1% like-for-like). Selling compute (RMB 48.44 billion, 11.6% EBITA margin) is a build-first-then-lease heavy business with strong scale effects, dependent on utilization and unit price. Selling fulfillment (instant retail, RMB 53.3 billion, gross margin 10%–15%) is a defensive battle, sustaining share through subsidies.
 
 The fourth block, AI applications (RMB 3.34 billion revenue, RMB 13.86 billion loss), is not a business but an entry-point investment: if AI assistants become the next-generation shopping entry point, e-commerce players without an entry point will be demoted to suppliers. That is why Alibaba is willing to burn RMB 55.4 billion a year, and why it has given no timetable for narrowing the loss.
 
@@ -77,13 +77,13 @@ Cash flow: operating cash flow RMB 22.95 billion (+11%), capex RMB 67.68 billion
 
 ## Chapter 5 Management
 
-Dual-core leadership: Joseph Tsai (Chairman, born 1964, holds about 1.43%) oversees capital and external affairs, while Eddie Wu (CEO, holds about 0.29%, annual compensation of about RMB 495 million including equity incentives) oversees strategy and technology; Jiang Fan (CEO of the e-commerce business group, age 40) runs e-commerce and Toby Xu (CFO) runs finance, having become a partner in June 2026.
+Dual-core leadership: Joseph Tsai (Chairman, born 1964, holds about 1.43%) oversees capital and external affairs; Eddie Wu (CEO, holds about 0.29%, annual compensation of about RMB 495 million including equity incentives) oversees strategy and technology; Jiang Fan (CEO of the e-commerce business group, age 40) runs e-commerce; and Toby Xu (CFO) runs finance, having become a partner in June 2026.
 
 Capital allocation track record: buybacks and cancellation (2024–2025, positive); focus on the core (2023–2025, positive); RMB 380 billion AI infrastructure (from February 2025, about RMB 190 billion invested to date, pending verification); HKD 80 billion placement (August 2026, negative). Weighted score (execution 40%, capital allocation 40%, communication 20%): 6.2.
 
 ## Chapter 6 Growth Drivers
 
-Driver 1: AI compute demand. AI-related product revenue reached RMB 12.376 billion, growing triple digits for a 12th consecutive quarter, while AI-related product ARR has surpassed RMB 49.5 billion. China AI cloud share stands at 38.1%, underpinned by a full stack (chips + cloud + models).Driver 2: Cost reduction from in-house chips. Zhenwu M890 serves 650+ external customers, displacing high-priced external procurement and lifting cloud gross margin and supply flexibility.Driver 3: Instant retail and overseas expansion. Instant retail +45%; AliExpress recorded operating profit this quarter; international e-commerce RMB 27.76 billion, -1% (near flat).
+Driver 1: AI compute demand. AI-related product revenue reached RMB 12.376 billion, growing triple digits for a 12th consecutive quarter, and AI-related product ARR has surpassed RMB 49.5 billion. China AI cloud share stands at 38.1%, underpinned by a full stack (chips + cloud + models).Driver 2: Cost reduction from in-house chips. Zhenwu M890 serves 650+ external customers, displacing high-priced external procurement and lifting cloud gross margin and supply flexibility.Driver 3: Instant retail and overseas expansion. Instant retail +45%; AliExpress recorded operating profit this quarter; international e-commerce RMB 27.76 billion, -1% (near flat).
 
 The three drivers differ in certainty: cloud highest (good order visibility), chips medium (dependent on controls), instant retail lowest (dependent on retention after subsidies end).
 
@@ -91,7 +91,7 @@ The three drivers differ in certainty: cloud highest (good order visibility), ch
 
 E-commerce: Taobao Tmall (share defended, monetisation rate declining); Pinduoduo (low-price, market cap of about RMB 839.9 billion); Douyin E-commerce (content-driven, with Douyin local-services GTV above RMB 800 billion in 2025, +60%); JD.com (1P plus instant retail, 7% food-delivery share). Instant retail: Meituan 52%, Taobao Shangou 41%, JD.com 7%. AI cloud: Alibaba Cloud ranks first at 38.1%, with Volcano Engine, Tencent Cloud and Huawei Cloud catching up.
 
-The most dangerous rival is ByteDance, which weakens both the transaction and the compute ends at once and runs a lower traffic cost. The second most dangerous rival is Alibaba itself: if the RMB 67.68 billion per quarter of capex mistimes the cycle, heavy assets become a burden.
+ByteDance is the most dangerous rival: it weakens both the transaction and the compute ends at once, and runs a lower traffic cost. The second most dangerous rival is Alibaba itself: if the RMB 67.68 billion per quarter of capex mistimes the cycle, heavy assets become a burden.
 
 ## Chapter 8 Risk factors
 
@@ -101,13 +101,13 @@ Extreme scenario (all five occur simultaneously): RMB 1.45 trillion, HKD 71 per 
 
 ## Chapter 9 Earnings Forecast
 
-We adopt the sell-side consensus direction but not its optimistic slope. We forecast FY2027 non-GAAP net profit of RMB 105–110 billion (flat), on key assumptions of 40% annualised cloud revenue growth at an 11.5% EBITA margin, flat e-commerce EBITA, RMB 55–60 billion of losses in AI applications and RMB 250–270 billion of capex. The key variable for FY2028 is depreciation: amortised over 5 years, incremental annual depreciation of RMB 50–54 billion would compress the operating margin by a further 3–4 percentage points.
+We adopt the sell-side consensus direction but not its optimistic slope. We forecast FY2027 non-GAAP net profit of RMB 105–110 billion (flat), assuming 40% annualised cloud revenue growth at an 11.5% EBITA margin, flat e-commerce EBITA, RMB 55–60 billion of losses in AI applications and RMB 250–270 billion of capex. The key variable for FY2028 is depreciation: amortised over 5 years, incremental annual depreciation of RMB 50–54 billion would compress the operating margin by a further 3–4 percentage points.
 
 Soochow Securities is more optimistic, forecasting RMB 105.81 billion in FY2027, RMB 141.87 billion in FY2028 (+34%) and RMB 185.37 billion in FY2029 (+31%). The disagreement centres on whether cloud margins can keep rising. We take the midpoint and express it in valuation via SOTP rather than P/E, avoiding over-reliance on a single profit figure.
 
 ## Chapter 10 Valuation
 
-We use sum-of-the-parts (SOTP) because capital intensity and growth differ by more than threefold across the four businesses, which makes a consolidated P/E misleading. Neutral case: e-commerce EBITA of RMB 159.0 billion × 9 = RMB 1.43 trillion; cloud revenue of RMB 193.7 billion × 6 = RMB 1.16 trillion; AI applications loss of RMB 55.4 billion × -3 = -RMB 0.17 trillion; total RMB 2.42 trillion, HKD 129.
+We use sum-of-the-parts (SOTP) because capital intensity and growth differ more than threefold across the four businesses, making a consolidated P/E misleading. Neutral case: e-commerce EBITA of RMB 159.0 billion × 9 = RMB 1.43 trillion; cloud revenue of RMB 193.7 billion × 6 = RMB 1.16 trillion; AI applications loss of RMB 55.4 billion × -3 = -RMB 0.17 trillion; total RMB 2.42 trillion, HKD 129.
 
 Cross-check: 20x FY2027 Non-GAAP net profit (RMB 105.8 billion) gives RMB 2.12 trillion = HKD 113, broadly in line with the current price — the market is therefore pricing Alibaba on a consolidated P/E basis, whereas SOTP implies a sum-of-the-parts framework; the 13% gap between the two is where the market disagrees on AI and cloud.
 
@@ -123,9 +123,9 @@ Position sizing: 3% at HKD 95, build to 6% at HKD 88, build to 8% once evidence 
 
 ## Chapter 12 Appendix: Key Data and Sources
 
-Segment detail: e-commerce RMB 205.86 billion (+4%), EBITA RMB 39.75 billion (-1%); China e-commerce RMB 110.90 billion (-8%), comprising customer management RMB 82.55 billion (-7%, +1% like-for-like) and direct sales, logistics and other RMB 28.4 billion (-10%); instant retail RMB 53.30 billion (+45%); international e-commerce RMB 27.76 billion (-1%), global wholesale RMB 13.91 billion (+7%); AI cloud and computing power RMB 48.44 billion (+45%), of which AI-related products RMB 12.376 billion; AI labs and applications RMB 3.34 billion (+16%), EBITA -RMB 13.86 billion; all other EBITA -RMB 3.34 billion.
+Segment detail: e-commerce RMB 205.86 billion (+4%), EBITA RMB 39.75 billion (-1%); China e-commerce RMB 110.90 billion (-8%), of which customer management RMB 82.55 billion (-7%, +1% like-for-like) and direct sales, logistics and other RMB 28.4 billion (-10%); instant retail RMB 53.30 billion (+45%); international e-commerce RMB 27.76 billion (-1%), global wholesale RMB 13.91 billion (+7%); AI cloud and computing power RMB 48.44 billion (+45%), including AI-related products of RMB 12.376 billion; AI labs and applications RMB 3.34 billion (+16%), EBITA -RMB 13.86 billion; all other EBITA -RMB 3.34 billion.
 
-Placement: 710 million shares at HKD 112.70, gross HKD 80 billion and net approximately HKD 79.7 billion, 3.47% dilution, 8.4% discount to the August 21 close of 123.0, 90-day lock-up, underwriters CICC/HSBC/Morgan Stanley/UBS, nearly 3x oversubscribed, expected settlement on August 26. Management purchases (August 24): Joseph Tsai 720,000 shares for approximately HKD 80 million, Eddie Wu 350,000 shares for approximately HKD 40 million.
+Placement: 710 million shares at HKD 112.70, gross HKD 80 billion and net approximately HKD 79.7 billion, 3.47% dilution, an 8.4% discount to the August 21 close of 123.0, 90-day lock-up, underwriters CICC/HSBC/Morgan Stanley/UBS, nearly 3x oversubscribed, settlement expected on August 26. Management purchases (August 24): Joseph Tsai 720,000 shares for approximately HKD 80 million, Eddie Wu 350,000 shares for approximately HKD 40 million.
 
 Sources: company FY2027 Q1 results announcement and press release (2026/08/20), HKEX placement announcement (2026/08/23), Soochow Securities note (2026/08/26), Omdia market share, Guosen Securities channel survey (2026/06), CSI Global China Internet Index constituent data (2026/08/18), HKEX quotes. FX: HKD 1 = RMB 0.92.
 

@@ -6,7 +6,7 @@
 
 ## Notes
 
-Industry gross margins are order-of-magnitude estimates and have not been checked against company filings; Baidu's segment revenue is taken from its Q3 2026 report (2026/11/16). The cycle call rests on public expectations: AI capex rising in 2026, HBM supply staying tight through 2027, and new capacity coming online in 2027. Apollo Go's 1:3 vehicle-to-safety-operator ratio reflects the regulatory requirement.
+Industry gross margins are order-of-magnitude estimates, not checked against company filings; Baidu segment revenue is taken from its Q3 2026 report (2026/11/16). The cycle call rests on public expectations: AI capex rising in 2026, HBM supply staying tight through 2027, and new capacity coming online in 2027. Apollo Go's 1:3 vehicle-to-safety-operator ratio reflects the regulatory requirement.
 
 ## Value distribution across China's AI industry chain (2026)
 
@@ -22,7 +22,7 @@ Industry gross margins are order-of-magnitude estimates and have not been checke
 | Short video/social advertising | Douyin, WeChat, Xiaohongshu | Above 70% | Strong (traffic monopoly) | No content was provided to rewrite. Please send the machine-translated research text. |
 | Robotaxi | Baidu Apollo Go, Pony.ai, WeRide | Not yet profitable | China (licence + data) | 30 cities, leading |
 
-> Gross margins are industry-level estimates and have not been verified line by line against each company's filings; bargaining power is a qualitative judgement. Baidu's segment revenue is taken from its Q3 2026 financial report.
+> Gross margins are industry-level estimates and have not been verified line by line against each company's filings, while bargaining power is a qualitative judgement. Baidu's segment revenue is taken from its Q3 2026 financial report.
 
 ## Chips are the only link in the chain with pricing power; Baidu has achieved only "in-house use"
 
@@ -32,9 +32,9 @@ Baidu's Kunlun chip is the only in-house product from an internet company in thi
 
 In servers, IDC and power, Baidu is a buyer on all three and has no pricing power. IDC is scarce in tier-1 cities and power prices are a rigid cost; both will keep rising as AI cloud expands—part of why cost of sales rose 9%.
 
-## Midstream: cloud and models are the most crowded segment and the least profitable
+## Midstream: cloud and models is the most crowded segment and the least profitable
 
-Midstream is a "selling shovels" business: it packages chips, data centres and power into compute-hours sold to customers. Two problems dog the segment — homogenisation and scale wars. Alibaba Cloud, Volcano Engine, Tencent Cloud, the three telco clouds and Baidu AI Cloud are five players chasing the same customer pool, with little product differentiation and price the only variable.
+Midstream is a "selling shovels" business: it packages chips, data centres and power into compute-hours sold to customers. Two problems dog the segment — homogenisation and scale wars. Alibaba Cloud, Volcano Engine, Tencent Cloud, the three telco clouds and Baidu AI Cloud — five players chasing the same customer pool, with little product differentiation and price the only variable.
 
 Baidu sits in the "high-growth third tier": RMB 8.2 billion per quarter, +94%, growing faster than the industry but from the smallest base. Alibaba Cloud is several times its size, Volcano Engine has ByteDance's own model demand and cash flow behind it, and the telco clouds bring power and government-enterprise relationships. Baidu's only differentiation is its full stack (chips-cloud-models integrated) and the cost advantage of Kunlun chips — technically strong, but not enough to win on commercial terms.
 
@@ -42,7 +42,7 @@ The model layer is worse. ERNIE is squeezed on the consumer side by Doubao, Quar
 
 ## Downstream: advertising is shrinking, Robotaxi is still waiting, and there is no third leg in between
 
-Downstream is where value capture is richest: whoever owns the user sets the price. Douyin, WeChat and Xiaohongshu earn gross margins above 70% on advertising because they are "attention monopolists." Baidu once was too, but at RMB 11.9 billion, -22%, its gross margin remains high while its scale shrinks.
+Downstream is where value capture is richest: whoever owns the user sets the price. Douyin, WeChat and Xiaohongshu earn gross margins above 70% on advertising because they are "attention monopolists." Baidu once was too; at RMB 11.9 billion, -22%, its gross margin remains high while its scale shrinks.
 
 Robotaxi sits at the other end of downstream: 30 cities, 34 million kilometers in a single quarter, 390 million cumulative kilometers, the widest operating footprint globally. Yet the segment has yet to achieve value capture—vehicles carry safety operators at a human-to-vehicle ratio of no less than 1:3, cost per kilometer exceeds ride-hailing, and the business model is unproven. Its current role is an "option," not a "business."
 
@@ -63,9 +63,9 @@ With the three cycles out of sync, Baidu is absorbing three pressures at once: h
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

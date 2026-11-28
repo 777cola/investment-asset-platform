@@ -6,7 +6,7 @@
 
 ## Notes
 
-Deviation: absolute value of (A−B)/A. Operating cash flow derivation: FCF = operating cash flow − capex, so operating cash flow = -53.96 + 284.99 = USD 23.103bn. The USD 340mn stock-based compensation figure is a rough estimate — the difference between non-GAAP and GAAP net income (50.2 − 47.60 = 260mn) plus restructuring costs added back — and serves only to illustrate the basis difference, not as a disclosed figure.
+Deviation: absolute value of (A−B)/A. Operating cash flow derivation: FCF = operating cash flow − capex, so operating cash flow = -53.96 + 284.99 = USD 23.103bn. The USD 340mn stock-based compensation figure is a rough estimate — the gap between non-GAAP and GAAP net income (50.2 − 47.60 = 260mn) plus restructuring costs added back — and serves only to illustrate the basis difference, not as a disclosed figure.
 
 ## Key financial data cross-checked across two sources (FY27Q1, USD billion)
 
@@ -21,7 +21,7 @@ Deviation: absolute value of (A−B)/A. Operating cash flow derivation: FCF = op
 | Total debt | Approximately 1,295 (including operating leases) | 1,180 (long-term notes only) | 9.7% | Using 1,295, higher leverage is more conservative |
 | Operating cash flow | Approximately 231 (estimated) | 228 (media estimate) | 1.3% | Use estimated values and label them |
 
-> Source A: Oracle FY2027Q1 results and earnings call (after market on 2026/09/10); FY2026 annual report (2026/06/10). Source B: Gelonghui (2026/09/10), Koudai Xuetang (2026/09/11) and iFast research (2026/07/29), as relayed. Operating cash flow is not disclosed separately in the quarterly summary; it is derived as free cash flow plus capex (-53.96 + 284.99 = 231.03) and flagged as derived.
+> Source A: Oracle FY2027Q1 results and earnings call (after market on 2026/09/10); FY2026 annual report (2026/06/10). Source B: Gelonghui (2026/09/10), Koudai Xuetang (2026/09/11) and iFast research (2026/07.29), as relayed. Operating cash flow is not disclosed separately in the quarterly summary; it is derived as free cash flow plus capex (-53.96 + 284.99 = 231.03) and flagged as derived.
 
 ## Why this step is essential
 
@@ -31,7 +31,7 @@ Cross-validation is not about finding errors; it is about confirming which basis
 
 ## Three deviations above 1%, explained one by one
 
-First discrepancy: total debt RMB 129.5 billion vs RMB 118 billion (9.7% gap). The RMB 11.5 billion difference is mainly operating lease liabilities and project financing added this quarter. Media habitually count only long-term notes payable because that line sits in the most prominent position on the balance sheet; but for a company leasing land, power and data centers at scale, lease liabilities are as rigid as notes — miss the rent and the data center goes dark. This report therefore uses RMB 129.5 billion and sets debt/EBITDA at 4.3x.
+First discrepancy: total debt RMB 129.5 billion vs RMB 118 billion (9.7% gap). The RMB 11.5 billion difference is mainly operating lease liabilities and project financing added this quarter. Media habitually count only long-term notes payable because that line sits in the most prominent position on the balance sheet. But for a company leasing land, power and data centers at scale, lease liabilities are as rigid as notes — miss the rent and the data center goes dark. This report therefore uses RMB 129.5 billion and sets debt/EBITDA at 4.3x.
 
 Second discrepancy: free cash flow -RMB 5.396 billion vs -RMB 4.85 billion (10% gap). Company-defined capex includes equipment acquired via finance leases (GPUs can also be obtained through leases); stripping this out improves quarterly cash flow by RMB 540 million. But leased equipment still has to be paid for, just in later years. Moving leases out of capex shifts the spend from "now" to "later" without changing the total.
 
@@ -47,8 +47,8 @@ One number this report deliberately avoids: the widely circulated "OpenAI contra
 
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
-- Business Insider: Oracle holds capex guidance, cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion in orders, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
+- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
-- iFast research report "Oracle Downgraded to BBB-" (2026/07/29)
+- iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

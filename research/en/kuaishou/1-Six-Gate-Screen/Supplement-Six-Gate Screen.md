@@ -6,17 +6,17 @@
 
 ## Notes
 
-The six-gate score uses the AI Berkshire six-gate framework (circle of competence / good business / moat / management / margin of safety / discipline), 10 points per gate. Revenue and profit data are from Kuaishou's 2026Q2 and interim results announcement (2026/08/18): total revenue RMB 35.535 billion, online marketing RMB 20.6 billion, live streaming RMB 8.7 billion, other services RMB 6.2 billion, Kling RMB 850 million, gross margin 51.6%, R&D RMB 4.6 billion, adjusted net profit RMB 3.913 billion, DAU 412 million, MAU 797 million, cash-like assets RMB 24.27 billion, Q2 buyback HKD 880 million / 19.6 million shares. We back-solve 2025Q2 line items from the YoY growth rates disclosed in the announcement, and the 57.2% DAU/MAU ratio and 80 million net new MAU per quarter from MAU +11.5% YoY. Kling equity value HKD 116.3 billion = USD 18 billion × 83.3% × 7.1 (USD/CNY) × 1.092 (HKD/CNY), a rough calculation. The 10.5x P/E is on the working-paper TTM basis; forward 12.9x = RMB 116 billion ÷ RMB 8.99 billion.
+The six-gate score applies the AI Berkshire framework (circle of competence / good business / moat / management / margin of safety / discipline), 10 points per gate. Revenue and profit figures are from Kuaishou's 2026Q2 and interim results announcement (2026/08/18): total revenue RMB 35.535 billion, online marketing RMB 20.6 billion, live streaming RMB 8.7 billion, other services RMB 6.2 billion, Kling RMB 850 million, gross margin 51.6%, R&D RMB 4.6 billion, adjusted net profit RMB 3.913 billion, DAU 412 million, MAU 797 million, cash-like assets RMB 24.27 billion, Q2 buyback HKD 880 million / 19.6 million shares. We back-solve 2025Q2 line items from the YoY growth rates disclosed in the announcement, and derive the 57.2% DAU/MAU ratio and 80 million net new MAU per quarter from MAU +11.5% YoY. Kling equity value HKD 116.3 billion = USD 18 billion × 83.3% × 7.1 (USD/CNY) × 1.092 (HKD/CNY), a rough calculation. The 10.5x P/E is on the working-paper TTM basis; forward 12.9x = RMB 116 billion ÷ RMB 8.99 billion.
 
 ## Six-gate screen (2026/10/12, share price HKD 29.26)
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
-| Gate one: circle of competence | Through | 7/10 | Four independently breakable revenue lines — traffic wholesale, advertising monetisation, livestream tipping and e-commerce commissions. Kling's spin-off complicates the consolidation basis; deduct 3 points |
-| Stage two: a good business | Does not pass | 4/10 | Gross margin 51.6% (-4.1pct) and adjusted net margin 11.0% versus 16.0% a year earlier. Advertising lacks pricing power, with eCPM set by bidding. |
+| Gate one: circle of competence | Through | 7/10 | Four independently breakable revenue lines: traffic wholesale, advertising monetisation, livestream tipping and e-commerce commissions. Kling's spin-off complicates the consolidation basis; deduct 3 points |
+| Stage two: a good business | Does not pass | 4/10 | Gross margin came in at 51.6% (-4.1pct), with adjusted net margin at 11.0% versus 16.0% a year earlier. Advertising lacks pricing power, as eCPM is set by bidding. |
 | Stage three: the moat | Narrowly passed | 5/10 | 412 million DAU and 797 million MAU represent a genuine network, but DAU/MAU has fallen from 57.2% to 51.7% as new users skew low-frequency |
-| Stage 4: Management | Questionable | 5/10 | Cheng Yixiao was right on AI — Kling reached USD 500 million ARR in two years — but the company bought back HKD 880 million of stock at an average price of HKD 45; the shares now trade at 29.26 |
-| Gate 5: Margin of safety | Questionable | 6/10 | 10.5x P/E (TTM), with net cash of RMB 24.27 billion, or 21% of market cap; 2026E net profit falls to RMB 8.99 billion, however, implying 12.9x forward |
+| Stage 4: Management | Questionable | 5/10 | Cheng Yixiao was right on AI: Kling reached USD 500 million ARR in two years. Yet the company bought back HKD 880 million of stock at an average price of HKD 45, and the shares now trade at 29.26. |
+| Gate 5: Margin of safety | Questionable | 6/10 | 10.5x P/E (TTM), with net cash of RMB 24.27 billion, or 21% of market cap. However, 2026E net profit falls to RMB 8.99 billion, implying 12.9x forward |
 | Level six: discipline | Does not pass | 4/10 | The only reason to own the stock is Kling, and the valuation anchor for Kling is the USD 18 billion primary-market price, which cannot be verified through the financial statements. |
 | Comprehensive | Fails | 31/60 | The core business is stalling, AI is burning cash and the share price sits at a low — all three at once is not a setup to buy |
 
@@ -36,9 +36,9 @@ Pricing power matters more. Q2 online marketing grew 4.4%, below the Bloomberg c
 
 ## Gate 3: Moat (5/10, barely passes)
 
-412 million DAU is a real asset and 797 million MAU is larger still, but together they expose the weakness: DAU/MAU of 51.7% against 57.2% a year earlier (backing out roughly 715 million for 2025Q2 from MAU growth of +11.5% YoY). A year of buying more than 80 million MAU netted only just over 3 million DAU — the new users are low-frequency, pulled in by AI ad spend and the lite app, and they churn after watching.
+DAU of 412 million is a real asset and MAU of 797 million larger still, but together they expose the weakness: DAU/MAU of 51.7% against 57.2% a year earlier (backing out roughly 715 million for 2025Q2 from MAU growth of +11.5% YoY). A year of buying more than 80 million MAU net netted only just over 3 million DAU — the new users are low-frequency, pulled in by AI ad spend and the lite app, and they churn after watching.
 
-Three bricks in the moat: the laotie social graph (trust in lower-tier markets), short-drama supply (the most effective duration lever in 2026) and algorithmic distribution (solid, but no generational gap). All three can defend; none can counterattack. Douyin is pressing on three fronts at once — duration, e-commerce and AI video — while Channels and Hongguo carve traffic from both flanks. The 5 score reflects an ability to hold the installed base, not to win incremental share.
+The moat rests on three bricks: the laotie social graph (trust in lower-tier markets), short-drama supply (the most effective duration lever in 2026) and algorithmic distribution (solid, but no generational gap). All three can defend; none can counterattack. Douyin is pressing on three fronts at once — duration, e-commerce and AI video — while Channels and Hongguo carve traffic from both flanks. The 5 score reflects an ability to hold the installed base, not to win incremental share.
 
 ## Gate 4: Management (5/10, questionable)
 
@@ -48,7 +48,7 @@ The same hands, however, sent the opposite signal on capital allocation. In 2026
 
 ## Gate 5: Margin of safety (6/10, questionable)
 
-Run the numbers three ways. First pass: HKD 126.7 billion market cap ÷ TTM net profit = 10.5x P/E. Second pass: market cap of about RMB 116 billion against 2026E adjusted net profit of RMB 8.99 billion gives 12.9x forward — a forward multiple richer than TTM implies earnings are heading down. Third pass: net out RMB 24.27 billion of net cash to get an enterprise value of RMB 91.7 billion, or 10.2x 2026E.
+Run the numbers three ways. First: HKD 126.7 billion market cap ÷ TTM net profit = 10.5x P/E. Second: a market cap of about RMB 116 billion against 2026E adjusted net profit of RMB 8.99 billion gives 12.9x forward — a forward multiple richer than TTM implies earnings are heading down. Third: net out RMB 24.27 billion of net cash and enterprise value is RMB 91.7 billion, or 10.2x 2026E.
 
 Net cash is 20.9% of market cap, about HKD 6.1 per share — a real buffer. But the denominator of the margin of safety moves: if 2027 adjusted net profit falls to RMB 7 billion, the same EV becomes 13x. Cheap is static; getting more expensive is dynamic — the textbook shape of a value trap.
 
@@ -60,13 +60,13 @@ Primary-market prices cannot be shorted, are not quoted daily and are not audite
 
 ## Veto items and items to be verified
 
-Veto item: the core business is stalling with no evidence of stabilisation. Revenue +1.4%, advertising +4.4%, livestreaming -13.5% — none of the three lines shows an inflection point. The company's own guidance is harder still: on the August 18 earnings call, management said e-commerce marketing services and commission revenue would come under YoY pressure in the second half. That is the company's own statement, not outside analysis.
+Veto item: the core business is stalling with no evidence of stabilisation. Revenue +1.4%, advertising +4.4%, livestreaming -13.5% — none of the three lines shows an inflection point. Guidance is harder still: on the August 18 earnings call, management said e-commerce marketing services and commission revenue would come under YoY pressure in the second half. That is the company's own statement, not outside analysis.
 
 Three items to verify: ① Whether online marketing growth can return above 8% — the only switch that re-rates the stock from 10x to 15x; ② How minority interest P&L will be allocated after the Kling spin-off, and whether losses stay at the parent while valuation stays at the subsidiary; ③ E-commerce no longer discloses GMV, leaving only merchant count and commission revenue to watch, and commission revenue is obscured by Kling's high growth.
 
 ## Sources
 
-- Kuaishou Technology: Q2 and Interim 2026 Results Announcement (2026/08/18, kuaishou.gcs-web.com)
+- Kuaishou Technology: 2026 Q2 and Interim Results Announcement (2026/08/18, kuaishou.gcs-web.com)
 - CMS: Kuaishou-W Q2 2026 review (2026/08/23) — segment revenue and margins
 - Daily Economic News: Kling AI revenue up more than 200% (August 23, 2026; R&D and Kling data)
 - Kuaishou announcement: Beijing Keling capital increase and share expansion at a post-money valuation of about USD 18 billion (2026/07/02)

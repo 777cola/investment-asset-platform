@@ -6,37 +6,37 @@
 
 ## Notes
 
-Position sizing applies to the equity portfolio, not total assets; the 8% single-name cap is the concentration discipline adopted for this report. 2027 P/E is based on neutral EPS of USD 42: 1,344→32x, 1,200→28.6x, 1,050→25x, 825→19.6x. Correlations are qualitative judgments, not regression outputs.
+Position sizing applies to the equity portfolio rather than total assets; the 8% single-name cap is the concentration discipline adopted for this report. 2027 P/E is based on neutral EPS of USD 42: 1,344→32x, 1,200→28.6x, 1,050→25x, 825→19.6x. Correlations are qualitative judgments, not regression outputs.
 
 ## Position recommendation (by price tier)
 
 | Scenario | Price level | Corresponding to 2027 PE | Recommended position | Rationale |
 |---|---|---|---|---|
 | Current price | USD 1,411.95 | 33.6x | 0% | Neutral price target of USD 1,344 implies 5% downside to the current price and a negative expected return |
-| Reasonable upper bound | USD 1,344 | 32x | 0%–1% | Exactly at the neutral target price, with no margin of safety, suitable only for capital that "must hold" |
+| Reasonable upper bound | USD 1,344 | 32x | 0%–1% | At the neutral target price exactly, with no margin of safety, suitable only for capital that "must hold" |
 | Tier 1 | USD 1,200 | 28.6x | 3% | The odds have flipped to about 1.4 to 1, so we can start probing |
 | Tier 2 | USD 1,050 | 25x | 6% | At a "fair price" under Buffett's framework, a margin of safety emerges |
 | Tier 3 | USD 825 | 19.6x | 8% (cap) | Equals the bear-case target price; confirm the thesis is intact before acting |
 
-> Position refers to the share of the equity portfolio, not total assets. The 2027 P/E is based on a neutral EPS of USD 42. The third tranche of USD 825 assumes a pessimistic EPS of USD 33 × 25x; if the EPS assumption has been revised down by then, it will need to be recalculated.
+> Position denotes the share of the equity portfolio, not total assets. The 2027 P/E is based on a neutral EPS of USD 42. The third tranche of USD 825 assumes a pessimistic EPS of USD 33 × 25x; if the EPS assumption has been revised down by then, it will need to be recalculated.
 
 ## Correlation with other holdings
 
 | Benchmarking | Correlation | Reason |
 |---|---|---|
-| Novo Nordisk | High (same direction) | Same track, same payer, same policy risk: a Novo selloff usually drags Lilly with it |
+| Novo Nordisk | High (same direction) | Same track, same payer, same policy risk: a Novo selloff usually drags Lilly down with it |
 | Pharma/biotech ETF | High (around 0.7) | Sector fund flows dominate, drowning out stock alpha in the short term |
 | AI compute chain (NVIDIA and others) | Low | The demand drivers are entirely different: one is patient volume, the other capex. |
-| Long-end US Treasuries | Negative (long duration) | A 48x P/E is a long-duration asset, so rising rates compress the valuation directly |
+| Long-end US Treasuries | Negative (long duration) | A 48x P/E is a long-duration asset, so rising rates compress the valuation directly. |
 | Consumer staples | Low | Both are defensive, but Eli Lilly's growth elasticity far exceeds that of consumer staples |
 
-> Correlation is a qualitative judgement; no regression was run. Lilly's duration profile, with cash flows pushed far into the future, leaves it sensitive to rates.
+> Correlation is a qualitative judgement; no regression was run. Lilly's duration profile, with cash flows pushed far into the future, leaves it rate-sensitive.
 
 ## Why it must be 0 now, not "start with a small allocation"
 
 "Just buy a small position first" is the most common way discipline breaks down. The logic is "what if it goes up," not "is this price worth it." Do the math: at the current price the neutral case is -5%, the bear case -42% and the bull case +26%; equal-weighting the three gives an expected return of -7%. A 3% position contributes an expected -0.2% to the portfolio — not much, but it consumes a slot and creates the psychological anchor of "I already own Li Auto," which makes you hesitate at the price where you should actually be buying.
 
-Another version of the argument is "I'm bullish long term, short-term volatility doesn't matter." That holds at 20x P/E; it does not hold at 48x — 48x means the next three years of returns have been pulled forward, and a long-term holding period does not make this price any cheaper.
+The argument also comes in another form: "I'm bullish long term, so short-term volatility doesn't matter." That holds at 20x P/E; it does not hold at 48x — 48x means the next three years of returns have been pulled forward, and a long-term holding period does not make this price any cheaper.
 
 ## Specific price levels for adding to, trimming and stopping out positions
 
@@ -57,9 +57,9 @@ One last thing: if the portfolio already holds a pharma ETF, the right way to ad
 ## Sources
 
 - Eli Lilly Q3 2026 earnings (released October 29, 2026)
-- Cailianshe: "Blockbuster Weight-Loss Drug Demand Surges Again; Eli Lilly Beats Consensus by a Wide Margin, Lifts Full-Year Revenue Guidance" (2026/10/29)
+- Cailianshe: Blockbuster obesity drug demand surges again; Eli Lilly beats consensus by a wide margin and lifts full-year revenue guidance (2026/10/29)
 - Zhitong Finance: Eli Lilly Q3 beats; FY revenue guidance raised to USD 91–92bn (2026/10/28)
-- PharmCube: "Lilly Delivers 39% Q3'26 Growth as Tirzepatide Approaches USD 44bn" (2026/10/30)
+- PharmCube: Lilly posts 39% Q3'26 growth as tirzepatide nears USD 44bn (2026/10/30)
 - BT Finance: "FDA Adds Warning for Eye-Disease Risk—Why Did the Weight-Loss Drug Giant Rise Against the Trend" (2026/11/11, citing the 2026/11/09 closing price of USD 1,411.95)
-- East Money page for Eli Lilly: 941 million shares outstanding; EPS (TTM) USD 29.32 (as of 2026/11/23)
+- Eli Lilly (LLY) East Money page: 941 million shares outstanding; EPS (TTM) USD 29.32 as of 2026/11/23
 - Share price vs 52-week range: batchdata daily data (as of the 2026/11/09 close)

@@ -15,7 +15,7 @@ The assumptions and verification indicators in this report are our own and do no
 | AI spillover extends mature-node demand through 2027 | Consumer electronics +26.9%, industrial and automotive +62.6%; Q2 guidance +14%–16% QoQ | Quarterly ASP QoQ; utilization held above 90% | Established |
 | Price increases can cover depreciation and wafer costs | Gross margin +0.9pct QoQ, ASP +2.5%; but -2.4pct YoY | Gross margin has held above 24% for two consecutive quarters | Partly true |
 | Depreciation peaks in 2027 | SMIC guides 2026 growth of 30%, with further growth in 2027 | Annual capex falls below USD 5 billion | Unverified (weak) |
-| Domestic substitution share holds despite second-tier competition | 5% share, third globally; Hua Hong revenue +22.2% | SMIC share quarterly change, general-category prices | Questionable |
+| Domestic substitution share holds up despite second-tier competition | 5% share, third globally; Hua Hong revenue +22.2% | SMIC share quarterly change, general-category prices | Questionable |
 | A/H premium holds | A-share RMB 126.25 vs H-share HKD 66.20, a 121% premium | Premium range, southbound capital flows | Questionable (high risk) |
 | Advanced-node capacity is not cut off by controls | 2026/04 US plans to add DUV to China ban | Equipment licenses, capacity expansion progress, new fab ramp-up | Tail risk |
 
@@ -39,7 +39,7 @@ If neither point holds, valuation has no upside. The signal that they do hold is
 
 ## Two points in doubt: share and premium
 
-The "no share loss" thesis has already cracked. Hua Hong's 2026Q1 revenue rose 22.2% YoY on capacity utilisation above 100%; Nexchip is expanding CIS capacity; and second-tier fabs are using low prices to grab commodity categories such as PMIC and DDI. SMIC chose not to match prices, protecting gross margin at the cost of share in commodity categories. Its strategic position (advanced process, automotive-grade) is intact; what erodes is the revenue base of mature process.
+The "no share loss" thesis has already cracked. Hua Hong's 2026Q1 revenue rose 22.2% YoY on capacity utilisation above 100%, Nexchip is expanding CIS capacity, and second-tier fabs are using low prices to grab commodity categories such as PMIC and DDI. SMIC chose not to match prices, protecting gross margin at the cost of share in commodity categories. Its strategic position (advanced process, automotive-grade) is intact; what erodes is the revenue base of mature process.
 
 "The A/H premium holds" is the one assumption that should least be treated as a given. A premium of 121% means A-share investors pay twice as much for the same asset. It may persist, because capital does not flow freely between the two markets; it may also compress at any time, because sentiment can turn. Writing it into the thesis amounts to treating "market sentiment" as a fundamental.
 
@@ -57,7 +57,7 @@ Of these five, ① and ② are the easiest to observe, ③ is the most critical,
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

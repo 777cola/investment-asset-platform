@@ -6,31 +6,31 @@
 
 ## Notes
 
-This module infers how Duan Yongping might view Palantir based on the investment principles he has stated publicly (circle of competence, the essence of a business, the stop-doing list, not making money on what you don't understand); it is not his own view. Figures cited are from the 2026Q2 financial report (2026/08/03) and the closing price on 2026/10/05 (USD 189.40, market cap USD 456 billion).
+This module infers how Duan Yongping might view Palantir from the investment principles he has stated publicly (circle of competence, the essence of a business, the stop-doing list, not making money on what you don't understand); it is not his own view. Figures cited are from the 2026Q2 financial report (2026/08/03) and the closing price on 2026/10/05 (USD 189.40, market cap USD 456 billion).
 
 ## Q: Is this a good business?
 
-Good. Why good? Because once customers use it, they cannot switch away. Look at the numbers: revenue up 93%, customer count up only 24% — all the growth came from existing customers ordering more. What kind of business gets existing customers to spend twice as much in a year? It must genuinely solve a problem.
+Good — and good because once customers adopt it, they cannot switch away. The numbers make the point: revenue up 93% while the customer count rose just 24%, so all the growth came from existing customers spending more. What kind of business gets existing customers to double their spend in a year? It has to be solving a real problem.
 
-Another number I particularly like: free cash flow is higher than net profit. That means it earns real money, not accounting profit. Many companies show handsome profits but cannot collect the cash — I don't touch that kind of business.
+Another number I particularly like: free cash flow exceeds net profit. That means it earns real money, not accounting profit. Plenty of companies post handsome profits but cannot collect the cash — I don't touch that kind of business.
 
-But it is not a perfect business. Its customers are governments and mega-enterprises, just over a thousand of them — too concentrated. And part of its revenue comes from on-site engineers, which is a manpower business, not a software business. So I give it 8 out of 10, not 10.
+It is not a perfect business, though. Its customers are governments and mega-enterprises, just over a thousand of them — too concentrated. And part of revenue comes from on-site engineers, which is a manpower business, not a software business. So I give it 8 out of 10, not 10.
 
 ## Q: Will it still be around in ten years?
 
-Yes. What this company does — connecting data so people can make decisions — will still be needed in ten years. And its position with the US government wasn't won on technology; it was won over fifteen years and security clearances, the kind of thing no one can take away.
+Yes. Connecting data so people can make decisions will still be needed in ten years. And its position with the US government wasn't won on technology; it was won over fifteen years and security clearances — the kind of thing no one can take away.
 
 But "still here" and "still this profitable" are two different things. In ten years it may still be a major US government supplier, but by then growth will be roughly 15% and the market will value it at roughly 8x price-to-sales.The company survives, the valuation doesn't, and the stock still halves.
 
-I often say:Buying a stock means buying the discounted value of future cash flows, not buying a company's fame.However famous, at the wrong price it is still a losing trade.
+As I often say:Buying a stock means buying the discounted value of future cash flows, not buying a company's fame.However famous, at the wrong price it is still a losing trade.
 
 ## Q: Can you understand it?
 
-I understand what it sells; I cannot figure out what it is worth.
+I understand what it sells. I cannot figure out what it is worth.
 
-What it sells is clear: it helps governments and large enterprises turn data into decisions, charging annual fees. That I understand. But the "what it is worth" layer I cannot calculate — because more than half of its price rests on "everyone believes it will remain the sole winner." That belief I cannot verify with numbers.
+What it sells is clear: it helps governments and large enterprises turn data into decisions, charging annual fees. That I understand. But the "what it is worth" layer I cannot calculate, because more than half of its price rests on the belief that it will remain the sole winner. That belief I cannot verify with numbers.
 
-I understand Apple: I know how many phones it will sell next year, how much it will earn, how many shares it will buy back. I understand Moutai: I know how much liquor it produces a year and at what price it sells. With Palantir I understand the business, but I cannot know what its revenue will be six years out. What I cannot understand, I will not bet heavily on. That is what the circle of competence means — not understanding everything, but knowing what you do not understand.
+Apple I understand: I know how many phones it will sell next year, how much it will earn, how many shares it will buy back. Moutai I understand: I know how much liquor it produces a year and at what price it sells. With Palantir I understand the business, but I cannot know what its revenue will be six years out. What I cannot understand, I will not bet heavily on. That is what the circle of competence means — not understanding everything, but knowing what you do not understand.
 
 ## Q: At what price would you buy?
 
@@ -54,7 +54,7 @@ Neither outcome is certain. But buying at 74 times price-to-sales, if either one
 
 No. Three reasons.
 
-First, you don't short a good company. The business is real and so is the growth. You would be betting that "the price is too high," not that "the company will collapse"—and those two judgments differ tenfold in difficulty.
+First, you don't short a good company. The business is real, and so is the growth. You would be betting that "the price is too high," not that "the company will collapse"—and those two judgments differ tenfold in difficulty.
 
 Second, time is not on the short seller's side. It can stay overvalued for two years; your margin won't last that long. I've seen too many people get the direction right and die on timing.
 
@@ -66,6 +66,6 @@ So the answer is simple: don't buy, don't short. Leave it there and look at it o
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR) quote and share data from stockanalysis.com/stocks/pltr/, with market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers, of which 870 were commercial, for 2026Q2 (reported August 31, 2026)
+- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
+- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
 - Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)

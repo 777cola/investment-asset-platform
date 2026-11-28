@@ -6,14 +6,14 @@
 
 ## Notes
 
-Cross-validation: company announcements (HKEXnews) are Source A; China Securities Journal, Cailian Press, BT Finance, 21st Century Business Herald and Shanghai Securities News are Source B, compared item by item. Deviation is defined as |A-B|/A, and any deviation above 1% must be explained. The working paper "2026-09-07-Pop Mart.json" serves as a third reference: its valuation note shows 2025 net profit of RMB 13.012 billion against RMB 12.776 billion in the announcement, a difference of 1.8%, which is explained in the body text, with the original basis retained for document consistency.
+Cross-validation: HKEXnews company announcements are Source A; the China Securities Journal, Cailian Press, BT Finance, 21st Century Business Herald and Shanghai Securities News are Source B, compared item by item. Deviation is defined as |A-B|/A, and any deviation above 1% must be explained. The working paper "2026-09-07-Pop Mart.json" serves as a third reference: its valuation note shows 2025 net profit of RMB 13.012 billion against RMB 12.776 billion in the announcement, a difference of 1.8%, which is explained in the body text, with the original basis retained for document consistency.
 
 ## Key data cross-checked against two sources (H1 2026, RMB billion)
 
 | Indicator | Source A (company announcement) | Source B (public reporting) | Deviation | Process |
 |---|---|---|---|---|
 | Operating revenue | 171.73 | 171.7 (China Securities Journal/Cailian Press) | 0.02% | Adopt 171.73 |
-| Net profit attributable to shareholders | 50.38（+10.1%） | 50.4 (+8.9%, BT Finance) | 1.5% (growth rate) | Using 50.38 / +10.1%; the +8.9% is likely pre-tax or includes minority interests |
+| Net profit attributable to shareholders | 50.38（+10.1%） | 50.4 (+8.9%, BT Finance) | 1.5% (growth rate) | Using 50.38 / +10.1%; the +8.9% is likely pre-tax or includes minorities |
 | Adjusted net profit | 51.56（+9.5%） | Not separately disclosed | — | Adopt 51.56 |
 | Overseas revenue | 49.72（-11.1%） | 49.72 (-11.6%, 21st Century Business Herald) | 0.5pct (growth rate) | Adopted -11.1%; the sum-of-the-parts base of RMB 5.602 billion implies -11.2%; the -11.6% may include an FX adjustment |
 | Mainland China revenue | 122.01（+47.3%） | 122（+47%） | 0.01% | Adopt 122.01 |
@@ -25,17 +25,17 @@ Cross-validation: company announcements (HKEXnews) are Source A; China Securitie
 
 ## Deviation one: net profit +10.1% versus +8.9% — the gap comes down to a single line item
 
-Two media outlets reported different growth rates for the same interim report. The 10.1% figure corresponds to net profit attributable to shareholders of RMB 5.038 billion; the 8.9% figure corresponds to RMB 5.04 billion. The numerator is nearly identical — the denominator differs. H1 2025 net profit attributable to shareholders was RMB 4.576 billion, and 50.38/45.76-1 = 10.1%. Using RMB 4.63 billion as the denominator gives 8.9%.
+Two media outlets reported different growth rates for the same interim report. The 10.1% figure maps to net profit attributable to shareholders of RMB 5.038 billion; the 8.9% figure to RMB 5.04 billion. The numerators are near-identical — the denominators are not. H1 2025 attributable net profit was RMB 4.576 billion, and 50.38/45.76-1 = 10.1%; using RMB 4.63 billion as the denominator gives 8.9%.
 
-The RMB 50 million gap most likely stems from how minority or non-controlling interests are reconciled. Pop Mart's overseas subsidiaries have local joint-venture partners, creating a difference between attributable and total net profit. For investment purposes, use attributable net profit and adopt 10.1%. The discrepancy does not affect the conclusion, but reports must state it clearly and must not mix the two figures.
+The RMB 50 million gap most likely reflects how minority/non-controlling interests are reconciled. Pop Mart's overseas subsidiaries have local joint-venture partners, which creates a wedge between attributable and total net profit. For investment purposes, use attributable net profit and adopt 10.1%. The discrepancy does not change the conclusion, but reports should flag it explicitly and must not mix the two figures.
 
 ## Deviation 2: overseas -11.1% or -11.6%; the gap is FX
 
-The company reported overseas revenue of RMB 4.972 billion. Summing the three segments for the same period last year — Asia-Pacific 2.857 + Americas 2.263 + Europe and others 0.482 — gives RMB 5.602 billion, implying 4.972/5.602-1 = -11.2%. The company's figure is -11.1% and the media figure -11.6%; all three sit within 0.5pp of each other.
+The company reported overseas revenue of RMB 4.972 billion. Summing the three segments for the same period last year — Asia-Pacific 2.857 + Americas 2.263 + Europe and others 0.482 — gives RMB 5.602 billion, implying 4.972/5.602-1 = -11.2%. The company's figure is -11.1% and the media figure -11.6%, all three within 0.5pp of each other.
 
 The gap has two sources: whether last year's segment data is restated at this year's exchange rates or kept in original currency, and whether "overseas" includes cross-border wholesale. Approach: use -11.1% (company figure) throughout the body text, retain the segment sum of -11.2% in the tables, and label both. The conclusion is unaffected — whether -11.1 or -11.6, this is the first negative turn for overseas revenue since Labubu went viral.
 
-## Deviation 3: 2025 net profit of 127.76 or 130.12 — should TTM be recalculated
+## Deviation 3: 2025 net profit of 127.76 versus 130.12 — should TTM be recalculated?
 
 2025 annual results: net profit RMB 12.776 billion (+308.8%), adjusted net profit RMB 13.08 billion (+284.5%). The valuation note in the working papers uses RMB 13.012 billion, 0.5%–1.8% away from both official figures.
 
@@ -45,7 +45,7 @@ Market cap is another figure easily confused. At the August 20 close on the repo
 
 ## Final adopted basis: one checklist
 
-Revenue and profit: as reported by the company, in RMB billion, two decimal places. Segment revenue: regional figures disclosed by the company, with YoY growth on the company's basis. IP revenue: revenue from artist IP series disclosed by the company, with share calculated. Stores: period-end count, including overseas, excluding pop-ups. Members: "domestic registered members" and "cumulative global registered members" are kept separate and never mixed. Market cap and P/E: market cap uses the September 7 closing price multiplied by total shares, converted to RMB at the 0.914 exchange rate; P/E uses TTM net profit attributable to shareholders.
+Revenue and profit: as reported by the company, in RMB billion to two decimal places. Segment revenue: regional figures as disclosed, with YoY growth on the company's basis. IP revenue: revenue from artist IP series as disclosed, with share calculated. Stores: period-end count, including overseas, excluding pop-ups. Members: "domestic registered members" and "cumulative global registered members" are kept separate and never mixed. Market cap and P/E: market cap uses the September 7 closing price multiplied by total shares, converted to RMB at the 0.914 exchange rate; P/E uses TTM net profit attributable to shareholders.
 
 All derived figures are flagged in the text as "rough calculation" or "back-solved", including revenue per store, net cash ratio, full-year 2026 net profit and target price. These do not enter the "company figures" column of the tables and are used only in judgment statements.
 
@@ -57,9 +57,9 @@ All derived figures are flagged in the text as "rough calculation" or "back-solv
 
 ## Sources
 
-- Pop Mart 2026 Interim Results Announcement (released after market close on 2026/08/20)
-- China Securities Journal · CSI Taurus "Pop Mart: 1H revenue RMB 17.17bn, up 23.8% YoY" (2026/08/20)
-- GPLP: "Pop Mart 1H results miss consensus as overseas revenue falls" (2026/08/20)
+- Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
+- CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
+- GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
 - Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

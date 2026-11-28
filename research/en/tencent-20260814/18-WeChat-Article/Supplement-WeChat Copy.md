@@ -6,15 +6,15 @@
 
 ## Notes
 
-This is the public WeChat version; data and conclusions match the main report: 2026Q2 results announcement (2026/08/12), closing price of HKD 440.00 on 2026/08/14, 52-week high of HKD 677.5. The views are those of the analyst and do not constitute investment advice.
+This public WeChat version carries the same data and conclusions as the main report: 2026Q2 results announcement (2026/08/12), closing price of HKD 440.00 on 2026/08/14, 52-week high of HKD 677.5. The views are those of the analyst and do not constitute investment advice.
 
 ## I. First, the numbers
 
 Tencent Q2 2026: revenue RMB 204.785 billion, +11% YoY and 1% above consensus. Gross margin 57.8%, up 1 percentage point from a year earlier. Advertising revenue RMB 43.565 billion, +22% YoY. Domestic games RMB 47.3 billion, +17% YoY. WeChat MAU 1.439 billion.
 
-Three jarring lines follow: capex RMB 52.784 billion, +176% YoY; operating cash flow RMB 52.710 billion, -29% YoY; and free cash flow of -RMB 13.8 billion — Tencent's first quarterly net cash outflow in years.
+Three lines jar: capex RMB 52.784 billion, +176% YoY; operating cash flow RMB 52.710 billion, -29% YoY; and free cash flow of -RMB 13.8 billion — Tencent's first quarterly net cash outflow in years.
 
-The stock fell 4.46% to HKD 441 the day after the results, then HKD 440 a day later — down 35% from HKD 677.5 last October.
+The stock fell 4.46% to HKD 441 the day after the results, then to HKD 440 a day later — down 35% from HKD 677.5 last October.
 
 ## II. What fell was not earnings, but the multiple
 
@@ -34,7 +34,7 @@ The real cause for caution is the 29% drop in operating cash flow. If it recover
 
 ## IV. The Overlooked Half: Advertising Is Accelerating
 
-Everyone talks about capex; nobody talks about advertising. Yet advertising is the brightest spot in these results: RMB 43.57 billion, up 22% YoY and 14% QoQ, versus industry ad growth of only single digits to low double digits — Tencent is running at nearly twice the pace.
+Everyone talks about capex; nobody talks about advertising. Yet advertising is the brightest spot in these results: RMB 43.57 billion, up 22% YoY and 14% QoQ, against industry ad growth of only single digits to low double digits — Tencent is running at nearly twice the pace.
 
 The drivers are concrete: the AIM+ ad delivery system has been rolled out, recommendation models are lifting conversion, WeChat Stores and short dramas are adding new inventory, and the 618 shopping festival provided a seasonal boost. Three of these four drivers sit within Tencent's own control.
 
@@ -42,7 +42,7 @@ More important, Video Accounts' ad load remains below peers, giving ad growth an
 
 ## V. Behind the RMB 10.5 billion: core business actually grew 19%
 
-Non-IFRS operating profit came in at RMB 75.64 billion, up 9% YoY. On a second basis, excluding the revenue, costs and expenses of new AI products, it was RMB 86.1 billion, up 19% YoY.
+Non-IFRS operating profit was RMB 75.64 billion, up 9% YoY. Excluding the revenue, costs and expenses of new AI products, it would have been RMB 86.1 billion, up 19% YoY.
 
 The RMB 10.46 billion gap is the net drag from new AI products this quarter — an annualised RMB 40 billion-plus. It separates two stories: the core business is accelerating (+19%), while the new business is burning cash (annualised RMB 40 billion).
 
@@ -50,7 +50,7 @@ So "Tencent's profit has stalled" is wrong, and "Tencent's profit is great" is n
 
 ## Six: What are you buying at HKD 440?
 
-Market cap HKD 4.01 trillion (about RMB 3.69 trillion) on 2026 Non-IFRS net profit of about RMB 280 billion, or 13.2x — the low end of Tencent's valuation range over the past decade.
+Market cap of HKD 4.01 trillion (about RMB 3.69 trillion) on 2026 Non-IFRS net profit of roughly RMB 280 billion puts the stock at 13.2x — the low end of Tencent's valuation range over the past decade.
 
 A more direct reference: Tencent itself bought back 50.03 million shares in the first half, spending HKD 24.4 billion at an average price of HKD 487.7. The company bought at 490; you buy at 440, 10% below what the company paid.
 
@@ -72,9 +72,9 @@ If any one holds, I halve the position; if two hold, I exit entirely — no expl
 
 ## Eight, a final word of honesty
 
-This is not an investment that will turn your fortunes around. Tencent is no longer the Tencent of 2011: revenue is growing 11% and profit 9%, making it a mature infrastructure company.
+This is not a stock that will turn your fortunes around. Tencent is no longer the Tencent of 2011: revenue is growing 11% and profit 9%, which makes it a mature infrastructure company.
 
-At 13x, what you get is 9% profit growth + 2.3% dividend and buyback + a bit of valuation repair — roughly 12%–15% annualised over three years.
+At 13x, you are getting 9% profit growth plus a 2.3% dividend and buyback yield plus some valuation repair — roughly 12%–15% annualised over three years.
 
 That return is not exciting, but it comes from a company used daily by 1.4 billion people, with a 57.8% gross margin, whose management is buying back stock at HKD 487.7. In a market where everyone is chasing AI stories, this kind of "boring certainty" is scarce.
 

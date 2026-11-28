@@ -14,5 +14,5 @@ Four roles run in parallel: business (Duan Yongping framework), financials (Buff
 - Amazon Q3 2026 Earnings Call Transcript (compiled by GuruFocus, 2026/10/30)
 - East Money: "Amazon Follows Google With After-Hours Plunge as Free Cash Flow Turns Negative at USD 42.4 billion" (2026/10/30)
 - 36Kr, "Amazon Adds 60,000 Staff as AWS Cloud Backlog Hits USD 3.85 Trillion" (2026/10/28)
-- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13)
-- Share price vs 52-week range: batchdata daily data (as of the November 6, 2026 close)
+- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13).
+- Share price vs 52-week range: batchdata daily data (as of the 6 November 2026 close)

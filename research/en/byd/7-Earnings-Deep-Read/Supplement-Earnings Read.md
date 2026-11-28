@@ -2,7 +2,7 @@
 
 - Research date：2026/09/04
 - Price：87.4 CNY
-- Market cap：RMB 796.8 billion market cap (91.17 billion total shares, A+H)
+- Market cap：Market cap RMB 796.8bn (91.17bn total shares, A+H)
 
 ## Notes
 
@@ -54,7 +54,7 @@ All financial data is sourced from BYD's 2026 interim report (2026/08/28). 2025H
 
 ## Tier 1 revenue: the RMB 26.4 billion decline is entirely domestic
 
-Revenue came in RMB 26.44 billion lower (RMB 344.82 billion vs RMB 371.26 billion). The two segments moved in opposite directions: domestic automotive revenue was RMB 145.6 billion, down 33.6% YoY, a decline of about RMB 73.7 billion, while overseas automotive revenue was RMB 129.5 billion, up 55.8% YoY, an increase of about RMB 46.4 billion. The net decrease of RMB 27.3 billion, together with minor swings in the electronics business, accounts for the entire RMB 26.4 billion decline.
+Revenue came in RMB 26.44 billion lower (RMB 344.82 billion vs RMB 371.26 billion), with the two segments moving in opposite directions: domestic automotive revenue was RMB 145.6 billion, down 33.6% YoY, a decline of about RMB 73.7 billion, while overseas automotive revenue was RMB 129.5 billion, up 55.8% YoY, an increase of about RMB 46.4 billion. That net decrease of RMB 27.3 billion, together with minor swings in the electronics business, accounts for the entire RMB 26.4 billion decline.
 
 The mix tells one story: BYD's domestic business suffered a severe dual hit to volume and price in the first half of 2026. Total sales volume fell 15.7% while the industry grew 7.3%, and the 33.6% revenue decline far exceeded the volume decline, implying unit prices are falling too — the price war is no rumor; it is calculable from the financial statements.
 
@@ -62,9 +62,9 @@ Conversely, overseas revenue rose 55.8% against export volume growth of 67.8%, i
 
 ## Second layer, gross profit: mix improvement, not price hikes
 
-Gross profit of RMB 65 billion, down just 2.8% YoY versus a 7.1% decline in revenue, lifted gross margin 0.84pp to 18.85%. Automotive gross margin alone reached 23.0% in Q2, up 4.3pp YoY and a multi-year high. Many commentaries frame this as "improving profitability" — that is inaccurate. It is not pricing power; it is selling in different places.
+Gross profit of RMB 65 billion, down just 2.8% YoY against a 7.1% decline in revenue, lifted gross margin 0.84pp to 18.85%. Automotive gross margin alone reached 23.0% in Q2, up 4.3pp YoY and a multi-year high. Many commentaries frame this as "improving profitability" — that is inaccurate. It is not pricing power; it is selling in different places.
 
-Two drivers: first, overseas revenue rose to 47.1% of the mix (automotive basis), and per-vehicle selling prices and gross margins are higher overseas than domestically; second, scale effects, as Q2 volume recovered from 700,000 units to 1.11 million units, diluting fixed costs. The former is structural, the latter cyclical — neither equates to a stronger brand premium.
+Two drivers. First, overseas revenue rose to 47.1% of the mix (automotive basis), and per-vehicle selling prices and gross margins are higher overseas than domestically. Second, scale effects: Q2 volume recovered from 700,000 units to 1.11 million units, diluting fixed costs. The former is structural, the latter cyclical — neither equates to a stronger brand premium.
 
 The key question is whether this gross margin can hold. If domestic volume keeps falling, capacity utilisation drops and scale effects reverse; if overseas growth slows, the structural dividend narrows. The 23% automotive gross margin is most likely the peak of this cycle, not the starting point.
 
@@ -94,7 +94,7 @@ Third, "RMB 7,200 net profit per vehicle." This is a brokerage estimate, derived
 
 ## The three things to watch most closely
 
-1. Domestic monthly sales YoY.Published on the 1st of each month, this is the only indicator that tells you what the financials will look like two quarters ahead. The recovery from -15.7% to 0 is the first signal.
+1. Domestic monthly sales YoY.Published on the 1st of each month, this is the only indicator that tells you what the financials will look like two quarters out. The recovery from -15.7% to 0 is the first signal.
 
 2. R&D expense ratio.H1 was 6.76%, versus 7.97% a year earlier. If management keeps cutting in H2, it is trading the future for the present, and the 2027–2028 model cycle will pay the price.
 
@@ -106,5 +106,5 @@ Third, "RMB 7,200 net profit per vehicle." This is a brokerage estimate, derived
 - Jiemian News, "BYD earned RMB 3.2 billion less in the first half — where did the profit go?" (2026/08/29)
 - Sina Finance / Broker Research Report: "BYD 2026 Interim Results Review: Domestic Demand Recovers After Pressure, Exports Boom, 2Q26 Per-Vehicle Profit Up Sharply" (2026/08/29)
 - Securities Star, "BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead" (2026/08/27)
-- BYD 2025 annual report: net profit RMB 32.62 billion, -18.97% YoY (disclosed 2026/03/28)
+- BYD FY25: net profit RMB 32.62bn, -18.97% YoY (disclosed 28 March 2026)
 - Share price vs 52-week range: A-share daily data as of the 4 September 2026 close (52-week high RMB 110.63, low RMB 77.84)

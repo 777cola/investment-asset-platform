@@ -6,7 +6,7 @@
 
 ## Notes
 
-This initiation of coverage is dated 16 October 2026, with all data as of that date. Earnings forecasts reflect the assumptions of this report, not company guidance. We derive 2025E revenue from 2026 guidance and the YoY growth rate (EUR 44.5 billion ÷ 1.36 ≈ EUR 32.7 billion). The valuation multiple range is drawn from the historical P/E range for 2016–2026.
+Initiation of coverage dated 16 October 2026; all data as of that date. Earnings forecasts reflect the assumptions in this report, not company guidance. We derive 2025E revenue from 2026 guidance and the YoY growth rate (EUR 44.5 billion ÷ 1.36 ≈ EUR 32.7 billion). The valuation multiple range is based on the historical P/E range for 2016–2026.
 
 ## Earnings forecast (EUR billion)
 
@@ -29,15 +29,15 @@ This initiation of coverage is dated 16 October 2026, with all data as of that d
 
 ASML Holding N.V. (NASDAQ: ASML) was spun off from Philips in 1984 and is headquartered in Veldhoven, the Netherlands. It is the only company in the world capable of producing EUV lithography machines. The business has two segments: system sales (EUV, DUV, metrology) and installed base management (upgrades, spare parts, services). In 2026 it employs about 44,000 people and has a market cap of about USD 624 billion (about EUR 538 billion). Its customers are TSMC, Samsung, Intel, SK hynix, Micron and SMIC.
 
-Ownership is dispersed with no controlling shareholder, and the stock trades in the US as ADRs. In Q3 2026 revenue was EUR 11.662 billion, net profit EUR 4.960 billion and EPS EUR 12.93.
+Ownership is dispersed, with no controlling shareholder, and the stock trades in the US as ADRs. In Q3 2026 revenue was EUR 11.662 billion, net profit EUR 4.960 billion and EPS EUR 12.93.
 
-By revenue mix, system sales account for 70% and installed base management 30%. Within system sales, EUV is about half, with DUV and metrology making up the other half. By region, Taiwan, Korea, mainland China and the US are the top four markets, with mainland China accounting for 23% of net system sales in Q3 2026. The company has no controlling shareholder; its largest external holders are institutional investors, and its ownership dispersion is high by European equity standards.
+By revenue mix, system sales account for 70% and installed base management 30%. Within system sales, EUV is about half, with DUV and metrology making up the other half. By region, Taiwan, Korea, mainland China and the US are the top four markets, with mainland China accounting for 23% of net system sales in Q3 2026. The company has no controlling shareholder; its largest external holders are institutional investors, and ownership dispersion is high by European equity standards.
 
 Key changes over the past five years: revenue rose from EUR 18.6 billion in 2021 to EUR 44.5 billion in 2026 (estimated), gross margin climbed from 52.7% to 57.5%, and annual EUV shipments increased from 42 units to about 65. Share count fell from 417 million to 384 million, with cumulative buybacks of more than EUR 10 billion (rough calculation). This is a curve of simultaneous improvement in scale, mix and shareholder returns.
 
 ## Chapter 2 Industry Analysis
 
-The global wafer fab equipment (WFE) market is worth roughly USD 130 billion in 2026 (rough estimate), with lithography accounting for 20%–25%. The equipment industry is segmented into monopolies: ASML alone in EUV lithography, KLA dominant in metrology, and three players splitting etch and deposition. Concentration determines gross margin — KLA 60%, ASML 57%, Applied Materials 47%, Tokyo Electron 45%.
+The global wafer fab equipment (WFE) market is worth roughly USD 130 billion in 2026 (rough estimate), of which lithography accounts for 20%–25%. The equipment industry is segmented into monopolies: ASML alone in EUV lithography, KLA dominant in metrology, and three players splitting etch and deposition. Concentration determines gross margin — KLA 60%, ASML 57%, Applied Materials 47%, Tokyo Electron 45%.
 
 Demand splits into three blocks: advanced logic (AI chips), memory (HBM/DRAM), and mature nodes plus China. In 2026 the first two drive growth, with capex at the four major North American cloud players at a historical peak. Cycle position: bottom in 2024, recovery in 2025, 2026 the third up year.
 
@@ -51,7 +51,7 @@ In one sentence: this is the only link in the semiconductor chain where supply d
 
 ASML sells two things: systems and annuities. Systems — EUV at roughly EUR 241 million per unit, High-NA at over EUR 350 million — are recognised one-time; installed-base management is billed annually and came to EUR 3.289 billion in Q3 2026, up about +50% YoY. Customers pay in advance and queue for two years, so working capital is negative.
 
-The pricing model is shifting from cost-plus to value-based pricing — sharing in the incremental returns customers earn from using the equipment — visible from 2027 and fully reflected in 2028. This is the shift from manufacturing to an annuity business, and the fundamental reason gross margin can hold above 57%.
+Pricing is shifting from cost-plus to value-based — sharing in the incremental returns customers earn from using the equipment — visible from 2027 and fully reflected in 2028. This is the shift from manufacturing to an annuity business, and the fundamental reason gross margin can hold above 57%.
 
 The key metric for this model is the installed base. Cumulative global installations of ASML equipment number in the thousands of units, each generating hundreds of thousands to over a million euros of service and upgrade revenue a year. The larger the base, the thicker the annuity and the weaker the cyclicality. Installed-base management revenue rose about +50% YoY in Q3 2026, partly on base growth and partly on high customer capacity utilisation (willingness to spend on upgrades).
 
@@ -61,7 +61,7 @@ The model's vulnerability is its reliance on advance payments: customers pay upf
 
 2026Q3: revenue EUR 11.662 billion (+55.2%), gross margin 57.5%, net profit EUR 4.960 billion (including about EUR 500 million from revaluation of the Mistral AI stake), EPS EUR 12.93. Cash and short-term investments EUR 12.735 billion, up EUR 5.15 billion in the quarter, alongside EUR 4.1 billion of buybacks. Operating cash flow backs out to above EUR 8 billion, exceeding net profit.
 
-The balance sheet is in net cash, interest-bearing debt is mainly low-coupon euro bonds, and interest coverage exceeds 50x. Share count fell from 417 million in 2021 to about 384 million, down 8% over five years. Financial quality ranks in the top tier of the equipment sector.
+The balance sheet carries net cash, interest-bearing debt is mainly low-coupon euro bonds, and interest coverage exceeds 50x. Share count fell from 417 million in 2021 to about 384 million, down 8% over five years. Financial quality ranks in the top tier of the equipment sector.
 
 The link across the three statements is worth spelling out: the income statement shows gross margin (57.5%); the cash flow statement shows operating cash flow (backing out to above EUR 8 billion, exceeding net profit); the balance sheet shows net cash and negative working capital. The three corroborate each other, confirming the profit is real money.
 
@@ -75,19 +75,19 @@ CEO Christophe Fouquet (in office since April 2024, formerly head of EUV) and CF
 
 The concern is technical succession: after Van den Brink retired in 2024, no equivalent CTO was appointed, concentrating technical decisions in the CEO. The pace of High-NA adoption will test this technical leadership team.
 
-The incentive structure merits separate mention: long-term incentives are tied to "relative TSR (benchmarked against the SOX index) + ROIC + ESG," with no link to orders or revenue. This avoids "growth for growth's sake," but it also gives management a strong incentive to keep buying back stock when the share price outperforms the index—buybacks both lift EPS and support the share price.
+The incentive structure merits separate mention: long-term incentives are tied to "relative TSR (benchmarked against the SOX index) + ROIC + ESG," with no link to orders or revenue. That avoids "growth for growth's sake," but it also gives management a strong incentive to keep buying back stock when the share price outperforms the index—buybacks both lift EPS and support the share price.
 
 The EUR 4.1 billion single-quarter buyback in 2026Q3 equals about 3% of market cap annualised. That pace is aggressive by European equity standards, and whether it persists at high prices bears watching. Buffett's reminder applies: buybacks create value only below intrinsic value.
 
 ## Chapter 6 Growth Drivers
 
-Four points: ① Capacity expansion — about 65 EUV units for the full year (up more than 50%); capacity rising 30% in 2027–2028 still falls short, and the company is studying further expansion; ② Value-based pricing — price increases from 2027 directly lift gross margin; ③ Installed-base services — the installed base compounds, growing about 50% a year; ④ High-NA ramp — the only solution below 2nm, at a unit price above EUR 350 million.
+Four points: ① Capacity expansion — about 65 EUV units for the full year (up more than 50%); capacity rising 30% in 2027–2028 still falls short, and the company is studying further expansion; ② Value-based pricing — price increases from 2027 flow straight through to gross margin; ③ Installed-base services — the installed base compounds at roughly 50% a year; ④ High-NA ramp — the only solution below 2nm, at a unit price above EUR 350 million.
 
 Of the four drivers, the first two determine 2027 and the latter two determine the period after 2028. The base case (EUR 52 billion in 2027) rests on the first three and excludes the excess return from High-NA.
 
-Quantifying the four drivers: capacity expansion contributes about 60% of the 2027 revenue increment (EUV unit count + service base); value-based pricing contributes 1–2 percentage points of gross margin; installed-base services grow naturally and contribute 25%–30% of the revenue increment; High-NA contributes little in 2027 and becomes the main force only after 2028. Together, the four imply 2027 revenue growth of about 17% (EUR 44.5 billion to EUR 52 billion).
+Quantifying the four drivers: capacity expansion contributes about 60% of the 2027 revenue increment (EUV unit count plus service base); value-based pricing contributes 1–2 percentage points of gross margin; installed-base services grow organically and contribute 25%–30% of the revenue increment; High-NA contributes little in 2027 and becomes the main force only after 2028. Together, the four imply 2027 revenue growth of about 17% (EUR 44.5 billion to EUR 52 billion).
 
-That growth rate is half the +36% of 2026, making 2027 a year of growth downshifting. The market is usually unforgiving of a growth downshift — which is why the 2027 valuation multiple will most likely move lower.
+That is half the +36% of 2026, making 2027 a year of growth downshifting. The market is usually unforgiving of a growth downshift — which is why the 2027 valuation multiple will most likely de-rate.
 
 ## Chapter 7 Competitive Landscape
 
@@ -133,7 +133,7 @@ A final methodological note: for an asset with such high certainty and limited g
 
 ## Chapter 11 Investment Recommendations
 
-Initiation: Watch — wait for a pullback. Rationale: business score 10, price score 4; the base case offers just 4% upside, so risk/reward is asymmetric. Buy levels: USD 1,300 (25x 2027) to build 2%, USD 1,150 (22x) to add up to 4%–5%, cap 6%. Existing holders should stay invested with no price stop, but event stops apply (gross margin below 55% for two consecutive quarters, order growth turning negative YoY, China mix below 10%).
+Initiation: Watch — wait for a pullback. Rationale: business score 10, price score 4; the base case offers just 4% upside, so risk/reward is asymmetric. Buy levels: USD 1,300 (25x 2027) to build 2%, USD 1,150 (22x) to add up to 4%–5%, cap 6%. Existing holders should stay invested with no price stop, but event stops apply: gross margin below 55% for two consecutive quarters, order growth turning negative YoY, or China mix below 10%.
 
 Catalysts: 2027 guidance at the January 2027 Q4 results; the first full quarter of value-based pricing in April 2027; progress on High-NA customer adoption.
 
@@ -145,17 +145,17 @@ The rating matches the tone of the full report: watch, not bearish. The differen
 
 ## Chapter 12 Appendix: Data Sources and Definitions
 
-Financial data is sourced from ASML's 2026Q3 results and earnings call (2026/10/13); share price and 52-week range from batchdata (as of 2026/10/16); share count and TTM net profit basis from stockanalysis.com. Industry data (WFE size, gross margin range, localisation rate) are industry-basis estimates, marked "rough calculation." 2025E/2026E/2027E are forecasts of this report, not company guidance. Exchange rate: EUR 1 = USD 1.16.
+Financial data from ASML's 2026Q3 results and earnings call (2026/10/13); share price and 52-week range from batchdata (as of 2026/10/16); share count and TTM net profit basis from stockanalysis.com. Industry data (WFE size, gross margin range, localisation rate) are industry-basis estimates, marked "rough calculation." 2025E/2026E/2027E are forecasts of this report, not company guidance. Exchange rate: EUR 1 = USD 1.16.
 
-Three notes on basis. First, all "YoY" figures compare with the same period of 2025 and are not adjusted for exchange rates. Second, market cap uses the 2026/10/16 closing price and approximately 380 million shares, a slight difference from the weighted average of 384 million shares used for EPS. Third, figures marked "rough calculation/back-solved" are calculations of this report, not company disclosures, with an error range of within ±5%.
+Three basis notes. First, all "YoY" figures compare with the same period of 2025 and are not adjusted for exchange rates. Second, market cap uses the 2026/10/16 closing price and approximately 380 million shares, a slight difference from the weighted average of 384 million shares used for EPS. Third, figures marked "rough calculation/back-solved" are calculations of this report, not company disclosures, with an error range of within ±5%.
 
 Data not obtained: net order intake (not separately disclosed this quarter), revenue by customer, maturity structure of contract liabilities, R&D expense breakdown. These four gaps do not affect the main conclusions, but they do affect the precision of judgments on the 2027 revenue cadence.
 
 ## Sources
 
-- ASML Q3 2026 results and earnings call (released October 13, 2026; net sales, gross margin, guidance)
+- ASML Q3 2026 results and earnings call: net sales, gross margin and guidance (released October 13, 2026)
 - ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue of EUR 3.289 billion; China at 23% of net system sales; one-off equity revaluation gain of about EUR 500 million
-- AWP/Alliance News: ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
+- ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
 - China Electronics News, "ASML: Quarterly Sales Hit Record High" (2026/10/13): China at 20% of guidance; EUV and non-EUV growth rates
 
 Zhitong Finance (2026/10/13): EUV system sales EUR 4.1 billion, up 94% YoY

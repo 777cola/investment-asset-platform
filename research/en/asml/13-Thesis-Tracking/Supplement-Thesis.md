@@ -12,20 +12,20 @@ Basis for this report and the metrics used to verify it: evidence is drawn from 
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| EUV supply shortage extends to 2028 | Full-year deliveries of about 65 units (+50%); a 30% capacity increase remains insufficient | Annual deliveries, order value | Established |
-| Installation services grow more than 40% annually | Q3 installed base management revenue of RMB 3.289 billion, up about 50% YoY and above guidance | Quarterly installation revenue growth | Established |
-| Value pricing to take effect in 2027 | Completed negotiations with key customers; impact to be reflected from 2027 | 2027 gross margin ≥57% | To be verified |
+| EUV supply shortage extends to 2028 | Full-year deliveries of about 65 units (+50%), with a 30% capacity increase still insufficient | Annual deliveries, order value | Established |
+| Installation services grow more than 40% annually | Q3 installed base management revenue reached RMB 3.289 billion, up roughly 50% YoY and ahead of guidance | Quarterly installation revenue growth | Established |
+| Value pricing to take effect in 2027 | Negotiations with key customers completed; impact to be reflected from 2027 | 2027 gross margin ≥57% | To be verified |
 | Gross margin climbs to a new 56%–57% plateau | Q3 57.5%, Q4 guidance about 57%, full year about 56% | Quarterly gross margin | Partly true |
 | AI capex will not lose speed in 2027 | North American cloud capex: the four hyperscalers set to peak in 2026 | Capex guidance from the four major cloud providers; TSMC capital expenditure | To be verified |
-| High-NA ramps in 2027 | First unit shipped to customer; deployment progress undisclosed | High-NA units delivered, customer 2nm roadmap | To be verified |
+| High-NA ramps in 2027 | First unit shipped to a customer; deployment progress undisclosed | High-NA units delivered, customer 2nm roadmap | To be verified |
 
 ## Four assumptions are already in place and need no revisiting
 
-EUV supply remains tight, installation services are accelerating, value-based pricing is fully negotiated and gross margin is stepping up—the 2026Q3 results evidence all four, so no guesswork is required. What they underpin is 2027 revenue of EUR 52 billion and a gross margin of around 57%.
+EUV supply remains tight, installation services are accelerating, value-based pricing is fully negotiated and gross margin is stepping up—the 2026Q3 results evidence all four, so no guesswork is required. Together they underpin 2027 revenue of EUR 52 billion and a gross margin of around 57%.
 
 That said, "holding true" is not the same as "will continue." EUV supply falling short of demand is a current state, not a permanent one, and the +50% in installation services reflects both expansion of the installed base and high customer capacity utilisation—the latter will move with the cycle.
 
-## Two to verify: the curve that decides the post-2027 trajectory
+## ASML: two data points to verify — the curve that decides the post-2027 trajectory
 
 The first is AI capex — the only exogenous variable that can kill the valuation. The verification window is January–April 2027, when the four major North American cloud providers issue 2027 capex guidance and TSMC gives annual capex. If any one of them cuts by more than 15%, 2027 revenue has to be recalculated.
 
@@ -33,13 +33,13 @@ The second is High-NA. At EUR 350 million per unit, customers buy it because it 
 
 ## Falsification conditions: three; if any one occurs, rewrite the thesis
 
-① Gross margin has fallen below 55% for two consecutive quarters. Either value-based pricing has failed to take hold or the product mix has deteriorated — both carry significant valuation consequences.② Orders are down YoY even as revenue still grows. The company is drawing down its backlog, the classic signal of a cyclical peak.③ Mainland China's share has dropped below 10%. Export controls have effectively tightened, directly removing a chunk of revenue.
+① Gross margin has now printed below 55% for two consecutive quarters. Either value-based pricing has failed to take hold or the mix has deteriorated — both carry material valuation consequences.② Orders are down YoY even as revenue still grows. The company is drawing down backlog, the classic signal of a cyclical peak.③ Mainland China's share has dropped below 10%. Export controls have effectively tightened, directly removing a chunk of revenue.
 
-Beyond these three, watch one soft indicator: management's language on capacity expansion. When "studying further expansion" becomes "adjusting as needed," customers are delaying — and this leads orders by a quarter.
+Beyond these three, watch one soft indicator: management's language on capacity expansion. When "studying further expansion" becomes "adjusting as needed," customers are delaying — and that leads orders by a quarter.
 
 ## Watch calendar
 
-Late January 2027: Q4 and full-year results — watch whether Q4 gross margin holds at 57%, along with full-year order commentary and 2027 guidance. April 2027: Q1 results — the first full quarter of value-based pricing. July 2027: Q2 results — first comparable High-NA shipment count. October 2027: Q3 results — validate the 2028 capacity plan.
+Late January 2027: Q4 and full-year results — watch whether Q4 gross margin holds at 57%, plus full-year order commentary and 2027 guidance. April 2027: Q1 results — first full quarter of value-based pricing. July 2027: Q2 results — first comparable High-NA shipment count. October 2027: Q3 results — validate the 2028 capacity plan.
 
 At each checkpoint, watch only three things: gross margin, orders and China share. Everything else — share price, analyst ratings, target prices — stays out of the thesis.
 
@@ -51,15 +51,15 @@ That is the asymmetry of the payoff: if the thesis is fully right, you make 4%; 
 
 ## Three sentences to read in the next earnings report
 
-In the gross margin section, the first sentence should state the actual Q4 gross margin and whether the 2027 guidance gives a range; a print above 57% would confirm value-based pricing. In the orders section, the second sentence should say whether net bookings are disclosed and whether they are up or down YoY — the leading indicator for 2027–2028 revenue and more important than revenue itself. In the China section, the third sentence should say whether full-year mix guidance has changed and whether management's language on licensing has shifted from "uncertain" to "constrained".
+In the gross margin section, the first sentence should give the actual Q4 gross margin and state whether the 2027 guidance is a range; a print above 57% would confirm value-based pricing. In the orders section, the second sentence should say whether net bookings are disclosed and whether they are up or down YoY — the leading indicator for 2027–2028 revenue and more important than revenue itself. In the China section, the third sentence should say whether full-year mix guidance has changed and whether management's language on licensing has shifted from "uncertain" to "constrained".
 
 Those three sentences are enough to decide in ten minutes whether the thesis needs revising. Everything else — EPS a few points above consensus, analysts raising target prices — does not enter the decision.
 
 ## Sources
 
-- ASML Q3 2026 results and earnings call (released October 13, 2026; net sales, gross margin, guidance)
+- ASML Q3 2026 results and earnings call: net sales, gross margin and guidance (released October 13, 2026)
 - ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue of EUR 3.289 billion; China at 23% of net system sales; one-off equity revaluation gain of about EUR 500 million
-- AWP/Alliance News: ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
+- ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
 - China Electronics News, "ASML: Quarterly Sales Hit Record High" (2026/10/13): China at 20% of guidance; EUV and non-EUV growth rates
 
 Zhitong Finance (2026/10/13): EUV system sales EUR 4.1 billion, up 94% YoY

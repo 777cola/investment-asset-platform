@@ -6,20 +6,20 @@
 
 ## Notes
 
-The moat score is this report's subjective rating. Its working-paper basis — roughly 6 million riders, roughly 8 million merchants and coverage of 2,800 counties and districts, a mix of company disclosure and media estimates — is not an exact annual-report figure. Share data use the Goldman Sachs order-volume basis and a media revenue basis as of March 2026 and are not directly comparable; JD's RMB 9.85 billion new-business loss is on the Q2 2026 financial-report basis; Alibaba's HKD 80 billion placement is per the August 24, 2026 announcement; the halving of Taobao Shangou investment is per a June 2026 36Kr report.
+The moat score is a subjective rating in this report. It rests on working-paper estimates — roughly 6 million riders, roughly 8 million merchants and coverage of 2,800 counties and districts, drawn from a mix of company disclosure and media estimates — rather than an exact annual-report figure. Share data use the Goldman Sachs order-volume basis and a media revenue basis as of March 2026 and are not directly comparable; JD's RMB 9.85 billion new-business loss is on the Q2 2026 financial-report basis; Alibaba's HKD 80 billion placement is per the August 24, 2026 announcement; the halving of Taobao Shangou investment is per a June 2026 36Kr report.
 
 ## Moat scorecard, item by item
 
 | Dimension | Rating | Based on | Sustainability |
 |---|---|---|---|
-| Network density (fulfillment) | 9/10 | Roughly 6 million riders across 2,800 counties and urban districts, minute-level dispatch, and the lowest per-order cost in the industry | Strong: physical assets require a decade to build |
-| Cost advantage | 8/10 | Delivery services revenue reached RMB 26.78 billion, up 13.1%, driven by density rather than pricing, while new initiatives' loss ratio narrowed to 5.3% | Moderately strong: vulnerable to subsidy erosion |
-| Merchant ecosystem | 7/10 | Roughly 8 million active merchants, though dine-in-focused small and mid-sized restaurants are losing traffic to Douyin | Merchant services revenue grew just 4.0% |
+| Network density (fulfillment) | 9/10 | Roughly 6 million riders across 2,800 counties and urban districts, minute-level dispatch and the lowest per-order cost in the industry | Strong: physical assets require a decade to build |
+| Cost advantage | 8/10 | Delivery services revenue reached RMB 26.78 billion, up 13.1%, driven by density rather than pricing, while the new initiatives loss ratio narrowed to 5.3% | Moderately strong: vulnerable to subsidy erosion |
+| Merchant ecosystem | 7/10 | About 8 million active merchants, though dine-in-focused small and mid-sized restaurants are losing traffic to Douyin | Merchant services revenue grew just 4.0% |
 | Brand | 6/10 | "Order takeout on Meituan" still holds, but the sub-RMB 30 price band has been trained to "use whoever is cheaper" | Moderately weak: a price war would dilute |
 | Switching costs | 5/10 | Switching platforms requires users to download only one app, and merchants routinely list on multiple platforms | Weak: almost none |
-| Licensing and compliance | 4/10 | Food delivery requires no licence — a strength and a weakness in one, since no entry barrier protects it | Weak: regulation adds cost but not barriers |
+| Licensing and compliance | 4/10 | Food delivery needs no licence, which is both a strength and a weakness: no entry barrier protects it | Weak: regulation adds cost but not barriers |
 
-> The score is a subjective rating on a 10-point scale, based on 2026Q2 financial data, company-disclosed rider and merchant scale, and Goldman Sachs' March 2026 share estimate.
+> The score is a subjective 10-point rating drawing on 2026Q2 financial data, company-disclosed rider and merchant scale, and Goldman Sachs' March 2026 share estimate.
 
 ## Competitive landscape (August 2026)
 
@@ -62,11 +62,11 @@ The third rival, Douyin, is not on the food delivery battlefield—it is in in-s
 
 ## The Three-Kilometer Rule: The Spatial Boundary of a Moat
 
-Every Meituan advantage is bounded by a single physical constraint: three kilometres. The rider's delivery radius, the user's willingness to wait and the merchant's catchment area all sit at this scale.
+Every Meituan advantage runs into the same physical constraint: three kilometres. The rider's delivery radius, the user's willingness to wait and the merchant's catchment area all sit at this scale.
 
-The implication is that Meituan's moat is not "one national network" but "2,800 independent networks." The economics of each network hinge on order density within that trade area — per-order cost in Beijing's Guomao may be half that of a county town.
+The implication: Meituan's moat is not "one national network" but "2,800 independent networks." The economics of each hinge on order density within that trade area — per-order cost in Beijing's Guomao may be half that of a county town.
 
-"Scale effect" therefore warrants a discount when applied to Meituan: it has scale effects, but they are segmented, local and cannot be reallocated across regions. That explains why it loses to small local platforms in lower-tier cities, and why it must fund ground promotion county by county.
+"Scale effect" therefore deserves a discount when applied to Meituan: it has scale effects, but they are segmented, local and cannot be reallocated across regions. That explains why it loses to small local platforms in lower-tier cities, and why it must fund ground promotion county by county.
 
 Investors readily mistake "largest nationally" for "strongest everywhere." In truth it is strongest in tier-1 and tier-2 cities; in county towns it merely "exists" — it is not "strong."
 
@@ -86,5 +86,5 @@ The third is a regulatory war: if regulators bar platforms from using subsidies 
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

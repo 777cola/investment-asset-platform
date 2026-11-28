@@ -6,17 +6,17 @@
 
 ## Notes
 
-Alibaba: WeChat teaser copy, clickbait headline that still holds up; every figure ties to the body text and can be lifted straight into the note
+Alibaba: WeChat teaser copy and a clickbait headline that still holds up; every figure ties to the body text and can be lifted straight into the note
 
 ## Main text (ready to copy and publish)
 
 Alibaba's Earnings: Half Miracle, Half Bill
 
-The conclusion first: on August 24, 2026, Alibaba closed at HKD 112.5, down 8.54% in a single day. What fell was not the results but an HKD 80 billion placement. And the brightest part of the results — Cloud, with revenue up 45%, a 22-quarter high. One earnings report, two extremes.
+The conclusion first: Alibaba closed at HKD 112.5 on August 24, 2026, down 8.54% in a single day. What fell was not the results but an HKD 80 billion placement. And the brightest part of the results — Cloud, with revenue up 45%, a 22-quarter high. One earnings report, two extremes.
 
 1. Cloud: the best scorecard in five years
 
-In the first quarter of fiscal 2027 (April to June), Alibaba Cloud was renamed "AI Cloud and Computing Power Services," with revenue of RMB 48.44 billion, up 45% YoY. That growth rate is the fastest in 22 quarters. AI-related products within it came to RMB 12.376 billion, growing triple digits for 12 consecutive quarters.
+In the first quarter of fiscal 2027 (April to June), Alibaba Cloud was renamed "AI Cloud and Computing Power Services," with revenue of RMB 48.44 billion, up 45% YoY — the fastest growth in 22 quarters. AI-related products within it came to RMB 12.376 billion, growing triple digits for 12 consecutive quarters.
 
 Profit matters more. Adjusted EBITA for this business was RMB 5.63 billion, up 133% YoY, with margin rising from 7.2% to 11.6%. Anyone in cloud knows what that means: asset-heavy businesses usually force a choice — sacrifice profit for growth, or growth for profit. Alibaba got both this time.
 

@@ -6,7 +6,7 @@
 
 ## Notes
 
-The seven metrics use the report set's unified definitions: 10-year average ROE, 5-year cumulative FCF, EBIT/interest, long-term gross margin range, 5-year average OCF/net profit, long-term net margin range and 5-year share count change. TSMC is a net cash company, with cash and cash equivalents of about TWD 3 trillion against interest-bearing debt of about TWD 1 trillion. Interest coverage approximates EBIT ÷ interest expense and runs at 100x or more, so precision is immaterial. All figures marked "rough" are derived arithmetically from public financial statements rather than company-disclosed values.
+The seven metrics follow the report set's unified definitions: 10-year average ROE, 5-year cumulative FCF, EBIT/interest, long-term gross margin range, 5-year average OCF/net profit, long-term net margin range and 5-year share count change. TSMC is a net cash company, with cash and cash equivalents of about TWD 3 trillion against interest-bearing debt of about TWD 1 trillion. Interest coverage approximates EBIT ÷ interest expense and runs at 100x or more, so precision is immaterial. All figures marked "rough" are derived arithmetically from public financial statements rather than company-disclosed values.
 
 ## Seven disqualifying criteria (as of 2026Q2)
 
@@ -50,7 +50,7 @@ What actually needs judging — whether 22.7x forward P/E is expensive, how many
 
 ## Sources
 
-- TSMC Q2 2026 Earnings Conference: Presentation and Press Release (2026/07/16)
+- TSMC Q2 2026 Earnings Call: Presentation and Press Release (2026/07/16)
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)

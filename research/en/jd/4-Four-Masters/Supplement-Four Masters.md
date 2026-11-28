@@ -6,17 +6,17 @@
 
 ## Notes
 
-The three-scenario valuation follows the working papers: 2027 adjusted net profit × P/E range, with the target price set on a 12-month view. Expected value: 0.3×80 + 0.5×125 + 0.2×175 = HKD 121.5; the probabilities are the analyst's subjective assignments, not statistical outputs. Our adjusted net profit of RMB 34.0 billion (2026E) / RMB 28.0–42.0 billion (2027E) comes from our own model and references assumptions from three houses: BofA on 2026/10/13 (target price HKD 145, 11x), JPMorgan on 2026/10/04 (HKD 148) and Morgan Stanley on 2026/10/12 (underweight).
+The three-scenario valuation follows the working papers: 2027 adjusted net profit × P/E range, with the target price set on a 12-month view. Expected value: 0.3×80 + 0.5×125 + 0.2×175 = HKD 121.5; the probabilities are the analyst's subjective assignments, not statistical outputs. Our adjusted net profit of RMB 34.0 billion (2026E) / RMB 28.0–42.0 billion (2027E) is derived from our own model and references assumptions from three houses: BofA on 2026/10/13 (target price HKD 145, 11x), JPMorgan on 2026/10/04 (HKD 148) and Morgan Stanley on 2026/10/12 (underweight).
 
 ## Three-scenario valuation: 2027 adjusted net profit × P/E, 12-month target price
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
-| Pessimistic | Food delivery losses stop narrowing; retail remains in negative growth; 2027E adjusted net profit RMB 28bn, 7x P/E, 0.85x P/B | HK$80 | -20% |
+| Pessimistic | Food delivery losses have stopped narrowing, retail remains in negative growth; 2027E adjusted net profit RMB 28bn, 7x P/E, 0.85x P/B | HK$80 | -20% |
 | Neutral | Retail returned to low single-digit growth, food delivery losses narrowed to under RMB 8 billion, 2027 adjusted net profit RMB 36 billion, 9x P/E | HK$125 | +26% |
-| Optimistic | Food delivery approaching breakeven in 2027, Joybuy scaling in Europe, 2027 adjusted net profit RMB 42bn, 11x P/E | HK$175 | +76% |
+| Optimistic | Food delivery nearing breakeven in 2027, with Joybuy scaling in Europe; 2027 adjusted net profit of RMB 42bn implies 11x P/E | HK$175 | +76% |
 
-> Adjusted net profit is our own model estimate, not company guidance. Share count 2.818 billion; RMB converted to HKD at 1.09. P/E range references BofA at 11x, JPM at 10x and Morgan Stanley at 8x. Current price HKD 99.40 (2026/10/26).
+> Adjusted net profit is our own model estimate, not company guidance. Share count 2.818 billion; RMB converted to HKD at 1.09. The P/E range references BofA at 11x, JPM at 10x and Morgan Stanley at 8x. Current price HKD 99.40 (2026/10/26).
 
 ## Duan Yongping: Understandable, not to my liking, but I won't deny it is benfen
 
@@ -26,9 +26,9 @@ He would acknowledge JD.com's fundamentals: self-operated authentic goods, 211 d
 
 So his conclusion would be: I understand this business, but I do not like it; if I am to hold it, the reason must be "the price is cheap enough," not "the business is good enough." The difference between these two statements determines whether you get trapped the next time it expands. He would add one more line: understanding but not liking it, the best action is to do nothing, and wait until it is cheap enough that you do not need to like it.
 
-## Buffett: the arithmetic is elegant, but the gatekeeper is not a number
+## Buffett: elegant arithmetic, but the gatekeeper is not a number
 
-Buffett would run three calculations first. First, market cap of HKD 280 billion (about RMB 256.9 billion) against cash and short-term investments of RMB 235.1 billion — 91.5% coverage. Second, cash per share of about HKD 91 versus a share price of HKD 99.4: you are paying HKD 8 for the retail, logistics and food-delivery businesses plus a platform with 600 million users. Third, 2026 adjusted net profit of about RMB 34 billion, or 7.5x market cap and 0.6x to 1x enterprise value.
+Buffett would run three calculations first. First, a market cap of HKD 280 billion (about RMB 256.9 billion) against cash and short-term investments of RMB 235.1 billion — 91.5% coverage. Second, cash per share of about HKD 91 versus a share price of HKD 99.4: you are paying HKD 8 for the retail, logistics and food-delivery businesses plus a platform with 600 million users. Third, 2026 adjusted net profit of about RMB 34 billion, or 7.5x market cap and 0.6x to 1x enterprise value.
 
 Then he would ask the real question: on what grounds does this cash return to shareholders? That is the source of the valuation discount. The market is not blind to the RMB 235.1 billion; it simply does not believe the cash will become dividends or buybacks — because in 2025 management spent a year proving it will burn RMB 20 billion on strategic goals, roughly RMB 40 billion over two years.
 
@@ -36,7 +36,7 @@ In his framework, margin of safety = price discount + business certainty + manag
 
 ## Munger: Invert—how did this RMB 40 billion get burned?
 
-Munger would invert the problem: what does JD.com need in order to win food delivery? Rider density, merchant coverage, a fulfillment-cost advantage built on order volume, and users whose first instinct on opening the app is "food." Meituan leads on all four; Taobao Shangou has traffic and merchant-side support; JD.com has none.
+Munger would invert the problem: what does JD.com need to win food delivery? Rider density, merchant coverage, a fulfillment-cost advantage built on order volume, and users whose first instinct on opening the app is "food." Meituan leads on all four; Taobao Shangou has traffic and merchant-side support; JD.com has none.
 
 The outcome was predictable in advance: share fell from a peak of about 31% in Q2 2025 to 7%–10%, new businesses lost RMB 9.85 billion in a single quarter, and cumulative investment over two years reached about RMB 40 billion. "They thought high frequency would drive low frequency, but forgot one thing: users who come to JD.com to buy an iPhone won't order food twice more just because the app offers delivery." Frequency did not migrate across categories — a pattern the e-commerce industry has verified repeatedly, not an accident.
 
@@ -62,8 +62,8 @@ All four of us agree on this point: the current price is not a buying point. Nor
 
 - JD.com Q2 and Interim 2026 Results Announcement (2026/08/13)
 - JD.com Q1 2026 Results Announcement (2026/05/11)
-- Wall Street CN, "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
+- Wall Street CN: "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
 - iResearch 2026Q2 food-delivery market blended share (published 2026/08/11, cited via Sina Finance); UBS instant-retail monthly tracker (2026/03)
 - BofA Securities on JD.com (2026/10/13): target price HKD 145, 11x 2026 adjusted P/E. JPMorgan (2026/10/04): HKD 148. Morgan Stanley (2026/10/12): underweight
-- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running to November 14 (100EC.CN, 2026/10/11)
-- Share price, 52-week range and market cap: HKEX daily chart, as of the 26 October 2026 close; total share capital 2.818 billion shares
+- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running through November 14 (100EC.CN, 2026/10/11)
+- Share price, 52-week range and market cap: HKEX daily chart, based on the 26 October 2026 close; total share capital 2.818 billion shares

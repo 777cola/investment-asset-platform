@@ -13,16 +13,16 @@ Data sources: NVIDIA FY2027Q2 earnings release and 10-Q (2026/08/26), FY2027Q2 e
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
 | Gate one: circle of competence | Through | 8/10 | Selling GPUs, racks and networking is easy to sum up in one sentence; what is hard is reading customers' balance sheets — and right now Nvidia is solving that problem on their behalf |
-| Stage two: a good business | Through | 10/10 | Gross margin 75.0%, net margin 62.0% and opex ratio just 8.7%; customers pay upfront, and the asset-light model turns fast |
+| Stage two: a good business | Through | 10/10 | Gross margin of 75.0%, net margin of 62.0% and an opex ratio of just 8.7%: customers pay upfront, and the asset-light model turns fast |
 | Stage three: the moat | Through | 9/10 | The CUDA ecosystem, rack-level system integration and priority lock on CoWoS and HBM capacity combine as three factors; deduct 1 point for Q4 gross margin guidance of 71%–72% |
-| Level four: management | Questionable | 7/10 | Execution has not missed in twenty years; the deduction is on boundaries—shifting from selling equipment to providing land, power and credit for customers' projects |
-| Gate 5: Margin of safety | Fails to pass | 3/10 | USD 220.78 implies a USD 5.33 trillion market cap; the 15x FY2028 multiple rests on management's own guidance of "about 70% growth" |
+| Level four: management | Questionable | 7/10 | Execution has not missed in twenty years; the debate is about boundaries—shifting from selling equipment to providing land, power and credit for customers' projects |
+| Gate 5: Margin of safety | Fails to pass | 3/10 | USD 220.78 implies a USD 5.33 trillion market cap, and the 15x FY2028 multiple rests on management's own guidance of "about 70% growth" |
 | Level six: discipline | Questionable | 5/10 | The buy case is verifiable, but only after four quarters of FY2027 data, with no margin of safety in between |
-| Comprehensive | Hold | 42/60 | Hold existing positions; wait for new money below USD 180, or until FY2028 guidance is first validated by a quarterly report |
+| Comprehensive | Hold | 42/60 | Hold existing positions; deploy new money below USD 180, or once FY2028 guidance is first validated by a quarterly report |
 
 > This report defines the scoring framework and maps it item by item to the underlying six-gate table (8+10+9+7+3+5=42). The underlying gate_verdict reads "five gates passed"; on the six-gate table the verdict should be three passed, two questionable and one failed, with the total score unchanged. Sources: NVIDIA FY2027Q2 results (2026/08/26); daily close (2026/08/31, USD 220.78).
 
-## The first three hurdles: a company where customers queue for goods
+## The first three hurdles: a company whose customers queue for its goods
 
 Start with the business. FY2027Q2 revenue was USD 96.221 billion, up 18% QoQ and 106% YoY — a fourth consecutive quarter of acceleration. Data center revenue was USD 89.023 billion, 92.5% of the total, split between hyperscale cloud at USD 48.710 billion (up 102% YoY) and AI cloud, industrial and enterprise at USD 40.313 billion (up 138% YoY). Edge computing was USD 7.2 billion, up 27% YoY.
 
@@ -42,7 +42,7 @@ One more critical sentence went largely unnoticed: next year, AI lab businesses 
 
 ## Fifth and sixth hurdles: the 15x denominator is the company's own figure
 
-USD 220.78, 24.19 billion shares, USD 5.33 trillion market cap, TTM P/E around 28x. Management guides FY2028 revenue growth of about 70%, implying revenue of roughly USD 641.3 billion; at a 55% net margin that is USD 352.7 billion of net income and EPS of USD 14.61 — 15.1x. On the multiple alone, this is one of the cheapest large-cap tech stocks in the market.
+USD 220.78, 24.19 billion shares, USD 5.33 trillion market cap, P/E (TTM) around 28x. Management guides FY2028 revenue growth of about 70%, implying revenue of roughly USD 641.3 billion; at a 55% net margin that is USD 352.7 billion of net income and EPS of USD 14.61 — 15.1x. On the multiple alone, this is one of the cheapest large-cap tech stocks in the market.
 
 The problem is where that denominator comes from. Not historical results, not third-party consensus, but forward guidance more than a year out, given for the first time by CFO Colette Kress on the August 26 call — and she explicitly called the guidance "supply-constrained", with real demand "far above 70%". In other words, 70% is the capacity ceiling, not the demand ceiling. That sounds more optimistic, but it is also a trillion-dollar company forecasting itself two years out, without historical precedent.
 
@@ -55,6 +55,6 @@ Gate six scores 5: the buy premise can be stated clearly but takes too long to v
 - NVIDIA FY2027 Q2 results and business update (released after the US close on 2026/08/26)
 - Jiemian News, "NVIDIA FY2027 Q2: The AI Capex Cycle Has Not Peaked, but It Has Become More Expensive" (2026/08/27)
 - AAStocks earnings snapshot (2026/08/26): Q2 revenue USD 96.2 billion, adjusted EPS USD 2.22, gross margin 75%
-- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion; data center USD 75.2 billion
+- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion, data center USD 75.2 billion
 - Share price vs 52-week range: daily data as of the August 31, 2026 close (52-week high USD 235.74, low USD 165.17)
 - Total shares 24.15 billion; market cap per financecharts.com and market data terminals (late August 2026)

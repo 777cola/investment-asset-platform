@@ -6,26 +6,26 @@
 
 ## Notes
 
-Supply-chain gross margins, per 2026 interim reports: TFC Optical 60.87%, Eoptolink 48.44%, Accelink 25.53%, Innolight 46.4%. Cost structure — optoelectronic chips at more than 50% of material costs — draws on company disclosures and sell-side industry reports. The 2019 net profit decline is from public annual reports (RMB 623 million in 2018 to RMB 513 million in 2019, roughly −18%). Cloud capex of USD 164.9 billion, up 86% YoY, is the combined figure for the four major cloud providers in 2026Q2 (working-paper basis).
+Supply-chain gross margins from 2026 interim reports: TFC Optical 60.87%, Eoptolink 48.44%, Accelink 25.53%, Innolight 46.4%. The cost structure — optoelectronic chips at more than 50% of material costs — is based on company disclosures and sell-side industry reports. The 2019 net profit decline is taken from public annual reports (RMB 623 million in 2018 to RMB 513 million in 2019, roughly −18%). Cloud capex of USD 164.9 billion, up 86% YoY, is the combined figure for the four major cloud providers in 2026Q2 (working-paper basis).
 
 ## Value distribution across the optical module supply chain (mid-2026)
 
 | Segment | Representative companies | Value / gross margin | Bargaining power |
 |---|---|---|---|
-| Optical chips (EML, CW lasers) | Lumentum, Coherent, Yuanjie Semiconductor | High-end EML gross margin is around 40%–50%, with optical and electrical chips together accounting for more than 50% of module material cost | Strong (constrained on both capacity and yield) |
-| Electrical chips (DSP, TIA/Driver) | Broadcom, Marvell, Macom | DSP gross margin above 60%; speeds above 200G depend almost entirely on overseas suppliers | Very strong (patents + ecosystem) |
-| Indium phosphide substrates / silicon photonics wafers | Sumitomo Electric, IQE, TSMC (silicon photonics foundry) | Substrate price-hike cycle; silicon-photonics foundry capacity stays tight | Moderately strong |
+| Optical chips (EML, CW lasers) | Lumentum, Coherent, Yuanjie Semiconductor | High-end EML gross margin sits at around 40%–50%, with optical and electrical chips together making up more than 50% of module material cost | Strong (constrained on both capacity and yield) |
+| Electrical chips (DSP, TIA/Driver) | Broadcom, Marvell, Macom | DSP gross margin above 60%; speeds above 200G rely almost entirely on overseas suppliers | Very strong (patents + ecosystem) |
+| Indium phosphide substrates / silicon photonics wafers | Sumitomo Electric, IQE, TSMC (silicon photonics foundry) | Substrate price hikes persist; silicon-photonics foundry capacity remains tight | Moderately strong |
 | Passive components and optical engines | T&S Communications, T&S Communications | Tianfu 2026H1 gross margin 60.87% | Moderately strong (niche monopoly) |
 | PCB, structural parts, thermal management | WUS Printed Circuit, Shengyi Electronics, FRD | Gross margin 20%–30% | The middle |
 | Optical module design and packaging | Zhongji Innolight, Eoptolink, Accelink, Coherent | Zhongji 46.4%, Eoptolink 48.44%, Accelink 25.53% | Moderately weak (customer developing a second supplier) |
 | Switch chips and complete systems | Broadcom, Nvidia, Cisco | Switch chips carry gross margins above 60%, complete systems above 50% | Very strong (standard setter) |
 | Downstream cloud providers and AI clusters | NVIDIA, Microsoft, Amazon, Google, Meta | Capex totaled USD 164.9 billion in Q2 2026 (+86%) | Very strong (buy side; top five clients account for 81.9%) |
 
-> Valuation figures are derived from public reports and industry-level estimates rather than company disclosures; gross margins are sourced from 2026 interim reports (Innolight, Eoptolink, Accelink, TFC).
+> Valuation metrics are based on public reports and industry-level estimates rather than company disclosures; gross margins are taken from 2026 interim reports (Innolight, Eoptolink, Accelink, TFC).
 
 ## Value distribution: where in the curve the money is made
 
-A 1.6T optical module breaks down into four cost blocks: optoelectronic chips above 50%, packaging and testing around 20%, PCB and structural parts 10%–15%, and labour and manufacturing overhead 10%. Gross margin distribution runs exactly the other way: upstream chips 40%–60%, midstream modules 25%–48%, and downstream cloud providers amortise through scale.
+A 1.6T optical module splits into four cost blocks: optoelectronic chips above 50%, packaging and testing around 20%, PCB and structural parts 10%–15%, and labour and manufacturing overhead 10%. Gross margin distribution runs exactly the other way: upstream chips 40%–60%, midstream modules 25%–48%, and downstream cloud providers amortise through scale.
 
 Four 2026H1 figures make this structure plain: Tianfu Communication (upstream passive components) at 60.87% gross margin, Zhongji Innolight at 46.4%, Eoptolink at 48.44%, and Accelink at 25.53%. The closer to the chip, the higher the margin; the closer to system assembly, the thinner the margin. Zhongji Innolight already sits at the top of the module makers, but it remains in the "module maker" box.
 
@@ -62,6 +62,6 @@ Where we are now: pricing gains persist (ASP +36.6%), capacity expansion has beg
 - Zhongji Innolight 2026 Interim Report (released August 21, 2026)
 - Shanghai Securities News: "Zhongji Innolight 2025 Net Profit Up 108.78% YoY" (2026/03/30)
 - BT Finance, "Zhongji Innolight net profit RMB 13.65 billion, cash flow RMB 1.8 billion: where is the optical-module money tied up?" (2026/09/07)
-- 21st Century Business Herald: "First-half net profit tops full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
-- Sina Finance broker commentary: "Zhongji Innolight: sustained high earnings growth, global optical interconnect leadership remains solid" (2026/09/08)
-- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the September 18, 2026 close
+- 21st Century Business Herald: "First-half net profit exceeds full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
+- Sina Finance broker commentary: "Zhongji Innolight: high earnings growth sustained; global optical interconnect leadership intact" (2026/09/08)
+- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the 18 September 2026 close

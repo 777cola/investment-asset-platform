@@ -6,7 +6,7 @@
 
 ## Notes
 
-Our funnel works in three layers. The first applies three hard thresholds: FCF turning positive within two years, interest coverage of at least 3x, and no single large customer at 30% or more of revenue. The second assesses business-model sustainability. The final selection tests for pricing power and a cost-of-capital advantage. Market cap and P/E are rough estimates at mid-November magnitudes and were not checked against each company's filings.
+Our funnel has three layers. The first applies three hard thresholds: FCF turning positive within two years, interest coverage of at least 3x, and no single large customer at 30% or more of revenue. The second assesses business-model sustainability. The final layer tests for pricing power and a cost-of-capital advantage. Market cap and P/E are rough estimates at mid-November magnitudes and have not been checked against each company's filings.
 
 ## AI compute suppliers comparison (November 2026)
 
@@ -19,7 +19,7 @@ Our funnel works in three layers. The first applies three hard thresholds: FCF t
 | Oracle | USD 500–800 billion range (rough estimate) | OCI growing rapidly | About 70% | — (Rising leverage, PE distortion) | Negative (recent years) | Selected (watch): order-driven, rising leverage |
 | NVIDIA | USD 4–5 trillion | +103%（FY27Q3） | 70%+ | — (cyclical peak) | Extremely high | Selected: standard setter |
 
-> Market caps and P/Es are rough estimates as of mid-November 2026 and have not been precisely verified. CoreWeave figures are drawn from its Q3 2026 financial report and stockanalysis (P/E not applicable given GAAP losses). Microsoft's P/E of about 26x is cited from the working papers.
+> Market caps and P/Es are approximate as of mid-November 2026 and have not been precisely verified. CoreWeave figures are taken from its Q3 2026 financial report and stockanalysis (P/E not applicable given GAAP losses). Microsoft's P/E of about 26x is sourced from the working papers.
 
 ## First-pass screen: three hard thresholds
 
@@ -29,7 +29,7 @@ All three neoclouds fail all three thresholds. This is a call on the financial s
 
 ## Layer two: why the entire neocloud layer was eliminated
 
-All three neoclouds run the same template: borrow to buy GPUs → build data centers → sign long-term contracts → borrow again to buy GPUs. They differ only in leverage multiples and customer mix. The template works during a GPU shortage, when scarcity pricing covers the cost of capital, and fails once supply catches up, bringing a price war and rigid interest costs.
+All three neoclouds run the same template: borrow to buy GPUs → build data centers → sign long-term contracts → borrow again to buy GPUs. They differ only in leverage multiples and customer mix. The template works during a GPU shortage, when scarcity pricing covers the cost of capital. It fails once supply catches up, bringing a price war and rigid interest costs.
 
 The evidence in November 2026: all three drew down more than 50% at the same time, with financing costs rising in tandem. A single company's problem would not hit all three; all three together points to a problem with the model. This step eliminates the entire layer and is the most important judgment in this funnel.
 
@@ -47,19 +47,19 @@ It has an answer to all three — "we deliver faster," "customer demand is stron
 
 ## If only one metric were used to screen this chain
 
-Just one: the interest coverage ratio. It captures three things at once: profitability, debt scale and financing cost. Nvidia and Microsoft clear 10x with ease, Oracle sits at 3–5x, CoreWeave at 0.24x, and both Nebius and IREN below 2x. A single metric splits this chain into two groups, and the grouping lines up closely with share-price performance in November 2026.
+Just one: the interest coverage ratio. It captures profitability, debt scale and financing cost in a single number. Nvidia and Microsoft clear 10x with ease, Oracle sits at 3–5x, CoreWeave at 0.24x, and both Nebius and IREN below 2x. One metric splits this chain into two groups, and the grouping lines up closely with share-price performance in November 2026.
 
-The second most important metric is capex/operating cash flow. Below 1 means "self-funding"; above 2 means "living on external transfusions". CoreWeave is at 4.8, close to the most aggressive phases of Amazon and Microsoft back then—but those two had cloud cash flow as a backstop, and this one does not.
+The second most important metric is capex/operating cash flow. Below 1 means "self-funding"; above 2 means "living on external transfusions". CoreWeave sits at 4.8, close to the most aggressive phases of Amazon and Microsoft back then—but those two had cloud cash flow as a backstop, and this one does not.
 
 ## Sources
 
 - CoreWeave Q3 2026 results and 10-Q filed after the close on 2026/11/10
-- CoreWeave's $2.1B in Customer Advances Topped Its Operating Cash Flow
+- CoreWeave's $2.1B Customer Advances Topped Its Operating Cash Flow
 
-Global Data Center Hub, 2026/11/18 — line-by-line breakdown of the 10-Q
+Global Data Center Hub, 2026/11/18 — a line-by-line breakdown of the 10-Q
 - CoreWeave 2026Q3 10-Q (filed November 10, 2026; customer concentration, debt maturities and lease liabilities)
 - Ainvest, "CoreWeave Raised Its Forecast. The Market Was Never Worried About Demand." (2026/11/09)
 - Cailianshe, "Huang Jen-hsun 'Falls From Grace': Who Gets Hurt?", 2026/11/17 — bonds enter distress territory
 - China Securities Network, "Sudden Negative News: Nvidia Falls Over 14%" (2026/11/20; Nasdaq -5.28%, Philadelphia Semiconductor Index -10.73%)
-- CoreWeave (CRWV) statistics, per stockanalysis.com/stocks/crwv/statistics/: 556.13 million shares outstanding, debt/equity 16.45, data as of mid-November
+- CoreWeave (CRWV): 556.13 million shares outstanding and debt/equity of 16.45, per stockanalysis.com/stocks/crwv/statistics/; data as of mid-November
 - Share price vs 52-week range: batchdata B9.json (close USD 39.51, 2026/11/20)

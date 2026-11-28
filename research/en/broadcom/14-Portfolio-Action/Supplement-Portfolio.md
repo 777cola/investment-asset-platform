@@ -2,7 +2,7 @@
 
 - Research date：2026/10/02
 - Price：355.14 USD
-- Market cap：About USD 1.69 trillion (rough estimate on 4.77 billion shares)
+- Market cap：Roughly USD 1.69 trillion (based on 4.77 billion shares)
 
 ## Notes
 
@@ -12,19 +12,19 @@ Position recommendations reflect judgment as of the report date and are not inve
 
 | Scenario | Position | Action | Rationale |
 |---|---|---|---|
-| At current (USD 355) | 0% | Watch | 18.3x is not expensive, but it offers no positive expectancy; off-balance-sheet exposure is undisclosed |
+| At current (USD 355) | 0% | Watch | 18.3x is not expensive, but it offers no positive expectancy, and off-balance-sheet exposure is undisclosed |
 | Falling to USD 320–300 | 3% | Initial position | About 15.5–16.5x FY27, pricing in unpredictable risk |
 | Falls below USD 280 | 5% | Fill up | At about 14x, that accounts for close to half the downside in the USD 225 bear case |
 | 12/9 limited-recourse disclosure in financial reports | 3% | Event-driven position building | Uncertainty removed; price on the neutral scenario |
 | Gross margin falls below 70% with no disclosure | 0% | Removed from watchlist | Deteriorating structure; no longer tracking valuation |
 
-> Position is expressed as a percentage of portfolio net asset value, capped at 5%. Price trigger levels reflect judgment as of the report date and are not trading instructions.
+> Position sizing is expressed as a percentage of portfolio net asset value and capped at 5%. Price trigger levels reflect judgment as of the report date and are not trading instructions.
 
 ## Why is the cap 5%?
 
-Two constraints. First, correlation. Broadcom's correlation with Nvidia, TSMC and Micron runs between 0.6 and 0.8 (rule of thumb); if the portfolio already holds these, Broadcom's marginal diversification benefit is weak, and adding it amounts to adding leverage.
+Two constraints. First, correlation. Broadcom's correlation with Nvidia, TSMC and Micron runs between 0.6 and 0.8 (rule of thumb); if the portfolio already holds these names, the marginal diversification benefit is weak and adding Broadcom amounts to adding leverage.
 
-Second, tail risk. The financing platform's exposure is uncapped, and a single USD 50 billion guarantee loss would wipe out a year of free cash flow. This risk cannot be soothed away as "low probability"; only position limits can backstop it. A 5% position going to zero inflicts 5 points of damage on the portfolio, which is bearable; a 20% position going to zero is a disaster.
+Second, tail risk. The financing platform's exposure is uncapped, and a single USD 50 billion guarantee loss would wipe out a year of free cash flow. This cannot be waved away as "low probability"; only position limits can backstop it. A 5% position going to zero inflicts 5 points of damage on the portfolio, which is bearable; a 20% position going to zero is a disaster.
 
 If the portfolio holds no other AI exposure, the cap can be relaxed to 8% — but that is an asset-allocation question, not a question about this stock.
 
@@ -40,7 +40,7 @@ The key to this rule set: the reason to buy is "clear structure or cheap price";
 
 ## Correlation with other holdings
 
-Broadcom is most correlated with Nvidia (around 0.8), as both draw on the same demand source—AI capex; correlation with TSMC is 0.7, reflecting its customer relationship; 0.6 with Micron, on HBM cost pass-through; and 0.5 with Microsoft, where cloud capex is the common variable.
+Broadcom's highest correlation is with Nvidia (around 0.8), as both draw on the same demand driver—AI capex. Correlation with TSMC is 0.7, reflecting the customer relationship; with Micron 0.6, on HBM cost pass-through; and with Microsoft 0.5, where cloud capex is the common variable.
 
 Buying Broadcom is therefore not "diversification" but "betting on the same thing in a different way."If AI exposure in the portfolio already exceeds 20%, cap the Broadcom position below 3%, otherwise the entire portfolio becomes an AI thematic fund.
 
@@ -58,5 +58,5 @@ The discipline sounds mechanical, but it guards against two things: adding to po
 - Yicai: Broadcom guides AI revenue to double for a second straight fiscal year, yet the stock closed lower (2026/09/03)
 - Sinolink Securities reiterates Buy on Broadcom (2026/09/04)
 - Understanding the AI Era: "Broadcom's AI Chip Orders Surge, So Why Does the Stock Keep Falling" (2026/09/16)
-- Securities Star, "Revenue Surges 86%, AI Revenue Up 221%, So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
+- Securities Star, "Revenue Surges 86%, AI Revenue Up 221% — So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
 - Share price vs. 52-week range: batchdata daily data (as of the October 2, 2026 close)

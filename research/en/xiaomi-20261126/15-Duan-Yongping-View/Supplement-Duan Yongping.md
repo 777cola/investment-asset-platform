@@ -13,11 +13,11 @@ This page is a simulated Q&A built around Duan Yongping's investment framework (
 | Question | Answer | Based on |
 |---|---|---|
 | Is this a good business? | Below average, hard-earned money | Gross margin 20.2%, net margin 3.6% — driven by turnover, not pricing |
-| Will it still be around in ten years? | It is here, but it will look different | Top three globally in phones, number one in IoT, and the car business has cleared the survival threshold |
+| Will it still be around in ten years? | It is here, but it will look different | Third globally in phones, first in IoT, with the car business now past the survival threshold |
 | Can you make sense of it? | The products are understandable; the cycle is not | Storage prices and the car price war both sit outside our circle of competence |
 | At what price to buy? | Below HKD 23, or gross margin recovers | At just 21x 2027 earnings, risk-reward is symmetric |
 | What is the biggest fear? | Always working hard, never making money | Net margin fell from 10.8% to 3.6% over five years |
-| What about Lei Jun? | Top-tier product manager, average capital allocator | Five years to build a car successfully; eight years with zero dividends |
+| What about Lei Jun? | Top-tier product manager, average capital allocator | Five years to get a car to market; eight with no dividend |
 
 > Q&A: This report is a simulated exercise applying Duan Yongping's methodology, not a statement by Duan Yongping himself.
 
@@ -55,9 +55,9 @@ Some will ask: what if it rallies? Then it rallies — I won't chase it. The mar
 
 ## Question 5: What worries you most?
 
-The biggest fear is that it "keeps working hard and never makes money." The company pushes hard from top to bottom: Lei Jun, at 57, still speaks for two hours at launch events, Lu Weibing calls this "my toughest quarter," and engineers have driven Xuanjie chip shipments to a million units.Yet after five years of effort, net margin has fallen from 10.8% to 3.6%.
+The biggest fear is that the company "keeps working hard and never makes money." The effort runs top to bottom: Lei Jun, at 57, still speaks for two hours at launch events, Lu Weibing calls this "my toughest quarter," and engineers have driven Xuanjie chip shipments to a million units.Yet after five years of effort, net margin has fallen from 10.8% to 3.6%.
 
-Working hard without making money is usually not a people problem but a position problem. Xiaomi sits in the middle of the industrial chain, with oligopolies upstream (memory, chips, batteries) and fragmented consumers downstream — it has leverage over neither end.From this position, no amount of effort earns more than average returns.
+Working hard without making money is usually a position problem, not a people problem. Xiaomi sits in the middle of the industrial chain, with oligopolies upstream (memory, chips, batteries) and fragmented consumers downstream — it has leverage over neither end.From this position, no amount of effort earns more than average returns.
 
 The second fear is Lei Jun's retirement. He is 57, with at least 5 to 8 years left, but the company has never disclosed a succession plan. Lu Weibing is the de facto number two, yet he has never independently made a "0 to 1" decision.This is a question without an answer, and I treat it as a discount factor.
 
@@ -65,19 +65,19 @@ The second fear is Lei Jun's retirement. He is 57, with at least 5 to 8 years le
 
 A top-tier product manager and top-tier execution, but an average capital allocator.
 
-On product: Xiaomi's phone premiumisation, the definition of the car and the investment in the Xuanjie chip all show he understands products and dares to bet. On execution: the car was announced in March 2021, first deliveries came in March 2024, and a single quarter in 2026 hit 108,800 units — a pace rarely seen globally.
+On product, Xiaomi's phone premiumisation, the definition of the car and the investment in the Xuanjie chip all show he understands products and dares to bet. On execution, the car was announced in March 2021, first deliveries came in March 2024, and a single quarter in 2026 hit 108,800 units — a pace rarely seen globally.
 
 Capital allocation deserves a discount: eight years listed with zero dividends, and the HKD 20 billion buyback only came in 2026; how much was invested in the car and the per-unit cost have never been disclosed in detail. He is very good at "building the company"; he is average at "returning value to shareholders."
 
-This does not affect my view of him personally — he is a man who gets things done. But buying a stock means buying "company + price," not "person + sentiment." Sentiment cannot be used as a discount rate.
+None of this changes my view of him personally — he is a man who gets things done. But buying a stock means buying "company + price," not "person + sentiment." Sentiment cannot be used as a discount rate.
 
 ## Sources
 
 - Xiaomi Corporation Q3 2026 results announcement (HKEX, released after market close on 24 November 2026)
 - Xiaomi 2026Q3 Earnings Call Transcript (2026/11/24, remarks by Lu Weibing and Alain Lam)
-- Yicai: Xiaomi Q3 revenue RMB 107.2bn, adjusted net profit RMB 4.88bn (2026/11/25)
-- Cailianshe: Memory price rises squeeze smartphone gross margin; Xiaomi EV delivers first quarterly profit (2026/11/25)
+- Yicai: Xiaomi Q3 revenue RMB 107.2bn; adjusted net profit RMB 4.88bn (2026/11/25)
+- Cailianshe: memory price inflation squeezes smartphone gross margin; Xiaomi EV posts first quarterly profit (2026/11/25)
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741 billion shares, based on the share capital disclosed in the company's Q3 2026 announcement
+- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement

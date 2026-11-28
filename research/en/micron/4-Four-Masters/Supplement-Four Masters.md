@@ -2,11 +2,11 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion (on a rough estimate of 1.13 billion shares)
+- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
-Valuation: we apply a 5–9x multiple to FY2027 EPS rather than P/E (TTM), since the current TTM profit includes two quarters of extreme price increases. The neutral 7x sits between the current 6.5x and 5.77x in mid-September; the optimistic 9x references TD Cowen's USD 1,600 target price framework; the pessimistic 5x reflects the historical trough range for memory stocks in downturns. Probabilities and scenario assumptions are subjective assignments, not consensus.
+Valuation: we apply a 5–9x multiple to FY2027 EPS rather than P/E (TTM), as TTM profit includes two quarters of extreme price increases. The neutral 7x sits between the current 6.5x and 5.77x in mid-September; the optimistic 9x references TD Cowen's USD 1,600 target price framework; the pessimistic 5x reflects the historical trough range for memory stocks in downturns. Probabilities and scenario assumptions are subjective assignments, not consensus.
 
 ## Three-scenario valuation (denominator: FY2027E EPS)
 
@@ -17,7 +17,7 @@ Valuation: we apply a 5–9x multiple to FY2027 EPS rather than P/E (TTM), since
 | Optimistic | SCA coverage above 50%; EPS of USD 184 on a UBS September 25 basis; valuation raised to 9x under the TD Cowen framework | USD 1,620 | +50% | 25% |
 | Probability-weighted | 0.25×400 + 0.50×1,120 + 0.25×1,620 | USD 1,065 | -1.6% | — |
 
-> EPS basis: 2027 consensus of about USD 166, back-solved from the USD 1.22 trillion market cap ÷ 6.5x and in line with sell-side estimates of USD 166–169; UBS raised FY27 EPS to USD 184.19 on 25 September. The 9x in the bull case refers to the TD Cowen USD 1,600 target framework (9x 2027 expected earnings), whereas the UBS USD 1,625 target is based on 8x 2029 expected earnings. Probabilities are assigned subjectively.
+> EPS basis: 2027 consensus of about USD 166, back-solved from the USD 1.22 trillion market cap ÷ 6.5x and in line with sell-side estimates of USD 166–169; UBS raised FY27 EPS to USD 184.19 on 25 September. The 9x in the bull case comes from the TD Cowen USD 1,600 target framework (9x 2027 expected earnings), whereas the UBS USD 1,625 target is based on 8x 2029 expected earnings. Probabilities are assigned subjectively.
 
 ## Duan Yongping: Are you buying the company, or the price?
 
@@ -29,7 +29,7 @@ In one sentence, his attitude: A good company is not the same as a good stock. P
 
 ## Buffett: first-rate management, second-rate business
 
-Buffett has never been polite about memory: products are undifferentiated, customers care only about price and lead times, and whatever you earn has to go straight back into capacity or you get eliminated in the next cycle. Micron's FY26 capex of USD 27 billion, FY27 guidance above USD 40 billion and USD 250 billion of US investment through 2035—that money is not optional; it is the entry fee. At the 2011 Berkshire annual meeting he said that in businesses like this, "there are crocodiles in the moat."
+Buffett has never been polite about memory: the product is undifferentiated, customers care only about price and lead times, and whatever you earn has to go straight back into capacity or you get eliminated in the next cycle. Micron's FY26 capex of USD 27 billion, FY27 guidance above USD 40 billion and USD 250 billion of US investment through 2035—that money is not optional; it is the entry fee. At the 2011 Berkshire annual meeting he said that in businesses like this, "there are crocodiles in the moat."
 
 He would, though, give management credit. Mehrotra bucked the trend and bet on HBM in 2023, when the industry was at its worst—a textbook case of investing in capacity when others are fearful—and the bet paid off; the 2026 push for SCA long-term contracts is an attempt to turn a commodity business into a contract business, and the direction is right. Net cash at the top of the cycle, no share dilution in five years and a 30% dividend raise—the capital-allocation discipline is there.
 
@@ -53,9 +53,9 @@ He would also offer a positive observation: the SCA long-term contracts are the 
 
 ## Where we differ: how our view diverges from the sell side
 
-The first disagreement concerns the denominator's base year. UBS reiterated USD 1,625 on 24 September, applying 8x 2029 expected earnings; BofA's USD 1,550 likewise rests on post-2028 profits. The sell side is pricing "two years past the cycle top"; we are pricing "the next reversion"—a methodological difference, not an arithmetic error on either side.
+The first disagreement is the base year of the denominator. UBS reiterated USD 1,625 on 24 September at 8x 2029 expected earnings; BofA's USD 1,550 likewise rests on post-2028 profits. The sell side is pricing "two years past the cycle top"; we are pricing "the next reversion"—a methodological difference, not an arithmetic error on either side.
 
-The second is the definition of "cheap." At 6.5x 2027 expected earnings the stock sits among the lowest in the S&P 500, but a cyclical's P/E is always lowest at the top. Our view: the multiple reflects the market's doubt about E, not a market mistake.
+The second is the definition of "cheap." At 6.5x 2027 expected earnings the stock sits among the lowest in the S&P 500, but a cyclical's P/E is always lowest at the top. In our view the multiple reflects the market's doubt about E, not a market mistake.
 
 The third is SCA's execution. The market assumes long-term contracts can flatten the cycle; we assume they can only shave a third off the downside (coverage of roughly 20%, and the price floor has never been tested in practice). The fourth is ChangXin: TrendForce shows 9.5% share in 2026Q2, up 99.3% QoQ, its IPO has cleared the listing review, and the market broadly treats it as "not a threat"—we see it as the most underappreciated variable for 2027–2028.
 
@@ -63,16 +63,16 @@ The third is SCA's execution. The market assumes long-term contracts can flatten
 
 Probability-weighting the three scenarios gives 0.25×400 + 0.50×1,120 + 0.25×1,620 = USD 1,065, 1.6% below the current price of 1,082.28. The neutral scenario alone offers just +3% upside: even if the shortage runs through 2027 and EPS reaches USD 166, you make 3%, against a 63% loss in the bear case.
 
-This payoff structure does not reflect "the market being wrong"; it reflects "the market discounting an unsustainable E." Only two paths make the trade attractive: the price falls below USD 800, which implies +40% in the neutral scenario and -50% in the bear case, so the payoff turns positive only at that level; or fundamentals cut the probability of the bear case—SCA coverage above half, a price floor written into the financials, and three consecutive years of positive free cash flow.
+That payoff structure does not mean "the market is wrong"; it means "the market is discounting an unsustainable E." Only two paths make the trade attractive: the price falls below USD 800, which implies +40% in the neutral scenario and -50% in the bear case, so the payoff turns positive only at that level; or fundamentals cut the probability of the bear case—SCA coverage above half, a price floor written into the financials, and three consecutive years of positive free cash flow.
 
 For existing holders the conclusion differs: with a cost basis in the USD 400–600 range, selling would trigger over 30% capital gains tax and forfeit the "long-term contract re-rating" option, so continuing to hold is reasonable. The final rating is therefore "Hold, do not add," not "Sell."
 
 ## Sources
 
-- Micron FY2026 Q3 results and earnings call (after the close on 2026/06/24)
+- Micron FY2026 Q3 results and earnings call, after the close on 2026/06/24
 - Chip Insight, "Micron gross margin climbs to 85%; USD 100bn of long-term contracts locked in through 2030" (2026/06/25)
 - TrendForce: Micron fiscal Q3 revenue well above consensus (2026/06/25)
 - Jinshi Data, "After Micron Surged 226%, Wall Street Starts Reworking Its Math" (2026/09/16)
-- Counterpoint Research: Q2 2026 global HBM market share (2026/09/02)
+- Counterpoint Research: global HBM market share, Q2 2026 (2026/09/02)
 - Micron to report FY2026 fourth-quarter results on 2026/09/30 (2026/08/25)
 - Share price vs 52-week range: batchdata daily data (as of the September 25, 2026 close)

@@ -6,13 +6,13 @@
 
 ## Notes
 
-Valuation: 2027 EPS × 24–38x P/E (ASML traded at 25–45x over the past decade; we take the low end at the cycle trough and the high end at the peak). FX: EUR 1 = USD 1.16; share count c.380m (post-buyback). The 2027 EPS is a scenario assumption, not company guidance; three-scenario target price = EPS × P/E × 1.16. Neutral-case revenue of EUR 52bn is a rough estimate (2026's EUR 44.5bn × c.17% growth).
+Valuation: 2027 EPS × 24–38x P/E (ASML has traded at 25–45x over the past decade; we use the low end at the cycle trough and the high end at the peak). FX: EUR 1 = USD 1.16; share count c.380m (post-buyback). The 2027 EPS is a scenario assumption, not company guidance; three-scenario target price = EPS × P/E × 1.16. Neutral-case revenue of EUR 52bn is a rough estimate (2026's EUR 44.5bn × c.17% growth).
 
 ## Three-scenario valuation (2027 EPS × PE)
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
-| Pessimistic | AI capex peaks in 2027, China tightens controls; 2027 EPS EUR 38, at 24x | $1,058 | -36% |
+| Pessimistic | AI capex peaks in 2027 as China tightens controls; 2027E EPS EUR 38, at 24x | $1,058 | -36% |
 | Neutral | 2027 revenue EUR 52 billion, net margin 32%, EPS EUR 46, at 32x | $1,708 | +4% |
 | Optimistic | Full value-based pricing rollout; 2027 EPS of EUR 54 at 38x | $2,380 | +45% |
 
@@ -50,9 +50,9 @@ Munger would also note that the "lollapalooza effect" cuts both ways here: techn
 
 ## Li Lu: civilisation-scale infrastructure, though a stable position does not guarantee high returns
 
-Li Lu would file ASML under "civilisation-level infrastructure": computing power is the foundational energy of this generation, lithography is its physical gateway, and without ASML there is no leading-edge process. On a ten-year view that position is exceptionally secure, and it only strengthens as the process node advances—below 3nm, EUV is the only solution; below 2nm, High-NA is the only solution.
+Li Lu would file ASML under "civilisation-level infrastructure": computing power is the foundational energy of this generation, lithography its physical gateway, and without ASML there is no leading-edge process. On a ten-year view that position is exceptionally secure, and it only strengthens as the node advances—below 3nm, EUV is the only solution; below 2nm, High-NA is the only solution.
 
-He would also mark the boundary: a secure position does not equal high returns. Over the past decade ASML's annualised return came mainly from earnings growth, with valuation expansion contributing little; anyone who bought the November 2021 peak had to wait until 2024 to break even, sitting through a drawdown of more than 50% along the way—even as the company's fundamentals improved throughout those three years.
+He would also mark the boundary: a secure position does not equal high returns. Over the past decade ASML's annualised return came mainly from earnings growth, with valuation expansion contributing little; anyone who bought the November 2021 peak had to wait until 2024 to break even, sitting through a drawdown of more than 50% along the way—even as fundamentals improved throughout those three years.
 
 The lesson is not "don't buy expensive" but "monopolies too can be beaten by the cycle." ASML's moat blocked every competitor; it did not block its customers' capex cycle. A moat protects share, not valuation.
 
@@ -70,9 +70,9 @@ One final counter-boundary: if by 2027 the company really does expand capacity b
 
 ## Sources
 
-- ASML Q3 2026 results and earnings call (released October 13, 2026; net sales, gross margin, guidance)
+- ASML Q3 2026 results and earnings call: net sales, gross margin and guidance (released October 13, 2026)
 - ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue of EUR 3.289 billion; China at 23% of net system sales; one-off equity revaluation gain of about EUR 500 million
-- AWP/Alliance News: ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
+- ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
 - China Electronics News, "ASML: Quarterly Sales Hit Record High" (2026/10/13): China at 20% of guidance; EUV and non-EUV growth rates
 
 Zhitong Finance (2026/10/13): EUV system sales EUR 4.1 billion, up 94% YoY

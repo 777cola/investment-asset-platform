@@ -6,7 +6,7 @@
 
 ## Notes
 
-Promotional copy for a WeChat public account, plain-text version, ready to copy and publish.
+WeChat public account promotional copy, plain-text version, ready to copy and publish.
 
 Data sources: Samsung Electronics 2026Q2 financial report and press release (2026/07/30); TrendForce 2Q26 DRAM industry revenue (2026/09/07); Counterpoint 2026Q2 HBM share (2026/09/02); TSMC 2026Q2 gross margin 67.7% (company financial report); share price and 52-week range from batchdata daily data (as of 2026/09/21).
 
@@ -22,11 +22,11 @@ Lead: Samsung Electronics closed at KRW 275,000 on September 21, 2026, up 5.77% 
 
 ## Main text 1: What RMB 89 trillion means
 
-Start with the scale: KRW 89.49 trillion, about USD 59.7 billion at KRW 1,500/USD — in a single quarter. Samsung earned more in one quarter than it did across all of 2023 to 2025 combined.
+Start with the scale: KRW 89.49 trillion, or about USD 59.7 billion at KRW 1,500/USD — in a single quarter. Samsung earned more in one quarter than it did across all of 2023 to 2025 combined.
 
 Gross margin 69.6%, operating margin 52.2%, net margin 41.8%. All three are extremes for global manufacturing — TSMC's gross margin over the same period was 67.7%, already hailed as a historic peak for foundry, and Samsung sits two points above that. Yet Samsung sells memory chips, theoretically a commodity.
 
-Why so profitable? In one word: shortage. DRAM average selling prices rose 44% QoQ and NAND 53%, with bit shipments up only slightly. Memory revenue rose 471% YoY, almost entirely on price. This is not management improvement or a technology breakthrough; a supply-demand gap has pushed prices to levels unseen in two decades.
+Why so profitable? In a word: shortage. DRAM average selling prices rose 44% QoQ and NAND 53%, with bit shipments up only slightly. Memory revenue rose 471% YoY, almost entirely on price. This is not management improvement or a technology breakthrough; a supply-demand gap has pushed prices to levels unseen in two decades.
 
 ## Body 2: What really matters is the 33%
 
@@ -40,7 +40,7 @@ The point is not "12 points more sold" but that "both engineering capability and
 
 ## Main text 3: Handset losses are a signal
 
-One number buried in the earnings report stands out: the mobile division posted KRW 33.2 trillion in revenue and KRW 0.7 trillion in operating loss. Phone sales were not the problem — the loss came from memory costs. Samsung raised its own prices and ate its own mobile division's profit.
+One number buried in the earnings report stands out: the mobile division posted KRW 33.2 trillion in revenue and a KRW 0.7 trillion operating loss. Phone sales were not the problem — memory costs drove the loss. Samsung raised its own prices and ate its own mobile division's profit.
 
 This is an intra-group transfer price within a single company, invisible in consolidated statements. But it sends an important signal: memory price increases are starting to squeeze downstream. When memory costs for a flagship phone rise from 12% of bill-of-materials cost to over 20%, phone makers have only two choices — raise prices or cut specs. Samsung chose to absorb it; Apple and Xiaomi can only raise prices or cut specs.
 
@@ -52,7 +52,7 @@ Three points.
 
 First, the company is fine. Share is rising, HBM4 leads, DRAM ranks first globally, and the balance sheet is net cash. There are no cracks here.
 
-Second, the price is not expensive, but not cheap either. 7.5x P/E on annualised first-half profit looks cheap; 1.8x P/B on net assets looks normal. That gap is the definition of a cycle top.
+Second, the price is not expensive, but not cheap either. At 7.5x P/E on annualised first-half profit the stock looks cheap; at 1.8x P/B on net assets it looks normal. That gap is the definition of a cycle top.
 
 Third, the denominator is at the top. A single-quarter profit of KRW 89 trillion is unsustainable; once prices turn down in 2027, the P/E will rise on its own. The market's 7.5x is not a mispricing—it is a discount priced in advance for a cyclical peak.
 
@@ -70,7 +70,7 @@ If you cannot say where those two variables stand right now, you should not buy 
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

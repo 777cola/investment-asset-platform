@@ -6,20 +6,20 @@
 
 ## Notes
 
-Market caps are order-of-magnitude estimates (rough calculations) used only for horizontal ranking. They are derived from overall valuation levels for Hong Kong and China concept stocks as of October 2026, combined with each company's public financial reporting basis; they are not precise market caps. JD.com figures are taken from its 2026Q2 results announcement (August 13, 2026) and the October 26, 2026 closing price of HKD 99.40. Peer gross margins and P/E are common ranges drawn from public financial reports rather than precise same-period comparisons, so the table shows ranges only, not point values. The three coarse screens in the funnel are analyst-defined, not industry standards.
+Market caps are order-of-magnitude estimates (rough calculations) used solely for horizontal ranking. They are derived from overall valuation levels for Hong Kong and China concept stocks as of October 2026, combined with each company's public financial reporting basis; they are not precise market caps. JD.com figures are taken from its 2026Q2 results announcement (August 13, 2026) and the October 26, 2026 closing price of HKD 99.40. Peer gross margins and P/E are common ranges drawn from public financial reports rather than precise same-period comparisons, so the table shows ranges only, not point values. The three coarse screens in the funnel are analyst-defined, not industry standards.
 
 ## Peer funnel (October 2026, order-of-magnitude estimate)
 
 | Company | Market-cap magnitude | Latest quarter revenue growth | Gross profit / margin profile | PE magnitude | Funnel determination |
 |---|---|---|---|---|---|
 | Pinduoduo | About HKD 1.3 trillion equivalent | Positive growth (around double digits) | Gross margin 55%–60%, asset-light | 8–10x | Final selection: superior in both quality and price |
-| Meituan | About HKD 500 billion | Single-digit growth | Gross margin of around 30%, with the food-delivery battle weighing on profit | Above 20x (depressed earnings) | Retain: No. 1 in instant retail, but valuation is expensive |
+| Meituan | About HKD 500 billion | Single-digit growth | Gross margin of around 30%, with food-delivery competition weighing on profit | Above 20x (depressed earnings) | Retain: No. 1 in instant retail, but valuation is expensive |
 | Alibaba | About HKD 2.4 trillion | Low single-digit growth | Gross margin 35%–40%, flash-sale investment period | 15–18x | Most complete ecosystem, transformation incomplete |
 | JD.com | HKD 280 billion | -2.9% | Retail operating margin 4.6%, net margin 2.1% | 7.5x (adjusted) | Observation: cheap assets, worst business |
 | Vipshop | About HKD 50 billion | Negative growth | Gross margin above 20%, but the market is shrinking | 6–8x | Eliminated: vertical ceiling already in sight |
 | Douyin e-commerce (unlisted) | — | GMV growth slows | Low traffic costs, weak fulfillment | — | Not investable: no public vehicle |
 
-> Market cap is an order-of-magnitude estimate, derived from the overall valuation levels of China concept and Hong Kong stocks in October 2026; it is used solely for horizontal ranking and not as a valuation basis. JD.com data is taken from its 2026Q2 earnings announcement and the October 26, 2026 close; all other figures are common ranges from public financial reports.
+> Market cap is an order-of-magnitude estimate derived from overall valuation levels for China concept and Hong Kong stocks in October 2026, used solely for horizontal ranking rather than as a valuation basis. JD.com data is taken from its 2026Q2 earnings announcement and the October 26, 2026 close; all other figures are common ranges from public financial reports.
 
 ## Rough screening: three criteria, half eliminated
 
@@ -51,8 +51,8 @@ So in the funnel, JD.com sits at "watch," not "final pick." This is not a reject
 
 - JD.com Q2 and Interim 2026 Results Announcement (2026/08/13)
 - JD.com Q1 2026 Results Announcement (2026/05/11)
-- Wall Street CN, "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
+- Wall Street CN: "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
 - iResearch 2026Q2 food-delivery market blended share (published 2026/08/11, cited via Sina Finance); UBS instant-retail monthly tracker (2026/03)
 - BofA Securities on JD.com (2026/10/13): target price HKD 145, 11x 2026 adjusted P/E. JPMorgan (2026/10/04): HKD 148. Morgan Stanley (2026/10/12): underweight
-- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running to November 14 (100EC.CN, 2026/10/11)
-- Share price, 52-week range and market cap: HKEX daily chart, as of the 26 October 2026 close; total share capital 2.818 billion shares
+- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running through November 14 (100EC.CN, 2026/10/11)
+- Share price, 52-week range and market cap: HKEX daily chart, based on the 26 October 2026 close; total share capital 2.818 billion shares

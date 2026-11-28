@@ -12,8 +12,8 @@ This page is a hypothetical Q&A written in Duan Yongping's investment framework 
 
 | Question | Answer | One-line rationale |
 |---|---|---|
-| Is this a good business? | Good, but not the best kind of good. | Search carries zero marginal cost and cloud delivers a 36.2% operating margin, but capex absorbs 40% of revenue |
-| Will it still be around in ten years? | It is here, and probably larger. | The entry point remains intact, with Gemini at 1 billion users, but the margin structure will shift lower |
+| Is this a good business? | Good, but not the best kind of good. | Search carries zero marginal cost and cloud delivers a 36.2% operating margin, but capex absorbs 40% of revenue. |
+| Will it still be around in ten years? | It is here, and probably larger. | The entry point remains intact, with Gemini at 1 billion users, but the margin structure shifts lower |
 | Can you understand it? | You can understand the business, but you cannot value the options | Four revenue lines are clear; the monetisation path for Gemini/Waymo is not |
 | At what price to buy | Buy half at 279.84, go all in at 240 | 21x EV/EBIT for 25% growth is fair, not cheap |
 | What is the biggest fear | Depreciation peak and cloud slowdown hit at the same time | Depreciation doubles to RMB 50 billion in 2027, putting the operating margin at risk of falling to 26% |
@@ -36,7 +36,7 @@ So the answer is: the company survives, the business survives, but the margin st
 
 ## Q: Can you understand it?
 
-I understand the business: how ads are sold, how cloud bills customers, how subscriptions renew — all of that I can explain clearly. What I cannot understand is the "optionality" — how much Gemini is worth, how much Waymo is worth, how large TPU external sales can become. None of the three has a standalone P&L today; there is only investment, no revenue.
+I understand the business: how ads are sold, how cloud bills customers, how subscriptions renew — all of which I can explain clearly. What I cannot understand is the "optionality" — how much Gemini is worth, how much Waymo is worth, how large TPU external sales can become. None of the three has a standalone P&L today; there is only investment, no revenue.
 
 My approach: assign zero value to the parts I cannot understand. Search at 15x EBIT is worth RMB 2.2 trillion; cloud at 25x 2027 EBIT is worth RMB 1 trillion — RMB 3.2 trillion together, roughly in line with the current market cap of RMB 3.42 trillion. In other words, the market is assigning zero too. That makes Gemini, Waymo and TPU free options — and with something free, you do not mind a loss, while a gain is a windfall.
 
@@ -68,9 +68,9 @@ So I follow management's rhythm: they invest in batches, I buy in batches. They 
 
 ## Sources
 
-- Alphabet Q3 2026 earnings and 10-Q, released after the US market close on October 28, 2026
+- Alphabet Q3 2026 results and 10-Q, published after the US close on October 28, 2026
 - Alphabet 2026Q3 earnings call transcript (2026/10/28)
-- Zhitong Finance, "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
+- Zhitong Finance: "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
 - Sina Finance, "Earnings Miss: Revenue and Profit Fall Short of Expectations; Google Falls as Much as 10% After Hours" (2026/10/28)
 - US DOJ search antitrust case: liability finding August 2024; remedies ruling December 2025 (no Chrome/Android divestiture required); Google appeal January 2026; choice-screen obligation effective April 2026
 - EU: EUR 2.95 billion antitrust fine over ad tech in September 2025; EUR 890 million DMA fine in July 2026; Court of Justice of the European Union dismissed the appeal against the EUR 4.1 billion Android fine in July 2026

@@ -13,11 +13,11 @@ Scores use this framework's own scale: 10 points per item, 50 points total. Appl
 | Dimension | Rating | Based on | Durability |
 |---|---|---|---|
 | Ecosystem switching costs | 9/10 | 2.3 billion active devices and 1.5 billion paid subscriptions mean switching phones requires replacing half your digital life | High: hard to breach within a decade |
-| Brand premium | 9/10 | The default pick in premium handsets, with share rising to 20% as the market shrinks and ASPs still climbing | Mid-to-high end: foldables are diverting the China market |
-| Cost and supply chain | 7/10 | 200 core suppliers globally and 6 days of inventory, yet only three memory suppliers — and the bargaining power sits with them | Cost advantage is not pricing power |
-| Network effects | 6/10 | iMessage, FaceTime and Family Sharing exhibit partial network effects, though these are confined to Apple's installed base | Cross-platform means failure |
+| Brand premium | 9/10 | The default pick in premium handsets, with share rising to 20% as the market shrinks and ASPs still climb | Mid-to-high end: foldables are diverting the China market |
+| Cost and supply chain | 7/10 | 200 core suppliers worldwide and 6 days of inventory, yet just three memory suppliers — and the bargaining power sits with them | Cost advantage is not pricing power |
+| Network effects | 6/10 | iMessage, FaceTime and Family Sharing show partial network effects, though these are confined to Apple's installed base | Cross-platform means failure |
 | Licences and market access | 3/10 | No licensing barrier; the constraint is regulatory (App Store, DMA) | Low: policy is a negative |
-| Total | 34/50 | Two of the four legs score full marks, one is constrained by upstream supply and one is a negative asset | — |
+| Total | 34/50 | Two of the four legs score full marks; one is constrained by upstream supply and one is a negative asset | — |
 
 > Scores follow this framework. Apple holds no regulatory-licence advantage; its "access" is in fact inverted, being constrained by regulation, hence a score of 3.
 
@@ -31,11 +31,11 @@ Scores use this framework's own scale: 10 points per item, 50 points total. Appl
 | Xiaomi | China's high-end challenger | In-house chips + human-car-home ecosystem | Cost-effectiveness diverts young users | Gross margin 19.8%, shored up by IoT and automotive |
 | Google | Pixel share is small | Gemini full stack, strongest models | Low (hardware) / High (entry point) | AI capabilities spill over to the Android camp for free |
 
-> Share and positioning data reflect public reports and institutional estimates as of mid-2026. Huawei is unlisted, so its financials are not directly comparable; Xiaomi's gross margin is stated on the basis of its 2026 interim report.
+> Share and positioning data reflect public reports and institutional estimates as of mid-2026. Huawei is unlisted, so its financials are not directly comparable; Xiaomi's gross margin is based on its 2026 interim report.
 
-## Position in the value chain: design, systems and channels, with all three segments covered
+## Position in the value chain: design, systems and channels, with coverage across all three segments
 
-Apple's position in the supply chain can be summed up in one sentence: it does not manufacture, but it decides what gets made, how it gets made, and who it gets sold to. Chips are fabricated by TSMC but designed by Apple, the operating system is in-house, channels are a mix of direct retail and carriers, and services are distributed through the App Store.
+Apple's position in the supply chain comes down to one sentence: it does not manufacture, but it decides what gets made, how it gets made, and who it gets sold to. TSMC fabricates the chips, but Apple designs them; the operating system is in-house; channels are a mix of direct retail and carriers; and services are distributed through the App Store.
 
 At the core of this position is "definition power." Apple sets the performance targets for its A-series chips and TSMC executes; Apple sets the iPhone BOM and suppliers quote; Apple sets the App Store commission rate and developers accept it. Definition power is far scarcer than production capacity—capacity can be built with money, but definition power depends on the ecosystem.
 
@@ -43,11 +43,11 @@ But definition power has boundaries. On memory, Apple can only "accept the price
 
 The specific structure of the supply chain is worth listing out: chips are fabricated by TSMC (A20, M6), memory comes from Samsung, SK hynix, Micron and Kioxia, CMOS from Sony, lenses from Largan and Sunny Optical, displays from Samsung Display and LG Display, acoustics from Goertek, and assembly is split among Hon Hai, Luxshare and Pegatron, with India accounting for less than 20% of capacity (rough estimate). Twenty core suppliers, and apart from memory, all of them can be replaced—this is what "tiered bargaining power" actually looks like.
 
-## Moat, item by item: the hardest to replicate is switching costs
+## Moat, item by item: switching costs are the hardest to replicate
 
 Ecosystem switching costs score 9, and the driver is behavioural rather than technical: photos in iCloud, chats in iMessage, watch and earbuds paired, subscriptions tied to an Apple ID, Family Sharing linked together. Switching phones means re-logging into twenty apps, migrating twenty thousand photos and re-pairing three devices. That hassle is worth USD 200 to most people — precisely the price gap between an iPhone and a comparable Android handset.
 
-Brand scores 9, with caveats. Among global premium phones Apple is the default option; a 20% share this quarter with average selling prices still rising shows the brand at work. The 1-point deduction reflects foldables siphoning off share in China — once "form factor" becomes the reason to buy, brand premium is diluted by functional differentiation.
+Brand scores 9, with caveats. Among global premium phones Apple is the default option; a 20% share this quarter with average selling prices still rising shows the brand at work. The 1-point deduction reflects foldables siphoning off share in China — once "form factor" becomes the reason to buy, functional differentiation dilutes brand premium.
 
 Cost and supply chain score 7, network effects 6, licences 3. None of these three is a "moat"; they are "buffers": the supply chain can absorb a short-term shortage but not sustained price increases; network effects hold only within the Apple user base; and on licences Apple is a negative asset — it is regulated, not licence-dependent.
 
@@ -69,8 +69,8 @@ If I had to rank the three threats by "when it happens," the answer is: memory i
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

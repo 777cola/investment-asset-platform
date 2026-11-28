@@ -6,7 +6,7 @@
 
 ## Notes
 
-The eight long-form pieces are different facets of the same research and draw on the same sources: Hon Hai's 2026Q2 financial report and earnings call (2026/08/12), its September 2026 revenue announcement (2026/10/05), Digitimes' 2026/08/16 report on the profit structure of the six ODMs, TrendForce's 2026/08/28 AI server research, and foreign brokerage models (Goldman Sachs 2026/06/02, among others). All estimates in the text are labelled "rough calculation" or "back-solved."
+The eight long-form pieces are facets of a single body of research and share the same sources: Hon Hai's 2026Q2 financial report and earnings call (2026/08/12), its September 2026 revenue announcement (2026/10/05), Digitimes' 2026/08/16 report on the profit structure of the six ODMs, TrendForce's 2026/08/28 AI server research, and foreign brokerage models (Goldman Sachs 2026/06/02, among others). All estimates in the text are labelled "rough calculation" or "back-solved."
 
 ## Sources
 

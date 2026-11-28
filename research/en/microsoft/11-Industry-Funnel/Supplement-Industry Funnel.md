@@ -6,7 +6,7 @@
 
 ## Notes
 
-Data source: Microsoft FY2026Q4 earnings (2026/07/29) is the sole verified source; the other five companies use approximate public data as of mid-2026 (market cap and P/E as of end-July) for horizontal ranking only. Screening criteria: whether cloud or software revenue can deliver scale effects, whether the AI monetisation path is clear, whether profit is diluted by non-core businesses, and whether customers are overly concentrated.
+Data source: Microsoft FY2026Q4 earnings (2026/07/29) is the sole verified source. The other five companies use approximate public data as of mid-2026 (market cap and P/E as of end-July) and are included for horizontal ranking only. Screening criteria: whether cloud or software revenue can deliver scale effects, whether the AI monetisation path is clear, whether profit is diluted by non-core businesses, and whether customers are overly concentrated.
 
 ## Peer comparison (mid-2026; market cap and P/E as of end-July)
 
@@ -19,11 +19,11 @@ Data source: Microsoft FY2026Q4 earnings (2026/07/29) is the sole verified sourc
 | Salesforce | About USD 260 billion | Approximately +9% | 77% | Approximately 24x | Approximately 11% | Initial screening elimination |
 | Adobe | About USD 190 billion | Approximately +10% | 88% | Approximately 20x | Approximately 35% | Coarse screening elimination |
 
-> Only Microsoft's revenue growth, gross margin and P/E are verified figures (FY2026Q4 results, 2026/07/29). Market cap, growth, gross margin, P/E and ROE for the other five companies are approximations from public data as of mid-2026, used for cross-sectional ranking only and not for precise comparison. Oracle's ROE is distorted because large-scale buybacks left shareholder equity negative.
+> Only Microsoft's revenue growth, gross margin and P/E are verified figures (FY2026Q4 results, 2026/07/29). Market cap, growth, gross margin, P/E and ROE for the other five companies are approximations drawn from public data as of mid-2026, used solely for cross-sectional ranking rather than precise comparison. Oracle's ROE is distorted: large-scale buybacks have left shareholder equity negative.
 
 ## Screening: scale and business model first, valuation second
 
-The first screen does only two things: it eliminates companies whose cloud or software revenue is too small to generate scale effects, and those whose path to AI monetisation cannot be clearly articulated. Valuation comes last — business first, price second.
+The first screen does two things only: it eliminates companies whose cloud or software revenue is too small to generate scale effects, and those whose path to AI monetisation cannot be clearly articulated. Valuation comes last — business first, price second.
 
 Salesforce and Adobe are out: Both are good companies (gross margins of 77% and 88%), but their size means they cannot fund the capex required for AI infrastructure (USD 100 billion a year) and can only rent compute. That reduces them to "application-layer tenants" in the AI era, with bargaining power sitting with the cloud providers. Adobe also faces a direct threat to its creative tools from generative models, with growth of only about 10%.
 
@@ -33,7 +33,7 @@ Oracle is out: It won a large OpenAI contract and order elasticity is enormous, 
 
 Amazon's cloud business ranks first in the industry, with the lowest cost and the broadest customer base; on business quality it should make the final cut. Three reasons rule it out:
 
-- Impure profits: group margins are diluted by retail, which masks the strength of the cloud, and part of the 38x P/E is valuation noise from retail.
+- Impure profits: group margins are diluted by retail, masking the strength of the cloud, and part of the 38x P/E is valuation noise from retail.
 
 - No presence at the application layer: AWS lacks an entry point like Office that customers must open every day; in the AI era it can monetise only by selling compute, earning hard money.
 
@@ -61,8 +61,8 @@ Third: its price has no bubble. 25.8x TTM, versus Alphabet at 24x, Amazon at 38x
 
 ## Sources
 
-- Microsoft FY2026Q4 and full-year results, released after the market close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
+- Microsoft FY2026Q4 and full-year results, released after the close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
 - Microsoft FY2026Q4 earnings call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
-- Citi lifted its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026); the post-earnings sell-side average target sits at about USD 561
+- Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561
 - stockanalysis.com/stocks/msft/financials/ (quarterly income statement and free cash flow, through FY2026Q4); share price and 52-week range as of the 2026/07/31 close

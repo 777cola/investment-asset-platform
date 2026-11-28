@@ -14,15 +14,15 @@ Valuation basis: target price is 12-month forward, on 2027E EPS. 2026E EPS of RM
 |---|
 | Bear case: AI capex growth slows to 10% in 2027, gross margin retreats to 55%, EPS of RMB 95, 18x multiple, NT$1,710 | -29% |
 | Neutral", "2027 revenue +18%, gross margin holds at 60%, EPS NT$125, 21x", "NT$2,625 | +9% |
-| Bull case: AI demand runs through 2028, 2nm is fully loaded, overseas fab yields beat expectations, EPS of TWD 140, 24x multiple, NT$3,360 | +39% |
+| Bull case: AI demand extends through 2028, 2nm is fully loaded and overseas fab yields beat expectations, implying EPS of TWD 140; at a 24x multiple that gives NT$3,360 | +39% |
 
 > Valuation: 2027E EPS as the denominator, P/E range of 18–24x. EPS is analyst-derived (RMB 106 in 2026; RMB 95/125/140 in 2027), not company guidance. Market cap is based on 25.93 billion shares, excluding dividends.
 
 ## Duan Yongping: I understand this business, but the price has to wait
 
-Duan Yongping would probably say three things: this business can be explained in one sentence; it will still be here in ten years; at this price, I'm not buying.
+Duan Yongping would probably say three things: the business can be explained in one sentence; it will still be here in ten years; at this price, I'm not buying.
 
-The first holds — others design chips, I build them and get paid per wafer. The second holds too — as long as humanity keeps pursuing faster computing, someone needs to make transistors smaller, and that demand will not disappear, only fluctuate cyclically. The third requires running the numbers. His habit is a rough estimate: in 2031 TSMC earns TWD 4.4 trillion a year (neutral assumption, 8% annual growth after TWD 3.24 trillion in 2027), at 15x that is a TWD 66 trillion market cap, divided by 25.93 billion shares, TWD 2,545 per share. At TWD 2,410 now, that is 5.6% over five years, plus 1% dividend, 2% annualized.
+The first holds — others design chips, I build them and get paid per wafer. The second holds too — as long as humanity keeps pursuing faster computing, someone has to make transistors smaller, and that demand will not disappear, only fluctuate cyclically. The third requires running the numbers. His habit is a rough estimate: in 2031 TSMC earns TWD 4.4 trillion a year (neutral assumption, 8% annual growth after TWD 3.24 trillion in 2027), at 15x that is a TWD 66 trillion market cap, divided by 25.93 billion shares, TWD 2,545 per share. At TWD 2,410 now, that is 5.6% over five years, plus a 1% dividend, or 2% annualized.
 
 He would say: this is not a good business, it is a business that "won't lose money but won't make money either." To be truly good, he would wait for the market to offer 2027 EPS at below 15x — the level at which he would consider starting to build a position, corresponding to a share price of about TWD 1,900. Note that his 15x is not a lack of conviction; it is because this business must constantly plow profits back into machines, so shareholders do not get all the free cash flow.
 
@@ -36,11 +36,11 @@ He would also flag a trait unlike consumer stocks: TSMC must plow 70% of net pro
 
 He would watch one thing above all: shareholder returns. 2026 dividend of RMB 24 per share, payout ratio 23%, dividend yield 1.0%. That is not enough for him, but he would say "money kept in the company is better than paid to me if it can still earn 30% ROE." That holds only if ROE holds up — so gross margin, not revenue, is the metric he would actually track.
 
-## Munger: remember this is a cyclical stock — 67.7% is not the norm
+## Munger: remember, this is a cyclical stock — 67.7% is not the norm
 
 Munger's first instinct was to invert: how does this business lose money? Not through technology being overtaken, but through the cycle.
 
-A 67.7% gross margin is not the norm; it is a top-of-cycle reading. Historically, a 50% gross margin in foundry is already excellent; reaching 67.7% in 2026 reflects exploding AI demand layered on capacity shortages, with pricing power temporarily entirely in the seller's hands. He would ask: if AI capex growth slows from 60% to 10% in 2027, what happens to TSMC?
+A 67.7% gross margin is not the norm; it is a top-of-cycle reading. Historically, a 50% gross margin in foundry is already excellent. Reaching 67.7% in 2026 reflects exploding AI demand layered on capacity shortages, with pricing power temporarily entirely in the seller's hands. He would ask: if AI capex growth slows from 60% to 10% in 2027, what happens to TSMC?
 
 The answer: revenue growth drops to single digits, gross margin returns to 55%–58%, and EPS falls 15% to around RMB 95. The 22.7x forward P/E then becomes 28x, and the stock must fall 25% to return to fair value—that is where the bear-case RMB 1,710 comes from.He is not bearish; he is reminding you that you are buying a cyclical growth stock, not a bond. His second line is harsher: when everyone says "this time is different," it is usually when it most resembles last time.
 
@@ -50,23 +50,23 @@ The 2022–2023 cycle serves as a reference: TSMC's quarterly revenue fell from 
 
 In Li Lu's framework, compute is the electricity of this generation of civilisation. In the electric-power era, the most profitable businesses were not power plants but grids and transformers; in the compute era, the most profitable business is neither the model company nor the design company, but the one that can actually manufacture the chips.
 
-He would look further out: agentic AI brings CPUs back into the data centre (inference requires heavy scheduling and memory bandwidth), and whether x86, ARM or RISC-V, it all ultimately lands at a foundry. TSMC's customer base is therefore widening — from Nvidia dominating alone to "every cloud provider with in-house silicon plus every CPU vendor." The more dispersed the customers, the more stable the pricing power, and that is where it is stronger than in 2023.
+He would look further out: agentic AI brings CPUs back into the data centre, since inference requires heavy scheduling and memory bandwidth, and whether x86, ARM or RISC-V, it all ultimately lands at a foundry. TSMC's customer base is therefore widening — from Nvidia dominating alone to every cloud provider with in-house silicon plus every CPU vendor. The more dispersed the customers, the more stable the pricing power, and that is where it is stronger than in 2023.
 
-The one thing he would discount is geopolitics: capacity is concentrated in Taiwan, which is why US customers must diversify and why TSMC must go overseas; going overseas permanently depresses gross margin by 3–4 percentage points. He calls this "the insurance premium on a civilisation-level asset" — affordable, but it slows compounding by half a point. Conclusion: worth holding long term, but it must be viewed on a ten-year scale, not bought on a two-year scale.
+The one thing he would discount is geopolitics: capacity is concentrated in Taiwan, which is why US customers must diversify and why TSMC must go overseas; going overseas permanently depresses gross margin by 3–4 percentage points. He calls this the insurance premium on a civilisation-level asset — affordable, but it slows compounding by half a point. Conclusion: worth holding long term, but it must be viewed on a ten-year scale, not bought on a two-year scale.
 
-He would also run a "civilisation ledger": global data-centre power consumption will account for about 3% of global electricity in 2026, and institutions expect 6% by 2030. Power growth requires transformers and grids; compute growth requires fabs and packaging capacity. What these two have in common is that the pace of capacity expansion at the bottleneck link determines the growth rate of the entire chain, not the reverse. TSMC's USD 60 billion of annual capex is the physical ceiling of that chain.
+He would also run a civilisation ledger: global data-centre power consumption will account for about 3% of global electricity in 2026, and institutions expect 6% by 2030. Power growth requires transformers and grids; compute growth requires fabs and packaging capacity. What these two have in common is that the pace of capacity expansion at the bottleneck link determines the growth rate of the entire chain, not the reverse. TSMC's USD 60 billion of annual capex is the physical ceiling of that chain.
 
 ## Odds assessment: -29% versus +39%, neutral at just +9%
 
 Probability-weighted value across three scenarios (30% pessimistic, 45% neutral, 25% optimistic): 1,710×0.3 + 2,625×0.45 + 3,360×0.25 = RMB 2,548, 5.7% above the current price. That expected value does not justify a new position—the trigger for the pessimistic case (an AI capex brake) is not a low-probability event; it is something this industry delivers once every three to four years.
 
-The real asymmetry sits with existing holders: selling means paying transaction costs, forgoing a 1% dividend and risking "selling too early", while holding on carries 29% downside against 39% upside—odds of roughly 1:1.3, barely acceptable. For those with no position the odds are 1:0.3 (the neutral case gains just 9%), which is unattractive.
+The real asymmetry sits with existing holders. Selling means paying transaction costs, forgoing a 1% dividend and risking "selling too early"; holding carries 29% downside against 39% upside—odds of roughly 1:1.3, barely acceptable. For those with no position the odds are 1:0.3 (the neutral case gains just 9%), which is unattractive.
 
 The four views therefore collapse into one line: this is an "asset to hold", not a "buying opportunity". A buying opportunity requires either the price to reach RMB 1,900–2,000 (15–16x 2027 earnings), or gross margin to bottom and the market to price the cyclical risk in one go.
 
 ## Sources
 
-- TSMC Q2 2026 Earnings Conference: Presentation and Press Release (2026/07/16)
+- TSMC Q2 2026 Earnings Call: Presentation and Press Release (2026/07/16)
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)

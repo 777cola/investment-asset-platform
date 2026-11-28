@@ -12,17 +12,17 @@ Events and data: Tesla Q1 delivery announcement (2026/04/02); Q1 results (2026/0
 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
-| 04/02 | Q1 deliveries 358,000 units (+6.5%) and production 408,000 units (+12.7%), with the Shanghai plant at 213,000 units (+23.5%) | Flat, in line with expectations | Fundamentals confirmed |
+| 04/02 | Q1 deliveries of 358,000 units (+6.5%) and production of 408,000 units (+12.7%), with the Shanghai plant at 213,000 units (+23.5%) | Flat, in line with expectations | Fundamentals confirmed |
 | 04/22 | Q1 results: revenue USD 22.387 billion (+16%), automotive business rebounds QoQ | Rise | Fundamentals improving |
-| Late April 4.0 | Q1 earnings call: FSD still awaiting "broader approval" in China, launch expected in Q3 | Slightly negative | Policy uncertainty |
-| 05/21 | Tesla's supervised FSD is now available in China, bringing the rollout to 10 markets including the US, Canada, Mexico, China, Australia, New Zealand, South Korea, the Netherlands and Lithuania | Rising, but the upside is limited | Real signal (medium term) |
-| June | Robotaxi coverage now spans the entire Austin metro area, while Dallas and Houston have run without safety drivers since April | Rise | Real signal (long-term) |
-| 07/02 | Q2 deliveries reached 480,126 vehicles (+25%), beating consensus by roughly 74,000 and drawing down inventory by 28,400 vehicles | Rise | Real signal |
+| Late April 4.0 | Q1 earnings call: FSD still awaiting "broader approval" in China; launch expected in Q3 | Slightly negative | Policy uncertainty |
+| 05/21 | Tesla's supervised FSD has launched in China, taking the rollout to 10 markets: the US, Canada, Mexico, China, Australia, New Zealand, South Korea, the Netherlands and Lithuania | Rising, but the upside is limited | Real signal (medium term) |
+| June | Robotaxi coverage now spans the entire Austin metro area, and Dallas and Houston have operated without safety drivers since April | Rise | Real signal (long-term) |
+| 07/02 | Q2 deliveries hit 480,126 vehicles (+25%), beating consensus by roughly 74,000 and cutting inventory by 28,400 vehicles | Rise | Real signal |
 | 07/22 | Q2 results: revenue beat consensus, but non-GAAP EPS of USD 0.33 came in 35% below consensus and free cash flow was -RMB 1.092 billion | Down about 4% after hours | Genuine signal (negative) |
 
 > Dates and sources are listed at the end. The share-price reaction column shows direction and relative magnitude only; precise levels cite just three verifiable anchors: the July 22 close of USD 374.01 (-1.3%), roughly -4% after hours, and the 52-week high of USD 489.88. Daily percentage moves for the other events were not individually verified and are therefore not given.
 
-## Attribution: why good news fails to lift the stock while only bad news drives it down
+## Attribution: why good news fails to lift the stock while bad news alone drives it down
 
 The seven events split by nature into four true signals (FSD entering China, driverless Robotaxi, Q2 deliveries above consensus, Q2 earnings miss) and three confirmations or noise. Three of the four true signals are positive and one negative, so the event set is clearly skewed to the upside.
 
@@ -38,15 +38,15 @@ Real signal one: Q2 deliveries of 480,126 vehicles, up 25% YoY. This is hard dat
 
 The test of whether a news item matters is simple: will it change a line on the income statement within a year.
 
-The Q2 delivery call changes revenue. FSD entering China changes service revenue, but the company does not disclose it. The driverless Robotaxi changes nothing, because revenue is not broken out. Energy storage exports change energy revenue, but the volume is too small. Of the four real signals, only two leave a trace on the financials.
+The Q2 delivery call moves revenue. FSD entering China moves service revenue, but the company does not disclose it. The driverless Robotaxi moves nothing, because revenue is not broken out. Energy storage exports move energy revenue, but the volume is too small. Of the four real signals, only two leave a trace on the financials.
 
-This is Tesla's information dilemma: the most important progress is precisely the least transparent part. Investors are forced to choose between trusting management and waiting for the financials to verify. The former is faith, the latter is discipline. We choose the latter.
+This is Tesla's information dilemma: the most important progress is precisely the least transparent part. Investors must choose between trusting management and waiting for the financials to verify. The former is faith, the latter is discipline. We choose the latter.
 
 ## If you remember only one thing: the after-hours bearish candle on July 22
 
-The day's script rewards a second read: revenue of RMB 28.236 billion, 7–10% above consensus; deliveries of 480,126 units, 74,000 above consensus; energy storage 13.5GWh, +41% YoY. All three beat, and the stock fell 4% after hours.
+Today's print rewards a second read: revenue of RMB 28.236 billion, 7–10% above consensus; deliveries of 480,126 units, 74,000 above consensus; energy storage 13.5GWh, +41% YoY. All three beat, and the stock fell 4% after hours.
 
-There is only one reason: Non-GAAP EPS of USD 0.33 against expectations of USD 0.51–0.53, a 35% miss. In real money, the market has told the company that it no longer pays for selling more cars, only for making more money.
+For one reason only: Non-GAAP EPS of USD 0.33 against expectations of USD 0.51–0.53, a 35% miss. In real money, the market has told the company it no longer pays for selling more cars, only for making more money.
 
 That signal matters more than any single news item: the valuation anchor is shifting from delivery volume to profit margin. And profit margin happens to be Tesla's ugliest line in 2026.
 
@@ -55,4 +55,4 @@ That signal matters more than any single news item: the valuation anchor is shif
 - Tesla 2026Q2 results (released after the close on 2026/07/22)
 - stockanalysis.com/stocks/tsla/financials/
 - Company delivery announcement and earnings call transcript (2026/07/22)
-- Share price vs. 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)
+- Share price vs 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)

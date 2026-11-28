@@ -6,7 +6,7 @@
 
 ## Notes
 
-This note applies the investment principles Duan Yongping has stated publicly — circle of competence, the nature of the business, benfen, the stop-doing list and margin of safety — as its framework; it is not his own view. All figures are drawn from the FY2027 Q1 announcement and this report's SOTP.
+This note uses the investment principles Duan Yongping has stated publicly — circle of competence, the nature of the business, benfen, the stop-doing list and margin of safety — as its framework; it is not his own view. All figures are drawn from the FY2027 Q1 announcement and this report's SOTP.
 
 ## Q1: Is this a good business?
 
@@ -26,7 +26,7 @@ So the real question is not "will it still be here," but "while it is still here
 
 ## Question three: Can you understand it?
 
-"If you don't understand it, don't touch it — that's not modesty, it's survival." E-commerce I understand, cloud I understand, chips I half-understand (I know it is cutting costs and securing supply, but not how wide its performance gap is), and AI applications I do not understand: RMB 3.34 billion of revenue against RMB 13.86 billion of losses, with management saying only that "investment is higher and inference costs are rising", and nothing on when the money comes back.
+"If you don't understand it, don't touch it — that's not modesty, it's survival." E-commerce I understand; cloud I understand; chips I half-understand (I can see it is cutting costs and securing supply, but not how wide its performance gap is); and AI applications I do not understand: RMB 3.34 billion of revenue against RMB 13.86 billion of losses, with management saying only that "investment is higher and inference costs are rising" and nothing on when the money comes back.
 
 How big is the part I don't understand? Annualised, AI applications burn RMB 55.4 billion a year — half the group's annualised adjusted EBITA of RMB 109.2 billion. In other words, half the profit is going into something I cannot explain clearly. By my standards, that is too big to ignore.
 
@@ -34,7 +34,7 @@ The treatment is simple: value what I understand (e-commerce + cloud) on the num
 
 ## Question 4: At what price to buy
 
-"Price isn't about how far it has fallen; it's about how much you can make after you buy." At the current HKD 112.5, against a fair value of HKD 129, the upside is 15%; on the downside, the bear case of HKD 88 implies a 22% loss. That is 1:1.5 odds — not enough.
+"Price isn't about how far it has fallen; it's about how much you can make after you buy." At the current HKD 112.5, against a fair value of HKD 129, upside is 15%; on the downside, the bear case of HKD 88 implies a 22% loss. That is 1:1.5 odds — not enough.
 
 What price is enough? Below HKD 95. At that level, upside to 129 is +36% and downside to 88 is -7%, or 5:1 odds. Even if there is a 2/3 chance I am wrong, the trade still makes money. That is the whole meaning of "margin of safety": it is not about buying good companies, it is about buying good odds on good companies.
 
@@ -44,7 +44,7 @@ The other entry point is "evidence appearing": cloud margins holding above 12% f
 
 "What I fear most is not the fall itself, but falling without knowing why." Three things worry me. First, the heavy-asset trap. Capex of RMB 67.68 billion in a single quarter — if compute prices collapse three years from now, that RMB 380 billion becomes a pile of depreciation. Second, "earning while leaking" becoming the norm. E-commerce earned RMB 39.75 billion, AI applications lost RMB 13.86 billion, all other segments lost RMB 3.34 billion, and instant retail is still subsidised — the money earned does not cover the money spent. Third, habitual financing. This HKD 80 billion is a one-off; if it happens again next year, it is a pattern, and a pattern permanently de-rates the valuation.
 
-These three share one thing: none is a market problem — all are the company's own choices. If the market falls, I can wait; if the company burns money, I cannot — because spent money is gone.
+All three share one feature: none is a market problem — all are the company's own choices. If the market falls, I can wait; if the company burns money, I cannot — because spent money is gone.
 
 So the metric I care about most is not revenue growth, but whether capex is disciplined. Management that controls spending deserves a premium; management that treats spending as an achievement can only be bought at a discount.
 

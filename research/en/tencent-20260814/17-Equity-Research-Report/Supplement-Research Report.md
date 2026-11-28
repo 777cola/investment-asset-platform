@@ -34,7 +34,7 @@ This is the full 12-chapter AI Berkshire broker-grade report. Financial forecast
 | Other | 50 | — | — |
 | Total | 8,270 | +10% | Sum-of-the-parts differs slightly from total revenue |
 
-> Segment forecasts are analyst assumptions, not company guidance; they are derived from actual 2026Q2 growth rates and second-half seasonality.
+> Segment forecasts reflect analyst assumptions, not company guidance, and are derived from actual 2026Q2 growth rates and second-half seasonality.
 
 ## Valuation sensitivity: 2027E Non-IFRS net profit × PE (HKD)
 
@@ -61,29 +61,29 @@ On the shareholding structure, Ma Huateng holds 8.82% (805 million shares) and P
 
 China's internet sector has entered a stock-market phase. Online advertising is growing in the single digits to low double digits, domestic gaming in the single digits, overseas gaming in the double digits and public cloud in the double digits (accelerating on AI), while large models remain in early commercialisation. There is no high growth overall, but concentration keeps rising and leaders benefit.
 
-The biggest variable for the industry in 2026 is compute. AI training and inference demand has exploded, GPUs and HBM are tight across the board, chipmakers' gross margins have risen to around 70%, and cloud providers have become queuers in a seller's market. Tencent's first-half capex of RMB 84.72 billion, up 82% YoY, is a direct result of this variable.
+Compute is the biggest variable for the industry in 2026. AI training and inference demand has exploded, GPUs and HBM are tight across the board, chipmakers' gross margins have risen to around 70%, and cloud providers have become queuers in a seller's market. Tencent's first-half capex of RMB 84.72 billion, up 82% YoY, is a direct result of this variable.
 
 Liquidity is the other variable. The Hang Seng Tech Index has fallen more than 25% year to date in 2026, and the market's main thread has shifted from the "AI narrative" to "cash flow and shareholder returns." That explains why results beat expectations while the share price fell—the pricing anchor has switched from P/E to FCF.
 
 ## III. Business model
 
-Tencent's business model boils down to "one gateway, three monetisation layers": WeChat supplies the attention and social graph of 1.439 billion people; gaming sells content, advertising sells traffic, and payments and cloud sell infrastructure.
+Tencent's business model boils down to one gateway and three monetisation layers: WeChat supplies the attention and social graph of 1.439 billion people; gaming sells content, advertising sells traffic, and payments and cloud sell infrastructure.
 
-Each business has a different economic character: advertising carries near-zero marginal cost (57% gross margin), gaming is cost-front-loaded (gross margin above 60%), payments is a toll booth on consumption, and cloud is a landlord — asset-heavy, a utilisation game. So advertising growth is worth more than gaming growth, and cloud growth alone cannot drive a re-rating.
+Each business has a different economic character. Advertising carries near-zero marginal cost (57% gross margin), gaming is cost-front-loaded (gross margin above 60%), payments is a toll booth on consumption, and cloud is a landlord — asset-heavy, a utilisation game. Advertising growth is therefore worth more than gaming growth, and cloud growth alone cannot drive a re-rating.
 
-What changes in 2026 is the attempt at a "fourth monetisation layer": AI products (WorkBuddy, CodeBuddy, Yuanbao, Xiaowei) start charging. Together they currently drag on operating profit by about RMB 10.5 billion per quarter, but if they work, the company upgrades from "selling traffic" to "selling productivity." That is the source of the valuation upside — and of the current disagreement.
+What changes in 2026 is the attempt at a fourth monetisation layer: AI products (WorkBuddy, CodeBuddy, Yuanbao, Xiaowei) start charging. Together they currently drag on operating profit by about RMB 10.5 billion per quarter, but if they work, the company upgrades from selling traffic to selling productivity. That is the source of the valuation upside — and of the current disagreement.
 
 ## IV. Financial analysis
 
-Income statement: Revenue RMB 204.785 billion (+11%, ahead of the Bloomberg consensus of RMB 202.8 billion), gross profit RMB 118.433 billion (+13%) and gross margin 57.8% (+1.0pct). G&A expenses rose 22% to RMB 38.808 billion and R&D 35% to RMB 27.28 billion, with the entire increment directed to AI. Non-IFRS operating profit RMB 75.64 billion (+9%), or RMB 86.1 billion (+19%) excluding new AI products.
+Income statement: Revenue of RMB 204.785 billion (+11%, ahead of the Bloomberg consensus of RMB 202.8 billion), gross profit of RMB 118.433 billion (+13%) and a gross margin of 57.8% (+1.0pct). G&A rose 22% to RMB 38.808 billion and R&D 35% to RMB 27.28 billion, with the entire increment directed to AI. Non-IFRS operating profit was RMB 75.64 billion (+9%), or RMB 86.1 billion (+19%) excluding new AI products.
 
-Cash flow: Operating cash flow RMB 52.710 billion (RMB 74.376 billion a year ago, RMB 101.351 billion last quarter), capex payments RMB 59.3 billion and dividend payments RMB 41.6 billion, leaving free cash flow of -RMB 13.8 billion (+RMB 37.6 billion excluding prepayments for computing power).
+Cash flow: Operating cash flow of RMB 52.710 billion (RMB 74.376 billion a year ago, RMB 101.351 billion last quarter), capex payments of RMB 59.3 billion and dividend payments of RMB 41.6 billion left free cash flow at -RMB 13.8 billion (+RMB 37.6 billion excluding prepayments for computing power).
 
-Balance sheet: Net cash of RMB 58.191 billion at end-June (RMB 146.860 billion at end-March), plus a listed investment portfolio of about USD 72 billion. First-half buybacks of 50.03 million shares for HKD 24.4 billion (average HKD 487.7), and RMB 41.6 billion paid in 2025 dividends. Financial quality has not deteriorated; the use of cash has changed.
+Balance sheet: Net cash of RMB 58.191 billion at end-June (RMB 146.860 billion at end-March), plus a listed investment portfolio of about USD 72 billion. First-half buybacks totalled 50.03 million shares for HKD 24.4 billion (average HKD 487.7), and RMB 41.6 billion was paid in 2025 dividends. Financial quality has not deteriorated; the use of cash has changed.
 
 ## V. Management and governance
 
-Pony Ma (Chairman and CEO, 8.82% stake) sets strategy and proposes a three-layer AI architecture spanning intelligence, applications and infrastructure. Martin Lau (President) oversees capital allocation and frames capex as "a one-off startup investment in new AI-native businesses". Ren Yuxin (COO) oversees gaming and platforms, while Yao Shunyu (Chief AI Scientist, formerly of OpenAI) leads models, with Hy3 released on 2026/07/06.
+Pony Ma (Chairman and CEO, 8.82% stake) sets strategy and has proposed a three-layer AI architecture spanning intelligence, applications and infrastructure. Martin Lau (President) oversees capital allocation and frames capex as "a one-off startup investment in new AI-native businesses". Ren Yuxin (COO) oversees gaming and platforms, while Yao Shunyu (Chief AI Scientist, formerly of OpenAI) leads models; Hy3 was released on 2026/07/06.
 
 Strong capital allocation record: distributed JD shares in 2022 and Meituan shares in 2023, bought back HKD 80 billion in 2025 and HKD 24.4 billion in 2026H1, and paid a dividend of HKD 5.30 per share. Governance risk: Prosus/MIH holds 22.8% and has been slowly reducing over the long term; three key revenue lines (AI, Weixin Channels advertising, cloud profit) are not disclosed separately.
 
@@ -99,7 +99,7 @@ Driver 3: cloud and AI. Cloud growth accelerated from high teens to low twenties
 
 ## II (Appendix), Industry Size and Structure
 
-China's online advertising market is worth roughly RMB 700 billion on a public research basis, with growth slowing to single digits to low double digits; mobile gaming is roughly RMB 300 billion, split between single-digit domestic growth and double-digit overseas growth; public cloud is growing at a double-digit rate, with AI-related demand the main increment; and the large-model API market remains early-stage, with intense price competition.
+China's online advertising market is worth roughly RMB 700 billion on a public research basis, with growth slowing to single digits to low double digits. Mobile gaming is roughly RMB 300 billion, split between single-digit domestic growth and double-digit overseas growth. Public cloud is growing at a double-digit rate, with AI-related demand the main increment, while the large-model API market remains early-stage and intensely price-competitive.
 
 Structural change matters more than scale: advertising budgets are shifting from brand exposure to performance conversion, game revenue from user-acquisition-led to content-led, and cloud from resource leasing to model services. All three shifts favour companies with scenarios and content.
 
@@ -107,7 +107,7 @@ Tencent sits on the right side of all three: WeChat's closed loop captures perfo
 
 ## V (Appendix). Incentives and Organization
 
-Net headcount rose by 5,672 in 2025 and attrition fell to 15.9%; management explicitly stated there are no plans for major layoffs. In a year when AI replaces white-collar work, "no layoffs" is a cost choice and an organisational signal.
+Net headcount rose by 5,672 in 2025 and attrition fell to 15.9%; management explicitly stated there are no plans for major layoffs. In a year when AI replaces white-collar work, "no layoffs" is both a cost choice and an organisational signal.
 
 R&D spend was RMB 27.28 billion, up 35% YoY, and G&A expenses were RMB 38.808 billion, up 22%. All of the incremental spend went to large-model iteration and AI transformation across the entire product line. Resources are tilting toward the technology side, and part of the slowdown in mature businesses reflects deliberate reallocation.
 
@@ -117,13 +117,13 @@ The crux of incentives is "who is accountable for return on capital." Those who 
 
 Scenario 1 (capex does not fall): capex holds at RMB 50 billion a quarter in 2027, depreciation rises by RMB 38 billion a year, Non-IFRS net profit RMB 270 billion, 11x → HKD 320, -27%. Scenario 2 (advertising stalls): marketing services growth slows to 8%, net profit RMB 260 billion, 12x → HKD 340, -23%. Scenario 3 (both combined): net profit RMB 240 billion, 10x → HKD 265, -40%.
 
-What the three bad scenarios share is a simultaneous cut to both the multiple and net profit — the most painful combination. But all of them require 2027 to be verified — over the remaining two quarters of 2026, the worst case is HKD 370 (pessimistic scenario).
+All three bad scenarios share the same feature: a simultaneous cut to both the multiple and net profit — the most painful combination. Each, however, requires 2027 to be verified; over the remaining two quarters of 2026, the worst case is HKD 370 (pessimistic scenario).
 
-The point of a stress test is not to scare yourself but to size the position: if the -40% scenario keeps you awake at night, then the 4% initial position is too heavy.
+The point of a stress test is not to scare yourself but to size the position: if the -40% scenario keeps you awake at night, the 4% initial position is too heavy.
 
 ## VII. Competitive landscape
 
-Advertising: ByteDance leads, Tencent is second, and Tencent is gaining share through Channels and the WeChat closed loop. Gaming: Tencent is global No. 1; NetEase is stronger in MMORPGs and anime-style games and miHoYo is stronger in open-world titles, but neither matches Tencent's distribution network. Cloud: Alibaba Cloud is No. 1, Huawei Cloud is strong in government and enterprise, and Tencent Cloud differentiates on audio-video and the gaming ecosystem.
+Advertising: ByteDance leads and Tencent is second, but Tencent is gaining share through Channels and the WeChat closed loop. Gaming: Tencent is global No. 1; NetEase is stronger in MMORPGs and anime-style games and miHoYo in open-world titles, yet neither matches Tencent's distribution network. Cloud: Alibaba Cloud is No. 1 and Huawei Cloud is strong in government and enterprise, while Tencent Cloud differentiates on audio-video and the gaming ecosystem.
 
 Large models: Doubao (ByteDance), Qwen (Alibaba), DeepSeek and Hunyuan compete in the same arena. Hunyuan follows a "parameter efficiency + low price" path (Hy3: 295B/21B, API RMB 0.25 per million tokens) rather than a capability-leadership path.
 
@@ -131,23 +131,23 @@ ByteDance remains the most dangerous rival: the fight for time spent is the firs
 
 ## VIII. Risk factors
 
-①Capex normalization: Sustaining capex above RMB 50 billion a quarter keeps free cash flow negative over the long term and de-rates the multiple to 11–12x. ②Depreciation and impairment: About RMB 38 billion of new depreciation in 2027; amortizing over 3 years doubles the hit. ③Advertising slowdown: At +22%, growth falling below 15% would choke off incremental profit. ④Gaming high base: Domestic games lap a high base of RMB 47.3 billion in 2027.
+①Capex normalisation: Sustaining capex above RMB 50 billion a quarter keeps free cash flow negative over the long term and de-rates the multiple to 11–12x. ②Depreciation and impairment: Roughly RMB 38 billion of new depreciation in 2027; amortising over 3 years doubles the hit. ③Advertising slowdown: At +22%, growth falling below 15% would choke off incremental profit. ④Gaming high base: Domestic games lap a high base of RMB 47.3 billion in 2027.
 
-⑤AI entry point bypassed: Should AI assistants become the primary entry point and WeChat be relegated to a contact list, the valuation could fall to 8–10x. ⑥Regulation: Game licenses, payment compliance, platform liability. ⑦Major shareholder selldown: Prosus's 22.8% stake and a prolonged selldown weigh on the valuation. ⑧FX and liquidity: Shrinking Hong Kong market liquidity amplifies volatility.
+⑤AI entry point bypassed: If AI assistants become the primary entry point and WeChat is relegated to a contact list, the valuation could fall to 8–10x. ⑥Regulation: Game licences, payment compliance, platform liability. ⑦Major shareholder selldown: Prosus's 22.8% stake and a prolonged selldown weigh on the valuation. ⑧FX and liquidity: Shrinking Hong Kong market liquidity amplifies volatility.
 
 ## 9. Earnings forecast
 
-2026E: revenue of RMB 827.0 billion (+10%), comprising VAS RMB 395.0 billion (+7%), marketing services RMB 182.0 billion (+19%) and fintech and business services RMB 245.0 billion (+9%); Non-IFRS net profit attributable to shareholders RMB 280.0 billion (+8%), or RMB 30.8 per share.
+2026E: revenue RMB 827.0 billion (+10%), split VAS RMB 395.0 billion (+7%), marketing services RMB 182.0 billion (+19%) and fintech and business services RMB 245.0 billion (+9%); Non-IFRS net profit attributable to shareholders RMB 280.0 billion (+8%), or RMB 30.8 per share.
 
 2027E: revenue RMB 895.0 billion (+8%), Non-IFRS net profit attributable to shareholders RMB 320.0 billion (+14%). The step-up in growth comes not from revenue but from narrowing AI losses: we assume losses on new AI products narrow from about RMB 40.0 billion in 2026 to about RMB 25.0 billion in 2027, with Non-IFRS operating profit in the core business holding 10% growth.
 
-This assumption is the most fragile link in the entire report. If AI losses do not narrow, 2027E should be RMB 305.0 billion and the base-case target price falls to HKD 510; if losses widen, RMB 290.0 billion and HKD 485.
+This is the most fragile assumption in the report. If AI losses do not narrow, 2027E should be RMB 305.0 billion and the base-case target price falls to HKD 510; if losses widen, RMB 290.0 billion and HKD 485.
 
 ## X. Valuation
 
-Method: Non-IFRS net profit × target P/E ÷ exchange rate ÷ share count. We use Non-IFRS rather than IFRS, which is distorted by fair value changes in the investment portfolio (a RMB 12.4 billion difference this quarter).
+Method: Non-IFRS net profit × target P/E ÷ exchange rate ÷ share count. We use Non-IFRS rather than IFRS, which fair value changes in the investment portfolio distort (a RMB 12.4 billion difference this quarter).
 
-Target P/E of 14x rests on three points: the lower-middle of Tencent's actual 11–23x trading range since 2021; 12–15x for a mature company growing revenue 10%; and a 4–6x discount to the 18–20x historical midpoint for AI uncertainty.
+The 14x target P/E rests on three points: the lower-middle of Tencent's actual 11–23x trading range since 2021; 12–15x for a mature company growing revenue 10%; and a 4–6x discount to the 18–20x historical midpoint for AI uncertainty.
 
 Target price: 3,200 × 14 ÷ 0.92 ÷ 91.03 = HKD 535, +22% versus the current price. Bear case (2,800 × 11) = HKD 370 (-16%); bull case (3,500 × 17) = HKD 700 (+59%). Cross-check: sum-of-the-parts of about HKD 520, consistent in magnitude with 535.
 
@@ -171,13 +171,13 @@ Basis of presentation: amounts in RMB unless otherwise stated (share price and m
 
 RMB 204.785 billion ÷ 1.439 billion = RMB 142 per user per quarter, or RMB 568 annualised. Breakdown: advertising RMB 30, gaming c.RMB 46, payments and cloud c.RMB 42, social networking RMB 23.
 
-Against Meta, revenue per user per quarter is more than three times Tencent's. The gap lies not in user count but in two factors: ad unit pricing (China eCPM sits below Europe and the US) and payment habits (a low share of Chinese users pay for content). Neither shifts near term; ad load can.
+Meta's revenue per user per quarter is more than three times Tencent's. The gap is not in user count but in two factors: ad unit pricing (China eCPM sits below Europe and the US) and payment habits (a low share of Chinese users pay for content). Neither shifts near term; ad load can.
 
 Estimate: lifting marketing services revenue per user per quarter from RMB 30 to RMB 45 (ad load raised to half the peer level) adds about RMB 86 billion of annual revenue; at a 57% gross margin and 25% tax rate, net profit rises by about RMB 37 billion, equal to 13% of 2026E Non-IFRS. This is the most certain growth path in this report.
 
 ## IX (Appendix). Quarterly cadence and key milestones
 
-First-half revenue was RMB 401.243 billion. Full-year revenue of RMB 827 billion implies RMB 425.757 billion in the second half, split roughly RMB 207 billion in Q3 (+8%) and RMB 219 billion in Q4 (+9%). For Q3 the key question is whether capex falls back from RMB 52.784 billion; for Q4 it is the Singles' Day boost to advertising.
+First-half revenue came in at RMB 401.243 billion. Full-year revenue of RMB 827 billion implies RMB 425.757 billion in the second half, split roughly RMB 207 billion in Q3 (+8%) and RMB 219 billion in Q4 (+9%). The key question for Q3 is whether capex falls back from RMB 52.784 billion; for Q4 it is the Singles' Day boost to advertising.
 
 On costs, full-year capex of RMB 180 billion implies about RMB 95 billion in the second half (Q3 RMB 45 billion, Q4 RMB 50 billion). Depreciation rises markedly from Q1 2027, with limited impact on 2026 profit.
 
@@ -185,9 +185,9 @@ Catalysts: Q3 results in November (capex and advertising growth); the annual rep
 
 ## IV (Appendix). Line-by-line breakdown of the three financial statements
 
-Income statement: Revenue RMB 204.785 billion; gross profit RMB 118.433 billion, a 57.8% gross margin. G&A RMB 38.808 billion (19.0% of revenue) and R&D RMB 27.28 billion (13.3%). Non-IFRS operating profit RMB 75.64 billion (36.9% margin); net profit attributable to shareholders RMB 56.022 billion (27.4%), or RMB 68.415 billion (33.4%) on a non-IFRS basis.
+Income statement: Revenue RMB 204.785 billion and gross profit RMB 118.433 billion, a 57.8% gross margin. G&A came to RMB 38.808 billion (19.0% of revenue) and R&D RMB 27.28 billion (13.3%). Non-IFRS operating profit was RMB 75.64 billion (36.9% margin); net profit attributable to shareholders RMB 56.022 billion (27.4%), or RMB 68.415 billion (33.4%) on a non-IFRS basis.
 
-Cash flow statement: Operating cash flow RMB 52.710 billion, 25.7% of revenue and below the net margin, implying collections lag recognition. Investing outflow was driven mainly by capex payments of RMB 59.3 billion; financing includes RMB 41.6 billion of dividends and roughly HKD 12 billion of buybacks.
+Cash flow statement: Operating cash flow RMB 52.710 billion, equal to 25.7% of revenue and below the net margin, implying collections lag recognition. The investing outflow was driven mainly by capex payments of RMB 59.3 billion; financing includes RMB 41.6 billion of dividends and roughly HKD 12 billion of buybacks.
 
 Balance sheet: Net cash of RMB 58.191 billion, a very low share of total assets, plus a USD 72 billion listed investment portfolio excluded from net cash. Key judgment: the company's "thickness" sits not on the balance sheet but in the income statement and cash flow — should cash flow be interrupted, the balance sheet cannot hold out for long.
 

@@ -6,16 +6,16 @@
 
 ## Notes
 
-Compensation and shareholdings are order-of-magnitude estimates drawn from public proxy statements. M&A amounts are taken from company announcements and media disclosures (Verve about USD 1.3 billion, Adverum about USD 225 million). The USD 4.2 billion IPR&D acquisition and the USD 4.57 per-share impact are from the 2026Q3 financial report and earnings call. MFN agreement terms (Medicare net price USD 245 per month, USD 50 out-of-pocket cap, TrumpRx launch in January 2026) are from the November 2025 White House announcement and media reports.
+Compensation and shareholdings are order-of-magnitude estimates from public proxy statements. M&A amounts come from company announcements and media disclosures (Verve about USD 1.3 billion, Adverum about USD 225 million). The USD 4.2 billion IPR&D acquisition and the USD 4.57 per-share impact are from the 2026Q3 financial report and earnings call. MFN agreement terms (Medicare net price USD 245 per month, USD 50 out-of-pocket cap, TrumpRx launch in January 2026) are from the November 2025 White House announcement and media reports.
 
 ## Key figures and governance structure
 
 | Name | Position | Shareholding / compensation | Resume highlights |
 |---|---|---|---|
-| David Ricks | Chairman and CEO (since 2017) | The stake is minimal (below 0.1%), and total 2024 compensation was around USD 25 million, predominantly performance shares | Joined Eli Lilly in 1996; previously President of the US region and President of Lilly Bio-Medicines; pharmacy background rather than a finance career |
-| Lucas Montarce | CFO (since 2024) | Undisclosed shareholding | Eli Lilly internal promotion; previously led global finance and business services; has pushed capex discipline since taking over |
+| David Ricks | Chairman and CEO (since 2017) | The stake is minimal (below 0.1%), and total 2024 compensation was around USD 25 million, predominantly performance shares. | Joined Eli Lilly in 1996; previously President of the US region and President of Lilly Bio-Medicines; pharmacy background rather than a finance career |
+| Lucas Montarce | CFO (since 2024) | Undisclosed shareholding | Eli Lilly internal promotion; previously led global finance and business services; has enforced capex discipline since taking over |
 | Daniel Skovronsky | Chief Scientific Officer and President of Lilly Research Laboratories | Undisclosed shareholding | Neuroscience background; led Kisunla (Alzheimer's) and tirzepatide indication expansion |
-| Board of Directors | About 11 people, with independent directors in the majority | — | Single-class share structure, with no dual-class voting rights; CEO and chair roles are not separated |
+| Board of Directors | About 11 people, with independent directors in the majority | — | Single-class share structure with no dual-class voting rights; the CEO and chair roles are not separated |
 
 > Compensation and shareholdings are order-of-magnitude estimates drawn from public proxy filings (fiscal 2024) and have not been checked line by line against the latest proxy. Lilly has no dual-class share structure, rare among large pharma companies.
 
@@ -27,7 +27,7 @@ M&A is the second big bucket. In 2025 Lilly acquired Verve Therapeutics (base ed
 
 ## Shareholder returns: symbolic rather than the primary return channel
 
-Eli Lilly pays an annual dividend of about USD 4.5 per share, a 0.3% yield at USD 1,411.95 — a token payout that sustains the consecutive dividend-increase record rather than a cash return to shareholders. Buybacks are modest too, mainly offsetting equity-incentive dilution (share count down from 950 million to 941 million over five years, -1%).
+Eli Lilly pays an annual dividend of about USD 4.5 per share, a 0.3% yield at USD 1,411.95 — a token payout that sustains the consecutive dividend-increase record rather than returning cash to shareholders. Buybacks are modest too, mainly offsetting equity-incentive dilution (share count down from 950 million to 941 million over five years, -1%).
 
 That policy suits a growth phase: the marginal return on investing in capacity and pipeline far exceeds buying back stock at 48x P/E. Conversely, if management ever launches large-scale buybacks, that is a signal — they see fewer growth opportunities. No such signal today.
 
@@ -52,9 +52,9 @@ The signals to watch are specific: a new "President and COO" appointment within 
 ## Sources
 
 - Eli Lilly Q3 2026 earnings (released October 29, 2026)
-- Cailianshe: "Blockbuster Weight-Loss Drug Demand Surges Again; Eli Lilly Beats Consensus by a Wide Margin, Lifts Full-Year Revenue Guidance" (2026/10/29)
+- Cailianshe: Blockbuster obesity drug demand surges again; Eli Lilly beats consensus by a wide margin and lifts full-year revenue guidance (2026/10/29)
 - Zhitong Finance: Eli Lilly Q3 beats; FY revenue guidance raised to USD 91–92bn (2026/10/28)
-- PharmCube: "Lilly Delivers 39% Q3'26 Growth as Tirzepatide Approaches USD 44bn" (2026/10/30)
+- PharmCube: Lilly posts 39% Q3'26 growth as tirzepatide nears USD 44bn (2026/10/30)
 - BT Finance: "FDA Adds Warning for Eye-Disease Risk—Why Did the Weight-Loss Drug Giant Rise Against the Trend" (2026/11/11, citing the 2026/11/09 closing price of USD 1,411.95)
-- East Money page for Eli Lilly: 941 million shares outstanding; EPS (TTM) USD 29.32 (as of 2026/11/23)
+- Eli Lilly (LLY) East Money page: 941 million shares outstanding; EPS (TTM) USD 29.32 as of 2026/11/23
 - Share price vs 52-week range: batchdata daily data (as of the 2026/11/09 close)

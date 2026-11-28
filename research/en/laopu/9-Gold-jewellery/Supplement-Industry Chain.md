@@ -6,7 +6,7 @@
 
 ## Notes
 
-Industry data: World Gold Council Gold Demand Trends 2025 annual report (January 2026: China gold jewellery 360 tonnes, RMB 281.4 billion) and Q1 2026 report (85 tonnes, RMB 92.8 billion); the new VAT policy is cited in the November 2025 policy document and 2026 broker industry reports. Peer gross margins: Chow Tai Fook 32.3% for FY2026, Chow Sang Sang 32.62% for 2025, Lao Feng Xiang about 9% (2025 revenue RMB 52.823 billion, net profit RMB 1.755 billion). Mall concession rates are an industry rule-of-thumb range rather than company-disclosed figures, and serve only to indicate the order of magnitude of rent. Laopu's gold material cost of RMB 11.6 billion is back-calculated from a gross margin of 41.3%.
+Industry data: World Gold Council Gold Demand Trends 2025 annual report (January 2026: China gold jewellery 360 tonnes, RMB 281.4 billion) and Q1 2026 report (85 tonnes, RMB 92.8 billion); the new VAT policy is cited in the November 2025 policy document and 2026 broker industry reports. Peer gross margins: Chow Tai Fook 32.3% for FY2026, Chow Sang Sang 32.62% for 2025, Lao Feng Xiang about 9% (2025 revenue RMB 52.823 billion, net profit RMB 1.755 billion). Mall concession rates are an industry rule-of-thumb range rather than company-disclosed figures and serve only to indicate the order of magnitude of rent. Laopu's gold material cost of RMB 11.6 billion is back-calculated from a gross margin of 41.3%.
 
 ## Gold jewelry industry chain value distribution (2026)
 
@@ -14,20 +14,20 @@ Industry data: World Gold Council Gold Demand Trends 2025 annual report (January
 |---|---|---|---|
 | Upstream: mining and smelting | Zijin Mining, Shandong Gold, Zhaojin Mining | Gold mine gross margin 30%–50% | No pricing power over gold prices; it is a price taker |
 | Transaction pricing | Shanghai Gold Exchange (Au9999), London gold | Fees are razor-thin, turnover is enormous | Pricing power sits with the SGE and international markets |
-| Midstream processing and manufacturing | Shenzhen Shuibei contract manufacturing, Mengjinyuan, Laopu's own workshops | Contract manufacturing gross margin 3%–8%; Laopu workshop included in the 41.3% | Weak against upstream, strong against brand clients |
+| Midstream processing and manufacturing | Shenzhen Shuibei contract manufacturing, Mengjinyuan, Laopu's own workshops | Contract manufacturing gross margin 3%–8%; Laopu's own workshop sits within the 41.3% | Weak against upstream, strong against brand clients |
 | Brand Operations | Laopu (41.3%), Chow Tai Fook (32.3%), Lao Feng Xiang (about 9%) | Gross margin 9%–41.3%, net margin 3%–21.5% | Brands have pricing power when pricing per unit. |
 | Channel Shopping mall | SKP, MixC, Hang Lung, Swire | Commission rate about 15%–25%, rigid rent | Strong, scarce location |
 | Terminal consumers | High-net-worth clients, wedding demand, investors | Average ticket size RMB 30,000–100,000 (Laopu) | Buying sprees when prices rise, wait-and-see when they fall |
 
-> Gross margin comparisons use 2025 annual or 2026 interim figures: Laopu 41.3%, Chow Tai Fook 32.3% (FY2026), Chow Sang Sang 32.62% (2025) and Lao Feng Xiang around 9%. OEM gross margins are industry-level estimates, while mall commission rates are rule-of-thumb ranges rather than company disclosures.
+> Gross margin comparisons use 2025 annual or 2026 interim figures: Laopu 41.3%, Chow Tai Fook 32.3% (FY2026), Chow Sang Sang 32.62% (2025) and Lao Feng Xiang around 9%. OEM gross margins are industry-level estimates; mall commission rates are rule-of-thumb ranges, not company disclosures.
 
 ## Upstream: the gold price is a given, not something to be negotiated
 
-Gold is a standardized commodity, priced by London gold and the Shanghai Gold Exchange, and any jewellery company is a price taker. Laopu's procurement cost is the gold price plus a minimal processing fee, with no room for negotiation.
+Gold is a standardised commodity priced off London gold and the Shanghai Gold Exchange, so any jewellery company is a price taker. Laopu's procurement cost is the gold price plus a minimal processing fee, with no room to negotiate.
 
 That dictates its cost structure: gold materials account for about 60% of operating costs and are uncontrollable. Spot gold stood at USD 5,419/oz in January 2026 before falling below 4,000 in June, and domestic pure-gold retail prices were cut by more than 25% in tandem. Upstream prices moved 25% while downstream selling-price adjustments always lag — which is why the gross margin was squeezed to 37.6% in 2025.
 
-Contrast the upstream: for companies like Zijin Mining, the stock rises with gold and falls with gold, but their costs (mining, smelting) are relatively fixed, so the gross margin amplifies gold-price moves. Laopu is the opposite — it absorbs gold-price volatility into inventory and releases it gradually through selling prices. At the same gold price, the upstream benefits on the revenue side and Laopu on the asset side; the mechanisms are entirely different.
+Contrast the upstream: for companies like Zijin Mining, the stock rises and falls with gold, but their costs (mining, smelting) are relatively fixed, so the gross margin amplifies gold-price moves. Laopu is the opposite — it absorbs gold-price volatility into inventory and releases it gradually through selling prices. At the same gold price, the upstream benefits on the revenue side and Laopu on the asset side; the mechanisms are entirely different.
 
 ## Mid- and downstream: it earns "symbol money" and pays "location rent"
 
@@ -59,9 +59,9 @@ That said, the policy is a one-off cost increase, not a sustained demand stimulu
 
 ## Sources
 
-- Laopu Gold 2026 interim results announcement (2026/08/24, HKEX disclosure)
-- Laopu Gold 2026 Interim Report: inventory and cash flow data (disclosed 22 September 2026)
+- Laopu Gold 2026 interim results announcement (24 August 2026, HKEX disclosure)
+- Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
-- Zhitong Finance: Gold surges more than 4% in a single session; Laopu rebounds (2026/10/09)
+- Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
 - Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

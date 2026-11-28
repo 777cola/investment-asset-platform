@@ -6,7 +6,7 @@
 
 ## Notes
 
-Four roles analyse independently, without cross-referencing. The business, financial, industry and risk sections apply frameworks from Duan Yongping, Buffett, Munger and Li Lu as templates; they are not statements by those individuals. Financial data is taken uniformly from Tencent's 2026Q2 results announcement (2026/08/12) and interim results; the share price is the 2026/08/14 close of HKD 440.00. The TeamLead ruling reflects the analyst's judgment and may differ from any individual role's original view.
+Four roles analyse independently, without cross-referencing. The business, financial, industry and risk sections use frameworks from Duan Yongping, Buffett, Munger and Li Lu as templates; they are not statements by those individuals. Financial data is taken uniformly from Tencent's 2026Q2 results announcement (2026/08/12) and interim results; the share price is the 2026/08/14 close of HKD 440.00. The TeamLead ruling reflects the analyst's judgment and may differ from any individual role's original view.
 
 ## Sources
 

@@ -12,21 +12,21 @@ Events and dates: interim report (2026/07/24); consumption tax policy effective 
 
 | Date | Event | Share price/market reaction | Nature |
 |---|---|---|---|
-| 07/24 | Interim results: revenue RMB 276.92 billion, +54.8%; net profit RMB 43.28 billion, +42.0%; Q2 net profit growth slowed to 36.5% | CATL's results beat consensus, but the step-down in growth is now confirmed and the shares are finding no support | Signal (growth rate) |
+| 07/24 | Interim results: revenue RMB 276.92 billion, +54.8%; net profit RMB 43.28 billion, +42.0%; Q2 net profit growth slowed to 36.5% | CATL beat consensus, but the growth step-down is now confirmed and the shares are finding no support | Signal (growth rate) |
 | 09/01 | China to reinstate the 2% consumption tax on lithium-ion batteries, rising to 4% in September 2027 | Tax burden falls directly on cell makers, capping valuation upside | Signal (structural cost) |
-| 09/04 | Li Auto to invest RMB 2.65 billion in Sunwoda Power for an 11.17% stake | The "JV-for-designation" model is gaining traction, with second-tier players securing equity backing | Signal (most important) |
-| Early September | Xiaomi unveils "Dragon Armor Battery", with cells supplied by CALB and Sunwoda | High-end emerging automakers are also beginning to dual-source | Signal |
+| 09/04 | Li Auto to take 11.17% stake in Sunwoda Power for RMB 2.65 billion | The "JV-for-designation" model is gaining traction as second-tier players secure equity backing | Signal (most important) |
+| Early September | Xiaomi unveils "Dragon Armor Battery", with cells supplied by CALB and Sunwoda | High-end emerging automakers are also starting to dual-source | Signal |
 | 09/15 | East Money: "Stock Hits New Low for the Year: Fleeing CATL" | Sentiment amplified, retail positioning loosening | Noise |
-| 09/18 | International Financial News: Automakers accelerate their shift away from CATL as the stock de-rates | Generalising from individual cases into a trend, institutions cut their valuation centres | Signal (narrative taking shape) |
-| 09/28 | CATL closed at RMB 291.99, down 0.51% and a new 52-week low, versus a 52-week high of RMB 458.60 (-36.3%) | Volume is shrinking and the stock is drifting lower, with no panic-driven spike. | Priced in |
+| 09/18 | International Financial News: Automakers accelerate shift away from CATL as stock de-rates | Extrapolating from individual cases to a broader trend, institutions have cut their valuation centres | Signal (narrative taking shape) |
+| 09/28 | CATL closed at RMB 291.99, down 0.51% to a new 52-week low and 36.3% below its 52-week high of RMB 458.60 | Volume is shrinking and the stock is drifting lower, with no panic-driven spike. | Priced in |
 
-> Event dates are drawn from company announcements, policy documents and public reports (2026/07–09). For share-price reaction, only 9/28 has precise closing data (batchdata); the remainder are range descriptions, and daily quotes were not checked one by one.
+> Event dates are drawn from company announcements, policy documents and public reports (2026/07–09). For share-price reaction, only 9/28 has precise closing data (batchdata); the rest are range descriptions, and daily quotes were not checked one by one.
 
-## Li Auto's capital injection into Sunwoda turns "de-CATL-ization" into a template
+## Li Auto's capital injection into Sunwoda turns "de-CATL-isation" into a template
 
-RMB 2.65 billion and 11.17% look modest, but their significance is outsized: automakers are no longer simply "adding another supplier" — they are becoming direct shareholders in suppliers and locking costs into equity. Li Auto's new L8 switching entirely to Sunwoda is the result of this shift, not the cause.
+RMB 2.65 billion and 11.17% look modest, but the significance is outsized: automakers are no longer simply "adding another supplier" — they are becoming direct shareholders in suppliers and locking costs into equity. Li Auto's new L8 switching entirely to Sunwoda is a result of this shift, not the cause.
 
-Why is this the most important point? Because it is replicable. Any automaker that runs the numbers — RMB 50 billion and five years to build its own battery plant, versus a few billion and two years to take a stake in a second-tier player — will follow. This is a transfer of supply-chain power, not a one-off procurement decision.
+Why does this matter more than anything else? Because it is replicable. Run the numbers — RMB 50 billion and five years to build your own battery plant, versus a few billion and two years to take a stake in a second-tier player — and any automaker will follow. This is a transfer of supply-chain power, not a one-off procurement decision.
 
 The scale does not warrant panic: Li Auto and Xiaomi together account for 13.6% of domestic installations. They can compress CATL's gross margin, but they cannot crush its share. Once the paradigm takes hold, however, it will spread to 25%–30% of domestic installations in 2027–2028.
 
@@ -46,15 +46,15 @@ The market's reaction has been the most rational: it simply reclassified the val
 
 ## What counts as noise: the new low itself, and the "flight" narrative
 
-The September 15 piece "Stock Hits New Low for the Year: 'Flight' from CATL" carried almost no information — it described the price, not the company. The 52-week low on September 28, with the stock down just 0.51% that day on no pickup in volume, shows that selling was persistent, not panicked: institutions were trimming slowly rather than rushing for the exits.
+The September 15 piece "Stock Hits New Low for the Year: 'Flight' from CATL" carried almost no information — it described the price, not the company. The 52-week low on September 28, with the stock down just 0.51% that day and no pickup in volume, shows that selling was persistent, not panicked: institutions were trimming slowly rather than rushing for the exits.
 
-This kind of noise is self-reinforcing: the stock falls, the media reports, more holders have doubts, and it keeps falling. It does not change the fundamentals, but it does change the price you pay. For anyone building a position in tranches, noise is a gift, not a risk.
+This kind of noise is self-reinforcing: the stock falls, the media reports it, more holders have doubts, and it keeps falling. It does not change the fundamentals, but it does change the price you pay. For anyone building a position in tranches, noise is a gift, not a risk.
 
 ## The transmission chain from event to valuation
 
-Put these seven events together and the transmission chain reads as follows: growth steps down (7/24) → valuation de-rates from growth stock to manufacturer (multiple 25x→14x) → de-CATLization narrative takes shape (9/18) → consumption tax confirms the cost (9/1) → share price hits a 52-week low (9/28). Each step gives the next a reason to happen — that is "narrative self-reinforcement."
+Taken together, the seven events form a transmission chain: growth steps down (7/24) → the stock de-rates from growth name to manufacturer (multiple 25x→14x) → the de-CATLization narrative takes shape (9/18) → the consumption tax confirms the cost (9/1) → the share price hits a 52-week low (9/28). Each step gives the next a reason to happen — that is narrative self-reinforcement.
 
-Breaking the chain takes only one counterexample: an automaker switching a second supplier back to the primary, or growth returning above 40% in a quarter. No one announces this in advance; you can only wait for the quarterly report. The right stance now is "hold and watch," not "add and average down."
+Breaking the chain takes only one counterexample: an automaker switching a second supplier back to the primary, or growth returning above 40% in a quarter. No one announces this in advance; you can only wait for the quarterly report. The right stance now is hold and watch, not add and average down.
 
 ## One more contrarian indicator: who is buying
 
@@ -65,9 +65,9 @@ The real bottom signal often shows up on the day when "earnings beat consensus b
 ## Sources
 
 - CATL 2026 Interim Report (2026/07/24)
-- CATL H1 net profit up 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
+- CATL H1 net profit rises 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
 - International Financial News, "Automakers Accelerate 'De-CATL' Shift as CATL Suffers Valuation Selloff" (2026/09/18)
-- East Money: "Stock Hits New Low for the Year as Investors 'Flee' CATL" (2026/09/15)
+- East Money: "CATL Hits New Low for the Year as Investors 'Flee'" (2026/09/15)
 - CATL Q1 2026 Report (2026/04/15)
 - Hua Chuang Securities interim review: 2026–2028 net profit of RMB 95.2/116.5/143.2bn; target price RMB 514.46 (2026/07)
 - Share price vs. 52-week range: batchdata daily data (as of the September 28, 2026 close)

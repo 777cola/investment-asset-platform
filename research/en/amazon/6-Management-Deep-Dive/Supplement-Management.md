@@ -6,14 +6,14 @@
 
 ## Notes
 
-Shareholding: Bezos 884 million shares / 8.2%, Jassy 2.3 million shares / 0.02%, unvested RSUs 1.049 million shares, all from August 2026 SEC filings and the 2026 proxy statement (TheStreet, 2026/10/18; Fortune, 2026/04/10). Institutional ownership (Vanguard 7.8%, BlackRock 6.9%, institutions roughly 76% combined) from Nasdaq data, mid-October 2026. Compensation as disclosed for fiscal 2025. Capital allocation from the 2026Q3 earnings report and conference call; the USD 11.5 billion Globalstar deal and FCC approval on 2026/10/27 from public reports; layoffs (over 30,000 corporate roles within a year) from October 2026 tallies across multiple media outlets. Depreciation estimates from a brokerage industry report (2026/08/19).
+Shareholding: Bezos 884 million shares / 8.2%, Jassy 2.3 million shares / 0.02%, unvested RSUs 1.049 million shares, all per August 2026 SEC filings and the 2026 proxy statement (TheStreet, 2026/10/18; Fortune, 2026/04/10). Institutional ownership (Vanguard 7.8%, BlackRock 6.9%, institutions roughly 76% combined) per Nasdaq data, mid-October 2026. Compensation as disclosed for fiscal 2025. Capital allocation per the 2026Q3 earnings report and conference call; the USD 11.5 billion Globalstar deal and FCC approval on 2026/10/27 per public reports; layoffs (over 30,000 corporate roles within a year) per October 2026 tallies across multiple media outlets. Depreciation estimates per a brokerage industry report (2026/08/19).
 
 ## Key people (as of November 2026)
 
 | Name | Position | Tenure | Shareholding | Compensation (2025) | Resume highlights |
 |---|---|---|---|---|---|
-| Jeff Bezos | Executive Chairman | Founded in 1994; chairman since July 2021 | 884 million shares, or 8.2% (August 2026 filing) | Base salary of USD 80,000 plus roughly USD 1.6 million for security and travel | The founder has stepped back from day-to-day operations but remains the largest shareholder |
-| Andy Jassy | President and CEO | July 2021 – present | 2.30 million shares (0.02%), plus a further 1.049 million unvested RSUs | Base salary USD 365,000, totaling about USD 2.1 million | Joined in 1997, founded AWS in 2006, became AWS CEO in 2016 |
+| Jeff Bezos | Executive Chairman | Founded in 1994; chairman since July 2021 | 884 million shares, or 8.2% (August 2026 filing) | Base salary of USD 80,000, plus roughly USD 1.6 million for security and travel | The founder has stepped back from day-to-day operations but remains the largest shareholder |
+| Andy Jassy | President and CEO | July 2021 – present | 2.30 million shares (0.02%), plus 1.049 million unvested RSUs | Base salary USD 365,000, totaling about USD 2.1 million | Joined in 1997, founded AWS in 2006, became AWS CEO in 2016 |
 | Brian Olsavsky | Senior Vice President and CFO | From 2015 to present | Not separately disclosed | Not separately disclosed | Joined in 2002; previously CFO of the global consumer business, where he oversaw the books for a decade |
 | Matt Garman | AWS CEO | June 2024 to present | Not separately disclosed | Not separately disclosed | Joined AWS in 2005 and has since held a series of roles leading sales and compute services |
 | Doug Herrington | Global store CEO | Since 2022 | Not separately disclosed | Not separately disclosed | Joined in 2005; previously CEO of the North America consumer business |
@@ -27,24 +27,24 @@ Shareholding: Bezos 884 million shares / 8.2%, Jassy 2.3 million shares / 0.02%,
 | Full year 2026 | Cash capex (guidance) | About USD 220 billion | Record high, nearly double YoY; further "significant increase" planned for 2027 |
 | Q3 2026 single quarter | Purchase of property and equipment | USD 77.26 billion (+120%) | It came in 30% above consensus, pushing TTM free cash flow to negative RMB 42.4 billion |
 | Within 2026 | Long-term debt | RMB 65.6 billion → RMB 173.1 billion (+RMB 107.5 billion) | From "cash-rich" to "debt-financed expansion," with quarterly interest expense of RMB 1.69 billion |
-| 2026/10 | Amazon Leo acquires Globalstar spectrum | USD 11.5 billion (FCC approval on 10/27) | The second big opportunity in satellite internet: commercialization pushed to end-2026 |
-| First half of 2026 | Appreciation of Anthropic equity investment | Book gains within other income: RMB 68.3 billion in the first three quarters | Non-operating items accounted for 46% of pre-tax profit, inflating reported net profit |
+| 2026/10 | Amazon Leo acquires Globalstar spectrum | USD 11.5 billion (FCC approval on 10/27) | The second big opportunity in satellite internet: commercialisation pushed to end-2026 |
+| First half of 2026 | Appreciation of Anthropic equity investment | Book gains within other income: RMB 68.3 billion in 1H–3Q | Non-operating items made up 46% of pre-tax profit, inflating reported net profit |
 | Within one year from October 2025 | Corporate role layoffs | More than 30,000 positions cumulatively | Largest layoffs on record, with hundreds more cut in October 2026; retail hit hardest |
 | Long term | Dividends / Buybacks | 0 | Never paid a dividend; buybacks serve only to offset equity-incentive dilution |
 
-> Data sources: Amazon 2026Q3 earnings report and conference call (October 29–30, 2026); FCC approval reports (October 27, 2026); layoff tallies (cumulative corporate roles exceeding 30,000, per multiple media reports in October 2026). Dividend and buyback records are long-term facts, not single-year data.
+> Data sources: Amazon 2026Q3 results and earnings call (October 29–30, 2026); FCC approval reports (October 27, 2026); layoff tallies (cumulative corporate roles above 30,000, per multiple media reports in October 2026). Dividend and buyback records are long-term facts rather than single-year data.
 
-## This team's edge is its ability to turn heavy assets into engineering
+## This team's edge lies in its ability to turn heavy assets into engineering
 
 Jassy's résumé explains the company's character. He joined in 1997 in marketing, built AWS from scratch in 2006 and became AWS CEO in 2016—not a professional manager but someone who has personally built infrastructure. So when he said on the call that "one AI accelerator is installed every 14 seconds," that "Graviton offers 30%–40% better price-performance than comparable chips" and that "open-sourcing TorchNeuron lets customers avoid rewriting code," those remarks carried engineering detail, not PR copy.
 
-Olsavsky's role is to translate the story into numbers: growth 400 basis points higher after excluding the Prime Day timing shift, shipping costs up only 8% excluding fuel, AI services margins below the core cloud business, and a significant increase in spending in 2027. A CFO willing to volunteer in the best quarter that "AI margins are lower" is worth more than a hundred lines of "vast prospects."
+Olsavsky's job is to translate the story into numbers: growth 400 basis points higher after excluding the Prime Day timing shift, shipping costs up only 8% excluding fuel, AI services margins below the core cloud business, and a significant increase in spending in 2027. A CFO willing to volunteer in the best quarter that "AI margins are lower" is worth more than a hundred lines of "vast prospects."
 
 Garman took over AWS in 2024, just as this capacity race hit, and what he has pushed during his tenure is a combination of "in-house chips + long-term power contracts + regionalized data centers." That route runs opposite to Microsoft's (which relies more on third-party compute) and is management's active choice, not passive herd-following.
 
 ## Capital allocation with teeth: no buybacks, no dividends, borrowing to buy compute
 
-Amazon's capital allocation has never endeared it to shareholders. No dividend, no meaningful buybacks, and in 2026 the entire USD 220 billion of cash flow went into data centers, chips, power and satellites — still not enough, so long-term debt rose from USD 65.6 billion to USD 173.1 billion. The signal is unambiguous: management believes the return on compute exceeds its weighted cost of capital. If that judgment is right, shareholders earn compounding; if wrong, they absorb the depreciation and interest.
+Amazon's capital allocation has never won it much affection from shareholders. No dividend, no meaningful buybacks, and in 2026 the entire USD 220 billion of cash flow went into data centers, chips, power and satellites — still not enough, so long-term debt rose from USD 65.6 billion to USD 173.1 billion. The signal is unambiguous: management believes the return on compute exceeds its weighted cost of capital. If that judgment is right, shareholders earn compounding; if wrong, they absorb the depreciation and interest.
 
 Orders are the first piece of evidence. AWS backlog stands at USD 578 billion, up triple digits YoY, with capacity locked in by customers through 2027–2028. Payback period is the second: Jassy says Amazon is "continually working to reduce the time it takes for infrastructure investments to break even," while conceding a returns gap between core cloud and AI infrastructure — in plain terms, "AI returns are lower than core cloud," minus the numbers.
 
@@ -52,7 +52,7 @@ The satellite purchase is another telling data point. USD 11.5 billion for Globa
 
 ## Governance: no scandals, but two areas to watch
 
-The integrity record is clean: no financial fraud, no major accounting restatements, no SEC enforcement cases. EY is auditor, with unqualified opinions stretching back many years. On antitrust, the FTC lawsuit filed in 2023 is still proceeding—an industry-wide risk rather than a corporate governance event. A record this clean is uncommon in this industry and deserves credit.
+The integrity record is clean: no financial fraud, no major accounting restatements, no SEC enforcement cases. EY has served as auditor, with unqualified opinions stretching back many years. On antitrust, the FTC lawsuit filed in 2023 is still proceeding—an industry-wide risk rather than a corporate governance event. A record this clean is uncommon in this industry and deserves credit.
 
 The first thing to watch is depreciation lives. Servers are depreciated over 5–6 years—the accounting assumption most easily "optimized": extend it by one year and current-period profit immediately looks better while cash flow is unchanged. Broker estimates put average annual incremental depreciation on new compute assets added in 2026 at about USD 40 billion, so any change in useful life would scale to the billions. See Note 1 to the annual report.
 
@@ -70,5 +70,5 @@ The real risk is not succession but Bezos's stake. He keeps selling under a 10b5
 - Amazon Q3 2026 Earnings Call Transcript (compiled by GuruFocus, 2026/10/30)
 - East Money: "Amazon Follows Google With After-Hours Plunge as Free Cash Flow Turns Negative at USD 42.4 billion" (2026/10/30)
 - 36Kr, "Amazon Adds 60,000 Staff as AWS Cloud Backlog Hits USD 3.85 Trillion" (2026/10/28)
-- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13)
-- Share price vs 52-week range: batchdata daily data (as of the November 6, 2026 close)
+- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13).
+- Share price vs 52-week range: batchdata daily data (as of the 6 November 2026 close)

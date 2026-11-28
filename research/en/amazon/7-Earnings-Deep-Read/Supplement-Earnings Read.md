@@ -6,7 +6,7 @@
 
 ## Notes
 
-All figures are taken from Amazon's published 2026Q3 consolidated income statement and cash flow statement (released October 29, 2026): net sales 201,944, products 75,296, services 126,648, cost of sales 94,573, fulfillment 29,997, technology and infrastructure 34,814, sales and marketing 11,649, general and administrative 2,701, operating income 28,076, interest expense 1,691, other income -703, net income 20,685 and diluted EPS 1.89. First-nine-month and prior-year figures are taken from the comparable columns of the same statements (584,069 / 503,538; 79,389 / 54,998; 113,587 / 56,478). Segment data: 112,852/8,723, 43,108/1,580 and 45,980/17,773. "First nine months capex of approximately RMB 165 billion" is our rough calculation based on the quarterly run rate; the full-year guidance of RMB 220 billion is cited from the earnings call. TTM operating cash flow of 168,300 and free cash flow of -42,400 are on the company's disclosed basis.
+All figures are from Amazon's published 2026Q3 consolidated income statement and cash flow statement (released October 29, 2026): net sales 201,944, products 75,296, services 126,648, cost of sales 94,573, fulfilment 29,997, technology and infrastructure 34,814, sales and marketing 11,649, general and administrative 2,701, operating income 28,076, interest expense 1,691, other income -703, net income 20,685 and diluted EPS 1.89. First-nine-month and prior-year figures are from the comparable columns of the same statements (584,069 / 503,538; 79,389 / 54,998; 113,587 / 56,478). Segment data: 112,852/8,723, 43,108/1,580 and 45,980/17,773. "First nine months capex of approximately RMB 165 billion" is our rough calculation based on the quarterly run rate; the full-year guidance of RMB 220 billion is cited from the earnings call. TTM operating cash flow of 168,300 and free cash flow of -42,400 are on the company's disclosed basis.
 
 ## Consolidated income statement (USD million)
 
@@ -26,7 +26,7 @@ All figures are taken from Amazon's published 2026Q3 consolidated income stateme
 | Net profit | 20,685 | 21,187 | -2.4% | 113,587 | +101.1% |
 | Diluted earnings per share (USD) | 1.89 | 1.95 | -3.1% | 10.42 | +99.6% |
 
-> Data source: Amazon 2026Q3 consolidated income statement (October 29, 2026; full text republished by East Money). Prior-year figures are taken from the comparable column of the same table. Other income of USD 10.186 billion in 2025Q3 included a USD 9.5 billion pre-tax gain from Anthropic — the sole reason net income fell YoY this period.
+> Data source: Amazon 2026Q3 consolidated income statement (October 29, 2026; full text republished by East Money). Prior-year figures are taken from the comparable column of the same table. Other income of USD 10.186 billion in 2025Q3 included a USD 9.5 billion pre-tax gain on Anthropic — the sole reason net income fell YoY this period.
 
 ## Segment (USD million)
 
@@ -51,11 +51,11 @@ All figures are taken from Amazon's published 2026Q3 consolidated income stateme
 | Brick-and-mortar stores | 5,710 | +2% | 2.8% |
 | Other (derived as the balancing difference) | 1,645 | — | 0.8% |
 
-> Data source: company filings and AMZ123 earnings summaries (2026/10/30). "Other" is a derived figure, calculated as total revenue less the sum of business lines (201,944-200,299). Third-party sellers accounted for 61% of global paid units sold.
+> Data source: company filings and AMZ123 earnings summaries (2026/10/30). "Other" is derived as total revenue less the sum of business lines (201,944-200,299). Third-party sellers accounted for 61% of global paid units sold.
 
-## Layer one: revenue mix — services revenue becomes the sole growth driver for the first time
+## Layer one: revenue mix — services become the sole growth driver for the first time
 
-Net sales reached RMB 201.94 billion, split between product sales of RMB 75.29 billion, up just 1.7%, and service sales of RMB 126.65 billion, up 19.4%. This marks a structural shift: Amazon's growth has decoupled from selling goods. The first nine months tell the same story, with products up 8.7% and services up 21.1%, the latter now 61.6% of total revenue.
+Net sales reached RMB 201.94 billion, split between product sales of RMB 75.29 billion, up just 1.7%, and service sales of RMB 126.65 billion, up 19.4%. This marks a structural shift: Amazon's growth has decoupled from selling goods. The first nine months tell the same story: products up 8.7%, services up 21.1%, with services now 61.6% of total revenue.
 
 The segment breakdown is starker still. Online stores rose only 2% to RMB 68.47 billion, against nearly 10% growth a year earlier, while third-party seller services grew 9% to RMB 46.49 billion; seller goods now account for 61% of global paid units, so Amazon increasingly resembles a platform collecting rent rather than a store earning the spread. Advertising grew 12% to RMB 19.64 billion and subscriptions 11% to RMB 14.01 billion, the two highest-margin businesses. In short: first-party is decelerating while platform, advertising and cloud accelerate, and revenue quality is improving.
 
@@ -71,7 +71,7 @@ Taken together, the operating expense ratio fell from 90.3% to 86.1%, and the op
 
 ## Layer three: profit — operating profit is real, net profit is not
 
-Operating profit came in at RMB 28.076 billion, up 61.2% YoY, for a 13.9% operating margin — the highest quarter in the company's history. AWS contributed 17.773 billion (63.3%), North America 8.723 billion (31.1%) and International 1.580 billion (5.6%). The margin gap across the three segments shows that this business earns almost all its profit from "renting out assets", not from "selling goods".
+Operating profit was RMB 28.076 billion, up 61.2% YoY for a 13.9% operating margin — the highest quarter in the company's history. AWS contributed 17.773 billion (63.3%), North America 8.723 billion (31.1%) and International 1.580 billion (5.6%). The margin gap across the three segments shows that this business earns almost all its profit from "renting out assets", not from "selling goods".
 
 Net profit, by contrast, was 20.685 billion, down 2.4% YoY, and EPS was USD 1.89, down 3.1%. The cause is not weaker operations but the USD 9.5 billion pre-tax gain on Anthropic in the year-earlier period, which raised the base. Other income this quarter was in fact -703 million. In other words: operating profit rose 10.85 billion YoY while net profit fell 502 million — the entire gap comes from non-operating items.
 
@@ -79,9 +79,9 @@ The first three quarters need more careful reading: other income totaled 68.359 
 
 ## Layer four: cash flow and balance sheet — where the money went. The answer is a single line
 
-Operating cash flow TTM RMB 168.3 billion, +28.7% YoY — healthy. Capex on property and equipment reached RMB 77.26 billion in the quarter, +120% YoY, or roughly RMB 165 billion cumulative over the first three quarters on a quarterly run-rate basis, against full-year guidance of RMB 220 billion. Free cash flow TTM was negative RMB 42.4 billion versus negative RMB 7.6 billion at the second-quarter report — implying the third quarter alone burned about RMB 34.8 billion.
+Operating cash flow of RMB 168.3 billion TTM, +28.7% YoY, is healthy. Capex on property and equipment reached RMB 77.26 billion in the quarter, +120% YoY — roughly RMB 165 billion cumulative over the first three quarters on a quarterly run-rate basis, against full-year guidance of RMB 220 billion. Free cash flow TTM was negative RMB 42.4 billion versus negative RMB 7.6 billion at the second-quarter report, implying the third quarter alone burned about RMB 34.8 billion.
 
-Two balance-sheet shifts: long-term debt rose from RMB 65.6 billion to RMB 173.1 billion, up RMB 107.5 billion in a year, while quarterly interest expense climbed from RMB 538 million to RMB 1.691 billion. The company is funding its AI buildout with debt — the marker of a transition from cash-rich to capital-intensive. Interest coverage still stands at 16.6x; the problem is that multiple is falling fast.
+Two balance-sheet shifts stand out: long-term debt rose from RMB 65.6 billion to RMB 173.1 billion, up RMB 107.5 billion in a year, while quarterly interest expense climbed from RMB 538 million to RMB 1.691 billion. The company is funding its AI buildout with debt — the marker of a transition from cash-rich to capital-intensive. Interest coverage still stands at 16.6x; the problem is that multiple is falling fast.
 
 An easily missed signal: sales and marketing and G&A expense lines are declining, while technology and infrastructure grows +20%. The company is cutting 30,000 corporate roles while installing one AI accelerator every 14 seconds — its current capital allocation stance in a nutshell: swap labour cost for compute capital, betting the latter earns the higher return.
 
@@ -97,5 +97,5 @@ When reading quarterly reports, the sign change on this line warrants separate f
 - Amazon Q3 2026 Earnings Call Transcript (compiled by GuruFocus, 2026/10/30)
 - East Money: "Amazon Follows Google With After-Hours Plunge as Free Cash Flow Turns Negative at USD 42.4 billion" (2026/10/30)
 - 36Kr, "Amazon Adds 60,000 Staff as AWS Cloud Backlog Hits USD 3.85 Trillion" (2026/10/28)
-- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13)
-- Share price vs 52-week range: batchdata daily data (as of the November 6, 2026 close)
+- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13).
+- Share price vs 52-week range: batchdata daily data (as of the 6 November 2026 close)

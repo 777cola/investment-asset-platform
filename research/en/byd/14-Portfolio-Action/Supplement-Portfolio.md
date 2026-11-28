@@ -2,11 +2,11 @@
 
 - Research date：2026/09/04
 - Price：87.4 CNY
-- Market cap：RMB 796.8 billion market cap (91.17 billion total shares, A+H)
+- Market cap：Market cap RMB 796.8bn (91.17bn total shares, A+H)
 
 ## Notes
 
-Correlation coefficients are rough estimates derived from industry attributes and historical co-movement rather than precise regression output, and are intended only to guide direction at the portfolio level. Recommended position sizes are expressed as a share of portfolio net value. The 52-week range of RMB 77.84–110.63 is taken from A-share daily data; the H-share June low of HKD 71.4 and the August 28 level of HKD 91.95 follow the source-document basis. Trim/stop-loss levels are based on 2027 neutral net profit of RMB 34 billion and 9.117 billion shares.
+Correlation coefficients are rough estimates based on industry attributes and historical co-movement, not precise regression output, and are intended only to indicate direction at the portfolio level. Recommended position sizes are expressed as a share of portfolio net value. The 52-week range of RMB 77.84–110.63 is taken from A-share daily data; the H-share June low of HKD 71.4 and the August 28 level of HKD 91.95 follow the source-document basis. Trim/stop-loss levels are based on 2027 neutral net profit of RMB 34 billion and 9.117 billion shares.
 
 ## Position plan (% of portfolio NAV)
 
@@ -14,17 +14,17 @@ Correlation coefficients are rough estimates derived from industry attributes an
 |---|---|---|---|
 | As of September 4, 2026 | 0% | 27x TTM, +3% base case, -37% bear case — risk/reward does not hold up | — |
 | Scenario A: price reaches target | 1.5%–2% | RMB 70–75 corresponds to 23x neutral net profit, 29% upside | Share price ≤RMB 75 |
-| Scenario B: Fundamentals turn positive | 1.5%–2% | Domestic sales positive YoY for a second consecutive month; net profit revised up to RMB 40 billion | Monthly sales volume has now grown YoY for two consecutive months, with growth of at least 0% |
+| Scenario B: Fundamentals turn positive | 1.5%–2% | Domestic sales positive YoY for a second consecutive month; net profit revised up to RMB 40 billion | Monthly sales volume has grown YoY for two consecutive months, with growth of at least 0% |
 | Scenario A+B simultaneously | 3%–4% | Price and fundamentals double-click, best odds | Both conditions are met at the same time |
 | Cap | 5% | Single automaker exposure cap; high sector volatility | — |
-| Reduce position | Halved | Auto gross margin falling below 20%, or export growth dropping below 30% | Quarterly data |
+| Reduce position | Halved | Auto gross margin below 20%, or export growth below 30% | Quarterly data |
 | Liquidate position (stop-loss) | 0% | Auto gross margin below 18% for two consecutive quarters, or R&D expense ratio below 5.5% | Thesis invalidated, not a price stop-loss |
 
-> Position sizing is expressed as relative weights within the portfolio-management framework, not absolute amounts. EV stocks are volatile (52-week range RMB 110.63 to 77.84, about 30%), so single-name exposure is capped at 5%.
+> Position sizing is expressed as relative weights within the portfolio-management framework, not absolute amounts. EV stocks are volatile — a 52-week range of RMB 110.63 to 77.84, roughly 30% — so single-name exposure is capped at 5%.
 
 ## First, correlation: how similar is it to your other holdings?
 
-Three factors drive BYD's share price: NEV sales (largest beta), the China export chain (medium beta) and A-share growth-stock style (medium beta). Any portfolio holding CATL, Tesla, XPeng, Li Auto or NEV ETFs already carries exposure to the first factor.
+Three factors drive BYD's share price: NEV sales (highest beta), the China export chain (medium beta) and A-share growth-stock style (medium beta). Any portfolio holding CATL, Tesla, XPeng, Li Auto or NEV ETFs already carries exposure to the first factor.
 
 Rough correlation coefficients (estimated on daily returns): above 0.6 with CATL (same battery-OEM chain, shared cost drivers), above 0.8 with NEV ETFs, around 0.4 with the export chain (home appliances, shipping), and close to zero or even negative with Geely Automobile (share shifts between the two).
 
@@ -46,9 +46,9 @@ Trim: Halve the position once the stock returns above RMB 105 (28x 2027 neutral 
 
 Stop-loss: No price stop; use a logic stop. Exit fully on any one of: auto gross margin below 18% for two consecutive quarters, R&D expense ratio below 5.5%, or export growth below 20%. A price drop to RMB 60 with the logic intact is an adding opportunity, not a stop signal.
 
-## Portfolio perspective: what role does it play in the portfolio
+## Portfolio fit: what role does it play in the portfolio
 
-If you must hold it, treat it as a play on Chinese manufacturing going global, not as a new energy vehicle proxy. The former maps to global capacity replication — four overseas plants and eight ro-ro ships; the latter maps to domestic penetration, which has already passed 50%, so that story is over.
+If you must hold it, treat it as a play on Chinese manufacturing going global, not as a new energy vehicle proxy. The former maps to global capacity replication — four overseas plants and eight ro-ro ships; the latter to domestic penetration, which has already passed 50%, so that story is over.
 
 A more sensible portfolio structure: gain new energy vehicle exposure through CATL (battery side, 40% global share) plus BYD (vehicle side, global capacity), with the two combined at no more than 8%; to play the going-global theme, group BYD with home appliances, shipping and construction machinery, not with domestic consumption.
 
@@ -60,5 +60,5 @@ One last point: if you want to buy only one Chinese automaker, BYD is the answer
 - Jiemian News, "BYD earned RMB 3.2 billion less in the first half — where did the profit go?" (2026/08/29)
 - Sina Finance / Broker Research Report: "BYD 2026 Interim Results Review: Domestic Demand Recovers After Pressure, Exports Boom, 2Q26 Per-Vehicle Profit Up Sharply" (2026/08/29)
 - Securities Star, "BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead" (2026/08/27)
-- BYD 2025 annual report: net profit RMB 32.62 billion, -18.97% YoY (disclosed 2026/03/28)
+- BYD FY25: net profit RMB 32.62bn, -18.97% YoY (disclosed 28 March 2026)
 - Share price vs 52-week range: A-share daily data as of the 4 September 2026 close (52-week high RMB 110.63, low RMB 77.84)

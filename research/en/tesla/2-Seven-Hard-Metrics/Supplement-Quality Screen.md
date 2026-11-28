@@ -6,7 +6,7 @@
 
 ## Notes
 
-The thresholds are taken from the seven-metric hard screen for weeding out weak companies (ROE ≥15%, gross margin ≥30%, net margin ≥10%, debt ratio ≤50%, OCF/net profit ≥1, positive FCF, and revenue and profit moving in the same direction). Tesla's figures for 2026Q2: revenue USD 28.236 billion, gross profit USD 4.751 billion, gross margin 16.8%, operating profit USD 398 million, net profit attributable to shareholders USD 1.114 billion, operating cash flow USD 4.697 billion, capex USD 5.789 billion, free cash flow -USD 1.092 billion and cash of USD 43.524 billion. TTM net profit of USD 3.804 billion and TTM revenue of USD 103.6 billion are the sum of four quarters (rough calculation). Regulatory credit data: USD 146 million in 2026Q2, USD 439 million in 2025Q2, USD 1.99 billion for full-year 2025 and USD 2.76 billion in 2024.
+The thresholds come from a seven-metric hard screen designed to weed out weak companies: ROE ≥15%, gross margin ≥30%, net margin ≥10%, debt ratio ≤50%, OCF/net profit ≥1, positive FCF, and revenue and profit moving in the same direction. Tesla's 2026Q2 figures: revenue USD 28.236 billion, gross profit USD 4.751 billion, gross margin 16.8%, operating profit USD 398 million, net profit attributable to shareholders USD 1.114 billion, operating cash flow USD 4.697 billion, capex USD 5.789 billion, free cash flow -USD 1.092 billion and cash of USD 43.524 billion. TTM net profit of USD 3.804 billion and TTM revenue of USD 103.6 billion are the sum of four quarters (rough calculation). Regulatory credit data: USD 146 million in 2026Q2, USD 439 million in 2025Q2, USD 1.99 billion for full-year 2025 and USD 2.76 billion in 2024.
 
 ## Seven hard metrics (2026Q2 / TTM basis)
 
@@ -15,7 +15,7 @@ The thresholds are taken from the seven-metric hard screen for weeding out weak 
 | ROE（TTM） | ~5.2% (net profit of RMB 3.80 billion ÷ equity of ~RMB 73 billion, rough calculation) | ≥15%, five consecutive years | However |
 | Gross margin | 16.8% (automotive business 16.9%) | ≥30% | However |
 | Net margin | 3.9% (operating margin 1.4%) | ≥10% | However |
-| Debt-to-asset ratio | About 40% (no interest-bearing debt pressure; net cash position) | ≤50% | Through |
+| Debt-to-asset ratio | Net cash of about 40% of the total (no interest-bearing debt pressure) | ≤50% | Through |
 | Operating cash flow/net profit | 4.2x (RMB 4.697 billion ÷ RMB 1.114 billion) | ≥1x | Passed |
 | Free cash flow | -USD 1.092 billion (capex USD 5.789 billion) | Positive | However |
 | Revenue and profit grow in tandem | Revenue +25.5%, net profit attributable to shareholders -4.9% | Same direction, with profit growth no lower than revenue growth | However |
@@ -24,15 +24,15 @@ The thresholds are taken from the seven-metric hard screen for weeding out weak 
 
 ## All three profit metrics fail. These are manufacturing readings, not those of a tech company.
 
-Gross margin 16.8%, net margin 3.9%, ROE about 5.2%—together the three numbers describe a typical heavy-asset manufacturer, not the AI company the market talks about. For comparison: CATL's gross margin is around 25%, BYD 18%, Toyota 20% with a 10% net margin, Apple 46%. Tesla's gross margin is lower than Toyota's, and its net margin is half of Toyota's.
+Gross margin 16.8%, net margin 3.9%, ROE about 5.2%—on those three numbers alone, this is a typical heavy-asset manufacturer, not the AI company the market describes. Peer context: CATL gross margin around 25%, BYD 18%, Toyota 20% with a 10% net margin, Apple 46%. Tesla's gross margin sits below Toyota's, and its net margin is half of Toyota's.
 
-Direction matters more. Gross margin was still 20.1% in Q4 2025 and 21.1% in Q1 2026 (including a one-off boost from tariffs and credits), then fell straight to 16.8% in Q2. A 4.3 percentage point drop in one quarter is not all price war—regulatory credits fell from USD 439 million to USD 146 million, and that line is almost pure profit.
+Direction matters more. Gross margin was still 20.1% in Q4 2025 and 21.1% in Q1 2026 (including a one-off boost from tariffs and credits), then fell straight to 16.8% in Q2. A 4.3pp drop in a single quarter is not all price war—regulatory credits fell from USD 439 million to USD 146 million, and that line is almost pure profit.
 
 The credits line is not coming back. The federal USD 7,500 EV subsidy expired on 30 September 2025, and federal law simultaneously eliminated penalties for automakers missing fuel-economy standards, removing the incentive to buy credits. Credit revenue peaked at USD 2.76 billion in 2024, was USD 1.99 billion in 2025, and only USD 146 million in Q2 2026. Over the past two years, 1–2 points of gross margin were propped up by credits; that cushion is now gone.
 
-## Two of the passing metrics are weak as well: one reflects accounting structure, the other a scale effect
+## Two of the passing metrics are weak as well: one reflects accounting structure, the other a scale effect.
 
-A debt-to-asset ratio of about 40% is manageable: Tesla's liabilities are mainly accounts payable and deferred revenue, with very little interest-bearing debt, and it holds USD 43.5 billion in cash and short-term investments. That is a genuine advantage — in a year of surging capex, it does not have to answer to the banks. But full-year 2026 capex guidance exceeds USD 25 billion, and the company has lined up a borrowing facility of up to USD 30 billion, so its net cash position will most likely be gone by year-end.
+A debt-to-asset ratio of about 40% is manageable. Tesla's liabilities are mainly accounts payable and deferred revenue, with very little interest-bearing debt, and it holds USD 43.5 billion in cash and short-term investments. That is a genuine advantage — in a year of surging capex, it does not have to answer to the banks. But full-year 2026 capex guidance exceeds USD 25 billion, and the company has lined up a borrowing facility of up to USD 30 billion, so its net cash position will most likely be gone by year-end.
 
 Operating cash flow runs at 4.2x net profit, which looks impressive but is really propped up by depreciation and amortisation. Quarterly D&A is around USD 1.5 billion and, together with share-based compensation, warranty accruals and other non-cash items, it inflates USD 1.1 billion of net profit into USD 4.7 billion of cash flow. A high ratio here does not signal good earnings quality; it only signals that this is a very asset-heavy company.
 
@@ -51,4 +51,4 @@ The practical approach is to separate the two: use the seven tests to judge what
 - Tesla 2026Q2 results (released after the close on 2026/07/22)
 - stockanalysis.com/stocks/tsla/financials/
 - Company delivery announcement and earnings call transcript (2026/07/22)
-- Share price vs. 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)
+- Share price vs 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)

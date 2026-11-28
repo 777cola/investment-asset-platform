@@ -6,7 +6,7 @@
 
 ## Notes
 
-Peer market caps and P/E are approximate public quotes as of end-July 2026. Fiscal year-ends differ (Apple September, Samsung December, Xiaomi December, Sony March); growth rates use the latest quarter's YoY figure. Gross margins for Xiaomi and Samsung use the latest 2026 reporting basis; Foxconn's 6.12% and TSMC's 58% use their respective earnings-call bases. Apple financials use the FY2026Q3 report.
+Peer market caps and P/E are approximate public quotes as of end-July 2026. Fiscal year-ends differ (Apple September, Samsung December, Xiaomi December, Sony March); growth rates are the latest quarter's YoY figure. Gross margins for Xiaomi and Samsung are on the latest 2026 reporting basis; Foxconn's 6.12% and TSMC's 58% follow their respective earnings-call bases. Apple financials are from the FY2026Q3 report.
 
 ## Peer comparison (mid-2026, differing methodologies)
 
@@ -35,7 +35,7 @@ One more note on why market cap is not used as a screen. Samsung's market cap is
 
 ## Final pick: Apple vs Google, two different bets
 
-Both remaining names have a case to buy, but what you are buying is entirely different. Google trades at 21x P/E, has the strongest AI models and an accelerating cloud business, but it is not a hardware company—buying it means buying advertising and compute, with little link to the "consumer electronics" theme.
+Both remaining names are worth buying, but what you are buying differs entirely. Google trades at 21x P/E, has the strongest AI models and an accelerating cloud business, but it is not a hardware company—buying it means buying advertising and compute, with little link to the "consumer electronics" theme.
 
 Apple trades at 34x P/E, grows 10% and runs a 50.1% gross margin. It is the only asset that combines brand, system and services in one, and the only company that can raise prices in a non-growing industry. 1.5 billion paid subscriptions and 2.3 billion devices: the world's most expensive distribution network.
 
@@ -59,8 +59,8 @@ One counter-check: if Apple fell to USD 220 tomorrow (25x TTM), none of the thre
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

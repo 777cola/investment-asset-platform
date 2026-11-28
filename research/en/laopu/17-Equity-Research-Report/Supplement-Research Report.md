@@ -6,7 +6,7 @@
 
 ## Notes
 
-This is "as-of" research, with information cut off at 2026/10/09 and subsequent events excluded. All forecasts (2026–2027 revenue and net profit) are assumptions of this report, not company guidance. Q2 single-quarter data, period expense ratios, asset values and store-level unit output are derived estimates and are flagged as such in the text. The share prices corresponding to the three valuation tiers are calculated as net profit × P/E ÷ 176.75 million shares × 1.092, rounded to the nearest integer.
+This is "as-of" research: information is cut off at 2026/10/09 and subsequent events are excluded. All forecasts (2026–2027 revenue and net profit) are assumptions of this report, not company guidance. Q2 single-quarter data, period expense ratios, asset values and store-level unit output are derived estimates and are flagged as such in the text. The share prices corresponding to the three valuation tiers are calculated as net profit × P/E ÷ 176.75 million shares × 1.092, rounded to the nearest integer.
 
 ## Key financial data (RMB billion, unless otherwise stated)
 
@@ -21,7 +21,7 @@ This is "as-of" research, with information cut off at 2026/10/09 and subsequent 
 | Inventory | — | 40.88 | 160.44 | 190.18 |
 | Store count | 30 (approx.) | 36 (approx.) | 45 | 45 |
 
-> 2023–2025 figures are sourced from the respective annual reports; 2026H1 figures from the interim results announcement and interim report. Operating cash flow for 2024 was reported as negative in the annual report and not separately disclosed; store count is an approximation back-calculated from "10 new stores added in 2025".
+> 2023–2025 figures are taken from the respective annual reports; 2026H1 figures from the interim results announcement and interim report. The 2024 annual report reported operating cash flow as negative and did not disclose it separately; store count is an approximation back-calculated from "10 new stores added in 2025".
 
 ## Three-scenario valuation
 
@@ -35,31 +35,31 @@ This is "as-of" research, with information cut off at 2026/10/09 and subsequent 
 
 ## Chapter 1 Company Overview
 
-Lao Pu Gold was founded in 2009 by Xu Gaoming in the Wangfujing Gongmei Building in Beijing and listed on the Main Board of the Hong Kong Stock Exchange on 28 June 2024 (06181.HK) at an offer price of HKD 40.5, raising net proceeds of HKD 713 million on 582x subscription. The company positions itself as "China's No. 1 ancient-method gold brand", operates entirely through directly operated stores, and had 45 stores across 16 cities and 35 leading commercial centres at the end of June 2026.
+Lao Pu Gold was founded in 2009 by Xu Gaoming in the Wangfujing Gongmei Building in Beijing and listed on the Main Board of the Hong Kong Stock Exchange on 28 June 2024 (06181.HK) at an offer price of HKD 40.5, raising net proceeds of HKD 713 million on 582x subscription. The company bills itself as "China's No. 1 ancient-method gold brand", operates entirely through directly operated stores, and had 45 stores across 16 cities and 35 leading commercial centres at the end of June 2026.
 
-Ownership is highly concentrated: Xu Gaoming directly holds 18.1%, controls 31.7% through Hongqiao Jinji (in which he holds a 70% stake), and his son Xu Dongbo holds 8.1%, giving the three parties a combined 58.10% (after the 19 May 2026 increase).
+Ownership is highly concentrated: Xu Gaoming directly holds 18.1% and controls a further 31.7% through Hongqiao Jinji (in which he holds a 70% stake), while his son Xu Dongbo holds 8.1%, giving the three parties a combined 58.10% (after the 19 May 2026 increase).
 
-By product mix, the company focuses on ancient-method gold jewellery, covering bracelets, necklaces, pendants and ornamental pieces, plus a small amount of gold inlay products. Pricing is fixed-price, i.e. priced per piece rather than by gram weight plus a fixed labour fee, which is the core reason its gross margin is significantly higher than peers. Production runs through in-house workshops, with key processes such as engraving, filigree and enamel firing kept in-house.
+By product mix, the company focuses on ancient-method gold jewellery — bracelets, necklaces, pendants and ornamental pieces — plus a small amount of gold inlay products. Pricing is fixed-price, i.e. per piece rather than by gram weight plus a fixed labour fee, which is the core reason its gross margin is significantly higher than peers. Production runs through in-house workshops, with key processes such as engraving, filigree and enamel firing kept in-house.
 
 All channels are directly operated. At the end of June 2026, its 45 stores spanned 16 mainland cities plus Singapore, with mainland revenue of RMB 16.49 billion (83% of the total) and overseas revenue of RMB 3.32 billion (17%). In 2026 the company shifted strategy from volume expansion to optimisation of existing stores, planning to optimise 10–12 stores over the year.
 
 ## Chapter 2 Industry Analysis
 
-China's gold jewellery demand in 2025 was 360 tonnes, down 25% year on year, while consumer spending reached RMB 281.4 billion, up 8%. In the first quarter of 2026, consumption volume was 85 tonnes, down 32%, with spending of RMB 92.8 billion. The core of this volume-price divergence is the gold price: spot gold peaked at USD 5,419/oz in January 2026, fell below USD 4,000 in June, and domestic pure gold retail prices dropped more than 25%.
+China's gold jewellery demand reached 360 tonnes in 2025, down 25% YoY, even as consumer spending rose 8% to RMB 281.4 billion. First-quarter 2026 consumption volume was 85 tonnes, down 32%, with spending of RMB 92.8 billion. Gold prices sit at the core of this volume-price divergence: spot gold peaked at USD 5,419/oz in January 2026 before falling below USD 4,000 in June, and domestic pure gold retail prices dropped more than 25%.
 
-The industry is barbell-shaped: the low end (Shuibei, e-commerce) relies on processing fees, the high end (international hard luxury) relies on brand premium, and the middle ground is squeezed from both sides. In fiscal 2026 Chow Tai Fook closed nearly a thousand stores and lifted net profit to HKD 9.004 billion (+52.2%) through price increases, while revenue grew only 5.3% — a contraction-driven improvement. On policy, the November 2025 adjustment to VAT on gold jewellery raised end-market costs and accelerated industry concentration toward branded players.
+The industry is barbell-shaped. The low end (Shuibei, e-commerce) relies on processing fees, the high end (international hard luxury) on brand premium, and the middle ground is squeezed from both sides. In fiscal 2026 Chow Tai Fook closed nearly a thousand stores and lifted net profit to HKD 9.004 billion (+52.2%) through price increases, while revenue grew only 5.3% — a contraction-driven improvement. On policy, the November 2025 adjustment to VAT on gold jewellery raised end-market costs and accelerated concentration toward branded players.
 
-Globally, China is one of the largest gold jewellery consumer markets, but per-capita consumption in grams remains below India and the Middle East; the long-term runway lies in "pieces per capita" rather than "grams per capita". Domestic gold jewellery spending reached RMB 281.4 billion in 2025, near a historical peak, but this is a gold-price-driven "value peak", not a "demand peak" — consumption volume in the same period was only 360 tonnes, down 25% year on year.
+China is one of the world's largest gold jewellery consumer markets, yet per-capita consumption in grams remains below India and the Middle East; the long-term runway lies in "pieces per capita" rather than "grams per capita". Domestic gold jewellery spending reached RMB 281.4 billion in 2025, near a historical peak, but this is a gold-price-driven "value peak", not a "demand peak" — consumption volume in the same period was only 360 tonnes, down 25% YoY.
 
-The historical pattern: in the first year of a rapid gold price rise, volume falls and value rises; in the second year, if gold prices move sideways, volume recovers modestly; if gold prices keep rising, volume declines accelerate. 2026 sits in the transition from the first year to the second; gold price action from the fourth quarter through the first quarter of 2027 will determine whether the industry recovers or double-dips.
+The historical pattern: in the first year of a rapid gold price rise, volume falls and value rises; in the second year, volume recovers modestly if gold prices move sideways, but declines accelerate if gold prices keep rising. 2026 sits in the transition from the first year to the second; gold price action from the fourth quarter through the first quarter of 2027 will determine whether the industry recovers or double-dips.
 
 ## Chapter 3 Business model
 
 Three businesses stacked. Layer one, retail: 45 directly operated stores, annualised sales of RMB 1.01 billion per store, average ticket of RMB 30,000–100,000, efficiency in the global top tier of jewellery. Layer two, brand: priced per piece, 2–3 price increases a year, gross margin 41.3%, built on symbolic strength rather than the spread on grams. Layer three, inventory: RMB 19.02 billion of stock, 271 days of turnover, using the balance sheet to absorb gold-price swings.
 
-Value distribution is clear: brand labour fees accrue to the company, location premium to the mall (rent deduction of about 15%–25%), gold-price swings to shareholders. Zero bargaining power over upstream (SGE), bargaining power over consumers, weak against malls.
+The value split is clear: brand labour fees accrue to the company, the location premium to the mall (rent deduction of about 15%–25%), gold-price swings to shareholders. Zero bargaining power upstream (SGE), bargaining power over consumers, weak against malls.
 
-The single-store model is quantifiable: annualised sales of RMB 1.01 billion, revenue RMB 880 million, gross profit RMB 360 million, net profit RMB 190 million, against inventory of about RMB 420 million. In other words, one store uses RMB 420 million of goods to generate RMB 190 million of net profit, an inventory return of about 45% — high, but it also means a 20% fall in the gold price wipes about RMB 80 million of inventory value off a single store's books, close to half a year's net profit.
+The single-store model is quantifiable: annualised sales of RMB 1.01 billion, revenue RMB 880 million, gross profit RMB 360 million, net profit RMB 190 million, against inventory of about RMB 420 million. In other words, one store turns RMB 420 million of goods into RMB 190 million of net profit, an inventory return of about 45% — high, but it also means a 20% fall in the gold price wipes about RMB 80 million of inventory value off a single store's books, close to half a year's net profit.
 
 The model has another feature: cash flow first, profit later. Selling goods brings in cash, but profit depends on the gap between the gold price at sale and at purchase. That time lag averages 271 days — this company's "profit black box".
 
@@ -109,13 +109,13 @@ Three of the five forces rank "strong" or "very strong", which explains why the 
 
 ① Gold price decline: a further 15% fall in gold prices would trigger inventory impairment and gross margin compression, potentially halving profit; ② Demand pull-forward: already visible in Q2; two consecutive quarters of negative same-store growth would invalidate the base case; ③ Inventory: turnover exceeding 300 days would turn free cash flow negative; ④ Category cycle: traditional gold craftsmanship is now in its fourth year; ⑤ Governance: family ownership of 58.10%, one person holding multiple roles, no succession plan; ⑥ Overseas expansion: a sample of just one store, impossible to disprove.
 
-We run a sensitivity analysis. Base case assumes 2027 revenue of RMB 30 billion, gross margin of 41% and net profit of RMB 5.7 billion. If gold prices fall 15%: inventory impairment of about RMB 1.5 billion, gross margin down to 37%, same-store sales -10%; the three combined cut net profit to RMB 4.0–4.5 billion, a decline of 21%–30%. If gold prices rise 15%: inventory appreciation, gross margin up to 43%, same-store sales +5%; net profit rises to RMB 7.0–7.5 billion, an increase of 23%–32%. Upside and downside elasticity are roughly symmetric, showing this is a business where direction decides everything.
+Our sensitivity analysis assumes 2027 revenue of RMB 30 billion, gross margin of 41% and net profit of RMB 5.7 billion in the base case. A 15% fall in gold prices would bring about RMB 1.5 billion of inventory impairment, compress gross margin to 37% and turn same-store sales to -10%; together these cut net profit to RMB 4.0–4.5 billion, down 21%–30%. A 15% rise in gold prices would drive inventory appreciation, lift gross margin to 43% and same-store sales to +5%; net profit rises to RMB 7.0–7.5 billion, up 23%–32%. Upside and downside elasticity are roughly symmetric, showing this is a business where direction decides everything.
 
 We also flag liquidity risk: the public float is about 41.9%, daily turnover is limited, and large inflows or outflows will move the price. The single-day drop of 23.76% on 28 July 2026, which wiped HKD 16.7 billion off market value, was liquidity amplifying the move.
 
 ## Chapter 9 Earnings Forecast
 
-2026: revenue RMB 34–36 billion (H1 RMB 19.808 billion + H2 RMB 14–16 billion, with H2 an inventory digestion period), net profit RMB 6–6.5 billion. 2027: bear case RMB 4.5 billion (gold price -15%, negative same-store sales), base case RMB 5.7 billion (gold price flat, revenue +15%, net margin 19%), bull case RMB 7.4 billion (gold price recovery, 3 overseas stores).
+2026: revenue RMB 34–36 billion (1H RMB 19.808 billion plus 2H RMB 14–16 billion, with 2H an inventory digestion period), net profit RMB 6–6.5 billion. 2027: bear case RMB 4.5 billion (gold price -15%, negative same-store sales), base case RMB 5.7 billion (gold price flat, revenue +15%, net margin 19%), bull case RMB 7.4 billion (gold price recovery, 3 overseas stores).
 
 The forecast hinges on a 19% net margin in 2027, below the 21.5% in 2026H1, as the expense ratio rebounds and gross margin reverts to 39%–40%.
 
@@ -135,7 +135,7 @@ But DCF is extremely sensitive to "2% terminal growth": if the category fades an
 
 ## Chapter 11 Investment Recommendations
 
-Rating: Under Review; target price HKD 352. We do not recommend buying at the current price: earnings are at a peak, demand has been pulled forward, there is no valuation discount, and downside is 34%.
+Rating: Under Review; target price HKD 352. We would not buy at the current price: earnings are at a peak, demand has been pulled forward, there is no valuation discount, and downside is 34%.
 
 Upgrade triggers: gold holds in a USD 4,000–4,300 range for a quarter with same-store sales turning positive; or the share price falls below HKD 250 without any falsification trigger being hit. Downgrade triggers: two consecutive quarters of negative same-store growth, inventory turnover above 320 days, gross margin below 37%, a dividend payout cut, or the founder's departure.
 
@@ -155,9 +155,9 @@ Disclaimer: This report is based on public information and does not constitute i
 
 ## Sources
 
-- Laopu Gold 2026 interim results announcement (2026/08/24, HKEX disclosure)
-- Laopu Gold 2026 Interim Report: inventory and cash flow data (disclosed 22 September 2026)
+- Laopu Gold 2026 interim results announcement (24 August 2026, HKEX disclosure)
+- Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
-- Zhitong Finance: Gold surges more than 4% in a single session; Laopu rebounds (2026/10/09)
+- Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
 - Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

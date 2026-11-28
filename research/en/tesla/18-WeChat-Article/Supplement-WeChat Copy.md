@@ -14,21 +14,21 @@ Tesla posts record sales, then earns just USD 400 millionTesla reported second-q
 
 The puzzle: 480,000 vehicles delivered and USD 28.2 billion of revenue, both records — so why the drop?
 
-The answer sits on the third line of the income statement: operating profit of USD 398 million, down 57% year on year.
+The answer sits on the third line of the income statement: operating profit of USD 398 million, down 57% YoY.
 
-1. 480,000 vehicles, just USD 400 million of profitStart with the numbers. Tesla sold 480,126 vehicles in the second quarter, up 25% year on year and its best second quarter on record; revenue was USD 28.236 billion, up 26%, the fastest in three years.
+1. 480,000 vehicles, just USD 400 million of profitStart with the numbers. Tesla sold 480,126 vehicles in the second quarter, up 25% YoY and its best second quarter on record; revenue was USD 28.236 billion, up 26%, the fastest in three years.
 
-Look further down, though: gross profit of USD 4.751 billion, gross margin 16.8%, down 0.4 percentage points from a year earlier; operating expenses of USD 4.353 billion, up 47% year on year; operating profit down to just USD 398 million, an operating margin of 1.4% — versus 4.1% a year earlier.
+Look further down, though: gross profit of USD 4.751 billion, gross margin 16.8%, down 0.4 percentage points from a year earlier; operating expenses of USD 4.353 billion, up 47% YoY; operating profit down to just USD 398 million, an operating margin of 1.4% — versus 4.1% a year earlier.
 
 What does 1.4% mean? A company with USD 28.2 billion of revenue earned less than USD 400 million from its core business. In any industry, that ratio is dangerous.
 
-Where did the money go? The company itself cites four reasons: AI R&D, investment in Optimus and Robotaxi, equity incentives tied to the CEO pay package, and general and administrative expenses. The first three are not one-offs; they will rise alongside capital expenditure.
+Where did the money go? The company itself cites four reasons: AI R&D, investment in Optimus and Robotaxi, equity incentives tied to the CEO pay package, and general and administrative expenses. The first three are not one-offs; they will rise alongside capex.
 
 2. Net profit fell only 5% because of a windfallMany saw "net profit attributable to shareholders of USD 1.114 billion, down only 5%" and thought it was fine. But there was a detail this quarter: other income of USD 590 million, which includes fair-value changes on bitcoin holdings and foreign-exchange gains.
 
 In other words, half of this quarter's net profit did not come from selling cars.
 
-Non-GAAP net profit better reflects the real trend: USD 1.153 billion, down 17% year on year. The market expected USD 0.51–0.53 per share; the actual figure was just USD 0.33 — a 35% gap. That is the real reason the shares fell after hours.
+Non-GAAP net profit better reflects the real trend: USD 1.153 billion, down 17% YoY. The market expected USD 0.51–0.53 per share; the actual figure was just USD 0.33 — a 35% gap. That is the real reason the shares fell after hours.
 
 3. The naked truth on gross margin: regulatory credits are goneAnother number few mention: regulatory credit revenue of USD 146 million, versus USD 439 million a year earlier and USD 2.76 billion for all of 2024.
 
@@ -38,11 +38,11 @@ Why are they gone? On September 30, 2025, the US federal USD 7,500 EV subsidy ex
 
 Last year credits contributed about 2 percentage points to gross margin; this year just 0.5. Strip out credits and Tesla's true gross margin this quarter was 16.2%, versus 15.2% a year earlier.
 
-Interestingly, it actually improved year on year. That shows 4680 cells, single-piece casting and supply-chain localization really are cutting costs. But part of the savings went to consumers and part went into AI.
+Interestingly, it actually improved YoY. That shows 4680 cells, single-piece casting and supply-chain localization really are cutting costs. But part of the savings went to consumers and part went into AI.
 
 That is where the company stands now: able to cut costs, unable to raise prices.
 
-4. A USD 25 billion betCapital expenditure this quarter was USD 5.789 billion, up 142% year on year. Full-year guidance is more than USD 25 billion — versus USD 8.5 billion for all of 2025. It has also lined up a borrowing facility of up to USD 30 billion.
+4. A USD 25 billion betCapex this quarter was USD 5.789 billion, up 142% YoY. Full-year guidance is more than USD 25 billion — versus USD 8.5 billion for all of 2025. It has also lined up a borrowing facility of up to USD 30 billion.
 
 Where is the money going? AI training compute in Texas, the Cybercab line, the first-generation Optimus production line at Fremont (the Model S/X line has already been dismantled), the in-house semiconductor fab in Austin, and energy storage capacity across three sites.
 
@@ -73,4 +73,4 @@ Until then, let the financials speak, not the story.
 - Tesla 2026Q2 results (released after the close on 2026/07/22)
 - stockanalysis.com/stocks/tsla/financials/
 - Company delivery announcement and earnings call transcript (2026/07/22)
-- Share price vs. 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)
+- Share price vs 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)

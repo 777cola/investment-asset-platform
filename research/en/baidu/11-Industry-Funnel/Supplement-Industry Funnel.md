@@ -6,7 +6,7 @@
 
 ## Notes
 
-Peer data are rough order-of-magnitude estimates and have not been checked against each company's latest filings: market caps are shown as "trillion / several hundred billion HKD" magnitudes, while gross margins, P/E and ROE are given as ranges or qualitative descriptions. Baidu figures use a precise basis (2026Q3 results plus the 23 November 2026 close of HKD 63.55). Drawdown figures are cited from public mid-2026 reports on China concept stocks. The three-tier funnel criteria are defined by this report and do not constitute a quantitative model.
+Peer data are rough order-of-magnitude estimates, not checked against each company's latest filings: market caps are shown as "trillion / several hundred billion HKD" magnitudes, while gross margins, P/E and ROE are given as ranges or qualitative descriptions. Baidu figures use a precise basis (2026Q3 results plus the 23 November 2026 close of HKD 63.55). Drawdown figures are cited from public mid-2026 reports on China concept stocks. The three-tier funnel criteria are defined by this report and do not constitute a quantitative model.
 
 ## Peer comparison (November 2026, rough magnitude estimates)
 
@@ -19,17 +19,17 @@ Peer data are rough order-of-magnitude estimates and have not been checked again
 | Meituan | Hundreds of HKD billion | Single-digit growth | Around 30% | Around twenty times | Low single digits | Above -20% | Out: non-AI names |
 | Xiaomi | Trillion-HKD scale | High growth | Around 20% | More than twenty times | Double-digit | -20% or more | Out: the hardware valuation framework |
 
-> All peer data except Baidu are rough order-of-magnitude estimates (market cap in the trillion or several-hundred-billion range, gross margin and P/E as ranges). They are used only for horizontal ranking, have not been checked line by line against each company's latest financials and are not a basis for investment. Drawdowns are cited from public 2026 reports on China concept stocks (Tencent and SMIC down more than 30%; Alibaba, Meituan and Xiaomi down over 20%).
+> All peer data other than Baidu are rough order-of-magnitude estimates (market cap in the trillion or several-hundred-billion range, gross margin and P/E as ranges). They serve only for horizontal ranking, have not been checked line by line against each company's latest financials and are not a basis for investment. Drawdowns are cited from public 2026 reports on China concept stocks (Tencent and SMIC down more than 30%; Alibaba, Meituan and Xiaomi down over 20%).
 
-## First-pass screen: separate companies with AI exposure from those without
+## First-pass screen: split AI-exposed names from the rest
 
 The first layer of the funnel sets valuation aside and asks whether a company has a genuine link to AI, judged on three criteria: proprietary compute or models, monetisable AI revenue, and AI that reshapes the core business. Companies meeting all three pass to the next layer.
 
 On this standard, Meituan and Xiaomi are screened out first. Meituan is a local-services business where AI is a tool rather than a business, while Xiaomi is valued on a hardware-plus-IoT framework in which AI is merely a product feature. Kuaishou meets the first two criteria — it owns the Kling model and AI advertising tools — but fails the third: it has no proprietary compute, and the ceiling on its AI capability depends on whose chips it buys.
 
-## Second-layer coarse screening: a further cut on whether price reflects value
+## Second-layer coarse screening: a further test of whether price reflects value
 
-That leaves Alibaba, Tencent and Baidu. The test at this layer is whether the market cap leaves room for an AI-driven expectation gap. Tencent's problem is a good company without a good price: social cash flow is too stable, the market has never valued it cheaply, AI is a bonus rather than a re-rating driver, and a P/E around twenty times already prices in what is deserved.
+That leaves Alibaba, Tencent and Baidu. At this layer the test is whether market cap leaves room for an AI-driven expectation gap. Tencent's problem is a good company without a good price: social cash flow is too stable, the market has never valued it cheaply, AI is a bonus rather than a re-rating driver, and a P/E of around twenty times already prices in what is deserved.
 
 Alibaba's problem is that the re-rating has already happened: Alibaba Cloud sits in China's first tier, the market began pricing the cloud business separately from 2025, and the share price already embeds that expectation. Buying Alibaba means buying "cloud keeps beating expectations," not "cloud is undervalued."
 
@@ -54,9 +54,9 @@ Having acknowledged these two blind spots, one sentence in the funnel's conclusi
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

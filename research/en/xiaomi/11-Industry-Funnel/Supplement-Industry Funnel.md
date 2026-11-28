@@ -6,7 +6,7 @@
 
 ## Notes
 
-Xiaomi data: 2026Q2 results announcement and 21 August 2026 close (HKD 29.02, 25.741 billion shares, market cap HKD 747 billion). Peer data are approximate August 2026 market magnitudes; market caps and multiples are rounded and not intended for precise citation. Apple's ROE is distorted by an extremely low equity base due to large buybacks, so it is excluded from the ranking. Elimination rationales reflect this report's judgment.
+Xiaomi data: 2026Q2 results and the 21 August 2026 close (HKD 29.02, 25.741 billion shares, market cap HKD 747 billion). Peer data are approximate August 2026 market magnitudes; market caps and multiples are rounded and not intended for precise citation. Apple's ROE is distorted by an extremely low equity base following large buybacks, so it is excluded from the ranking. Elimination rationales reflect this report's judgment.
 
 ## Peer comparison (August 2026 market snapshot)
 
@@ -19,13 +19,13 @@ Xiaomi data: 2026Q2 results announcement and 21 August 2026 close (HKD 29.02, 25
 | Transsion | Approximately RMB 70 billion | Negative growth | Approximately 20% | Approximately 12x | Approximately 15% |
 | Huawei | Not listed | Handset share recovers | Not disclosed | — | — |
 
-> Xiaomi is on a 2026Q2 reported basis, with market cap at the 2026/08/21 close. All other figures are approximate August 2026 market magnitudes — rounded market caps, and growth and gross margin as latest-quarter ranges — not precise readings, and serve only for cross-sectional ranking. Huawei is unlisted and excluded from the valuation comparison.
+> Xiaomi is shown on a 2026Q2 reported basis, with market cap at the 2026/08/21 close. All other figures are approximate August 2026 market magnitudes — rounded market caps, and growth and gross margin as latest-quarter ranges — rather than precise readings, and serve only for cross-sectional ranking. Huawei is unlisted and excluded from the valuation comparison.
 
 ## Screening: four of five eliminated
 
-Apple: 46% gross margin and exceptionally strong cash flow, but 30x P/E for 5% growth leaves insufficient upside. Its moat is ten times deeper than Xiaomi's, and its valuation twice as rich. Reason for elimination: expensive.
+Apple: 46% gross margin and exceptionally strong cash flow, but 30x P/E for 5% growth leaves insufficient upside. Its moat is ten times deeper than Xiaomi's and its valuation twice as rich. Reason for elimination: expensive.
 
-BYD: The strongest vertical integration and cost control in the field, 20% ROE, and 20x P/E is not expensive. But it is a pure automotive business with no optionality from phones or an ecosystem, and it is caught up in a price war. Reason for elimination: a different kind of business, not directly comparable to Xiaomi.
+BYD: The strongest vertical integration and cost control in the field, 20% ROE, and 20x P/E is not expensive. But it is a pure automotive business, with no optionality from phones or an ecosystem, and it is caught up in a price war. Reason for elimination: a different kind of business, not directly comparable to Xiaomi.
 
 Li Auto: Single category, single price band, deliveries under pressure in 2026 and an uneven transition to pure electric, with 18x P/E against negative growth. Reason for elimination: product-cycle risk too high.
 
@@ -47,15 +47,15 @@ Each has a flip side, however: uniqueness does not equal profitability (gross ma
 
 ## Key cross-sectional finding: ROE is Xiaomi's biggest weakness
 
-Take the ROE column on its own: BYD 20%, Transsion 15%, Apple extremely high (distorted by buybacks), Li Auto 8%, Xiaomi 8.5%. Xiaomi's return on capital ranks second to last among the six.
+On ROE alone: BYD 20%, Transsion 15%, Apple extremely high (distorted by buybacks), Li Auto 8%, Xiaomi 8.5%. Xiaomi's return on capital ranks second to last among the six.
 
-Not because it fails to make money, but because its asset base is too heavy and its equity base too large: net assets of over RMB 200 billion (including the 2025 share placement) generating RMB 24.6 billion a year, roughly 12%; strip out the impact of investment fair-value swings on equity and it falls to 8.5%.
+Not because it fails to make money, but because its asset base is too heavy and its equity base too large: net assets of over RMB 200 billion (including the 2025 share placement) generate RMB 24.6 billion a year, roughly 12%; strip out the impact of investment fair-value swings on equity and that falls to 8.5%.
 
 BYD's 20% ROE comes from fast turnover and heavy use of leverage; Xiaomi's leverage is extremely low (interest-bearing debt is almost zero) — conservatism, but also a loss of efficiency. If Xiaomi were willing to add leverage and buy back shares, ROE could immediately rise to 12%–15% — but it chooses to put the money into cars and chips.
 
 ## Conclusion: why this name, and why not buy now
 
-Why this name? Of the investable universe, it is the only company that combines brand, ecosystem and manufacturing capability, and its valuation has already fallen from bubble levels into a reasonable range. That still holds.
+Why this name? Across the investable universe, it is the only company that combines brand, ecosystem and manufacturing capability, and its valuation has already de-rated from bubble levels into a reasonable range. That still holds.
 
 Why not buy now? A reasonable range is not a cheap range. At 28x 2026E against a 43% decline in profit, the stock is "reasonably expensive"; the real entry point is 15-18x (HKD 15.6-18.7).
 
@@ -65,7 +65,7 @@ Keep the two steps separate: stock selection is done (this is the one), timing h
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

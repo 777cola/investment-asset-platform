@@ -6,7 +6,7 @@
 
 ## Notes
 
-The four close readings each reason through the public frameworks of Duan Yongping, Buffett, Munger and Li Lu respectively; none represents these individuals' own statements on Tencent. All data is drawn uniformly from Tencent's 2026Q2 results announcement (2026/08/12) and interim results, and from closing market data of 2026/08/14. The segment YoY bases in the incremental attribution are back-calculated from the growth rates disclosed in the announcement and are rough estimates. The edited and polished version is a publishable final draft, with views consistent with the preceding pieces.
+The four close readings each apply the public frameworks of Duan Yongping, Buffett, Munger and Li Lu respectively; none represents these individuals' own statements on Tencent. All data is drawn uniformly from Tencent's 2026Q2 results announcement (2026/08/12) and interim results, and from closing market data of 2026/08/14. The segment YoY bases in the incremental attribution are back-calculated from the growth rates disclosed in the announcement and are rough estimates. The edited and polished version is a publishable final draft, with views consistent with the preceding pieces.
 
 ## Sources
 

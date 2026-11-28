@@ -21,7 +21,7 @@ This report comprises 12 chapters. Financial data are sourced from NVIDIA's FY20
 | EPS (USD) | — | Approximately 10.2 | 14.61 | 11.22 |
 | Free cash flow | — | Around 140 | Around 280 | Approximately 190 |
 
-> FY2027E revenue = Q1 81.615 + Q2 96.221 + Q3 guidance 108.0 + Q4E 115.0. FY2028E assumes +60% in our base case and +30% in the bear case, consistent with management's "growth of about 70%" direction. Net margin 55%/52% (excluding investment income effects). FY2026A is a rough estimate back-solved from publicly disclosed YoY growth rates, not as originally reported. Free cash flow is estimated by annualising H1 FY2027's 69.9 billion plus H2 growth.
+> FY2027E revenue = Q1 81.615 + Q2 96.221 + Q3 guidance 108.0 + Q4E 115.0. FY2028E assumes +60% in our base case and +30% in the bear case, in line with management's "growth of about 70%" direction. Net margin 55%/52% (excluding investment income effects). FY2026A is a rough estimate back-solved from publicly disclosed YoY growth rates, not as originally reported. We estimate free cash flow by annualising H1 FY2027's 69.9 billion and adding H2 growth.
 
 ## Valuation (12-month target price)
 
@@ -36,7 +36,7 @@ This report comprises 12 chapters. Financial data are sourced from NVIDIA's FY20
 
 ## I. Company Overview
 
-NVIDIA (NVDA, NASDAQ) was founded in 1993 by Jensen Huang, Chris Malachowsky and Curtis Priem as a graphics processor company, launched CUDA in 2006 to pivot into general-purpose accelerated computing, and has since 2023 become the core supplier of AI compute infrastructure. At the August 31, 2026 close of USD 220.78, with 2.419 billion shares outstanding and a market cap of USD 5.33 trillion, it ranks among the most valuable companies in the world.
+NVIDIA (NVDA, NASDAQ) was founded in 1993 by Jensen Huang, Chris Malachowsky and Curtis Priem as a graphics processor company. It launched CUDA in 2006 to pivot into general-purpose accelerated computing and has since 2023 become the core supplier of AI compute infrastructure. At the August 31, 2026 close of USD 220.78, with 2.419 billion shares outstanding and a market cap of USD 5.33 trillion, it ranks among the most valuable companies in the world.
 
 The company reports two segments: Data Center (FY2027Q2 revenue USD 89.023 billion, 92.5% of total) and Edge Computing (USD 7.200 billion, 7.5%). Data Center splits further into hyperscale cloud (USD 48.710 billion) and ACIE (USD 40.313 billion, spanning NeoCloud, sovereign AI, enterprise and AI-native companies). Product lines include Rubin GPUs, Vera CPUs, NVLink, Spectrum-6 networking, BlueField-4, Groq LPUs, DGX/HGX systems and the CUDA software stack.
 
@@ -48,7 +48,7 @@ The geographic mix of revenue merits attention. H200 shipments to China under US
 
 ## II. Industry analysis
 
-AI compute is the largest capex cycle of 2024–2028. By scale: the five major cloud players will spend about USD 800 billion on capex in 2026 and an estimated USD 1.3 trillion in 2027; cloud industry backlog exceeds USD 2 trillion; NeoCloud installed capacity rises from 3GW at end-2025 to 8GW at end-2026.
+AI compute is the largest capex cycle of 2024–2028. On scale: the five major cloud players will spend about USD 800 billion of capex in 2026 and an estimated USD 1.3 trillion in 2027; cloud industry backlog exceeds USD 2 trillion; NeoCloud installed capacity rises from 3GW at end-2025 to 8GW at end-2026.
 
 Profit distribution along the chain is highly uneven: upstream memory (Micron FY26Q3 gross margin 84.9%) and foundry (TSMC 2026Q2 67.7%) take the meat, midstream Nvidia 75.0%, downstream assembly (Hon Hai 6.1%) the broth. The reason: AI compute's physical bottlenecks concentrate in three places—advanced process and CoWoS, HBM, and power—and Nvidia simultaneously holds capacity allocation rights over the first two.
 
@@ -60,7 +60,7 @@ The industry's financing structure is the most fragile part of this cycle: NeoCl
 
 ## III. Business model
 
-Three-layer structure: selling systems (Vera Rubin = CPU + GPU + NVLink + Spectrum-6 + full rack), selling standards (CUDA) and selling quotas (USD 279 billion locking in HBM and advanced packaging). Only with all three layers stacked does the 75% gross margin materialise—chip-only vendors such as AMD, at 56.0%, cannot get there.
+Three-layer structure: selling systems (Vera Rubin = CPU + GPU + NVLink + Spectrum-6 + full rack), selling standards (CUDA) and selling quotas (USD 279 billion locking in HBM and advanced packaging). The 75% gross margin materialises only with all three layers stacked—chip-only vendors such as AMD, at 56.0%, cannot get there.
 
 Pricing mechanism: priced on "compute value per gigawatt." Hopper at USD 18 billion/GW, Grace Blackwell at USD 25 billion, Vera Rubin at USD 40 billion. The revenue extractable from the same unit of electricity doubles—that is the economic basis for customers being willing to queue.
 
@@ -74,7 +74,7 @@ The other side of the business model, however, is performance obligations. The U
 
 Income statement: FY2027Q2 revenue RMB 96.22 billion, gross margin 75.0%, operating margin 66.2%, net profit RMB 59.69 billion (including RMB 7.77 billion of investment income; net margin 55.3% excluding it). H1 revenue RMB 177.84 billion, net profit RMB 118.01 billion.
 
-Cash flow statement: operating cash flow RMB 24.08 billion (40.3% of net profit, versus 58.1% a year earlier), capex RMB 2.68 billion, free cash flow RMB 21.34 billion (35.8%). The gap reflects receivables +RMB 22.35 billion (payment terms 45 to 60 days), inventory +RMB 5.78 billion, prepayments +RMB 5.50 billion, and RMB 7.77 billion of investment income that does not enter cash.
+Cash flow statement: operating cash flow RMB 24.08 billion (40.3% of net profit, versus 58.1% a year earlier), capex RMB 2.68 billion, free cash flow RMB 21.34 billion (35.8%). The gap reflects a RMB 22.35 billion increase in receivables (payment terms 45 to 60 days), a RMB 5.78 billion inventory build, a RMB 5.50 billion rise in prepayments, and RMB 7.77 billion of investment income that never enters cash.
 
 Balance sheet: total assets RMB 320.27 billion, total liabilities RMB 91.29 billion, debt-to-asset ratio 28.5%, net cash RMB 23.22 billion. But equity investments carry a book value of RMB 93.94 billion (29.3% of total assets, versus 16.3% at the start of the year), RMB 24.90 billion of new bonds were issued this quarter, and RMB 19.73 billion went on buybacks and RMB 6.05 billion on dividends (returned capital exceeded free cash flow for the quarter).
 
@@ -92,17 +92,17 @@ Jensen Huang (63) holds 870.6 million shares, a 3.58% stake (2026/03/23), with F
 
 Capital allocation track record: the USD 6.9 billion Mellanox acquisition in 2019 (grade A), the decisive abandonment of the USD 40 billion ARM deal in 2020–2022 (grade A), quarterly buybacks of USD 19.7 billion with USD 99 billion remaining authorization (grade A); new moves in 2026 — USD 42.4 billion of equity purchases in H1, USD 24.9 billion of debt issuance, USD 108.5 billion of guarantees (strategy A, disclosure C).
 
-Three governance gaps: no chairman, no public succession plan, family members in key roles. For a USD 5.33 trillion market cap, this is the single largest risk — and one reason we cap the position at 8%.
+Three governance gaps: no chairman, no public succession plan, family members in key roles. Against a USD 5.33 trillion market cap, this is the single largest risk — and one reason we cap the position at 8%.
 
-The incentive structure deserves a separate note. Jensen Huang's 870.6 million shares reflect three decades of holding rather than option exercises, and the company has no dual-class structure — cleaner on this point than most founder-controlled tech companies. His wealth is highly concentrated in this one stock, aligned with shareholders.
+The incentive structure warrants a separate note. Jensen Huang's 870.6 million shares reflect three decades of holding rather than option exercises, and the company has no dual-class structure — cleaner on this point than most founder-controlled tech companies. His wealth is highly concentrated in this one stock, aligned with shareholders.
 
-The other side of the coin: with 97% of his net worth riding on the company, his risk appetite will differ from that of diversified shareholders when making decisions such as guaranteeing USD 108.5 billion for customers. This is not a moral judgment but an incentive-structure judgment — it explains why the company dares to add leverage at a cyclical peak, and why its disclosure is on the conservative side.
+The other side of the coin: with 97% of his net worth riding on the company, his risk appetite will diverge from that of diversified shareholders when making decisions such as guaranteeing USD 108.5 billion for customers. This is not a moral judgment but an incentive-structure judgment — it explains why the company dares to add leverage at a cyclical peak, and why its disclosure is on the conservative side.
 
 ## VI. Growth drivers
 
 Four drivers, ranked by certainty.
 
-1) Vera Rubin ramp (highest certainty). Now in full mass production and contributing 20% of data center revenue in Q3; versus Grace Blackwell Ultra, throughput per megawatt is 30x higher and cost per token 35x lower; management says it will be the fastest-ramping product in its history.
+1) Vera Rubin ramp (highest certainty). Now in full mass production and contributing 20% of data center revenue in Q3. Versus Grace Blackwell Ultra, throughput per megawatt is 30x higher and cost per token 35x lower; management says it will be the fastest-ramping product in its history.
 
 2) ACIE expansion (high certainty). Up 138% YoY and 45% of data center; sovereign AI more than 2x YoY, NeoCloud installed base 3GW to 8GW; management expects non-hyperscale customers to approach half of data center revenue.
 
@@ -116,7 +116,7 @@ Of the four drivers, only the first has already happened; the other three are th
 
 ## VII. Competitive landscape
 
-Three layers. First, AMD: 2026Q2 data center revenue of USD 6.718 billion, +107% YoY, at 1/13 Nvidia's scale; its role is to pressure pricing, not to replace Nvidia. Second, custom ASIC: Broadcom XPU, Google TPU (seventh generation), Amazon Trainium and OpenAI Jalapeño, which cut the unit cost of inference to a fraction and pose the most structural threat. Third, regional substitution: Huawei Ascend in China, an impact already fully priced out, with China data center compute revenue at zero.
+Three layers. First, AMD: 2026Q2 data center revenue of USD 6.718 billion, +107% YoY, at 1/13 Nvidia's scale; its role is to pressure pricing, not to replace Nvidia. Second, custom ASIC: Broadcom XPU, Google TPU (seventh generation), Amazon Trainium and OpenAI Jalapeño, which cut inference unit costs to a fraction and pose the most structural threat. Third, regional substitution: Huawei Ascend in China, an impact already fully priced out, with China data center compute revenue at zero.
 
 Nvidia's response: absorb Groq (an asset deal of roughly USD 20 billion; Groq 3 LPX already in mass production, with the company claiming token output per second close to 4x competitors), deepen rack-scale systems, and extend CUDA into edge and robotics.
 
@@ -128,17 +128,17 @@ The real share risk comes from inside customers: Google TPU seventh generation, 
 
 ## VIII. Risk factors
 
-①Off-balance-sheet credit risk: guarantee cap USD 108.5 billion, with counterparties and trigger conditions undisclosed; about 1/4 of next year's revenue needs support from the company's own balance sheet. ②Supply commitment risk: USD 279 billion in commitments (USD 92 billion remaining for FY2027), which turn into inventory write-downs if demand weakens. ③Gross margin risk: Q4 guidance 71%–72%, with memory price increases passing through; if FY2028 cannot return to 72%–73%, EPS cuts 4%–6%. ④Customer concentration: top three account for 44%, top five for 70% of receivables. ⑤Cash conversion: 40.3%, receivables period 60 days. ⑥Governance: no succession plan. ⑦Policy: export controls, antitrust (RMB 500 billion platform + RMB 93.9 billion equity + RMB 108.5 billion guarantees). ⑧Valuation: the denominator of 15x FY2028 is company guidance.
+①Off-balance-sheet credit risk: guarantee cap USD 108.5 billion, with counterparties and trigger conditions undisclosed; roughly 1/4 of next year's revenue requires support from the company's own balance sheet. ②Supply commitment risk: USD 279 billion of commitments (USD 92 billion remaining for FY2027), which become inventory write-downs if demand weakens. ③Gross margin risk: Q4 guidance 71%–72%, with memory price increases passing through; if FY2028 gross margin cannot return to 72%–73%, EPS cuts 4%–6%. ④Customer concentration: top three customers account for 44% and top five for 70% of receivables. ⑤Cash conversion: 40.3%, receivables period 60 days. ⑥Governance: no succession plan. ⑦Policy: export controls, antitrust (RMB 500 billion platform + RMB 93.9 billion equity + RMB 108.5 billion guarantees). ⑧Valuation: the 15x FY2028 denominator rests on company guidance.
 
-Of the eight risks, the first three are current-period risks and the last five structural. The current-period risks (off-balance-sheet credit, supply commitments, gross margin) will be answered in the next two quarters' earnings reports; the structural risks (customer concentration, cash conversion, governance, policy, valuation) need two to three years to verify.
+Of the eight risks, the first three are current-period and the last five structural. The current-period risks (off-balance-sheet credit, supply commitments, gross margin) will be answered in the next two quarters' earnings reports; the structural risks (customer concentration, cash conversion, governance, policy, valuation) need two to three years to verify.
 
-Probability-weighted magnitude: the bear case (FY2028 growth of only 30%, 15x) corresponds to USD 168, down 24%; the tail case (all three happen at once) corresponds to USD 138, down 37%. Combined probability of roughly 40% — that is the quantified meaning of "don't chase the rally."
+Probability-weighted magnitude: the bear case (FY2028 growth of only 30%, 15x) implies USD 168, down 24%; the tail case (all three hitting at once) implies USD 138, down 37%. Combined probability of roughly 40% — that is the quantified meaning of "don't chase the rally."
 
 ## IX. Earnings forecast
 
 FY2027: revenue USD 400.8 billion (Q1 81.615 + Q2 96.221 + Q3 guidance 108 + Q4 estimated 115), net income about USD 246.1 billion, EPS about USD 10.2. If Q4 reaches 125, revenue is USD 410.8 billion and EPS about USD 10.6.
 
-FY2028: following the company's "about 70% growth" direction, we take a neutral 60% (revenue USD 641.3 billion, net margin 55%, EPS USD 14.61), bear case 30% (USD 521.1 billion, 52%, USD 11.22) and bull case 77% (USD 709.5 billion, 57%, USD 16.75).
+FY2028: we apply a neutral 60% growth rate against the company's "about 70% growth" direction, implying revenue of USD 641.3 billion, a 55% net margin and EPS of USD 14.61; bear case 30% (USD 521.1 billion, 52%, USD 11.22) and bull case 77% (USD 709.5 billion, 57%, USD 16.75).
 
 Three key assumptions: (1) Vera Rubin ramps on schedule and contributes more than 40% of data center revenue in FY2028; (2) gross margin returns to 72%–73% in FY2028; (3) ACIE share keeps rising to about 50%. If any one of the three fails, EPS is cut by 8%–15%.
 
@@ -146,15 +146,15 @@ Three premises behind the forecast need to be stated. First, Q4 revenue is estim
 
 ## X. Valuation
 
-Two approaches. On net income, USD 220.78 corresponds to 28x TTM and 15.1x FY2028. On cash flow, FY2027 free cash flow of about USD 140 billion corresponds to 38x, and FY2028, if it doubles to USD 280 billion, corresponds to 19x.
+Two approaches. On net income, USD 220.78 equates to 28x TTM and 15.1x FY2028. On cash flow, FY2027 free cash flow of about USD 140 billion equates to 38x, and FY2028, if it doubles to USD 280 billion, to 19x.
 
-We use cash flow as the primary approach (net income includes RMB 7.771 billion of investment gains and cash conversion is only 36%), with net income as secondary. This yields a neutral target price of USD 248 (17x FY2028 EPS of 14.61); 17x corresponds to about 21x FY2028 free cash flow, a reasonable premium to TSMC (about 26x P/E).
+We use cash flow as the primary approach (net income includes RMB 7.771 billion of investment gains and cash conversion is only 36%), with net income as secondary. This yields a neutral target price of USD 248 (17x FY2028 EPS of 14.61); 17x equates to about 21x FY2028 free cash flow, a reasonable premium to TSMC (about 26x P/E).
 
 Sensitivity: if FY2027 revenue reaches RMB 410.8 billion, FY2028 EPS is USD 15.0 and the target price is USD 255; if gross margin reaches only 71%, EPS is cut 5% and the target price falls to USD 236.
 
-Why 17x rather than 20x or 15x? Three references. TSMC trades at about 26x P/E in 2026 with 36% growth, a PEG of 0.7; NVIDIA's FY2028 growth is 60% (neutral case), which at 17x implies a PEG of 0.28 and at 20x a PEG of 0.33. The reason for 17x is not PEG but cash conversion of only 36% — on a free cash flow basis, 17x net income corresponds to about 21x FCF, and that is its true valuation level.
+Why 17x rather than 20x or 15x? Three references. TSMC trades at about 26x P/E in 2026 with 36% growth, a PEG of 0.7; NVIDIA's FY2028 growth is 60% (neutral case), which at 17x implies a PEG of 0.28 and at 20x a PEG of 0.33. The reason for 17x is not PEG but cash conversion of only 36% — on a free cash flow basis, 17x net income equates to about 21x FCF, and that is its true valuation level.
 
-Conversely, if cash conversion returns to 60%, the same 17x net income corresponds to 12x FCF, and USD 248 would then be a cheap price. This is also why we treat the "cash conversion rate" as a core tracking metric.
+Conversely, if cash conversion returns to 60%, the same 17x net income equates to 12x FCF, and USD 248 would then be a cheap price. This is also why we treat the "cash conversion rate" as a core tracking metric.
 
 ## XI. Investment recommendation
 
@@ -166,7 +166,7 @@ Action: existing positions hold, position size 5% (cap 8%); new money waits for 
 
 Not suitable for: investors unable to withstand a 40% drawdown. The reasonable volatility band for this stock is ±40%, not ±10%.
 
-Actions for three types of investors. Long-term holders (five years or more): 5% at the current price, 8% below USD 180, trim to 5% above USD 386. Swing traders: stay out — three-month displacement of -0.9% and 20% amplitude will stop out trend strategies repeatedly. Conservative investors: do not participate; reasonable volatility band is ±40%.
+Actions by investor type. Long-term holders (five years or more): 5% at the current price, 8% below USD 180, trim to 5% above USD 386. Swing traders: stay out — three-month displacement of -0.9% and 20% amplitude will stop out trend strategies repeatedly. Conservative investors: do not participate; reasonable volatility band is ±40%.
 
 The nearest checkpoint is the FY2027Q3 report on 2026/11/17. Watch three numbers: whether revenue exceeds RMB 108 billion, whether gross margin lands at 74%, and whether receivables days hold at 65. If all three hold simultaneously, the rating moves up from Hold to the first tier of Buy; if receivables days breach 70, it moves down to Reduce.
 
@@ -174,7 +174,7 @@ The nearest checkpoint is the FY2027Q3 report on 2026/11/17. Watch three numbers
 
 Financial data: "NVIDIA Releases Fiscal 2027 Second Quarter Financial Results" (2026/08/26, company press release and 10-Q), covering the income statement, balance sheet, cash flow statement, Q3 guidance, buybacks and dividends. Earnings call: 2026/08/26, led by CFO Colette Kress (FY2028 growth of about 70%, gross margin trajectory, off-balance-sheet items, one-quarter of revenue requiring balance sheet support).
 
-Off-balance-sheet data: supply and capacity commitments of USD 279 billion, credit guarantee ceiling of USD 108.5 billion and cloud service purchase commitments of USD 36 billion, all from the 10-Q notes; the "six items totaling about USD 530.5 billion" is The Australian Financial Review's calculation based on the notes, not a company figure.
+Off-balance-sheet data: supply and capacity commitments of USD 279 billion, a credit guarantee ceiling of USD 108.5 billion and cloud service purchase commitments of USD 36 billion, all from the 10-Q notes. The "six items totaling about USD 530.5 billion" is The Australian Financial Review's calculation based on the notes, not a company figure.
 
 Market data: close of USD 220.78 on 2026/08/31 (+1.48%), 52-week range USD 165.17–235.74, -6.35% from the high; total shares 2.419 billion (basic weighted average). Peer data: TSMC 2026Q2, AMD 2026Q2, Micron FY26Q3, Broadcom FY26Q2, Zhongji Innolight 2026H1, Hon Hai 2026Q2 and Cambricon 2026H1, all publicly disclosed before the report date.This report uses no information after 2026/08/31.
 
@@ -187,6 +187,6 @@ All data in this report are as of 2026/08/31. No financial reports, events or sh
 - NVIDIA FY2027 Q2 results and business update (released after the US close on 2026/08/26)
 - Jiemian News, "NVIDIA FY2027 Q2: The AI Capex Cycle Has Not Peaked, but It Has Become More Expensive" (2026/08/27)
 - AAStocks earnings snapshot (2026/08/26): Q2 revenue USD 96.2 billion, adjusted EPS USD 2.22, gross margin 75%
-- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion; data center USD 75.2 billion
+- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion, data center USD 75.2 billion
 - Share price vs 52-week range: daily data as of the August 31, 2026 close (52-week high USD 235.74, low USD 165.17)
 - Total shares 24.15 billion; market cap per financecharts.com and market data terminals (late August 2026)

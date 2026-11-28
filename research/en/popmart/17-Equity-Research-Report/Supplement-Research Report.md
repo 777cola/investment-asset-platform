@@ -19,7 +19,7 @@ This report is the full 12-chapter sell-side version, with data fully consistent
 | Net margin | 24.0% | 34.4% | 29.3% | 31.3% |
 | Operating cash flow | — | — | Approximately 35 (rough estimate) | — |
 
-> 2024A/2025A figures are sourced from the company's annual reports (2024 revenue RMB 13.04bn, net profit RMB 3.13bn; 2025 revenue RMB 37.12bn, net profit RMB 12.776bn); 2026H1 is from the interim results announcement; 2026E is our forecast. The 2025 gross margin is approximate (2025H1: 70.3%).
+> 2024A and 2025A figures are taken from the company's annual reports (2024 revenue RMB 13.04bn, net profit RMB 3.13bn; 2025 revenue RMB 37.12bn, net profit RMB 12.776bn). 2026H1 is from the interim results announcement and 2026E is our forecast. The 2025 gross margin is approximate (2025H1: 70.3%).
 
 ## Earnings forecast (RMB billion)
 
@@ -41,7 +41,7 @@ This report is the full 12-chapter sell-side version, with data fully consistent
 | Neutral | RMB 12 billion | 15x | HK$150 | -4% |
 | Optimistic | RMB 14 billion | 20x | HK$225 | +44% |
 
-> Target price = net profit × P/E ÷ 0.914 ÷ 1.342bn shares, on a 12-month view. Probabilities: bear 30%, base 45%, bull 25%; expected value HKD 148.75.
+> Target price is derived as net profit × P/E ÷ 0.914 ÷ 1.342bn shares, on a 12-month view. Probability weighting: bear 30%, base 45%, bull 25%; expected value HKD 148.75.
 
 ## I. Company Overview: From Grocery Distributor to IP Operator
 
@@ -55,17 +55,17 @@ By product mix, plush already accounts for 57.2% and figures 30.2%, with the res
 
 ## II. Industry analysis: a RMB 110.1 billion pool as growth shifts gears
 
-China's designer toy retail sales are forecast to reach RMB 110.1 billion in 2026, implying a 2024–2030 CAGR of 20.9% (Frost & Sullivan); the global art toy market will reach USD 6.94 billion in 2026, a CAGR of 11.6% (CMI). The industry is still growing, but the driver has shifted from penetration gains to IP rotation.
+China's designer toy retail sales are forecast to reach RMB 110.1 billion in 2026, implying a 2024–2030 CAGR of 20.9% (Frost & Sullivan), while the global art toy market reaches USD 6.94 billion in 2026, an 11.6% CAGR (CMI). The industry is still growing, but the driver has shifted from penetration gains to IP rotation.
 
 The landscape is one dominant player and several strong challengers: Pop Mart at RMB 17.173 billion in the first half, Bloks at roughly RMB 2.4 billion annualized, TOP TOY at RMB 985 million, 52TOYS at about RMB 600 million, and Kayou monopolizing cards at 71.1%.In 2026 everyone decelerates: Pop Mart +23.8%, Bloks +2.7%, TOP TOY +32.7% but loss-making. Competition shifts from who opens stores fastest to whose IP has more staying power.
 
-Splitting the industry into three segments makes it clearer. Upstream is IP and design, where global supply is increasing—independent artists, licensing companies and film and television IP are all piling in; midstream is manufacturing, and China has the world's most complete toy OEM system, so capacity is not scarce; downstream is channels, where online traffic has peaked and offline store rents are rising.Of the three, only upstream top-tier IP is scarce; everything else is in oversupply. Profit will therefore keep concentrating upstream, while downstream retailers survive on scale and efficiency.
+Splitting the industry into three segments clarifies the picture. Upstream is IP and design, where global supply is increasing as independent artists, licensing companies and film and television IP all pile in; midstream is manufacturing, and China has the world's most complete toy OEM system, so capacity is not scarce; downstream is channels, where online traffic has peaked and offline store rents are rising.Of the three, only upstream top-tier IP is scarce; everything else is in oversupply. Profit will therefore keep concentrating upstream, while downstream retailers survive on scale and efficiency.
 
 Slower industry growth does not mean demand is disappearing—it reflects a high base. The whole industry surged in 2025 on Labubu, so 2026 is up against the same month that sold explosively last year.On a two-year CAGR basis the industry still grows around 20%, and that is the true demand growth rate. The call on the industry is therefore a gear shift, not a peak.
 
 ## III. Business model: what is inside a RMB 59 box
 
-Unit economics: retail price RMB 59–69 against cost below RMB 20 (contract manufacturing 12–15, design 2–3, packaging and logistics 4), a 70% gross margin. The premium consumers pay rests on three things — the uncertainty of opening the box, the urge to complete the set, and the social currency of a WeChat Moments post.
+Unit economics: a retail price of RMB 59–69 against a cost below RMB 20 (contract manufacturing 12–15, design 2–3, packaging and logistics 4) — a 70% gross margin. The premium consumers pay rests on three things: the uncertainty of opening the box, the urge to complete the set, and the social currency of a WeChat Moments post.
 
 The key to this business is not "making good-looking figures" but "controlling the rhythm of scarcity." Hidden-figure probability is 1/144, and secondary-market premiums support primary demand; release volume and the premium disappears, taking demand with it. In 2025 the company released volume to capture global virality, at the cost of 201 days of inventory turnover in 2026.
 
@@ -91,11 +91,11 @@ A note on the cash flow basis: this report does not break out the change in cont
 
 Wang Ning, born in 1987, founded the company in 2010 and signed MOLLY in 2016, completing the shift from channel to IP. In 2026 he voluntarily cut the growth target from 30% to no less than 20%, acknowledging that last year "one good thing covered up a hundred flaws," and announced an HKD 2–5 billion buyback. Speaking honestly after the share price has halved is the hardest evidence of management quality.
 
-Capital allocation: 2025 final dividend of RMB 3.15 billion (payout ratio 24.6%); H1 2026 buyback of 11.22 million shares for HKD 1.74 billion (HKD 140.9–194.9); new-format investment of RMB 1–2 billion a year. No major M&A and no equity raising at the highs.
+Capital allocation: 2025 final dividend of RMB 3.15 billion (payout ratio 24.6%); H1 2026 buyback of 11.22 million shares for HKD 1.74 billion (HKD 140.9–194.9); RMB 1–2 billion a year into new formats. No major M&A and no equity raising at the highs.
 
 Governance: a 49.14% stake, no AB shares and no counterbalancing force. The upside is fast decisions; the downside is that strategic correction rests on one person. We found no financial restatements, regulatory penalties or major shareholder selldowns.
 
-Scoring management within a "capital allocation" framework: dividends (24.6% payout) 8 points, buyback (first large-scale programme, imprecise on price) 7 points, M&A (zero) 9 points, new-business investment (restrained) 7 points, organisational adjustment (proactive) 8 points. Composite 7.8, upper tier among Hong Kong-listed new consumer names. The main deduction is buyback timing — the portion bought at HKD 190 is now 20% underwater, showing management's read on "expensive or not" is no better than the market's.
+Scoring management on a "capital allocation" framework: dividends (24.6% payout) 8 points, buyback (first large-scale programme, imprecise on price) 7 points, M&A (zero) 9 points, new-business investment (restrained) 7 points, organisational adjustment (proactive) 8 points. Composite 7.8, upper tier among Hong Kong-listed new consumer names. The main deduction is buyback timing — the portion bought at HKD 190 is now 20% underwater, showing management's read on "expensive or not" is no better than the market's.
 
 One more governance detail: the company has no AB shares and no concert-party agreement, so Wang Ning's control rests entirely on his shareholding. If he trims below 30% in future, control becomes a variable. There is no selldown on record — he is buying back instead — so this risk need not be priced for now.
 
@@ -109,7 +109,7 @@ Returns on capital differ sharply across the four legs. Domestic stores: RMB 3�
 
 ## VII. Competitive landscape: the moat lies in channels, not IP
 
-Moat score 37/60: channel 9, membership 8, IP 7, scale 7, brand 6, supply chain 6. Channel and membership are genuine barriers (676 stores, 100 million members); IP and brand are merely operational advantages. The distinction: channel takes a decade and billions to replicate, whereas IP can be leapfrogged by a single hit product.
+Moat score 37/60: channel 9, membership 8, IP 7, scale 7, brand 6, supply chain 6. Channel and membership are genuine barriers (676 stores, 100 million members); IP and brand are merely operational advantages. The distinction: channel takes a decade and billions to replicate, whereas a single hit product can leapfrog IP.
 
 Competitors: Bloks (building sets, licensed IP, 55% gross margin), TOP TOY (multi-brand stores, 40% gross margin, loss-making), 52TOYS (hardcore, 4.7% net margin), Kayou (cards 71.1%), Jellycat (top of mind in plush). Domestic rivals are chasing price-sensitive customers; the real threat is Jellycat and "the next Labubu."
 
@@ -159,17 +159,17 @@ Position sizing: build 3% at HKD 120, add 1% at HKD 110, add 1% at HKD 100, cap 
 
 ## 12. Appendix: Definitions, Assumptions and Sources
 
-Price basis: HKD 156.2 at the September 7, 2026 close; 52-week high HKD 288.2 (February 2026); all-time high HKD 339.8 (intraday, August 2025). Market cap basis: HKD 209.0 billion = 156.2 × 1.342 billion shares, before deducting treasury shares. P/E basis: market cap converted to RMB (×0.914) ÷ TTM net profit attributable to shareholders of RMB 13.474 billion.
+Price basis: HKD 156.2 at the 7 September 2026 close; 52-week high HKD 288.2 (February 2026); all-time high HKD 339.8 (intraday, August 2025). Market cap basis: HKD 209.0 billion = 156.2 × 1.342 billion shares, before deducting treasury shares. P/E basis: market cap converted to RMB (×0.914) ÷ TTM net profit attributable to shareholders of RMB 13.474 billion.
 
-Key calculations: revenue per store = revenue ÷ store count at period end (new-store ramp not excluded); cash flow to net income ratio = (change in cash + dividends + buybacks) ÷ net profit, excluding FX and wealth management products; 2027 net profit is an assumption. Data sources: company 2026 interim results announcement, 2025 annual report, Q1 2026 business update; JPMorgan/HSBC/BofA/CMBI reports dated August 20–21, 2026; Frost & Sullivan and CMI industry data; batchdata market quotes.
+Key calculations: revenue per store = revenue ÷ store count at period end (new-store ramp not excluded); cash flow to net income ratio = (change in cash + dividends + buybacks) ÷ net profit, excluding FX and wealth management products; 2027 net profit is an assumption. Data sources: company 2026 interim results announcement, 2025 annual report, Q1 2026 business update; JPMorgan/HSBC/BofA/CMBI reports dated 20–21 August 2026; Frost & Sullivan and CMI industry data; batchdata market quotes.
 
 Disclaimer: This report draws on public information and hypothetical projections and does not constitute investment advice. All forecasts are analyst assumptions. The company has given no 2026 profit guidance, only a qualitative target of "revenue growth of no less than 20%"; we forecast revenue of -5.2%, and the gap versus company guidance reflects our view that overseas channels are fading. Readers should assess the reasonableness of the assumptions themselves.
 
 ## Sources
 
-- Pop Mart 2026 Interim Results Announcement (released after market close on 2026/08/20)
-- China Securities Journal · CSI Taurus "Pop Mart: 1H revenue RMB 17.17bn, up 23.8% YoY" (2026/08/20)
-- GPLP: "Pop Mart 1H results miss consensus as overseas revenue falls" (2026/08/20)
+- Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
+- CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
+- GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
 - Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

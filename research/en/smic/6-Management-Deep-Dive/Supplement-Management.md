@@ -13,11 +13,11 @@ Executive ages, shareholdings and pay are drawn from the "Directors, Supervisors
 | Name | Position | Age | Shareholding | 2025 compensation | Resume highlights |
 |---|---|---|---|---|---|
 | Liu Xunfeng | Chairman, Executive Director | 61 | 10.63 million shares (2024 incentive basis) | Not separately disclosed | A veteran executive of large industrial conglomerates and a member of the 14th National Committee of the CPPCC, he has served as chairman since 2023 |
-| Zhao Haijun | Co-CEO | About 62 | Not disclosed | Not separately disclosed | Joined in 2010 and has held roles as head of operations and chief operating officer; co-CEO since 2017, overseeing mature-node processes and operations |
-| Liang Mong-song | Co-CEO | 74 | Incentive shares not separately disclosed | RMB 28.81 million | More than 40 years of semiconductor experience, formerly at TSMC and Samsung; joined in 2017 and heads advanced-process R&D |
-| Wu Junfeng | Head of Finance | — | — | Not separately disclosed | Prior earnings calls were tasked with explaining the depreciation and capex methodology |
+| Zhao Haijun | Co-CEO | About 62 | Not disclosed | Not separately disclosed | Joined in 2010; previously head of operations and chief operating officer. Co-CEO since 2017, overseeing mature-node processes and operations |
+| Liang Mong-song | Co-CEO | 74 | Incentive shares not separately disclosed | RMB 28.81 million | Over 40 years of semiconductor experience, including prior roles at TSMC and Samsung; joined in 2017 and now heads advanced-process R&D |
+| Wu Junfeng | Head of Finance | — | — | Not separately disclosed | Earlier earnings calls were used to explain the depreciation and capex methodology |
 
-> Shareholdings and compensation are taken from the directors' and senior management compensation section of the 2025 annual report and from exchange disclosures. Liu Xunfeng's holding comprises incentive shares granted in April 2024 that vest in tranches (106,308 shares, of which 49,387 have vested).
+> Shareholdings and compensation are sourced from the directors' and senior management compensation section of the 2025 annual report and from exchange disclosures. Liu Xunfeng's holding comprises incentive shares granted in April 2024 that vest in tranches (106,308 shares, of which 49,387 have vested).
 
 ## Capital allocation record (2020–2026)
 
@@ -26,15 +26,15 @@ Executive ages, shareholdings and pay are drawn from the "Directors, Supervisors
 | STAR Market IPO | RMB 53.2 billion | 2020/07 | Equity financing | Monetising the A-share valuation premium in a single transaction was the most important financing move of the past five years |
 | Annual capital expenditure | USD 8.1 billion | Full year 2025 | Capacity expansion | Made up 87% of revenue, ahead of guidance at the start of the year |
 | 2026 capital expenditure | About USD 8.1 billion | 2026 guidance | Capacity expansion | Flat versus 2025, depreciation +30% YoY |
-| Acquisition of 49% equity stake in SMIC North | RMB 40.60 billion | 2026/05 approved at the review meeting, 07 completed | Issuing shares to purchase assets | Largest restructuring in STAR Market history; accretive to parent-attributable profit, existing shareholders diluted about 7% |
-| Cash dividend | 0 | 2025 fiscal year | Profit distribution | The stated reason: "capital expenditure will remain at a relatively large scale in 2026" |
+| Acquisition of 49% equity stake in SMIC North | RMB 40.60 billion | 2026/05 approved at the review meeting, 07 completed | Issuing shares to purchase assets | Largest restructuring in STAR Market history; accretive to parent-attributable profit, with existing shareholders diluted about 7% |
+| Cash dividend | 0 | 2025 fiscal year | Profit distribution | Capex will remain at a relatively large scale in 2026, according to the company |
 | Share repurchase | 0 | Over the past five years | — | Never bought back stock; share-price declines lack company-level buying support |
 
-> The SSE accepted the RMB 40.601 billion transaction on 2026/02/25, queried it on 03/09, approved it at the review meeting on 05/11, granted registration by the CSRC on 05/20, and completed it in early July, with consideration paid in shares.
+> The SSE accepted the RMB 40.601 billion transaction on 2026/02/25, queried it on 03/09, approved it at the review meeting on 05/11 and granted CSRC registration on 05/20; the deal closed in early July, with consideration paid in shares.
 
 ## Operations: guidance is not padded — this management team is credible
 
-Take guidance delivery over the past four quarters. For Q4 2025 management guided to "revenue flat QoQ, gross margin 18%–20%"; actual revenue came in at USD 2.489 billion with gross margin of 19.2%, at the top of the range. Q1 2026 carried the same range; actual revenue was USD 2.506 billion and gross margin 20.1%, above the upper limit. At the Q1 2026 briefing, Q2 guidance was set at "+14%–16% QoQ, gross margin 20%–22%", 2 points above the prior quarter's guide. Three consecutive quarters without a miss — and no "low guidance, high actuals" financial engineering.
+Start with guidance delivery over the past four quarters. For Q4 2025 management guided to "revenue flat QoQ, gross margin 18%–20%"; actual revenue came in at USD 2.489 billion with gross margin of 19.2%, at the top of the range. Q1 2026 carried the same range; actual revenue was USD 2.506 billion and gross margin 20.1%, above the upper limit. At the Q1 2026 briefing, Q2 guidance was set at "+14%–16% QoQ, gross margin 20%–22%", 2 points above the prior quarter's guide. Three consecutive quarters without a miss — and no "low guidance, high actuals" financial engineering.
 
 Rarer still is the candour on accounting basis. On the February earnings call, CFO Wu Junfeng volunteered that "depreciation from new fabs will lift total 2026 depreciation by about 30% YoY, pressuring gross margin, which we plan to offset by maintaining high utilisation and cutting costs and raising efficiency". Most semiconductor companies in an expansion phase frame depreciation as a "one-off factor"; SMIC frames it as "structural pressure".
 
@@ -68,7 +68,7 @@ Implication for investors: an announcement of "Liang Mong Song retirement/depart
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

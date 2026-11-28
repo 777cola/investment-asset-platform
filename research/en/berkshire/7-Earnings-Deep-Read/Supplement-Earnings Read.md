@@ -48,7 +48,7 @@ Segment share = each segment's pre-tax profit ÷ total segment pre-tax profit of
 | Insurance float | 178.5 | Up 2.1 from the start of the year | Negative-cost capital |
 | Q3 buyback | 9.65 | Q2 was 4.53 | First three quarters 14.4 |
 
-> Source: 10-Q and quarterly report. Equity growth since the start of the year = net profit for the first three quarters of 57.89 − buybacks of 14.4 + other comprehensive income, etc. (rough calculation).
+> Source: 10-Q and quarterly report. Equity growth YTD = 1–3Q net profit of 57.89 less 14.4 of buybacks plus other comprehensive income, etc. (rough calculation).
 
 ## Tier 1 revenue structure: half premiums, half real economy
 
@@ -62,7 +62,7 @@ The structure carries risk too: all three physical businesses are asset-heavy, r
 
 Underwriting profit was USD 1.352 billion; grossing back from a 91.4% combined ratio implies premium volume of about USD 15.7 billion. For every USD 100 of premium collected, USD 91.4 goes out in losses and expenses, leaving USD 8.6 of profit. A year ago that figure was about USD 15 on the same rough basis.
 
-The underwriting margin falling from 15% to 8.6% is the most substantive deterioration in this report, and GEICO is the cause: profit of USD 982 million, -45%. Auto claims costs (repair labour hours, used-car residual values, medical) kept rising through 2025–2026, while premiums began to soften after fully repricing in 2024; the two moved in opposite directions and compressed the margin.
+The drop in underwriting margin from 15% to 8.6% is the most substantive deterioration in this report, and GEICO is the cause: profit of USD 982 million, -45%. Auto claims costs (repair labour hours, used-car residual values, medical) kept rising through 2025–2026, while premiums began to soften after fully repricing in 2024; the two moved in opposite directions and compressed the margin.
 
 Margins at the operating businesses are improving: BNSF +19.3% as volume recovery diluted fixed costs, BHE +8.3% on rate base expansion, Manufacturing +11.8% on restocking. Together the three rose +12.6%, the only bright spot this quarter.
 
@@ -87,9 +87,9 @@ Book value per Class A share USD 536,590, up 10.5% YoY — the cleanest line of 
 ## Sources
 
 - Berkshire Hathaway Q3 2026 results and 10-Q (released November 7, 2026)
-- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion repurchased in the first three quarters)
+- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion of stock repurchased in the first three quarters)
 - Zhitong Finance, "Outperforming the S&P by 19.2 Percentage Points in One Month" (2026/11/12)
-- Securities Times / East Money: "Record Cash Plus Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
+- Securities Times / East Money: "Record Cash and Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
 - 21st Century Business Herald, "Berkshire's Latest Holdings Revealed" (2026/11/16, Q3 13F)
-- stockanalysis.com/stocks/brk.b/statistics/ (market cap USD 1.23 trillion, P/E 16.11, P/B 1.61, mid-November data)
-- Share price vs 52-week range: batchdata B9.json (close of USD 592.85 on 2026/11/16)
+- Berkshire Hathaway (BRK.B) trades on 16.11x P/E and 1.61x P/B against a USD 1.23 trillion market cap, per stockanalysis.com/stocks/brk.b/statistics/ (mid-November data)
+- Share price vs 52-week range: batchdata B9.json (close USD 592.85, 2026/11/16)

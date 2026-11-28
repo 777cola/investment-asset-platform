@@ -10,15 +10,15 @@ This page recasts the Q&A through Duan Yongping's publicly stated habits of thou
 
 ## Is this a good business?
 
-Good. But where exactly is the good? All three segments make money, each from a different source: retail earns from efficiency, advertising from traffic, AWS from assets. A business that earns three kinds of money at once, and earns more from each than peers, is not luck.
+Good — but where exactly is the good? All three segments make money, each from a different source: retail earns on efficiency, advertising on traffic, AWS on assets. A business that earns three kinds of money at once, and earns more from each than peers, is not luck.
 
-The number I care about most: unit volume grew 12%, shipping costs grew only 11%, and after stripping out higher fuel prices and line-haul rate increases, shipping costs grew just 8%. What does that tell you? Scale is turning into efficiency, not bureaucracy. Many companies get dumber as they get bigger; this one gets leaner as it gets bigger, and that is not easy.
+The number I care about most: unit volume grew 12%, shipping costs grew only 11%, and after stripping out higher fuel prices and line-haul rate increases, shipping costs grew just 8%. The read-through: scale is turning into efficiency, not bureaucracy. Many companies get dumber as they get bigger; this one gets leaner as it gets bigger — and that is not easy.
 
 ## Will it still be around in ten years?
 
 Yes, it will. But "still there" and "still good" are two different things. In ten years Amazon will certainly still be selling goods, and certainly still selling cloud; demand for both will not disappear. The question is whether its margins will still be at today's level.
 
-I judge that AWS will still be around in ten years: once customers move their systems onto it, moving off is hard — much like switching banks, which is a real hassle. But I am less certain that in ten years the cloud market will still be a fight among these three. When technology changes fast, moats get shallower. So I will not take a heavy position because it "will still be around in ten years"; I will buy because it "is cheap now."
+My view is that AWS will still be around in ten years: once customers move their systems onto it, moving off is hard — much like switching banks, which is a real hassle. But I am less certain that in ten years the cloud market will still be a fight among these three. When technology changes fast, moats get shallower. So I will not take a heavy position because it "will still be around in ten years"; I will buy because it "is cheap now."
 
 ## Can you understand it?
 
@@ -42,7 +42,7 @@ The third fear, frankly, is that it is so good it is too expensive. Buying a goo
 
 ## If you could look at only one metric, which would it be?
 
-Look at the AWS backlog. At USD 578 billion, it is growing triple digits YoY. This number leads revenue, is harder to fake than profit and is more honest than the share price.
+Look at the AWS backlog: at USD 578 billion it is growing triple digits YoY. This metric leads revenue, is harder to fake than profit and is more honest than the share price.
 
 Once it falls QoQ for two consecutive quarters, customers are deferring or cancelling, and you still have two quarters to get out. If it keeps rising, hold with confidence and ignore the share price swings.An indicator that lets you sleep at night is a good indicator. As for those who ask every day "why is it up/down today," I pay them little attention—Mr. Market's mood is not information, it is noise.
 
@@ -52,5 +52,5 @@ Once it falls QoQ for two consecutive quarters, customers are deferring or cance
 - Amazon Q3 2026 Earnings Call Transcript (compiled by GuruFocus, 2026/10/30)
 - East Money: "Amazon Follows Google With After-Hours Plunge as Free Cash Flow Turns Negative at USD 42.4 billion" (2026/10/30)
 - 36Kr, "Amazon Adds 60,000 Staff as AWS Cloud Backlog Hits USD 3.85 Trillion" (2026/10/28)
-- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13)
-- Share price vs 52-week range: batchdata daily data (as of the November 6, 2026 close)
+- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13).
+- Share price vs 52-week range: batchdata daily data (as of the 6 November 2026 close)

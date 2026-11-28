@@ -6,7 +6,7 @@
 
 ## Notes
 
-This Q&A extrapolates from Duan Yongping's publicly stated framework rather than quoting him directly; it draws on principles he has voiced publicly ("buying a stock is buying a company," "don't do what you don't understand," "Stop Doing List") to set the tone. All figures are consistent with the main report.
+This Q&A extrapolates from Duan Yongping's publicly stated framework rather than quoting him directly, drawing on principles he has voiced publicly — "buying a stock is buying a company", "don't do what you don't understand", the "Stop Doing List" — to set the tone. All figures are consistent with the main report.
 
 ## Six questions and answers
 
@@ -19,15 +19,15 @@ This Q&A extrapolates from Duan Yongping's publicly stated framework rather than
 | What is there to fear most? | Depreciation and regulation | USD 5 billion of depreciation for 2026; the DUV ban is in the draft |
 | If you could ask management only one question | When will capex come down | This answer determines when free cash flow turns positive. |
 
-> The Q&A is a framework-based deduction rather than statements by Duan Yongping himself; figures match the main report.
+> The Q&A is a framework-based deduction, not statements from Duan Yongping himself; figures are consistent with the main report.
 
 ## Q: Is this a good business?
 
 Answer: No. Foundry is the hardest kind of manufacturing business: the customer places an order, you spend on equipment first, and depreciation starts the moment the tools enter the fab, amortised over five years before profit slowly emerges. SMIC's 2026 depreciation is USD 5 billion against 2025 net profit of USD 685 million — depreciation is seven times net profit. This is not a question of "how much it earns" but of "whether what it earns is enough to pay for the equipment."
 
-The standard for a good business is that it earns money without further capital outlay — Moutai and Apple, for example. SMIC is the reverse: no investment means falling behind, investment means no profit. It is more like an airline: full seats when demand is good, but the money earned goes to buying aircraft.
+A good business earns money without further capital outlay — Moutai and Apple, for example. SMIC is the reverse: no investment means falling behind, investment means no profit. It is more like an airline: full seats when demand is good, but the money earned goes to buying aircraft.
 
-It does have one advantage — indispensability. For mainland Chinese chip design companies pursuing advanced processes, it is the only outlet. Indispensable does not mean profitable; indispensable only means "it will not disappear." The two must be viewed separately.
+It does have one advantage — indispensability. For mainland Chinese chip design companies pursuing advanced processes, it is the only outlet. Indispensable does not mean profitable; it only means "it will not disappear." The two must be viewed separately.
 
 ## Q: Will it still be around in ten years?
 
@@ -39,7 +39,7 @@ The problem is that "still here" and "how much is it worth" are two different th
 
 ## Q: Can you understand it?
 
-Answer: I understand the business, not the technology. The business is buying equipment, filling capacity and selling wafers; revenue splits across five application categories, two sizes and three regions, so you can see at a glance who is driving growth. That part I understand.
+Answer: I understand the business, not the technology. The business is buying equipment, filling capacity and selling wafers; revenue splits across five application categories, two sizes and three regions, so who is driving growth is visible at a glance. That part I understand.
 
 The technology I do not. Yields on N+2 and N+3, cost per wafer, how many exposures DUV multi-patterning requires, how many generations behind TSMC it sits — the company does not disclose these, and I cannot verify them. So I do not know whether its advanced process is making money or losing money.
 
@@ -57,11 +57,11 @@ So my approach is simple: don't do what you don't understand, don't buy what is 
 
 ## Q: What do you fear most?
 
-Two things. First, depreciation keeps rising while price increases stop. Gross margin then falls below 17%, profit turns negative YoY, and the stock and earnings sell off together. Depreciation of USD 5 billion in 2026, up 30% YoY, is already happening, just partly offset by price increases.
+Two risks. First, depreciation keeps rising while price increases stall. Gross margin then falls below 17%, profit turns negative YoY, and the stock and earnings de-rate together. Depreciation of USD 5 billion in 2026, up 30% YoY, is already locked in, only partly offset by price increases.
 
 Second, equipment supply cuts. In April 2026 the US plans to add DUV to the ban. If it takes effect, expansion halts while depreciation continues — the ugliest combination. The company cannot control this, and neither can I predict it.
 
-As for short-term stock moves, I am not afraid. What I fear is "something incomprehensible happening" — that is the real loss.
+Short-term stock moves do not worry me. What I fear is "something incomprehensible happening" — that is the real loss.
 
 ## What single question would you put to management?
 
@@ -75,7 +75,7 @@ If management says "five more years," I will come back and look at it in five ye
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

@@ -2,11 +2,11 @@
 
 - Research date：2026/09/04
 - Price：87.4 CNY
-- Market cap：RMB 796.8 billion market cap (91.17 billion total shares, A+H)
+- Market cap：Market cap RMB 796.8bn (91.17bn total shares, A+H)
 
 ## Notes
 
-WeChat article copy, plain-text version, ready to copy and publish. Data basis: 2026 interim report (revenue RMB 344.82 billion, net profit RMB 12.33 billion, gross margin 18.85%, R&D RMB 23.3 billion, net financial expenses RMB 5.1 billion, domestic auto revenue RMB 145.6 billion, overseas auto revenue RMB 129.5 billion, exports 792,000 vehicles, sales 1.81 million vehicles); 2025 net profit RMB 32.619 billion; TTM net profit RMB 29.44 billion is an estimate; target prices of RMB 55/90/124 based on 9.117 billion shares. August sales figures not cited.
+WeChat article copy, plain-text version, ready to copy and publish. Data basis: 2026 interim report (revenue RMB 344.82 billion, net profit RMB 12.33 billion, gross margin 18.85%, R&D RMB 23.3 billion, net financial expenses RMB 5.1 billion, domestic auto revenue RMB 145.6 billion, overseas auto revenue RMB 129.5 billion, exports 792,000 vehicles, sales 1.81 million vehicles); 2025 net profit RMB 32.619 billion; TTM net profit RMB 29.44 billion is an estimate; target prices of RMB 55/90/124 on 9.117 billion shares. August sales figures not cited.
 
 ## BYD earned RMB 3.2 billion less—why it still tops my watchlist
 
@@ -14,21 +14,21 @@ Bottom line: not buying, but watching every day.
 
 BYD closed at RMB 87.4 on September 4, implying a market cap of RMB 796.8 billion and down 21% from its 52-week high of RMB 110.63. A week earlier the company reported interim results: first-half revenue of RMB 344.8 billion, down 7.1% YoY, and net profit attributable to shareholders of RMB 12.33 billion, down 20.5% YoY.
 
-This marks its first simultaneous decline in revenue and profit in recent years. By any industry's standards, these are not pretty numbers.
+This is its first simultaneous decline in revenue and profit in recent years, and by any industry's standards these are not pretty numbers.
 
 The interesting part: many institutions raised their target prices the same day. Why? Because the report contains three counterintuitive figures.
 
 ## First counterintuitive point: revenue fell, yet gross margin rose
 
-First-half gross margin came in at 18.85%, up 0.84pp from 18.01% a year earlier — a standout number in the year the price war hit hardest.
+First-half gross margin came in at 18.85%, up 0.84pp from 18.01% a year earlier — a standout in the year the price war hit hardest.
 
-The mix explains it. Domestic auto revenue was RMB 145.6 billion, down 33.6% YoY, while overseas auto revenue reached RMB 129.5 billion, up 55.8% YoY. Exports totalled 792,000 units, up 67.8% YoY and 43.8% of total sales.
+Mix explains it. Domestic auto revenue was RMB 145.6 billion, down 33.6% YoY, while overseas auto revenue reached RMB 129.5 billion, up 55.8% YoY. Exports totalled 792,000 units, up 67.8% YoY and 43.8% of total sales.
 
 The same vehicle sells for more in Europe than at home, and at a higher gross margin. The margin gain therefore comes not from pricing but from selling elsewhere: mix improvement, not stronger competitiveness.
 
 ## Second counterintuitive point: sales fell 15.7% while the sector rose 7.3%
 
-This is the ugliest number in the entire report: first-half total sales of 1.81 million vehicles, down 15.7% YoY, against 7.3% growth in China's new energy vehicle industry over the same period.
+The ugliest number in the entire report: first-half total sales of 1.81 million vehicles, down 15.7% YoY, against 7.3% growth in China's new energy vehicle industry over the same period.
 
 A 23 percentage point shortfall is not an industry cycle — it is share loss.
 
@@ -38,7 +38,7 @@ The real threat, then, is not Tesla — it is the neighbour.
 
 ## Third counterintuitive point: Q2 profit rose 29.6%, but half of that came from cost savings
 
-Second-quarter net profit came in at RMB 8.24 billion, up 29.6% YoY and double the prior quarter, with automotive gross margin at 23.0%, up 4.3pp YoY; net profit per vehicle was about RMB 0.72 million versus RMB 0.58 million in the first quarter.
+Second-quarter net profit was RMB 8.24 billion, up 29.6% YoY and double the prior quarter. Automotive gross margin reached 23.0%, up 4.3pp YoY, while net profit per vehicle rose to about RMB 0.72 million from RMB 0.58 million in the first quarter.
 
 Many call this an inflection point. But one number goes unmentioned: first-half R&D expense was RMB 23.3 billion, down from RMB 29.57 billion a year earlier — a cut of RMB 6.3 billion, or 21.2%.
 
@@ -72,7 +72,7 @@ The stop-loss line is equally clear: if the automotive business gross margin sta
 
 ## The last sentence
 
-BYD is the most formidable new-energy manufacturer in the world; of that I have no doubt. It makes its own batteries, chips and cars, and has built four plants — in Thailand, Brazil, Hungary and Uzbekistan — the most complete landing of Chinese manufacturing overseas to date.
+BYD is the most formidable new-energy manufacturer in the world — of that I have no doubt. It makes its own batteries, chips and cars, and has built four plants in Thailand, Brazil, Hungary and Uzbekistan: the most complete landing of Chinese manufacturing overseas to date.
 
 But it sits in the most brutally competitive market, in the ugliest stretch of its cycle, and the price is not yet cheap enough to justify a bet.
 
@@ -86,5 +86,5 @@ Waiting is the hardest action here, and the most correct.
 - Jiemian News, "BYD earned RMB 3.2 billion less in the first half — where did the profit go?" (2026/08/29)
 - Sina Finance / Broker Research Report: "BYD 2026 Interim Results Review: Domestic Demand Recovers After Pressure, Exports Boom, 2Q26 Per-Vehicle Profit Up Sharply" (2026/08/29)
 - Securities Star, "BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead" (2026/08/27)
-- BYD 2025 annual report: net profit RMB 32.62 billion, -18.97% YoY (disclosed 2026/03/28)
+- BYD FY25: net profit RMB 32.62bn, -18.97% YoY (disclosed 28 March 2026)
 - Share price vs 52-week range: A-share daily data as of the 4 September 2026 close (52-week high RMB 110.63, low RMB 77.84)

@@ -12,8 +12,8 @@ Data sources: Pop Mart 2025 annual report (2026/03/24); HKEX disclosure of inter
 
 | Name | Position | Shareholding | Compensation | Background and responsibilities |
 |---|---|---|---|---|
-| Wang Ning | Founder, Chairman and CEO | 48.73% (654,381,407 shares at December 31, 2025); 49.14% including trusts and holding platforms (July 2026) | Not separately disclosed; included in total directors' remuneration on the 2025 annual report basis | Born in 1987 in Xinxiang, Henan. Founded Pop Mart in 2010, signed MOLLY in 2016 to open up the blind-box category and listed on the Hong Kong Stock Exchange in 2020; oversees strategy, IP signing and organisation |
-| Side | Chief Operating Officer (COO) | 0.77% (10,338,126 shares) | Not separately disclosed | Runs global operations and the store network; at the 2026 results briefing, addressed the overseas online decline head-on: "last year's new users only came to grab LABUBU" |
+| Wang Ning | Founder, Chairman and CEO | 48.73% (654,381,407 shares at December 31, 2025); 49.14% including trusts and holding platforms (July 2026) | Not separately disclosed; included within total directors' remuneration on the 2025 annual report basis | Born in 1987 in Xinxiang, Henan. Founded Pop Mart in 2010, signed MOLLY in 2016 to open up the blind-box category and listed on the Hong Kong Stock Exchange in 2020; oversees strategy, IP signing and organisation |
+| Side | Chief Operating Officer (COO) | 0.77% (10,338,126 shares) | Not separately disclosed | Runs global operations and the store network. At the 2026 results briefing, he addressed the overseas online decline head-on: "last year's new users only came to grab LABUBU" |
 | Wen Deyi | Chief Growth Officer (CGO) | 0.10% | Not separately disclosed | Oversees growth and overseas expansion, with responsibility for channels across Southeast Asia and the Americas |
 
 > Shareholding data source: Pop Mart 2025 annual report (as of 2025/12/31) and HKEX disclosure of interests (2026/07). The public summary does not itemise compensation by individual, so no specific figures are shown, to avoid conflicting with the annual report basis.
@@ -22,16 +22,16 @@ Data sources: Pop Mart 2025 annual report (2026/03/24); HKEX disclosure of inter
 
 | Key event | Amount | Assessment |
 |---|---|---|
-| 2025 final dividend | RMB 2.3817 per share, totalling approximately RMB 3.15 billion, a payout ratio of approximately 24.6% | At the high end for growth-stage companies, implying expansion does not rely on retained earnings |
-| 2026H1 share buyback and cancellation | 11.22 million shares, about HKD 1.74 billion, at HKD 140.9–194.9 | Buying into the selloff leaves the average cost above the current price, implying an unrealised loss in the near term. |
-| New buyback plan | No less than HKD 2 billion and no more than HKD 5 billion over the next 6 months | Disclosed at an earnings call for the first time since listing, the signal matters more than the amount |
+| 2025 final dividend | RMB 2.3817 per share, totalling approximately RMB 3.15 billion — a payout ratio of approximately 24.6% | At the high end for growth-stage companies, implying expansion does not rely on retained earnings |
+| 2026H1 share buyback and cancellation | 11.22 million shares at HKD 140.9–194.9, raising about HKD 1.74 billion | Buying into the selloff leaves the average cost above the current price, implying an unrealised loss in the near term. |
+| New buyback plan | At least HKD 2 billion and no more than HKD 5 billion over the next 6 months | Disclosed at an earnings call for the first time since listing, the signal matters more than the amount |
 | Interim dividend | No interim dividend for 2026 | Cash is shifting towards buybacks and store openings, consistent with the "adjustment year" framing |
 | Stores and Robo-shops | 676 stores / 2,827 units, a net increase of 46 stores / 190 units over six months | Low investment per store and fast payback make this the most capital-efficient format |
 | New business formats | Urban park upgrades, POP BAKERY (Aranya, Sentosa Singapore) and POPOP accessories; wholesale and other revenue RMB 553 million (+111.7%) | Unit economics proven, scalability unproven |
-| Content investment | Pop Mart is developing a live-action/animated LABUBU film with Sony Pictures, and LABUBU will feature at the 2026 World Cup | Cycles run five to ten years; near term, there is only cost and no revenue |
+| Content investment | Pop Mart is developing a live-action/animated LABUBU film with Sony Pictures, and LABUBU will feature at the 2026 World Cup | Cycles run five to ten years. Near term, there is only cost and no revenue. |
 | Major M&A | No content was provided to translate. Please send the Simplified Chinese investment research text. | Bonus point: no use of high valuations for inorganic M&A |
 
-> Data sources: 2025 annual results announcement, 2026 interim results announcement, 21st Century Business Herald (2026/08/24). Payout ratio calculated as RMB 3.15 billion / RMB 12.776 billion.
+> Data sources: 2025 annual results announcement; 2026 interim results announcement; 21st Century Business Herald (2026/08/24). Payout ratio calculated as RMB 3.15 billion / RMB 12.776 billion.
 
 ## Three things Wang Ning got right: signing, slowing down, telling the truth
 
@@ -43,9 +43,9 @@ The third was the consistency of straight talk. He admitted the 30% target set a
 
 ## Capital allocation: generous dividends, buybacks at high prices, new business formats are a bet
 
-Dividend: the 2025 final dividend is RMB 2.3817 per share, totalling about RMB 3.15 billion, or 24.6% of net profit. For a growth company still opening stores, that payout ratio is on the high side — a signal of more cash on hand than it can deploy, with period-end cash of RMB 13.78 billion and zero bank borrowings.
+Dividend: the 2025 final dividend is RMB 2.3817 per share, totalling about RMB 3.15 billion, or 24.6% of net profit. For a growth company still opening stores, that payout ratio is on the high side — a signal it holds more cash than it can deploy, with period-end cash of RMB 13.78 billion and zero bank borrowings.
 
-Buyback: in the first half it cancelled 11.22 million shares for HKD 1.74 billion at prices of HKD 140.9–194.9, averaging roughly HKD 155 — about level with the current HKD 156.2. The money was neither cleverly nor foolishly spent: the tranche bought at HKD 190 is now 20% underwater, but cancellation is genuine EPS accretion. The new HKD 2–5 billion programme, executed at the current price, equals 1%–2.4% of market cap.
+Buyback: in the first half the company cancelled 11.22 million shares for HKD 1.74 billion at HKD 140.9–194.9, averaging roughly HKD 155 — about level with the current HKD 156.2. The money was neither cleverly nor foolishly spent: the tranche bought at HKD 190 is now 20% underwater, but cancellation is genuine EPS accretion. The new HKD 2–5 billion programme, executed at the current price, equals 1%–2.4% of market cap.
 
 New formats are the real bet: City park, POP BAKERY desserts, POPOP accessories, plus wholesale and other revenue of RMB 553 million, up 111.7% YoY. Standalone that is not small, but it is only 3.2% of total revenue of RMB 17.173 billion, and it comes off a very low base. Its significance is not how much it earns this year but turning "buying a toy" into "spending a day at Pop Mart." If it works, IP life cycles stretch; if not, the cost is a few hundred million a year in trial and error.
 
@@ -71,9 +71,9 @@ Second, the organisation. Explosive growth in 2025 took the company from a few t
 
 ## Sources
 
-- Pop Mart 2026 Interim Results Announcement (released after market close on 2026/08/20)
-- China Securities Journal · CSI Taurus "Pop Mart: 1H revenue RMB 17.17bn, up 23.8% YoY" (2026/08/20)
-- GPLP: "Pop Mart 1H results miss consensus as overseas revenue falls" (2026/08/20)
+- Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
+- CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
+- GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
 - Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

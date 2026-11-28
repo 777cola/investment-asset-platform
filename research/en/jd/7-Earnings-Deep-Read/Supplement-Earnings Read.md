@@ -23,7 +23,7 @@ All financial data is sourced from JD.com's Q2 and interim 2026 results announce
 | Net profit attributable to shareholders | 71 | 62 | +14.5% |
 | Non-GAAP net profit attributable to shareholders | 89 | 74 | +20.3% |
 
-> JD.com 2026Q2 results announcement (2026/08/13). 2025Q2 figures for each line item are back-calculated from the YoY growth rates disclosed in the announcement (derived values, not original reported figures). Platform advertising and logistics services are split by their share of service revenue and are estimates.
+> JD.com 2026Q2 results (13 August 2026). 2025Q2 comparatives for each line item are back-calculated from the YoY growth rates disclosed in the announcement and are derived, not originally reported, figures. Platform advertising and logistics services are split by their share of service revenue and are estimates.
 
 ## Segment and expenses (RMB 100 million)
 
@@ -37,7 +37,7 @@ All financial data is sourced from JD.com's Q2 and interim 2026 results announce
 | Operating cash flow | 378 | +54.5% | Free cash flow RMB 31.8 billion, +44.6% |
 | Cash and short-term investments | 2,351 | — | Up RMB 225.4 billion from the start of the year |
 
-> JD.com 2026Q2 results: total segment revenue of RMB 366.8 billion, with the RMB 20.4 billion gap to consolidated revenue of RMB 346.4 billion reflecting intersegment eliminations. New businesses comprise JD Food Delivery, Jingxi, JD Property and Joybuy.
+> JD.com 2026Q2 results: total segment revenue of RMB 366.8 billion; the RMB 20.4 billion gap to consolidated revenue of RMB 346.4 billion reflects intersegment eliminations. New businesses comprise JD Food Delivery, Jingxi, JD Property and Joybuy.
 
 ## Cash flow and returns (RMB 100 million)
 
@@ -48,7 +48,7 @@ All financial data is sourced from JD.com's Q2 and interim 2026 results announce
 | Rolling 12-month free cash flow | 314 | Same period last year 101 | Triple improvement |
 | Net cash per share (rough estimate) | Approximately RMB 83.5 / approximately HKD 91 | 2,351 ÷ 2.818 billion shares | Equivalent to 90% of the share price |
 
-> JD.com 2026Q2 results announcement; net cash per share is our own calculation, converted at RMB/HKD 1.09, before deducting interest-bearing debt and including restricted cash.
+> JD.com 2026Q2 results announcement. Net cash per share is our own calculation, converted at RMB/HKD 1.09, before deducting interest-bearing debt and including restricted cash.
 
 ## Tier one: revenue mix — goods retreating, services advancing
 
@@ -60,7 +60,7 @@ Another detail: general merchandise grew only 5.6%. General merchandise is JD.co
 
 ## Layer two: gross profit and expenses — RMB 5.9 billion of profit preserved
 
-The profit improvement came not from gross margin expansion but from expense contraction. Marketing spend was RMB 20.3 billion, down 24.8% YoY, and its share of revenue fell from 7.6% to 5.9%. On revenue of RMB 346.4 billion, that 1.7 percentage points equals RMB 5.9 billion — almost exactly the entire gap in operating profit moving from -RMB 0.9 billion to +RMB 4.5 billion, an improvement of RMB 5.4 billion.
+The profit improvement came not from gross margin expansion but from expense contraction. Marketing spend was RMB 20.3 billion, down 24.8% YoY, and its share of revenue fell from 7.6% to 5.9%. On revenue of RMB 346.4 billion, that 1.7pp equals RMB 5.9 billion — almost exactly the entire gap in operating profit moving from -RMB 0.9 billion to +RMB 4.5 billion, an improvement of RMB 5.4 billion.
 
 R&D spend, by contrast, rose 37.7% against the trend to RMB 7.3 billion — evidence this is not indiscriminate cost-cutting but a shift of money from "buying traffic" to "building capability." The direction is right: JD's user growth long ago passed the stage where it was driven by ad spend, and the marginal return on acquisition spending is very low.
 
@@ -68,7 +68,7 @@ But that is also where the cost lies. Marketing expense at 5.9% of revenue is al
 
 ## Tier 3: Food delivery — losses narrow, but the loss ratio deteriorates
 
-New businesses (food delivery, Jingxi, JD Property, Joybuy) generated RMB 7.26 billion of revenue, -47.6% YoY, and an operating loss of RMB 9.85 billion. For comparison, Q2 last year lost RMB 14.78 billion and 2026Q1 lost RMB 10.35 billion. The absolute loss is narrowing, by RMB 500 million in a single quarter.
+New businesses (food delivery, Jingxi, JD Property, Joybuy) generated RMB 7.26 billion of revenue, -47.6% YoY, and an operating loss of RMB 9.85 billion. By comparison, Q2 last year lost RMB 14.78 billion and 2026Q1 lost RMB 10.35 billion. The absolute loss is narrowing, by RMB 500 million in a single quarter.
 
 But the loss ratio rose from 106.7% (14.78 ÷ 13.85) to 135.7% (9.85 ÷ 7.26), because revenue shrank faster than losses. This is not evidence of deteriorating efficiency; it shows that JD food delivery is actively contracting, not improving while expanding. The two paths differ fundamentally in nature: improving while expanding means "the more you do, the more you earn"; improving while contracting means "the more you do, the smaller you get."
 
@@ -76,7 +76,7 @@ Extrapolating at the current slope (about RMB 500 million of narrowing per quart
 
 ## Layer four: cash — the healthiest part of the financial statements
 
-Operating cash flow RMB 37.8 billion, +54.5%; free cash flow RMB 31.8 billion, +44.6%; trailing 12 months RMB 31.4 billion (RMB 10.1 billion a year earlier). In a quarter where a loss-making business is still burning cash, cash can only build this way from two sources: payment terms (supplier payables) and capex compression.
+Operating cash flow RMB 37.8 billion, +54.5%; free cash flow RMB 31.8 billion, +44.6%; trailing 12 months RMB 31.4 billion (RMB 10.1 billion a year earlier). With a loss-making business still burning cash this quarter, cash can only build this way from two sources: supplier payables and capex compression.
 
 Cash and short-term investments on the books RMB 235.1 billion, RMB 9.7 billion above the RMB 225.4 billion at the start of the year.Against a market cap of HKD 280 billion (about RMB 256.9 billion), that cash equals 91.5% of market cap, or about RMB 83.5 per share, roughly HKD 91.
 
@@ -94,8 +94,8 @@ One final comparison that is easy to miss: food delivery lost RMB 9.85 billion, 
 
 - JD.com Q2 and Interim 2026 Results Announcement (2026/08/13)
 - JD.com Q1 2026 Results Announcement (2026/05/11)
-- Wall Street CN, "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
+- Wall Street CN: "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
 - iResearch 2026Q2 food-delivery market blended share (published 2026/08/11, cited via Sina Finance); UBS instant-retail monthly tracker (2026/03)
 - BofA Securities on JD.com (2026/10/13): target price HKD 145, 11x 2026 adjusted P/E. JPMorgan (2026/10/04): HKD 148. Morgan Stanley (2026/10/12): underweight
-- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running to November 14 (100EC.CN, 2026/10/11)
-- Share price, 52-week range and market cap: HKEX daily chart, as of the 26 October 2026 close; total share capital 2.818 billion shares
+- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running through November 14 (100EC.CN, 2026/10/11)
+- Share price, 52-week range and market cap: HKEX daily chart, based on the 26 October 2026 close; total share capital 2.818 billion shares

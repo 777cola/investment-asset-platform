@@ -6,7 +6,7 @@
 
 ## Notes
 
-Expected value: 0.33 × 15% − 0.67 × 22% = -9.8%; HKD 95 scenario: 0.33 × 36% − 0.67 × 7% = +7.2%. Correlation coefficients are qualitative judgments based on common factors, not regression estimates. Position sizing applies to the equity portfolio and excludes cash and bonds.
+Expected value: 0.33 × 15% − 0.67 × 22% = -9.8%; HKD 95 scenario: 0.33 × 36% − 0.67 × 7% = +7.2%. Correlation coefficients are qualitative judgments based on common factors rather than regression estimates. Position sizing applies to the equity portfolio and excludes cash and bonds.
 
 ## Positioning recommendations (by scenario)
 
@@ -17,9 +17,9 @@ Expected value: 0.33 × 15% − 0.67 × 22% = -9.8%; HKD 95 scenario: 0.33 × 36
 | Price trigger · Tier 2 | ≤HKD 88 | 6% (cumulative) | Near the bear case, with downside at HKD 71 and maximum drawdown of 19% |
 | Evidence trigger | Cloud margin held at ≥12% for a second consecutive quarter, with AI losses narrowing QoQ | 8% (cumulative) | If the assumption is confirmed, cloud could command 8x PS |
 | Dual trigger (price + evidence) | ≤95 and cloud margin ≥12% for two consecutive quarters | 10% (cap) | Both the risk-reward ratio and the win rate are improving |
-| Already held | Cost above HKD 130 | Reduced to below 5% | Heavy-asset transition incomplete; unsuitable for a large position |
+| Already held | Cost above HKD 130 | Reduced to below 5% | The heavy-asset transition is incomplete, leaving the stock unsuitable for a large position |
 
-> Position sizing is expressed as a percentage of the equity portfolio. A tier is added only when all trigger conditions are met, with no chasing within the range.
+> Position sizing is expressed as a percentage of the equity portfolio. A tier is added only when all trigger conditions are met; no chasing within the range.
 
 ## Why 0: expected-value arithmetic
 
@@ -31,7 +31,7 @@ At HKD 95, upside is HKD 34 (+36%) and downside HKD 7 (-7%), inverting the payof
 
 ## Position-building discipline: three tranches, no chasing
 
-Tranche one (3%) at HKD 95. That implies a 26% discount to neutral value, close to the bear case of HKD 88; the HKD 71 lower bound (extreme scenario) implies maximum drawdown of 25%. The purpose of this position is to "build a real feel for tracking the name" — only with a position will you read the financials seriously. Tranche two (6%) at HKD 88. This is the bear-case price, equivalent to the market having already priced in "cloud growth decelerating + e-commerce continuing to retreat." Tranche three (8%) after evidence emerges. Add only when two conditions are met — cloud margin ≥12% for two consecutive quarters and AI losses narrowing quarter on quarter — regardless of price.
+Tranche one (3%) at HKD 95. That implies a 26% discount to neutral value, close to the HKD 88 bear case; the HKD 71 lower bound (extreme scenario) implies maximum drawdown of 25%. The position exists to "build a real feel for tracking the name" — only with a position will you read the financials seriously. Tranche two (6%) at HKD 88. That is the bear-case price, equivalent to the market having already priced in "cloud growth decelerating + e-commerce continuing to retreat." Tranche three (8%) after evidence emerges. Add only when two conditions are met — cloud margin ≥12% for two consecutive quarters and AI losses narrowing quarter on quarter — regardless of price.
 
 What "no chasing" means in practice: if the stock rebounds from 95 to 110, do not add; above 120, consider halving tranche one to lock in gains, but keep the base position. All adds carry dual thresholds of "condition + price"; no "chart-based adding."
 
@@ -49,7 +49,7 @@ Two cases for trimming: 1) the stock rises above HKD 150 (close to 88% of the op
 
 Alibaba is highly correlated with Chinese internet stocks as a whole. In 2026 the Hang Seng Tech Index fell more than 25%, Tencent and SMIC more than 30%, and Alibaba, Meituan and Xiaomi more than 20% — evidence that common factors (China asset risk premium, shifts in the AI narrative, USD liquidity) dominate individual stock fundamentals.
 
-Correlation with specific holdings: above 0.7 with Tencent, Meituan, JD.com and Pinduoduo — all Chinese internet, all exposed to the AI narrative; moderate at 0.4–0.5 with Nvidia, TSMC and SK hynix — all exposed to the compute cycle, but Alibaba is a buyer and the others are sellers; below 0.3 with manufacturing names such as CATL and BYD.
+Correlation with specific holdings: above 0.7 with Tencent, Meituan, JD.com and Pinduoduo — all Chinese internet, all exposed to the AI narrative; moderate at 0.4–0.5 with Nvidia, TSMC and SK hynix — all exposed to the compute cycle, though Alibaba is a buyer where the others are sellers; below 0.3 with manufacturing names such as CATL and BYD.
 
 The portfolio implication is clear: if you already hold Tencent or Meituan, cut Alibaba's position cap further to 6%, since the two are essentially the same bet on "Chinese internet + AI." Genuine diversification comes from two other exposures: "compute sellers" (Nvidia, optical modules, memory) and "domestic consumption." If you treat Alibaba as a call option on Chinese AI, do not buy a second option of the same kind in the same account.
 

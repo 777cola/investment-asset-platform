@@ -14,7 +14,7 @@ The probabilities and position recommendations in the Team Lead summary reflect 
 
 ## How to read these five reports
 
-The first four are run independently, with no cross-communication: commercial analysis covers business structure only, financial analysis the three statements only, industry research competition and cycles only, and risk assessment the downside only. The fifth is a synthesis, built specifically to resolve where they conflict.
+The first four run independently, with no cross-communication: commercial analysis covers business structure only, financial analysis the three statements only, industry research competition and cycles only, and risk assessment the downside only. The fifth is a synthesis, built specifically to resolve where they conflict.
 
 The benefit is that it avoids "conclusion first, evidence second"; the drawback is duplication — the same number may appear four times, each time from a different angle. If you read only one, read the risk section; if you read only the conclusions, read the final section of the synthesis.
 
@@ -24,7 +24,7 @@ All four share a common data base: the 2026Q2 earnings report (disclosed 2026/07
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

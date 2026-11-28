@@ -6,13 +6,13 @@
 
 ## Notes
 
-Official account version; data as of the close on November 2, 2026. Sources: Meta 2026Q3 results (October 21, 2026); the October 26 follow-on offering announcement; 21st Century Business Herald; Jiemian News AIX Finance; Wallstreetcn; Everbright Securities overseas technology commentary (October 30, 2026). The dilution calculation and three-scenario valuation are estimates of this report.
+Official account version; data as of the close on November 2, 2026. Sources: Meta 2026Q3 results (October 21, 2026); the October 26 follow-on offering announcement; 21st Century Business Herald; Jiemian News AIX Finance; Wallstreetcn; Everbright Securities overseas technology commentary (October 30, 2026). Dilution calculations and the three-scenario valuation are estimates of this report.
 
 ## Look at three numbers first.
 
 RMB 64.6 billion, RMB 34.9 billion, -RMB 2.1 billion.
 
-Revenue in the third quarter came in at RMB 64.6 billion, up 26% YoY and RMB 1.2 billion ahead of consensus. Quarterly capex reached a record RMB 34.9 billion, up 85.6% YoY. Free cash flow was -RMB 2.1 billion — negative for the first time since the company listed in 2012.
+Third-quarter revenue came in at RMB 64.6 billion, up 26% YoY and RMB 1.2 billion ahead of consensus. Quarterly capex hit a record RMB 34.9 billion, up 85.6% YoY. Free cash flow was -RMB 2.1 billion — negative for the first time since the company listed in 2012.
 
 Read the three together: the company earns plenty, spends plenty, and spends more than it earns. This is not an operating problem — operating cash flow for the same period was RMB 32.79 billion, up 9.3% YoY. Management chose to bury the money in the ground, and what it buried was GPUs and data centers.
 
@@ -26,7 +26,7 @@ Against peers: Google advertising rose 10.6%, Amazon 10.9% and Meta 26%. The sam
 
 ## Seawater: the bill has arrived
 
-Capex of RMB 34.9 billion in the quarter and RMB 83.06 billion cumulative over the first three quarters, against full-year guidance of RMB 135–145 billion. This spending buys GPUs, data centres and twenty-year power purchase agreements; it does not convert into revenue immediately, but from 2027 it converts into depreciation.
+Capex was RMB 34.9 billion in the quarter and RMB 83.06 billion cumulative over the first three quarters, against full-year guidance of RMB 135–145 billion. This spending buys GPUs, data centres and twenty-year power purchase agreements; it does not convert into revenue immediately, but from 2027 it converts into depreciation.
 
 Amortised over five to six years, that adds RMB 20–30 billion of cost a year. Covering it requires RMB 60–70 billion of additional annual revenue—equivalent to growing another 25% on top of this year's base. This year's 27% growth is just enough; at 15% next year, it will not be.
 
@@ -46,17 +46,17 @@ The math, however, needs to be clear. Morgan Stanley estimates that at 25% of th
 
 ## The real turning point: from returning cash to shareholders to asking them for more
 
-On October 21, Meta announced the creation of non-voting Class C shares, effective January 19, 2027 and distributed 1:1 — in substance a two-for-one split. Zuckerberg's 60.6% voting power is unchanged.
+On October 21, Meta announced the creation of non-voting Class C shares, effective January 19, 2027, to be distributed 1:1 — in substance a two-for-one split. Zuckerberg's 60.6% voting power is unchanged.
 
-Five days later the company put the structure to work: USD 25 billion of common stock (priced at USD 625), USD 12.5 billion of mandatory convertible preferred stock with a 6.5% coupon, plus an at-the-market offering of up to USD 60 billion. That totals USD 95 billion, the largest equity raise in the company's history. Nvidia, AMD and Broadcom intend to subscribe up to USD 5 billion in aggregate.
+Five days later the company put the structure to work: USD 25 billion of common stock (priced at USD 625), USD 12.5 billion of mandatory convertible preferred stock with a 6.5% coupon, and an at-the-market offering of up to USD 60 billion. That totals USD 95 billion, the largest equity raise in the company's history. Nvidia, AMD and Broadcom intend to subscribe up to USD 5 billion in aggregate.
 
 Meanwhile, Meta's buybacks were zero in the first nine months of 2026. Over the past seven years it spent USD 20 billion to USD 30 billion a year on buybacks, the most aggressive of the Magnificent Seven. Within a year, it went from "returning USD 30 billion a year to shareholders" to "asking shareholders for USD 95 billion." This is not financial engineering; it is a strategic pivot.
 
 ## So is it expensive now?
 
-Closed at USD 606.73 on November 2, a market cap of USD 1.575 trillion, 21x TTM, down 22% from the September 24 high of USD 777.59.
+Closed at USD 606.73 on November 2, implying a market cap of USD 1.575 trillion and 21x TTM, down 22% from the September 24 high of USD 777.59.
 
-Base case: EPS of USD 28 in 2027 on a 22x multiple gives fair value of USD 620 — essentially in line with the current price. But that is the share count before the equity raise. The USD 37.5 billion already priced in dilutes 2.3%; the USD 60 billion raise, if fully used, dilutes another 3.9%, for 6% in total. Post-dilution EPS is USD 26.3; at the same 22x, fair value is USD 580.
+Base case: EPS of USD 28 in 2027 on a 22x multiple gives fair value of USD 620 — essentially in line with the current price. That, however, is the share count before the equity raise. The USD 37.5 billion already priced in dilutes 2.3%; the USD 60 billion raise, if fully used, dilutes another 3.9%, for 6% in total. Post-dilution EPS is USD 26.3; at the same 22x, fair value is USD 580.
 
 In other words, buying at the current price implies an expected return of negative 4%, against 32% downside (USD 410 in the bear case). The risk/reward does not work, no matter how good the company is.
 
@@ -68,9 +68,9 @@ Two triggers would make us buyers: 2027 expense growth guidance coming in below 
 
 ## Sources
 
-- Meta Platforms Q3 2026 earnings: released after the close on 2026/10/21
+- Meta Platforms Q3 2026 results: due after the close on 2026/10/21
 - 21st Century Business Herald, "Meta Bets Tomorrow on Muse—Do the AI Numbers Add Up?" (October 22, 2026)
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
-- Cailianshe key takeaways from Meta's earnings call, October 21, 2026
+- Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
 - Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)

@@ -10,14 +10,14 @@ Eight long-form pieces cover eight facets of a single study. All data are based 
 
 ## Reading order for the eight articles
 
-Suggested reading order: first break down (01 Cognitive Reset), then build up (02–03 Business and Moat), then verify with numbers (04 Financial Truth), and finally close on four dimensions—industry, people, risk, and decision.Each piece stands alone, but only together do they form a complete argument.
+Suggested reading order: start with the breakdown (01 Cognitive Reset), then build up (02–03 Business and Moat), then test the thesis against the numbers (04 Financial Truth), and close on four dimensions—industry, people, risk and decision.Each piece stands alone, yet only together do they form a complete argument.
 
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

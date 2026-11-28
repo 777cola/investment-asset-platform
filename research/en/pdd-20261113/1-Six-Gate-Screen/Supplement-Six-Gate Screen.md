@@ -6,16 +6,16 @@
 
 ## Notes
 
-The six-gate score uses the working-paper basis (9/8/6/4/9/6, total 42/60). Market cap = USD 78.97 × 1.423 billion ADSs = USD 112.4 billion, or RMB 798 billion at 7.1. Cash and short-term investments were RMB 456.4 billion as of 30 June 2026 (RMB 422.3 billion at end-2025). Cash-adjusted market cap of RMB 341.6 billion ÷ 2026 consensus adjusted net profit of RMB 99.5 billion = 3.43x. 2026H1 adjusted net profit of RMB 42.59 billion = Q1 RMB 14.1 billion + Q2 RMB 28.49 billion. Net margin 24.2% = 271.8 ÷ 1,123.6 (GAAP). JD comparison data are from its 2026Q2 results (12 August 2026). Bear/base/bull target prices of USD 66/99/128 are unchanged from the three-scenario valuation in the working paper.
+The six-gate score uses the working-paper basis (9/8/6/4/9/6, total 42/60). Market cap = USD 78.97 × 1.423 billion ADSs = USD 112.4 billion, or RMB 798 billion at 7.1. Cash and short-term investments stood at RMB 456.4 billion as of 30 June 2026 (RMB 422.3 billion at end-2025). Cash-adjusted market cap of RMB 341.6 billion ÷ 2026 consensus adjusted net profit of RMB 99.5 billion = 3.43x. 2026H1 adjusted net profit of RMB 42.59 billion = Q1 RMB 14.1 billion + Q2 RMB 28.49 billion. Net margin 24.2% = 271.8 ÷ 1,123.6 (GAAP). JD comparison data are from its 2026Q2 results (12 August 2026). Bear/base/bull target prices of USD 66/99/128 are unchanged from the three-scenario valuation in the working paper.
 
 ## Six-gate score (10 points each, 60 maximum)
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
-| Gate One: Circle of Competence | Through | 9/10 | Low-price e-commerce: white-label supply undercuts on price, social fission drives user acquisition, commissions and advertising monetise — the whole story in three lines |
-| Stage Two: A Good Business | Passed | 8/10 | Gross margin 57.3%, net margin 24.2%, negligible fixed assets: an asset-light rent-collection model |
+| Gate One: Circle of Competence | Through | 9/10 | Low-price e-commerce: white-label supply competes on price, social fission drives user acquisition, and commissions and advertising monetise the model — the whole story in three lines |
+| Stage Two: A Good Business | Passed | 8/10 | Gross margin 57.3%, net margin 24.2% and negligible fixed assets: an asset-light rent-collection model |
 | Stage Three: Moat | Questionable | 6/10 | Low-price positioning is real, but it rests on two premises: duty-free cross-border small parcels and low-price white-label supply |
-| Gate 4: Management | Questionable | 4/10 | RMB 456.4 billion of cash, with no dividend or buyback for five years and no explanation of how it will be deployed |
+| Gate 4: Management | Questionable | 4/10 | RMB 456.4 billion of cash, no dividend or buyback in five years, and no explanation of how it will be deployed |
 | Level 5: Margin of safety | Through | 9/10 | Core business trades at 3.4x P/E after deducting cash; even the bear case leaves 17% downside |
 | Level Six: Discipline | Through | 6/10 | The buy thesis can be verified with quarterly data; the timing of cash returns to shareholders cannot |
 | Comprehensive | Through | 42/60 | Cheap business, but management does not return capital to shareholders: buyable, with the position capped at 3% |
@@ -24,21 +24,21 @@ The six-gate score uses the working-paper basis (9/8/6/4/9/6, total 42/60). Mark
 
 ## First, a quick calculation: what is this price pricing in?
 
-Pinduoduo closed at USD 78.97 on November 13, 2026, implying a market cap of roughly USD 112.4 billion. On the same basis, cash and short-term investments stood at RMB 456.4 billion which, at an exchange rate of 7.1, equates to RMB 456.4 billion against a market cap of about RMB 798 billion. In other words, 57% of what you pay is cash; the remaining 43% is the business.
+Pinduoduo closed at USD 78.97 on November 13, 2026, implying a market cap of roughly USD 112.4 billion. On the same basis, cash and short-term investments of RMB 456.4 billion, converted at an exchange rate of 7.1, equate to RMB 456.4 billion against a market cap of about RMB 798 billion. In other words, 57% of what you pay is cash; the remaining 43% is the business.
 
 The business piece: non-GAAP net profit was RMB 107.3 billion in 2025 and RMB 42.59 billion in 1H26. Sell-side consensus puts full-year 2026 adjusted net profit at about RMB 99.5 billion. RMB 341.6 billion buys RMB 99.5 billion of profit, or 3.4x. The six gates must answer one question: if it is this cheap, why is no one grabbing it.
 
 ## Stage one, stage two: understandable, and genuinely a good business
 
-Pinduoduo's model is straightforward: aggregate goods from white-label factories, draw users in on low prices, then monetise merchants through advertising fees and commissions. It holds no inventory, runs no warehouses and employs no couriers. Gross margin was 57.3% in 2026Q2, net margin 24.2%, and operating cash flow reached RMB 25.7 billion in a single quarter.
+Pinduoduo's model is simple: aggregate goods from white-label factories, pull users in on low prices, then monetise merchants through advertising fees and commissions. It holds no inventory, runs no warehouses and employs no couriers. Gross margin was 57.3% in 2026Q2, net margin 24.2%, and operating cash flow reached RMB 25.7 billion in a single quarter.
 
 That structure is an order of magnitude better than JD.com's. JD.com reported 2026Q2 revenue of RMB 346.4 billion, net profit attributable to shareholders of RMB 7.1 billion and a net margin of 2%. Both sell goods, but Pinduoduo earns from merchants while JD.com earns the spread. The second gate scores 8 points; the two points deducted reflect that this business's profit depends heavily on merchants remaining willing to spend on advertising on the platform.
 
 ## The third gate: the moat rests on customs' tacit consent, so only 6 points
 
-The low-price mindset is real. Taobao and JD.com spent three years and RMB 10 billion in subsidies without winning it back; Douyin diverted traffic through content, capturing time rather than price-comparison occasions. The direct link to industrial-belt factories is real too — that is what lets Pinduoduo cut prices while sustaining a 57% gross margin.
+The low-price mindset is real. Taobao and JD.com spent three years and RMB 10 billion in subsidies without winning it back, while Douyin captured time rather than price-comparison occasions by diverting traffic through content. The direct link to industrial-belt factories is real too — it is what lets Pinduoduo cut prices while sustaining a 57% gross margin.
 
-The problem is that this moat rests on two external preconditions. The first is the US de minimis exemption: de minimis was fully suspended in August 2025, and on 8 October 2026 CBP issued a proposed rule bringing all low-value shipments under USD 2,500 into stricter declaration and bond requirements, with comments open until 7 December. The second is the EU, which scrapped the EUR 150 exemption on 1 July and added a flat EUR 3 duty per product category, with a further EUR 2 handling fee per category from 1 November.With both preconditions removed at once, the moat was not dug open by competitors — it was dug open by customs.
+The problem is that this moat rests on two external preconditions. The first is the US de minimis exemption: de minimis was fully suspended in August 2025, and on 8 October 2026 CBP issued a proposed rule bringing all low-value shipments under USD 2,500 into stricter declaration and bond requirements, with comments open until 7 December. The second is the EU, which scrapped the EUR 150 exemption on 1 July and added a flat EUR 3 duty per product category, with a further EUR 2 handling fee per category from 1 November.With both preconditions removed at once, the moat was not breached by competitors — it was breached by customs.
 
 ## Gate 4: Management is the only source of a discount on this business
 
@@ -72,7 +72,7 @@ Four things to verify, ranked by importance:
 - Economic Observer: "Pinduoduo Q2 2026 revenue RMB 112.36 billion, up 8% YoY" (August 25, 2026)
 - Gelonghui China Concept Research Institute, "PDD Holdings 2Q26 Update Report" (2026/8/25)
 - Shenwan Hongyuan, "PDD 26Q2 profit above expectations" (2026/8/25); Soochow Securities, "Earnings forecast cut to RMB 99.50 billion" (2026/8/29)
-- AMZ123: "US Customs announces tighter rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)
+- AMZ123: "US Customs tightens rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)
 - Yahoo Finance, "Europe Wants €6 Billion From Cheap Parcels" (November 7, 2026; notes the share price at the time of USD 83, 7.2x forward P/E, and Q3 results expected in late November)
-- East Money Pinduoduo stock page: 1.423 billion ADSs (as of 2026/11/24)
+- East Money Pinduoduo stock page: 1.423 billion ADSs as of 2026/11/24
 - Share price vs 52-week range: batchdata daily data (as of the 13 November 2026 close)

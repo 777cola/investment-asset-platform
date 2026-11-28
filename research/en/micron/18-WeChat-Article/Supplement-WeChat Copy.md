@@ -2,7 +2,7 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion (on a rough estimate of 1.13 billion shares)
+- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
@@ -10,11 +10,11 @@ Ready-to-publish WeChat copy, reproducible as is. Two headlines are supplied for
 
 ## Title and alternatives
 
-Main headline: "85% gross margin at 6.5x P/E: too cheap to be real" Alternative 1: "Micron earned USD 28.2 billion and the market gives it just 6x P/E — why" Alternative 2: "The memory super-cycle: gross margins above Nvidia's, yet the market is discounting the stock" Summary (WeChat intro box): A USD 41.4 billion quarter, a 6.5x valuation, and something no one in the memory industry has ever done.
+Main headline: "85% gross margin at 6.5x P/E: too cheap to be real" Alternative 1: "Micron earned USD 28.2 billion and the market gives it just 6x P/E — why" Alternative 2: "The memory super-cycle: gross margins above Nvidia's, yet the market is discounting the stock" Summary (WeChat intro box): a USD 41.4 billion quarter, a 6.5x valuation, and something no one in the memory industry has ever done.
 
 ## Body
 
-Three numbers to start.
+Three numbers to start with.
 
 First: USD 41.46 billion. That is Micron's revenue for the third quarter of fiscal 2026, up 346% YoY and 74% QoQ — a record high for the fifth consecutive quarter. The top end of company guidance was USD 34.3 billion; the actual came in USD 7.9 billion above it.
 
@@ -26,11 +26,11 @@ Put the three together and anyone's first reaction is: this makes no sense — e
 
 ## What was left out is the "denominator"
 
-The market is not blind. The 6.5x denominator is earnings at an 84.9% gross margin — a margin that is not normal but a cyclical extreme.
+The market is not blind. That 6.5x denominator is earnings at an 84.9% gross margin — a margin that is not normal but a cyclical extreme.
 
 Micron's own disclosure breaks it down: DRAM shipments rose only "low single digits" QoQ this quarter while prices rose just over 60%; NAND shipments rose mid single digits while prices rose about 85%. In other words, absent the price increases, revenue this quarter would have been roughly USD 25 billion, not 41.4 billion. The extra 15-plus billion was entirely price.
 
-Prices rose because of shortages, and the shortages stem from AI data centres' need for HBM, which consumes a large share of wafer capacity — on the same wafer, HBM bit output is only one-third to one-half that of ordinary DRAM — leaving ordinary DRAM short as well. In 2026Q1, DRAM contract prices rose 90% to 95% YoY, and HBM more than 200%.
+Prices rose on shortages, and the shortages stem from AI data centres' need for HBM, which consumes a large share of wafer capacity — on the same wafer, HBM bit output is only one-third to one-half that of ordinary DRAM — leaving ordinary DRAM short as well. In 2026Q1, DRAM contract prices rose 90% to 95% YoY, and HBM more than 200%.
 
 So 6.5x is not the market making a mistake; it is the market saying: I know this profit is unsustainable. Swap in a mid-cycle 45% gross margin and the same share price implies 24x to 28x — not cheap at all.
 
@@ -64,7 +64,7 @@ If you hold no position, wait for one of two signals: the stock falls back below
 
 ## One final counterpoint.
 
-On September 22, Michael Burry said he had significantly increased his short position in Micron. His reasoning: this round of DRAM tightness is not a genuine demand surge but a supply gap created by three players shifting capacity to HBM. Once HBM capacity catches up, ordinary DRAM flips to oversupply in an instant.
+On September 22, Michael Burry said he had significantly increased his short position in Micron. His reasoning: this round of DRAM tightness reflects not a genuine demand surge but a supply gap opened up by three players shifting capacity to HBM. Once HBM capacity catches up, ordinary DRAM flips to oversupply in an instant.
 
 The argument is not necessarily right, but it is worth hearing. Bulls and bears are working from the same data set; the only disagreement is how long this shortage can last. My judgment: fundamentals hold up through the first half of 2027, while the share price may peak earlier, in 2026Q4 to 2027Q1.
 
@@ -72,10 +72,10 @@ So my conclusion is "hold, do not add" — not because the business is poor, but
 
 ## Sources
 
-- Micron FY2026 Q3 results and earnings call (after the close on 2026/06/24)
+- Micron FY2026 Q3 results and earnings call, after the close on 2026/06/24
 - Chip Insight, "Micron gross margin climbs to 85%; USD 100bn of long-term contracts locked in through 2030" (2026/06/25)
 - TrendForce: Micron fiscal Q3 revenue well above consensus (2026/06/25)
 - Jinshi Data, "After Micron Surged 226%, Wall Street Starts Reworking Its Math" (2026/09/16)
-- Counterpoint Research: Q2 2026 global HBM market share (2026/09/02)
+- Counterpoint Research: global HBM market share, Q2 2026 (2026/09/02)
 - Micron to report FY2026 fourth-quarter results on 2026/09/30 (2026/08/25)
 - Share price vs 52-week range: batchdata daily data (as of the September 25, 2026 close)

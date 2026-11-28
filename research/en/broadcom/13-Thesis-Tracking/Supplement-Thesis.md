@@ -2,17 +2,17 @@
 
 - Research date：2026/10/02
 - Price：355.14 USD
-- Market cap：About USD 1.69 trillion (rough estimate on 4.77 billion shares)
+- Market cap：Roughly USD 1.69 trillion (based on 4.77 billion shares)
 
 ## Notes
 
-The six assumptions were selected because each can be verified from public data within a single quarter and each bears directly on valuation. Assumptions excluded on those grounds include "ASICs will replace GPUs" (a ten-year trend, not verifiable quarterly) and "Hock Tan will keep making acquisitions" (unpredictable). Customer deployment data are drawn from the company's account of customer plans; customers have not publicly confirmed them. The RMB 70 billion EBITDA figure is a rough calculation (Non-GAAP operating profit plus estimated depreciation and amortisation).
+Each of the six assumptions was chosen because it can be verified from public data within a single quarter and bears directly on valuation. Assumptions excluded on those grounds include "ASICs will replace GPUs" (a ten-year trend, not verifiable quarterly) and "Hock Tan will keep making acquisitions" (unpredictable). Customer deployment data are drawn from the company's account of customer plans; customers have not publicly confirmed them. The RMB 70 billion EBITDA figure is a rough calculation (Non-GAAP operating profit plus estimated depreciation and amortisation).
 
 ## Core assumptions and validation status
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| FY27 AI revenue reaches USD 115 billion | FY26Q3 revenue came in at RMB 16.7 billion, with Q4 guidance of RMB 21.7 billion and FY26 full-year revenue of RMB 58 billion | Quarterly AI revenue; Q1 FY27 guidance | Unverified (first verified on 12/9) |
+| FY27 AI revenue reaches USD 115 billion | FY26Q3 revenue was RMB 16.7 billion, with Q4 guidance of RMB 21.7 billion and FY26 revenue of RMB 58 billion | Quarterly AI revenue; Q1 FY27 guidance | Unverified (first verified on 12/9) |
 | Non-GAAP gross margin no lower than 71% | Q3 75.0%, Q4 guidance 73%, down from 78% over four quarters | Quarterly gross margin and mix commentary | Under review (unfavorable trend) |
 | Limited, disclosable exposure to local government financing vehicles | No disclosure; BofA estimates USD 370 billion of senior debt by mid-2029 | Earnings footnotes / earnings call Q&A | Unverified (unfavorable) |
 | Top six customers' capex to keep growing in 2027 | Anthropic 1→5GW (2027), OpenAI 1.3GW, Meta 3GW cumulative | Customer capex guidance and power-on schedule | Partially validated |
@@ -35,13 +35,13 @@ The six assumptions were selected because each can be verified from public data 
 
 ## Three things verified: the business fundamentals are sound
 
-Three things now stand validated: software revenue, net debt ratio and customer capex. Software revenue came in at RMB 8.75 billion, up 30% YoY, showing that the VMware subscription conversion has not driven customers away; net debt/EBITDA is 0.85x, with USD 59.6 billion of debt no burden against USD 70 billion of EBITDA; and customer deployment plans are being revised upward, with Anthropic rising from 1GW to 5GW and OpenAI targeting 1.3GW.
+Three things are now validated: software revenue, net debt ratio and customer capex. Software revenue came in at RMB 8.75 billion, up 30% YoY, showing that the VMware subscription conversion has not driven customers away. Net debt/EBITDA is 0.85x, with USD 59.6 billion of debt no burden against USD 70 billion of EBITDA. And customer deployment plans are being revised upward, with Anthropic rising from 1GW to 5GW and OpenAI targeting 1.3GW.
 
 What these three validations mean: Broadcom is not a company betting on the future; its current cash flow and customer relationships are already enough to support an 18x valuation. Even if AI revenue falls short, software plus non-AI semiconductors is a USD 52 billion business that can hold the floor.
 
 ## Two observations: gross margin and AI revenue
 
-Gross margin is the line to watch most closely. Q3 came in at 75.0% and Q4 guidance is 73%, down from 78% four quarters ago — a one-way trend. The assumption is "no lower than 71%", on the logic that XPU hardware gross margin is low but will not fall below 55%, while software gross margin of 90% lifts the blended figure.
+Gross margin is the line to watch. Q3 came in at 75.0% and Q4 guidance is 73%, down from 78% four quarters ago — a one-way trend. We assume "no lower than 71%", on the logic that XPU hardware gross margin is low but will not fall below 55%, while software gross margin of 90% lifts the blended figure.
 
 The AI revenue line of RMB 115 billion is harder to verify because it depends on customers. Current evidence is Q4 guidance of RMB 21.7 billion (RMB 86.8 billion annualized) plus customer deployment plans.Getting from RMB 86.8 billion to RMB 115 billion requires +32% — not unachievable, but it needs both the Anthropic and OpenAI projects to ramp at the same time.
 
@@ -57,17 +57,17 @@ How to handle it: make this a "veto item" — until it is disclosed, position si
 
 ## Falsification conditions: when this thesis is invalidated
 
-In an investment thesis the assumptions matter less than the falsification conditions. Broadcom has four:
+In an investment thesis, the falsification conditions matter more than the assumptions. Broadcom has four:
 
-- FY27 AI revenue guidance cut by more than 15% (from RMB 115 billion to below RMB 98 billion), signalling customers are cutting orders;
+- FY27 AI revenue guidance cut by more than 15% (from RMB 115 billion to below RMB 98 billion), signalling that customers are cutting orders;
 
 - Non-GAAP gross margin below 70% for two consecutive quarters, signalling a loss of pricing power rather than a mix issue;
 
-- The first default on the financing platform, or guarantees returning to the balance sheet, signalling the worst case has begun to materialise;
+- The first default on the financing platform, or guarantees returning to the balance sheet, signalling that the worst case has begun to materialise;
 
 - A single large customer (Google or Meta) publicly confirms it has awarded its next-generation project to a second supplier.
 
-If any one of these occurs, the thesis is void and valuation is no longer discussed.All four can be verified through public information; no guesswork is required.
+If any one of these occurs, the thesis is void and valuation is no longer discussed. All four can be verified through public information; no guesswork is required.
 
 Conversely, if none of the four occurs by 2027, the thesis upgrades from "watch" to "buy" — not because the stock has risen, but because time has proven the risk does not exist. That is how a watchlist works: trade time for certainty, not price. A watchlist is not a list of "waiting to buy" — it is a list of "waiting to judge."
 
@@ -77,5 +77,5 @@ Conversely, if none of the four occurs by 2027, the thesis upgrades from "watch"
 - Yicai: Broadcom guides AI revenue to double for a second straight fiscal year, yet the stock closed lower (2026/09/03)
 - Sinolink Securities reiterates Buy on Broadcom (2026/09/04)
 - Understanding the AI Era: "Broadcom's AI Chip Orders Surge, So Why Does the Stock Keep Falling" (2026/09/16)
-- Securities Star, "Revenue Surges 86%, AI Revenue Up 221%, So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
+- Securities Star, "Revenue Surges 86%, AI Revenue Up 221% — So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
 - Share price vs. 52-week range: batchdata daily data (as of the October 2, 2026 close)

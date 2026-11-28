@@ -6,7 +6,7 @@
 
 ## Notes
 
-Xiaomi (1810.HK) — WeChat version. Title and structure adjusted for the platform. Target prices are scenario estimates, not investment advice.
+Xiaomi (1810.HK) — WeChat edition. Title and structure adapted for the platform. Target prices are scenario estimates, not investment advice.
 
 ## Title and lead
 
@@ -30,7 +30,7 @@ A side note: Transsion and Honor also saw gross margins decline over the same pe
 
 The most underappreciated line in the earnings report: the smart EV segment turned a quarterly operating profit for the first time.
 
-The numbers: 108,800 units delivered, roughly flat year on year; revenue of about RMB 22.9 billion, -19% year on year; average selling price down from RMB 260,000 to RMB 211,000. A 19% price cut bought breakeven.
+The numbers: 108,800 units delivered, roughly flat YoY; revenue of about RMB 22.9 billion, -19% YoY; average selling price down from RMB 260,000 to RMB 211,000. A 19% price cut bought breakeven.
 
 That profit has two possible sources. One is scale: annual supply-chain cost-downs landed and utilization at the Phase 2 plant rose, so per-unit costs genuinely fell. The other is expense normalization — one-off store and capacity provisions in the second quarter did not repeat in the third. My read is half and half, so watch two consecutive quarters: if it stays profitable in the fourth quarter, it is a business; if it swings back to a loss, it is a numbers game.
 
@@ -38,17 +38,17 @@ The next catalyst is Pengcheng. The extended-range SUV locked more than 70,000 o
 
 ## III. Is 32x expensive?
 
-At HKD 26.60, the market cap of HKD 685 billion equates to 32x annualised Q3 net profit of RMB 19.5 billion.
+At HKD 26.60, the HKD 685 billion market cap equates to 32x annualised Q3 net profit of RMB 19.5 billion.
 
-32x is an awkward multiple. It is not cheap — Apple trades at 33x on the same basis, but Apple's gross margin is 46% versus Xiaomi's 20.2%. Nor is it absurdly expensive — the stock has already fallen 38%, so some of the froth has been squeezed out.
+32x is an awkward multiple. Not cheap — Apple trades at 33x on the same basis, but its gross margin is 46% versus Xiaomi's 20.2%. Nor absurdly expensive — the stock has already fallen 38%, so some of the froth has been squeezed out.
 
 Three scenarios: bear case HKD 12.2 (memory prices rise for another year, autos swing back to a loss, -54%); base case HKD 23.2 (memory rolls over in H2 2027, autos sell 480,000 units a year, -13%); bull case HKD 36.2 (memory peaks early, Pengcheng ramps, Europe launch, +36%). Weighted, that gives HKD 23.7, 11% below the current price.
 
-That is precisely why I would not buy now: the upside requires three things to go right at once; the downside requires only one to go wrong. The risk-reward is asymmetric — and asymmetric in the wrong direction.
+Which is precisely why I would not buy now: the upside requires three things to go right at once; the downside requires only one to go wrong. The risk-reward is asymmetric — and asymmetric in the wrong direction.
 
 ## IV. When to buy
 
-Two signals, either of which is sufficient to start building a position:
+Two signals, either sufficient on its own to start building a position:
 
 - The stock falls below HKD 23, equivalent to 21x 2027 earnings, at which point risk-reward turns symmetric;
 
@@ -70,9 +70,9 @@ The right stance is to respect the capabilities and wait for a respectful price.
 
 - Xiaomi Corporation Q3 2026 results announcement (HKEX, released after market close on 24 November 2026)
 - Xiaomi 2026Q3 Earnings Call Transcript (2026/11/24, remarks by Lu Weibing and Alain Lam)
-- Yicai: Xiaomi Q3 revenue RMB 107.2bn, adjusted net profit RMB 4.88bn (2026/11/25)
-- Cailianshe: Memory price rises squeeze smartphone gross margin; Xiaomi EV delivers first quarterly profit (2026/11/25)
+- Yicai: Xiaomi Q3 revenue RMB 107.2bn; adjusted net profit RMB 4.88bn (2026/11/25)
+- Cailianshe: memory price inflation squeezes smartphone gross margin; Xiaomi EV posts first quarterly profit (2026/11/25)
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741 billion shares, based on the share capital disclosed in the company's Q3 2026 announcement
+- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement

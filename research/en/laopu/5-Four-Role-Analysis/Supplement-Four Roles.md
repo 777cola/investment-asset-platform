@@ -10,9 +10,9 @@ Five pages: Business (Duan Yongping), Financials (Buffett), Industry (Munger), R
 
 ## Sources
 
-- Laopu Gold 2026 interim results announcement (2026/08/24, HKEX disclosure)
-- Laopu Gold 2026 Interim Report: inventory and cash flow data (disclosed 22 September 2026)
+- Laopu Gold 2026 interim results announcement (24 August 2026, HKEX disclosure)
+- Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
-- Zhitong Finance: Gold surges more than 4% in a single session; Laopu rebounds (2026/10/09)
+- Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
 - Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

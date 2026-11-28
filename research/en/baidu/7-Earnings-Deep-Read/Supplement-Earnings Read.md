@@ -49,7 +49,7 @@ Sources: Baidu 2026Q3 results (2026/11/16); The Paper, "Li Yanhong: AI cloud inv
 | Cash and investments | RMB 276.6 billion | Company basis, including long-term investments |
 | Total share capital | Approximately 2.64 billion shares | Class A/B combined, 1 ADS = 8 shares |
 
-> D&A is a derived figure: the company does not disclose it in the summary, and it differs slightly depending on whether amortisation of right-of-use assets is included. Free cash flow does not deduct capitalised R&D.
+> D&A is a derived figure: the company does not disclose it in the summary, and it varies slightly depending on whether amortisation of right-of-use assets is included. Free cash flow does not deduct capitalised R&D.
 
 ## Profit bridge: gross profit to operating profit (2026Q3, RMB billion)
 
@@ -62,19 +62,19 @@ Sources: Baidu 2026Q3 results (2026/11/16); The Paper, "Li Yanhong: AI cloud inv
 | Other items (derived as residual) | Approximately +0.2 | Including asset impairment, government subsidies and other income; not verified line by line |
 | Operating profit | 6.3 | Profit margin 2.0% |
 
-> Other items are a balancing figure (6.3 − 6.07), used only to reconcile the total rather than representing any individual line item; the company did not disclose them individually in the summary.
+> Other items are a balancing figure (6.3 − 6.07) used only to reconcile the total, not a representation of any individual line item; the company did not disclose them separately in the summary.
 
 ## Layer one: revenue mix — four curves, only one rising
 
-The RMB 30.807 billion splits into four blocks: online marketing RMB 11.9 billion (-22%), AI cloud RMB 8.2 billion (+94%), AI applications RMB 2.6 billion (flat) and AI-native marketing RMB 2.4 billion (-15%). Together they total RMB 25.1 billion, matching "general business RMB 25.0 billion"; the remaining roughly RMB 5.8 billion is consolidated businesses such as iQIYI.
+The RMB 30.807 billion breaks into four blocks: online marketing RMB 11.9 billion (-22%), AI cloud RMB 8.2 billion (+94%), AI applications RMB 2.6 billion (flat) and AI-native marketing RMB 2.4 billion (-15%). These total RMB 25.1 billion, matching "general business RMB 25.0 billion"; the remaining roughly RMB 5.8 billion is consolidated businesses such as iQIYI.
 
 Structure is more telling than the total. Advertising is 39% of revenue, down more than 30 points from over 70% three years ago, while AI cloud is 27%, versus a single-digit share three years ago.The centre of gravity in revenue has shifted from "selling intent" to "selling compute" — the single most important takeaway from this earnings report, and far more important than the -1.1% headline.
 
 One further detail deserves attention: AI-native marketing came in at RMB 2.4 billion, -15% YoY. This is the company's own definition of "advertising in the AI era," and it is falling too — evidence that the new ad format has yet to find a scalable vehicle, and the most direct evidence against an inflection point in the advertising business.
 
-## Second layer: gross profit and costs — gross margin down to 35.4%
+## Second layer: gross profit and costs — gross margin falls to 35.4%
 
-Cost of sales rose 9% YoY to RMB 19.9 billion, growing against the tide in a quarter when revenue fell 1.1% and directly compressing gross margin to 35.4% (our calculation). Management is blunt on the drivers: higher cloud business costs and traffic acquisition costs.
+Cost of sales rose 9% YoY to RMB 19.9 billion, moving against the tide in a quarter when revenue fell 1.1% and directly compressing gross margin to 35.4% (our calculation). Management is blunt on the drivers: higher cloud business costs and traffic acquisition costs.
 
 One item warrants quantification: depreciation and amortisation of about RMB 2.8 billion (derived: adjusted EBITDA 45 less adjusted operating profit 17), equal to 9% of revenue. That RMB 2.8 billion is the bill for the past two years of capex, and it is rigid — purchased cards are depreciated over three to five years, leased machine rooms incur rent. Capex was RMB 11.4 billion in Q2 and RMB 7.3 billion in Q3; these numbers will convert into depreciation over the next 8–12 quarters.
 
@@ -84,7 +84,7 @@ One cost line is easily overlooked: traffic acquisition costs. Cost of sales ros
 
 ## Tier 3: Cost and profit — RMB 1.5 billion of savings to defend a 2% margin
 
-Cost is the one thing this quarter was managed well: sales and administrative expenses came in at RMB 5.5 billion, down 17% YoY, and R&D at RMB 4.8 billion, down 7% YoY. Together the two saved roughly RMB 1.5 billion YoY, exactly offsetting the pressure from cost of sales, up 9%. The result is an operating margin still held at 2.0%.
+Cost was the one thing managed well this quarter: sales and administrative expenses came in at RMB 5.5 billion, down 17% YoY, and R&D at RMB 4.8 billion, down 7% YoY. Together the two saved roughly RMB 1.5 billion YoY, exactly offsetting pressure from cost of sales, up 9%. The result is an operating margin still held at 2.0%.
 
 But this profit is squeezed out, not earned. R&D down 7% is a danger signal in the AI race — peers are raising R&D, Baidu is cutting. The 17% decline in sales and administrative expenses looks more like the product of layoffs and organisational contraction. There is at most another year or two of room to shift costs around; after that, either revenue picks up or margins keep falling.
 
@@ -100,7 +100,7 @@ The asset side remains the hardest part of the whole piece: cash and investments
 
 But "the safety cushion is thinning" is real. Annualising this quarter's -RMB 4.5 billion free cash flow gives RMB 18 billion consumed per year; RMB 276.6 billion would last fifteen years—not dangerous, but it shows that "the cash is always there" is an illusion. This is also why the SOTP takes net cash at only RMB 160 billion rather than RMB 276.6 billion.
 
-## Profit bridge: how did gross profit fall from RMB 10.9 billion to RMB 630 million?
+## Profit bridge: what drove gross profit down from RMB 10.9 billion to RMB 630 million?
 
 Laying the income statement out on a single line is more revealing than reading each number in isolation. Gross profit of RMB 10.907 billion, less selling and administrative expenses of RMB 5.5 billion and R&D of RMB 4.8 billion, leaves just RMB 607 million; add other items of about RMB 20 million and operating profit comes to RMB 630 million. In other words, expenses absorbed 94% of gross profit.
 
@@ -111,9 +111,9 @@ This is also why "non-GAAP net profit of RMB 2.395 billion" warrants caution: it
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

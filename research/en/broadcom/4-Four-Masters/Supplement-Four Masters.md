@@ -2,7 +2,7 @@
 
 - Research date：2026/10/02
 - Price：355.14 USD
-- Market cap：About USD 1.69 trillion (rough estimate on 4.77 billion shares)
+- Market cap：Roughly USD 1.69 trillion (based on 4.77 billion shares)
 
 ## Notes
 
@@ -12,13 +12,13 @@ Valuation and basis: FY27 consensus EPS of USD 19.38 (LSEG), against which the c
 
 | Scenario | Core assumptions | Target price | Relative to current |
 |---|---|---|---|
-| Pessimistic | AI revenue reaches only USD 85 billion, the financing platform is in trouble, and FY27 EPS of USD 15 puts the stock on 15x | $225 | -37% |
+| Pessimistic | AI revenue reaches just USD 85 billion, the financing platform is under strain, and FY27 EPS of USD 15 leaves the stock trading on 15x | $225 | -37% |
 | Neutral | FY27 AI revenue of USD 115 billion delivered, EPS USD 19.4, at 20x | $388 | +9% |
-| Optimistic | Networking chips beat consensus, software steady at 30% growth, EPS USD 21, 24x | $504 | +42% |
+| Optimistic | Networking chips beat consensus; software steady at 30% growth; EPS USD 21, 24x | $504 | +42% |
 
 > Valuation: we apply a 15–24x range to FY2027 consensus EPS of USD 19.38; the bear case uses the USD 15 EPS cut in this report. At USD 355.14 the shares trade on 18.3x. Target price is on a 12-month horizon.
 
-## Duan Yongping: A business where "customers can't switch away" — but there are only six of them
+## Duan Yongping: a business where "customers can't switch away" — but there are only six of them
 
 Duan Yongping asks only three questions of a company: is the business model good, can I understand it, and is the price right. Broadcom passes the first two.
 
@@ -56,7 +56,7 @@ He would, however, flag the cyclicality: ASIC demand rests on the capex of six c
 
 Three scenarios side by side: 37% downside, 42% upside, 9% neutral. The range is roughly symmetric; the probabilities are not.
 
-The upside case needs six things to hold at once: FY27 AI revenue of RMB 115 billion delivered, six customers spending as planned, gross margin held at 71%, software not decelerating, the financing platform not blowing up, and the market willing to pay 20x. The downside case needs only one of them to fail.
+The upside case requires six things to hold simultaneously: FY27 AI revenue of RMB 115 billion delivered, six customers spending as planned, gross margin held at 71%, software not decelerating, the financing platform not blowing up, and the market willing to pay 20x. The downside case requires only one of them to fail.
 
 On expected value: weighted 25%/50%/25%, the target price is about USD 351, essentially the current price. That is the mathematical meaning of "watch"—not bearish, just no positive expectancy.
 
@@ -68,7 +68,7 @@ One gap runs through all four analyses: nobody can say where the gross margin fl
 
 What is known: FY25Q4 78%, FY26Q2 77.1%, FY26Q3 75.0%, FY26Q4 guidance 73%. On the AI revenue path of RMB 58 billion in FY26 and RMB 115 billion in FY27, the XPU mix will keep rising and so will the HBM cost share, so 73% is most likely not the floor.
 
-Rough estimate: if 66% of FY27 revenue of USD 173.5 billion is AI chips and 34% is software and non-AI, blended gross margin will fall another 2–3 points from FY26 to around 71%. That number is not a disaster—a 71% gross margin still exceeds that of any large semiconductor company—but it changes how the stock is valued: the market will no longer apply a "software company" multiple, but a "hardware company plus software attach" multiple.
+Rough estimate: if 66% of FY27 revenue of USD 173.5 billion is AI chips and 34% is software and non-AI, blended gross margin will fall another 2–3 points from FY26 to around 71%. That is not a disaster—a 71% gross margin still exceeds that of any large semiconductor company—but it changes how the stock is valued: the market will no longer apply a "software company" multiple, but a "hardware company plus software attach" multiple.
 
 That is also why 18x is reasonable: the market is already pricing in gross margin decline. The real risk is not gross margin falling to 71%, but falling below 68% while still being called a "structural issue." That would signal pricing power is being lost.
 
@@ -78,5 +78,5 @@ That is also why 18x is reasonable: the market is already pricing in gross margi
 - Yicai: Broadcom guides AI revenue to double for a second straight fiscal year, yet the stock closed lower (2026/09/03)
 - Sinolink Securities reiterates Buy on Broadcom (2026/09/04)
 - Understanding the AI Era: "Broadcom's AI Chip Orders Surge, So Why Does the Stock Keep Falling" (2026/09/16)
-- Securities Star, "Revenue Surges 86%, AI Revenue Up 221%, So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
+- Securities Star, "Revenue Surges 86%, AI Revenue Up 221% — So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
 - Share price vs. 52-week range: batchdata daily data (as of the October 2, 2026 close)

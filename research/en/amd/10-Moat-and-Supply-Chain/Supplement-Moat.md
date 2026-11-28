@@ -12,14 +12,14 @@ The moat score is a proprietary standard for this report, covering six items: li
 
 | Dimension | Rating | Based on | Trend |
 |---|---|---|---|
-| License (x86 authorization) | 9/10 | Only Intel and AMD have competed globally in x86 for forty years, with no credible challenger; AMD also holds the x86-64 extension licence | Stable |
+| License (x86 authorization) | 9/10 | For forty years, only Intel and AMD have competed globally in x86, with no credible challenger; AMD also holds the x86-64 extension licence | Stable |
 | Cost (chiplet) | 8/10 | The compute die is built on N3 and the IO die on N6, cutting cost per unit area by 20%–30% versus a monolithic design and delivering higher yields | Narrowing advantage |
-| Technology (process node access) | 7/10 | TSMC's largest customer, but Apple and Nvidia get first call on N2 and CoWoS capacity | Stable |
+| Technology (process node access) | 7/10 | TSMC's largest customer, yet Apple and Nvidia get first call on N2 and CoWoS capacity | Stable |
 | Software ecosystem (ROCm) | 5/10 | PyTorch/vLLM backbones run, but operator coverage and tuning tools trail CUDA by two generations | Slowly improving |
 | Brand and developer mindshare | 5/10 | Developers default to "the cheaper option," not "the better option" | Stable |
-| Customer switching costs | 5/10 | Migrating from CUDA to ROCm takes 2–6 person-months of engineering work. Large clusters will pay; small customers will not | Stable |
+| Customer switching costs | 5/10 | Migrating from CUDA to ROCm takes 2–6 person-months of engineering work. Large clusters will bear that cost; small customers will not | Stable |
 
-> The score is our own, drawing on public product materials, developer surveys and customer disclosures. Switching-cost estimates are derived from public migration cases (Microsoft's and Meta's ROCm porting projects) and are not precise measurements.
+> The score is our own, drawing on public product materials, developer surveys and customer disclosures. Switching-cost estimates are derived from public migration cases — Microsoft's and Meta's ROCm porting projects — and are not precise measurements.
 
 ## Competitive landscape (mid-2026)
 
@@ -33,7 +33,7 @@ The moat score is a proprietary standard for this report, covering six items: li
 
 > NVIDIA figures cover FY2027Q1 (quarter ending April 2026) and include networking; AMD covers 2026Q2; Broadcom covers FY26Q3 (to be reported in September 2026, after the date of this report, and included only as an industry-structure reference, not as a basis for this report's conclusions), with its AI semiconductor figures including XPU. Intel and Google figures are estimates based on publicly reported figures.
 
-## Supply-chain position: why second-source status is a "position", not a "state"
+## Supply-chain position: why second-source status is a position, not a state
 
 Being a second source is an institutional role in the semiconductor industry, not a temporary state. Cloud providers' procurement manuals stipulate that "critical components require at least two suppliers"—a rule locked in after the 2018 memory price surge and the 2021 chip shortage. AMD does not need to win; it only needs to be present.
 
@@ -43,7 +43,7 @@ The only path for AMD to change this position is the Helios rack. A full rack is
 
 ## The real threat isn't Nvidia — it's hyperscalers' in-house silicon
 
-Nvidia's threat is out in the open: capacity, pricing, ecosystem. But AMD was never in the training market, so how much Nvidia wins matters little to it. What actually eats AMD's incremental share is cloud providers' in-house ASICs—Google TPU v7, Amazon Trainium 3, Microsoft Maia 200, Meta MTIA 2.
+Nvidia's threat is out in the open: capacity, pricing, ecosystem. But AMD was never in the training market, so how much Nvidia wins matters little. What actually eats AMD's incremental share is cloud providers' in-house ASICs—Google TPU v7, Amazon Trainium 3, Microsoft Maia 200, Meta MTIA 2.
 
 Why them? Because barriers to entry are lowest on the inference side: fixed model architectures, a limited operator set, no need for CUDA-style generality. Cloud providers run their own teams to build ASICs at a unit cost 30%–40% below buying AMD, and they don't have to hand over gross margin. In 2026, cloud in-house chips will hold about 22% of the AI accelerator market, possibly 30% by 2027—most of those 8 points come straight out of AMD's target share.
 
@@ -67,4 +67,4 @@ Brand is easily underestimated. In enterprise procurement, AMD's label is "cost-
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

@@ -6,7 +6,7 @@
 
 ## Notes
 
-Income statement and segment tables are sourced from Apple's FY2026Q3 results (released after market close on 2026/07/30). Product gross margin of 40.1% and services gross margin of 75.6% are reported on a company basis; the prior-year product gross margin of 34.5% is derived from total gross margin of 46.5%, services at 75.6% and the revenue mix, and is not company-disclosed. All cash flow statement figures are rough estimates: Apple does not separately report quarterly operating cash flow in its quarterly filings, so this report extrapolates from last year's cash flow ratio and this quarter's profit level, solely to gauge magnitude. The regional difference of USD 15.425 billion is total revenue less the sum of the three disclosed regions (back-solved).
+Income statement and segment tables are based on Apple's FY2026Q3 results, released after the market close on 2026/07/30. Product gross margin of 40.1% and services gross margin of 75.6% are reported on a company basis. The prior-year product gross margin of 34.5% is derived from total gross margin of 46.5%, services at 75.6% and the revenue mix; it is not company-disclosed. All cash flow statement figures are rough estimates: Apple does not separately report quarterly operating cash flow in its quarterly filings, so this report extrapolates from last year's cash flow ratio and this quarter's profit level, solely to gauge magnitude. The regional difference of USD 15.425 billion is total revenue less the sum of the three disclosed regions (back-solved).
 
 ## Income statement (USD million, GAAP)
 
@@ -50,13 +50,13 @@ Income statement and segment tables are sourced from Apple's FY2026Q3 results (r
 | Long-term debt | About 98 | Replace overseas cash with low-interest debt, non-operating risk |
 | Net cash | Around 30 | Cash minus debt; declining for three consecutive years |
 
-> Cash flow is a rough estimate derived from last year's cash flow rate and this quarter's profit level; the company does not separately disclose single-quarter operating cash flow in its quarterly report. Cash and debt are approximate balance-sheet figures. No figure marked "approximately" should be cited as a company-disclosed value.
+> Cash flow is a rough estimate derived from last year's cash flow rate and this quarter's profit level; the company does not disclose single-quarter operating cash flow separately in its quarterly report. Cash and debt are approximate balance-sheet figures. No figure marked "approximately" should be cited as a company-disclosed value.
 
 ## Tier 1 Revenue: iPhone and Mac the twin engines; iPad the sole weak spot
 
-Total revenue was USD 109.417 billion, up 16.4% YoY and the highest ever for the June quarter. Growth came almost entirely from two lines: iPhone at USD 54.252 billion, +21.7%, and Mac at USD 10.352 billion, +28.7%. Together the two contributed USD 11.8 billion of incremental revenue, 77% of the total increase of USD 15.3 billion.
+Total revenue reached USD 109.417 billion, up 16.4% YoY and the highest ever for a June quarter. Growth came almost entirely from two lines: iPhone at USD 54.252 billion (+21.7%) and Mac at USD 10.352 billion (+28.7%). Together they contributed USD 11.8 billion of incremental revenue, 77% of the total increase of USD 15.3 billion.
 
-The iPhone's +21.7% splits into volume and price. Global shipments grew by a single-digit percentage YoY, so most of the increase came from average selling price: mix continued to shift toward Pro and Pro Max, and the absence of a foldable pushed high-end users onto the Pro line. That mix helps gross margin and hurts volume elasticity: once the high-end replacement cycle ends, volume and price will fall together.
+The iPhone's +21.7% splits into volume and price. Global shipments grew by a single-digit percentage YoY, so most of the increase came from ASP: mix continued to shift toward Pro and Pro Max, and the absence of a foldable pushed high-end users onto the Pro line. That mix helps gross margin and hurts volume elasticity: once the high-end replacement cycle ends, volume and price will fall together.
 
 Mac's +28.7% is the direct result of the M5 transition. The M5-series MacBook Pro has been supply-constrained since launch, with lead times reaching 6 weeks at one point. This is a rare quarter in which product strength directly drove revenue for Apple: over the past few years Mac growth came mainly from enterprise refreshes, whereas this time consumers upgraded on their own initiative.
 
@@ -66,7 +66,7 @@ Services deserves separate treatment, because it is the only bad news in this re
 
 ## Second layer, gross margin: 50.1% is the ceiling; the product's 40.1% warrants scrutiny
 
-Gross margin 50.1%, up 3.6pct YoY, gross profit USD 54.77 billion. By segment: products 40.1%, services 75.6%. Services held flat at 75.6% YoY, so the entire 3.6-point gain came from products.
+Gross margin 50.1%, up 3.6pct YoY, with gross profit of USD 54.77 billion. By segment: products 40.1%, services 75.6%. Services held flat at 75.6% YoY, so the entire 3.6-point gain came from products.
 
 Backing out last year's product gross margin: product revenue 66.613 billion, services 27.423 billion; against a 46.5% total gross margin and services at 75.6%, product gross margin works out to about 34.5%. Up 5.6 percentage points in a year — the number this quarter most demands scrutiny. Management's only explanation is the word "mix," but mix cannot explain 5.6 points.
 
@@ -90,7 +90,7 @@ At the operating profit line there is an overlooked comparison: a 32.6% operatin
 
 ## Layer 4 Cash flow and balance sheet: RMB 100 billion a year returned to shareholders
 
-Operating cash flow runs at roughly USD 115 billion a year, capex at about USD 12 billion and free cash flow at about USD 103 billion (rough calculation). Nearly all of that goes to buybacks and dividends: roughly USD 100 billion of buybacks and about USD 15.6 billion of dividends over the past four quarters, which together exceed free cash flow. The gap is funded with cash on hand and debt issuance — Apple's standard playbook for over a decade.
+Operating cash flow runs at roughly USD 115 billion a year, capex at about USD 12 billion and free cash flow at about USD 103 billion (rough calculation). Nearly all of that goes back out the door in buybacks and dividends: roughly USD 100 billion of buybacks and about USD 15.6 billion of dividends over the past four quarters, which together exceed free cash flow. The gap is funded with cash on hand and debt issuance — Apple's standard playbook for over a decade.
 
 The balance sheet is clean: about USD 130 billion in cash and securities, about USD 98 billion in long-term debt and about USD 30 billion in net cash. Net cash has fallen for three consecutive years — not because operations deteriorated, but because buybacks are drawing it down too fast. If that trend continues, Apple turns from a net-cash company into a net-debt company in 2028, and the buyback pace must then slow.
 
@@ -100,8 +100,8 @@ One thing to watch: whether AI changes this structure. If Apple starts building 
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

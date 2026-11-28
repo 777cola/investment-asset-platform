@@ -6,13 +6,13 @@
 
 ## Notes
 
-Valuation follows the three scenarios set out in the working papers: bear case HKD 16, base case HKD 26.6 and bull case HKD 46, with the composition shown in the table. The calculations are RMB 62.8 billion × 1.092 ÷ 43.3 = 15.8, 1,053 × 1.092 ÷ 43.3 = 26.6 and 1,823 × 1.092 ÷ 43.3 = 46.0. The -8.4% expected return is weighted by subjective probabilities of 35/45/20, which reflect analyst judgment rather than market-implied odds. Kling's USD 18 billion post-money valuation and the 83.3% stake are taken from the company's capital increase announcement dated 2026/07/02; ARR approaching USD 500 million is on the company's March 2026 basis.
+Valuation follows the three scenarios in the working papers: bear case HKD 16, base case HKD 26.6 and bull case HKD 46, with the composition shown in the table. The calculations are RMB 62.8 billion × 1.092 ÷ 43.3 = 15.8, 1,053 × 1.092 ÷ 43.3 = 26.6 and 1,823 × 1.092 ÷ 43.3 = 46.0. The -8.4% expected return is weighted by subjective probabilities of 35/45/20, reflecting analyst judgment rather than market-implied odds. Kling's USD 18 billion post-money valuation and the 83.3% stake are taken from the company's capital increase announcement dated 2026/07/02; ARR approaching USD 500 million is on the company's March 2026 basis.
 
 ## Three-scenario sum-of-the-parts valuation (2027E adjusted net profit, RMB bn)
 
 | Scenario | Core assumptions | Valuation breakdown | Target price | Relative to the current price |
 |---|---|---|---|---|
-| Pessimistic | Advertising turned negative, livestreaming down another 10%, Kling losing ground in the price war, valued at 0 | 55×7 = 385 + net cash 242.7 = RMB 62.8 billion | HK$16 | -45% |
+| Pessimistic | Advertising turned negative, livestreaming fell another 10% and Kling is losing ground in the price war, valued at 0 | 55×7 = 385 + net cash 242.7 = RMB 62.8 billion | HK$16 | -45% |
 | Neutral | Advertising +3%; Kling revenue doubled but remains loss-making, with Kling valued at 0 | 90×9 = 810 + 242.7 = RMB 105.3 billion | HK$26.6 | -9% |
 | Optimistic | Advertising up 8%; Kling ARR tops USD 1 billion as losses narrow | 110×10 + 242.7 + Kling 480 = RMB 182.3 billion | HK$46 | +57% |
 
@@ -48,29 +48,29 @@ He would also flag a psychological trap: the market anchors on the 52-week high 
 
 ## Li Lu: the media revolution is real, but the winner is not
 
-Li Lu's framework is civilisational evolution: writing, printing, broadcasting, television, the internet, recommendation feeds — each shift in medium lowers the barrier to content production by an order of magnitude and concentrates profit in a handful of platforms. Short video is this generation's answer, and he would surely concede the point: 600 million lower-tier market users have an equal channel of expression for the first time, and that is real social value.
+Li Lu's framework is civilisational evolution: writing, printing, broadcasting, television, the internet, recommendation feeds. Each shift in medium lowers the barrier to content production by an order of magnitude and concentrates profit in a handful of platforms. Short video is this generation's answer, and he would surely concede the point: 600 million lower-tier market users have an equal channel of expression for the first time, and that is real social value.
 
 But he would separate "industry value" from "shareholder value." Historically, seven-tenths of the profit from a media revolution goes to one company: search to Google, e-commerce to Alibaba and Amazon, short video to Douyin. Kuaishou is the other three-tenths. A three-tenths business can still be very profitable — provided the leader does not intend to take that three-tenths too. In 2026, the leader intends to.
 
 The historical comparables are clear: Sina and Sohu were the first beneficiaries of the portal-era media revolution, yet the profit ultimately went to search; Nokia sold handsets to the whole world in the feature-phone era, yet the profit ultimately went to smartphones. The common thread — they all did their own generation's job right; it was the next generation's barrier that changed material.
 
-A longer-horizon layer: AI generation may devalue "distribution" itself. When content can be generated on demand, a platform's core asset shifts from "content library + recommendation algorithm" to "model + compute" — putting ByteDance and Kuaishou's Kling on the same starting line, with ByteDance's cash flow an order of magnitude thicker. Li Lu buys the highest-certainty name; in short video that is not Kuaishou, and in AI video it is not either, for now.
+A longer-horizon layer: AI generation may devalue "distribution" itself. When content can be generated on demand, a platform's core asset shifts from "content library + recommendation algorithm" to "model + compute," putting ByteDance and Kuaishou's Kling on the same starting line, with ByteDance's cash flow an order of magnitude thicker. Li Lu buys the highest-certainty name; in short video that is not Kuaishou, and in AI video it is not either, for now.
 
 ## Valuation: why the base case sits below the current price
 
-On our sum-of-the-parts, we pay nothing for the "AI option". We value the core business at 7–10x 2027E adjusted net profit (China internet advertising platforms trade at 8–12x; we take the low end given negative growth), plus net cash of RMB 24.27 billion. Kling is assigned 0 in the bear and base cases and included only in the bull case, at a 50% discount to its primary-market valuation.
+Our sum-of-the-parts ascribes no value to the "AI option". We value the core business at 7–10x 2027E adjusted net profit — China internet advertising platforms trade at 8–12x, and we take the low end given negative growth — plus net cash of RMB 24.27 billion. Kling is assigned 0 in the bear and base cases and included only in the bull case, at a 50% discount to its primary-market valuation.
 
 The base case yields HKD 26.6, 9% below the current price. This is not conservatism: it is that even assuming "Kling is worthless", the market should not pay a higher price. Conversely, the current price embeds roughly HKD 11.7 billion of Kling option value — equal to 9% of the USD 18 billion post-money valuation. The market is not paying an AI premium; it is applying an AI discount.
 
 ## 57% upside versus 45% downside, though the probabilities are asymmetric
 
-Assign probabilities of 35% (bear) / 45% (base) / 20% (bull) to the three scenarios. The bull case needs three things to hold at once: advertising back to 8%, Kling ARR doubling to USD 1 billion, and no markdown in private-market valuation — the joint probability of three independent events is very unlikely to exceed 20%. The bear case needs only one: advertising turning negative, with a probability of no less than one in three.
+We assign probabilities of 35% (bear) / 45% (base) / 20% (bull) to the three scenarios. The bull case requires three things to hold simultaneously: advertising back to 8%, Kling ARR doubling to USD 1 billion, and no markdown in private-market valuation. The joint probability of three independent events is very unlikely to exceed 20%. The bear case needs only one: advertising turning negative, at a probability of no less than one in three.
 
 Weighted expected return = 0.35×(-45%) + 0.45×(-9%) + 0.20×(+57%) = -8.4%. Limited downside and substantial upside, yet the math comes out negative — this is the difference between odds and probabilities. The market can offer you 57% of upside because it simultaneously gives you 45% of downside and a 35% probability of that downside.
 
 ## Sources
 
-- Kuaishou Technology: Q2 and Interim 2026 Results Announcement (2026/08/18, kuaishou.gcs-web.com)
+- Kuaishou Technology: 2026 Q2 and Interim Results Announcement (2026/08/18, kuaishou.gcs-web.com)
 - CMS: Kuaishou-W Q2 2026 review (2026/08/23) — segment revenue and margins
 - Daily Economic News: Kling AI revenue up more than 200% (August 23, 2026; R&D and Kling data)
 - Kuaishou announcement: Beijing Keling capital increase and share expansion at a post-money valuation of about USD 18 billion (2026/07/02)

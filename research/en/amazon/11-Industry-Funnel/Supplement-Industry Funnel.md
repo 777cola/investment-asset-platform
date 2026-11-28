@@ -6,7 +6,7 @@
 
 ## Notes
 
-Screening criteria for the candidate pool: first, an independently reconcilable cloud or high-margin engine; second, market cap >USD 100 billion; third, quantifiable 2026 AI capex. Market cap and P/E are readings taken on each company's report date on this platform (Microsoft 2026/07/31 USD 3.45 trillion/25.8x; Alphabet 2026/10/30 USD 3.42 trillion/EV-EBIT 21x; Meta 2026/11/02 USD 1.58 trillion/21x; Alibaba 2026/08/24 HKD 2.30 trillion/31x; JD.com 2026/10/26 HKD 280 billion/7.5x 2026E). Dates and bases differ, so cross-comparison serves only as an order-of-magnitude reference. Cloud growth rates are drawn from each company's 2026Q3 results (Alphabet 10/28, Microsoft 10/29, Amazon 10/29). Walmart is excluded: it has no cloud business and is not covered on this platform, so it appears in the text only as a retail-side competitor.
+Screening criteria for the candidate pool: first, an independently reconcilable cloud or high-margin engine; second, market cap >USD 100 billion; third, quantifiable 2026 AI capex. Market cap and P/E are readings taken on each company's report date on this platform (Microsoft 2026/07/31 USD 3.45 trillion/25.8x; Alphabet 2026/10/30 USD 3.42 trillion/EV-EBIT 21x; Meta 2026/11/02 USD 1.58 trillion/21x; Alibaba 2026/08/24 HKD 2.30 trillion/31x; JD.com 2026/10/26 HKD 280 billion/7.5x 2026E). Because dates and bases differ, cross-comparison serves only as an order-of-magnitude reference. Cloud growth rates are drawn from each company's 2026Q3 results (Alphabet 10/28, Microsoft 10/29, Amazon 10/29). Walmart is excluded: it has no cloud business and is not covered on this platform, so it appears in the text only as a retail-side competitor.
 
 ## Industry funnel: side-by-side comparison of five candidates
 
@@ -14,18 +14,18 @@ Screening criteria for the candidate pool: first, an independently reconcilable 
 |---|---|---|---|---|---|
 | Amazon | USD 2.80 trillion (11/06) | AWS +39.3% (RMB 46 billion) | 20.8x TTM (about 34x excluding unrealized gains) | About RMB 220 billion, rising further in 2027 | Final pick: the only name generating cash flow across all three legs |
 | Microsoft | USD 3.45 trillion (07/31) | Azure +48% | 25.8x TTM | RMB 170 billion (after downward revision) | Final pick: better company, pricier valuation |
-| Alphabet | USD 3.42 trillion (10/30) | Google Cloud +103% (RMB 30.7 billion) | EV/EBIT approximately 21x | RMB 195–205 billion | Screened in but not top picks: cloud subscale, advertising reliant on search |
-| Meta | USD 1.58 trillion (11/02) | No external cloud business | 21x TTM | AI only serves advertising | AI spending with returns that cannot be independently verified has been eliminated |
+| Alphabet | USD 3.42 trillion (10/30) | Google Cloud +103% (RMB 30.7 billion) | EV/EBIT approximately 21x | RMB 195–205 billion | Screened in but not top picks: subscale cloud, advertising reliant on search |
+| Meta | USD 1.58 trillion (11/02) | No external cloud business | 21x TTM | AI only serves advertising | AI capex with returns that cannot be independently verified has been eliminated |
 | Alibaba | HKD 2.30 trillion (08/24) | No. 1 in China cloud share | 31x TTM (profit distorted by AI investment) | Domestic computing power investment | Eliminated: geographic segmentation + cloud profit undisclosed |
 | JD.com | HKD 280 billion (10/26) | Retail-driven, no scaled cloud | 7.5x 2026E adjusted | Asset-light | Eliminated: retail chain single-segment only |
 
-> Market cap and P/E are taken from this platform's research reports on each company's report date (noted), not from a common trading day, and serve only as an order-of-magnitude reference. P/E bases differ — Amazon and Microsoft on TTM, Alphabet on EV/EBIT, JD.com on 2026E adjusted — so the figures are not directly comparable for ranking. Cloud growth rates are drawn from each company's 2026Q3 results, and capex figures reflect each company's latest guidance.
+> Market caps and P/Es are taken from this platform's research reports on each company's report date (noted), not from a common trading day, and serve only as an order-of-magnitude reference. P/E bases differ — Amazon and Microsoft on TTM, Alphabet on EV/EBIT, JD.com on 2026E adjusted — so the figures are not directly comparable for ranking. Cloud growth rates are drawn from each company's 2026Q3 results, and capex figures reflect each company's latest guidance.
 
 ## Initial screen: first cut companies with only one engine
 
-The first layer of the funnel is not valuation; it is business structure. Returns on this round of AI investment can only be recouped from two places, cloud and advertising, so a candidate must have at least one independently verifiable engine.
+The first filter is not valuation but business structure. Returns on this round of AI investment can be recouped from only two places, cloud and advertising, so any candidate must have at least one independently verifiable engine.
 
-Meta is the first to be cut: all of its AI capex serves ad recommendation, it has no external cloud business, and outside investors cannot verify "how much these chips earn." That is not to say it is a bad company, but that you cannot reconcile it against the financials. JD.com is cut: a single segment in the retail chain, no cloud, no high-margin advertising, cheap at 7.5x P/E but with no re-rating engine. Alibaba is cut: its number-one China cloud share is real, but cloud profit has never been disclosed separately, and the China internet discount and geopolitical risk render the valuation anchor ineffective.
+Meta goes first: all of its AI capex serves ad recommendation, it has no external cloud business, and outside investors cannot verify "how much these chips earn." Not a bad company, but you cannot reconcile it against the financials. JD.com goes: a single segment in the retail chain, no cloud, no high-margin advertising, cheap at 7.5x P/E but with no re-rating engine. Alibaba goes: its number-one China cloud share is real, but cloud profit has never been disclosed separately, and the China internet discount and geopolitical risk render the valuation anchor ineffective.
 
 The three that remain (Amazon, Microsoft, Alphabet) share one trait: all can be reconciled using the two numbers "cloud revenue + cloud margin." That is the necessary condition for reaching the final selection.
 
@@ -49,5 +49,5 @@ When does it stop being the answer? Two cases: AWS growth below 30% for two cons
 - Amazon Q3 2026 Earnings Call Transcript (compiled by GuruFocus, 2026/10/30)
 - East Money: "Amazon Follows Google With After-Hours Plunge as Free Cash Flow Turns Negative at USD 42.4 billion" (2026/10/30)
 - 36Kr, "Amazon Adds 60,000 Staff as AWS Cloud Backlog Hits USD 3.85 Trillion" (2026/10/28)
-- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13)
-- Share price vs 52-week range: batchdata daily data (as of the November 6, 2026 close)
+- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13).
+- Share price vs 52-week range: batchdata daily data (as of the 6 November 2026 close)

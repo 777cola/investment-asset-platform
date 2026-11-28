@@ -22,7 +22,7 @@ It passes one and a half of the three. So my verdict: a good business, but not a
 
 ## Question 2: Will it still be around in ten years?
 
-Most likely it survives — but not necessarily as number one. The battery industry is not going away: electrification is irreversible and energy storage has barely started. With a 40.2% share, the world's lowest cost base and three overseas plants, the probability of CATL being fully displaced within a decade is very low.
+Most likely it survives — though not necessarily as number one. The battery industry is not going away: electrification is irreversible and energy storage has barely started. With a 40.2% share, the world's lowest cost base and three overseas plants, the probability of CATL being fully displaced within a decade is very low.
 
 Surviving and staying number one, however, are two different things. Through 2026 automakers actively cultivated second suppliers, and Li Auto even took a stake in Sunwoda. On that path, ten years out the market could split three ways: CATL, BYD and one overseas player.
 
@@ -30,7 +30,7 @@ So the question is not whether CATL dies but whether it can still earn excess pr
 
 ## Question three: Can I understand it?
 
-The business is straightforward: it makes battery cells and sells them to automakers and grid operators, with revenue split three ways (power, storage, materials) and unit economics that can be calculated — 440GWh in the first half, net profit of RMB 43.284 billion, or RMB 98/kWh. No black box, no complex financial engineering, no related-party transactions I cannot understand.
+The business is straightforward: it makes battery cells and sells them to automakers and grid operators. Revenue splits three ways (power, storage, materials) and unit economics are calculable — 440GWh in the first half, net profit of RMB 43.284 billion, or RMB 98/kWh. No black box, no complex financial engineering, no related-party transactions I cannot understand.
 
 The one thing I do not understand is when solid-state batteries will reach mass production, and whose route is right. I will not pretend otherwise — and precisely because I do not understand it, I cannot take a heavy position. Duan Yongping's principle is "don't touch what you don't understand"; I have revised it to "for the parts you don't understand, cap the position size," since I do understand the core business (liquid lithium batteries).
 
@@ -61,9 +61,9 @@ But "the only one to buy" does not mean "buy the full position now." My approach
 ## Sources
 
 - CATL 2026 Interim Report (2026/07/24)
-- CATL H1 net profit up 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
+- CATL H1 net profit rises 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
 - International Financial News, "Automakers Accelerate 'De-CATL' Shift as CATL Suffers Valuation Selloff" (2026/09/18)
-- East Money: "Stock Hits New Low for the Year as Investors 'Flee' CATL" (2026/09/15)
+- East Money: "CATL Hits New Low for the Year as Investors 'Flee'" (2026/09/15)
 - CATL Q1 2026 Report (2026/04/15)
 - Hua Chuang Securities interim review: 2026–2028 net profit of RMB 95.2/116.5/143.2bn; target price RMB 514.46 (2026/07)
 - Share price vs. 52-week range: batchdata daily data (as of the September 28, 2026 close)

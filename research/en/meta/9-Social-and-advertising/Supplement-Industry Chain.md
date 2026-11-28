@@ -6,7 +6,7 @@
 
 ## Notes
 
-Supply-chain gross margins sit within the industry's common range and were not verified company by company; memory price increases are cited from public reports in 2026. Combined capex of the four major cloud providers of USD 207.8 billion, up 115.5% YoY, is cited from Everbright Securities (2026/10/30). Meta's advertising revenue breakdown and gross margin are cited from its 2026Q3 financial report.
+Supply-chain gross margins fall within the industry's common range and were not verified company by company; memory price increases are cited from public reports in 2026. Combined capex of the four major cloud providers of USD 207.8 billion, up 115.5% YoY, is cited from Everbright Securities (2026/10/30). Meta's advertising revenue breakdown and gross margin are cited from its 2026Q3 financial report.
 
 ## Value distribution across the social advertising value chain (2026)
 
@@ -19,13 +19,13 @@ Supply-chain gross margins sit within the industry's common range and were not v
 | Data centers and power | Equinix, regional utilities | Gross margin 25%–35% | Moderately strong | Long-term contracts lock in volumes, with pricing escalating in line with electricity tariffs |
 | Platform (where Meta operates) | Meta, Google, ByteDance, Snap | Meta gross margin 79.3% | Strong (versus downstream) | Auction-based pricing, 97.6% of revenue from advertising |
 | Ad tech and attribution | The Trade Desk、AppsFlyer | Gross margin above 70% | Weak | Relies on platform open data |
-| Advertisers and agencies | Procter & Gamble, Unilever, WPP | — | Weak | Budget reallocation remains possible, but the cost of doing so is rising |
+| Advertisers and agencies | Procter & Gamble, Unilever, WPP | — | Weak | Budget reallocation remains possible, though the cost of doing so is rising |
 
 > Gross margins are shown as the ranges each company commonly reports in its recent filings, not as precise figures for the single quarter of 2026Q3. Memory price increases are cited from public industry reports in 2026 (DRAM contract prices up 60%–70%). Meta's 79.3% gross margin is on the 2026Q3 reporting basis.
 
 ## Upstream: Meta is the largest buyer and holds the least bargaining power
 
-Meta's 2026 capex is USD 135–145 billion, alongside USD 825 billion of signed lease and purchase commitments, making it one of the world's largest buyers of AI infrastructure. Upstream, however, it has no pricing power: GPUs have to be queued for, HBM capacity fought for, and power locked in through 15- to 20-year contracts.
+Meta's 2026 capex is USD 135–145 billion, alongside USD 825 billion of signed lease and purchase commitments, making it one of the world's largest buyers of AI infrastructure. Upstream, however, it has no pricing power: GPUs must be queued for, HBM capacity fought for, and power locked in through 15- to 20-year contracts.
 
 The most counterintuitive point in the supply chain: a company with 79% gross margin has almost no bargaining power on procurement. Its demand is rigid—without buying compute, its recommendation models fall behind and ad unit prices stop rising. Upstream knows this, and so upstream sets the price.
 
@@ -35,9 +35,9 @@ In-house chips are the only hedge. MTIA has already replaced GPUs in some infere
 
 A rough but intuitive calculation: Meta's quarterly advertising revenue was USD 63.06 billion against quarterly capex of USD 34.91 billion—meaning for every 100 dollars of ad revenue, 55 dollars went straight to equipment and data-center suppliers. Three years ago that ratio was around 30 dollars (2022 capex was about 30% of revenue).
 
-Operating profit: USD 12.99 billion (including the settlement) or USD 22.88 billion (excluding it). Capex is 1.5x adjusted operating profit. In other words, Meta did not earn enough this quarter to pay for its equipment; it covered the gap with cash accumulated in the past and stock just issued. That is the profit pool shifting upstream from platforms, in numbers.
+Operating profit came in at USD 12.99 billion including the settlement, or USD 22.88 billion excluding it—capex is 1.5x adjusted operating profit. In other words, Meta did not earn enough this quarter to pay for its equipment; it covered the gap with cash accumulated in the past and stock just issued. That is the profit pool shifting upstream from platforms, in numbers.
 
-## Midstream: platforms collect the tax, and the auction sets the rate
+## Midstream: platforms collect the tax, the auction sets the rate
 
 The platform layer captures value in a distinctive way: it produces no content, owns no data and provides only matching. Meta's "tax" is the ad unit price, which rose 14% per ad in Q3 2026. Meta does not set that tax rate; advertisers bid it up—though Meta can lift the equilibrium price by using algorithms to improve matching efficiency.
 
@@ -53,27 +53,27 @@ But downstream is pushing back. Amazon blocking Muse from operating on its websi
 
 Split the chain in two. Upstream (chips, memory, power) is at a cyclical peak: the four major cloud providers spent a combined USD 207.8 billion on capex in 2026Q3, up 115.5% YoY. Midstream platforms are growing steadily: Meta advertising rose 26%, Google 10.6%, Amazon 10.9%.
 
-The risk sits in the speed gap between the two. Upstream is adding capacity at 115% while midstream monetises at 10%–26%, making overcapacity and price declines in between inevitable. Memory already rose 60%–70% in early 2026, and gains of that magnitude cannot persist for three years.
+The risk lies in the speed gap between the two. Upstream is adding capacity at 115% while midstream monetises at 10%–26%, so overcapacity and price declines in between are inevitable. Memory already rose 60%–70% in early 2026, and gains of that magnitude cannot persist for three years.
 
 Implication for Meta: it pays the bill for upstream overheating and benefits from midstream stability. When the cycle peaks, its capex will fall first and its profit will recover first—but by then the market will already be worrying about demand.
 
 ## Its true position in the chain
 
-In one sentence: Meta is a tax collector midstream but a taxpayer upstream. Gross margin is high because content production and distribution costs are pushed onto users; free cash flow is low because profits are handed over to chipmakers, utilities and builders.
+In one sentence: Meta is a tax collector midstream but a taxpayer upstream. Gross margin is high because content production and distribution costs are pushed onto users; free cash flow is low because profits are handed to chipmakers, utilities and builders.
 
 That position is very comfortable when ad demand is strong — the tax rate can keep rising. It is very uncomfortable in an AI arms race — upstream can keep raising prices. 2026 is precisely the year the latter prevails.
 
 ## A counterexample: why ad-tech companies are losing value instead
 
-The only link in the chain that is depreciating is ad tech and attribution. The reason is simple: Apple restricted tracking in 2021, Google is phasing out third-party cookies, and the platforms have pulled attribution into their own closed loops (Meta's Conversions API, Google's Privacy Sandbox). The value intermediaries can offer has been internalised by the platforms.
+Ad tech and attribution are the only part of the chain that is depreciating, for a simple reason: Apple restricted tracking in 2021, Google is phasing out third-party cookies, and the platforms have pulled attribution into their own closed loops (Meta's Conversions API, Google's Privacy Sandbox). The value intermediaries can offer has been internalised by the platforms.
 
 That is good news for Meta, which has pocketed gross profit along the industry chain that once belonged to third parties. It is bad news for downstream advertisers: measurement power is monopolised by the platforms, and their bargaining power weakens further. Every dollar that shifts along the chain is a dollar someone loses.
 
 ## Sources
 
-- Meta Platforms Q3 2026 earnings: released after the close on 2026/10/21
+- Meta Platforms Q3 2026 results: due after the close on 2026/10/21
 - 21st Century Business Herald, "Meta Bets Tomorrow on Muse—Do the AI Numbers Add Up?" (October 22, 2026)
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
-- Cailianshe key takeaways from Meta's earnings call, October 21, 2026
+- Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
 - Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)

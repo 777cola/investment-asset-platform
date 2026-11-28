@@ -16,9 +16,9 @@ All eight parts rest on one set of numbers: revenue RMB 12.874 billion (Q3), ope
 
 ## Sources
 
-- Netflix Q3 2026 earnings and shareholder letter (released after the US close on October 20, 2026)
+- Netflix Q3 2026 results and shareholder letter, released after the US close on October 20, 2026
 - Netflix Q3 2026 earnings call transcript (2026/10/20)
-- Zhitong Finance: Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut (2026/10/21)
-- Netflix 10-for-1 stock split: board approval 2025/10/30, record date 2025/11/10, effective 2025/11/17 (TheStreet, Nasdaq)
+- Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut
+- Netflix 10-for-1 stock split: board approval 2025/10/30; record date 2025/11/10; effective 2025/11/17 (TheStreet, Nasdaq)
 - Netflix layoffs and restructuring: co-CEOs' internal memo, 2026/10/13, cutting roughly 6% of staff (nearly 1,000 people), per AP and SETN
-- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all on a post-split basis
+- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all post-split

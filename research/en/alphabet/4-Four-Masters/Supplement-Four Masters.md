@@ -6,21 +6,21 @@
 
 ## Notes
 
-Valuation: 2027 adjusted EPS × P/E, 12-month target. We assume 2026 adjusted EPS of about USD 11 (Q3 adjusted EPS of 2.67 annualised = 10.68; we use 11 to reflect rising depreciation). The three-scenario EPS is our own model, not company guidance. Expected value = 0.25×200 + 0.5×350 + 0.25×450 = 337.5, +20.6% versus 279.84. Sum-of-the-parts: search advertising EBIT of about USD 147 billion for FY2026 (rough annualisation of services segment operating profit) × 15x = USD 2.2 trillion; cloud at 2027 revenue of USD 160 billion × 25% = USD 40 billion EBIT × 25x = USD 1.0 trillion.
+Valuation: 12-month target based on 2027 adjusted EPS × P/E. We assume 2026 adjusted EPS of about USD 11 (Q3 adjusted EPS of 2.67 annualised = 10.68; we use 11 to reflect rising depreciation). The three-scenario EPS is our own model, not company guidance. Expected value = 0.25×200 + 0.5×350 + 0.25×450 = 337.5, +20.6% versus 279.84. Sum-of-the-parts: search advertising EBIT of about USD 147 billion for FY2026 (rough annualisation of services segment operating profit) × 15x = USD 2.2 trillion; cloud at 2027 revenue of USD 160 billion × 25% = USD 40 billion EBIT × 25x = USD 1.0 trillion.
 
 ## Three-scenario valuation (2027 adjusted EPS × PE)
 
 | Scenario | Core assumptions | 2027 adjusted EPS | PE | Target price | Relative to the current price | Subjective probability |
 |---|---|---|---|---|---|---|
-| Pessimistic | Depreciation erodes margins, with the operating margin falling to 26%, while cloud growth drops to 30% and search growth slows to 6% | 11 USD | 18x | $200 | -28.5% | 25% |
-| Neutral | Cloud up 55%, advertising up 10%, capex peaking, operating margin holding at 30% | USD 14 | 25x | $350 | +25.1% | 50% |
+| Pessimistic | Depreciation erodes margins, dragging the operating margin down to 26%, while cloud growth drops to 30% and search growth slows to 6% | 11 USD | 18x | $200 | -28.5% | 25% |
+| Neutral | Cloud +55%, advertising +10%, capex peaking, operating margin steady at 30% | USD 14 | 25x | $350 | +25.1% | 50% |
 | Optimistic | Cloud up 70%, Gemini Enterprise scaling, FCF turning positive, TPU external sales reaching scale | USD 16 | 28x | $450 | +60.8% | 25% |
 
-> Adjusted EPS is our own estimate and excludes gains and losses on the fair value of equity securities; it is neither company guidance nor sell-side consensus. The P/E range references Alphabet's 20–30x trading band over the past five years. Probabilities are subjective assignments in this report; the weights feed the expected value calculation and are not precise forecasts.
+> Adjusted EPS is our own estimate, excludes gains and losses on the fair value of equity securities, and is neither company guidance nor sell-side consensus. The P/E range reflects Alphabet's 20–30x trading band over the past five years. Probabilities are subjective assignments in this report; the weights feed the expected value calculation and are not precise forecasts.
 
-## Duan Yongping: a business where "you can make money without trying too hard" — but it has gotten heavier
+## Duan Yongping: a business where "you can make money without trying too hard" — but one that has gotten heavier
 
-Duan Yongping asks only two questions of any business: is it a good business, and do I understand it. In his eyes, Alphabet's search advertising is a textbook good business—a user types a word, advertisers pay for the intent behind that word, marginal cost is near zero, and the more users there are the more data there is and the more accurate the ads become. It is a wheel that turns on its own. "Making money without trying too hard"—on this measure, the search business has been a perfect score for twenty years.
+Duan Yongping asks only two questions of any business: is it a good business, and do I understand it. In his eyes, Alphabet's search advertising is a textbook good business—a user types a word, advertisers pay for the intent behind it, marginal cost is near zero, and the more users there are the more data there is and the more accurate the ads become. It is a wheel that turns on its own. "Making money without trying too hard"—on this measure, the search business has been a perfect score for twenty years.
 
 His hesitation is over capex. Duan Yongping likes asset-light, high-cash-flow businesses: Apple's capex is under 3% of revenue, and Moutai barely needs to invest money to expand capacity. Alphabet's 2026 capex is 40% of revenue—this is no longer the kind of business he is familiar with, but an infrastructure business. Infrastructure businesses are valued differently—not on profit margin, but on return on capital. He would buy, but when running the numbers he would treat the money as "investing in a new utility," not as "buying a money printer."
 
@@ -32,9 +32,9 @@ He would then turn to the cash flow statement and be displeased. A company holdi
 
 Conclusion: he would buy, but demand a lower price. He would probably say, "At USD 280 I could start buying a little; at USD 220 I would want to buy more."
 
-## Munger's inversion: what would take the stock from 280 down to 200?
+## Munger's inversion: what would take the stock from 280 to 200?
 
-Munger does not ask "how much can it rise" but "how could it lose." Three triggers: ① A depreciation peak arrives; operating margin falls from 32% to 26% in 2027, and the market reprices it as a heavy-asset utility; ② Cloud growth drops from 103% to below 30% while capex does not fall, and free cash flow stays negative for three consecutive years; ③ AI gives answers directly and users stop clicking links, pushing search revenue growth below 5%.
+Munger does not ask "how much can it rise" but "how could it lose." Three triggers: ① A depreciation peak arrives; operating margin falls from 32% to 26% in 2027, and the market reprices the stock as a heavy-asset utility; ② Cloud growth drops from 103% to below 30% while capex does not fall, and free cash flow stays negative for three consecutive years; ③ AI answers queries directly and users stop clicking links, pushing search revenue growth below 5%.
 
 The three are entirely different in nature. The first is a math problem—RMB 200 billion of capex depreciated over six years means RMB 33 billion of new cost each year; by 2027 depreciation doubles to above RMB 50 billion. It is almost certain to happen; only the magnitude is uncertain. The second requires demand-side deterioration, and there is no evidence of that now. The third is an industry-level risk; search +12% in Q3 shows it has not happened yet.
 
@@ -68,9 +68,9 @@ One implicit disagreement is worth spelling out: the four differ in their judgme
 
 ## Sources
 
-- Alphabet Q3 2026 earnings and 10-Q, released after the US market close on October 28, 2026
+- Alphabet Q3 2026 results and 10-Q, published after the US close on October 28, 2026
 - Alphabet 2026Q3 earnings call transcript (2026/10/28)
-- Zhitong Finance, "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
+- Zhitong Finance: "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
 - Sina Finance, "Earnings Miss: Revenue and Profit Fall Short of Expectations; Google Falls as Much as 10% After Hours" (2026/10/28)
 - US DOJ search antitrust case: liability finding August 2024; remedies ruling December 2025 (no Chrome/Android divestiture required); Google appeal January 2026; choice-screen obligation effective April 2026
 - EU: EUR 2.95 billion antitrust fine over ad tech in September 2025; EUR 890 million DMA fine in July 2026; Court of Justice of the European Union dismissed the appeal against the EUR 4.1 billion Android fine in July 2026

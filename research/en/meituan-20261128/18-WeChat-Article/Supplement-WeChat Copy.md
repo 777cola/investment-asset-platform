@@ -6,7 +6,7 @@
 
 ## Notes
 
-WeChat version; all figures consistent with the previous 17 modules. Revenue came in at RMB 115.56 billion versus consensus of RMB 113.37 billion, with net profit of RMB 2.07 billion, adjusted net profit of RMB 1.85 billion and R&D up 11.3%. We estimate gross profit of RMB 40.06 billion, operating profit of RMB 1.71 billion and a marketing expense ratio of 22.9%, with delivery revenue of about RMB 30 billion, merchant services of about RMB 44 billion and a new business loss of RMB 2.16 billion.
+WeChat version; all figures consistent with the previous 17 modules. Revenue of RMB 115.56 billion came in ahead of consensus at RMB 113.37 billion, with net profit of RMB 2.07 billion, adjusted net profit of RMB 1.85 billion and R&D up 11.3%. We estimate gross profit of RMB 40.06 billion, operating profit of RMB 1.71 billion and a marketing expense ratio of 22.9%, with delivery revenue of about RMB 30 billion, merchant services of about RMB 44 billion and a new business loss of RMB 2.16 billion.
 
 ## Title and lead-in
 
@@ -66,7 +66,7 @@ But the probability of success is rising. In August, the market worried about "w
 
 ## Finally: the one thing I am least satisfied with
 
-RMB 120 billion of net cash on the balance sheet, interest-bearing debt close to zero, and a USD 2 billion buyback authorization — just 0.4% of the HKD 419 billion market cap.
+RMB 120 billion of net cash on the balance sheet, interest-bearing debt close to zero, and a USD 2 billion buyback authorisation — just 0.4% of the HKD 419 billion market cap.
 
 A company that believes it is undervalued should be buying back 5%, not 0.4%.
 
@@ -80,9 +80,9 @@ In one sentence: Meituan has rescued the narrative, but not yet the margin. This
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

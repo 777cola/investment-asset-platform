@@ -6,7 +6,7 @@
 
 ## Notes
 
-Data sources: Xiaomi 2026Q3 results announcement (2026/11/24), 2026Q2 results announcement (2026/08/18), 2025 quarterly reports, batchdata market snapshot (2026/11/26). Certain 2025A and 2026E figures are estimates (flagged in table notes); 2027E is a scenario assumption, not company guidance. Segment valuation serves as cross-validation only and does not constitute an independent target price.
+Data sources: Xiaomi 2026Q3 results announcement (2026/11/24), 2026Q2 results announcement (2026/08/18), 2025 quarterly reports, batchdata market snapshot (2026/11/26). Some 2025A and 2026E figures are estimates (flagged in table notes); 2027E is a scenario assumption, not company guidance. Segment valuation is cross-validation only and does not constitute an independent target price.
 
 ## Earnings forecast (RMB billion)
 
@@ -26,8 +26,8 @@ Data sources: Xiaomi 2026Q3 results announcement (2026/11/24), 2026Q2 results an
 
 | Segment | 2025A | 2026E | 2027E | Key assumptions |
 |---|---|---|---|---|
-| Smartphone × AIoT | Approximately 3,400 | Approximately 3,320 | Approximately 3,450 | Smartphone shipments flat in 2027; gross margin back to 9%–10% |
-| Automotive and AI innovation | Approximately 1,130 | Approximately 920 | Approximately 1,200 | 420,000 vehicles in 2026 and 480,000 in 2027; ASP RMB 210,000 |
+| Smartphone × AIoT | Approximately 3,400 | Approximately 3,320 | Approximately 3,450 | Smartphone shipments flat in 2027E; gross margin back to 9%–10% |
+| Automotive and AI innovation | Approximately 1,130 | Approximately 920 | Approximately 1,200 | 420,000 vehicles in 2026 and 480,000 in 2027, at an ASP of RMB 210,000 |
 | Other | Around 28 | About 28 | About 30 | Ecosystem and financial services |
 | Total | Approximately 4,600 | Approximately 4,310 | Approximately 4,750 | — |
 
@@ -46,9 +46,9 @@ Data sources: Xiaomi 2026Q3 results announcement (2026/11/24), 2026Q2 results an
 
 ## I. Company Overview
 
-Xiaomi (01810.HK) was founded in April 2010 by Lei Jun and seven co-founders, and listed on the Hong Kong Stock Exchange in July 2018 under a weighted voting rights structure (10 votes per Class A share). At the close on 2026/11/26 the stock traded at HKD 26.60, with 25.741 billion shares outstanding and a market cap of HKD 685 billion, making it one of the weighted constituents of the Hang Seng TECH Index.
+Xiaomi (01810.HK) was founded in April 2010 by Lei Jun and seven co-founders and listed on the Hong Kong Stock Exchange in July 2018 under a weighted voting rights structure (10 votes per Class A share). At the close on 2026/11/26 the stock traded at HKD 26.60, with 25.741 billion shares outstanding and a market cap of HKD 685 billion, making it one of the weighted constituents of the Hang Seng TECH Index.
 
-The business spans four segments: smartphones, IoT and lifestyle products, internet services, and smart EV and AI innovation businesses. The 2026Q3 revenue mix was roughly RMB 83.6 billion (78%) from smartphones x AIoT, about RMB 22.9 billion (21%) from auto and AI innovation, and about RMB 0.7 billion (1%) from other. Smartphone shipments rank among the global top three, connected IoT devices exceed 800 million units, and the auto business delivered its first vehicles in March 2024 and 108,800 units in 2026Q3 alone.
+The business spans four segments: smartphones, IoT and lifestyle products, internet services, and smart EV and AI innovation. In the 2026Q3 revenue mix, smartphones x AIoT contributed roughly RMB 83.6 billion (78%), auto and AI innovation about RMB 22.9 billion (21%), and other about RMB 0.7 billion (1%). Smartphone shipments rank among the global top three, connected IoT devices exceed 800 million units, and the auto business delivered its first vehicles in March 2024 and 108,800 units in 2026Q3 alone.
 
 On ownership, Lei Jun holds about 24% and a majority of voting rights, Lin Bin about 8%, and public and institutional shareholders the remainder. Lei Jun serves as chairman and CEO, Lu Weibing as president with oversight of the auto business, and Lin Shiwei as CFO. Headcount exceeds 60,000 (including the auto plant), R&D staff account for about 40%, and single-quarter R&D spending topped RMB 9 billion in 2026. This is a company of "absolute founder control plus professional-manager execution": decisions are extremely fast, and checks and balances are relatively weak.
 
@@ -56,9 +56,9 @@ One fact that is easily overlooked: Xiaomi's cash and equivalents are on the ord
 
 ## II. Industry analysis
 
-The handset industry is now a zero-sum game. Global shipments have held at around 1.2 billion units for five consecutive years and China's replacement cycle has stretched from 28 months to 40 months, leaving share gains and ASP uplift as the only sources of growth. Memory price inflation is the key variable for 2026: DRAM contract prices rose 60%–70% early in the year and NAND by more than 100%, and institutions expect the shortage to persist into 2027. This directly compresses gross margins on mid- and low-end handsets by 2–4 percentage points.
+The handset industry is now a zero-sum game. Global shipments have held at around 1.2 billion units for five consecutive years, and China's replacement cycle has stretched from 28 months to 40 months, leaving share gains and ASP uplift as the only sources of growth. Memory price inflation is the key variable for 2026: DRAM contract prices rose 60%–70% early in the year and NAND by more than 100%, and institutions expect the shortage to persist into 2027. This directly compresses gross margins on mid- and low-end handsets by 2–4 percentage points.
 
-Auto stands at the inflection point of "penetration above half." China's new-energy passenger vehicle penetration exceeds 50% in 2026 and the industry shifts from penetration-driven to substitution-driven — every NEV sold takes a customer from a fuel vehicle or another brand. This phase is marked by slowing volume growth (within 15%), falling per-unit prices and a still-growing number of players. The RMB 200,000–300,000 price band is the bloodiest battleground, with BYD, Huawei, Tesla and Li Auto all present.
+Auto stands at the inflection point of "penetration above half." China's new-energy passenger vehicle penetration exceeds 50% in 2026, and the industry shifts from penetration-driven to substitution-driven — every NEV sold takes a customer from a fuel vehicle or another brand. This phase is marked by slowing volume growth (within 15%), falling per-unit prices and a still-growing number of players. The RMB 200,000–300,000 price band is the bloodiest battleground, with BYD, Huawei, Tesla and Li Auto all present.
 
 What the two industries share: homogeneous products, overcapacity and pricing set by the most aggressive player. Apart from Apple and BYD (via vertical integration), few companies in the chain can earn a net margin above 10% over the long run. This is the backdrop for understanding Xiaomi's 20.2% gross margin and 3.6% net margin, and the industry basis for why its valuation should not command a growth-stock premium.
 
@@ -68,7 +68,7 @@ In one sentence: sell hardware near cost, keep users inside the ecosystem, then 
 
 The model rests on "efficiency": the same BOM yields a lower retail price, and the same retail price delivers a higher spec, underpinned by procurement scale, channel turnover (Mi Home direct sales, same price online and offline) and product definition. Xiaomi does not earn money from technological monopoly; it earns money from operating efficiency.
 
-On pricing mechanics, Xiaomi is a price taker. Smartphones track the lower edge of Apple's and Samsung's price bands; autos track BYD's price band. That makes its margin a "residual" — the spread between upstream cost and downstream price — and in 2026 memory price increases consumed more than half of that spread. The fragility of the business model lies not on the demand side but on the cost side.
+On pricing mechanics, Xiaomi is a price taker. Smartphones track the lower edge of Apple's and Samsung's price bands; autos track BYD's. That makes its margin a "residual" — the spread between upstream cost and downstream price — and in 2026 memory price increases consumed more than half of that spread. The fragility of the business model lies not on the demand side but on the cost side.
 
 ## IV. Financial analysis
 
@@ -78,7 +78,7 @@ Asset quality is the bright spot: interest-bearing debt is minimal, the balance 
 
 Cash flow is the one layer still unclear: in the first half of 2026, operating cash flow coverage of net profit fell below 1x (memory stockpiling turned cash into inventory), and the Q3 single-quarter figure was not disclosed. The concern is inventory — if memory prices fall in 2027, high-cost inventory will require write-downs of roughly RMB 3–5 billion, equivalent to one quarter of net profit. This can only be verified once the annual report's inventory breakdown is available.
 
-The trend is clearer across the three quarters: revenue and profit were still at high levels in 2026Q1, net profit fell 20% QoQ to RMB 6.22 billion in Q2, then dropped another 21.5% to RMB 4.88 billion in Q3. Two consecutive quarters of QoQ decline show this is a trend, not a single-quarter fluctuation.The real signal of a bottom should appear in the quarter when gross margin recovers QoQ and the expense ratio falls QoQ at the same time; that has not happened yet.
+The trend is clearer across the three quarters: revenue and profit were still at high levels in 2026Q1, net profit fell 20% QoQ to RMB 6.22 billion in Q2, then dropped another 21.5% to RMB 4.88 billion in Q3. Two consecutive quarters of QoQ decline show this is a trend, not a single-quarter fluctuation. The real signal of a bottom should appear in the quarter when gross margin recovers QoQ and the expense ratio falls QoQ at the same time; that has not happened yet.
 
 ## V. Management
 
@@ -90,7 +90,7 @@ The succession line is clear but unannounced: Lu Weibing joined in 2019 to run R
 
 ## VI. Growth drivers
 
-Driver 1: Auto volume ramp. We expect 2026 deliveries of about 420,000 units and 2027 deliveries of 480,000 units at an ASP of RMB 210,000, implying revenue of RMB 100.8 billion. Pengcheng's 70,000 locked orders in its first month is the key variable: monthly deliveries of 20,000 units would lift 2027 auto revenue to RMB 120 billion, while 10,000 units would cap it at RMB 90 billion. One product line determines the elasticity of RMB 30 billion in revenue.
+Driver 1: Auto volume ramp. We forecast 2026 deliveries of about 420,000 units and 2027 deliveries of 480,000 units at an ASP of RMB 210,000, implying revenue of RMB 100.8 billion. Pengcheng's 70,000 locked orders in its first month is the key variable: monthly deliveries of 20,000 units would lift 2027 auto revenue to RMB 120 billion, while 10,000 units would cap it at RMB 90 billion. One product line determines the elasticity of RMB 30 billion in revenue.
 
 Driver 2: Memory cycle rollover. Institutions expect the shortage to persist into 2027; should it turn in the second half of 2027, each 1 percentage point recovery in handset gross margin adds about RMB 840 million in gross profit (on a base of RMB 83.6 billion revenue) and about RMB 600 million in net profit. A move from 8.5% back to 10% implies net profit accretion of about RMB 900 million to 1 billion per quarter. This is the single largest profit-elasticity variable for 2027.
 
@@ -132,7 +132,7 @@ Worst case (all three occur together, ~10% probability): 2027 net profit RMB 15 
 
 ## X. Valuation
 
-We use P/E as the primary method. 2027E neutral net profit of RMB 25 billion × 22x = RMB 550 billion = HKD 597.8 billion = HKD 23.2 per share. We apply 22x because Xiaomi has historically traded at 15–40x, with the manufacturing attribute mapping to the low end and the ecosystem attribute to the high end; at this transition stage we take the lower half of the midpoint.
+P/E is our primary method. Applying 22x to 2027E neutral net profit of RMB 25 billion gives RMB 550 billion, or HKD 597.8 billion, or HKD 23.2 per share. We use 22x because Xiaomi has historically traded at 15–40x: the manufacturing attribute maps to the low end and the ecosystem attribute to the high end, and at this transition stage we take the lower half of the midpoint.
 
 Our cross-check is sum-of-the-parts: auto at 2027 revenue of RMB 100.8 billion and 1x PS = RMB 100.8 billion (referencing Li Auto's 0.8–1.2x PS); phones + IoT at 2027 net profit of RMB 15 billion and 15x = RMB 225 billion; internet services at net profit of RMB 10 billion and 20x = RMB 200 billion; total RMB 525.8 billion, equivalent to HKD 571.5 billion, or HKD 22.2 per share. Both methods point to HKD 22–24.
 
@@ -164,9 +164,9 @@ Portfolio role: satellite position, cap 5%-6%. Its function in the portfolio is 
 
 - Xiaomi Corporation Q3 2026 results announcement (HKEX, released after market close on 24 November 2026)
 - Xiaomi 2026Q3 Earnings Call Transcript (2026/11/24, remarks by Lu Weibing and Alain Lam)
-- Yicai: Xiaomi Q3 revenue RMB 107.2bn, adjusted net profit RMB 4.88bn (2026/11/25)
-- Cailianshe: Memory price rises squeeze smartphone gross margin; Xiaomi EV delivers first quarterly profit (2026/11/25)
+- Yicai: Xiaomi Q3 revenue RMB 107.2bn; adjusted net profit RMB 4.88bn (2026/11/25)
+- Cailianshe: memory price inflation squeezes smartphone gross margin; Xiaomi EV posts first quarterly profit (2026/11/25)
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741 billion shares, based on the share capital disclosed in the company's Q3 2026 announcement
+- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement

@@ -6,31 +6,31 @@
 
 ## Notes
 
-Correlations are rough ranges estimated from 2026 daily returns rather than precise regression output. Position sizing assumes this report's neutral case of RMB 23 billion of 2027E net profit; revisit if that assumption changes. All price levels are derived from 6.175 billion shares and RMB 120 billion of net cash, at an exchange rate of 0.92.
+Correlations are rough ranges estimated from 2026 daily returns, not precise regression output. Position sizing assumes this report's neutral case of RMB 23 billion of 2027E net profit and should be revisited if that assumption changes. All price levels are derived from 6.175 billion shares and RMB 120 billion of net cash at an exchange rate of 0.92.
 
 ## Positioning recommendation (portfolio weight)
 
 | Scenario | Trigger conditions | Cumulative position | Rationale |
 |---|---|---|---|
-| Now (first batch) | HKD 67.85, Q3 confirmed return to profit | 1.5% (target 30%) | Inflection confirmed, risk-reward 1:1.9; share still not recovering |
+| Now (first batch) | HKD 67.85, Q3 confirmed return to profit | 1.5% (target 30%) | Inflection confirmed; risk-reward 1:1.9, with no share recovery yet |
 | Buy the dip | Share price ≤HKD 58 (9.5x after net cash) | 3.0% (target 60%) | Downside narrows to within 10%, risk-reward turns 1:4 |
 | Data confirms full capacity | Q4 core local commerce operating profit ≥ RMB 5 billion | 5.0% (fully invested) | The path back to a 10% margin has been validated |
 | Reduce position | <p class='txt'>Q4 operating profit <RMB 3.5 billion or share <48%</p> | Falls below 0.5% | Q3 strength was seasonal, and the paper disproves it |
-| Liquidate the position | Marketing expense ratio has held above 26% for two straight quarters | 0% | Truce ends, industry returns to cash burn |
+| Liquidate the position | Marketing expense ratio has held above 26% for two consecutive quarters | 0% | Truce ends, industry returns to cash burn |
 
-> Position sizing is expressed as a percentage of portfolio net assets. The 5% target position is the cap this report sets for this name and does not constitute general advice. Trigger prices are derived from 2027E net profit of RMB 23 billion and net cash of RMB 120 billion.
+> Position sizing is expressed as a percentage of portfolio net assets. The 5% target position is the cap this report sets for the name and does not constitute general advice. Trigger prices are derived from 2027E net profit of RMB 23 billion and net cash of RMB 120 billion.
 
 ## Why is the cap 5% rather than 10%?
 
 Three reasons. First, it does not control its own profit. How far the marketing expense ratio can fall depends on Alibaba's and Douyin's budgets, not on Wang Xing. For companies where "external variables dominate" like this, the position cap should be lower than for companies that "price on their own terms" (such as Moutai, Apple).
 
-Second, its downside is 23%. The bear case is HKD 52, corresponding to a scenario where 2027 net profit is only RMB 11 billion. This scenario is not low-probability — it will happen if in-store share keeps eroding and Brazil losses widen.
+Second, its downside is 23%. The bear case is HKD 52, implying 2027 net profit of just RMB 11 billion. That is not a low-probability scenario — it materialises if in-store share keeps eroding and Brazil losses widen.
 
 Third, it is highly correlated with other China internet names. If the portfolio already holds Alibaba, Tencent and JD.com, adding Meituan is effectively leveraged betting on a "China internet recovery," not diversification. 5% is the single-name cap and also part of sector exposure.
 
 ## How are the price levels for adding to and trimming positions derived?
 
-At HKD 58: market cap HKD 358.3 billion = RMB 329.6 billion; deduct net cash of RMB 120 billion, leaving RMB 209.6 billion for the core business, or 9.1x 2027E RMB 23 billion. Buying a still-growing local-services leader at 9x is a "1:4 risk-reward" setup.
+At HKD 58: market cap of HKD 358.3 billion, or RMB 329.6 billion; netting out RMB 120 billion of net cash leaves RMB 209.6 billion for the core business, or 9.1x 2027E RMB 23 billion. Buying a still-growing local-services leader at 9x is a 1:4 risk-reward setup.
 
 Do not chase above HKD 74: that implies 18.4x 2027E and 13x ex-net cash, compressing upside to under 30% and cutting risk-reward to 1:1.3. Not worth adding here, but not a sell either — 2027 net profit could beat expectations.
 
@@ -38,7 +38,7 @@ Set stops on facts, not price. A break below HKD 55 is not in itself a sell reas
 
 ## Correlation with other holdings
 
-On a rough estimate using 2026 daily correlations, Meituan's correlation coefficient with Alibaba, JD.com and Pinduoduo is above 0.7, around 0.6 with Tencent, and above 0.8 with the Hang Seng Tech Index. Buying Meituan, in other words, is essentially adding exposure to "China internet ADRs/H-shares".
+On a rough estimate using 2026 daily correlations, Meituan's correlation coefficient is above 0.7 with Alibaba, JD.com and Pinduoduo, around 0.6 with Tencent, and above 0.8 with the Hang Seng Tech Index. Buying Meituan, in other words, is essentially adding exposure to "China internet ADRs/H-shares".
 
 Correlation with the AI compute chain (Nvidia, TSMC, SK hynix) is close to zero and even slightly negative — through 2026 capital has rotated back and forth between the "AI narrative" and "cash flow", and the two lines often move in opposite directions. If the portfolio is already overweight the AI chain, Meituan is a hedge; if already overweight China internet, it is a duplicate bet.
 
@@ -54,9 +54,9 @@ One last discipline: Never add on "it has fallen a lot"; add only because "the d
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

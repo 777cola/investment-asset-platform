@@ -6,7 +6,7 @@
 
 ## Notes
 
-Shareholding and voting power: as of October 1, 2026, Zuckerberg held 13.4% economic interest and 60.6% voting power (You Analysis/Oppenheimer estimates, 2026/10/22). Class C shares effective 2027/1/19, distributed 1:1 (company announcement, 2026/10/21). No buybacks: cash flow statement for the first nine months of 2026; see also ainvest (2026/11/01). The ~USD 1.3 billion quarterly dividend is a rough estimate. Reality Labs cumulative losses cited from 21st Century Business Herald.
+Shareholding and voting power: as of October 1, 2026, Zuckerberg held 13.4% economic interest and 60.6% voting power (You Analysis/Oppenheimer estimates, 2026/10/22). Class C shares take effect 2027/1/19 and will be distributed 1:1 (company announcement, 2026/10/21). No buybacks: see the cash flow statement for the first nine months of 2026; see also ainvest (2026/11/01). The ~USD 1.3 billion quarterly dividend is a rough estimate. Reality Labs cumulative losses cited from 21st Century Business Herald.
 
 ## Key people and governance structure (October 2026)
 
@@ -14,11 +14,11 @@ Shareholding and voting power: as of October 1, 2026, Zuckerberg held 13.4% econ
 |---|---|---|---|---|
 | Mark Zuckerberg | Founder, Chairman and CEO | 13.4% economic interest / 60.6% voting power (10/1) | Base salary of USD 1, with the balance paid as compensation for security and other items | Founded in a Harvard dorm in 2004, Meta listed in 2012 and rebranded from Facebook in 2021 |
 | Susan Li | CFO | Not disclosed | Cash + equity | Took over in 2022 and led the 2026 USD 95 billion financing framework |
-| Andrew Bosworth | CTO | Not disclosed | Cash + equity | Runs Reality Labs and AI hardware; Connect conference signals VR strategy pullback |
+| Andrew Bosworth | CTO | Not disclosed | Cash + equity | Runs Reality Labs and AI hardware; Connect conference points to a VR strategy pullback |
 | Javier Olivan | COO | Not disclosed | Cash + equity | Took over global business and growth in 2022, succeeding Sandberg |
 | Sheryl Sandberg (departed) | Former COO (2008–2022) | — | — | Built the advertising sales system from scratch; left in 2022 |
 
-> Shareholding and voting rights as of October 1, 2026 (UAnalyze; Oppenheimer estimates). Executive compensation was not reconciled line by line to annual reports; the table below shows structure only, not amounts, to prevent misuse.
+> Shareholding and voting rights as of October 1, 2026 (UAnalyze; Oppenheimer estimates). Executive compensation has not been reconciled line by line to annual reports; the table below sets out structure only, not amounts, to prevent misuse.
 
 ## A decade of capital allocation
 
@@ -45,11 +45,11 @@ Management's execution is not in doubt. In the 2022–2023 "year of efficiency" 
 
 On the October 21 earnings call, Zuckerberg pivoted from advertising to Muse within three minutes of his opening remarks, calling it "one of the most successful product launches in Meta's history." For the next hour, analysts asked about cash flow, depreciation and 2027 expenses; CFO Susan Li fielded nearly every answer.
 
-That detail says more than any strategy document: the CEO's attention has shifted from the cash cow to the new bet. That is where his past successes came from (all in on mobile in 2012, all in on short video in 2016), and it is what shareholders should watch most closely — when a person is not accountable for short-term earnings, how he allocates his time reveals his true priorities.
+That detail says more than any strategy document: the CEO's attention has shifted from the cash cow to the new bet. It is where his past successes came from — all in on mobile in 2012, all in on short video in 2016 — and it is what shareholders should watch most closely. When a person is not accountable for short-term earnings, how he allocates his time reveals his true priorities.
 
 ## Capital allocation: from "returning cash" to "demanding cash"
 
-Meta bought back no shares in the first nine months of 2026 — unthinkable for 2019–2025, when it spent USD 20–30 billion a year on repurchases and ranked among the most active buyers in the Magnificent Seven. Dividends continued at about USD 1.3 billion a quarter, or just over USD 5 billion a year, a yield of less than 0.4% on a market cap of USD 1.58 trillion.
+Meta repurchased no shares in the first nine months of 2026 — unthinkable for 2019–2025, when it spent USD 20–30 billion a year on buybacks and ranked among the most active buyers in the Magnificent Seven. Dividends continued at about USD 1.3 billion a quarter, or just over USD 5 billion a year — a yield of less than 0.4% on a market cap of USD 1.58 trillion.
 
 Then the flow reversed: on October 26, USD 25 billion of Class A common stock (priced at USD 625) plus USD 12.5 billion of mandatory convertible preferred stock (6.5% coupon), alongside an ATM of up to USD 60 billion of Class C shares. Within a single year, the company went from returning USD 30 billion a year to shareholders to asking shareholders for USD 95 billion — a 180-degree reversal in capital allocation.
 
@@ -57,27 +57,27 @@ There is only one test of whether this is good: whether the return on the capita
 
 ## Incentive: his ledger and the shareholders' ledger are not the same book
 
-Almost all of Zuckerberg's net worth is Meta stock. He never cashes out large blocks of shares and draws no meaningful base salary. So he cares about the share price as much as you do—just differently: he wants "this company still here in twenty years," while you want "this investment to pay off within three years."
+Almost all of Zuckerberg's net worth is Meta stock. He never cashes out large blocks and draws no meaningful base salary, so he cares about the share price as much as you do—just differently: he wants "this company still here in twenty years," while you want "this investment to pay off within three years."
 
 On September 21, the day Muse topped the app store charts, his net worth rose about USD 25 billion in a single day to USD 253.6 billion.Wealth of that magnitude is no longer sensitive to price—only to "historical standing." He will therefore keep investing even if shareholders object, and equally will not sacrifice long-term positioning for short-term profit. That is a strength—and it is also the risk you bear.
 
 ## Integrity and governance: fines are a recurring cost, but rule changes are what matter long term
 
-The 2018 Cambridge Analytica scandal, the 2019 FTC USD 5 billion settlement, the August 2026 settlement of USD 18.59 billion with 52 state attorneys general (payable over ten years) and the October 2026 EU EUR 798 million antitrust fine over advertising technology—the company's compliance record reads "pay continuously, violate continuously, appeal continuously."
+The 2018 Cambridge Analytica scandal, the 2019 FTC USD 5 billion settlement, the August 2026 USD 18.59 billion settlement with 52 state attorneys general (payable over ten years) and the October 2026 EU EUR 798 million antitrust fine over advertising technology—the company's compliance record reads "pay continuously, violate continuously, appeal continuously."
 
 The 2026 settlement is different, however: beyond the money, it changes product rules. Teen accounts default to the highest privacy settings and to time limits that cannot be changed without parental authorisation.That will shape the usage habits of the next generation of users—a ten-year variable, not a one-off cost.
 
 ## Successor: no Plan B
 
-There is no public succession plan. Bosworth (CTO) and Olivan (COO) sit closest to the business, but neither carries Zuckerberg's equity standing; Susan Li, as CFO, oversees financing and capital markets and is more executor than successor.
+No public succession plan exists. Bosworth (CTO) and Olivan (COO) sit closest to the business, but neither carries Zuckerberg's equity standing; Susan Li, as CFO, oversees financing and capital markets and is more executor than successor.
 
 Two implications follow. First, while he remains in place, strategy will not waver — a positive for long-term investors. Second, were he to step down or face health problems, the company would lose its decision-making centre overnight and the valuation would take a governance discount.The market is not pricing this risk today because it still looks remote — he is 42 this year.
 
 ## Sources
 
-- Meta Platforms Q3 2026 earnings: released after the close on 2026/10/21
+- Meta Platforms Q3 2026 results: due after the close on 2026/10/21
 - 21st Century Business Herald, "Meta Bets Tomorrow on Muse—Do the AI Numbers Add Up?" (October 22, 2026)
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
-- Cailianshe key takeaways from Meta's earnings call, October 21, 2026
+- Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
 - Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)

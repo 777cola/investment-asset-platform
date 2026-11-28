@@ -8,7 +8,7 @@
 
 Data source: Samsung Electronics 2026Q2 results and press release (2026/07/30); segment data from the same source.
 
-Estimation notes: 2026Q1 revenue of KRW 140.0 trillion and gross profit of KRW 91.3 trillion back-calculated from the QoQ growth rate; Q1 operating profit of KRW 57.4 trillion derived from "+756.1% YoY"; Q1 net profit of KRW 47.1 trillion = 118.7 − 71.62. Depreciation and amortisation and operating cash flow are qualitative judgements (not separately disclosed in the quarterly report), with no specific figures given.
+Estimation notes: 2026Q1 revenue of KRW 140.0 trillion and gross profit of KRW 91.3 trillion are back-calculated from the QoQ growth rate; 2026Q1 operating profit of KRW 57.4 trillion is derived from "+756.1% YoY"; 2026Q1 net profit of KRW 47.1 trillion = 118.7 − 71.62. Depreciation and amortisation and operating cash flow are qualitative judgements (not separately disclosed in the quarterly report), with no specific figures given.
 
 Historical comparison: Samsung's gross margin peaked at roughly 55% during the 2017–2018 memory upcycle, per public filings. Price elasticity (a 10% price decline drives a 6–7pct gross margin decline) is an empirical estimate from reviewing the two cycles.
 
@@ -36,7 +36,7 @@ Historical comparison: Samsung's gross margin peaked at roughly 55% during the 2
 | Display (SDC) | 7.5 | 4.4% | 0.7 | 9.3% |
 | TV + home appliances (CE) | 14.5 | 8.5% | Small loss | Negative |
 
-> Samsung Electronics 2026Q2 earnings, segment data. Share = segment revenue ÷ consolidated revenue of 171.5 trillion. Memory operating profit is not disclosed separately and sits within DS's 89.2 trillion. DS operating margin of 70.0% = 89.2 ÷ 127.5. Note: the five segments' revenue sums to 182.7 trillion, above the 171.5 trillion consolidated figure; the 11.2 trillion gap is intersegment elimination (DS supplies memory to MX and CE), so shares sum to more than 100%.
+> Samsung Electronics 2026Q2 results: segment data. Share = segment revenue ÷ consolidated revenue of 171.5 trillion. Memory operating profit is not disclosed separately and sits within DS's 89.2 trillion. DS operating margin of 70.0% = 89.2 ÷ 127.5. Note: the five segments' revenue sums to 182.7 trillion, above the 171.5 trillion consolidated figure; the 11.2 trillion gap is intersegment elimination (DS supplies memory to MX and CE), so shares sum to more than 100%.
 
 ## Layer one: revenue mix — who is driving growth
 
@@ -48,15 +48,15 @@ Samsung's growth is therefore not broad-based but single-division-led. The upsid
 
 ## Layer two: gross profit and pricing — how 69.6% came about
 
-Gross margin rose 35.4 percentage points in a year, from 34.2% to 69.6%. Only the 2017–2018 cycle is comparable in semiconductor history, and even that peaked at around 55%. At 69.6%, Samsung sits at an extreme among large global manufacturers.
+Gross margin rose 35.4 percentage points YoY, from 34.2% to 69.6% — a level matched only by the 2017–2018 cycle in semiconductor history, and even that peaked at around 55%. At 69.6%, Samsung sits at an extreme among large global manufacturers.
 
-The breakdown: price contributed about 30 percentage points, product mix (a higher HBM share) about 5 points, and cost reduction close to zero, as depreciation rises with new lines coming online. In other words, 85% of those 35 points came from price.
+Decomposing the move: price contributed about 30 percentage points, product mix (a higher HBM share) about 5 points, and cost reduction close to zero, as depreciation rises with new lines coming online. In other words, 85% of those 35 points came from price.
 
 Margin given by price can be taken away by price. On historical elasticity, every 10% fall in DRAM contract prices cuts Samsung's gross margin by roughly 6–7 percentage points. A 30% price decline in 2027 would return gross margin to the 45%–50% range — the normal level for this business.
 
-## Tier 3: Costs and profit — R&D stepping up, tax burden normalising
+## Tier 3: Cost and profit — R&D stepping up, tax burden normalising
 
-Period expense ratio of 17.4pp (gross margin 69.6 less operating margin 52.2), down more than 10pp from 27.9pp in 2025Q2. Not because expenses fell, but because revenue grew too fast and diluted them. In absolute terms, Q2 R&D expense was KRW 16.0 trillion, +41% QoQ and +78% YoY.
+Period expense ratio of 17.4pp (gross margin 69.6 less operating margin 52.2), down more than 10pp from 27.9pp in 2025Q2. Not because expenses fell, but because revenue grew fast enough to dilute them. In absolute terms, Q2 R&D expense was KRW 16.0 trillion, +41% QoQ and +78% YoY.
 
 R&D expense ratio of 9.3%, the highest among the three memory makers (SK hynix about 7%; Micron about 10% but on a small base). Samsung is funding three areas: 12-layer stacking for HBM4E, 1c/1d nm DRAM and 2nm foundry. This underpins its confidence in leading the next round, and explains why not all profit can be returned to shareholders.
 
@@ -72,13 +72,13 @@ At the consolidated level this money is an internal transfer and generates no ad
 
 The same applies to CE: panel and memory costs for TVs and home appliances are both rising, and KRW 14.5 trillion in revenue produced a small loss. Samsung's device businesses are playing the role of a buffer in this cycle, not a growth engine. Judging the turning point is simple: when MX returns to profit, it means memory cost pressure has passed through to devices — and that memory prices have peaked.
 
-## Layer 5: Cash flow and balance sheet — profit did not convert into cash
+## Layer 5: Cash flow and balance sheet — earnings failed to convert into cash
 
 Storage industry cash flow follows a fixed pattern: high net profit, higher operating cash flow (depreciation added back), worst free cash flow (capex). Q2 2026 standalone net profit was KRW 71.62 trillion; depreciation and amortization, roughly estimated on the heavy-asset base, exceeds KRW 10 trillion, so operating cash flow most likely tops KRW 80 trillion. But equipment investment is also at a historical high over the same period, so free cash flow will come in well below net profit.
 
 The balance sheet is clean: net cash, no net interest-bearing debt, equity of about KRW 996 trillion (backed out at 1.8x PB). The point of this balance sheet is not "having money" — it is "being able to withstand" — when the whole industry lost money in 2023, Samsung neither cut output nor cut staff, and this balance sheet is what carried it.
 
-Shareholder returns are the weak spot. First-half profit was KRW 118.7 trillion; full-year dividends at the policy floor of KRW 9.8 trillion imply a payout ratio of about 4%. Not buying back stock at 7.5x PE amounts to leaving the cheapest money sitting on the books. This is the only uncomfortable part of the report.
+Shareholder returns are the weak spot. First-half profit was KRW 118.7 trillion; full-year dividends at the policy floor of KRW 9.8 trillion imply a payout ratio of about 4%. Not buying back stock at 7.5x P/E amounts to leaving the cheapest money sitting on the books. This is the only uncomfortable part of the report.
 
 Stack the four layers together and the picture in this report is clear: revenue is highly concentrated, gross margin is set by price, expenses are diluted by revenue, cash is eaten by equipment, and the balance sheet is clean but shareholders get nothing. Every one of these traits points to the same conclusion — the quality of earnings depends on how long prices hold, not on what the company did right.
 
@@ -86,7 +86,7 @@ Stack the four layers together and the picture in this report is clear: revenue 
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

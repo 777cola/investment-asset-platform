@@ -2,11 +2,11 @@
 
 - Research date：2026/09/04
 - Price：87.4 CNY
-- Market cap：RMB 796.8 billion market cap (91.17 billion total shares, A+H)
+- Market cap：Market cap RMB 796.8bn (91.17bn total shares, A+H)
 
 ## Notes
 
-Sources: BYD 2026 interim report (2026/08/28); Jiemian News (2026/08/29); broker interim-review notes (2026/08/29, including 2Q26 per-vehicle profit estimates); Stockstar (2026/08/27). All 2025H1 absolute values are back-derived from YoY growth rates (revenue/0.929, net profit/0.795, R&D/0.788, automotive revenue/0.91) and are flagged as such in the text. In the overseas revenue share bridge, electronics and other is a residual. The H-share price of HKD 91.95 is the 2026/08/28 close. Domestic volume YoY growth is deliberately not shown separately; see Section 4 for the reason.
+Sources: BYD 2026 interim report (2026/08/28); Jiemian News (2026/08/29); broker interim-review notes (2026/08/29, including 2Q26 per-vehicle profit estimates); Stockstar (2026/08/27). All 2025H1 absolute values are back-derived from YoY growth rates (revenue/0.929, net profit/0.795, R&D/0.788, automotive revenue/0.91) and flagged as such in the text. In the overseas revenue share bridge, electronics and other is a residual. The H-share price of HKD 91.95 is the 2026/08/28 close. Domestic volume YoY growth is deliberately not shown separately; see Section 4 for the reason.
 
 ## Core data cross-checked across two sources (2026H1, RMB billion)
 
@@ -21,7 +21,7 @@ Sources: BYD 2026 interim report (2026/08/28); Jiemian News (2026/08/29); broker
 | Operating cash flow | 373 (up 55% YoY) | 373 (Jiemian News) | 0.00% | Adopt |
 | Share of overseas revenue | 52.6% (group level) | 47.1% (Automotive segment, rough estimate) | -5.5pct | Present the breakdowns side by side; do not mix them |
 
-> Source A is BYD's 2026 interim report (2026/08/28); Source B comprises Jiemian News (2026/08/29), a broker's interim results review (2026/08/29) and Stockstar (2026/08/27). The 47.1% is derived from 1,295/2,751, using automotive and related products revenue as the denominator.
+> Source A is BYD's 2026 interim report (2026/08/28). Source B comprises Jiemian News (2026/08/29), a broker's interim results review (2026/08/29) and Stockstar (2026/08/27). The 47.1% is calculated as 1,295/2,751, with automotive and related products revenue as the denominator.
 
 ## Bridge to overseas revenue share (2026H1, RMB bn, rough estimate)
 
@@ -67,5 +67,5 @@ Figures not provided: domestic sales growth on a standalone basis. Total volume 
 - Jiemian News, "BYD earned RMB 3.2 billion less in the first half — where did the profit go?" (2026/08/29)
 - Sina Finance / Broker Research Report: "BYD 2026 Interim Results Review: Domestic Demand Recovers After Pressure, Exports Boom, 2Q26 Per-Vehicle Profit Up Sharply" (2026/08/29)
 - Securities Star, "BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead" (2026/08/27)
-- BYD 2025 annual report: net profit RMB 32.62 billion, -18.97% YoY (disclosed 2026/03/28)
+- BYD FY25: net profit RMB 32.62bn, -18.97% YoY (disclosed 28 March 2026)
 - Share price vs 52-week range: A-share daily data as of the 4 September 2026 close (52-week high RMB 110.63, low RMB 77.84)

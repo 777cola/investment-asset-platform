@@ -6,19 +6,19 @@
 
 ## Notes
 
-Correlations are approximate, estimated from 2026 daily returns (rough calculation, no rolling-window regression), and illustrate shared factor exposure only. Suggested position sizes are expressed as a share of the equity portfolio and should be adjusted to individual risk budgets. Price-level mapping: USD 100 ≈ EV/EBITDA 9.5x, USD 180 ≈ 15x, USD 85 ≈ 7.5x, based on net debt of USD 100 billion and FY27 EBITDA of about USD 40 billion.
+Correlations shown are approximate, estimated from 2026 daily returns (a rough calculation, not a rolling-window regression), and illustrate shared factor exposure only. Suggested position sizes are expressed as a share of the equity portfolio and should be adjusted to individual risk budgets. Price-level mapping: USD 100 ≈ 9.5x EV/EBITDA, USD 180 ≈ 15x and USD 85 ≈ 7.5x, based on net debt of USD 100 billion and FY27 EBITDA of about USD 40 billion.
 
 ## Positioning recommendations (by scenario)
 
 | Scenario | Trigger conditions | Recommended position | Rationale |
 |---|---|---|---|
-| Current | USD 144.79, FCF -USD 5.4 billion/quarter, BBB- | 0% | None of the paper's five hypotheses hold, so no position was established |
+| Current | USD 144.79, FCF -USD 5.4 billion/quarter, BBB- | 0% | None of the paper's five hypotheses held, so no position was established |
 | Watchlist position | The stock fell below USD 100 (EV/EBITDA about 9.5x) | 1%–2% | The odds have reversed, but leverage risk persists—size positions small and treat it as a trial |
 | Standard position | Free cash flow turned positive in a single quarter and has now stayed positive for two consecutive quarters, stabilising the rating outlook | 3%–4% | The first thesis holds; a normal position is justified. |
-| Cap | FCF turns positive, debt/EBITDA falls below 3x, customer diversification | 5% | Only when all three are green does it deserve a heavy position — unlikely before 2028 |
-| Underweight/Avoid | Rating cut to BB+ or order cuts from a single large customer | 0%, and removed from the watchlist | Financing costs jump, turning the equity into a high-leverage option |
+| Cap | Free cash flow turns positive, debt/EBITDA falls below 3x, customer diversification | 5% | Only when all three are green does it deserve a heavy position — unlikely before 2028 |
+| Underweight/Avoid | Rating cut to BB+ or order cuts from a single large customer | 0%, and removed from the watchlist | Financing costs have jumped, turning the stock into a high-leverage option |
 
-> Position sizing is expressed as a share of the equity portfolio, assuming portfolio size and risk budget on a standard active-management basis. EV/EBITDA in the trigger conditions is calculated on a net debt basis of roughly USD 100 billion.
+> Position sizing is expressed as a share of the equity portfolio, assuming portfolio size and risk budget on a standard active-management basis. EV/EBITDA in the trigger conditions assumes net debt of roughly USD 100 billion.
 
 ## Why no buy price?
 
@@ -28,13 +28,13 @@ So I give a range rather than a point: below USD 100, you can hold a 1%–2% obs
 
 ## Specific price levels for adding to, trimming and stopping out positions
 
-Add: open a tracking position below USD 100, adding once for every 15% drop, with total position capped at 2%. Trim: halve the position on any rebound above USD 180 (about 15x EV/EBITDA, already discounting the neutral scenario). Stop-loss: exit unconditionally on a break below USD 85 — that level implies about 7.5x EV/EBITDA, i.e. the market is pricing a distressed valuation for "heavy assets + high leverage", which means something is happening that we do not know about.
+Add: open a tracking position below USD 100, adding on every 15% drop, with total position capped at 2%. Trim: halve the position on any rebound above USD 180 (about 15x EV/EBITDA, already discounting the neutral scenario). Stop-loss: exit unconditionally on a break below USD 85 — that level implies about 7.5x EV/EBITDA, i.e. the market is pricing a distressed valuation for "heavy assets + high leverage", which means something is happening that we do not know about.
 
 Note these levels are valid only on the premise that cash flow has still not turned positive. Should free cash flow turn positive in the interim, the entire set of levels must be recalculated — because the valuation framework shifts from EV/EBITDA back to P/E.
 
 ## Correlation with existing holdings
 
-In a typical tech portfolio, Oracle's correlation with Nvidia is about 0.75 (same AI capex factor), about 0.7 with Broadcom (custom ASIC and networking), about 0.65 with Micron (HBM cycle) and about 0.85 with CoreWeave (same business model, same customer base). Correlation with Microsoft is lower, at about 0.5, because Microsoft's cash flow is stable and represents defensive AI exposure.
+Within a typical tech portfolio, Oracle's correlation with Nvidia is about 0.75 (shared AI capex factor), about 0.7 with Broadcom (custom ASIC and networking), about 0.65 with Micron (HBM cycle) and about 0.85 with CoreWeave (same business model, same customer base). Correlation with Microsoft is lower, at about 0.5, since Microsoft's cash flow is stable and represents defensive AI exposure.
 
 Conclusion: Buying Oracle diversifies no risk; it only adds another layer of leverage to AI capex exposure. If the portfolio already holds Nvidia + Micron + CoreWeave, adding Oracle means placing the same bet four times. In that case, the right move is not to add to the position but to check whether total exposure exceeds the 25% risk budget.
 
@@ -48,8 +48,8 @@ Even if you do not buy a company, study it — its earnings are the thermometer 
 
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
-- Business Insider: Oracle holds capex guidance, cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion in orders, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
+- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
-- iFast research report "Oracle Downgraded to BBB-" (2026/07/29)
+- iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

@@ -16,7 +16,7 @@ Pop Mart reported 2026 interim results on August 20: revenue of RMB 17.17 billio
 
 What really rattled the market was not these two figures, but three things Wang Ning said at the results briefing.
 
-## Last year a single standout performance masked widespread weakness.
+## Last year, one standout performance masked widespread weakness.
 
 The subtext: 2025's numbers look good, but one bright spot is masking a hundred problems — customers walk into a store and either the product is sold out or there is a queue, and that should not be the norm.
 
@@ -48,9 +48,9 @@ But a buyback is not growth. It can support the share price, not profit. In the 
 
 ## One more number matters more than the three above.
 
-Net profit came in at RMB 5.038 billion, yet cash fell from RMB 13.78 billion at the start of the year to RMB 12.44 billion — a decrease of RMB 1.34 billion. Over the same period, dividends were RMB 3.15 billion and buybacks about RMB 1.55 billion.
+Net profit came in at RMB 5.038 billion, yet cash fell from RMB 13.78 billion at the start of the year to RMB 12.44 billion — a decrease of RMB 1.34 billion. Dividends over the same period were RMB 3.15 billion, with buybacks of about RMB 1.55 billion.
 
-Rough math: 5.038 - 4.7 = RMB 340 million, so cash should have edged up; instead it fell RMB 1.34 billion, a gap of about RMB 1.7 billion. Where did the money go? Inventory. Inventory turnover days stretched from 123 to 201; on first-half operating cost of RMB 5.2 billion, that tied up roughly RMB 1.1 billion more in goods.
+Rough math: 5.038 - 4.7 = RMB 340 million, so cash should have edged up; instead it fell RMB 1.34 billion — a gap of about RMB 1.7 billion. Where did the money go? Inventory. Inventory turnover days stretched from 123 to 201; against first-half operating cost of RMB 5.2 billion, that tied up roughly RMB 1.1 billion more in goods.
 
 Management blames overseas pre-stocking — Americas stores grew from 41 to 86, and new stores do need inventory. But the other half of the explanation does not hold: stores are increasing, revenue is falling, and inventory is still rising. When these three move in different directions, the problem is usually on the demand side.
 
@@ -58,7 +58,7 @@ This is not fraud. It is the cost of expansion: half the profit earned turned in
 
 ## So, is a 14x PE cheap?
 
-At HKD 156.2, the market cap is about HKD 209 billion and the stock trades at 14.2x P/E (TTM). On the face of it, a consumer company with a 69.7% gross margin at 14x looks absurdly cheap.
+At HKD 156.2 the market cap is roughly HKD 209 billion, putting the stock on 14.2x P/E (TTM). On the face of it, a consumer company with a 69.7% gross margin at 14x looks absurdly cheap.
 
 Look closely at the denominator, though. TTM net profit of RMB 13.47 billion is built as full-year 2025 of RMB 13.012 billion plus first-half 2026 of RMB 5.038 billion less first-half 2025 of RMB 4.576 billion. Broken out, that means the second half of 2025 alone earned RMB 8.436 billion — the half-year when Labubu went viral globally and stores had queues every day.
 
@@ -70,15 +70,15 @@ So it is not 14x, it is around 17x. For a company with 10% profit growth and ove
 
 ## Why doesn't Duan Yongping sell?
 
-The most widely circulated rumour: Duan Yongping is the second-largest shareholder, having added to his position in July, lifting his stake from 6.85% to 7.65%, or 102 million shares. After the interim results, someone asked him whether overseas was too weak, and he replied, "As a shareholder, I actually think it's quite good."
+The most widely circulated rumour: Duan Yongping is the second-largest shareholder, having added in July to lift his stake from 6.85% to 7.65%, or 102 million shares. Asked after the interim results whether overseas was too weak, he replied: "As a shareholder, I actually think it's quite good."
 
-Many read this as "the big name is bullish." But he did not say this price is worth buying. He built his position in 2024 and 2025 at a cost far below HKD 156; the July add was "topping up after a drop," not "the current value is worth buying."
+Many read this as "the big name is bullish." But he did not say this price is worth buying. He built his position in 2024 and 2025 at a cost far below HKD 156; the July add was topping up after a drop, not a call that current value is worth buying.
 
 Shareholder and buyer are two identities: a shareholder asks "will the company still be here in ten years," a buyer asks "is today's price a good deal." His cost may be HKD 80, yours is HKD 156 — the same company, but not the same investment.
 
 ## Conclusion: wait for two signals
 
-The question here is not whether the company is good, but whether it is expensive. The business model, management and balance sheet are strengths; the sustainability of growth and cash conversion are weaknesses.
+The question is not whether the company is good, but whether it is expensive. The business model, management and balance sheet are strengths; the sustainability of growth and cash conversion are weaknesses.
 
 Wait for one of two signals before re-rating: 1) Q3 overseas revenue stops falling QoQ and inventory turnover returns to within 150 days; 2) the share price falls below HKD 120, equivalent to about 13x 2026 net profit of RMB 11 billion.
 
@@ -88,9 +88,9 @@ In one sentence: the RMB 5 billion profit is real, but three sets of numbers are
 
 ## Sources
 
-- Pop Mart 2026 Interim Results Announcement (released after market close on 2026/08/20)
-- China Securities Journal · CSI Taurus "Pop Mart: 1H revenue RMB 17.17bn, up 23.8% YoY" (2026/08/20)
-- GPLP: "Pop Mart 1H results miss consensus as overseas revenue falls" (2026/08/20)
+- Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
+- CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
+- GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
 - Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

@@ -23,13 +23,13 @@ Data sources: Pop Mart 2026 interim results announcement (2026/08/20); BT Financ
 | Adjusted net profit | 51.56 | 47.09 | +9.5% |
 | Net margin | 29.3% | 33.0% | -3.7pct |
 
-> Data source: 2026 interim results announcement. Gross profit = operating revenue × gross margin (calculated); 2025H1 gross profit back-calculated at 70.3%. The announcement summary does not separately disclose absolute values for selling expenses and line items, only YoY growth rates (from BT Finance's breakdown of the interim report, 2026/08/20).
+> Data source: 2026 interim results announcement. Gross profit calculated as operating revenue × gross margin; 2025H1 gross profit back-calculated at 70.3%. The announcement summary discloses only YoY growth rates for selling expenses and line items, not absolute values (per BT Finance's breakdown of the interim report, 2026/08/20).
 
 ## Segment and channel (RMB 100 million)
 
 | Regional | 2026H1 revenue | YoY | Online channel YoY |
 |---|---|---|---|
-| Mainland China | 122.01 | +47.3% | Online RMB 4.78 billion, up 62.7%, of which the box-drawing machine app contributed RMB 2.06 billion |
+| Mainland China | 122.01 | +47.3% | Online revenue reached RMB 4.78 billion, up 62.7%, of which the box-drawing machine app contributed RMB 2.06 billion |
 | Asia-Pacific | 25.80 | -9.7% | -39.8% |
 | Americas | 18.90 | -16.5% | -45.6%（Shopee -62.1%） |
 | Europe and other regions | 5.10 | +5.9% | -59.0% |
@@ -52,7 +52,7 @@ Data sources: Pop Mart 2026 interim results announcement (2026/08/20); BT Financ
 
 ## First revenue layer: a structural reversal, not domestic offsetting overseas
 
-Mainland China accounted for RMB 12.20 billion of the RMB 17.17 billion total, or 71.0%, up from 59.7% a year earlier. Overseas markets contributed RMB 4.97 billion, or 29.0%, down 11.3pp from 40.3%. This is not "China offsetting overseas weakness" — it is a structural reversal: overseas has gone from growth engine to drag.
+Mainland China contributed RMB 12.20 billion of the RMB 17.17 billion total, or 71.0%, up from 59.7% a year earlier. Overseas markets accounted for RMB 4.97 billion, or 29.0%, down 11.3pp from 40.3%. This is not "China offsetting overseas weakness" — it is a structural reversal: overseas has gone from growth engine to drag.
 
 By region: Asia-Pacific -9.7%, Americas -16.5%, Europe +5.9% (the smallest at RMB 510 million). Two of the three regions are shrinking, and the only one growing accounts for just 3%.
 
@@ -60,19 +60,19 @@ The channel split explains it: the decline comes almost entirely from online. As
 
 One more detail: domestic online was RMB 4.78 billion, +62.7% YoY, of which the blind-box machine app alone accounted for RMB 2.06 billion. Domestic growth is therefore not being dragged up by stores — it is the "online blind-box draw" format spreading. The economics of blind-box machines are excellent: pay first, open later, no inventory display cost, and gross margins higher than stores. This is Pop Mart's most undervalued asset in China.
 
-## Second-tier gross margin of 69.7% leaves the cost of category mix shift manageable
+## Second-tier gross margin of 69.7% keeps the cost of category mix shift manageable
 
-Gross margin slipped from 70.3% to 69.7%, a decline of just 0.6pp — stable, given the sharp category mix shift over the half-year.
+Gross margin slipped from 70.3% to 69.7%, down just 0.6pp — stable given the sharp category mix shift over the half-year.
 
-The mix shift: plush toys RMB 9.825 billion, 57.2% of revenue, +60.0% YoY; figures RMB 5.192 billion, 30.2%, +0.3% YoY. Plush became the largest category for the first time, while figures essentially stopped growing. Plush is harder to make (stitching, filling, fabric), carries longer lead times and higher unit prices, and earns a gross margin a few points below figures — yet scale effects limited the drag on overall gross margin to 0.6pp.
+On mix: plush toys RMB 9.825 billion, 57.2% of revenue, +60.0% YoY; figures RMB 5.192 billion, 30.2%, +0.3% YoY. Plush became the largest category for the first time, while figures essentially stopped growing. Plush is harder to make (stitching, filling, fabric), carries longer lead times and higher unit prices, and earns a gross margin a few points below figures — yet scale effects capped the drag on overall gross margin at 0.6pp.
 
-Management cites two reasons: a lower share of high-margin overseas business (overseas gross margin exceeds domestic), and higher raw material costs. The first is structural, the second cyclical. The first is the real concern — overseas revenue fell from 40.3% to 29.0% of the total, and every point lost pulls the blended gross margin down. If overseas keeps falling, gross margin will break below 69%.
+Management cites two reasons: a lower share of high-margin overseas business (overseas gross margin exceeds domestic) and higher raw material costs. The first is structural, the second cyclical. The first is the real concern — overseas revenue fell from 40.3% to 29.0% of the total, and every point lost pulls the blended gross margin down. If overseas keeps falling, gross margin will break below 69%.
 
 One caveat on disclosure: the company does not break out gross margin by category. The "plush a few points below figures" above is the industry's common judgment, not a company figure. The blended gross margin nonetheless lets us infer it: plush rose from under 40% to 57.2% of revenue while overall gross margin fell only 0.6pp, implying a narrow gap between the two — 3 to 5 points at most. That is good news: the category shift did not come at the expense of profitability.
 
 ## Tier three — costs and profit: FX is noise, expenses are a choice
 
-Net profit +10.1% against revenue +23.8% — a 13.7 percentage point gap. Two items explain it.
+Net profit +10.1% against revenue +23.8% — a 13.7pp gap. Two items explain it.
 
 FX: a RMB 720 million loss in the first half versus a RMB 120 million gain a year earlier, an RMB 840 million swing. Against net profit of RMB 5.038 billion, this item consumed 14% of profit. Expenses: distribution and selling expenses +23.1%, roughly in line with revenue at first glance, but the mix is very different — rent +43.3%, employee compensation +45.7%, with the sales team expanding from 6,219 to 9,734 people. Store-opening costs come first; revenue follows.
 
@@ -92,9 +92,9 @@ Linking the four layers together yields an easily overlooked conclusion: in an e
 
 ## Sources
 
-- Pop Mart 2026 Interim Results Announcement (released after market close on 2026/08/20)
-- China Securities Journal · CSI Taurus "Pop Mart: 1H revenue RMB 17.17bn, up 23.8% YoY" (2026/08/20)
-- GPLP: "Pop Mart 1H results miss consensus as overseas revenue falls" (2026/08/20)
+- Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
+- CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
+- GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
 - Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

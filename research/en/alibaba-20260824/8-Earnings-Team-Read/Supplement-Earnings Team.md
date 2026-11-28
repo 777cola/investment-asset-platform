@@ -6,7 +6,7 @@
 
 ## Notes
 
-Four close readings start from the same set of financial-report data and are written independently before being combined; the edited version is rewritten to WeChat public-account publishable standards, with figures and conclusions unchanged.
+Four independent close readings, all built on the same financial-report data, were drafted separately and then combined; the edited version has been rewritten to WeChat public-account publishable standards, with figures and conclusions unchanged.
 
 ## Sources
 

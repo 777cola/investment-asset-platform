@@ -19,7 +19,7 @@ This is a full brokerage-format research report built around a 12-chapter struct
 | EPS (RMB) | 12.09 | 19.06 | 22.50 |
 | PE (current price RMB 239.5) | 19.8x | 12.6x | 10.6x |
 
-> 2025 EPS of RMB 12.09, 2026E of RMB 19.06 and 2027E of RMB 22.50 are on foreign-broker model basis (Goldman Sachs, 2026/06/02; another foreign broker, 2026/07/20), not company guidance. We back-solve 2025 revenue and net profit from the YoY growth rates for the first three quarters of 2026 and from EPS; 2026E/2027E revenue and net profit are rough estimates of EPS × approximately 14.06 billion shares. P/E is the current price against EPS for each year.
+> 2025 EPS of RMB 12.09, 2026E of RMB 19.06 and 2027E of RMB 22.50 are on foreign-broker models (Goldman Sachs, 2026/06/02; another foreign broker, 2026/07/20), not company guidance. We back-solve 2025 revenue and net profit from the YoY growth rates for the first three quarters of 2026 and from EPS; 2026E/2027E revenue and net profit are rough estimates of EPS × approximately 14.06 billion shares. P/E is the current price against EPS for each year.
 
 ## Three-scenario valuation
 
@@ -61,9 +61,9 @@ The cash flow characteristics also need spelling out: under buy-and-sell, Hon Ha
 
 ## Chapter 4 Financial Analysis
 
-2026Q2: revenue NT$2,525.9bn, gross profit NT$154.5bn (6.12%), operating profit NT$94.8bn (3.75%), net profit NT$60.0bn (2.37%), EPS NT$4.27. Gross margin fell 0.21pct YoY, the second consecutive quarterly decline; operating margin rose 0.6pct YoY as expense leverage emerges; net margin was broadly flat.
+2026Q2: revenue NT$2,525.9bn, gross profit NT$154.5bn (6.12%), operating profit NT$94.8bn (3.75%), net profit NT$60.0bn (2.37%), EPS NT$4.27. Gross margin fell 0.21pct YoY, the second consecutive quarterly decline; operating margin rose 0.6pct YoY on emerging expense leverage; net margin was broadly flat.
 
-Cash flow is the weak spot: free cash flow was negative in the first half as both working capital and capex expanded. The balance sheet remains stable (net debt ratio about 15%, interest coverage about 10x, on our rough calculation), but the asset base is getting heavier, and depreciation will weigh on gross margin from 2027.ROE is about 9%–12%, driven by turnover rather than margin, with asset turnover of 1.4x and an equity multiplier of 2.4x (rough calculation).
+Cash flow is the weak spot: free cash flow was negative in the first half as both working capital and capex expanded. The balance sheet remains stable (net debt ratio about 15%, interest coverage about 10x on our rough calculation), but the asset base is getting heavier and depreciation will weigh on gross margin from 2027.ROE is about 9%–12%, driven by turnover rather than margin, with asset turnover of 1.4x and an equity multiplier of 2.4x (rough calculation).
 
 The quarterly trend warrants attention: revenue rose from NT$2,119.5bn in 2026Q1 to NT$2,525.9bn in Q2 and NT$3,026.9bn in Q3, accelerating each quarter, while gross margin slipped from 6.18% to 6.12%, declining each quarter.The two curves move in opposite directions, showing that scale expansion has not brought margin improvement.In addition, the growth gap between operating profit and net profit (+68% vs +35%) stems mainly from interest expense and minority interests, both of which will widen as capex and the AI business take a larger share.
 
@@ -77,7 +77,7 @@ On incentives, Taiwan-listed companies disclose director and supervisor compensa
 
 ## Chapter 6 Growth Drivers
 
-Three drivers, in decreasing order of strength. First, AI rack shipments: multiple growth in 2026, with VR200 taking over in 2027 and order visibility extending to 2027 — the hardest driver and the sole reason for +47% revenue in 2026.
+Three drivers, in decreasing order of strength. First, AI rack shipments: multiple growth in 2026, with VR200 taking over in 2027 and order visibility extending into 2027 — the hardest driver to execute and the sole reason for +47% revenue in 2026.
 
 Second, a rising in-house component ratio, extending from connectors and mechanical parts into power modules and liquid-cooling CDUs. Each 1pp increase in the in-house ratio lifts gross margin by roughly 0.05–0.08pct (rough estimate), and accumulating 0.4pct will take three to five years. Third, a more diversified customer mix: CSP share falls from 70% to 60%, with Neocloud and sovereign cloud filling the gap. The second driver sets the valuation ceiling, the first only sets revenue, and the third sets risk.
 
@@ -87,7 +87,7 @@ A rough sensitivity calculation: at a 2.37% net margin, every 10% increase in re
 
 Gross margins of the six Taiwanese peers in 2026Q2: Hon Hai 6.12%, Wistron 5.66%, Quanta 5.02%, Compal 4.6%, Pegatron 4.43%, Inventec 4.23%. Hon Hai is the largest (over 40% share of the AI server market), the most vertically integrated and the only one with global capacity; in April 2026 its monthly shipments led Quanta by about 2,100 racks and Wistron by about 1,300–1,400 racks.
 
-All six, however, are caught in a prisoner's dilemma: whoever raises prices first loses orders first, so they grind it out in the 4%–6% range. Wiwynn, selling white-box directly, reached 9.3%, evidence that business model differences matter more than management efficiency in determining gross margin.Hon Hai's advantage is that it "won't be replaced"; its disadvantage is that it "won't get a price increase either."
+All six, however, are caught in a prisoner's dilemma: whoever raises prices first loses orders first, so they grind it out in the 4%–6% range. Wiwynn, selling white-box directly, reached 9.3% — evidence that business model differences matter more than management efficiency in determining gross margin.Hon Hai's advantage is that it "won't be replaced"; its disadvantage is that it "won't get a price increase either."
 
 The customer allocation mechanism is key to understanding the landscape: CSPs typically split orders 60/25/15 across three suppliers and renegotiate prices every year. Hon Hai takes the largest share but is never the sole supplier.This mechanism sets the ceiling on industry gross margins and ensures that no player can gain pricing power through share expansion.Wistron's 2026Q2 gross margin rose 1.22pct YoY to 5.66%, making it the only competitor closing the gap and worth continued tracking.
 
@@ -105,7 +105,7 @@ The risks also amplify each other: slower cloud capex drags utilization down, lo
 
 2026: revenue of about 10.8 trillion (7.67 trillion in the first three quarters plus about 3.1 trillion in Q4, on a rough calculation), EPS of 19.06 yuan (foreign brokerage model). That implies H2 EPS of 11.23 yuan, 43% above H1's 7.83 yuan, and requires an H2 net margin of no less than 2.45%—an assumption already undermined by two consecutive quarters of gross margin decline, and the most fragile link in the forecast.
 
-2027: EPS of 22.5 yuan (foreign brokerage model), assuming a smooth VR200 handover and gross margin holding at 6.1%. At a 5.8% gross margin, EPS is about 20 yuan; at 6.5%, about 25 yuan.EPS elasticity to gross margin is roughly 1:4—every 0.1pct change in gross margin moves EPS by about 0.4 yuan.
+2027: EPS of 22.5 yuan (foreign brokerage model), assuming a smooth VR200 handover and gross margin holding at 6.1%. At a 5.8% gross margin, EPS is about 20 yuan; at 6.5%, about 25 yuan. EPS elasticity to gross margin is roughly 1:4—every 0.1pct change in gross margin moves EPS by about 0.4 yuan.
 
 Quarterly breakdown: Q3 revenue of 3,026.9 billion has been announced; at a 2.37% net margin, that implies net profit of roughly 71.8 billion and EPS of about 5.1 yuan. Q4 is the traditional delivery peak; with revenue up 5% QoQ and the net margin holding, EPS is about 5.4 yuan. H2 totals 10.5 yuan, 0.7 yuan short of the foreign brokerage model's 11.23 yuan—that gap is the price of assuming gross margin stops deteriorating.
 
@@ -125,7 +125,7 @@ For buyers, the more practical approach is to watch PB: below 1.15x, asset prote
 
 ## Chapter 11 Investment Recommendations
 
-Initiate at "Watch" with a 12-month target price of RMB 280 (base case), +17% versus the current price against -33% downside; risk/reward is unattractive. We do not recommend building a position at RMB 239.5.
+Initiate at Watch with a 12-month target price of RMB 280 (base case), +17% upside versus the current price against -33% downside; risk/reward is unattractive. We do not recommend building a position at RMB 239.5.
 
 Two buy triggers: ① share price ≤ RMB 180 (10x 2027E EPS of RMB 18, PB about 1.15x); ② gross margin ≥6.5% for two consecutive quarters (denominator revised up, base-case EPS rises to RMB 26). Reduce/avoid triggers: gross margin At the portfolio level, do not hold alongside TSMC and Quanta — correlation above 0.8 means it is the same bet.
 

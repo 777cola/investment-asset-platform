@@ -6,7 +6,7 @@
 
 ## Notes
 
-This module presents four readings of the same earnings report (Hon Hai 2026Q2, earnings call August 12, 2026), plus a synthesis and a polished version. The four close readings were written independently; the synthesis marks consensus and divergence; the edited version is a publishable final draft. All figures are drawn from the earnings report, the September revenue announcement and public industry research, with no information after the report date used.
+This module offers four readings of the same earnings report (Hon Hai 2026Q2, earnings call August 12, 2026), plus a synthesis and a polished version. The four close readings were written independently; the synthesis flags consensus and divergence; the edited version is a publishable final draft. All figures come from the earnings report, the September revenue announcement and public industry research, and no information after the report date is used.
 
 ## Sources
 

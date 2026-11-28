@@ -6,7 +6,7 @@
 
 ## Notes
 
-This module applies the methodology Duan Yongping has stated publicly — circle of competence, rough estimation, stop-doing list, attitude toward cyclical commodities. It is not his own view of Samsung.
+This module applies the methodology Duan Yongping has set out publicly — circle of competence, rough estimation, stop-doing list, attitude toward cyclical commodities. It is not his own view of Samsung.
 
 The normalized profit assumption (KRW 25–35 trillion per quarter) is an estimate by this report. It combines the four quarters of 2025 operating profit (Q2 KRW 4.68 trillion, full year around KRW 30 trillion) with the normalized level after structural improvement in HBM; it is not company guidance.
 
@@ -23,7 +23,7 @@ Financial data: Samsung 2026Q2 results (2026/07/30). The 2023Q2 semiconductor lo
 | What is there most to fear? | Fear of adding to positions when prices turn down in 2027 | High |
 | How much will I buy | 1% observation position, no add | — |
 
-> This is an inference drawn from the methodology Duan Yongping has described publicly, not his own view.
+> This is an inference from the methodology Duan Yongping has described publicly, not his own view.
 
 ## Q: Is this a good business?
 
@@ -45,19 +45,19 @@ So the answer is: the company will still be here, but its profit mix will change
 
 I understand the business; I cannot read the cycle. That is the core contradiction in how I score Samsung.
 
-On the business side — memory, foundry, handsets — three sentences and it is done: gross margin, share and customers are all verifiable. I give this layer 9 points.
+The business side — memory, foundry, handsets — takes three sentences: gross margin, share and customers are all verifiable. I give this layer 9 points.
 
-On the cycle side, calling 2027 pricing requires the capacity expansion cadence of three manufacturers, the capex of four cloud players, HBM certification progress and China capacity coming online — of these four variables, two I cannot control, one I cannot see (certification) and one I cannot call (capex). I give this layer 3 points.
+The cycle side is another matter. Calling 2027 pricing requires the capacity expansion cadence of three manufacturers, the capex of four cloud players, HBM certification progress and China capacity coming online — of these four variables, two I cannot control, one I cannot see (certification) and one I cannot call (capex). I give this layer 3 points.
 
 Duan Yongping's approach: buy only when "the layer you understand is cheap enough." In other words, do not rely on cycle calls; rely on price protection. If the price is low enough, a wrong call will not cost you much.
 
 ## Q: At what price to buy?
 
-On a rough estimate, a normal year — neither peak nor trough — puts Samsung's quarterly operating profit at KRW 25 trillion–35 trillion, full-year operating profit at KRW 100 trillion–140 trillion, net profit at KRW 85 trillion–120 trillion and EPS at KRW 13,000–18,400. Applying a normal-year P/E of 8–10x gives fair value of KRW 104,000–184,000.
+On a rough estimate, a normal year — neither peak nor trough — implies quarterly operating profit of KRW 25 trillion–35 trillion, full-year operating profit of KRW 100 trillion–140 trillion, net profit of KRW 85 trillion–120 trillion and EPS of KRW 13,000–18,400. Applying a normal-year P/E of 8–10x gives fair value of KRW 104,000–184,000.
 
-At KRW 275,000, the stock trades 50% above the upper bound, so on this method now is not the time to buy.
+At KRW 275,000, the stock trades 50% above the upper bound — on this method, now is not the time to buy.
 
-Run it in reverse, however: if HBM lifts the midpoint to KRW 40 trillion a quarter (full-year operating profit KRW 160 trillion), EPS is KRW 20,000 and 10x gives KRW 200,000 — still below the current price. Justifying the current price requires 2027 net profit above KRW 350 trillion and a market willing to pay more than 5x. That is our neutral-scenario assumption, and one Duan Yongping would never make.
+Run it in reverse, however: if HBM lifts the midpoint to KRW 40 trillion a quarter (full-year operating profit KRW 160 trillion), EPS is KRW 20,000 and 10x gives KRW 200,000 — still below the current price. Justifying the current price requires 2027 net profit above KRW 350 trillion and a market willing to pay more than 5x. That is our neutral-scenario assumption — and one Duan Yongping would never make.
 
 ## Q: What is the biggest fear
 
@@ -69,7 +69,7 @@ So write the rules in stone before buying: halve the position once contract pric
 
 ## Q: So how much would you buy?
 
-By habit, Duan Yongping would take an observation position of about 1% in a target like this — "understandable business, unpredictable cycle, not cheap" — and then wait. What he waits for is not a falling share price but the "denominator becoming certain": clarity on the 2027 HBM mix and contract price trends.
+Duan Yongping's habit with a target like this — "understandable business, unpredictable cycle, not cheap" — is to take an observation position of about 1% and then wait. What he waits for is not a falling share price but the "denominator becoming certain": clarity on the 2027 HBM mix and contract price trends.
 
 His disagreement with us is over position size, not the judgment. We see a 1.5% initial position with a 5% cap as reasonable, because: ① the bear case is floored by P/B of 0.72x; ② the slope of HBM share gains is verifiable; ③ scaling in can push the cost basis down to around 255,000. He is more conservative because he does not need to "not miss out" — he only needs to "not lose money."
 
@@ -79,7 +79,7 @@ Both answers are right. Which to choose depends on whether your portfolio can be
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

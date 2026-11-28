@@ -21,11 +21,11 @@ Gross margin: Apple FY2026Q3 50.1%, services 75.6%; Xiaomi 19.8%, Hon Hai 6.12%,
 | Brand | Apple, Samsung, Huawei, Xiaomi | Apple 50.1%, Xiaomi 19.8%, Samsung about 35% | Strong (Apple) / Moderate (others) |
 | Channel and services | Carriers, App Store, e-commerce | Services gross margin 75.6% (Apple) | Strong: distribution rights are the right to collect rent |
 
-> Gross margins are shown on each company's latest disclosed basis or publicly reported approximations: Apple's 50.1% is FY2026Q3, while Xiaomi's 19.8% and Samsung's approximately 35% reflect publicly available 2026 financial reports. The value figures are qualitative descriptions of gross margin ranges, not precise estimates.
+> Gross margins are shown on each company's latest disclosed basis or publicly reported approximations: Apple's 50.1% is FY2026Q3, while Xiaomi's 19.8% and Samsung's approximately 35% reflect publicly available 2026 financial reports. The value figures describe gross margin ranges qualitatively rather than as precise estimates.
 
 ## Upstream: memory is the only real winner in this cycle
 
-Tracing the chain from upstream to downstream, 2026 profits are clearly concentrating at the very top. DRAM contract prices rose 60%–70% early in the year, NAND doubled, and both added a further 15%–20% in the third quarter; DRAM gross margins at Samsung, SK hynix and Micron climbed from just over 30% to above 50% — a price cycle seen once a decade.
+Tracing the chain from upstream to downstream, 2026 profits are clearly concentrating at the very top. DRAM contract prices rose 60%–70% early in the year and NAND doubled, with both adding a further 15%–20% in the third quarter; DRAM gross margins at Samsung, SK hynix and Micron climbed from just over 30% to above 50% — a price cycle seen once a decade.
 
 Why can they raise prices? Because AI has crowded out supply. HBM (high-bandwidth memory) consumes three times as much wafer per unit as ordinary DRAM, and once a line switches to HBM, consumer DRAM supply shrinks. Institutions expect the shortage to persist into 2027, with HBM prices potentially rising a further 80%–100% in 2027. This is not speculation; it is a physical constraint on capacity.
 
@@ -45,7 +45,7 @@ One more detail: panels are the most typical "heavy-asset, low-return" link in t
 
 ## Apple's position: the only company able to collect fees from both sides
 
-Map the eight links of the chain and Apple occupies three positions at once: upstream chip design (in-house A/M series), midstream systems and services (iOS, App Store), and downstream brand and channels (retail stores, carriers). No other company globally holds all three — Samsung has manufacturing but no system, Google has a system but no hardware, Huawei has a system but is constrained by chip process nodes.
+Map the eight links of the chain and Apple occupies three at once: upstream chip design (in-house A/M series), midstream systems and services (iOS, App Store), and downstream brand and channels (retail stores, carriers). No other company globally holds all three — Samsung has manufacturing but no system, Google has a system but no hardware, Huawei has a system but is constrained by chip process nodes.
 
 The payoff is profit capture: within the cost of an iPhone, chip design fees, system licensing fees and channel markups all stay inside Apple. The downside is concentrated liability: memory price increases, assembly relocation and regulatory fines all land on it.
 
@@ -67,8 +67,8 @@ For investing, the implication of this cycle position is direct: gross margin ov
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

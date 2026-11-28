@@ -10,9 +10,9 @@ The Q&A restates the analysis in Duan Yongping's publicly expressed style — be
 
 ## Q: Is this a good business?
 
-Answer: not great, but not bad either. The test of a good business is whether it can raise prices without losing volume; Xiaomi is the reverse — it cuts prices to hold volume, and loses orders the moment it raises them.
+Answer: not great, but not bad either. The test of a good business is whether it can raise prices without losing volume. Xiaomi is the reverse: it cuts prices to hold volume, and loses orders the moment it raises them.
 
-Look at the numbers: handsets carry an 8.5% gross margin — sell one for RMB 1,322 and you make RMB 112. Autos carry 19.2% — sell one for RMB 229,300 for RMB 44,000 of gross profit, and after costs it loses RMB 25,000. This is not a question of "how much profit" — it is a question of "earning just enough to survive."
+Look at the numbers. Handsets carry an 8.5% gross margin — sell one for RMB 1,322 and you make RMB 112. Autos carry 19.2% — sell one for RMB 229,300 for RMB 44,000 of gross profit, and after costs it loses RMB 25,000. This is not a question of "how much profit" — it is a question of "earning just enough to survive."
 
 But it has one virtue: the demand is real. The world buys 1.2 billion handsets and 30 million vehicles a year, and this business is not going away. A business that will not disappear plus thin gross margins equals "hard-earned money" — viable, but do not count on windfall profits.
 
@@ -42,7 +42,7 @@ Answer: below HKD 24 is worth considering; below HKD 19 is comfortable.
 
 The math: 2026 net profit of RMB 24.6 billion; HKD 24 implies 23x, HKD 19 implies 18x. Good manufacturers (Midea, Gree) trade at 12–18x year-round; growth names (BYD) at 20–25x. Xiaomi is neither pure manufacturer nor pure growth — it sits in between, so roughly 20x is reasonable.
 
-At HKD 29.02 and 28x today, it carries "a growth stock's multiple on a manufacturer's earnings." That mismatch will correct sooner or later — either the share price comes down or profit goes up. I bet on the former, because profit is not the company's call.
+At HKD 29.02 and 28x today, the stock carries "a growth stock's multiple on a manufacturer's earnings." That mismatch will correct sooner or later — either the share price comes down or profit goes up. I bet on the former, because profit is not the company's call.
 
 One more thing: do not assume it is cheap just because it "fell 51%." Still 28x after a 51% drop means it was 56x before. Going from 56x to 28x is "mean reversion"; going from 28x to 20x is "cheap."
 
@@ -70,7 +70,7 @@ One last word on my real view of this company: Lei Jun is a product man, not a c
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

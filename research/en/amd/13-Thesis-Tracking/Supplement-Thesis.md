@@ -12,17 +12,17 @@ The assumptions and verification indicators in this report are our own, drawing 
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| Data center revenue to double in 2027 to about USD 135 billion | 2026Q2 data centre revenue RMB 6.718 billion, +107% YoY, or RMB 26.9 billion annualised | Data centre revenue: Q3 ≥ RMB 7.5 billion, Q4 ≥ RMB 8.5 billion | To be verified |
+| Data center revenue to roughly double in 2027 to about USD 135 billion | 2026Q2 data centre revenue reached RMB 6.718 billion, up 107% YoY and equivalent to RMB 26.9 billion annualised | Data centre revenue: Q3 ≥ RMB 7.5 billion; Q4 ≥ RMB 8.5 billion | To be verified |
 | Gross margin holds above 55% | 2026Q2 56.0%, up 12.8pct YoY | Q3 and Q4 gross margin ≥55% | Preliminary conclusion |
-| MI450 revenue ≥ USD 3 billion in Q4 2026 alone | Q3 starts to contribute, with management guiding to a significant volume ramp in 2H | Quarterly "Instinct revenue" or data center QoQ incremental | To be verified |
+| MI450 revenue ≥ USD 3 billion in Q4 2026 alone | Q3 begins to contribute, with management guiding to a significant volume ramp in 2H | Quarterly "Instinct revenue" or data center QoQ incremental | To be verified |
 | AI accelerator share rises from 9% to above 15% | Oracle 50,000 units, OpenAI 6GW, Anthropic 2GW orders | Third-party share data (Mercury/IDC) or Nvidia data-center growth comparison | Unrealized |
 | ROCm ecosystem gap narrows to "portable" | ROCm 7 supports the PyTorch/vLLM mainline | First-day adoption rate of mainstream models; customer migration case studies | Partly realized |
 
-> On the company's definition, "doubling in 2027" means data centre revenue doubles versus 2026. 2026 data centre revenue annualised is about RMB 26.9 billion (67.18×4), so doubling implies about RMB 54 billion. The "RMB 135 billion in 2027" figure, by contrast, rests on a 2026 base of about RMB 67.5 billion. The two are inconsistent, and the company has not specified the base; this report adopts the conservative reading of "annualised doubling." The share data are estimates, with no official basis.
+> On the company's definition, "doubling in 2027" means data centre revenue doubles versus 2026. Annualised 2026 data centre revenue is about RMB 26.9 billion (67.18×4), so doubling implies about RMB 54 billion. The "RMB 135 billion in 2027" figure, by contrast, rests on a 2026 base of about RMB 67.5 billion. The two are inconsistent and the company has not specified the base; this report adopts the conservative reading of "annualised doubling." The share data are estimates, with no official basis.
 
 ## The key question: doubling from what base?
 
-Management says "data center revenue will double in 2027." Doubling off what base—2026 actual revenue or 2026 annualized revenue? The two diverge widely: 2026 actual (Q2's 26.9 billion annualized, plus second-half growth) is roughly 30 billion, implying 60 billion on a doubling; doubling the annualized figure gives 54 billion.
+Management says "data center revenue will double in 2027." Doubling off what base—2026 actual revenue or 2026 annualised revenue? The two diverge widely: 2026 actual (Q2's 26.9 billion annualised, plus second-half growth) is roughly 30 billion, implying 60 billion on a doubling; doubling the annualised figure gives 54 billion.
 
 We adopt the conservative reading: 2027 data center revenue of USD 55–60 billion, implying EPS of USD 19. If management means more than 120 billion (the most bullish sell-side interpretation), EPS would reach USD 26 and the stock would trade at just 18x—a different story altogether.
 
@@ -44,15 +44,15 @@ If any one of the four appears, the rating drops from "Watch" to "Avoid." Note: 
 
 ## Watch calendar
 
-October 2026 (Q3 results): whether data center revenue is ≥ USD 7.5 billion, whether gross margin is ≥55%, and the first revenue contribution from MI450.
+October 2026 (Q3 results): data center revenue of at least USD 7.5 billion, gross margin of at least 55%, and the first revenue contribution from MI450.
 
-November 2026 (NVIDIA FY2027Q3): the pace of Rubin's volume ramp and its pricing directly set the ceiling on AMD's share in 2027.
+November 2026 (NVIDIA FY2027Q3): the pace of Rubin's volume ramp and its pricing directly cap AMD's 2027 share.
 
-January 2027 (Q4 results): whether MI450 quarterly revenue is ≥ USD 3 billion, and the absolute level of full-year 2027 guidance.
+January 2027 (Q4 results): MI450 quarterly revenue of at least USD 3 billion, and the absolute level of full-year 2027 guidance.
 
-April 2027 (Q1 results): whether data center revenue grows ≥80% YoY — the first quarter to validate the "doubling" thesis.
+April 2027 (Q1 results): data center revenue growth of at least 80% YoY — the first quarter to validate the "doubling" thesis.
 
-Four checkpoints, each capable of disproving or confirming one hypothesis. Before then, any position adjustment is guesswork.The five hypotheses are not parallel but sequential. The share hypothesis depends on MI450 ramping; MI450's ramp depends on HBM and CoWoS allocations; allocations depend on how TSMC and the memory makers distribute supply; and that distribution in turn depends on NVIDIA's demand.Across this entire chain, AMD controls only the first link.That is why the credibility of the "doubling" target cannot rest on the company's own words alone.
+Four checkpoints, each capable of disproving or confirming one hypothesis. Before then, any position adjustment is guesswork.The five hypotheses are sequential, not parallel. The share hypothesis depends on MI450 ramping; MI450's ramp depends on HBM and CoWoS allocations; allocations depend on how TSMC and the memory makers distribute supply; and that distribution in turn depends on NVIDIA's demand.Across this entire chain, AMD controls only the first link.That is why the credibility of the "doubling" target cannot rest on the company's own words alone.
 
 Why not use the share price as the validation metric? Because the share price embeds sentiment. In June 2026 AMD rose to 580 with no change in fundamentals; in July it fell to 430 with no change in fundamentals either.Validating a thesis with the share price is like judging the season with a thermometer.A thesis can only be validated with reported financials: revenue, gross margin, share, orders.
 
@@ -64,4 +64,4 @@ One more "time hypothesis" belongs in the thesis: MI450's window of advantage la
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

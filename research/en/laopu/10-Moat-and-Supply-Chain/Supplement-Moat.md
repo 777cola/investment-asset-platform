@@ -12,13 +12,13 @@ Scoring and peer data: Laopu's 2026 interim report and 2025 annual report; Chow 
 
 | Dimension | Rating | Based on | Sustainability |
 |---|---|---|---|
-| Brand | 7/10 | Definer of the traditional gold category; the 20%–30% price increase at the end of February is implementable; clear recognition among high-net-worth customers | Among them, the brand is only 17 years old |
-| Process and design | 7/10 | Engraving, filigree and enamel firing are recognisable and carry intangible-cultural-heritage endorsement, but they are unprotected by patents, and Shuibei copycats appear within weeks | Low and replicable |
-| Channel position | 8/10 | All 45 stores are located in top-tier commercial centres — SKP, MixC, Hang Lung and Swire Properties developments among them — spanning 35 commercial centres across 16 cities | High, with scarce and exclusive locations |
-| Supply chain and inventory | 5/10 | RMB 19 billion of inventory, 271 days turnover; in-house workshops underpin quality but confer no cost advantage | Negative factor, moves inversely with the gold price |
-| Pricing power | 6/10 | Per-piece pricing leaves room for price increases, though the magnitude is capped by the gold price; three hikes in 2025 still lagged costs | Mid-to-low, capped by the gold price |
+| Brand | 7/10 | Definer of the traditional gold category; the 20%–30% price increase at end-February is implementable; clear recognition among high-net-worth customers | Among them, the brand is only 17 years old |
+| Process and design | 7/10 | Engraving, filigree and enamel firing are recognisable techniques carrying intangible-cultural-heritage endorsement, yet none is patent-protected, and Shuibei copycats emerge within weeks | Low and replicable |
+| Channel position | 8/10 | All 45 stores sit in top-tier commercial centres — SKP, MixC, Hang Lung and Swire Properties developments among them — spanning 35 commercial centres across 16 cities | High, with scarce and exclusive locations |
+| Supply chain and inventory | 5/10 | RMB 19 billion of inventory and 271 days of turnover. In-house workshops underpin quality but confer no cost advantage | Negative factor, moves inversely with the gold price |
+| Pricing power | 6/10 | Per-piece pricing leaves room for further increases, though the gold price caps the magnitude; three hikes in 2025 still lagged costs | Mid-to-low, capped by the gold price |
 
-> Scores reflect this report's subjective judgment; after weighting (brand 25%, craftsmanship 15%, channels 30%, supply chain 20%, pricing 10%), the composite score is approximately 6.6.
+> Scores reflect this report's subjective judgment. After weighting (brand 25%, craftsmanship 15%, channels 30%, supply chain 20%, pricing 10%), the composite score is approximately 6.6.
 
 ## Peer comparison (2025 or FY2026)
 
@@ -34,7 +34,7 @@ Scoring and peer data: Laopu's 2026 interim report and 2025 annual report; Chow 
 
 ## Position in the chain: stuck at the "brand" link, squeezed from both sides
 
-Upstream is gold material from the Shanghai Gold Exchange at a given price, with zero bargaining power. Downstream is floor space in top-tier malls, with a 15%–25% commission and location allocated by the mall. Further downstream are consumers, who pay per piece and do have bargaining power, but are swayed by gold price expectations. Laopu sits in the middle, earning the processing fee and brand premium from "turning gold material into a symbol."
+Upstream is gold material sourced from the Shanghai Gold Exchange at a given price, with zero bargaining power. Downstream is floor space in top-tier malls, where the mall sets both the 15%–25% commission and the location. Further downstream are consumers, who pay per piece and do have bargaining power, but are swayed by gold price expectations. Laopu sits in the middle, earning the processing fee and brand premium from "turning gold material into a symbol."
 
 The upside of this position is asset-light operations (all stores leased, no owned mines), high gross margin (41.3%) and replicability (validated by the Singapore store). The downside is that neither end is set by the company: it does not set the gold price, it does not set the location, and the only thing it does set is "whether consumers are willing to pay more for this symbol." That variable gave a negative answer in the second quarter of 2026.
 
@@ -42,7 +42,7 @@ Put another way: it is a company that monetizes a long gold position through ret
 
 ## In-house workshops safeguard quality rather than lower cost
 
-Laopu keeps engraving, filigree and inlay work in-house rather than outsourcing to Shuibei. That buys two things: quality stays controllable and craft techniques do not leak out. The trade-off is capacity and unit cost—both run above those of contract manufacturing.
+Laopu keeps engraving, filigree and inlay work in-house rather than outsourcing to Shuibei, which buys two things: quality stays controllable and craft techniques do not leak out. The trade-off is capacity and unit cost, both of which run above those of contract manufacturing.
 
 It therefore cannot fight a price war on supply-chain efficiency; in a real fight, Shuibei's costs are half its own. The premium can only rest on "others cannot produce this effect." Hence the 2–3 price increases a year: the hikes are not just a hedge against the gold price, but also a way to sustain the "scarcity" narrative.
 
@@ -58,7 +58,7 @@ High efficiency, however, does not equal a deep moat. These brands are not reall
 
 ## The real threat isn't Chow Tai Fook — it's the gold price
 
-Chow Tai Fook's "Heritage" collection is genuinely gaining mindshare in traditional gold craft. In fiscal 2026 it lifted net profit 52.2% to HKD 9.004 billion on a 32.3% gross margin by closing nearly a thousand stores, raising prices and upgrading product. But Chow Tai Fook is winning volume in the mid-price band, not Laopu's core customer: Laopu's average ticket is RMB 30,000–100,000, versus RMB 5,000–30,000 for Chow Tai Fook's mainstay.
+Chow Tai Fook's "Heritage" collection is genuinely gaining mindshare in traditional gold craft. In fiscal 2026 it lifted net profit 52.2% to HKD 9.004 billion on a 32.3% gross margin, helped by closing nearly a thousand stores, raising prices and upgrading product. But Chow Tai Fook is winning volume in the mid-price band, not Laopu's core customer: Laopu's average ticket is RMB 30,000–100,000, versus RMB 5,000–30,000 for Chow Tai Fook's mainstay.
 
 The real threat to this business is the gold price. As gold fell from 5,419 to 4,000, three things hit at once — inventory impairment, gross margin compression and negative same-store sales — and management controls none of them. The second-biggest danger is aesthetic fatigue: traditional gold craft has been hot for three years, and no one knows what the next trend will be.
 
@@ -66,9 +66,9 @@ A third competitor is easily overlooked: recyclers. Gold jewellery has a second-
 
 ## Sources
 
-- Laopu Gold 2026 interim results announcement (2026/08/24, HKEX disclosure)
-- Laopu Gold 2026 Interim Report: inventory and cash flow data (disclosed 22 September 2026)
+- Laopu Gold 2026 interim results announcement (24 August 2026, HKEX disclosure)
+- Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
-- Zhitong Finance: Gold surges more than 4% in a single session; Laopu rebounds (2026/10/09)
+- Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
 - Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

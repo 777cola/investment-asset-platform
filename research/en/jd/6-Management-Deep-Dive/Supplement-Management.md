@@ -12,21 +12,21 @@ Shareholding and voting rights are estimated on the public structure of 20 votes
 
 | Name | Position | Shareholding/Voting rights | Compensation | Resume highlights |
 |---|---|---|---|---|
-| Liu Qiangdong | Founder and Chairman of the Board | Roughly 11%–13% equity stake via Class B shares carrying 20 votes each, conferring over 70% of voting power (approx.) | 1 yuan symbolic annual salary (public disclosure) | JD.com started at a Zhongguancun counter in 1998, moved online in 2004 and built its own logistics in 2007 |
+| Liu Qiangdong | Founder and Chairman of the Board | Roughly 11%–13% equity stake held through Class B shares carrying 20 votes each, conferring approximately 70%+ of voting power | 1 yuan symbolic annual salary (public disclosure) | JD.com began as a counter in Zhongguancun in 1998, moved online in 2004 and built out its own logistics network in 2007 |
 | Xu Ran | Chief Executive Officer (since May 2023) | Equity incentive shareholding; percentage not separately disclosed | Not disclosed separately; included within total executive compensation | Former PwC audit partner; CFO of JD.com from 2019; CEO since 2023 |
 | Shan Su | Chief Financial Officer (since 2023) | Not separately disclosed | Not separately disclosed | Previously CFO of JD Retail, promoted internally from within the finance organisation |
-| Xu Lei | Former CEO (April 2022–May 2023) | Has stepped back from day-to-day management | — | Retired in May 2023, with Xu Ran succeeding him in a smooth transition |
+| Xu Lei | Former CEO (April 2022–May 2023) | Has stepped back from day-to-day management | — | Xu Ran succeeded him in May 2023 in a smooth transition |
 
-> Shareholding and voting rights are approximations based on public disclosures (20 votes per Class B share); exact figures are in the annual report. In the compensation column, Richard Liu's RMB 1 salary is a long-standing public figure, while Xu Ran's and Shan Su's compensation is not disclosed separately.
+> Shareholding and voting rights are approximate, based on public disclosures (20 votes per Class B share); exact figures are in the annual report. In the compensation column, Richard Liu's RMB 1 salary is a long-standing public figure, while Xu Ran's and Shan Su's compensation is not disclosed separately.
 
 ## Capital allocation record (2024–2026)
 
 | Action | Amount/scale | Rating | Results |
 |---|---|---|---|
-| Delivery strategic investment | About RMB 40 billion over two years | D: Taking the fight to the rival's home turf, with no structural advantage | Share 31%→7%–10%, still a quarterly loss of RMB 9.85 billion |
+| Delivery strategic investment | About RMB 40 billion over two years | Taking the fight to the rival's home turf, with no structural advantage | Share 31%→7%–10%, still a quarterly loss of RMB 9.85 billion |
 | Logistics infrastructure | More than 1,500 warehouses, 1,000 autonomous vehicles and 900,000 ecosystem employees | A: Two decades of accumulated core assets | Logistics Q2 revenue RMB 64.1 billion, +24.3%, margin 3.5% |
 | R&D investment | Q2 RMB 7.3 billion, +37.7% (2.1% of revenue) | B+: Counter-cyclical AI investment — right direction, unproven returns | No revenue contribution in sight in the near term |
-| Shareholder returns | Annual dividend from 2024; USD 3 billion buyback programme announced March 2024, running through March 2027 | C: Some action, but at a low proportion, with no institutionalised commitment | Dividend yield below 2%, with buybacks offering limited support to the share price |
+| Shareholder returns | Annual dividend from 2024; USD 3 billion buyback announced March 2024, running to March 2027 | C: Some action, but at a low proportion, with no institutionalised commitment | Dividend yield below 2%, with buybacks providing limited support to the share price |
 | Dada Nexus take-private | Completed in 2025, with on-demand delivery assets folded in | B: Closing the delivery-capability gap in the food-delivery battle | High organisational integration costs, already contracting in food delivery |
 | Joybuy Europe | Ochama rebrands; Q2 summer Black Friday revenue up 35% QoQ | B: The only growth line not tied to China's existing stock | Scale remains small; still in investment phase |
 
@@ -44,7 +44,7 @@ At the strategic level, it failed. The 2025 decision to go all-in on food delive
 
 Split 2024–2026 capital allocation into two columns and the conclusion is stark.
 
-The saving column: A. Marketing expense fell 24.8% in a year and capex compression lifted free cash flow from RMB 10.1 billion to RMB 31.4 billion (trailing 12 months), while the cash balance rose from RMB 225.4 billion at the start of the year to RMB 235.1 billion. Delivering all three against negative revenue growth is hard-won.
+The saving column: A. Marketing expense fell 24.8% YoY and capex compression lifted free cash flow from RMB 10.1 billion to RMB 31.4 billion (trailing 12 months), while the cash balance rose from RMB 225.4 billion at the start of the year to RMB 235.1 billion. Delivering all three against negative revenue growth is hard-won.
 
 The spending column: D. RMB 40 billion poured into food delivery bought 7%–10% share and a business losing nearly RMB 10 billion a quarter. Spent on buybacks, that money would repurchase about 15% of shares at the current market cap; paid as dividends, it equals two years of net profit. Munger would call this "buying face with shareholders' money."
 
@@ -52,9 +52,9 @@ The contrast between the two columns says one thing: this company does not lack 
 
 ## Integrity and governance: no fraud, but a trust discount
 
-On financial integrity, JD.com's record is clean. Its auditor has long been one of the international Big Four, quarterly disclosure is granular down to segment revenue and segment operating profit, and the gap between non-GAAP and GAAP is clearly explained (share-based compensation plus amortisation of intangible assets). There have been no major financial restatements or regulatory penalties.
+On financial integrity, JD.com's record is clean. Its auditor has long been one of the international Big Four; quarterly disclosure is granular down to segment revenue and segment operating profit; and the gap between non-GAAP and GAAP is clearly explained (share-based compensation plus amortisation of intangible assets). There have been no major financial restatements or regulatory penalties.
 
-Three governance issues, however, constitute a long-term discount. First, the dual-class share structure. Class B shares carry 20 votes each, and the founder controls more than 70% of voting power on roughly 11%–13% of equity, leaving outside shareholders no veto at the strategic level. Second, the 2018 Minnesota incident: no charges were filed, but the damage to the company's governance reputation is long-lasting and is one reason institutional investors have persistently applied a discount. Third, the 2024 organisational overhaul (crackdowns on attendance and proxy check-ins, and the founder's internal speech stressing hard work), which reflects declining organisational efficiency and anxiety over execution — a short-term lift, but a signal of cultural pressure over the long run.
+Three governance issues, however, warrant a long-term discount. First, the dual-class share structure. Class B shares carry 20 votes each, and the founder controls more than 70% of voting power on roughly 11%–13% of equity, leaving outside shareholders no veto at the strategic level. Second, the 2018 Minnesota incident: no charges were filed, but the damage to the company's governance reputation is long-lasting and is one reason institutional investors have persistently applied a discount. Third, the 2024 organisational overhaul (crackdowns on attendance and proxy check-ins, and the founder's internal speech stressing hard work), which reflects declining organisational efficiency and anxiety over execution — a short-term lift, but a signal of cultural pressure over the long run.
 
 None of the three makes the company uninvestable, but together they explain why a company trading at 7.5x P/E, with nine-tenths of its market cap in cash, has seen its valuation discount stay stubbornly wide.
 
@@ -70,8 +70,8 @@ This is the underlying reason the fourth of the six gates (management) scores on
 
 - JD.com Q2 and Interim 2026 Results Announcement (2026/08/13)
 - JD.com Q1 2026 Results Announcement (2026/05/11)
-- Wall Street CN, "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
+- Wall Street CN: "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
 - iResearch 2026Q2 food-delivery market blended share (published 2026/08/11, cited via Sina Finance); UBS instant-retail monthly tracker (2026/03)
 - BofA Securities on JD.com (2026/10/13): target price HKD 145, 11x 2026 adjusted P/E. JPMorgan (2026/10/04): HKD 148. Morgan Stanley (2026/10/12): underweight
-- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running to November 14 (100EC.CN, 2026/10/11)
-- Share price, 52-week range and market cap: HKEX daily chart, as of the 26 October 2026 close; total share capital 2.818 billion shares
+- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running through November 14 (100EC.CN, 2026/10/11)
+- Share price, 52-week range and market cap: HKEX daily chart, based on the 26 October 2026 close; total share capital 2.818 billion shares

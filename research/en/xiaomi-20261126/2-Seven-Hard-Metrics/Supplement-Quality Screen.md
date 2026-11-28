@@ -6,25 +6,25 @@
 
 ## Notes
 
-Thresholds for this report follow the "seven hard criteria for screening out weak names" framework set out in the working papers. Figures for 2025 and earlier are on the annual report basis; 2026Q3 figures are from the results announcement dated 2026/11/24. 2026 annualised net profit of RMB 15.5 billion = 38.76×4, a rough calculation used as the ROE numerator; equity of RMB 205 billion is the estimated value of equity attributable to shareholders at end-June 2026 (not restated in the quarterly report summary).
+Thresholds in this report follow the "seven hard criteria for screening out weak names" framework set out in the working papers. Figures for 2025 and earlier are on the annual report basis; 2026Q3 figures are taken from the results announcement dated 2026/11/24. 2026 annualised net profit of RMB 15.5 billion = 38.76×4, a rough calculation used as the ROE numerator; equity of RMB 205 billion is the estimated value of equity attributable to shareholders at end-June 2026 (not restated in the quarterly report summary).
 
 ## Seven hard metrics (data available as of 2026Q3)
 
 | Metric | Xiaomi figures | Threshold | Determination |
 |---|---|---|---|
 | ① 10-year average ROE | Xiaomi's global smartphone share has held at roughly 8.5% (2016–2025, rough estimate), slipping to about 7.5% annualised in 2026 | ≥8% | Boundary passed |
-| 2) 5-year cumulative free cash flow | Positive, but EV capex absorbs most of it over 2024–2026, with the last four quarters close to break-even | Positive | Boundary passed |
-| ③ Interest coverage ratio | Net cash on the books, with very low interest-bearing debt, puts leverage far above 10x | ≥2x | Through |
+| 2) 5-year cumulative free cash flow | Positive, though EV capex absorbs most of it over 2024–2026, leaving the last four quarters close to break-even | Positive | Boundary passed |
+| ③ Interest coverage ratio | Net cash on the books and very low interest-bearing debt leave leverage far above 10x | ≥2x | Through |
 | ④ Long-term gross margin | 20.2% (2026Q3); 17%–22% over the past five years | ≥15% | Through |
 | ⑤ Operating cash flow/net profit | In 2026H1 the ratio fell below 1x on inventory drawdown; the Q3 single-quarter figure was not disclosed | ≥0.7 | Questionable |
 | ⑥ Long-term net margin | 3.6% (on 2026Q3 net profit); 5%–9% over the past five years | ≥5% | <b>However</b> |
 | ⑦ Five-year total share count dilution | +3% (25.741 billion shares after the March 2025 HKD 42.5 billion placement), net of 2026 buybacks | ≤20% | Through |
 
-> ROE is a simple average of net profit and year-end equity for each year, not the Wind basis. Free cash flow = operating cash flow − capex (estimated; car-making capex is not separately disclosed). Interest coverage is assessed qualitatively as "almost no interest-bearing debt". 2026 annualised ROE is approximated as Q3 annualised net profit of RMB 15.5bn ÷ equity of approximately RMB 205bn. Sources: Xiaomi Group 2018–2025 annual reports and its 2026Q2 and 2026Q3 results announcements.
+> ROE is a simple average of net profit and year-end equity for each year, not the Wind basis. Free cash flow = operating cash flow − capex (estimated; car-making capex is not separately disclosed). Interest coverage is assessed qualitatively, as the company carries almost no interest-bearing debt. 2026 annualised ROE is approximated as Q3 annualised net profit of RMB 15.5bn ÷ equity of approximately RMB 205bn. Sources: Xiaomi Group 2018–2025 annual reports and its 2026Q2 and 2026Q3 results announcements.
 
-## The only metric that genuinely doesn't hold up: net margin 3.6%
+## The one metric that genuinely doesn't hold up: net margin 3.6%
 
-Of the seven items laid out, item ⑥ stands out most. Q3 2026 net profit was RMB 3.876 billion on revenue of RMB 107.239 billion, a net margin of 3.6%; the year-earlier figure was 10.8% (122.7÷1,131.2). Even on adjusted net profit it is only 4.6%, also below the 5% threshold. This is not rhetoric about "the worst quarter of the year" — it pushes the five-year floor down another notch.
+Of the seven items laid out, item ⑥ stands out most. Q3 2026 net profit was RMB 3.876 billion on revenue of RMB 107.239 billion, a net margin of 3.6%, against 10.8% a year earlier (122.7÷1,131.2). Even on adjusted net profit the margin is only 4.6%, also below the 5% threshold. This is not rhetoric about "the worst quarter of the year" — it pushes the five-year floor down another notch.
 
 Why this matters. The other six items in the elimination framework all ask "will it die"; only net margin asks "does it make money". A hardware company with a 3.6% net margin has zero risk tolerance: a 1-point FX swing, memory prices rising another 10%, or another car price cut — any one of them wipes out profit. In Q3 2026, all three happened at once.
 
@@ -54,9 +54,9 @@ My answer is no, not now — not because the single failed criterion is fatal, b
 
 - Xiaomi Corporation Q3 2026 results announcement (HKEX, released after market close on 24 November 2026)
 - Xiaomi 2026Q3 Earnings Call Transcript (2026/11/24, remarks by Lu Weibing and Alain Lam)
-- Yicai: Xiaomi Q3 revenue RMB 107.2bn, adjusted net profit RMB 4.88bn (2026/11/25)
-- Cailianshe: Memory price rises squeeze smartphone gross margin; Xiaomi EV delivers first quarterly profit (2026/11/25)
+- Yicai: Xiaomi Q3 revenue RMB 107.2bn; adjusted net profit RMB 4.88bn (2026/11/25)
+- Cailianshe: memory price inflation squeezes smartphone gross margin; Xiaomi EV posts first quarterly profit (2026/11/25)
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741 billion shares, based on the share capital disclosed in the company's Q3 2026 announcement
+- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement

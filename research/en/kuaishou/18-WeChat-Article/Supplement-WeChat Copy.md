@@ -6,7 +6,7 @@
 
 ## Notes
 
-This is a WeChat official account post; figures tie to the underlying model: revenue RMB 35.535 billion (+1.4%), online marketing RMB 20.6 billion (+4.4%), livestreaming RMB 8.7 billion (-13.5%), Kling RMB 850 million (+200%), gross margin 51.6% (-4.1pct), R&D RMB 4.6 billion (+34.7%), adjusted net profit RMB 3.913 billion (-30.3%), cash and cash equivalents RMB 24.27 billion, DAU 412 million. Kling's post-money valuation of USD 18 billion and 83.3% stake are per the announcement dated 2026/07/02; 2026E net profit of RMB 8.99 billion is sell-side consensus. The three-scenario target prices of HKD 16/26.6/46 and the weighted -8.4% are set out in the valuation section.
+WeChat official account post; figures tie to the underlying model: revenue RMB 35.535 billion (+1.4%), online marketing RMB 20.6 billion (+4.4%), livestreaming RMB 8.7 billion (-13.5%), Kling RMB 850 million (+200%), gross margin 51.6% (-4.1pct), R&D RMB 4.6 billion (+34.7%), adjusted net profit RMB 3.913 billion (-30.3%), cash and cash equivalents RMB 24.27 billion, DAU 412 million. Kling's post-money valuation of USD 18 billion and 83.3% stake are per the announcement dated 2026/07/02; 2026E net profit of RMB 8.99 billion is sell-side consensus. The three-scenario target prices of HKD 16/26.6/46 and the weighted -8.4% are set out in the valuation section.
 
 ## One subtraction tells you what this company is really worth
 
@@ -20,17 +20,17 @@ The arithmetic is simple enough; few bother to run it. But once you do, the clai
 
 ## How big is the AI story? 2.4% of revenue
 
-Kling is a genuinely good asset. Launched in June 2024, it has reached 100 million global users, nearly 50,000 enterprise customers and annualised revenue (ARR) approaching USD 500 million within two years, growing 200% YoY. In July it also closed USD 3 billion in financing at a post-money valuation of USD 18 billion, with Kuaishou itself holding 83.3%.
+Kling is a genuinely good asset. Launched in June 2024, it has amassed 100 million global users, nearly 50,000 enterprise customers and annualised revenue (ARR) approaching USD 500 million in under two years, growing 200% YoY. In July it closed USD 3 billion in financing at a post-money valuation of USD 18 billion, with Kuaishou itself holding 83.3%.
 
 It is the fastest-monetising Chinese AI application, without dispute.
 
-But quarterly revenue is RMB 850 million, or 2.4% of total revenue. At a USD 18 billion valuation it is worth HKD 116.3 billion, equivalent to 92% of Kuaishou's current total market cap.
+Yet quarterly revenue is RMB 850 million, or 2.4% of total revenue. At a USD 18 billion valuation, Kling is worth HKD 116.3 billion, equivalent to 92% of Kuaishou's current total market cap.
 
 That is the problem: either the private-market price is wrong, or the market believes Kuaishou's core business is worth little. One of the two must hold.
 
 ## Where did profit go? Revenue sharing and R&D each take a bite
 
-Gross margin fell from 55.7% to 51.6%. One point is RMB 355 million; 4.1 points is RMB 1.46 billion. The company attributes this to "higher revenue-sharing costs" — in plain terms, the platform gave up more money to retain streamers and short-drama creators.
+Gross margin fell from 55.7% to 51.6%. One point is RMB 355 million; 4.1 points is RMB 1.46 billion. Management attributes the decline to "higher revenue-sharing costs" — in plain terms, the platform paid out more to retain streamers and short-drama creators.
 
 R&D rose from RMB 3.4 billion to RMB 4.6 billion, up nearly RMB 1.2 billion, mainly into AI training.
 
@@ -60,7 +60,7 @@ Weighted at 35/45/20 probabilities, expected return is -8.4%. The upside looks l
 
 ## What is the market betting on?
 
-Two bets are embedded in the current share price.
+The current share price embeds two bets.
 
 The first is that "Kling wins." Video generation is the hottest technology theme of 2026 and Kling sits in the first tier. If it breaks out the way Douyin did, Kuaishou becomes the next ByteDance. The odds are long, but nobody knows the probability of success.
 
@@ -72,7 +72,7 @@ One bet offers upside without certainty; the other offers certainty without upsi
 
 Two conditions need to be met, and neither is far off:
 
-First, online marketing revenue growth returns above 8%, signalling that advertisers are willing to raise budgets on Kuaishou again and the core business is recovering.
+First, online marketing revenue growth returns above 8%, signalling that advertisers are again willing to raise budgets on Kuaishou and that the core business is recovering.
 
 Second, Kling discloses revenue and profit/loss on a comparable basis, with annualised revenue exceeding RMB 6 billion — the point at which AI turns from a story into a business.
 
@@ -90,7 +90,7 @@ Should such evidence emerge, I will not dismiss it simply because I was bearish 
 
 ## Sources
 
-- Kuaishou Technology: Q2 and Interim 2026 Results Announcement (2026/08/18, kuaishou.gcs-web.com)
+- Kuaishou Technology: 2026 Q2 and Interim Results Announcement (2026/08/18, kuaishou.gcs-web.com)
 - CMS: Kuaishou-W Q2 2026 review (2026/08/23) — segment revenue and margins
 - Daily Economic News: Kling AI revenue up more than 200% (August 23, 2026; R&D and Kling data)
 - Kuaishou announcement: Beijing Keling capital increase and share expansion at a post-money valuation of about USD 18 billion (2026/07/02)

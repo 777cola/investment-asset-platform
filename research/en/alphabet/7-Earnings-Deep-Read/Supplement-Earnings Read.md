@@ -6,13 +6,13 @@
 
 ## Notes
 
-Basis notes: (1) The sum of segment operating profit (RMB 39.157 billion + RMB 11.121 billion − RMB 2.047 billion = RMB 48.231 billion) exceeds consolidated operating profit of RMB 40.576 billion; the difference comprises corporate items (AI R&D, corporate expenses) and hedging gains, shown separately in the table; (2) 2025Q3 segment data are back-solved from the YoY growth rates disclosed in the announcement, not originally reported figures; (3) free cash flow = operating cash flow − capital expenditure (cash basis); (4) trailing-12-month FCF of RMB 19.7 billion is taken from disclosure on the earnings call.
+Basis notes: (1) The sum of segment operating profit (RMB 39.157 billion + RMB 11.121 billion − RMB 2.047 billion = RMB 48.231 billion) exceeds consolidated operating profit of RMB 40.576 billion; the difference comprises corporate items (AI R&D, corporate expenses) and hedging gains, shown separately in the table. (2) 2025Q3 segment data are back-solved from the YoY growth rates disclosed in the announcement, not originally reported figures. (3) Free cash flow = operating cash flow − capital expenditure (cash basis). (4) Trailing-12-month FCF of RMB 19.7 billion is taken from disclosure on the earnings call.
 
 ## Key consolidated income statement items (USD million)
 
 | Project | 2026Q3 | 2025Q3 | Year-on-year | Explanation |
 |---|---|---|---|---|
-| Total revenue | 127,577 | 102,346 | +25% | 13 consecutive quarters of double-digit growth, with an annualised run rate of roughly RMB 510 billion |
+| Total revenue | 127,577 | 102,346 | +25% | 13 consecutive quarters of double-digit growth, on an annualised run rate of roughly RMB 510 billion |
 | Operating profit | 40,576 | 31,212 | +30% | Growth outpaced revenue, with positive operating leverage |
 | Operating margin | 31.8% | 30.5% | +1.3pct | Margin rises even as capex doubles |
 | Other gains/losses | -8,221 | +12,759 | Turns negative | Net loss on fair value of equity securities 8,664 |
@@ -36,7 +36,7 @@ Basis notes: (1) The sum of segment operating profit (RMB 39.157 billion + RMB 1
 | Other bets | 372 | +8.1% | -2,047 | Extremely high loss ratio |
 | Hedging gains / corporate items | 194 | — | -7,655 | Including AI R&D and corporate expenses |
 
-> Alphabet 2026Q3 earnings segment table. 2025Q3 segment revenue back-calculated from announced growth rates; corporate items loss includes unallocated AI R&D expenses. Google Cloud operating profit was 3,594 in the year-ago period, a 23.7% margin.
+> Alphabet 2026Q3 earnings: segment table. 2025Q3 segment revenue back-calculated from announced growth rates; corporate items loss includes unallocated AI R&D expenses. Google Cloud operating profit was 3,594 in the year-ago period, a 23.7% margin.
 
 ## Key cash flow and balance sheet items (USD million)
 
@@ -61,13 +61,13 @@ This mix shift changes the quality of revenue: advertising carries zero marginal
 
 ## Layer two: gross profit and expenses. Depreciation has yet to bite, and that is the key
 
-Operating margin 31.8%, up 1.3 percentage points YoY. Delivering that in a quarter when capex rose 114% YoY admits only two explanations: first, the new compute generated revenue immediately (cloud +103% supports this); second, depreciation recognition lags capex (an accounting-rule outcome). Both hold, and the second matters more—it means the current margin is not a "new normal" but a "timing gap."
+Operating margin 31.8%, up 1.3 percentage points YoY. Delivering that in a quarter when capex rose 114% YoY admits only two explanations: first, the new compute generated revenue immediately (cloud +103% supports this); second, depreciation recognition lags capex (an accounting-rule outcome). Both hold, and the second matters more—it means the current margin reflects a timing gap, not a new normal.
 
-Two cost lines bear watching: traffic acquisition cost (TAC) scales with search revenue and is a rigid expense; AI R&D sits within "corporate items," and the Q3 corporate-items loss was USD 7.66 billion, larger than last year's scale. Revenue growth will not dilute this expense; it is permanent investment.
+Two cost lines bear watching. Traffic acquisition cost (TAC) scales with search revenue and is a rigid expense. AI R&D sits within "corporate items," and the Q3 corporate-items loss was USD 7.66 billion, larger than last year's scale. Revenue growth will not dilute this expense; it is permanent investment.
 
 ## Tier 3: Profit and tax — the -25% net profit is accounting noise
 
-Net profit RMB 26.17 billion, -25%, EPS 2.12 versus 2.87. Ugly on the surface, but meaningless once broken down: other gains/losses swung from +RMB 12.76 billion last year to -RMB 8.22 billion this year — a RMB 20.98 billion round trip, including a net fair value loss of RMB 8.66 billion on equity securities. That is the mark-to-market revaluation of equity holdings (including unlisted companies), unrelated to operations and with no cash impact.
+Net profit RMB 26.17 billion, -25%, EPS 2.12 versus 2.87. Ugly on the surface, but meaningless once broken down: other gains/losses swung from +RMB 12.76 billion last year to -RMB 8.22 billion this year — a RMB 20.98 billion round trip, including a net fair value loss of RMB 8.66 billion on equity securities. That reflects mark-to-market revaluation of equity holdings (including unlisted companies); it is unrelated to operations and has no cash impact.
 
 Excluding it, EPS is USD 2.67, higher than a year earlier. The correct reading: operating profit grew 30% while book profit fell 25% — both true, but only the former has anything to do with the business. The market's reaction that day (down as much as 10% after hours) shows many read only the headline — which is where the opportunity comes from.
 
@@ -83,7 +83,7 @@ Balance sheet: cash and securities RMB 265.1 billion, long-term debt RMB 125.1 b
 
 - The depreciation curve. Annual depreciation on RMB 200 billion of capex doubles to over RMB 50 billion in 2027; can the operating margin hold at 28%–30%? That figure sits in the depreciation detail of the 10-Q, not in the press release.
 
-- When free cash flow turns positive. This is the only hard metric for judging whether AI capex is investment or cash burn. Management guides capex to "increase significantly" in 2027; if FCF is still negative at that point, the valuation has to be recalculated as an asset-heavy company.
+- When free cash flow turns positive. This is the only hard metric for judging whether AI capex is investment or cash burn. Management guides capex to "increase significantly" in 2027; if FCF is still negative by then, the valuation has to be recalculated as an asset-heavy company.
 
 ## Across four consecutive quarters, the trend matters more than any single quarter
 
@@ -95,15 +95,15 @@ One more easily overlooked trend: operating cash flow growth is slowing (Q3 -12.
 
 ## Two details on the balance sheet
 
-Detail one: A substantial portion of the RMB 265.1 billion in cash and securities is long-held equity (including unlisted assets) rather than readily available cash. The "RMB 140 billion net cash" figure is therefore an accounting construct; the true liquidity buffer is smaller. Detail two: The RMB 28.7 billion of new debt issued in Q3 skews long in tenor (over ten years), signalling that the company is locking in long-term funding costs rather than addressing short-term working capital. This is a classic move to prepare for multi-year capex.
+Detail one: A substantial portion of the RMB 265.1 billion in cash and securities is long-held equity (including unlisted assets) rather than readily available cash. The "RMB 140 billion net cash" figure is therefore an accounting construct; the true liquidity buffer is smaller. Detail two: The RMB 28.7 billion of new debt issued in Q3 skews long in tenor (over ten years), signalling that the company is locking in long-term funding costs rather than addressing short-term working capital. That is a classic move to prepare for multi-year capex.
 
-The conclusion: no near-term liquidity risk, but the impression of "lots of money on the books" needs correcting — freely deployable cash is not RMB 265.1 billion. This also explains why a net-cash company would issue debt.
+The conclusion: no near-term liquidity risk, but the impression of "lots of money on the books" needs correcting — freely deployable cash is not RMB 265.1 billion. It also explains why a net-cash company would issue debt.
 
 ## Sources
 
-- Alphabet Q3 2026 earnings and 10-Q, released after the US market close on October 28, 2026
+- Alphabet Q3 2026 results and 10-Q, published after the US close on October 28, 2026
 - Alphabet 2026Q3 earnings call transcript (2026/10/28)
-- Zhitong Finance, "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
+- Zhitong Finance: "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
 - Sina Finance, "Earnings Miss: Revenue and Profit Fall Short of Expectations; Google Falls as Much as 10% After Hours" (2026/10/28)
 - US DOJ search antitrust case: liability finding August 2024; remedies ruling December 2025 (no Chrome/Android divestiture required); Google appeal January 2026; choice-screen obligation effective April 2026
 - EU: EUR 2.95 billion antitrust fine over ad tech in September 2025; EUR 890 million DMA fine in July 2026; Court of Justice of the European Union dismissed the appeal against the EUR 4.1 billion Android fine in July 2026

@@ -6,7 +6,7 @@
 
 ## Notes
 
-Chain gross margins are industry rules of thumb aggregated from public filings, intended to compare orders of magnitude rather than to support precise calculation. Alibaba figures come from its FY2027 Q1 announcement; food-delivery share from Guosen Securities' June 2026 channel survey (Meituan 52%, Taobao Shangou 41%, JD 7%); and Tencent capex of RMB 52.8 billion, +176%, from its 2026Q2 financial report.
+Chain gross margins are industry rules of thumb aggregated from public filings, meant to compare orders of magnitude rather than to support precise calculation. Alibaba figures are from its FY2027 Q1 announcement; food-delivery share from Guosen Securities' June 2026 channel survey (Meituan 52%, Taobao Shangou 41%, JD 7%); and Tencent capex of RMB 52.8 billion, +176%, from its 2026Q2 financial report.
 
 ## Value distribution across e-commerce and the AI compute chain (2026)
 
@@ -22,7 +22,7 @@ Chain gross margins are industry rules of thumb aggregated from public filings, 
 | Downstream · E-commerce platform commission | Taobao Tmall, Pinduoduo, Douyin E-commerce | Customer management gross margin approximately 70%+ | Strong (but weakening) |
 | Downstream: instant retail | Taobao Flash Sale, Meituan, JD.com | Gross margin 10%–15% (including fulfillment) | Weak, reliant on subsidies |
 
-> Gross margin ranges are industry rules of thumb aggregated from public filings rather than drawn from a single source. Alibaba Cloud's 11.6% EBITA margin is the actual figure for fiscal 2027 Q1 (56.28 ÷ 484.37), while the -415% loss margin on AI applications follows the company's disclosed basis.
+> Gross margin ranges are industry rules of thumb aggregated from public filings, not drawn from a single source. Alibaba Cloud's 11.6% EBITA margin is the reported figure for fiscal 2027 Q1 (56.28 ÷ 484.37); the -415% loss margin on AI applications follows the company's disclosed basis.
 
 ## Upstream: who captured the profit
 
@@ -40,7 +40,7 @@ Alibaba's uniqueness lies in doing all three midstream layers: IaaS (Alibaba Clo
 
 The cost is equally unique: no one shares its heavy assets. Tencent can buy cards and use external chips; ByteDance's Volcano Engine started late with less capex pressure; Huawei has carrier operations to dilute costs. Alibaba is the only company that must bear the full RMB 380 billion investment itself — which is the structural reason it had to place HKD 80 billion in shares.
 
-## Downstream, value distribution differs completely between the two battlegrounds
+## Downstream, value distribution differs completely between the two battlegrounds.
 
 E-commerce platform commission is the second most profitable position in this chain: customer management revenue of RMB 82.55 billion, gross margin above 70%, and almost no capital consumed. But its bargaining power is eroding — only +1% on a like-for-like basis and -7% as reported, which shows merchants are unwilling to pay more. Pinduoduo's low prices and Douyin's content-driven marketplace have turned "traffic must be bought" into "prices can be compared."
 
@@ -50,7 +50,7 @@ So the downstream's significance to Alibaba is not profit but "scenarios": e-com
 
 ## Cycle position: the three curves are not at the same point
 
-E-commerce at the tail of maturity. China's online retail penetration has peaked, industry growth has fallen to single digits and players are fighting for share. Alibaba's zero growth in customer management is the direct readout of this stage. Instant retail in the middle of a subsidy war. The battle that began in summer 2025 enters a "share stabilizes, losses narrow" phase in 2026, with a 5:4:1 structure among the three players largely taking shape. AI compute on the upswing of the capex cycle. Everyone is expanding capacity: Alibaba at RMB 67.68 billion in a single quarter, Tencent at RMB 52.8 billion in Q2 (+176%), and the four major North American cloud players raising guidance in tandem.
+E-commerce at the tail end of maturity. China's online retail penetration has peaked, industry growth has slowed to single digits and players are now fighting for share. Alibaba's zero growth in customer management is the direct readout of this stage. Instant retail in the thick of a subsidy war. The battle that began in summer 2025 enters a "share stabilises, losses narrow" phase in 2026, with a 5:4:1 structure among the three players largely taking shape. AI compute on the upswing of the capex cycle. Everyone is adding capacity: Alibaba at RMB 67.68 billion in a single quarter, Tencent at RMB 52.8 billion in Q2 (+176%), and the four major North American cloud players raising guidance in tandem.
 
 Together these three curves make up today's Alibaba: a non-growing base, a loss-making new battleground, and a high-growth new business that devours cash. At HKD 112.5, the market essentially prices the "third curve" while using the first two to compress the multiple.
 

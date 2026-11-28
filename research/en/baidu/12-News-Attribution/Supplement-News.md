@@ -6,22 +6,22 @@
 
 ## Notes
 
-Event dates are sourced from public reports (The Paper, 2026/11/15; People's Daily Online, 2026/11/16; Hong Kong Economic Times, 2026/11/15; JPMorgan research report, 2026/11/18). Only three data points are precise: the 2026/11/23 close of HKD 63.55, the change of -0.78% and the 52-week high of HKD 160.5 (batchdata B9.json). Daily moves on other trading days were not verified day by day, so share-price reactions are described qualitatively. Nvidia's -14% on 11/20 and +31% on 11/23 are cited from public market reports in November 2026.
+Event dates are sourced from public reports (The Paper, 2026/11/15; People's Daily Online, 2026/11/16; Hong Kong Economic Times, 2026/11/15; JPMorgan research report, 2026/11/18). Only three data points are precise: the 2026/11/23 close of HKD 63.55, the -0.78% change and the 52-week high of HKD 160.5 (batchdata B9.json). Daily moves on other trading days were not verified day by day, so share-price reactions are described qualitatively. Nvidia's -14% on 11/20 and +31% on 11/23 are cited from public market reports in November 2026.
 
 ## Key events, August 2026–November 23
 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
-| Late August 2026 | Q2 results: capex reaches a quarterly record of RMB 11.4 billion; AI cloud sustains high growth | Flat, no trend formed | Fundamentals confirm a negative tilt |
-| 2026/09 | Baidu Apollo Go expands to 30 cities; cumulative autonomous driving mileage reaches 390 million km | No clear reaction | Narrative, noise |
+| Late August 2026 | Q2 results: capex hits quarterly record of RMB 11.4 billion; AI cloud growth stays strong | Flat, no trend formed | Fundamentals confirm a negative tilt |
+| 2026/09 | Baidu Apollo Go expands to 30 cities; cumulative autonomous driving mileage hits 390 million km | No clear reaction | Narrative, noise |
 | 2026/11/15 | Earnings call: Robin Li says AI cloud investment payback period is shortening | Slight fluctuation, no support | Management rhetoric, noise |
 | 2026/11/15 | HK Economic Times: adjusted profit down 36%; maiden dividend expected before year-end | Slight fluctuation | Signal (shareholder returns) |
 | 2026/11/16 | Q3 results: revenue RMB 30.81 billion, -1.1%; AI at 53% of total | Slight decline, no rebound | Core signal |
 | 2026/11/18 | JPMorgan cuts target price to HKD 130: AI cloud passes the test, advertising does not | No significant rebound | Sell-side divergence, for reference |
-| 2026/11/20 | Global AI stocks plunge; Nvidia falls 14% in a single day, Hang Seng Tech follows | Track the decline | Sector beta, noise |
+| 2026/11/20 | Global AI stocks sell off; Nvidia drops 14% in a single session, Hang Seng Tech follows | Track the decline | Sector beta, noise |
 | 2026/11/23 | NVIDIA rebounds +31%; Baidu closes at HKD 63.55, -0.78% | Did not rally with the market, down 60.4% from its high | Evidence of structural discount |
 
-> Dates are taken from public reports. Apart from the 23 November 2026 close of HKD 63.55, -0.78%, and the 52-week high of HKD 160.5 (batchdata), other single-day moves were not verified day by day; share-price reactions are qualitative.
+> Dates are drawn from public reports. Apart from the 23 November 2026 close of HKD 63.55, -0.78%, and the 52-week high of HKD 160.5 (batchdata), individual daily moves were not verified day by day; share-price reactions are qualitative.
 
 ## Bad news triggers only modest declines, while good news fails to lift the stock
 
@@ -31,15 +31,15 @@ This numbness is a classic signature of the shareholder base: those who wanted t
 
 ## Three noise items: mileage, rhetoric, target price
 
-Apollo Go's 30 cities and 390 million km is the item most readily read as good news, yet it has no matching revenue line: Robotaxi revenue is folded into "AI applications" or another category, and the filings disclose no per-ride cost, per-vehicle revenue or gross margin. Operating metrics with no financials behind them are narrative only.
+Apollo Go's 30 cities and 390 million km reads most readily as good news, yet no revenue line matches it: Robotaxi revenue sits inside "AI applications" or another category, and the filings disclose no per-ride cost, per-vehicle revenue or gross margin. Operating metrics without financials behind them are narrative only.
 
-"The payback period on AI cloud investment is shortening" is management's comment on the results call — a qualitative judgment with no quantified basis. What the payback period used to be, what it is now and how it is calculated all go unstated. Statements like this anchor expectations rather than convey information.
+"The payback period on AI cloud investment is shortening" is management's comment on the results call — a qualitative judgment with no quantified basis. What the payback period was, what it is now and how it is calculated all go unstated. Statements like this anchor expectations rather than convey information.
 
-JPMorgan's HKD 130 target price implies 105% upside to the current price, but it is the view of a single sell-side report, not a fact. Its value is as an external reference: even the most bullish sell-side house goes only to HKD 130, implying a market cap of about HKD 340 billion — still below cash plus investments — which itself shows how low the market's pricing consensus on this asset is.
+JPMorgan's HKD 130 target price implies 105% upside to the current price, but it is one sell-side report's view, not a fact. Its value is as an external reference: even the most bullish sell-side house goes only to HKD 130, implying a market cap of about HKD 340 billion — still below cash plus investments — which itself shows how low the market's pricing consensus on this asset is.
 
 ## Two real signals: ad decline and dividend
 
-Only two real signals matter, and both sit in the financials and filings. The first is online marketing -22% — a continuation of multi-quarter double-digit declines — and AI-native marketing at RMB 2.4 billion, -15%, shows the new format is not picking up either. This number sets the direction of total revenue and determines whether the valuation deserves 10x or 20x.
+Only two signals genuinely matter, and both sit in the financials and filings. The first is online marketing -22%, extending a multi-quarter run of double-digit declines, while AI-native marketing at RMB 2.4 billion, -15%, shows the new format is not picking up either. This number sets the direction of total revenue and determines whether the valuation deserves 10x or 20x.
 
 The second is the first-ever dividend. Hong Kong Economic Times reported on 2026/11/15 that the company "expects to announce its first dividend before year-end." The market underestimates this: for a company that has never paid a dividend, the first payout signals a shift in capital allocation philosophy — from "keep the cash to invest in AI" to "return the cash to shareholders." If it materializes, the re-rating from 0.52x PB has an internal driver and does not need to wait for AI to win.
 
@@ -47,18 +47,18 @@ The test is simple: watch the filings, not the reports. The dividend amount, the
 
 ## The most notable day: November 23
 
-Global tech stocks crashed on November 20, with Nvidia down 14% in a single day before rebounding 31% on November 23. Baidu closed at HKD 63.55 the same day, down 0.78%. That contrast carries more information than any research report: the market no longer grants Baidu "AI beta."
+Global tech stocks sold off on November 20, with Nvidia down 14% in a single session before rebounding 31% on November 23. Baidu closed at HKD 63.55 the same day, down 0.78%. That contrast tells you more than any research report: the market no longer grants Baidu any "AI beta."
 
-In 2023 Baidu was the flagship of China's AI theme — it rose with Nvidia, and it rose when OpenAI launched new models. That linkage is now broken. The reason is not hard to grasp: the main line of the AI trade is compute and model capability. Baidu's AI cloud is third tier, its models second tier, and advertising is still shrinking — it is neither a compute beneficiary nor a model winner, just an old internet company with an AI business.
+In 2023 Baidu was the flagship of China's AI theme — it rose with Nvidia, and it rose on every new OpenAI model launch. That linkage is now broken. The reason is not hard to grasp: the main line of the AI trade is compute and model capability. Baidu's AI cloud is third tier, its models second tier, and advertising is still shrinking — it is neither a compute beneficiary nor a model winner, just an old internet company with an AI business attached.
 
-That pricing is correct. Conversely, it also means that once Baidu actually delivers profit — the cloud segment turning positive, a dividend materialising — the re-rating upside would be large, because AI currently accounts for zero of its valuation.
+That pricing is correct. Equally, it means that once Baidu actually delivers on profit — the cloud segment turning positive, a dividend materialising — the re-rating upside would be large, because AI currently accounts for zero of its valuation.
 
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

@@ -6,9 +6,9 @@
 
 ## Notes
 
-Market cap basis is set out in the table notes. P/E uses the latest disclosed financials or consensus estimates as of each company's report date, not post-report-date share prices. ROE is approximate: Nvidia uses annualised net profit / average equity; TSMC, Broadcom and AMD use annualised net profit from public financials divided by period-end equity. Cambricon market cap is calculated at the August 17 close of RMB 1,156 on about 629 million shares (approximately RMB 727.1 billion, consistent with the working papers).
+Market cap basis is set out in the table notes. P/E uses the latest disclosed financials or consensus estimates as of each company's report date, not post-report-date share prices. ROE is approximate: Nvidia uses annualised net profit / average equity; TSMC, Broadcom and AMD use annualised net profit from public financials divided by period-end equity. Cambricon market cap is based on the August 17 close of RMB 1,156 on about 629 million shares (approximately RMB 727.1 billion, consistent with the working papers).
 
-## AI compute: six-company side-by-side comparison (August 2026 basis)
+## AI compute: six-company comparison (August 2026 basis)
 
 | The company | Market cap | Latest quarterly growth rate | Gross margin | PE | ROE | One-line positioning |
 |---|---|---|---|---|---|---|
@@ -41,15 +41,15 @@ So the "final pick" is not either-or; it is a division of roles: if I could only
 
 ## Why it: three reasons to hold Nvidia
 
-If TSMC is the steadier asset, why keep Nvidia in the portfolio at all? Three reasons.
+If TSMC is the steadier asset, why hold Nvidia at all? Three reasons.
 
-First, it is the only company that captures the "doubling of value per GW." Hopper USD 18 billion → Grace Blackwell USD 25 billion → Vera Rubin USD 40 billion per GW. That curve shows Nvidia is not selling hardware; it is selling compute output per kilowatt-hour. TSMC cannot occupy this position — it charges by wafer.
+First, it is the only company that captures the "doubling of value per GW." Hopper USD 18 billion → Grace Blackwell USD 25 billion → Vera Rubin USD 40 billion per GW. The curve shows Nvidia is not selling hardware; it is selling compute output per kilowatt-hour. TSMC cannot occupy this position — it charges by wafer.
 
-Second, its customer base is broadening. ACIE up 138% YoY, sovereign AI more than 2x YoY, NeoCloud installed capacity 3GW→8GW. Demand is spreading from four cloud providers to dozens of countries and enterprises, which lowers single-customer risk — though it raises credit risk.
+Second, its customer base is broadening. ACIE up 138% YoY, sovereign AI more than 2x YoY, NeoCloud installed capacity 3GW→8GW. Demand is spreading from four cloud providers to dozens of countries and enterprises, lowering single-customer risk — though it raises credit risk.
 
 Third, its software ecosystem compounds. Two decades of CUDA accumulation, reinforced with every new hardware generation. This is the only moat that deepens with use, and the only moat competitors cannot buy with money.
 
-So the answer is: hold Nvidia, but do not add; make TSMC the core AI position and Nvidia the flex position. On sizing, TSMC 5%, Nvidia 5%, the two combined no more than 10%.
+The answer: hold Nvidia, but do not add; make TSMC the core AI position and Nvidia the flex position. On sizing, TSMC 5%, Nvidia 5%, the two combined no more than 10%.
 
 One more portfolio constraint: Nvidia's correlation with TSMC, Micron and Broadcom is 0.8–0.9, so a combined 10% position is effectively 13% exposure to the AI compute chain. This is a ceiling, not a starting point.
 
@@ -58,6 +58,6 @@ One more portfolio constraint: Nvidia's correlation with TSMC, Micron and Broadc
 - NVIDIA FY2027 Q2 results and business update (released after the US close on 2026/08/26)
 - Jiemian News, "NVIDIA FY2027 Q2: The AI Capex Cycle Has Not Peaked, but It Has Become More Expensive" (2026/08/27)
 - AAStocks earnings snapshot (2026/08/26): Q2 revenue USD 96.2 billion, adjusted EPS USD 2.22, gross margin 75%
-- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion; data center USD 75.2 billion
+- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion, data center USD 75.2 billion
 - Share price vs 52-week range: daily data as of the August 31, 2026 close (52-week high USD 235.74, low USD 165.17)
 - Total shares 24.15 billion; market cap per financecharts.com and market data terminals (late August 2026)

@@ -6,23 +6,23 @@
 
 ## Notes
 
-Data sources: Xiaomi's Q3 2026 results announcement (24 November 2026, HKEX) and earnings call (same day); the HKD 26.60 close and 52-week high/low of HKD 42.96/21.42 are batchdata snapshots (26 November 2026). Q3 2025 base figures are derived from the YoY growth rates disclosed in the announcement: revenue 1,072.39÷0.948=RMB 113.12 billion, net profit 38.76÷0.316=RMB 12.27 billion, adjusted net profit 48.84÷0.432=RMB 11.31 billion, gross profit 1,131.2×22.9%=RMB 25.90 billion. Market cap = 26.60×257.41=HKD 684.7 billion, rounded to HKD 685 billion; RMB converted at HKD 1=RMB 0.92. P/E is annualised (Q3 adjusted net profit×4) rather than TTM, as quarterly profit swings in 2026 were too large and a TTM basis would pull in the high Q4 2025 base.
+Data sources: Xiaomi's Q3 2026 results announcement (24 November 2026, HKEX) and the same-day earnings call; the HKD 26.60 close and 52-week high/low of HKD 42.96/21.42 are batchdata snapshots (26 November 2026). Q3 2025 base figures are derived from the YoY growth rates disclosed in the announcement: revenue 1,072.39÷0.948=RMB 113.12 billion, net profit 38.76÷0.316=RMB 12.27 billion, adjusted net profit 48.84÷0.432=RMB 11.31 billion, gross profit 1,131.2×22.9%=RMB 25.90 billion. Market cap = 26.60×257.41=HKD 684.7 billion, rounded to HKD 685 billion; RMB converted at HKD 1=RMB 0.92. P/E is annualised (Q3 adjusted net profit×4) rather than TTM, as quarterly profit swings in 2026 were too large and a TTM basis would pull in the high Q4 2025 base.
 
 ## Six-gate screen (10-point scale, 60 points total)
 
 | Checkpoint | Determination | Score | Based on |
 |---|---|---|---|
 | Gate one: circle of competence | Passed | 8/10 | Four businesses — phones, IoT, autos and internet services — each explainable in a sentence. The hard part is forecasting long-term auto margins, though at least monthly deliveries are trackable. |
-| Stage two: a good business | <b>Fail</b> | 4/10 | Consolidated gross margin 20.2%, net margin 3.6%, adjusted net margin 4.6%. Autos are asset-heavy; internet services carry high gross margins but account for only one-tenth of revenue |
+| Stage two: a good business | <b>Fail</b> | 4/10 | Consolidated gross margin 20.2%, net margin 3.6%, adjusted net margin 4.6%. Autos are asset-heavy, while internet services carry high gross margins but account for only one-tenth of revenue |
 | Stage three: the moat | Passed | 7/10 | Brand, the human-car-home ecosystem and channel turnover are all genuine. We deduct 3.0 points because both phones and cars are cutting prices, so the moat cannot be converted into pricing power. |
-| Stage four: management | Passed | 8/10 | Lei Jun scaled the car business past 10.0 thousand units in a single quarter within two years, while Lu Weibing publicly called it "the toughest quarter since I entered the industry" — candour rare among Chinese hardware companies |
-| Gate 5: Margin of safety | <b>Fail</b> | 3/10 | At HKD 26.60 the stock trades at a HKD 685 billion market cap, or 32x annualised Q3 net profit of RMB 19.5 billion — and the denominator is still falling |
-| Level six: discipline | Questionable | 5/10 | The buy case is clear — handset gross margin recovering sequentially and auto profitability sustained for two consecutive quarters — but the market must wait for the March 2027 results, with no margin of safety in between. |
+| Stage four: management | Passed | 8/10 | Lei Jun scaled the car business past 10.0 thousand units in a single quarter within two years, even as Lu Weibing publicly called it "the toughest quarter since I entered the industry" — candour rare among Chinese hardware companies |
+| Gate 5: Margin of safety | <b>Fail</b> | 3/10 | At HKD 26.60 the stock carries a HKD 685 billion market cap, or 32x annualised Q3 net profit of RMB 19.5 billion — and that denominator is still shrinking |
+| Level six: discipline | Questionable | 5/10 | The buy case is clear: handset gross margin is recovering sequentially and auto profitability has now been sustained for two consecutive quarters. But the market must wait for the March 2027 results, with no margin of safety in between. |
 | Comprehensive | Watch | 35/60 | Hold existing positions; new money should wait for a pullback below HKD 23 or for smartphone gross margin to recover sequentially for two quarters |
 
-> This report uses a scoring framework of 8+4+7+8+3+5=35. Valuation: HKD 685bn × 0.92 = RMB 630.2bn market cap (rounded to RMB 630bn), divided by annualised 2026Q3 adjusted net profit of RMB 19.5bn = 32.4x, a rough calculation. Sources: Xiaomi Group 2026Q3 results announcement (2026/11/24); closing price on 2026/11/26.
+> This report applies a scoring framework of 8+4+7+8+3+5=35. Valuation: HKD 685bn × 0.92 = RMB 630.2bn market cap (rounded to RMB 630bn), divided by annualised 2026Q3 adjusted net profit of RMB 19.5bn = 32.4x, a rough calculation. Sources: Xiaomi Group 2026Q3 results announcement (2026/11/24); closing price on 2026/11/26.
 
-## The first three hurdles: a 20% gross margin business that survives on efficiency
+## Three hurdles to clear: a 20% gross margin business that survives on efficiency
 
 Start with the shape of the business. 2026Q3 revenue was RMB 107.239 billion, gross profit RMB 21.66 billion (a 20.2% gross margin), net profit RMB 3.876 billion and adjusted net profit RMB 4.884 billion. Sell RMB 100 of goods, get RMB 20 of gross profit, and RMB 4.6 lands in adjusted net profit. For consumer electronics that is not bad—the global handset industry averaged a gross margin of around 15% in 2026Q3—but it is far from a "good business."
 
@@ -40,7 +40,7 @@ So the 4 points on the second gate is not a complaint that gross margin is thin,
 
 ## Stage four: Lei Jun has not changed; the industry has
 
-Management scores 8, and the two points deducted are not about capability. Lei Jun announced the car in 2021, first deliveries came in March 2024, and by 2026 quarterly deliveries had reached 108,800 units with the segment turning profitable—five years to cover a path others take ten, execution that ranks top-tier even by global manufacturing standards. Phone premiumisation follows the same playbook: from being mocked in 2021 for "benchmarking Apple" to models above RMB 3,000 accounting for 30% in 2026, ground out one product generation at a time.
+Management scores 8, and the two points deducted are not about capability. Lei Jun announced the car in 2021, first deliveries landed in March 2024, and by 2026 quarterly deliveries had reached 108,800 units with the segment turning profitable—five years to cover a path others take ten, execution that ranks top-tier even by global manufacturing standards. Phone premiumisation follows the same playbook: from being mocked in 2021 for "benchmarking Apple" to models above RMB 3,000 accounting for 30% in 2026, ground out one product generation at a time.
 
 One remark earns a bonus point. On the earnings call, Lu Weibing said "this is the toughest quarter of my career"—executives at Chinese hardware companies rarely admit difficulty in public; most would frame a -68% net profit decline as "proactive adjustment." Admitting difficulty means next quarter's guidance carries more credibility. He also gave two directions: the extended-range SUV "Pengcheng" locked more than 70,000 orders in its first month, and entry into Europe in 2027.
 
@@ -56,7 +56,7 @@ On discipline the verdict is "questionable" rather than "fail", because the prem
 
 ## Veto items and items pending verification
 
-- Veto one: margin of safety.A 32x annualised P/E on a quarter in which net profit fell 68% YoY and gross margin is still sliding leaves no cushion.
+- Veto one: margin of safety.A 32x annualised P/E on a quarter in which net profit fell 68% YoY, with gross margin still sliding, leaves no cushion.
 
 - Veto two: earnings visibility.Memory contract prices rose 60%–70% in early 2026 and institutions expect the shortage to persist into 2027, so the trough in handset gross margin is not this quarter.
 
@@ -70,9 +70,9 @@ On discipline the verdict is "questionable" rather than "fail", because the prem
 
 - Xiaomi Corporation Q3 2026 results announcement (HKEX, released after market close on 24 November 2026)
 - Xiaomi 2026Q3 Earnings Call Transcript (2026/11/24, remarks by Lu Weibing and Alain Lam)
-- Yicai: Xiaomi Q3 revenue RMB 107.2bn, adjusted net profit RMB 4.88bn (2026/11/25)
-- Cailianshe: Memory price rises squeeze smartphone gross margin; Xiaomi EV delivers first quarterly profit (2026/11/25)
+- Yicai: Xiaomi Q3 revenue RMB 107.2bn; adjusted net profit RMB 4.88bn (2026/11/25)
+- Cailianshe: memory price inflation squeezes smartphone gross margin; Xiaomi EV posts first quarterly profit (2026/11/25)
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741 billion shares, based on the share capital disclosed in the company's Q3 2026 announcement
+- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement

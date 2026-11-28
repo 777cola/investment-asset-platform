@@ -21,7 +21,7 @@ Data sources: Meituan 2025 annual results announcement (2026/03/26), 2026Q1 resu
 | Core local commerce operating profit | — | -69 | 36.4 | 56.7 |
 | New business operating profit | — | — | -38.6 | -17.4 |
 
-> 2024 revenue is back-calculated (3,648.5 ÷ 1.081); 2024 operating profit, net profit and operating cash flow are on the comparative basis in the 2025 annual report; 2026H1 adjusted net profit is Q1 -49.68 plus Q2 +25.24.
+> 2024 revenue is back-calculated as 3,648.5 ÷ 1.081. 2024 operating profit, net profit and operating cash flow follow the comparative basis in the 2025 annual report. 2026H1 adjusted net profit is Q1 -49.68 plus Q2 +25.24.
 
 ## Three-scenario valuation (base year 2027)
 
@@ -35,11 +35,11 @@ Data sources: Meituan 2025 annual results announcement (2026/03/26), 2026Q1 resu
 
 ## Chapter 1 Company Overview
 
-Meituan was founded by Wang Xing in 2010, merged with Dianping in 2015 and listed on the Hong Kong Stock Exchange in September 2018 (IPO price HKD 69). As of August 28, 2026, the shares traded at HKD 77.50 on total share capital of 6.175 billion shares, for a market cap of HKD 478.6 billion — down 27.1% from the 52-week high of HKD 106.30 and above the 52-week low of HKD 64.25.
+Meituan was founded by Wang Xing in 2010, merged with Dianping in 2015 and listed on the Hong Kong Stock Exchange in September 2018 (IPO price HKD 69). As of August 28, 2026, the shares traded at HKD 77.50 on total share capital of 6.175 billion shares, implying a market cap of HKD 478.6 billion — 27.1% below the 52-week high of HKD 106.30 and above the 52-week low of HKD 64.25.
 
 Two segments: Core local commerce (food delivery, Meituan Instashopping, in-store hotel and travel; 2026Q2 revenue RMB 71.53 billion, 68.4% of total) and New initiatives (Xiaoxiang Supermarket, Happy Monkey, Kuailv, overseas Keeta; revenue RMB 33.11 billion, 31.6%). A separate unallocated line covers mainly AI investment and headquarters costs.
 
-Scale: about 6 million riders with orders and about 8 million active merchants, covering 2,800 counties and districts; 2025 revenue was RMB 364.85 billion with a net loss of RMB 23.355 billion. Meituan operates the world's largest on-demand delivery network and ranks first in China's local life services, with GTV share above 60%.
+Scale: about 6 million riders with orders and about 8 million active merchants across 2,800 counties and districts; 2025 revenue was RMB 364.85 billion with a net loss of RMB 23.355 billion. Meituan operates the world's largest on-demand delivery network and ranks first in China's local life services, with GTV share above 60%.
 
 ## Chapter 2 Industry Analysis
 
@@ -51,7 +51,7 @@ Industry structure was disrupted in 2025: JD.com entered food delivery in Februa
 
 ## Chapter 3 Business model
 
-Three revenue lines: delivery services (RMB 26.78 billion in 2026Q2, +13.1%), comprising delivery fees charged to users and fulfilment service fees charged to merchants; merchant services (RMB 39.60 billion, +4.0%), comprising commissions and advertising; and goods sales (about RMB 5.15 billion, +78.9%), self-operated pharmaceuticals and liquor. New initiatives of RMB 33.11 billion are grocery retail plus overseas.
+Three revenue lines: delivery services (RMB 26.78 billion in 2026Q2, +13.1%), comprising delivery fees charged to users and fulfilment service fees charged to merchants; merchant services (RMB 39.60 billion, +4.0%), comprising commissions and advertising; and goods sales (about RMB 5.15 billion, +78.9%), self-operated pharmaceuticals and liquor. New initiatives of RMB 33.11 billion comprise grocery retail and overseas.
 
 Cost structure: cost of sales ratio 66.5% (rider costs the largest component), marketing expense ratio 23.6%, R&D expense ratio 7.3%. Gross profit on a RMB 30 food-delivery order is RMB 1–2; fixed costs are spread across massive order volume.
 
@@ -59,17 +59,17 @@ The cash-flow structure is this business's hidden advantage: users pay first, me
 
 ## Chapter 4 Financial Analysis
 
-Three-year track record: 2024 revenue RMB 337.5 billion, operating profit RMB 45.1 billion, net profit RMB 35.8 billion. 2025 revenue RMB 364.85 billion (+8.1%), operating loss RMB 17 billion, net loss RMB 23.355 billion. 1H26 revenue RMB 195.68 billion (+10.1%), operating loss RMB 3.78 billion, net loss RMB 4.67 billion, though Q2 turned positive on a standalone basis (operating profit RMB 2.69 billion, net profit RMB 2.155 billion).
+Three-year track record: 2024 revenue RMB 337.5 billion, operating profit RMB 45.1 billion and net profit RMB 35.8 billion. 2025 revenue RMB 364.85 billion (+8.1%), operating loss RMB 17 billion and net loss RMB 23.355 billion. 1H26 revenue RMB 195.68 billion (+10.1%), operating loss RMB 3.78 billion and net loss RMB 4.67 billion, although Q2 turned positive on a standalone basis, with operating profit of RMB 2.69 billion and net profit of RMB 2.155 billion.
 
-By segment: Core Local Commerce 2026Q2 revenue RMB 71.53 billion, operating profit RMB 5.67 billion, margin 7.9% (FY24: 20.9%; 2025: -RMB 6.9 billion). New Initiatives Q2 loss RMB 1.74 billion, loss ratio narrowing from 7.1% to 5.3%. Unallocated items Q2 loss of about RMB 1.24 billion, up 57.2% YoY on AI investment.
+By segment: Core Local Commerce 2026Q2 revenue RMB 71.53 billion and operating profit RMB 5.67 billion, a 7.9% margin (FY24: 20.9%; 2025: -RMB 6.9 billion). New Initiatives Q2 loss RMB 1.74 billion, with the loss ratio narrowing from 7.1% to 5.3%. Unallocated items Q2 loss of about RMB 1.24 billion, up 57.2% YoY on AI investment.
 
-Balance sheet: as of June 30, 2026, cash and equivalents RMB 104.7 billion plus short-term wealth management products RMB 63.6 billion, for a total of RMB 168.3 billion; net cash of about RMB 120 billion after deducting interest-bearing debt and restricted funds (estimate).Net cash position, no debt risk.
+Balance sheet: at June 30, 2026, cash and equivalents of RMB 104.7 billion plus short-term wealth management products of RMB 63.6 billion, for a total of RMB 168.3 billion; net cash of about RMB 120 billion after deducting interest-bearing debt and restricted funds (estimate).Net cash position, no debt risk.
 
 ## Chapter 5 Management
 
-Wang Xing (Chairman and CEO, born 1979) controls 45.30% of voting rights through 515,869,783 Class A shares and holds an economic interest of about 9.3%. Mu Rongjun (co-founder, SVP) holds 63,283,203 shares, about 2.0%, and is also a WVR beneficiary. Chen Shaohui has served as CFO since joining from Tencent in 2019, while Wang Puzhong is CEO of Core Local Commerce, having joined in 2015 and taken overall charge after the 2024 organisational restructuring.
+Wang Xing (Chairman and CEO, born 1979) controls 45.30% of voting rights through 515,869,783 Class A shares and holds an economic interest of about 9.3%. Mu Rongjun (co-founder, SVP) holds 63,283,203 shares, about 2.0%, and is also a WVR beneficiary. Chen Shaohui has been CFO since joining from Tencent in 2019; Wang Puzhong, who joined in 2015, is CEO of Core Local Commerce and took overall charge after the 2024 organisational restructuring.
 
-Capital allocation record: the 2018 IPO raised about USD 4.2 billion; the 2021 antitrust fine was RMB 3.442 billion, alongside a RMB 1.289 billion refund of deposits; the 2023 acquisition of Light Year cost RMB 2.065 billion; in June 2024 the company approved a USD 2 billion buyback, of which about USD 600 million had been executed by November of that year; in May 2025 it signed a 5-year USD 1 billion investment agreement in Brazil; and in June 2026 it repurchased 2.9248 million shares for about HKD 200 million.Eight years since listing with zero dividends.
+Capital allocation track record: the 2018 IPO raised about USD 4.2 billion; the 2021 antitrust fine was RMB 3.442 billion, alongside a RMB 1.289 billion refund of deposits; the 2023 acquisition of Light Year cost RMB 2.065 billion; in June 2024 the company approved a USD 2 billion buyback, of which about USD 600 million had been executed by November of that year; in May 2025 it signed a 5-year USD 1 billion investment agreement in Brazil; and in June 2026 it repurchased 2.9248 million shares for about HKD 200 million.Eight years since listing with zero dividends.
 
 Assessment: strong judgment, with all three key contractions called correctly, but capital allocation sits on the conservative side, with buyback intensity far below capacity.
 
@@ -77,9 +77,9 @@ Assessment: strong judgment, with all three key contractions called correctly, b
 
 Four drivers, ranked by certainty.
 
-First, instant retail (highest certainty). In Q2 2026 merchandise sales rose 78.0%, frequency among existing Shanguo users increased, and Xiaoxiang Supermarket expanded from 39 cities to 68. The category mix widened from emergency items to daily necessities, and rising frequency dilutes fulfilment cost.
+First, instant retail (highest certainty). In Q2 2026 merchandise sales rose 78.0%, frequency among existing Shanguo users increased, and Xiaoxiang Supermarket expanded from 39 cities to 68. Category mix widened from emergency items to daily necessities, and rising frequency dilutes fulfilment cost.
 
-Second, margin recovery (largest upside). Core local commerce margin recovers from 7.9% to 12%–13%, lifting profit from RMB 37.5 billion to RMB 45 billion, on subsidy retreat plus operating leverage; no new growth is required.
+Second, margin recovery (largest upside). Core local commerce margin recovers from 7.9% to 12%–13%, lifting profit from RMB 37.5 billion to RMB 45 billion on subsidy retreat and operating leverage; no new growth is required.
 
 Third, overseas (optionality). Keeta turned UE-positive in Hong Kong in Q4 2025 and profitable in Saudi Arabia in July 2026 (22 months), has covered five Middle East countries and is already operating in Brazil. This driver determines the bull case.
 
@@ -87,7 +87,7 @@ Fourth, AI cost reduction (long term). R&D was RMB 7.67 billion in Q2 2026, +22.
 
 ## Chapter 7 Competitive Landscape
 
-By order volume (Goldman Sachs, March 2026, as of February 2026): Meituan about 51%, Taobao Shangou about 42%, JD.com about 7%. By GTV (company 2025 annual reports): Meituan above 60%. The two measures differ by more than 9 percentage points, reflecting Meituan's defence of high-ticket orders and the loss of low-price ones.
+By order volume (Goldman Sachs, March 2026, as of February 2026): Meituan about 51%, Taobao Shangou about 42%, JD.com about 7%. By GTV (company 2025 annual reports): Meituan above 60%. The more than 9pp gap between the two measures reflects Meituan's defence of high-ticket orders and its loss of low-price ones.
 
 The three pursue different strategies: Meituan defends unit economics and avoids an order-volume war; Taobao Shangou trades main-app traffic plus subsidies for share, but halves investment in the new fiscal year; JD.com entered via quality food delivery, saw share fall back to 7%, and pivoted to a compliance card. The fourth force is Douyin, which does not handle delivery fulfillment and focuses on in-store — in 2025 in-store GTV grew nearly 60%, exceeding RMB 800 billion.
 
@@ -109,7 +109,7 @@ Share keeps sliding (20%): order volume share falls below 45%.
 
 ## Chapter 9 Earnings Forecast
 
-2026: revenue of about RMB 430 billion (+18%; H1 RMB 195.68 billion, H2 about RMB 234 billion), operating profit of about -RMB 4 billion to -RMB 2 billion (H1 -RMB 3.78 billion; Q3 sees seasonal improvement, Q4 marks the peak of investment in in-store and riders), and a net loss of RMB 5–7 billion on our rough calculation.
+2026: revenue of about RMB 430 billion (+18%; H1 RMB 195.68 billion, H2 about RMB 234 billion), operating loss of about RMB 2–4 billion (H1 -RMB 3.78 billion; Q3 brings seasonal improvement, while Q4 marks peak investment in in-store and riders), and a net loss of RMB 5–7 billion on our rough calculation.
 
 2027 (first year of normalisation): core local commerce revenue of RMB 300 billion (+8%) at a 12.5% operating margin, for operating profit of RMB 37.5 billion; new initiatives revenue of RMB 140 billion with losses narrowed to RMB 3 billion; unallocated items a loss of RMB 5 billion; total operating profit of RMB 29.5 billion, giving net profit of about RMB 25 billion at a 15% effective tax rate.The most sensitive assumption in this set is the core local commerce margin: every 1 percentage point of difference moves net profit by RMB 2.5 billion.
 
@@ -125,9 +125,9 @@ Sensitivity: each 1 percentage point change in core local commerce margin moves 
 
 ## Chapter 11 Investment Recommendations
 
-Rating: Buy (build in small tranches). Initiate 2% at HKD 77.50; add to 4%–5% on a pullback to HKD 65; add to 4% if Q3 core local commerce operating profit is ≥RMB 4.0 billion, trim to 1% if The buy case in three sentences: the first evidence of an inflection emerged in Q2 2026 (operating profit RMB 2.69 billion, core local commerce +52.3%); valuation sits at the low end of the repair range (15–18x 2027, 11–13x ex-cash); 1:1.8 odds justify the bet.
+Rating: Buy, building in small tranches. Initiate at 2% at HKD 77.50; add to 4%–5% on a pullback to HKD 65; add to 4% if Q3 core local commerce operating profit is ≥RMB 4.0 billion, trim to 1% if The buy case in three sentences: Q2 2026 delivered the first evidence of an inflection (operating profit RMB 2.69 billion, core local commerce +52.3%); valuation sits at the low end of the repair range (15–18x 2027, 11–13x ex-cash); 1:1.8 odds justify the bet.
 
-Why not a heavy position: H1 still lost RMB 4.67 billion, share fell from 65% to 51%, management has already flagged higher Q3 costs, and margin repair hinges on rivals rather than on the company itself.This is a position validated by quarterly reports, not one held on conviction.
+Why not a heavy position: H1 still lost RMB 4.67 billion, share fell from 65% to 51%, management has already flagged higher Q3 costs, and margin repair hinges on rivals rather than on the company itself. This is a position to be validated by quarterly reports, not one held on conviction.
 
 ## Chapter 12 Appendix: Definitions, Sources and Key Dates
 
@@ -149,7 +149,7 @@ If the market is right (margin back to 15%), the target price is HKD 128; if I a
 
 ## Chapter 14 Segment Forecasts and Key Assumptions
 
-Break the 2027 forecast down by segment and the assumptions surface.
+Breaking the 2027 forecast down by segment surfaces the underlying assumptions.
 
 - Core local commerce: revenue RMB 300 billion (2025: RMB 260.8 billion, up about 7.5% YoY), operating margin 12.5%, operating profit RMB 37.5 billion.
 
@@ -159,7 +159,7 @@ Break the 2027 forecast down by segment and the assumptions surface.
 
 - Group operating profit RMB 29.5 billion, effective tax rate 15%, net profit RMB 25 billion.
 
-The most fragile assumption is core local commerce revenue growth of 7.5% YoY. Segment revenue rose 10.1% in 2026Q2, but the 13.1% gain in delivery services came from average order value recovering as subsidies were scaled back — not sustainable — while merchant services grew only 4.0%.Decompose the 7.5%: delivery 8%, merchant services 6%, product sales 30%, which weights to exactly 7.5% — all three must hold.
+The most fragile assumption is 7.5% YoY revenue growth in core local commerce. Segment revenue rose 10.1% in 2026Q2, but the 13.1% gain in delivery services reflected average order value recovering as subsidies were scaled back — not sustainable — while merchant services grew only 4.0%.Decompose the 7.5%: delivery 8%, merchant services 6%, product sales 30%, which weights to exactly 7.5% — all three must hold.
 
 ## Chapter 15 Valuation Sensitivity
 
@@ -195,7 +195,7 @@ Five numbers to watch in the next earnings report (2026Q3, expected late October
 
 Key milestones over the past twelve months and the next two quarters, set out for comparison.
 
-- February 2025: JD.com launches food delivery; April 2025: Taobao Shangou launches and the subsidy war begins.
+- February 2025: JD.com launches food delivery; April 2025: Taobao Shangou launches, marking the start of the subsidy war.
 
 - December 4, 2025: SAMR issues the recommended national standard "Basic Requirements for Food Delivery Platform Service Management."
 
@@ -221,7 +221,7 @@ The table guards against "after-the-fact narrative": every conclusion maps to an
 
 ## Chapter 18 Guide to Using the Report
 
-This report serves three types of readers, each with a different use for it.
+This report serves three types of reader, each with a different use for it.
 
 The first is those preparing to buy. Read Chapters 11, 12 and 16: at what price to buy, how much to buy, and what to watch in the next earnings report. Return to the earlier chapters when the stock price fluctuates—if it falls to HKD 65, reread the risk warnings in Chapter 8, not the conclusion.
 
@@ -235,5 +235,5 @@ The third is those who do not plan to buy. Read Chapters 5, 7 and 9: what kind o
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

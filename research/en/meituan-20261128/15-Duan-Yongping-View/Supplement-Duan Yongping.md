@@ -18,7 +18,7 @@ This module applies the methodology Duan Yongping has publicly articulated — b
 | At what price to buy | You can buy a little at HKD 67.85 | 2027E 16.8x, 11.5x net of cash |
 | What is there to fear most? | Competitors spare no cost | Share fell from 65% to 50% in just 20 months |
 
-> Q&A: This report applies the methodology Duan Yongping has publicly articulated — benfen, differentiation, circle of competence, the stop-doing list — to Meituan's data. It is an inference, not his own view.
+> Q&A: This report applies Duan Yongping's publicly articulated methodology — benfen, differentiation, circle of competence, the stop-doing list — to Meituan's data. It is an inference, not his own view.
 
 ## Q: Is this a good business?
 
@@ -62,9 +62,9 @@ Duan Yongping's "stop-doing list" is especially useful here: do not go all-in on
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

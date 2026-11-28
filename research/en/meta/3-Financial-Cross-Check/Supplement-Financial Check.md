@@ -6,9 +6,9 @@
 
 ## Notes
 
-Verification method: company filings and press releases serve as Source A, with two or more Chinese media or broker research reports as Source B, and relative deviation is calculated item by item. Free cash flow is recalculated as 327.9 (operating cash flow) − 339.4 (purchase of property and equipment) − 9.7 (finance lease principal) = -21.2. The 9.7 billion is the difference between two capex definitions rather than an independently disclosed figure, and is flagged as an estimate. The 11.6% market cap timing gap reflects the share price moving from 697.52 to 606.73, not a data discrepancy.
+Verification method: company filings and press releases are Source A; two or more Chinese media or broker research reports are Source B; relative deviation is calculated item by item. Free cash flow is recalculated as 327.9 (operating cash flow) − 339.4 (purchase of property and equipment) − 9.7 (finance lease principal) = -21.2. The 9.7 billion is the difference between two capex definitions rather than an independently disclosed figure, and is flagged as an estimate. The 11.6% market cap timing gap reflects the share price moving from 697.52 to 606.73, not a data discrepancy.
 
-## Key financial data cross-checked across two sources (2026Q3, USD million)
+## Key financials cross-checked across two sources (2026Q3, USD mn)
 
 | Indicator | Source A (company/filing basis) | Source B (media/brokerage) | Deviation | Processing |
 |---|---|---|---|---|
@@ -25,19 +25,19 @@ Verification method: company filings and press releases serve as Source A, with 
 
 ## The only deviation above 1%: the two measures of capex
 
-RMB 34.91 billion is "capital expenditure including finance lease principal repayments"; RMB 33.94 billion is "purchase of property and equipment" in the cash flow statement. The USD 970 million gap is precisely the finance lease principal component. This is not a calculation error by anyone; it reflects a difference in the boundaries of the two concepts.
+RMB 34.91 billion is "capital expenditure including finance lease principal repayments"; RMB 33.94 billion is "purchase of property and equipment" in the cash flow statement. The USD 970 million gap is exactly the finance lease principal component. This is not a calculation error by anyone; it reflects a difference in the boundaries of the two concepts.
 
 Why it matters: free cash flow is 327.9 − 339.4 − 9.7 = -21.2. Using only 339.4 gives -11.5 billion and the erroneous conclusion that the company is "close to break-even"; using only 349.1 gives -21.2 but leaves the deduction unexplained. Both numbers are correct, but only by putting all three together does the account close. This is also why every reference to capital expenditure in this report is labelled "including finance lease principal."
 
 ## The 11.6% market-cap gap reflects timing, not an error
 
-Closed at USD 697.52 on 21 October, implying a USD 1.78 trillion market cap, and at USD 606.73 on 2 November, implying USD 1.575 trillion. The 11.6% gap is entirely price-driven, not a change in share count. The 2.596 billion shares stay unchanged until the offering closes — the USD 37.5 billion issuance priced on 26 October, with settlement typically T+2 to T+5, and the new shares will only be counted at the end of the fourth quarter or in early 2027.
+The stock closed at USD 697.52 on 21 October, implying a USD 1.78 trillion market cap, and at USD 606.73 on 2 November, implying USD 1.575 trillion. The 11.6% gap is entirely price-driven, not a change in share count. The 2.596 billion shares remain unchanged until the offering closes — the USD 37.5 billion issuance priced on 26 October, with settlement typically T+2 to T+5, and the new shares will only be counted at the end of the fourth quarter or in early 2027.
 
 This report therefore uses 2.596 billion shares and USD 1.575 trillion throughout, and calculates dilution separately when discussing the offering.Do not assume others are wrong when they write "USD 1.7 trillion market cap" — that reflects the price before 21 October.
 
 ## One more figure that is easy to misread: +264% net profit
 
-Net profit came in at RMB 9.86 billion, up 264% YoY, and the media duly reported a "surge." The number carries no interpretive value: in Q3 2025 Meta booked roughly USD 18.95 billion of income tax following a change in US tax law — an effective tax rate of 87% — which crushed net profit to USD 2.71 billion. The base was artificially depressed, and with the tax rate back at 24% this year, growth naturally runs at triple digits.
+Net profit came in at RMB 9.86 billion, up 264% YoY, and the media duly reported a "surge." The number carries no interpretive value: in Q3 2025 Meta booked roughly USD 18.95 billion of income tax following a change in US tax law — an effective tax rate of 87% — crushing net profit to USD 2.71 billion. With the base artificially depressed and the tax rate back at 24% this year, growth naturally runs at triple digits.
 
 The adjusted basis is what matters. Excluding the USD 9.89 billion litigation settlement, EPS was USD 7.40 on a 17% effective tax rate; GAAP diluted EPS was USD 3.83. The two differ by nearly a factor of two, and which one to use depends on the question being answered — 7.40 to judge operating quality, 3.83 to judge what shareholders actually received this year. This report uses GAAP in the income statement and adjusted figures when discussing the core business, flagging which is which each time either appears.
 
@@ -51,13 +51,13 @@ The adjusted basis is what matters. Excluding the USD 9.89 billion litigation se
 
 ## The three numbers not adopted
 
-① 26.27x P/E: calculated on the October 21 close and now stale; this report uses the 21x based on November 2 throughout. ② "AI brings in X billion in incremental ad revenue": the company said only "meaningful increment" without breaking it out, so any specific figure is a third-party estimate. ③ Sell-side 2027 EPS consensus: estimates range from USD 26 to USD 31, too wide a dispersion, so this report uses its own three-scenario assumptions and labels them "author's estimate" in the valuation section.
+① 26.27x P/E: based on the October 21 close and now stale; this report uses the 21x as of November 2 throughout. ② "AI brings in X billion in incremental ad revenue": the company referred only to a "meaningful increment" without disclosing a figure, so any specific number is a third-party estimate. ③ Sell-side 2027 EPS consensus: estimates span USD 26 to USD 31, too wide a dispersion, so this report uses its own three-scenario assumptions, labelled "author's estimate" in the valuation section.
 
 ## Sources
 
-- Meta Platforms Q3 2026 earnings: released after the close on 2026/10/21
+- Meta Platforms Q3 2026 results: due after the close on 2026/10/21
 - 21st Century Business Herald, "Meta Bets Tomorrow on Muse—Do the AI Numbers Add Up?" (October 22, 2026)
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
-- Cailianshe key takeaways from Meta's earnings call, October 21, 2026
+- Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
 - Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)

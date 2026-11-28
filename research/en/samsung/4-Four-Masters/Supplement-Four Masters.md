@@ -8,7 +8,7 @@
 
 Financial data is sourced from Samsung Electronics' 2026Q2 report (2026/07/30). The 2027 net profit of KRW 350 trillion is this report's neutral assumption, not company guidance; it implies operating profit of about KRW 425 trillion and a net margin of 48.6%. The three-scenario multiples of 4–6.5x reference the actual valuation ranges seen in the 2018 and 2022 downturns.
 
-ROE basis: this report uses 24% on ending equity (annualised net profit of KRW 237.4 trillion ÷ equity of about KRW 996 trillion). On 2023–2025 average equity, ROE approaches 40%, a measure of "how much the business earns when times are good"; the purchase price corresponds to the former.
+ROE basis: this report uses 24% on ending equity (annualised net profit of KRW 237.4 trillion ÷ equity of about KRW 996 trillion). On 2023–2025 average equity, ROE approaches 40% — a measure of "how much the business earns when times are good"; the purchase price corresponds to the former.
 
 Historical drawdowns: Samsung fell about 40% from its peak in 2022 and about 38% in 2018, based on public price history and not precise to the day.
 
@@ -17,10 +17,10 @@ Historical drawdowns: Samsung fell about 40% from its peak in 2022 and about 38%
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
 | Pessimistic | DRAM prices turn down in 2027; HBM share stalls at 33%; net profit falls back to 180 trillion; assign 4x | ₩110,000 | -60% |
-| Neutral | Supply-demand balance stays tight in 2027; net profit of RMB 3.5 trillion supports a 5x P/E (normal for cyclicals) | ₩268,000 | -3% |
-| Optimistic | HBM share climbs to 40%; net profit KRW 400 trillion; valued at 6.5x | ₩399,000 | +45% |
+| Neutral | Supply-demand balance stays tight in 2027; net profit of RMB 3.5 trillion supports a 5x P/E, normal for cyclicals | ₩268,000 | -3% |
+| Optimistic | HBM share rises to 40%; net profit KRW 400 trillion; 6.5x valuation | ₩399,000 | +45% |
 
-> Valuation: 2027E net profit × 4–6.5x cyclical multiple ÷ 6.52 billion shares. We do not use P/E (TTM), as current profit sits at a cyclical extreme. Target price is on a 12-month horizon; current price KRW 275,000 (2026/09/21). Bear case implies P/B of 0.72x (net assets of about KRW 996 trillion), base case 1.75x and bull case 2.61x.
+> Valuation: 2027E net profit × 4–6.5x cyclical multiple ÷ 6.52 billion shares. We do not use P/E (TTM), as current profit sits at a cyclical extreme. Our target price is on a 12-month horizon; the current price is KRW 275,000 (2026/09/21). The bear case implies P/B of 0.72x (net assets of about KRW 996 trillion), the base case 1.75x and the bull case 2.61x.
 
 ## Duan Yongping: You can understand a business without being able to value it
 
@@ -46,11 +46,11 @@ If any one of these occurs, a 40%–50% decline is the historical norm: Samsung 
 
 He would also ask the reverse: under what conditions does it not fall? The answer is "the shortage lasts into 2028." That depends on capex at the four cloud players, and their capex depends on whether AI revenue materialises.The chain is too long, and Munger would not pay for it.His conclusion is usually "too hard — put it in the too-hard basket."
 
-## Li Lu: AI memory marks a structural shift that moves the centre, not the volatility
+## Li Lu: AI memory is a structural shift that moves the centre, not the volatility
 
-Li Lu would look a layer deeper: how this demand cycle differs from 2017. 2017 was phone replacement plus data-centre restocking—one-off demand. 2026 is rigid demand for memory bandwidth from AI training and inference, with HBM's share of DRAM wafer capacity rising from under 5% to over 20% and each GPU needing 6–8 HBM stacks; this is a structural change, not an inventory cycle.
+Li Lu would look a layer deeper: how this demand cycle differs from 2017. 2017 was handset replacement plus data-centre restocking—one-off demand. 2026 is rigid demand for memory bandwidth from AI training and inference, with HBM's share of DRAM wafer capacity rising from under 5% to over 20% and each GPU needing 6–8 HBM stacks; this is a structural change, not an inventory cycle.
 
-A structural change means the profit centre has shifted up: over the past decade Samsung's quarterly operating profit has centred around KRW 10 trillion; this cycle, even if prices fall 30%, the centre may land at KRW 30–40 trillion. That is why he would pay a premium for Samsung—not for this year's KRW 89 trillion, but for "the bottom of the next downturn being higher than the last."
+A structural change means the profit centre has shifted up. Over the past decade Samsung's quarterly operating profit has centred around KRW 10 trillion; this cycle, even if prices fall 30%, the centre may land at KRW 30–40 trillion. That is why he would pay a premium for Samsung—not for this year's KRW 89 trillion, but for "the bottom of the next downturn being higher than the last."
 
 But he would equally point to the boundary: structural demand changes the centre, not the volatility. Memory remains a capex-driven, three-year-cycle business. For long-term holders, Samsung's real value is that it is the only player in the industry with memory, foundry and end devices all at once—the most resilient, at the cost of never capturing the elasticity of a pure memory company.
 
@@ -76,7 +76,7 @@ Conversely, above 330,000 (2.2x P/B, 6x 2027), this risk/reward no longer holds 
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

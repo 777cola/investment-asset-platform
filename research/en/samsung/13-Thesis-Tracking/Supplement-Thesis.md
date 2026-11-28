@@ -6,18 +6,18 @@
 
 ## Notes
 
-Evidence base: the four major cloud providers' capex reflects publicly disclosed guidance; HBM at more than 20% of wafer capacity is an industry estimate; DRAM share from TrendForce 2Q26 (2026/09/07); HBM share from Counterpoint 2026Q2 (2026/09/02); payout ratio = policy floor of KRW 9.8 trillion ÷ annualised net profit of KRW 237.4 trillion.
+Evidence base: capex at the four major cloud providers reflects publicly disclosed guidance; HBM at more than 20% of wafer capacity is an industry estimate; DRAM share from TrendForce 2Q26 (2026/09/07); HBM share from Counterpoint 2026Q2 (2026/09/02); payout ratio = policy floor of KRW 9.8 trillion ÷ annualised net profit of KRW 237.4 trillion.
 
 "Every 5 percentage point increase in share, a 1 percentage point increase in blended gross margin, and full-year profit of KRW 6–7 trillion" are this report's rough estimates, not company disclosures.
 
-The thresholds in the falsification conditions (40%, 20%, two quarters) are set by this report to enforce discipline, not industry standards.
+The thresholds in the falsification conditions (40%, 20%, two quarters) are this report's own discipline-setting choices, not industry standards.
 
 ## Core assumptions and validation status
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
 | AI-driven memory demand extends through 2027 | Four major cloud providers raise 2026 capex; HBM takes over 20% of DRAM wafer capacity | NVIDIA data center revenue growth, HBM order visibility | Established |
-| DRAM supply tightness extends into 2027 | All three will add capacity only in step in 2026, with ramp-up not until end-2027 | DRAM monthly contract price month-on-month | Established, with weakening marginal effect |
+| DRAM supply tightness extends into 2027 | All three will add capacity only in stages in 2026, with ramp-up not until end-2027 | DRAM monthly contract price month-on-month | Established, with weakening marginal effect |
 | HBM share rises from 33% to 40% | HBM4 first to mass production; Q2 share up 12pct QoQ | Counterpoint quarterly share, HBM4E certification results | To be verified |
 | Cost advantages can protect profits through a downturn | DRAM share 39.4%, lowest unit cost, net cash | Does DS out-earn peers on operating margin through downturns? | Established |
 | Foundry business to turn profitable in 2027 | 2nm customer adoption, Taylor fab on track | DS internal structure (foundry and memory breakdown) | To be verified |
@@ -37,7 +37,7 @@ That is also why the thesis's falsification condition is not "how far the stock 
 
 HBM4E 12-layer certification is the single most critical item of the year. A pass would let Samsung capture more than 30% of Nvidia's next-generation platform orders in 2027 and lift its share above 40%; a fail leaves share stuck at 33% and Samsung in the second-supplier slot. The decision lands in December; watch Nvidia's supplier list and Samsung's memory revenue mix.
 
-A foundry turnaround is optionality, not the core thesis. Foundry contributes roughly KRW 6.7 trillion of the DS division's KRW 127.5 trillion revenue, or 5%. A swing to profit in 2027 would add KRW 2 trillion–3 trillion to consolidated profit and lift the valuation centre by 1x; without it, the business burns KRW 2 trillion–3 trillion a year, a 1% drag on profit. Either outcome leaves the main conclusion intact, so this is upside, not a necessary condition.
+A foundry turnaround is optionality, not the core thesis. Foundry generates roughly KRW 6.7 trillion of the DS division's KRW 127.5 trillion revenue, or 5%. A swing to profit in 2027 would add KRW 2 trillion–3 trillion to consolidated profit and lift the valuation centre by 1x; without it, the business burns KRW 2 trillion–3 trillion a year, a 1% drag on profit. Either outcome leaves the main conclusion intact, so this is upside, not a necessary condition.
 
 The two warrant different tracking: HBM4E hinges on the certification announcement, a one-off event, while foundry hinges on the quarterly DS revenue mix, which is trend data. The former can wait; the latter needs four consecutive quarters of monitoring.
 
@@ -53,7 +53,7 @@ Rule four: Capex guidance raised by more than 20%. That looks like good news —
 
 ## Watch calendar: four dates, three decisions
 
-Early October: Q3 preliminary guidance. Watch whether operating profit reaches KRW 95 trillion. If it does, one of the conditions for executing the third tranche is met; below KRW 90 trillion, pause adding to the position.
+Early October: Q3 preliminary guidance. Watch whether operating profit reaches KRW 95 trillion; if it does, one condition for executing the third tranche is met. Below KRW 90 trillion, pause adding to the position.
 
 Late October: Q3 official results. Watch three structural data points: HBM as a share of memory revenue, whether MX stops losing money, and capex guidance. If two of the three deteriorate, cut the position by one-third.
 
@@ -65,7 +65,7 @@ January 2027: CES and Q4 results. Watch 2027 supply-demand guidance and the memo
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

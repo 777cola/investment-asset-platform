@@ -6,26 +6,26 @@
 
 ## Notes
 
-This module is a Q&A in the style of Duan Yongping; its judgment matches the underlying work (avoid, wait for valuation to pull back) and does not constitute a new rating. Figures: 2026H1 revenue RMB 5.996 billion, net profit RMB 2.311 billion, gross margin 55.25%, net margin 38.54%, OCF RMB 311 million, inventory RMB 8.248 billion (raw materials 5.749 billion, outsourced processing 2.537 billion, provision for price decline about RMB 767 million), prepayments RMB 2.914 billion; 2026Q1 revenue RMB 2.885 billion, net profit RMB 1.013 billion; 2025 top five customers RMB 5.760 billion/88.66%; 2025Q1 single largest customer 96.48% (media estimate based on private placement documents). Price and market cap: RMB 1,156.00, RMB 726.3 billion (628.29 million shares). RMB 800 corresponds to 77x 2027 neutral net profit of RMB 6.5 billion; RMB 23.6 billion is the revenue implied by the current price at 80x (rough calculation).
+This module is a Duan Yongping-style Q&A. Its judgement is consistent with the underlying work (avoid; wait for the valuation to pull back) and does not constitute a new rating. Figures: 2026H1 revenue RMB 5.996 billion, net profit RMB 2.311 billion, gross margin 55.25%, net margin 38.54%, OCF RMB 311 million, inventory RMB 8.248 billion (raw materials 5.749 billion, outsourced processing 2.537 billion, provision for price decline about RMB 767 million), prepayments RMB 2.914 billion; 2026Q1 revenue RMB 2.885 billion, net profit RMB 1.013 billion; 2025 top five customers RMB 5.760 billion/88.66%; 2025Q1 single largest customer 96.48% (media estimate based on private placement documents). Price and market cap: RMB 1,156.00, RMB 726.3 billion (628.29 million shares). RMB 800 corresponds to 77x 2027 neutral net profit of RMB 6.5 billion; RMB 23.6 billion is the revenue implied by the current price at 80x (rough calculation).
 
 ## Duan Yongping-style Q&A at a glance
 
 | Question | Answer in one sentence | Key figures |
 |---|---|---|
 | Is this a good business? | A good business, but not an easy one | Gross margin 55.25%, net margin 38.54%, inventory RMB 8.25 billion |
-| Will it still be around in ten years? | Here, most likely not first | Ascend capacity is prioritized for internal use, leaving Cambricon as the "second supplier" |
-| Can you understand it? | The business is understandable; the orders are not | Top five customers 88.66%; in Q1 2025 a single major customer once reached 96.48% |
+| Will it still be around in ten years? | Here, most likely not first | Ascend capacity is prioritised for internal use, leaving Cambricon as the "second supplier" |
+| Can you understand it? | The business is understandable; the orders are not | Top five customers 88.66%; in 2025Q1 a single major customer once reached 96.48% |
 | At what price to buy | Below RMB 800, or wait for revenue of RMB 23.6 billion | Current price 218x PE, 75.6x PS; RMB 800 implies 77x 2027 |
 | What is there to fear most? | Inventory write-downs + customer order transfers | Inventory of RMB 8.248 billion: a 10% write-down would erase 30% of 1H profit |
 | What now | Wait, do not chase | Watch line RMB 800; re-rating trigger: Q3 QoQ ≥15% |
 
-> Price is based on the RMB 1,156.00 close on 2026/08/17; financials are on a 2026 interim report basis.
+> Price based on the RMB 1,156.00 close on 2026/08/17; financials on a 2026 interim report basis.
 
 ## Q: Is this a good business?
 
 Answer: a good business, but not an easy one. Selling chips to cloud providers at a 55.25% gross margin and 38.54% net margin — few chip companies worldwide can hit those numbers. But the money it earns is not in its own pocket: net profit for the first half was RMB 2.311 billion, while cash flow was only RMB 311 million, with the rest sitting in inventory (RMB 8.248 billion) and prepayments (RMB 2.914 billion).
 
-The test of a good business is that it makes money while you sleep.This business demands constant vigilance over capacity, customer acceptance and HBM prices — that is not making money while you sleep, that is making money on your feet. A business that makes money on its feet can still be worth owning, but not at a 218x P/E.
+The test of a good business is that it makes money while you sleep.This one demands constant vigilance over capacity, customer acceptance and HBM prices — that is not making money while you sleep, that is making money on your feet. A business that makes money on its feet can still be worth owning, but not at a 218x P/E.
 
 ## Q: Will it still be around in ten years?
 
@@ -41,9 +41,9 @@ Where I cannot understand, I do not bet. This is not modesty; it is discipline. 
 
 ## Q: At what price to buy?
 
-Answer: below RMB 800, or wait for revenue to reach RMB 23.6 billion. On the first: my neutral case is 2027 revenue of RMB 17.5 billion and net profit of RMB 6.5 billion; at 80x that gives a market cap of RMB 520 billion, or RMB 830 per share. Leaving some margin, I start looking below RMB 800.
+Answer: below RMB 800, or wait for revenue to reach RMB 23.6 billion. On the first: my base case is 2027 revenue of RMB 17.5 billion and net profit of RMB 6.5 billion; at 80x that implies a market cap of RMB 520 billion, or RMB 830 per share. Leaving some margin, I start looking below RMB 800.
 
-On the second: at the current price of RMB 726.3 billion, if the market is only willing to pay 80x, net profit needs to be RMB 9.08 billion, which at a 38.5% net margin implies revenue of RMB 23.6 billion. The company's own assessment targets are RMB 13.5 billion for 2026 and RMB 27 billion for 2027—in other words, the current price already fully discounts the 2027 target. Others treat the target as an expectation; I treat it as a ceiling.
+On the second: at the current price of RMB 726.3 billion, if the market is only willing to pay 80x, net profit needs to be RMB 9.08 billion, which at a 38.5% net margin implies revenue of RMB 23.6 billion. The company's own assessment targets RMB 13.5 billion for 2026 and RMB 27 billion for 2027—in other words, the current price already fully discounts the 2027 target. Others treat the target as an expectation; I treat it as a ceiling.
 
 If either condition is met, I reopen the discussion. If neither is met, I watch. Watching costs nothing.
 
@@ -64,6 +64,6 @@ If a word of encouragement is needed: the company is doing the right things — 
 - Cambricon 2026 Interim Report (disclosed August 7, 2026, SSE)
 - Sina Finance/China Securities Network: Cambricon 1H revenue RMB 5.996 billion, net profit RMB 2.311 billion (2026/08/07)
 - Guosheng Securities, "Cambricon: 26H1 results accelerate; supply ramp supports order delivery" (2026/08/11)
-- 21st Century Business Herald: Cambricon sets RMB 100 billion three-year revenue target in equity incentive assessment (2026/07/28)
-- East Money: shares fell 6.33% on the first trading day after the interim report, wiping about RMB 48 billion off market cap (2026/08/10)
+- 21st Century Business Herald: Cambricon sets RMB 100bn three-year revenue target in equity incentive assessment (2026/07/28)
+- East Money: the stock fell 6.33% on the first trading day after the interim results, wiping roughly RMB 48 billion off its market cap (2026/08/10)
 - Share price, 52-week range and market cap: batchdata quote snapshot (2026/08/17 close); total share capital 629 million shares

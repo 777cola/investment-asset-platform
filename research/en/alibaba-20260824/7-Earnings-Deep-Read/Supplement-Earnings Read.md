@@ -6,7 +6,7 @@
 
 ## Notes
 
-Income statement and segment data are sourced from Alibaba's FY2027 Q1 results announcement (2026/08/20) and the Soochow Securities review (2026/08/26); the three-year trend comes from the company's annual report summary. In the profit breakdown, "roughly RMB 6 billion of excess tax paid" and "AI applications posting an additional RMB 10.6 billion loss" are our rough estimates based on YoY and tax-rate changes, not company-disclosed figures. Free cash flow = operating cash flow − capex.
+Income statement and segment data are sourced from Alibaba's FY2027 Q1 results announcement (2026/08/20) and the Soochow Securities review (2026/08/26); the three-year trend is drawn from the company's annual report summary. Within the profit breakdown, "roughly RMB 6 billion of excess tax paid" and "AI applications posting an additional RMB 10.6 billion loss" are our rough estimates derived from YoY and tax-rate changes, not company-disclosed figures. Free cash flow = operating cash flow − capex.
 
 ## Income statement (RMB 100 million, FY2027 Q1 vs FY2026 Q1)
 
@@ -21,7 +21,7 @@ Income statement and segment data are sourced from Alibaba's FY2027 Q1 results a
 | Capital expenditure | 676.8 | 386.7 | +75% |
 | Free cash flow | -446.7 | -188.2 | Gap widened 1.4x |
 
-> Revenue, operating profit, net profit attributable to shareholders, adjusted net profit, capex and free cash flow are as disclosed in the results announcements. The 2026Q1 comparative base is derived from the YoY growth rates disclosed in those announcements.
+> Revenue, operating profit, net profit attributable to shareholders, adjusted net profit, capex and free cash flow are as disclosed in the results announcements; the 2026Q1 comparative base is derived from the YoY growth rates disclosed therein.
 
 ## Segment revenue and adjusted EBITA (RMB 100 million)
 
@@ -37,7 +37,7 @@ Income statement and segment data are sourced from Alibaba's FY2027 Q1 results a
 | All other | — | — | -33.4 | Swing from a profit of RMB 690 million to a loss |
 | Group total | 2,689.5 | +9% | 273.0 | -30% |
 
-> Segment data are sourced from the company's FY2027 Q1 results announcement and sell-side commentary (Soochow Securities, 2026/08/26). Global wholesale revenue reached RMB 13.91 billion, up 7% YoY, and AliExpress posted operating profit in the quarter.
+> Segment data are drawn from the company's FY2027 Q1 results announcement and sell-side commentary (Soochow Securities, 2026/08/26). Global wholesale revenue reached RMB 13.91 billion, up 7% YoY, while AliExpress posted operating profit in the quarter.
 
 ## Three-year revenue and profit trend (RMB 100mn, fiscal year ending March)
 
@@ -48,7 +48,7 @@ Income statement and segment data are sourced from Alibaba's FY2027 Q1 results a
 | FY2025 | 9,963.5 | +5.9% | 1,516.9 | 1,294.7 |
 | FY2026 | 10,236.7 | +2.7% | 629.8 | 1,059.0 |
 
-> Data are drawn from the company's annual report summary (stockanalysis financials page; HKD converted to RMB at original currency). The sharp decline in FY2026 operating profit mainly reflects investment in instant retail and AI-related expenses.
+> Data are drawn from the company's annual report summary (stockanalysis financials page; HKD converted to RMB at original currency). The sharp fall in FY2026 operating profit mainly reflects investment in instant retail and AI-related expenses.
 
 ## Layer one: revenue mix — growth has a new engine
 
@@ -66,7 +66,7 @@ Asset-heavy businesses usually face a binary choice: either trade price for grow
 
 All three have a shelf life: depreciation will arrive, supply will loosen and export controls will change. So 11.6% is not a steady state but a window-period peak. Whether the story holds depends on whether margin keeps rising or rolls over in the next two quarters — if Q2 and Q3 still hold above 12%, scale effects are real; if margin falls back to 9%, it was an illusion ahead of depreciation.
 
-## Layer three: where the profit went — breaking down the RMB 33.36 billion
+## Layer three: where the profit went — a breakdown of the RMB 33.36 billion
 
 Net profit attributable to shareholders fell from RMB 43.90 billion to RMB 10.54 billion, a decline of RMB 33.36 billion. Item by item: ① AI lab and applications lost roughly RMB 10.6 billion (a loss of RMB 13.86 billion this quarter vs about RMB 3.2 billion in the same period last year); ② All other segments swung from a profit of RMB 690 million to a loss of RMB 3.34 billion, a swing of RMB 4.0 billion; ③ Goodwill impairment of RMB 4.46 billion; ④ EU fine provision of about RMB 4.3 billion; ⑤ Interest and investment income fell from RMB 17.38 billion to RMB 9.00 billion, down RMB 8.38 billion; ⑥ Effective tax rate jumped from 17.6% to 57.4%, adding roughly RMB 6 billion in tax.
 
@@ -76,7 +76,7 @@ This also explains why Non-GAAP net profit of RMB 20.72 billion fell only 38% Yo
 
 ## Layer four: cash flow and balance sheet — how deep is the hole
 
-Operating cash flow of RMB 22.95 billion, +11% YoY, shows cash generation remains intact; capex of RMB 67.68 billion, +75% YoY, shows investment is accelerating. Net the two and free cash flow is negative RMB 44.67 billion, with the shortfall 1.4x wider YoY (prior-year period: negative RMB 18.82 billion).
+Operating cash flow of RMB 22.95 billion, +11% YoY, shows cash generation remains intact, while capex of RMB 67.68 billion, +75% YoY, shows investment is accelerating. Net the two and free cash flow is negative RMB 44.67 billion, with the shortfall 1.4x wider YoY (prior-year period: negative RMB 18.82 billion).
 
 The balance sheet still holds up, with cash and other current investments of RMB 474.505 billion (2026/6/30). But the "net cash company" label slipped this quarter: on a narrow basis (cash and investments of RMB 316.8 billion less interest-bearing debt of RMB 281.7 billion, 2026/3/31), net cash was just RMB 35.1 billion, down 80% from RMB 179.3 billion a year earlier. That is the financial backdrop to the HKD 80 billion placement: not a shortage of money, but a reluctance to plug this hole with operating cash flow.
 
@@ -84,9 +84,9 @@ A stress test: at this quarter's shortfall pace of RMB 44.7 billion, placement n
 
 ## The three things to watch most closely
 
-① Cloud EBITA margin. At 11.6%, this is the valuation anchor for the story: below 9%, cloud de-rates from 6x PS to 4x and the target price falls by HKD 19 outright. ② Sequential direction of AI lab and application losses. RMB 13.86 billion, loss ratio -415%; any sequential narrowing prompts the market to reprice the application layer, while continued expansion means another valuation cut. ③ The lag between capex and depreciation. RMB 67.68 billion in a single quarter, with depreciation amortised back through the income statement over the following 3–5 years; the current 11.6% margin is propped up by depreciation that "hasn't started yet."
+① Cloud EBITA margin. At 11.6%, this is the valuation anchor: below 9%, cloud de-rates from 6x PS to 4x and the target price falls by HKD 19 outright. ② Sequential direction of AI lab and application losses. At RMB 13.86 billion, the loss ratio is -415%; any sequential narrowing would prompt the market to reprice the application layer, while continued expansion implies another valuation cut. ③ The lag between capex and depreciation. Capex reached RMB 67.68 billion in a single quarter, with depreciation amortised back through the income statement over the following 3–5 years; the current 11.6% margin is propped up by depreciation that "hasn't started yet."
 
-All three numbers can be verified next quarter (FY2027Q2, expected in November), so there is no need to wait a year. This is not a company that "can't be seen clearly" — it is one that "can be seen clearly but requires two quarters of waiting."
+All three metrics can be verified next quarter (FY2027Q2, expected in November), so there is no need to wait a year. This is not a company that "can't be seen clearly" — it is one that "can be seen clearly but requires two quarters of waiting."
 
 ## Sources
 

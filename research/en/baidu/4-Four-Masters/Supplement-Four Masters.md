@@ -27,9 +27,9 @@ Valuation: SOTP. Gross cash and investments of RMB 276.6 billion; after deductin
 | Munger | Is this a value trap? | All four characteristics apply unless repayment has begun | 0.52x P/B, advertising -22%, turnaround narrative, minimal returns |
 | Li Lu | As AI shifts the entry point, who benefits | Baidu defends its legacy gateway, with Apollo Go an undervalued option | 30 cities, 390 million km, AI cloud RMB 8.2 billion +94% |
 
-> All four sections share the same basis: 2026Q3 results and the closing price on 2026/11/23, with no information after the report date.
+> All four sections use the same basis: 2026Q3 results and the closing price on 2026/11/23, with no information after the report date.
 
-## Duan Yongping: when something looks cheap, first ask why it is cheap
+## Duan Yongping: when an asset looks cheap, first ask why it is cheap
 
 Duan Yongping applies a practical test: if a company is cheap enough to "work out on paper," the business is usually deteriorating. Baidu fits that description exactly — a market cap of about RMB 153 billion against RMB 276.6 billion in cash and investments. Anyone can do the math. But advertising revenue is -22%, which shows users' information habits have changed. The cheapness you can calculate rests on a decline you cannot.
 
@@ -47,7 +47,7 @@ He would also offer a fair verdict: this is not a "value destroyer" but a "value
 
 ## Munger: The four traits of a value trap — all present
 
-Munger would invert the problem: "If I were a short seller, how would I pitch this company?" He would list the four classic traits of a value trap and tick them off one by one.
+Munger would invert the problem: "If I were a short seller, how would I pitch this company?" He would then tick off the four classic traits of a value trap, one by one.
 
 - Looks cheap: 0.52x PB, net cash at 1.8x market cap. Check.
 
@@ -59,17 +59,17 @@ Munger would invert the problem: "If I were a short seller, how would I pitch th
 
 All four hit. In his words, that is a "lollapalooza" — multiple factors stacking in the same direction. But he would also offer a way out: if management is willing to return cash to shareholders, the value trap becomes a value stock. A first dividend is a signal; the key is whether it is a real payout or a token one. That is the single thing most worth watching over the next two quarters — more important than AI cloud growth.
 
-## Li Lu: The migration of entry points is a civilisation-level shift, and Baidu will not be the only beneficiary
+## Li Lu: the migration of entry points is a civilisation-level shift, and Baidu will not be the only beneficiary
 
-Li Lu would take a longer historical view. Search was one of the best business models of the PC internet era because it monopolised "intent"—when users want to buy something, go somewhere or learn something, their first move is to open a search box. But AI has turned "intent" into "conversation," and the gateway has shifted. This is not product iteration; it is a civilisation-level change in how people interact: from "people finding information" to "information finding people."
+Li Lu would take a longer historical view. Search was one of the best business models of the PC internet era because it monopolised "intent": when users want to buy something, go somewhere or learn something, their first move is to open a search box. But AI has turned "intent" into "conversation," and the gateway has shifted. This is not product iteration but a civilisation-level change in how people interact—from "people finding information" to "information finding people."
 
 He would pinpoint the essence of Baidu's problem: not a lack of technology, but the defence of a gateway that is being bypassed. The 604 million MAU is real, but its value depends on what users bring with them—MAU that arrives with intent is valuable; MAU that comes merely to scroll the feed is not. That distinction does not show up in the financials, but users know it.
 
 He would also flag the undervalued part: Apollo Go across 30 cities, 34 million kilometres in a single quarter, 390 million cumulative kilometres—the world's largest real-world Robotaxi operating data asset. If autonomous driving ultimately pans out, this asset is currently priced at zero. But how long "ultimately" takes, no one knows—in Li Lu's framework, such assets should be priced as options, not via DCF. His conclusion would be: AI is real, but Baidu is not the only winner, and not even the main one.
 
-## Odds assessment: expected value +27%, though time cost absorbs half
+## Expected value +27%, though time cost absorbs half
 
-The three scenarios carry 30%/50%/20% weights: 0.3×45 + 0.5×85 + 0.2×125 = HKD 81, 27% above HKD 63.55. That looks attractive, but it has to be discounted for time — SOTP value release needs confirmation from the financials, and at the fastest that takes 2–3 years (with AI cloud completing a full capex cycle in 2027). Spread 27% over three years, that is 8.4% annualised; over two years, 12.9%.
+The three scenarios carry 30%/50%/20% weights: 0.3×45 + 0.5×85 + 0.2×125 = HKD 81, 27% above HKD 63.55. Attractive on the face of it, but it must be discounted for time: SOTP value release needs confirmation from the financials, and at the fastest that takes 2–3 years, with AI cloud completing a full capex cycle in 2027. Spread 27% over three years, that is 8.4% annualised; over two years, 12.9%.
 
 So the risk-reward is not bad, but not good enough. The real opportunity cost sits here: for the same HKD 63.55, Tencent offers the certainty of social cash flow, Alibaba the elasticity of a cloud re-rating, and Baidu "asset discount + transformation option." Risk-reward across the three is similar; certainty differs by a notch.
 
@@ -80,9 +80,9 @@ Conversely, the conditions for deterioration are equally clear: if the Q4 advert
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

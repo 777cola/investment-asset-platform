@@ -6,23 +6,23 @@
 
 ## Notes
 
-The report's framework rests on five assumptions, each verifiable directly from quarterly filings and shareholder letters. FCF/net income of 93% = RMB 12.0 billion ÷ RMB 12.9 billion, where RMB 12.9 billion is normalized net income (EPS of USD 3.14 × 4.11 billion shares). Buybacks were approximately 1.66x FCF = 48 ÷ 28.84 (2026Q3 single quarter). All per-share data are post-split, reflecting the 10-for-1 split effective 2025/11/17.
+The framework rests on five assumptions, each directly verifiable from quarterly filings and shareholder letters. FCF/net income of 93% = RMB 12.0 billion ÷ RMB 12.9 billion, where RMB 12.9 billion is normalized net income (EPS of USD 3.14 × 4.11 billion shares). Buybacks were approximately 1.66x FCF = 48 ÷ 28.84 (2026Q3 single quarter). All per-share data are post-split, reflecting the 10-for-1 split effective 2025/11/17.
 
 ## Five core assumptions and validation status
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| Pricing power intact (5%–8% annual price increases with no subscriber churn) | Churn fell YoY following the 2026 price increase, with operating margin expanding from 29.5% to 31.5% | Monthly churn after each annual price increase; ARM by region | Established |
+| Pricing power intact: 5%–8% annual price increases with no subscriber churn | Churn fell YoY following the 2026 price increase, and operating margin expanded from 29.5% to 31.5% | Monthly churn following each annual price increase; ARM by region | Established |
 | Advertising as a second growth engine (RMB 350mn+ in 2027) | 2026: 2.7 billion (previously 3 billion); 2027/3 rollout to 15 countries | Quarterly advertising revenue, CPM after country expansion | To be verified |
-| Operating margin holds at 32% | 2026 guidance 31.5%; Q4 guidance 26.0% (layoff costs a 1.2pct drag) | Full-year 2027 operating margin | To be verified |
-| Buybacks remain sustainable without straining the balance sheet | Q3 buyback RMB 4.8 billion; remaining authorization RMB 22.3 billion; net debt RMB 7.1 billion | Net debt/operating profit, quarterly buyback amount | Established but with limits |
+| Operating margin holds at 32% | 2026 guidance 31.5%; Q4 guidance 26.0%, with layoff costs a 1.2pct drag | Full-year 2027 operating margin | To be verified |
+| Buybacks remain sustainable without straining the balance sheet | Q3 buyback RMB 4.8 billion; RMB 22.3 billion remaining under authorization; net debt RMB 7.1 billion | Net debt/operating profit, quarterly buyback amount | Established but with limits |
 | Content input-output ratio does not deteriorate | FCF growth of 8.4% lagged revenue growth of 11.8%, with FCF/net profit at 93% | FCF ÷ normalized net profit ≥85% | Established |
 
-> All evidence is drawn from the Netflix 2026Q3 earnings report (2026/10/20) and full-year guidance; FCF/net income = RMB 12 billion ÷ RMB 12.9 billion = 93% (normalised net income is a derived figure). ARM denotes average revenue per member per month.
+> All evidence is drawn from the Netflix 2026Q3 earnings report (2026/10/20) and full-year guidance. FCF/net income = RMB 12 billion ÷ RMB 12.9 billion = 93% (normalised net income is a derived figure). ARM denotes average revenue per member per month.
 
 ## Assumption one: pricing power — already proven, in three numbers
 
-Prices rose in 2026, churn fell YoY and the operating margin climbed from 29.5% to 31.5%. Read together, the three form a complete chain of evidence: price hike → customers stayed → margin expansion.
+Prices rose in 2026, churn fell YoY and the operating margin climbed from 29.5% to 31.5%. Together the three form a complete chain of evidence: price hike → customers stayed → margin expansion.
 
 Why does this matter? It determines where revenue growth comes from. Growth driven by new subscriber acquisition requires continuous traffic purchases and marketing spend, which drags on margin; growth driven by price hikes is almost pure profit. Of Netflix's current 11.8% growth, price hikes and advertising are the main contributors, with membership count contributing very little.
 
@@ -38,15 +38,15 @@ Expanding into 15 new countries in March 2027 is the first hard milestone. If ad
 
 ## Assumption 3: margins hold at 32% — the toughest test for 2027
 
-2026 guidance is 31.5%, and 2027 must hold 32%, implying a further 0.5pp gain. That sounds easy, but three forces are dragging it down: rising sports rights costs, restructuring costs after layoffs, and narrowing room for price increases.
+2026 guidance sits at 31.5%, and 2027 must hold 32%, implying a further 0.5pp of margin expansion. That sounds easy, but three forces are dragging it down: rising sports rights costs, restructuring costs after layoffs, and narrowing room for price increases.
 
-Q4 guidance of 26.0% is a warning. Although it includes 1.2 points of severance costs, part of the remaining 7.4 point sequential decline (from 34.6%) is structural — concentrated content launches, high marketing spend, sports rights amortization. If Q4 2027 is still 26%, the full year cannot hold 32%.
+Q4 guidance of 26.0% is a warning. It includes 1.2 points of severance costs, but part of the remaining 7.4 point sequential decline (from 34.6%) is structural — concentrated content launches, high marketing spend, sports rights amortisation. If Q4 2027 is still 26%, the full year cannot hold 32%.
 
 This assumption carries the highest weight because it affects both profit and narrative. A 2 point margin decline cuts EPS by 8%, and the market will reclassify the company as a "content company with runaway costs," compressing the valuation multiple. A double hit. So if this breaks, it is not a matter of trimming the position — it is a full exit.
 
 ## Assumptions 4 and 5: buybacks and content efficiency underpin downside protection
 
-The buyback thesis holds, with limits. Q3 buybacks totalled RMB 4.8 billion against RMB 22.3 billion of remaining authorization, with net debt of RMB 7.1 billion (0.44x operating profit). The limit: buybacks ran at 1.66x FCF, the gap funded by cash and debt. Watch net debt/operating profit; stop adding above 1x.
+The buyback thesis holds, with limits. Q3 buybacks totalled RMB 4.8 billion against RMB 22.3 billion of remaining authorization, with net debt of RMB 7.1 billion (0.44x operating profit). The limit: buybacks ran at 1.66x FCF, with the gap funded by cash and debt. Watch net debt/operating profit; stop adding above 1x.
 
 The content-efficiency thesis also holds. FCF growth of 8.4% trails revenue growth of 11.8%, pointing to accelerating content cash spending that remains under control; FCF/net income of 93% sits in the healthy 85%–100% range. Watch this ratio; below 80% would signal content investment is starting to erode cash flow.
 
@@ -62,9 +62,9 @@ This calendar is more useful than a target price. A target price is a guess; a c
 
 ## Sources
 
-- Netflix Q3 2026 earnings and shareholder letter (released after the US close on October 20, 2026)
+- Netflix Q3 2026 results and shareholder letter, released after the US close on October 20, 2026
 - Netflix Q3 2026 earnings call transcript (2026/10/20)
-- Zhitong Finance: Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut (2026/10/21)
-- Netflix 10-for-1 stock split: board approval 2025/10/30, record date 2025/11/10, effective 2025/11/17 (TheStreet, Nasdaq)
+- Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut
+- Netflix 10-for-1 stock split: board approval 2025/10/30; record date 2025/11/10; effective 2025/11/17 (TheStreet, Nasdaq)
 - Netflix layoffs and restructuring: co-CEOs' internal memo, 2026/10/13, cutting roughly 6% of staff (nearly 1,000 people), per AP and SETN
-- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all on a post-split basis
+- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all post-split

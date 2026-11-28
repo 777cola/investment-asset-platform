@@ -6,20 +6,20 @@
 
 ## Notes
 
-Industry-chain gross margins and take rates are customary industry ranges rather than company-disclosed figures. Netflix's 31.5% operating margin, USD 2.7 billion in advertising revenue and USD 12 billion in FCF are 2026 company guidance. The 7.8% US viewing share (Netflix) and 14% (YouTube) are third-party audience-measurement figures (October 2026). The Paramount-WBD transaction value reflects public reporting as of February 2026 (approximately USD 110 billion, USD 31 per share). Basis: all share price and per-share data in this module are on a post-split basis reflecting the 10-for-1 split effective 2025/11/17 (pre-split equivalent price ×10; 52-week high of USD 109.35 = USD 1,093.5 pre-split).
+Industry-chain gross margins and take rates are customary industry ranges, not company-disclosed figures. Netflix's 31.5% operating margin, USD 2.7 billion in advertising revenue and USD 12 billion in FCF are 2026 company guidance. The 7.8% US viewing share (Netflix) and 14% (YouTube) are third-party audience-measurement figures (October 2026). The Paramount-WBD transaction value reflects public reporting as of February 2026 (approximately USD 110 billion, USD 31 per share). Basis: all share price and per-share data in this module are on a post-split basis, reflecting the 10-for-1 split effective 2025/11/17 (pre-split equivalent price ×10; 52-week high of USD 109.35 = USD 1,093.5 pre-split).
 
 ## Value distribution across the streaming media value chain
 
 | Segment | Representative companies/entities | Value or gross margin | Bargaining power |
 |---|---|---|---|
-| Upstream IP and sports rights | Disney, Warner, the NFL, boxing leagues | IP licensing is close to pure profit, while sports rights are rising 8%–10% a year | Strong (supply monopoly) |
-| Upstream: Production and post-production | Five major studios and local production companies across markets | Project-based, gross margin around 10%–20% | Weak to moderate (substitutable) |
+| Upstream IP and sports rights | Disney, Warner, the NFL, boxing leagues | IP licensing is close to pure profit, whereas sports rights are rising 8%–10% a year | Strong (supply monopoly) |
+| Upstream: Production and post-production | Five major studios plus local production companies across markets | Project-based, gross margin around 10%–20% | Weak to moderate (substitutable) |
 | Midstream platforms and distribution | Netflix, Disney+, Prime Video, YouTube | Netflix operating margin 31.5% (company-reported) | Strong (users and data) |
 | Midstream Technology and Advertising | Open Connect (self-built CDN), Netflix Ads Suite, Google/Meta ad systems | Ad tech take rate of about 15%–20% (industry norm) | China (Netflix is a newcomer) |
-| Downstream users and advertisers | More than 1 billion viewers and brand advertisers across 190+ countries | ARPU varies widely by region | Weak (no bargaining power per user) |
+| Downstream users and advertisers | Reaching more than 1 billion viewers and brand advertisers across 190+ countries | ARPU varies widely by region | Weak (no bargaining power per user) |
 | Downstream bundled channels | Telecom operators, Flipkart and other retail platforms | Distribution commission | China (owns the touchpoints) |
 
-> Gross margin and take rate are industry-typical ranges rather than Netflix-disclosed figures, and serve only as an order-of-magnitude reference; Netflix's 31.5% operating margin is company guidance for 2026. The annual increase in sports rights fees reflects a publicly reported industry trend and has not been verified deal by deal.
+> Gross margin and take rate are industry-typical ranges, not Netflix-disclosed figures, and serve only as an order-of-magnitude reference; Netflix's 31.5% operating margin is company guidance for 2026. The annual increase in sports rights fees reflects a publicly reported industry trend and has not been verified deal by deal.
 
 ## Upstream: content is getting more expensive, and rightly so
 
@@ -29,7 +29,7 @@ Netflix's strategy is "originals first, licensing as a supplement." In 2026 it a
 
 Sports is the exception. For rights such as the NFL and boxing, Netflix cannot buy "ownership," only "broadcast rights," paid annually and renegotiated at expiry. This effectively hands pricing power over part of its profit to the leagues. Q4 2026 operating margin guidance is 26.0%, and sports investment is one reason. This is the only gap in the value chain where "the midstream is squeezed by the upstream."
 
-## Midstream: why platforms are the most profitable, and how long they can hold that position
+## Midstream: why platforms are the most profitable, and how long they can defend that position
 
 The platform monetises control of three things at once: user relationships (who pays), data (who watches what) and distribution (how content reaches the viewer). That combination lets it squeeze suppliers on one side and raise prices on the other.
 
@@ -37,7 +37,7 @@ Netflix has pushed the middle layer to its limit. Its own CDN (Open Connect) int
 
 That position is now being squeezed from both ends. Upstream, sports rights are getting more expensive; downstream, YouTube is grabbing viewing time (14% vs. 7.8% share in the US). The golden age of middle-layer platforms ran from 2020 to 2024, when content was cheap, competition was limited and there was ample room to raise prices; after 2025 they enter a "defend-the-fort" phase. That phase looks like what we see now: margins still rising, but growth slowing.
 
-## Downstream, users have no bargaining power, but their attention does
+## Downstream users have no bargaining power, but their attention does
 
 Individual users have no bargaining power over the platform: prices are set, take it or leave it. Attention is another matter—it can flow elsewhere. That is why Netflix's real rival is YouTube, not Disney+.
 
@@ -47,17 +47,17 @@ On the advertiser side, Netflix's position is awkward: its inventory is exclusiv
 
 ## Cycle position: from land grab to rent collection, now in between
 
-The industry has passed through three stages: 2013–2019, burning cash to grab territory; 2020–2023, when scale effects paid off; and 2024 to now, defined by price increases, advertising and buybacks. It is now in the middle of the third stage.
+The industry has moved through three stages: 2013–2019, when cash burn was aimed at grabbing territory; 2020–2023, when scale effects paid off; and 2024 to now, defined by price increases, advertising and buybacks. It is now mid-way through the third stage.
 
-Three grounds support this judgment. First, M&A consolidation has begun — in February 2026 Paramount acquired WBD for about USD 110 billion, and the industry shifted from "everyone builds a platform" to "those who can't survive sell to those who can." Second, content cost growth is slowing — Netflix FCF growth of 8.4% trails revenue growth of 11.8%, showing content spending is not out of control. Third, shareholder returns have become mainstream — Netflix bought back 4.8 billion in a single quarter, unthinkable in 2020.
+Three points support this view. First, M&A consolidation has begun — in February 2026 Paramount acquired WBD for about USD 110 billion, marking a shift from "everyone builds a platform" to "those who can't survive sell to those who can." Second, content cost growth is slowing — Netflix FCF growth of 8.4% trails revenue growth of 11.8%, showing content spending is not out of control. Third, shareholder returns have become mainstream — Netflix bought back 4.8 billion in a single quarter, unthinkable in 2020.
 
 What this position means: the industry will no longer have a big explosion, but it will not collapse either. The surviving players will enter a state of "stable rent collection," and the valuation center will fall from the 30–45x of growth stocks to the 15–22x of mature companies. Netflix is now at 18x, right in the middle of this new center. In other words, its valuation de-rating is largely complete; what remains is earnings delivery.
 
 ## Sources
 
-- Netflix Q3 2026 earnings and shareholder letter (released after the US close on October 20, 2026)
+- Netflix Q3 2026 results and shareholder letter, released after the US close on October 20, 2026
 - Netflix Q3 2026 earnings call transcript (2026/10/20)
-- Zhitong Finance: Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut (2026/10/21)
-- Netflix 10-for-1 stock split: board approval 2025/10/30, record date 2025/11/10, effective 2025/11/17 (TheStreet, Nasdaq)
+- Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut
+- Netflix 10-for-1 stock split: board approval 2025/10/30; record date 2025/11/10; effective 2025/11/17 (TheStreet, Nasdaq)
 - Netflix layoffs and restructuring: co-CEOs' internal memo, 2026/10/13, cutting roughly 6% of staff (nearly 1,000 people), per AP and SETN
-- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all on a post-split basis
+- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all post-split

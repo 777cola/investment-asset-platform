@@ -17,14 +17,14 @@ Basis: FY2026 (April 2025–March 2026) revenue of RMB 1,023.67 billion, gross p
 | Operating margin | 6.2%（FY2026）；FY27Q1 5.6% | >10% | However |
 | Net margin | 10.3%（FY2026）；FY27Q1 3.9% | >8% | Above (threshold) |
 | Operating cash flow / net profit | 218%（229.5 / 105.4） | >80% | Over |
-| Free cash flow | RMB 44.67 billion in the quarter, versus RMB 18.82 billion a year earlier | Positive | However |
-| Share capital and shareholder returns | HKD 80 billion placement of 710 million shares, 3.47% dilution | No dilution, with buyback and cancellation | However |
+| Free cash flow | RMB 44.67bn in the quarter, versus RMB 18.82bn a year earlier | Positive | However |
+| Share capital and shareholder returns | Alibaba (BABA) placement: HKD 80 billion of new shares, 710 million shares, 3.47% dilution | No dilution, with buyback and cancellation | However |
 
 > FY2026 figures are on the company's annual report basis (revenue RMB 1,023.67 billion, gross profit RMB 407.53 billion, operating profit RMB 62.98 billion, net profit RMB 105.90 billion); quarterly figures are from the FY2027 Q1 results announcement. The gross margin range is calculated over FY2024–FY2026.
 
 ## The three that passed: not all of equal quality
 
-Gross margin of 39.8% is the most robust of the three. FY2024 37.7%, FY2025 40.0%, FY2026 39.8%—a 2.3pp range over three years, showing that e-commerce monetisation has not collapsed and that cloud scale effects are offsetting gross margin dilution from instant retail. Clearing this metric confirms Alibaba retains platform pricing power, even as that power erodes at the margin.
+Gross margin of 39.8% is the most robust of the three. At 37.7% in FY2024, 40.0% in FY2025 and 39.8% in FY2026, the metric has moved within a 2.3pp range over three years—evidence that e-commerce monetisation has not collapsed and that cloud scale effects are offsetting gross margin dilution from instant retail. Clearing this metric confirms Alibaba retains platform pricing power, even as that power erodes at the margin.
 
 Operating cash flow / net profit of 218% is the most easily overstated of the three. Quarterly operating cash flow of RMB 22.95 billion is genuinely healthy and up 11% YoY, but AI investment compressed net profit to RMB 10.54 billion, flattering the ratio through a small denominator. Reframed: operating cash flow of RMB 22.95 billion against capex of RMB 67.68 billion gives coverage of just 34%—that is the true cash position.
 
@@ -32,9 +32,9 @@ Net margin of 10.3% barely clears the line. FY2026 full-year figures leaned part
 
 ## Four points for But: two are attributes, two are flaws
 
-Attribute 1: Revenue growth. FY2024 +8.34%, FY2025 +5.86%, FY2026 +2.74% — three years of steady deceleration, inevitable for a company with RMB 1,023.7 billion in revenue once China's e-commerce penetration peaked. This quarter's +9% came from instant retail +45% (RMB 53.3 billion) and cloud +45%, while core China e-commerce fell -8%. Growth has a new engine; that does not mean growth is back.
+Attribute 1: Revenue growth. FY2024 +8.34%, FY2025 +5.86%, FY2026 +2.74% — three years of steady deceleration, inevitable once China's e-commerce penetration peaked for a company with RMB 1,023.7 billion in revenue. This quarter's +9% was driven by instant retail +45% (RMB 53.3 billion) and cloud +45%, while core China e-commerce fell -8%. Growth has a new engine; that does not mean growth is back.
 
-Attribute 2: Operating margin 6.2%. Retailization (direct sales, instant retail fulfillment) and asset-heavy expansion (cloud capex) both compress this number, across the industry. JD.com is at 1.3%, Meituan lower; Alibaba's 6.2% is not bad among peers. Failing this test only means it is no longer an "asset-light, high-margin" company — nothing more.
+Attribute 2: Operating margin 6.2%. Retailization (direct sales, instant retail fulfillment) and asset-heavy expansion (cloud capex) both compress this number, and across the industry. JD.com is at 1.3%, Meituan lower; Alibaba's 6.2% is not bad among peers. Failing this test only means it is no longer an "asset-light, high-margin" company — nothing more.
 
 Ailment 1: Free cash flow -RMB 44.67 billion. Quarterly capex of RMB 67.68 billion, +75% YoY, is a deliberate choice and understandable; but negative free cash flow and net cash falling from RMB 179.3 billion a year ago to RMB 35.1 billion (as of 2026/3/31) force reliance on external financing — hence the HKD 80 billion placement. This is not a cyclical problem; it is a capital allocation problem.
 

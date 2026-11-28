@@ -2,11 +2,11 @@
 
 - Research date：2026/10/02
 - Price：355.14 USD
-- Market cap：About USD 1.69 trillion (rough estimate on 4.77 billion shares)
+- Market cap：Roughly USD 1.69 trillion (based on 4.77 billion shares)
 
 ## Notes
 
-Fiscal year basis: Broadcom's fiscal year ends in early November. FY26Q3 covers May 2026 to August 2, 2026 and will be reported on September 2, 2026. Financial forecast methodology: FY26E revenue = 23.8 + 26.3 + 29.591 + 34.8 (USD billion; Q1/Q2 are estimates in this report); FY27E = AI 115 + software 41 + non-AI 17.5; FY28E = AI 132 (+15%) + software 46 + non-AI 18. EPS = Non-GAAP net profit / 4.77 billion shares. Target price = FY27 EPS × multiple. The probabilities and impact magnitudes in the risk disclosures are estimates in this report.
+Fiscal year: Broadcom's FY ends in early November. FY26Q3 spans May 2026 to 2 August 2026 and will be reported on 2 September 2026. Forecast methodology: FY26E revenue = 23.8 + 26.3 + 29.591 + 34.8 (USD bn; Q1/Q2 are estimates in this report); FY27E = AI 115 + software 41 + non-AI 17.5; FY28E = AI 132 (+15%) + software 46 + non-AI 18. EPS = non-GAAP net profit / 4.77bn shares. Target price = FY27E EPS × multiple. Probabilities and impact magnitudes in the risk disclosures are estimates in this report.
 
 ## Earnings forecast (fiscal year ends early November)
 
@@ -22,7 +22,7 @@ Fiscal year basis: Broadcom's fiscal year ends in early November. FY26Q3 covers 
 | Non-GAAP EPS (USD) | 6.92 (rough calculation) | 13.10 | 19.38 | 21.40 |
 | Year-on-year | — | +89% | +48% | +10% |
 
-> FY26Q3 and earlier are reported figures. FY25A, full-year FY26E, FY27E and FY28E are forecasts from this report (rough estimates), with methodology in the appendix. FY25 AI revenue of RMB 20.3 billion is back-solved from FY26 guidance of RMB 58 billion / +186%.
+> FY26Q3 and prior periods are reported figures. FY25A, full-year FY26E, FY27E and FY28E are forecasts from this report (rough estimates); methodology is in the appendix. FY25 AI revenue of RMB 20.3 billion is back-solved from FY26 guidance of RMB 58 billion / +186%.
 
 ## Valuation (based on FY27 consensus EPS of USD 19.38)
 
@@ -32,11 +32,11 @@ Fiscal year basis: Broadcom's fiscal year ends in early November. FY26Q3 covers 
 | FY27E | 18.3x | 19.38 | Neutral target 20x → USD 388 |
 | FY28E | 16.6x | 21.40 | At 18x → USD 385 |
 
-> Share price USD 355.14 (close of October 2, 2026); share capital 4.77 billion shares (approximate). FY28E denotes forecasts in this report.
+> Share price USD 355.14 (close of October 2, 2026); share capital approximately 4.77 billion shares. FY28E denotes forecasts in this report.
 
 ## I. Company Overview
 
-Broadcom Inc. (NASDAQ: AVGO) is incorporated in Delaware and headquartered in Palo Alto, California. Its predecessor, Avago, was the semiconductor division of Agilent and listed in 2009. In 2016 the company acquired the original Broadcom Corporation for USD 37 billion and took its current name; in November 2023 it completed the acquisition of VMware for consideration of approximately USD 61 billion.
+Broadcom Inc. (NASDAQ: AVGO) is incorporated in Delaware and headquartered in Palo Alto, California. Its predecessor, Avago, was the semiconductor division of Agilent and listed in 2009. The company acquired the original Broadcom Corporation for USD 37 billion in 2016 and took its current name; in November 2023 it completed the acquisition of VMware for consideration of approximately USD 61 billion.
 
 Broadcom operates two segments: semiconductor solutions (FY26Q3 revenue USD 20.84 billion, 70%) and infrastructure software (USD 8.751 billion, 30%). Semiconductors are anchored by AI semiconductors (USD 16.7 billion, 80% of the segment), split between custom XPU (73% of AI revenue) and AI networking chips (27%).
 
@@ -50,7 +50,7 @@ AI compute is splitting into two markets: general-purpose GPUs for training and 
 
 Backing out the custom ASIC market size from Broadcom's FY26 AI revenue of USD 58 billion and a share of around 60% implies a market of roughly USD 90–100 billion. Growth over the next three years hinges on two variables: how far the inference mix can rise, and chip value per GW of compute.
 
-The competitive landscape has three tiers: Nvidia at the top (broadest ecosystem), Broadcom and Marvell in the middle (custom capability), and design-service firms such as Alchip at the bottom (project-based). Broadcom holds the strongest position as the only company doing both XPU and switch chips.
+The competitive landscape has three tiers: Nvidia at the top with the broadest ecosystem; Broadcom and Marvell in the middle on custom capability; and design-service firms such as Alchip at the bottom on a project basis. Broadcom holds the strongest position as the only company doing both XPU and switch chips.
 
 Industry growth can be estimated as follows: Broadcom AI revenue of USD 58 billion in FY26, guidance of USD 115 billion for FY27, and our forecast of USD 132 billion for FY28 — a two-year CAGR of 51%. If Broadcom's share holds at 60%, the market will be about USD 220 billion in 2028. Against the GPU market, where Nvidia alone generates annual revenue in the hundreds of billions, ASIC scale is still small but growing faster.
 
@@ -60,7 +60,7 @@ Demand is geographically uneven: six customers are mainly in the US (ByteDance e
 
 Broadcom sells three things: design capability (NRE and IP), chips (XPU and networking), and software subscriptions (VMware and others).
 
-Design capability is the entry point: customers wanting custom chips turn first to Broadcom for architecture definition. The revenue is small but high-margin. Chips are the main body: once in volume production they are priced per unit, generating large revenue at lower margins, since wafer and HBM costs must be passed through. Software is the annuity: customers renew, margins are 90%, and cash flow is stable.
+Design capability is the entry point: customers wanting custom chips turn to Broadcom first for architecture definition. Revenue is small but high-margin. Chips are the main body: once in volume production they are priced per unit, generating large revenue at lower margins, since wafer and HBM costs must be passed through. Software is the annuity: customers renew, margins are 90%, and cash flow is stable.
 
 The benefit of this mix is extremely strong customer stickiness — chips cannot be swapped out, software cannot be migrated away. The drawback is that the revenue mix "gets heavier" as AI's share rises, with gross margin falling from 78% to 73%. This is not a decline in competitiveness; the business model is drifting from "selling IP" to "selling hardware," and the valuation approach must change accordingly.
 
@@ -80,13 +80,13 @@ Two more numbers worth remembering: a Non-GAAP tax rate of 10%–12% (below the 
 
 ## V. Management
 
-Chairman and CEO Hock Tan has led the company since 2006. Born in 1952, he holds a degree in mechanical engineering from MIT and an MBA from Harvard. His playbook: "buy companies whose customers can't walk away, cut costs, convert to subscriptions, pay down debt, then buy again." Over twenty years he has completed six major acquisitions: LSI, Broadcom, Brocade, CA, Symantec's enterprise business, and VMware.
+Chairman and CEO Hock Tan has led the company since 2006. Born in 1952, he holds a mechanical engineering degree from MIT and an MBA from Harvard. His playbook: "buy companies whose customers can't walk away, cut costs, convert to subscriptions, pay down debt, then buy again." Over twenty years he has completed six major acquisitions: LSI, Broadcom, Brocade, CA, Symantec's enterprise business and VMware.
 
-The track record is indisputable: Non-GAAP gross margin of 75%, net margin of 55%, annualized free cash flow of USD 52 billion. But in 2026 he made a new move—arranging financing for AI customers, swapping operating risk for credit risk. This move has no historical track record to reference.
+The track record is indisputable: 75% non-GAAP gross margin, 55% net margin and USD 52 billion of annualised free cash flow. But in 2026 he made a new move—arranging financing for AI customers, swapping operating risk for credit risk. This move has no historical track record to reference.
 
 On governance, he serves as both chairman and CEO, with major decisions driven by him alone. No succession plan has been disclosed; the most likely internal candidate is semiconductor president Charlie Kawwas. This is one of the hidden risks listed in this report.
 
-The compensation structure is worth a look: Hock Tan's pay is almost entirely tied to the share price and free cash flow, with no metric tied to off-balance-sheet exposure. Incentives determine behavior—promoting financing arrangements can lift orders and the share price at the same time, while the risk only surfaces two or three years later. This is not a moral issue; it is a design issue.
+The compensation structure is worth a look: Hock Tan's pay is almost entirely tied to the share price and free cash flow, with no metric tied to off-balance-sheet exposure. Incentives determine behaviour—promoting financing arrangements can lift orders and the share price at the same time, while the risk only surfaces two or three years later. This is not a moral issue; it is a design issue.
 
 ## Six, growth drivers
 
@@ -106,7 +106,7 @@ On software, the key metric is VMware's subscription conversion rate. When the m
 
 Broadcom faces three main rivals: Nvidia, which defends inference through generality; Marvell, its head-on competitor in custom ASIC; and MediaTek, Google's second source and the price challenger.
 
-The Nvidia threat is structural: if it prices inference GPUs at only 20% above ASIC, the incentive to go custom weakens. It also has the means to wage a price war (70% gross margin, three times Broadcom's scale); Broadcom does not.
+The Nvidia threat is structural: if it prices inference GPUs at only 20% above ASIC, the incentive to go custom weakens. Nvidia also has the means to wage a price war (70% gross margin, three times Broadcom's scale); Broadcom does not.
 
 MediaTek winning Google TPU V80 is the more direct threat: not taking share, but compressing price. Once the second source is up and running, Broadcom's pricing power erodes.
 
@@ -162,15 +162,15 @@ Watchlist rule: Update three readings after each quarterly report (AI revenue, g
 
 ## 12. Appendix: Definitions and Data Sources
 
-Fiscal year: Broadcom's fiscal year ends in early November; FY26Q3 covers May to August 2, 2026. Sources: FY26Q3 earnings release and call (2026/09/02), Yicai (2026/09/03), Stockstar (2026/09/02), Sinolink Securities (2026/09/04), Dongdong AI Era (2026/09/16), batchdata daily chart (2026/10/02).
+Fiscal year: Broadcom's fiscal year ends in early November; FY26Q3 covers May to 2 August 2026. Sources: FY26Q3 earnings release and call (2026/09/02), Yicai (2026/09/03), Stockstar (2026/09/02), Sinolink Securities (2026/09/04), Dongdong AI Era (2026/09/16), batchdata daily chart (2026/10/02).
 
 Basis: margins and EPS on a Non-GAAP basis; net assets and tax burden on a GAAP basis; segment revenue as disclosed by the company, with software revenue derived (total revenue less semiconductors); market cap based on USD 355.14 × 4.77 billion shares.
 
 Derived items: FY25 segments, FY26 full year, FY27E and FY28E are all forecasts of this report and do not constitute company guidance. Financing platform figures are cited from BofA estimates, not company disclosure.
 
-Scoring and rating basis: the six-gate score is in "Six-Gate Quick Screen" (43/60), the seven hard metrics are in "Seven Hard Metrics to Weed Out the Weak" (six pass, one fails), and the data reconciliation is in "Financial Data Cross-Validation" (seven items, zero deviation). The three-scenario target price and the sum-of-the-parts (USD 386) cross-check each other, with a 0.5% difference. This report uses no information after the report date; share price as of the 2026/10/02 close.
+Scoring and rating basis: the six-gate score is in "Six-Gate Quick Screen" (43/60), the seven hard metrics are in "Seven Hard Metrics to Weed Out the Weak" (six pass, one fails), and the data reconciliation is in "Financial Data Cross-Validation" (seven items, zero deviation). The three-scenario target price and the sum-of-the-parts (USD 386) cross-check each other, a 0.5% difference. This report uses no information after the report date; share price as of the 2026/10/02 close.
 
-Disclaimer: This report is for research and teaching purposes and does not constitute investment advice. All forecasts are based on information known as of the report date; if financing platform disclosures, customer structure changes or technology route shifts emerge in future, the conclusions must be redone.
+Disclaimer: This report is for research and teaching purposes and does not constitute investment advice. All forecasts are based on information known as of the report date; should future financing platform disclosures, customer structure changes or technology route shifts emerge, the conclusions must be redone.
 
 ## Sources
 
@@ -178,5 +178,5 @@ Disclaimer: This report is for research and teaching purposes and does not const
 - Yicai: Broadcom guides AI revenue to double for a second straight fiscal year, yet the stock closed lower (2026/09/03)
 - Sinolink Securities reiterates Buy on Broadcom (2026/09/04)
 - Understanding the AI Era: "Broadcom's AI Chip Orders Surge, So Why Does the Stock Keep Falling" (2026/09/16)
-- Securities Star, "Revenue Surges 86%, AI Revenue Up 221%, So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
+- Securities Star, "Revenue Surges 86%, AI Revenue Up 221% — So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
 - Share price vs. 52-week range: batchdata daily data (as of the October 2, 2026 close)

@@ -6,17 +6,17 @@
 
 ## Notes
 
-Valuation: EV/EBITDA less net debt to derive equity value. Base case: 2027 revenue of USD 25 billion (roughly double the 2026 guidance of USD 13–13.3 billion), adjusted EBITDA of USD 13 billion (about 52% margin); at 7x, EV of USD 91 billion less net debt of USD 65 billion gives equity of USD 26 billion, or USD 43 per share on 605 million shares. Bull case: 8x × USD 16 billion = EV of USD 128 billion, less net debt of USD 68 billion = USD 60 billion, or USD 97 per share on 620 million shares. Bear case assumes 30% dilution from equity financing required in 2027 and EV/EBITDA compressing to 5x.
+Valuation: EV/EBITDA less net debt to derive equity value. Base case: 2027 revenue of USD 25 billion (roughly double the 2026 guidance of USD 13–13.3 billion) and adjusted EBITDA of USD 13 billion (about 52% margin); at 7x, an EV of USD 91 billion less net debt of USD 65 billion gives equity of USD 26 billion, or USD 43 per share on 605 million shares. Bull case: 8x × USD 16 billion = EV of USD 128 billion, less net debt of USD 68 billion = USD 60 billion, or USD 97 per share on 620 million shares. Bear case assumes 30% dilution from equity financing required in 2027 and EV/EBITDA compressing to 5x.
 
-## Three-scenario valuation (EV/EBITDA less net debt, back-solved)
+## Three-scenario valuation, back-solved from EV/EBITDA less net debt
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
-| Pessimistic | The refinancing window is narrowing: RMB 13.4 billion matures in 2027 and will need refinancing at high rates or equity financing, with heavy share dilution | $12 | -70% |
+| Pessimistic | The refinancing window is narrowing: RMB 13.4 billion matures in 2027 and will require refinancing at high rates or equity financing, with heavy share dilution | $12 | -70% |
 | Neutral | 2027 revenue of RMB 25 billion and adjusted EBITDA of RMB 13 billion, at 7x EV/EBITDA less net debt of RMB 65 billion | $43 | +9% |
 | Optimistic | Orders converted on schedule and advance payments continued, with EBITDA of RMB 16 billion valued at 8x and net debt held at RMB 68 billion | $97 | +145% |
 
-> Share count of 560–620 million shares (including potential issuance); current price USD 39.51. No P/E used—GAAP losses persist and distort the multiple. See m03 methodology and the final paragraph of this section for method notes.
+> Share count 560–620 million (including potential issuance); current price USD 39.51. No P/E applied—GAAP losses persist and distort the multiple. See m03 methodology and the final paragraph of this section for method notes.
 
 ## Duan Yongping: This is good demand, not a good business
 
@@ -46,7 +46,7 @@ He would probably add a line about incentives: management repeatedly stresses ba
 
 In Li Lu's framework, the money from a technological revolution is usually captured by three types of players: the standard-setters (Nvidia), the largest-scale players (hyperscalers), and those who can turn capex into a long-term moat. CoreWeave belongs to none of the three—it is the contractor in this arms race, earning the spread between construction timelines, power prices and cost of capital.
 
-He would acknowledge the certainty on the demand side: compute is civilisation-level infrastructure, and total demand will grow by an order of magnitude over the next decade. But the lesson of the railway era is that tenfold demand growth does not mean railway shareholders made money—US rail mileage multiplied several times over in the 1880s, and so did the number of bankrupt railway companies, because in capital-intensive industries excess profit is often eaten by capex itself.
+He would acknowledge the certainty on the demand side: compute is civilisation-level infrastructure, and total demand will grow by an order of magnitude over the next decade. But the lesson of the railway era is that tenfold demand growth does not mean railway shareholders made money—US rail mileage multiplied several times over in the 1880s, and so did the number of bankrupt railway companies, because in capital-intensive industries capex itself often eats the excess profit.
 
 His prescribed path is "participate in the trend, not the middleman": to bet on AI compute, buy the upstream with pricing power (Nvidia, the three HBM makers) or the application layer with cash flow, not a distributor running leverage to the limit. This is consistent with how he judges opportunities in China—act only when downside protection is thick enough.
 
@@ -67,12 +67,12 @@ The bonds offer another angle. In mid-November the unsecured bond yield was abou
 ## Sources
 
 - CoreWeave Q3 2026 results and 10-Q filed after the close on 2026/11/10
-- CoreWeave's $2.1B in Customer Advances Topped Its Operating Cash Flow
+- CoreWeave's $2.1B Customer Advances Topped Its Operating Cash Flow
 
-Global Data Center Hub, 2026/11/18 — line-by-line breakdown of the 10-Q
+Global Data Center Hub, 2026/11/18 — a line-by-line breakdown of the 10-Q
 - CoreWeave 2026Q3 10-Q (filed November 10, 2026; customer concentration, debt maturities and lease liabilities)
 - Ainvest, "CoreWeave Raised Its Forecast. The Market Was Never Worried About Demand." (2026/11/09)
 - Cailianshe, "Huang Jen-hsun 'Falls From Grace': Who Gets Hurt?", 2026/11/17 — bonds enter distress territory
 - China Securities Network, "Sudden Negative News: Nvidia Falls Over 14%" (2026/11/20; Nasdaq -5.28%, Philadelphia Semiconductor Index -10.73%)
-- CoreWeave (CRWV) statistics, per stockanalysis.com/stocks/crwv/statistics/: 556.13 million shares outstanding, debt/equity 16.45, data as of mid-November
+- CoreWeave (CRWV): 556.13 million shares outstanding and debt/equity of 16.45, per stockanalysis.com/stocks/crwv/statistics/; data as of mid-November
 - Share price vs 52-week range: batchdata B9.json (close USD 39.51, 2026/11/20)

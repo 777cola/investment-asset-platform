@@ -6,27 +6,27 @@
 
 ## Notes
 
-The six-gate score uses the AI Berkshire pre-purchase checklist, with 8.0 the pass mark for any single gate. FY27Q1 is the first quarter of fiscal 2026 (June–August 2026), reported after the close on September 10, 2026. The USD 440 billion market cap is USD 144.79 × roughly 3.04 billion diluted shares (including the USD 20 billion issued this quarter; approximate). EV = market cap + net debt of about USD 100 billion (total debt USD 129.5 billion less cash and equivalents of roughly USD 29.5 billion). Depreciation of USD 1.9 billion a quarter is our rough estimate, derived from FY26 depreciation of about USD 7.6 billion plus annualised new assets; it is not company-disclosed.
+The six-gate score applies the AI Berkshire pre-purchase checklist, with 8.0 the pass mark for any single gate. FY27Q1 is the first quarter of fiscal 2026 (June–August 2026) and was reported after the close on September 10, 2026. The USD 440 billion market cap is USD 144.79 × roughly 3.04 billion diluted shares (including the USD 20 billion issued this quarter; approximate). EV = market cap + net debt of about USD 100 billion (total debt USD 129.5 billion less cash and equivalents of roughly USD 29.5 billion). Depreciation of USD 1.9 billion a quarter is our rough estimate, derived from FY26 depreciation of about USD 7.6 billion plus annualised new assets; it is not company-disclosed.
 
 ## Six-gate quick screen (14 September 2026 close: USD 144.79)
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
-| Gate one: circle of competence | Passed | 7/10 | You understand database and enterprise management software. But 60% of today's revenue comes from cloud services, and OCI is essentially data-centre development plus project finance — a business that demands a different set of judgments. |
-| Stage two: a good business | Fails to pass | 4/10 | Revenue rose 30% while capex jumped 235%. Each USD 1 of revenue required USD 1.47 of assets, and free cash flow came in at -RMB 5.396 billion |
-| Stage three: the moat | Narrowly passed | 6/10 | Migration costs are extremely high (9/10 on its own), but OCI sells standard compute, and the moat protects the old business, not the new one |
-| Stage Four: Management | Questionable | 5/10 | Industry-leading delivery execution (131,000 GPUs in a single quarter at Abilene), with aggressive capital allocation that fully deploys bonds, equity issuance and customer prepayments simultaneously |
-| Gate 5: Margin of safety | Does not pass | 3/10 | 17.9x FY27 non-GAAP P/E excludes depreciation pressure from the denominator; the RMB 20 billion share issuance diluted shareholder equity by 4.5% |
-| Level six: discipline | Does not pass | 3/10 | A Buy rating is effectively a bet on three variables outside the investor's control: OpenAI honouring its commitments, financing costs staying put, and GPUs holding their value |
+| Gate one: circle of competence | Passed | 7/10 | You know database and enterprise management software. But 60% of today's revenue comes from cloud services, and OCI is essentially data-centre development plus project finance — a business that demands a different set of judgments. |
+| Stage two: a good business | Fails to pass | 4/10 | Revenue rose 30% while capex jumped 235%: each USD 1 of revenue required USD 1.47 of assets, and free cash flow came in at -RMB 5.396 billion |
+| Stage three: the moat | Narrowly passed | 6/10 | Migration costs are extremely high (9/10 on their own), but OCI sells standard compute, and the moat protects the old business, not the new one |
+| Stage Four: Management | Questionable | 5/10 | Industry-leading delivery execution (131,000 GPUs in a single quarter at Abilene) alongside aggressive capital allocation that fully deploys bonds, equity issuance and customer prepayments at the same time |
+| Gate 5: Margin of safety | Does not pass | 3/10 | 17.9x FY27 non-GAAP P/E excludes depreciation pressure from the denominator, while the RMB 20 billion share issuance diluted shareholder equity by 4.5% |
+| Level six: discipline | Does not pass | 3/10 | A Buy rating here is effectively a bet on three variables outside the investor's control: OpenAI honouring its commitments, financing costs staying put, and GPUs holding their value. |
 | Consensus | Fails to pass | 28/60 | Real demand, poor model. Revisit when a path to positive free cash flow emerges, or when the share price nears USD 100 |
 
 > Scoring: subjective 10-point scale; 6 is the pass mark per gate; the composite is the sum of six gates (maximum 60). Financials from Oracle's FY2027Q1 results and earnings call (after the close on 2026/09/10) and the FY2026 annual report (2026/06/10); share price as of the 2026/09/14 close.
 
 ## Gate one: you can read the software, but not the project financing
 
-Score: 7. The three points off reflect a shift in the centre of gravity of this business. Twenty years ago Oracle was three sentences: sell database licences, collect annual maintenance fees, and any customer wanting to switch would have to spend years rewriting systems. With gross margins above 80% and capex near zero, this was a business that could expand with paper and discs.
+Score: 7. The three points off reflect a shift in this business's centre of gravity. Twenty years ago Oracle was three sentences: sell database licences, collect annual maintenance fees, and any customer wanting to switch would have to spend years rewriting systems. With gross margins above 80% and capex near zero, this was a business that could expand with paper and discs.
 
-Today the structure is cloud services at RMB 11.61 billion (60%), of which OCI accounts for RMB 7.39 billion — renting racks, renting GPUs, renting power — while software licences and support have fallen to just RMB 5.55 billion, -3% YoY.Analysing this through a software-company framework systematically understates capital intensity and depreciation risk. OCI's unit economics come down to how much is invested per megawatt, payback in how many years, what power price, and GPU depreciation over how many years — this has to be viewed through the lens of data-centre REITs and project finance; it is a different craft from looking at SaaS. I can model both, but mixing them into one income statement for valuation makes it very easy to get wrong.
+Today the mix is cloud services at RMB 11.61 billion (60%), of which OCI accounts for RMB 7.39 billion — renting racks, renting GPUs, renting power — while software licences and support have fallen to just RMB 5.55 billion, -3% YoY.Analysing this through a software-company framework systematically understates capital intensity and depreciation risk. OCI's unit economics come down to how much is invested per megawatt, payback in how many years, what power price, and GPU depreciation over how many years — this has to be viewed through the lens of data-centre REITs and project finance; it is a different craft from looking at SaaS. I can model both, but mixing them into one income statement for valuation makes it very easy to get wrong.
 
 ## Stage two: every USD 1 of earnings requires USD 1.47 of investment
 
@@ -42,17 +42,17 @@ OCI is not. Customers compare price per GPU hour, speed to power and network con
 
 ## Stage 4: Execution A, capital allocation C+
 
-Execution is not in doubt. The Abilene campus delivered 131,000 GPUs in a single quarter and completed acceptance in 24 hours—no other company worldwide can match that speed. New AI contracts signed this quarter exceeded USD 30 billion, confirming its standing among the most demanding customers. Management completed its transition in September 2025, with Clay Magouyrk and Mike Sicilia as co-CEOs and Safra Catz moving to vice chairman; there was no strategic wavering during the handover.
+Execution is not in doubt. The Abilene campus delivered 131,000 GPUs in a single quarter and completed acceptance in 24 hours—no other company worldwide can match that speed. New AI contracts signed this quarter exceeded USD 30 billion, confirming its standing with the most demanding customers. Management completed its transition in September 2025, with Clay Magouyrk and Mike Sicilia as co-CEOs and Safra Catz moving to vice chairman; there was no strategic wavering during the handover.
 
 The deduction is for capital allocation. In the same quarter the company completed a USD 20 billion ATM equity offering, piled debt up to USD 129.5 billion and partly staked funding for coming quarters on customer prepayments. This is not "seizing the opportunity"—it is opening every financing channel to maximum at once. The old playbook of buying revenue with cash flow—NetSuite in 2016, Cerner in 2022—has now reversed: buying revenue with the balance sheet. A score of 5, with all deductions here.
 
 ## The fifth hurdle: 17.9x PE is an accounting construct
 
-USD 144.79 equates to 17.9x FY27 non-GAAP EPS (guidance USD 8.10) and 23.5x GAAP P/E (TTM). The gap reflects stock-based compensation, restructuring charges and, most critically, the fact that the non-GAAP measure excludes depreciation on USD 90 billion of capex. Depreciation is already running at roughly USD 1.9 billion per quarter (our rough calculation, based on FY26 depreciation of USD 7.6 billion plus annualised new assets), and full-year FY27 depreciation will most likely reach USD 11–13 billion.
+USD 144.79 equates to 17.9x FY27 non-GAAP EPS (guidance USD 8.10) and 23.5x GAAP P/E (TTM). The gap reflects stock-based compensation, restructuring charges and, most critically, the exclusion of depreciation on USD 90 billion of capex from the non-GAAP measure. Depreciation is already running at roughly USD 1.9 billion per quarter (our rough calculation, based on FY26 depreciation of USD 7.6 billion plus annualised new assets), and full-year FY27 depreciation will most likely reach USD 11–13 billion.
 
-On a second approach: market cap of USD 440 billion plus net debt of about USD 100 billion gives an enterprise value of USD 540 billion; against FY27 EBITDA of roughly USD 40 billion, that is about 13.5x EV/EBITDA. A company with negative free cash flow and a BBB- rating trading at 13.5x EV/EBITDA means the AI story is fully priced in ahead of time. There is no margin of safety at this price, and there is no ambiguity on this point.
+A second approach: market cap of USD 440 billion plus net debt of about USD 100 billion gives an enterprise value of USD 540 billion; against FY27 EBITDA of roughly USD 40 billion, that is about 13.5x EV/EBITDA. A company with negative free cash flow and a BBB- rating trading at 13.5x EV/EBITDA means the AI story is fully priced in ahead of time. There is no margin of safety at this price, and there is no ambiguity on this point.
 
-## Stage six: three preconditions, none of them within its control
+## Stage six: three preconditions, none within its control
 
 The bull case rests on three premises: ① OpenAI and a handful of AI labs pay in line with contractual obligations; ② financing costs do not rise over the next two years and BBB- issuance remains open; ③ GPUs do not depreciate quickly, so the depreciation assumptions hold and rents do not collapse. If any one of the three breaks, the valuation switches from "AI growth stock" back to "heavy-asset operator."
 
@@ -60,11 +60,11 @@ Oracle controls none of the three. The first depends on customer financing, the 
 
 ## Veto items and items to be verified
 
-Deal-breaker: cash flow and financing structure. FY26 free cash flow was -RMB 23.7 billion, with FY27Q1 alone at -RMB 5.396 billion. Total debt stands at about RMB 129.5 billion, or 4.3x debt/EBITDA, and S&P cut the rating to BBB- in July 2026 — one notch above junk. The company is carrying the construction risk of hyperscale data centers on an investment-grade-edge balance sheet.
+Deal-breaker: cash flow and financing structure. FY26 free cash flow was -RMB 23.7 billion, with FY27Q1 alone at -RMB 5.396 billion. Total debt stands at about RMB 129.5 billion, or 4.3x debt/EBITDA, and S&P cut the rating to BBB- in July 2026 — one notch above junk. The company is carrying hyperscale data center construction risk on a balance sheet perched at the edge of investment grade.
 
 Items to verify (in order of importance):
 
-- RPO conversion — management says about 12% of RMB 664 billion (about RMB 76.6 billion) converts to revenue within 12 months; actual revenue recognition in Q2 and Q3 is the only validation;
+- RPO conversion — management says about 12% of RMB 664 billion (about RMB 76.6 billion) converts to revenue within 12 months; only actual revenue recognition in Q2 and Q3 can validate this;
 
 - Whether the capex/revenue ratio can fall from 1.47 to below 0.6 — the only hard indicator that expansion has entered the harvest phase;
 
@@ -78,8 +78,8 @@ Items to verify (in order of importance):
 
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
-- Business Insider: Oracle holds capex guidance, cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion in orders, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
+- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
-- iFast research report "Oracle Downgraded to BBB-" (2026/07/29)
+- iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

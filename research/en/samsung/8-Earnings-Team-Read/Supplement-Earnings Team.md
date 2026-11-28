@@ -14,7 +14,7 @@ The "profit split into structural KRW 25–30 trillion / cyclical KRW 55–60 tr
 
 ## How to read this report
 
-The first four pieces are independent close readings by four analysts, the fifth synthesises them and the sixth is the edited, publishable version. The four close readings were deliberately kept siloed, so figures repeat, but each interprets them from a different angle.
+The first four pieces are independent close readings by four analysts; the fifth synthesises them and the sixth is the edited, publishable version. The four close readings were deliberately kept siloed, so figures repeat, but each interprets them from a different angle.
 
 With only five minutes, read the sixth (edited version); to see how the disagreements arose, read the fifth (synthesis); to see one method pushed to its limit, read the corresponding piece.
 
@@ -24,7 +24,7 @@ All financial figures are from Samsung Electronics' 2026Q2 results (2026/07/30);
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

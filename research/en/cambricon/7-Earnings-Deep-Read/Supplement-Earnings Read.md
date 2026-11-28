@@ -21,17 +21,17 @@ Sources: Cambricon 2026 interim report and summary (2026/08/07), 2026 Q1 report 
 | R&D investment | 7.02 | 5.42 | 11.72% of revenue (18.81% prior year) |
 | Basic earnings per share | RMB 3.68 | RMB 1.79 | +105.6% |
 
-> Cambricon 2026 Interim Report (2026/08/07). 2025H1 revenue of RMB 2.881 billion and net profit of RMB 1.038 billion are publicly disclosed; gross profit, net margin and EPS are derived from the disclosed growth rates and share count, not reported figures. Total share capital 628.29 million shares (post capitalisation issue).
+> Cambricon 2026 Interim Report (2026/08/07). Revenue of RMB 2.881 billion and net profit of RMB 1.038 billion for 2025H1 are publicly disclosed; gross profit, net margin and EPS are derived from the disclosed growth rates and share count rather than reported figures. Total share capital 628.29 million shares (post capitalisation issue).
 
 ## Layer one: revenue mix—one business, two customer types, three speeds across three quarters
 
-Revenue comes from a single line: cloud AI chips and accelerator cards. Customers fall into two groups — internet cloud providers (LLM training and inference) and carriers/local intelligent computing centres (government and enterprise compute). Of the RMB 5.996 billion booked in the first half, no single business line could have carried growth on its own; it all came down to accelerator card shipments.
+Revenue comes from a single line: cloud AI chips and accelerator cards. Customers split into two groups — internet cloud providers (LLM training and inference) and carriers/local intelligent computing centres (government and enterprise compute). Of the RMB 5.996 billion booked in the first half, no single business line could have carried growth on its own; accelerator card shipments drove all of it.
 
-The pace is shifting gears. Full-year 2025: RMB 6.497 billion (+453.21%); 2026Q1: RMB 2.885 billion (+159.56% YoY); 2026Q2: RMB 3.111 billion (+75.83% YoY, only +7.84% QoQ). YoY growth fell from triple digits to seventy percent, and QoQ growth from a doubling to single digits — the same business running at three different speeds in three quarters.
+The pace is shifting gears. Full-year 2025: RMB 6.497 billion (+453.21%); 2026Q1: RMB 2.885 billion (+159.56% YoY); 2026Q2: RMB 3.111 billion (+75.83% YoY, only +7.84% QoQ). YoY growth fell from triple digits to seventy percent and QoQ growth from a doubling to single digits — the same business running at three different speeds in three quarters.
 
-Management did not explain the shift. On the August 12 earnings call, investors repeatedly pressed on Q2 growth and the hardware delivery cadence; Chen Tianshi offered no further detail. Financially, the most likely explanation is delivery timing: prepayments of RMB 2.914 billion and inventory of RMB 8.248 billion are both waiting on wafers and HBM to arrive, and revenue can only be recognised once capacity is in place. This is an upstream bottleneck, not vanishing demand.
+Management did not explain the shift. On the August 12 earnings call, investors repeatedly pressed on Q2 growth and the hardware delivery cadence; Chen Tianshi offered no further detail. Financially, delivery timing is the most likely explanation: prepayments of RMB 2.914 billion and inventory of RMB 8.248 billion are both waiting on wafers and HBM to arrive, and revenue can only be recognised once capacity is in place. This is an upstream bottleneck, not vanishing demand.
 
-## Second layer: gross margin of 55.25% is the most solid line in this report
+## Second layer: a 55.25% gross margin is the most solid line in this report
 
 Gross margin 55.25%, down just 0.68pp YoY; Q2 alone 56.10%, up 1.77pp QoQ. Against 55.15% for full-year 2025, that is barely any movement over eighteen months. In a year when domestic chips broadly competed for share by cutting prices, this number shows it did not trade price for volume.
 
@@ -43,13 +43,13 @@ One caveat: a 55% gross margin is high for semiconductor design and will revert 
 
 Net margin 38.54%, up 2.50 points YoY. This is not gross margin expansion (gross margin actually fell) but a lower expense ratio: R&D spend was RMB 702 million, 11.72% of revenue, versus 18.81% a year earlier and triple digits in 2024. Revenue grew faster than R&D, and profit followed — classic operating leverage.
 
-But leverage has a ceiling. R&D in absolute terms is still rising (RMB 702 million versus RMB 542 million, +29.5%); it is simply being outpaced by revenue growth. To sustain a 38% net margin, revenue must keep growing above 50%; once growth drops to 20%, the R&D expense ratio will climb again and net margin will fall below 30%. That is the most direct financial consequence of a growth downshift.
+But leverage has a ceiling. R&D in absolute terms is still rising (RMB 702 million versus RMB 542 million, +29.5%); revenue growth is simply outpacing it. To sustain a 38% net margin, revenue must keep growing above 50%; once growth drops to 20%, the R&D expense ratio will climb again and net margin will fall below 30%. That is the most direct financial consequence of a growth downshift.
 
-Two other line items merit attention: non-recurring gains and losses were only RMB 145 million (net profit 23.11 minus non-recurring-adjusted 21.66), 6.3% of the total, mainly government subsidies and wealth-management income — a healthy proportion; and the income tax burden is light (preferential rates for high-tech and integrated-circuit enterprises), a technical reason net margin runs high rather than a sign of operating improvement.
+Two other line items merit attention. Non-recurring gains and losses were only RMB 145 million (net profit 23.11 minus non-recurring-adjusted 21.66), 6.3% of the total, mainly government subsidies and wealth-management income — a healthy proportion. The income tax burden is also light (preferential rates for high-tech and integrated-circuit enterprises), a technical reason net margin runs high rather than a sign of operating improvement.
 
-## Layer four: cash flow and balance sheet — profit sits in inventory, not in the accounts
+## Layer four: cash flow and balance sheet — profit is parked in inventory, not in the accounts
 
-Operating cash flow was RMB 311 million, down 65.83% YoY from RMB 911 million in the prior-year period, with net profit cash content of 0.135. The gap is easy to trace: inventory rose from RMB 4.944 billion to RMB 8.248 billion (+RMB 3.304 billion), of which raw materials accounted for RMB 5.749 billion and consigned processing materials RMB 2.537 billion; prepayments reached RMB 2.914 billion (+291.37%). The company converted cash into wafers, HBM and work-in-progress chips.
+Operating cash flow was RMB 311 million, down 65.83% YoY from RMB 911 million a year earlier, with net profit cash content of 0.135. The gap is easy to trace: inventory rose from RMB 4.944 billion to RMB 8.248 billion (+RMB 3.304 billion), of which raw materials accounted for RMB 5.749 billion and consigned processing materials RMB 2.537 billion; prepayments reached RMB 2.914 billion (+291.37%). The company converted cash into wafers, HBM and work-in-progress chips.
 
 The balance sheet has been reshaped accordingly: total assets of RMB 18.199 billion (+35.43%), net assets attributable to shareholders of RMB 13.555 billion (+14.53%), inventory at 45.32% of total assets and 60.84% of net assets, and a debt-to-asset ratio of about 25% (our calculation). This is an asset-heavy Fabless balance sheet—no fabs are built in name, but in practice capacity deposits have been paid to the extreme.
 
@@ -57,9 +57,9 @@ On the positive side, contract liabilities surged from RMB 610,000 at the start 
 
 ## Three things to watch most closely
 
-① Inventory turnover and write-down provisions: book value of RMB 8.248 billion against a gross balance of RMB 9.015 billion, with roughly RMB 767 million (8.5%) already provided. SiYuan 690 enters mass production in early 2026, so how long the 590 inventory can still sell will determine whether this provision is sufficient. A 10% provision would be RMB 820 million — equivalent to wiping out 30% of half-year profit.
+① Inventory turnover and write-down provisions: book value of RMB 8.248 billion against a gross balance of RMB 9.015 billion, with roughly RMB 767 million (8.5%) already provided. SiYuan 690 enters mass production in early 2026, so how long 590 inventory can still sell will determine whether this provision is sufficient. A 10% provision would be RMB 820 million — equivalent to wiping out 30% of half-year profit.
 
-② Q3 growth: the 2026 incentive target is RMB 13.5 billion; first-half revenue reached RMB 5.996 billion (44.4%), leaving RMB 7.504 billion for the second half — Q3 and Q4 must average above +12% quarter-on-quarter. Q2 grew only 7.84%, making Q3 the most critical quarter in three years.
+② Q3 growth: the 2026 incentive target is RMB 13.5 billion; first-half revenue reached RMB 5.996 billion (44.4%), leaving RMB 7.504 billion for the second half — Q3 and Q4 must average above +12% QoQ. Q2 grew only 7.84%, making Q3 the most critical quarter in three years.
 
 ③ Top five customer concentration: 88.66% in 2025; not disclosed in the 2026 interim report. Until this number falls, a single major customer's procurement cadence will always dictate a quarter's results; only when it falls does the company shift from "supplier to one customer" to "supplier to the industry."
 
@@ -70,6 +70,6 @@ One accounting note: the RMB 8.248 billion inventory figure is book value, again
 - Cambricon 2026 Interim Report (disclosed August 7, 2026, SSE)
 - Sina Finance/China Securities Network: Cambricon 1H revenue RMB 5.996 billion, net profit RMB 2.311 billion (2026/08/07)
 - Guosheng Securities, "Cambricon: 26H1 results accelerate; supply ramp supports order delivery" (2026/08/11)
-- 21st Century Business Herald: Cambricon sets RMB 100 billion three-year revenue target in equity incentive assessment (2026/07/28)
-- East Money: shares fell 6.33% on the first trading day after the interim report, wiping about RMB 48 billion off market cap (2026/08/10)
+- 21st Century Business Herald: Cambricon sets RMB 100bn three-year revenue target in equity incentive assessment (2026/07/28)
+- East Money: the stock fell 6.33% on the first trading day after the interim results, wiping roughly RMB 48 billion off its market cap (2026/08/10)
 - Share price, 52-week range and market cap: batchdata quote snapshot (2026/08/17 close); total share capital 629 million shares

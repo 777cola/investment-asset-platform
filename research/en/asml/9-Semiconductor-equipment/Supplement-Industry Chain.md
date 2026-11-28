@@ -6,7 +6,7 @@
 
 ## Notes
 
-Gross margin ranges are industry-level estimates anchored to each company's latest disclosed annual figure, not precise single-quarter values. Lithography accounts for 20%–25% of WFE, and the localization rate is likewise an industry estimate. The 2026 WFE figure of about USD 130 billion is a rough calculation. ASML data are drawn from its Q3 2026 financial report.
+Gross margin ranges are industry-level estimates anchored to each company's latest disclosed annual figure rather than precise single-quarter values. Lithography accounts for 20%–25% of WFE, and the localization rate is likewise an industry estimate. The 2026 WFE figure of about USD 130 billion is a rough calculation. ASML data are drawn from its Q3 2026 financial report.
 
 ## Semiconductor supply chain value distribution (October 2026)
 
@@ -28,9 +28,9 @@ On the smile curve, both ends (design, EDA) earn high margins while the middle (
 
 Contrast packaging and testing: ASE gross margin 20%, JCET 15%, because too many players compete and technical differentiation is small. Within the same supply chain, position determines margin, and the degree of monopoly determines how much that position is worth.
 
-## ASML's position in the chain: the choke point that determines whether advanced nodes are feasible
+## ASML's position in the chain: the choke point determining whether advanced nodes are feasible
 
-Lithography accounts for roughly 20%–25% of fab equipment investment on an industry basis, yet it is the only step where "if you don't do it, you can't make advanced nodes." Etch can be compensated for if slightly off; deposition can be tuned if slightly off; but if lithography resolution is insufficient, the entire process node cannot scale down. That is why lithography can take 20% of WFE investment yet capture the highest gross margin in the equipment industry.
+Lithography accounts for roughly 20%–25% of fab equipment investment industry-wide, yet it is the only step where "if you don't do it, you can't make advanced nodes." Etch can be compensated for if slightly off; deposition can be tuned if slightly off; but if lithography resolution is insufficient, the entire process node cannot scale down. That is why lithography can take 20% of WFE investment yet capture the highest gross margin in the equipment industry.
 
 Upstream, ASML controls the supply chain: Zeiss (24.9% stake, exclusive optics), Cymer (wholly owned, light source) and Trumpf (laser source). These are not procurement relationships but co-development relationships; switching suppliers would mean redoing a decade of work. Downstream, it has pricing power over customers: one EUV tool costs over EUR 200 million, High-NA over EUR 350 million, and customers queue for two years.
 
@@ -44,17 +44,19 @@ The drivers this time differ from the last cycle. The last was 5G, handsets and 
 
 ## China variable: the one link in the chain politics can sever
 
-China has the lowest localisation rate in equipment: lithography For ASML, China is a sell-what-you-can market—full-year 2026 guidance is about 20%, mainly DUV and metrology. For domestic equipment makers (Naura, AMEC), China is a market they must crack. Both logics hold at once, which is why domestic equipment valuations (over 35x) have long run above ASML's peers.
+China has the lowest localisation rate in equipment: lithography below 5%, etch/deposition at 20%–30% and metrology below 10%. SMEE's DUV sits at the 90nm node, more than two generations behind ASML. The implication is that China demand is real, but supply is constrained by export controls.
+
+For ASML, China is a sell-what-you-can market, with full-year 2026 guidance of about 20%, mainly DUV and metrology. For domestic equipment makers such as Naura and AMEC, China is a market they must crack. Both logics hold at once, which is why domestic equipment valuations of over 35x have long run above ASML's peers.
 
 ## Upstream: the positioning of Zeiss and Cymer
 
-ASML's upstream is no ordinary component supply chain: it is built on joint R&D and equity ties. Zeiss SMT supplies the optical systems, in which ASML holds a 24.9% stake and has funded the expansion of its High-NA optical production line; Cymer is the light-source business ASML acquired outright in 2013 for about USD 2.5 billion; Trumpf has long supplied the CO2 laser drive on an exclusive basis. How fast these three expand capacity directly determines how many machines ASML can deliver.
+ASML's upstream is no ordinary component supply chain: it rests on joint R&D and equity ties. Zeiss SMT supplies the optical systems, in which ASML holds a 24.9% stake and has funded the expansion of its High-NA optical production line; Cymer is the light-source business ASML acquired outright in 2013 for about USD 2.5 billion; Trumpf has long supplied the CO2 laser drive on an exclusive basis. How fast these three expand capacity directly determines how many machines ASML can deliver.
 
 That is also why ASML's capacity expansion is so slow: the binding constraint is not how fast ASML can build fabs but how fast Zeiss can add mirror-polishing capacity. Producing mirrors at atomic-level flatness in volume rests on master craftsmen's touch and decades of process accumulation; it is not a matter of throwing money at the problem to double output.
 
 ## Downstream: five or six customers, none of whom you can afford to offend
 
-TSMC, Samsung, Intel, SK hynix, Micron and SMIC. The top three together account for more than half of revenue (industry basis; the company does not disclose customer by customer). As a result, a capex decision by any one of them can swing ASML's quarterly revenue by 10% either way.
+TSMC, Samsung, Intel, SK hynix, Micron and SMIC. The top three together account for more than half of revenue (industry basis; the company does not disclose customer by customer). A capex decision by any one of them can therefore swing ASML's quarterly revenue by 10% either way.
 
 The reverse also holds: customers cannot do without it. Advanced-node capacity expansion plans are scheduled around "how many EUV tools we can get"; if they cannot get them, the plans slip. This mutual lock-in is more durable than simple "seller power" — customers do not want it to fail, they only want it to build a few more tools.
 
@@ -66,9 +68,9 @@ All three point to the late stage of an upcycle. This does not contradict "capac
 
 ## Sources
 
-- ASML Q3 2026 results and earnings call (released October 13, 2026; net sales, gross margin, guidance)
+- ASML Q3 2026 results and earnings call: net sales, gross margin and guidance (released October 13, 2026)
 - ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue of EUR 3.289 billion; China at 23% of net system sales; one-off equity revaluation gain of about EUR 500 million
-- AWP/Alliance News: ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
+- ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
 - China Electronics News, "ASML: Quarterly Sales Hit Record High" (2026/10/13): China at 20% of guidance; EUV and non-EUV growth rates
 
 Zhitong Finance (2026/10/13): EUV system sales EUR 4.1 billion, up 94% YoY

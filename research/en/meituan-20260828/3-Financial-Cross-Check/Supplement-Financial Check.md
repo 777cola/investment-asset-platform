@@ -19,13 +19,13 @@ Verification: company announcements are the primary source, cross-checked agains
 | 2025 net loss | Annual report: RMB 23.36 billion | Shanghai Securities News RMB 23.4 billion | 0.19% | Using the annual report figure of 233.55 |
 | Food-delivery order volume share | Goldman Sachs March 2026: about 51% (by order volume, as of February 2026) | Company FY2025 annual report: GTV share above 60% | More than 9 percentage points | Different scopes; list both, do not average |
 | Taobao Flash Sale share | Goldman Sachs March 2026: about 42% (by order volume) | Media August 2026: 45.7% (on-demand retail revenue basis) | 3.7 percentage points | Timing and scope differ; do not extrapolate |
-| Net cash | Announcement: cash and equivalents of RMB 104.7 billion plus short-term wealth management products of RMB 63.6 billion, for a gross total of RMB 168.3 billion | Working papers/media: about RMB 120 billion (net) | About 29% | Use RMB 120 billion for valuation and RMB 168.3 billion for the balance sheet |
+| Net cash | Cash and equivalents of RMB 104.7 billion plus short-term wealth management products of RMB 63.6 billion give a gross total of RMB 168.3 billion | Working papers/media: about RMB 120 billion (net) | About 29% | Use RMB 120 billion for valuation and RMB 168.3 billion for the balance sheet |
 
-> All Source A figures are taken from Meituan's original announcements (2026 interim results, 2025 annual results); Source B covers public media reports and broker research. Deviation = |A-B|/A. The deviations in rows 6, 7 and 8 reflect definitional differences rather than errors, and are explained item by item in the text.
+> All Source A figures are taken from Meituan's original announcements (2026 interim results, 2025 annual results); Source B draws on public media reports and broker research. Deviation = |A-B|/A. The deviations in rows 6, 7 and 8 reflect definitional differences rather than errors and are explained item by item in the text.
 
 ## Deviation one: 51% and 60% refer to two different things
 
-This is where the report is most error-prone. Goldman Sachs' March 2026 research note puts Meituan's share at about 51% on a daily average order volume basis; Meituan's 2025 annual report, on a GTV (gross transaction value) basis, says it "steadily maintained a market share above 60%." The two figures differ by more than 9 percentage points, yet both are correct.
+This is where the report is most error-prone. Goldman Sachs' March 2026 research note puts Meituan's share at about 51% on a daily average order volume basis, while Meituan's 2025 annual report, on a GTV (gross transaction value) basis, says it "steadily maintained a market share above 60%." The two figures differ by more than 9 percentage points, yet both are correct.
 
 The reason is structural: Meituan holds an absolute advantage in full-service meals above RMB 30, chain brands and high-ticket orders, and cedes the most ground on low-price orders below RMB 15. The subsidy war targets low-price orders, so by order volume it lost badly; by value it held its ground. That also explains an apparent contradiction: share fell 14 percentage points while core local commerce revenue still grew 10.1% YoY — what it lost were unprofitable orders.
 
@@ -59,5 +59,5 @@ All estimates in this report (gross-margin back-solving, reverse calculation of 
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

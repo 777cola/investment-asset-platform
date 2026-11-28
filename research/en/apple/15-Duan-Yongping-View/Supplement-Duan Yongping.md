@@ -28,7 +28,7 @@ The phone form factor, however, is at risk. If AI turns interaction into "voice 
 
 ## Question three: Do you understand it?
 
-I understand it. That is what I like most: its revenue structure has not changed in twenty years—sell hardware, charge service fees, take a cut of app revenue. All three segments can be modelled separately, forecast and verified.
+I understand it, and that is what I like most: its revenue structure has not changed in twenty years—sell hardware, charge service fees, take a cut of app revenue. All three segments can be modelled, forecast and verified separately.
 
 Contrast that with AI companies: no one can say clearly what their revenue will rest on three years from now, model capabilities turn over every six months, and customer budgets get cut at a moment's notice. I do not invest in that kind of thing—not because it is bad, but because I do not understand it. If I do not understand something, I will not dare add to my position even when it falls, and then holding it is meaningless.
 
@@ -36,7 +36,7 @@ I understand Apple, so I dare to buy when it falls—provided the price is right
 
 ## Question 4: At what price to buy
 
-When I bought in 2011 the P/E was 13x; when I added in 2016 it was just over 10x. Back then no one was bidding, because everyone thought phones were about to saturate. Now it is 34x, and everyone thinks it still has AI. That is the difference: a good price always shows up when no one wants it.
+I bought in 2011 at 13x P/E and added in 2016 at just over 10x. Back then no one was bidding, because everyone thought phones were about to saturate. Today it trades at 34x, and everyone thinks it still has AI. That is the difference: a good price always shows up when no one wants it.
 
 By my math, FY2027 EPS of USD 10 at 26x — USD 260 — carries a margin of safety. Below USD 280 you can start looking, below USD 260 you can act, below USD 240 you can build a heavy position. At USD 303, I do not act.
 
@@ -62,8 +62,8 @@ I often say: the most important thing in investing is "what not to do." For Appl
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

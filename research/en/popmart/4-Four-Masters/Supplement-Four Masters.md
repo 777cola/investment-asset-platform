@@ -6,21 +6,21 @@
 
 ## Notes
 
-Data sources: 2026 interim results announcement (2026/08/20), 2025 annual results announcement (2026/03/24), 2026Q1 business update announcement (2026/05/12); HKEX disclosure of interests (Duan Yongping, H&H International, raised to 7.65% on 2026/07/06); JPMorgan report dated 2026/08/20 (Q2 revenue -11%, Q3 -35%, Q4 -20%); Frost & Sullivan China designer toy industry forecast; CMI global art toy market forecast. Valuation: RMB net profit × PE / 1.342 billion shares ÷ 0.914. Probability weights are subjective judgments; no Monte Carlo simulation was run.
+Data sources: 2026 interim results announcement (2026/08/20), 2025 annual results announcement (2026/03/24), 2026Q1 business update announcement (2026/05/12); HKEX disclosure of interests (Duan Yongping, H&H International, stake raised to 7.65% on 2026/07/06); JPMorgan report dated 2026/08/20 (Q2 revenue -11%, Q3 -35%, Q4 -20%); Frost & Sullivan China designer toy industry forecast; CMI global art toy market forecast. Valuation: RMB net profit × P/E / 1.342 billion shares ÷ 0.914. Probability weights are subjective judgments; no Monte Carlo simulation was run.
 
 ## Three-scenario valuation (12-month target price)
 
 | Scenario | Core assumptions | Target price | Relative to current |
 |---|---|---|---|
-| Pessimistic | Overseas sales have now contracted for four consecutive quarters, and domestic same-store sales have turned negative; net profit falls back to RMB 10 billion in 2027, assign 12x | HK$100 | -36% |
+| Pessimistic | Overseas sales have now contracted for four consecutive quarters and domestic same-store sales have turned negative; with net profit falling back to RMB 10 billion in 2027, we assign 12x | HK$100 | -36% |
 | Neutral | 2026 net profit of c.RMB 11bn and 2027 RMB 12bn, with overseas stabilising; apply 15x | HK$150 | -4% |
 | Optimistic | Starry People handover succeeds; Americas sales per store recover; 2027 net profit RMB 14bn at 20x | HK$225 | +44% |
 
-> Valuation: RMB net profit × P/E gives market cap, converted at HKD 1 = RMB 0.914 and divided by 1.342 billion shares. Probability weights are subjective — bear 30%, base 45%, bull 25% — implying an expected value of about HKD 148.
+> Valuation: RMB net profit × P/E gives market cap, converted at HKD 1 = RMB 0.914 and divided by 1.342 billion shares. Probability weights are subjective — bear 30%, base 45%, bull 25% — and imply an expected value of about HKD 148.
 
-## Duan Yongping: already the second-largest shareholder, but he bought what he understands, not what will rise
+## Duan Yongping: already the second-largest shareholder — but he bought what he understands, not what will rise
 
-Duan Yongping would start with one question: will this business still be here in ten years? Pop Mart's answer: the designer toy category will be here; this company may not. Blind boxes have been around for twenty years. Japan's gashapon, America's Funko and China's designer toy stores have all survived, so demand is real. But "which company survives" is a separate question. Funko has been listed for eight years; its share price has fallen from USD 30 to USD 5. Revenue is still there; profit is gone.
+Duan Yongping would start with one question: will this business still be here in ten years? Pop Mart's answer: the designer toy category will be here; this company may not. Blind boxes have been around for twenty years. Japan's gashapon, America's Funko and China's designer toy stores have all survived, so demand is real. But "which company survives" is a separate question. Funko has been listed for eight years and its share price has fallen from USD 30 to USD 5. Revenue is still there; profit is gone.
 
 Interestingly, Duan Yongping himself is Pop Mart's second-largest shareholder. Hong Kong Stock Exchange disclosures show that H&H International, which he manages, raised its stake from 6.85% to 7.65% on July 6, holding 102 million shares. After the interim results came out on August 20, someone asked him on an investment platform whether overseas was too weak, and his answer was "as a shareholder, I actually think it's pretty good."
 
@@ -48,29 +48,29 @@ Munger's conclusion would not be "avoid," but "this price leaves no room for the
 
 ## Li Lu: emotional consumption is a civilisation-level trend, but profit pools will shift between participants
 
-In Li Lu's framework, "paying for emotion" is the most genuine offshoot of consumption upgrading. Once per-capita GDP passes USD 10,000, people stop buying function and start buying identity, companionship and surprise. The trend is unfolding in China, Southeast Asia and Latin America at the same time, so the industry should expand over the long run: Frost & Sullivan forecasts a 20.9% CAGR for China's designer toy market in 2024–2030, with retail sales of RMB 110.1 billion in 2026. The trend is real; there is no dispute on that point.
+In Li Lu's framework, "paying for emotion" is the most authentic offshoot of consumption upgrading. Once per-capita GDP passes USD 10,000, people stop buying function and start buying identity, companionship and surprise. With the trend unfolding in China, Southeast Asia and Latin America simultaneously, the industry should expand over the long run: Frost & Sullivan forecasts a 20.9% CAGR for China's designer toy market in 2024–2030, with retail sales of RMB 110.1 billion in 2026. The trend is real; there is no dispute on that point.
 
 The dispute is over who captures the profit. Li Lu would benchmark against Disney, whose core asset is "characters that can be retold indefinitely." Mickey Mouse has been told for ninety years and every re-release is new revenue; theme parks, films and merchandise are repeated monetisation of the same IP. Pop Mart's characters have no story, only an image — Labubu has no film, no dialogue, no worldview, and its life cycle depends on the attention cycle of social media.
 
 Pop Mart is filling this gap: a live-action/animated LABUBU film developed with Sony Pictures, LABUBU becoming the first Chinese original IP invited to the World Cup in its history, and four new zones at its city park built around THE MONSTERS and DIMOO. These moves point in the right direction, but the validation period is five to ten years, not two quarters.
 
-So Li Lu would reach a very sober judgment: a good industry, a decent company, a valuation in a reasonable range — but "China's Disney" is currently only an option, not an asset. Paying full price for an option is the most common mistake in investing.
+Li Lu would therefore reach a very sober judgment: a good industry, a decent company, a valuation in a reasonable range — but "China's Disney" is currently only an option, not an asset. Paying full price for an option is the most common mistake in investing.
 
 ## Risk/reward: 36% downside, 44% upside, with a further 4% decline in between
 
-I assign the three scenarios the following probabilities: pessimistic 30%, neutral 45%, optimistic 25%. Expected value = 100×0.3 + 150×0.45 + 225×0.25 = HKD 148.75, 4.8% below the current price of 156.2. In other words, this is a negative-expectation bet.
+I assign the three scenarios the following probabilities: pessimistic 30%, neutral 45%, optimistic 25%. Expected value = 100×0.3 + 150×0.45 + 225×0.25 = HKD 148.75, 4.8% below the current price of 156.2. In other words, a negative-expectation bet.
 
-The problem is not that the optimistic scenario is too low (+44% is not low); it is that it requires two conditions to hold at once: Xingxingren turning RMB 2.65 billion into more than RMB 4 billion, while same-store output at the 86 stores in the Americas stops declining. The correlation between the two is very low—one depends on IP operation, the other on localized retail—and the probability of both succeeding is no more than 1/4.
+The issue is not that the optimistic scenario is too low (+44% is not low); it is that two conditions must hold at once: Xingxingren scaling from RMB 2.65 billion to more than RMB 4 billion, while same-store output at the 86 stores in the Americas stops declining. The correlation between the two is very low—one depends on IP operation, the other on localized retail—and the probability of both succeeding is no more than 1/4.
 
-From another angle: if the stock falls to HKD 120, the neutral scenario of HKD 150 offers 25% upside, the pessimistic HKD 100 is only -17%, and the expected value of 148.75 versus HKD 120 is +24%. Same company, same judgment, a 23% price difference flips the odds. That is the whole meaning of "wait for a pullback"—not bearish, but waiting for the price to compensate for the probabilities.
+Look at it from another angle: if the stock falls to HKD 120, the neutral scenario of HKD 150 offers 25% upside, the pessimistic HKD 100 is only -17%, and the expected value of 148.75 versus HKD 120 is +24%. Same company, same judgment, a 23% price difference flips the odds. That is the whole meaning of "wait for a pullback"—not bearish, but waiting for the price to compensate for the probabilities.
 
-One more point on probabilities: if the neutral scenario's probability were 55% rather than 45% (that is, a higher probability of "overseas stabilization"), the expected value would rise to HKD 158, exactly equal to the current price. In other words, the current price implies the assumption that "the neutral scenario has a probability of 55% or more." That is where the market is more optimistic than you, and where you should not follow the optimism.
+One more point on probabilities: if the neutral scenario's probability were 55% rather than 45% (that is, a higher probability of "overseas stabilization"), the expected value would rise to HKD 158, exactly equal to the current price. In other words, the current price implies that "the neutral scenario has a probability of 55% or more." That is where the market is more optimistic than you, and where you should not follow the optimism.
 
 ## Sources
 
-- Pop Mart 2026 Interim Results Announcement (released after market close on 2026/08/20)
-- China Securities Journal · CSI Taurus "Pop Mart: 1H revenue RMB 17.17bn, up 23.8% YoY" (2026/08/20)
-- GPLP: "Pop Mart 1H results miss consensus as overseas revenue falls" (2026/08/20)
+- Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
+- CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
+- GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
 - Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

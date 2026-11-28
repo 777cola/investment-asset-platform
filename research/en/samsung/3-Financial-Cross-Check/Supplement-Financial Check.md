@@ -6,9 +6,9 @@
 
 ## Notes
 
-Verification: company filings are Source A; Chinese media retellings and third-party institutions are Source B. Deviations are calculated item by item. Net profit is the only line item with a deviation above 1% (+0.1%, rounding). The company does not disclose share-based metrics; these are single-source data, cross-checked against media ranges.
+Verification: company filings are Source A; Chinese media retellings and third-party institutions are Source B. Deviations are calculated item by item. Net profit is the only line item deviating by more than 1% (+0.1%, rounding). Share-based metrics are not disclosed by the company; these are single-source data, cross-checked against media ranges.
 
-ROE basis: 24% on period-end net assets (237.4÷996); about 30% on end-2025 net assets; close to 40% on average net assets for 2023–2025 (used in the working papers). The gap across the three reflects net assets compressed by losses at the cycle trough, an accounting effect rather than a data error.
+ROE basis: 24% on period-end net assets (237.4÷996); about 30% on end-2025 net assets; close to 40% on average net assets for 2023–2025 (used in the working papers). The spread across the three reflects net assets compressed by losses at the cycle trough — an accounting effect, not a data error.
 
 FX: KRW 1,500/USD is the level around the report date, used for cross-market market-cap comparison; it is not a company-disclosed figure.
 
@@ -25,7 +25,7 @@ FX: KRW 1,500/USD is the level around the report date, used for cross-market mar
 | HBM share | — (company does not disclose) | 33% (Counterpoint) / 32%–34% (media range) | ≤1pct | Take the midpoint of 33% |
 | DRAM share | — (company does not disclose) | 39.4% (TrendForce revenue basis) | ≤0.5pct | Using 39.4% |
 
-> Source A: Samsung Electronics 2026Q2 financial report and press release (2026/07/30). Source B: Southern Metropolis Daily earnings analysis (2026/07/30), Counterpoint Research (2026/09/02), TrendForce (2026/09/07). Deviation = (B−A)/A. The company does not disclose share-based metrics and only one source provides them, so media ranges are used for secondary verification.
+> Source A: Samsung Electronics 2026Q2 financial report and press release (2026/07/30). Source B: Southern Metropolis Daily earnings analysis (2026/07/30), Counterpoint Research (2026/09/02), TrendForce (2026/09/07). Deviation = (B−A)/A. Samsung does not disclose share-based metrics and only one source provides them, so media ranges are used for secondary verification.
 
 ## Six items with zero deviation: the results themselves are uncontested
 
@@ -35,13 +35,13 @@ Why so clean? Samsung's quarterly disclosure is granular: the consolidated incom
 
 ## Share metrics: does a 1 percentage point difference matter?
 
-On the 33% HBM share: Counterpoint puts it at 33%, some media cite 32% and others 34%. The discrepancy is methodological — revenue versus shipment bits, HBM3E and HBM4 combined or separate, and whether samples and mass-production shipments are included.
+On the 33% HBM share: Counterpoint has it at 33%, while some media cite 32% and others 34%. The discrepancy is methodological — revenue versus shipment bits, HBM3E and HBM4 combined or separate, and whether samples and mass-production shipments are included.
 
 The conclusion: a 1pp difference does not change the judgment. Whether the starting point is 21% and the end point 32% or 34%, the direction is identical — "more than ten points gained in a single quarter" — and that is the decisive fact. I use 33% consistently throughout and flag the Counterpoint methodology at each citation.
 
-The DRAM figure of 39.4% carries a smaller deviation (within 0.5pp), since TrendForce's DRAM revenue ranking is the industry-standard methodology and media outlets cite it directly. Note that this is a revenue basis, not a bit basis — in a price upcycle, revenue share naturally inflates, and Samsung's bit share is in fact somewhat below 39.4%.
+The DRAM figure of 39.4% carries a smaller deviation (within 0.5pp), since TrendForce's DRAM revenue ranking is the industry-standard methodology and media outlets cite it directly. Note that this is a revenue basis, not a bit basis — in a price upcycle, revenue share naturally inflates, and Samsung's bit share in fact sits somewhat below 39.4%.
 
-## The real issue is definitional: Q1's figure is derived by subtraction
+## The real issue is one of definition: the Q1 figure is derived by subtraction
 
 H1 net profit of KRW 118.7 trillion and Q2 net profit of KRW 71.62 trillion leave Q1 at just KRW 47.1 trillion — a figure never disclosed separately and derived by subtraction. Operating profit follows the same logic: Q1's KRW 57.4 trillion is back-solved from the company's "+756.1% YoY" and the 2025Q1 base.
 
@@ -55,7 +55,7 @@ All three are correct, but they serve different purposes. Average net assets (40
 
 ## Final adopted methodology
 
-All income statement figures are company-disclosed. Market share draws on third-party data (Counterpoint, TrendForce), with methodology noted; Q1 data is marked "derived". ROE assumes a period-end net asset base of 24%, and net assets of KRW 996 trillion are derived from 1.8x PB and marked "derived".
+All income statement figures are company-disclosed. Market share draws on third-party data (Counterpoint, TrendForce) with methodology noted; Q1 data is marked "derived". ROE assumes a period-end net asset base of 24%, and net assets of KRW 996 trillion are derived from 1.8x PB and marked "derived".
 
 We use an exchange rate of 1,500 KRW/USD (the level around the report date; rough calculation), putting market cap of KRW 1,793 trillion at approximately USD 1.20 trillion. All cross-market comparisons (with SK hynix, Micron, TSMC) convert market cap into USD first, so that exchange-rate error does not contaminate the conclusions.
 
@@ -63,7 +63,7 @@ We use an exchange rate of 1,500 KRW/USD (the level around the report date; roug
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

@@ -16,7 +16,7 @@ Valuation basis: target market cap = 2027E net profit × P/E + net cash of RMB 1
 | Neutral | Subsidy intensity tapers to an 18% expense ratio, core operating margin recovers to 10% and new-business losses narrow to RMB 2 billion | RMB 23 billion | HKD 98 | +44% |
 | Optimistic | Share back to 55%, in-store margin recovering, Keeta overseas breaking even overall | RMB 33 billion | HKD 149 | +119% |
 
-> Valuation: target market cap = 2027E net profit × target P/E (bear 16x, base 19x, bull 22x) + net cash of RMB 120.0 billion, converted to HKD at 0.92 and divided by 6.175 billion shares. Net cash is a media-estimated net figure, not a disclosed value; 2027E net profit is our own estimate, not company guidance.
+> Valuation: target market cap = 2027E net profit × target P/E (bear 16x, base 19x, bull 22x) + net cash of RMB 120.0 billion, converted to HKD at 0.92 and divided by 6.175 billion shares. Net cash is a media-estimated net figure rather than a disclosed value, and 2027E net profit is our own estimate, not company guidance.
 
 ## Duan Yongping: Do users still open it?
 
@@ -50,7 +50,7 @@ Of the four, the first is half resolved, the second is quantifiable, the third i
 
 ## Li Lu: Is this a structural advantage?
 
-Li Lu would take a longer view: delivering within three kilometers in thirty minutes rests on three conditions—high-density cities, low-cost labor and mature mobile payments. Only China has all three in full.So this is not efficiency built on subsidies; it is efficiency determined by urban form. Subsidies can shift the distribution of share, but they cannot shift this model's cost curve.
+Li Lu would take a longer view: 30-minute delivery within three kilometres rests on three conditions—high-density cities, low-cost labour and mature mobile payments. Only China has all three in full.So this is not efficiency built on subsidies; it is efficiency determined by urban form. Subsidies can shift the distribution of share, but not this model's cost curve.
 
 He would focus on the endgame: once all three players stop subsidizing and return to rational competition, does the industry become "one dominant player earning excess profit" or "three players splitting the market at average profit"? In the former, Meituan, at its 2024 margin of 20.9%, could earn more than RMB 50 billion a year and be worth HKD 200; in the latter, only HKD 80.Buying now is essentially a bet on the former, and the Q3 report gave that bet its first piece of evidence—share held at 50%, yet profit came back.
 
@@ -58,9 +58,9 @@ He would be slightly more positive on overseas expansion than the other three: K
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

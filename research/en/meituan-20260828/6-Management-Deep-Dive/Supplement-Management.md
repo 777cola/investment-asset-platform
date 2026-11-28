@@ -6,18 +6,18 @@
 
 ## Notes
 
-Shareholding and voting rights: the 2025 annual report discloses that Wang Xing beneficially holds 515,869,783 Class A shares, about 45.30% of Class A, while Mu Rongjun holds 63,283,203 shares; economic interest and voting power percentages differ and are labelled separately in the text. Buyback data are drawn from HKEX next-day disclosure returns (2026/06/29, 06/30) and the Q3 2024 results call. The approximately USD 4.2 billion IPO proceeds figure follows public reporting. The antitrust penalty of RMB 3.442 billion plus the refunded deposit of RMB 1.289 billion comes from the October 2021 SAMR announcement. Executive compensation is not disclosed in results announcements, and this report makes no estimate.
+Shareholding and voting rights: the 2025 annual report discloses that Wang Xing beneficially holds 515,869,783 Class A shares, about 45.30% of Class A, while Mu Rongjun holds 63,283,203 shares. Economic interest and voting power percentages differ and are labelled separately in the text. Buyback data are drawn from HKEX next-day disclosure returns (2026/06/29, 06/30) and the Q3 2024 results call. The roughly USD 4.2 billion IPO proceeds figure follows public reporting. The RMB 3.442 billion antitrust penalty plus the RMB 1.289 billion refunded deposit come from the October 2021 SAMR announcement. Executive compensation is not disclosed in results announcements, and this report makes no estimate.
 
 ## Key personnel (as of June 30, 2026)
 
 | Name | Position | Shareholding | Compensation | Resume highlights |
 |---|---|---|---|---|
-| Wang Xing | Chairman and CEO | 515,869,783 Class A shares, representing 45.30% of Class A voting power and approximately 9.3% of the economic interest | Not separately disclosed | Born 1979, holds a bachelor's in electronic engineering from Tsinghua University and dropped out of a master's program at the University of Delaware; founded Meituan in 2010 after Xiaonei and Fanfou |
+| Wang Xing | Chairman and CEO | 515,869,783 Class A shares, representing 45.30% of Class A voting power and approximately 9.3% of the economic interest | Not separately disclosed | Born 1979; holds a bachelor's in electronic engineering from Tsinghua University and left a master's program at the University of Delaware without completing it; founded Meituan in 2010, after Xiaonei and Fanfou |
 | Mu Rongjun | Co-founder, Senior Vice President | 63,283,203 shares, about 2.0% | Not separately disclosed | Born in 1980, he holds a bachelor's in automation and a master's in computer science from Tsinghua University. He oversees technology, human resources and corporate governance, and is a WVR beneficiary alongside Wang Xing. |
-| Chen Shaohui | Chief Financial Officer | Not disclosed | Not separately disclosed | Former Tencent M&A executive; joined Meituan in 2019, where he led capital structure and buybacks |
-| Wang Puzhong | CEO of Core Local Commerce | Not disclosed | Not separately disclosed | Joined in 2015 and long responsible for food delivery, he took charge of Core Local Commerce (food delivery, flash shopping, in-store hotel and travel) after the 2024 reorganisation |
+| Chen Shaohui | Chief Financial Officer | Not disclosed | Not separately disclosed | Former Tencent M&A executive; joined Meituan in 2019, leading capital structure and buybacks |
+| Wang Puzhong | CEO of Core Local Commerce | Not disclosed | Not separately disclosed | Joined in 2015 and long responsible for food delivery, he took charge of Core Local Commerce — food delivery, flash shopping, in-store hotel and travel — after the 2024 reorganisation |
 
-> Shareholding and voting rights are drawn from the WVR beneficiary disclosure in Meituan's 2025 annual report (2026/03/26). Wang Xing's c.9.3% economic interest is a media estimate and should not be conflated with his 45.30% voting power. Executive compensation is not broken out in the results announcement, and the annual report's compensation section uses a different basis from this table; it is therefore left blank rather than estimated.
+> Shareholding and voting rights are taken from the WVR beneficiary disclosure in Meituan's 2025 annual report (2026/03/26). Wang Xing's c.9.3% economic interest is a media estimate and should not be conflated with his 45.30% voting power. Executive compensation is not broken out in the results announcement, and the annual report's compensation section uses a different basis from this table; it is therefore left blank rather than estimated.
 
 ## Capital allocation record (2018–2026)
 
@@ -26,13 +26,13 @@ Shareholding and voting rights: the 2025 annual report discloses that Wang Xing 
 | 2018/09 | HKEX IPO, offer price HKD 69 | About USD 4.2 billion | Restrained pricing, with the main re-rating coming in the three years after listing |
 | 2021/10 | Antitrust penalty ("exclusive dealing") | Fine of RMB 3.442 billion plus RMB 1.289 billion deposit refund | One-off, already priced in |
 | 2023/06 | Acquire 100% equity of Guangnian Zhiwai | RMB 2.065 billion | Buying talent and teams on the cheap; where the LongCat model began |
-| 2024/06 | Approves USD 2 billion Class B share repurchase program | Cap of USD 2 billion | Buyback plan is large but execution has been slow, with cumulative repurchases of about USD 600 million by November 2024 |
+| 2024/06 | Approves USD 2 billion Class B share repurchase program | Cap of USD 2 billion | The buyback is sizeable on paper, but execution has lagged: cumulative repurchases reached only about USD 600 million by November 2024 |
 | 2025/05 | Keeta enters Brazil, signs investment agreement | USD 1 billion over 5 years | The only capex that could spiral out of control |
 | Full year 2025 | R&D investment | RMB 26 billion (+23%) | AI and drones/robotaxis: restrained but persistent |
 | 2026/06 | Shareholders reauthorized the buyback, executed on 6/29–30 | 2.9248 million shares, about HKD 200 million (HKD 66.5–69) | Right direction, far from enough force |
 | 2018–2026 | Cash dividend | 0 | No dividend in the eight years since listing, with all earnings retained for reinvestment |
 
-> IPO proceeds and the 2024 buyback plan are sourced from company announcements and public reports; the buybacks from September 2024, totalling about USD 600 million through November, were disclosed on the Q3 2024 earnings call. June 2026 buyback data are taken from HKEX next-day disclosure returns (1.4627 million shares repurchased on 6/29 and 1.4621 million shares on 6/30).
+> IPO proceeds and the 2024 buyback plan are sourced from company announcements and public reports. The buybacks from September 2024, totalling about USD 600 million through November, were disclosed on the Q3 2024 earnings call. June 2026 buyback data are taken from HKEX next-day disclosure returns (1.4627 million shares repurchased on 6/29 and 1.4621 million shares on 6/30).
 
 ## All four positions are held by veterans with more than ten years' tenure
 
@@ -82,5 +82,5 @@ The HKD 200 million buyback in June 2026 is a case in point: management called t
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

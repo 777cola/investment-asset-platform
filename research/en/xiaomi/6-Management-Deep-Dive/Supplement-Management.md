@@ -6,19 +6,19 @@
 
 ## Notes
 
-Shareholdings are approximate, based on the annual report and HKEX disclosure of interests. Lei Jun holds about 23%, including Class A shares (10 votes per share), which gives him a majority of voting power; this is a rough calculation, as the company does not disclose precise figures quarterly. Lin Bin's roughly 2% reflects the scale of historical disclosures. The company does not disclose compensation by individual. Capital allocation amounts, all taken from company announcements, are: an IPO of about HKD 24 billion, a March 2025 placement of HKD 42.5 billion (800 million shares @HKD 53.25) and a Q1 2026 buyback of HKD 20 billion. The INR 55.51 billion frozen in India was worth about RMB 4.8 billion at the exchange rate then prevailing.
+Shareholdings are approximate, based on the annual report and HKEX disclosure of interests. Lei Jun holds about 23%, including Class A shares (10 votes per share), giving him majority voting power; this is a rough calculation, as the company does not disclose precise figures quarterly. Lin Bin's roughly 2% reflects the scale of historical disclosures. The company does not disclose compensation by individual. Capital allocation, all taken from company announcements, comprises an IPO of about HKD 24 billion, a March 2025 placement of HKD 42.5 billion (800 million shares @HKD 53.25) and a Q1 2026 buyback of HKD 20 billion. The INR 55.51 billion frozen in India was worth about RMB 4.8 billion at the exchange rate then prevailing.
 
 ## Key figures (as of August 2026)
 
 | Name | Position | Holding (approx.) | Compensation | Track record and key decisions |
 |---|---|---|---|---|
-| Lei Jun | Founder, Chairman and CEO, and de facto head of the automotive business | About 23% (including Class A shares, rough estimate) | Not separately disclosed | He founded Kingsoft before starting Xiaomi in 2010, and in 2021 committed to building cars, with USD 10 billion to be invested over 10 years |
-| Lu Weibing | Partner, Group President and President of the Mobile Phone Division | Less than 1% | Not separately disclosed | Former Gionee president who joined in 2019, led Redmi and overseas expansion, and has overseen handsets since 2024 |
-| Lin Bin | Co-founder and Vice Chairman | About 2% (rough estimate) | Not separately disclosed | Former Google engineering director who built out the early R&D system; stepped down as president in 2019 to focus on strategy and investment |
-| Lin Shiwei | Chief Financial Officer | Less than 0.1% | Not separately disclosed | Former head of Credit Suisse Asia-Pacific investment banking; joined in 2020; led the 2025 HKD 42.5 billion rights issue and the 2026 buyback |
-| Yu Liguo | Vice President, Automotive Division | Less than 0.1% | Not separately disclosed | Former BAIC Arcfox head, joined in 2021; oversees manufacturing and supply chain |
+| Lei Jun | Founder, Chairman and CEO, and de facto head of the automotive business | About 23% (including Class A shares, rough estimate) | Not separately disclosed | He founded Kingsoft before starting Xiaomi in 2010, and in 2021 committed to building cars, pledging USD 10 billion of investment over 10 years |
+| Lu Weibing | Partner, Group President and President of the Mobile Phone Division | Less than 1% | Not separately disclosed | A former Gionee president who joined in 2019, led Redmi and the overseas push, and has run handsets since 2024 |
+| Lin Bin | Co-founder and Vice Chairman | About 2% (rough estimate) | Not separately disclosed | A former Google engineering director who built out the early R&D system; stepped down as president in 2019 to focus on strategy and investment |
+| Lin Shiwei | Chief Financial Officer | Less than 0.1% | Not separately disclosed | Former head of Credit Suisse Asia-Pacific investment banking; joined in 2020; led the HKD 42.5 billion 2025 rights issue and the 2026 buyback |
+| Yu Liguo | Vice President, Automotive Division | Less than 0.1% | Not separately disclosed | Former Arcfox (BAIC) head, joined in 2021; oversees manufacturing and supply chain |
 
-> Shareholding percentages are approximate, based on the company's annual report and HKEX disclosure of interests and calculated against 25.741 billion total shares following the March 2025 placement of 800 million shares. The company does not disclose individual executive compensation, reporting only total director remuneration in its annual report.
+> Shareholding percentages are approximate, calculated against 25.741 billion total shares following the March 2025 placement of 800 million shares, based on the company's annual report and HKEX disclosure of interests. The company does not disclose individual executive compensation, reporting only total director remuneration in its annual report.
 
 ## Capital allocation record (2018–2026)
 
@@ -34,7 +34,7 @@ Shareholdings are approximate, based on the annual report and HKEX disclosure of
 
 > Figures are sourced from company announcements and HKEX disclosures; "Assessment" denotes this report's judgment. Dividends: Xiaomi has paid none since listing, with shareholder returns delivered mainly through buybacks.
 
-## Lei Jun: One Man, Four Fronts — Where Efficiency and Risk Come From the Same Source
+## Lei Jun: One Man, Four Fronts — Efficiency and Risk from a Single Source
 
 He is everything to this company: chairman, CEO, de facto head of the auto business and its only external brand personality. When he announced the car push in March 2021, the market widely viewed it as a distraction; Q2 2026 quarterly deliveries of 104,200 units have proved that judgment wrong. Over the same period the Xuanjie O1 entered mass production, with cumulative shipments above one million units — the first time a mainland device maker has put a self-developed SoC into a mass-produced flagship.
 
@@ -52,7 +52,7 @@ The weakness of this pairing is depth: apart from Lei Jun and Lu Weibing, the ma
 
 ## Capital allocation: one well-timed high-sell, low-buy trade, but dividends remain a blank
 
-In March 2025 it placed 800 million shares at HKD 53.25, raising HKD 42.5 billion; in Q1 2026 it bought back HKD 20 billion at HKD 28–32. Within one year the same company sold high and bought low — this round of moves earns credit — and the money went into cars and chips, not into plugging holes.
+In March 2025 it placed 800 million shares at HKD 53.25, raising HKD 42.5 billion; in Q1 2026 it bought back HKD 20 billion at HKD 28–32. Within one year the same company sold high and bought low — a round of moves that earns credit — and the proceeds went into cars and chips, not into plugging holes.
 
 Two points need to be clear, however. First, eight years since listing and never paid a dividend, so shareholder returns depend entirely on the share price; second, the HKD 20 billion buyback is only 2.7% of market cap, not enough to offset the pace of profit decline. For long-term shareholders this is a company that reinvests all its profit — you have to accept that its returns come only from capital appreciation.
 
@@ -68,9 +68,9 @@ On governance, dual-class shares give Lei Jun over half the voting power on roug
 
 ## Successor: the only blank spot
 
-Lei Jun was born in 1969 and turns 57 in 2026; Lu Weibing is likewise a professional manager close to retirement age. On timing alone, the idea that Lu Weibing serves a full twenty years and then takes over does not hold up.
+Lei Jun was born in 1969 and turns 57 in 2026; Lu Weibing is likewise a professional manager close to retirement age. On timing alone, the notion that Lu Weibing serves a full twenty years before taking over does not hold up.
 
-Yu Liguo of the auto business is an outside hire running manufacturing and supply chain rather than a general-management candidate, and the chip business has no publicly disclosed head. The real question is not who succeeds Lei Jun but whether this one-man decision-making mechanism can be institutionalised.
+Yu Liguo of the auto business is an outside hire running manufacturing and supply chain, not a general-management candidate, and the chip business has no publicly disclosed head. The real question is not who succeeds Lei Jun but whether this one-man decision-making mechanism can be institutionalised.
 
 The metrics to watch are simple: over the next two years, does the auto business produce a clear number-two figure able to speak independently in public, and does the board add genuinely independent industry experts? If neither happens, Xiaomi's valuation should not carry a governance premium.
 
@@ -78,7 +78,7 @@ The metrics to watch are simple: over the next two years, does the auto business
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

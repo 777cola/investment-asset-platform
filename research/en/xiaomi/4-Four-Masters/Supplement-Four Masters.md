@@ -8,13 +8,13 @@
 
 The three-scenario valuation follows the working-paper basis: 2027 adjusted net profit of RMB 20 billion / 30 billion / 38 billion, multiples of 15x / 20x / 25x, total share capital of 25.741 billion shares and an exchange rate of HKD 1 = RMB 0.92. Target price = net profit × multiple ÷ 0.92 ÷ 25.741. Gross profit per vehicle of RMB 4.4 ten-thousand = RMB 22.93 ten-thousand × 19.2%; operating loss per vehicle of RMB 2.5 ten-thousand = RMB 2.6 billion ÷ 104,199 vehicles; gross profit per handset of RMB 112 = RMB 42.1 billion × 8.5% ÷ 31.85 million units (shipments are a rough estimate back-solved from ASP +25.9% YoY and revenue -7.5% YoY). Probabilities are subjective assignments, used only to illustrate the risk-reward structure rather than as precise forecasts.
 
-## Three-scenario valuation (2027 adjusted net profit × target multiple)
+## Three-scenario valuation: 2027 adjusted net profit × target multiple
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
-| Bearish | Memory upcycle runs into 2027; autos face another price war; 2027 adjusted net profit RMB 20bn at 15x | HK$12.7 | -56% |
+| Bearish | Memory upcycle extends into 2027; autos face another price war; 2027 adjusted net profit of RMB 20bn at 15x | HK$12.7 | -56% |
 | Neutral | Phone gross margin back to 10%, auto gross margin holding at 19%, 2027 RMB 30 billion, 20x | HK$25.3 | -13% |
-| Optimistic | Memory pullback, Pengcheng volume ramp and auto turnaround; 2027: RMB 38 billion, 25x | HK$40.1 | +38% |
+| Optimistic | Memory correction, Pengcheng volume ramp and auto turnaround; 2027: RMB 38 billion, 25x | HK$40.1 | +38% |
 
 > Total share capital 25.741 billion shares; exchange rate HKD 1 = RMB 0.92. Net profit is a rough estimate based on current trends, not company guidance; multiples are set by reference to Xiaomi's own historical range (15–20x for manufacturing, 25–30x for ecosystem growth).
 
@@ -30,9 +30,9 @@ How would he conclude? Roughly: this company deserves respect, I would buy the p
 
 ## Buffett: Gross margin tells you everything
 
-Buffett applies a single test to any manufacturer: can it raise prices without losing customers? That is pricing power, and it decides whether a company can thrive through inflation and cost shocks.
+Buffett applies one test to any manufacturer: can it raise prices without losing customers? That is pricing power, and it determines whether a company can thrive through inflation and cost shocks.
 
-Xiaomi cannot. Raise phone prices and Honor, OPPO, vivo and Transsion fill the gap immediately, leaving it with no choice but "structural price increases" — lifting ASP from RMB 1,050 to RMB 1,322 by shifting mix toward high-end models rather than charging more for the same handset. Autos make the point more starkly: deliveries +28.2%, average price -9.6%, gross margin -7.2pct, the textbook "trading price for share," and the kind of growth he dislikes most.
+Xiaomi cannot. Raise phone prices and Honor, OPPO, vivo and Transsion fill the gap immediately, leaving Xiaomi no option but "structural price increases" — lifting ASP from RMB 1,050 to RMB 1,322 by shifting mix toward high-end models rather than charging more for the same handset. Autos make the point more starkly: deliveries +28.2%, average price -9.6%, gross margin -7.2pct, the textbook "trading price for share," and the kind of growth he dislikes most.
 
 He would run the numbers: market cap HKD 747 billion against 2026 adjusted net profit of about RMB 24.6 billion, or 28x. At the same 28x he would rather own a company with gross margin above 50% and predictable cash flow. In his framework, Xiaomi's problem is not "will it grow" but "can that growth become shareholders' money."
 
@@ -48,7 +48,7 @@ He would also flag one more thing: Xiaomi is running four businesses simultaneou
 
 ## Li Lu: a case study in manufacturing upgrading — but buy at the right price
 
-Li Lu takes the longest view. He does not care about next quarter's gross margin; he cares about "which industries this country has genuinely built capability in." Xiaomi is a sample he would study closely: brand, supply-chain integration, in-house chip design (Xuanjie O1 cumulative shipments above one million units) and whole-vehicle manufacturing — no more than three Chinese companies possess all four at once.
+Li Lu takes the longest view. He cares little about next quarter's gross margin; what matters to him is "which industries this country has genuinely built capability in." Xiaomi is a sample he would study closely: brand, supply-chain integration, in-house chip design (Xuanjie O1 cumulative shipments above one million units) and whole-vehicle manufacturing — no more than three Chinese companies possess all four at once.
 
 The "human-car-home" ecosystem has no second anywhere in the world — Apple has phone and home, but no car; Tesla has car, but no home or phone; Huawei has phone and car, but is constrained by chip process nodes. If this ecosystem truly works, its value lies not in hardware gross margin but in the user lifecycle.
 
@@ -58,7 +58,7 @@ His approach is usually this: put it on the watchlist and wait for a moment when
 
 ## Odds assessment: a 1:1 bet is not worth taking
 
-Three scenarios side by side: bull HKD 40.1 (+38%), base HKD 25.3 (-13%), bear HKD 12.7 (-56%). Upside 38% against 56% downside — risk/reward is in fact negative, at 1:0.68. Expected value only turns positive if enough probability is assigned to the bull case.
+Three scenarios side by side: bull HKD 40.1 (+38%), base HKD 25.3 (-13%), bear HKD 12.7 (-56%). Upside of 38% against 56% downside — risk/reward is in fact negative, at 1:0.68. Expected value only turns positive if enough probability is assigned to the bull case.
 
 How should probabilities be assigned? The base case requires "handset gross margin back to 10%, auto holding at 19%" — both hinge on memory prices ceasing to rise and the auto price war not escalating, and both are exogenous variables. The bear case requires only "memory stays at highs," a linear extrapolation of the current trend that carries no low probability. My subjective probabilities are 35% bear, 45% base, 20% bull, giving an expected value of about HKD 22.6, 22% below the current price.
 
@@ -68,7 +68,7 @@ All four of us converge on the same answer: the company isn't bad — the price 
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

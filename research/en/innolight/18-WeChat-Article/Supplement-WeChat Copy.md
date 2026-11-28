@@ -6,35 +6,35 @@
 
 ## Notes
 
-All figures in this article are verifiable against the 2026 interim report (2026/08/21), the 2025 annual report (2026/03/30), closing quotes on 8/24 and 9/18, and September broker target prices (Goldman Sachs RMB 2,645, Nomura RMB 1,325, BOCOM International RMB 1,488). The "143x static PE" cited in the text is a rough calculation: market cap of RMB 1.54 trillion on 22 June divided by 2025 net profit of RMB 10.797 billion. Not investment advice.
+All figures in this article are verifiable against the 2026 interim report (2026/08/21), the 2025 annual report (2026/03/30), closing quotes on 8/24 and 9/18, and September broker target prices (Goldman Sachs RMB 2,645, Nomura RMB 1,325, BOCOM International RMB 1,488). The "143x static P/E" cited in the text is a rough calculation: market cap of RMB 1.54 trillion on 22 June divided by 2025 net profit of RMB 10.797 billion. Not investment advice.
 
 ## Interim profit of RMB 13.6 billion, yet cash collected of only RMB 1.8 billion
 
-Start with the conclusion: Zhongji Innolight earned RMB 13.651 billion in 1H26, while operating cash flow was only RMB 1.800 billion. Net profit was 7.6 times cash flow.
+The conclusion first: Zhongji Innolight booked RMB 13.651 billion of net profit in 1H26 against operating cash flow of just RMB 1.800 billion — net profit at 7.6x cash flow.
 
-This is not financial fraud. It is the norm in the optical module business—but the extent still exceeds what most people imagine.
+This is not fraud. It is the norm in the optical module business — but the scale of the gap still exceeds what most investors imagine.
 
-The interim report came out on the evening of Friday, August 21. On the next trading day, August 24, the stock opened at RMB 945, hit an intraday low of RMB 850 and closed at RMB 870.22, down 7.72%, with market cap briefly falling below RMB 1 trillion. Eoptolink fell 7.52% the same day.
+The interim results landed on the evening of Friday, August 21. The next trading day, August 24, the stock opened at RMB 945, fell to an intraday low of RMB 850 and closed at RMB 870.22, down 7.72%, with market cap briefly dropping below RMB 1 trillion. Eoptolink fell 7.52% the same day.
 
-The market is not punishing the results. They were the best in history: revenue of RMB 41.778 billion, up 182.5% YoY; net profit of RMB 13.651 billion, up 241.7%; optical module gross margin of 46.59%, 6.63pp higher than a year earlier. Profit for the half-year exceeded all of 2025.
+The market is not punishing the results. They were the best in history: revenue of RMB 41.778 billion, up 182.5% YoY; net profit of RMB 13.651 billion, up 241.7%; optical module gross margin of 46.59%, 6.63pp higher YoY. First-half profit exceeded all of 2025.
 
 What the market is punishing is something else: the cash did not come back.
 
 ## Where the money went: RMB 19.8 billion of inventory and RMB 15 billion of receivables
 
-Turn to the cash flow statement. Inventory rose from RMB 12.681 billion at the start of the year to RMB 19.826 billion, up RMB 7.145 billion; accounts receivable rose from RMB 6.277 billion to RMB 15.001 billion, up RMB 8.724 billion. Together the two total RMB 34.827 billion, equivalent to 83% of half-year revenue.
+Turning to the cash flow statement: inventory rose from RMB 12.681 billion at the start of the year to RMB 19.826 billion, up RMB 7.145 billion, while accounts receivable rose from RMB 6.277 billion to RMB 15.001 billion, up RMB 8.724 billion. Together the two total RMB 34.827 billion, equivalent to 83% of half-year revenue.
 
 Over the same period, cash and cash equivalents fell from RMB 10.987 billion to RMB 6.397 billion.
 
-Management's explanation: the company stepped up raw material stocking to match strong downstream orders. The evidence backs this up — long-term payables rose about RMB 4.16 billion in the first half, earmarked for locking in key materials for more than a year, and prepayments were about RMB 950 million. In other words, the company is using both suppliers' money and its own to buy next year's materials in advance.
+Management attributes this to stepped-up raw material stocking to match strong downstream orders, and the evidence supports that: long-term payables rose about RMB 4.16 billion in the first half, earmarked for locking in key materials for more than a year, and prepayments were about RMB 950 million. In other words, the company is using both suppliers' money and its own to buy next year's materials in advance.
 
 The problem: stocking up to 160 days of cost of goods sold is no longer "stocking" — it is a "bet." A bet that demand will be stronger next year, a bet that 3.2T hands off smoothly, a bet that customers will not cut orders.
 
 ## How good is this business, really: RMB 1,015 profit per module
 
-To be fair, this is a good business, and one executed to perfection.
+To be fair, this is a good business, executed to perfection.
 
-In the first half it sold 18.99 million modules at an average price of RMB 2,178 each, with a gross margin of 46.59%, implying gross profit of about RMB 1,015 per module. A year earlier the figures were RMB 1,595, 39.96% and about RMB 637. Gross profit per module rose 59%.
+In 1H it sold 18.99 million modules at an average price of RMB 2,178 each and a gross margin of 46.59%, implying gross profit of about RMB 1,015 per module. A year earlier the figures were RMB 1,595, 39.96% and about RMB 637. Gross profit per module rose 59%.
 
 The driver is not cost savings but faster speeds. Customers want 1.6T, and only two or three companies worldwide can deliver reliably, so supply sets the price. That is the rent from a technology gap.
 
@@ -44,7 +44,7 @@ Customers are the bigger problem. The top five account for 81.9%, the largest al
 
 ## Is RMB 925 expensive: three methods, one answer
 
-Closed at RMB 925.24 on September 18, market cap about RMB 109 billion, equivalent to 53.3x P/E (TTM).
+Closed at RMB 925.24 on September 18, implying a market cap of about RMB 109 billion and 53.3x P/E (TTM).
 
 Method one: three 2027 scenarios. Bear case: cloud capex growth slows to 20%, a 1.6T price war breaks out, net profit RMB 24 billion, 20x, worth RMB 407. Base case: gross margin holds at 42%, 3.2T takes over, net profit RMB 35 billion, 26x, worth RMB 772. Bull case: capex beats expectations again, net profit RMB 43 billion, 31x, worth RMB 1,131.
 
@@ -77,6 +77,6 @@ Good company, bad price. Wait — that is the whole answer.
 - Zhongji Innolight 2026 Interim Report (released August 21, 2026)
 - Shanghai Securities News: "Zhongji Innolight 2025 Net Profit Up 108.78% YoY" (2026/03/30)
 - BT Finance, "Zhongji Innolight net profit RMB 13.65 billion, cash flow RMB 1.8 billion: where is the optical-module money tied up?" (2026/09/07)
-- 21st Century Business Herald: "First-half net profit tops full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
-- Sina Finance broker commentary: "Zhongji Innolight: sustained high earnings growth, global optical interconnect leadership remains solid" (2026/09/08)
-- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the September 18, 2026 close
+- 21st Century Business Herald: "First-half net profit exceeds full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
+- Sina Finance broker commentary: "Zhongji Innolight: high earnings growth sustained; global optical interconnect leadership intact" (2026/09/08)
+- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the 18 September 2026 close

@@ -10,11 +10,11 @@ Data source: Microsoft FY2026Q4 earnings release (2026/07/29): revenue USD 90.01
 
 ## Q1: Is this a good business?
 
-Good. Why good? Because customers pay every year, and they pay willingly—or rather, they don't dare not to. A company with 50,000 employees runs its email, meetings, documents and permissions on Microsoft. Tell it to switch and the IT director objects first, because he carries the blame when something goes wrong.
+Good — and here's why. Customers pay every year, and they pay willingly. Or rather, they don't dare not to. A company with 50,000 employees runs its email, meetings, documents and permissions on Microsoft. Tell it to switch and the IT director objects first, because he carries the blame when something goes wrong.
 
-Gross margin 67%, net margin 39.7%, USD 133.7 billion earned in a year. What does that mean? You can count on one hand the companies worldwide that earn USD 100 billion a year. And it does not do so by selling resources; it does so by selling habits—habits are worth more than resources, because resources have a price and habits do not.
+Gross margin 67%, net margin 39.7%, USD 133.7 billion earned in a year. What does that mean? You can count on one hand the companies worldwide that earn USD 100 billion a year. And it does not do so by selling resources; it does so by selling habits — habits are worth more than resources, because resources have a price and habits do not.
 
-One drawback: the business is getting heavier. It used to sell licences, a matter of one disc; now it must build data centres, buy GPUs and pay electricity bills. Heavy-asset businesses are inherently valued lower than light-asset ones—that is common sense.
+One drawback: the business is getting heavier. It used to sell licences, a matter of one disc; now it must build data centres, buy GPUs and pay electricity bills. Heavy-asset businesses are inherently valued lower than light-asset ones — that is common sense.
 
 ## Q2: Will it still be around in ten years?
 
@@ -26,17 +26,17 @@ What could genuinely change is who collects the money. If AI makes software unne
 
 ## Question three: Can you understand it?
 
-What I do understand: subscriptions, price increases, renewals and why customers cannot leave. That is the same logic I ran BBK on — channels, brand, user habits.
+What I do understand: subscriptions, price increases, renewals and why customers cannot leave. That is the same logic I applied to BBK — channels, brand, user habits.
 
 What I do not understand: with USD 175 billion invested a year, what the return is. That I cannot say for sure. GPUs become obsolete in six years, while data centers are built to last twenty; if AI demand falls in between, these assets turn into a pile of iron.
 
-My principle is: what I do not understand does not affect my judgment of whether it is a good business, but it affects the price I pay. A good business plus capex I do not understand means I bid a little below the market. That is not conservatism; it is my duty — I do not make money I do not understand.
+My principle: what I do not understand does not affect my judgment of whether it is a good business, but it does affect the price I pay. A good business plus capex I do not understand means I bid a little below the market. That is not conservatism; it is my duty — I do not make money I do not understand.
 
 ## Question 4: At what price to buy
 
 USD 464, 25.8x P/E. Not expensive, but not cheap either.
 
-A rough calculation: it earns RMB 133.7 billion a year; at 25x that's RMB 3.3 trillion, roughly in line with the current market cap. In other words, at the current price you are being paid for future profit growth, not for a valuation re-rating. How much can profit grow? Azure up 43%, total revenue up 18%, profit up around 20%. That implies an annualised return of roughly 15%–20%, provided the valuation holds.
+Back-of-envelope: it earns RMB 133.7 billion a year; at 25x that's RMB 3.3 trillion, roughly in line with the current market cap. In other words, at the current price you are being paid for future profit growth, not for a valuation re-rating. How much can profit grow? Azure up 43%, total revenue up 18%, profit up around 20%. That implies an annualised return of roughly 15%–20%, provided the valuation holds.
 
 15%–20% annualised, for a company with this much certainty, is acceptable in my view. But if it falls to 430, the annualised return becomes 22%–25%, which would be very comfortable. So my approach is: buy a little now, buy more below 430.
 
@@ -44,22 +44,22 @@ A rough calculation: it earns RMB 133.7 billion a year; at 25x that's RMB 3.3 tr
 
 The biggest fear isn't Google, and it isn't antitrust. It's that "AI ultimately isn't that big a deal."
 
-Everyone now assumes AI will transform everything the way the internet did, and on that basis is willing to pay a premium for compute. If, three years from now, AI turns out to be just a better search engine plus a better writing assistant, and enterprises are willing to pay only USD 10 per user per month extra rather than USD 30, then Azure's growth falls from 43% to 15% and the RMB 175 billion investment has been wasted.
+The market now assumes AI will transform everything the way the internet did, and on that basis is willing to pay a premium for compute. If, three years from now, AI turns out to be just a better search engine plus a better writing assistant, and enterprises are willing to pay only USD 10 per user per month extra rather than USD 30, then Azure's growth falls from 43% to 15% and the RMB 175 billion investment has been wasted.
 
 How big is this risk? I don't know. But one thing I do know: when everyone believes the same thing, the price of that thing has already priced in the good news. So I won't go all in.
 
 ## Question 6: What should those who already hold it do?
 
-Hold. Don't sell just because it's up 19%, and don't add just because it's down 10%.
+Hold. Don't sell simply because the stock is up 19%, and don't add simply because it is down 10%.
 
-The precondition for holding is that you were clear on the "why buy" when you bought. If the reason was "Azure is growing fast," check Azure's growth every quarter; if it was "customers can't run away," that reason won't change within five years and you needn't read the quarterly reports at all.
+The precondition for holding is that you were clear on the "why buy" at the time of purchase. If the reason was "Azure is growing fast," check Azure's growth every quarter; if it was "customers can't run away," that reason won't change within five years and you needn't read the quarterly reports at all.
 
 The worst kind is the investor who claims he was right when it rises and that the market is wrong when it falls. The market is never wrong; you just haven't thought it through. If you have, rises and falls are both opportunities; if you haven't, both are torment.
 
 ## Sources
 
-- Microsoft FY2026Q4 and full-year results, released after the market close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
+- Microsoft FY2026Q4 and full-year results, released after the close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
 - Microsoft FY2026Q4 earnings call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
-- Citi lifted its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026); the post-earnings sell-side average target sits at about USD 561
+- Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561
 - stockanalysis.com/stocks/msft/financials/ (quarterly income statement and free cash flow, through FY2026Q4); share price and 52-week range as of the 2026/07/31 close

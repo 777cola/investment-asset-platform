@@ -23,9 +23,9 @@ This is the full 12-chapter broker-format report. Data are based on Kuaishou's Q
 
 ## I. Company Overview
 
-Kuaishou began in 2011 as a GIF tool, pivoted to a short-video community in 2013 and listed on the Hong Kong Stock Exchange in February 2021 (ticker 01024) at an offer price of HKD 115, raising about HKD 41.3 billion. As of Q2 2026, DAU stood at 412 million and MAU at 797 million, with revenue split across three lines: online marketing RMB 20.6 billion, live streaming RMB 8.7 billion and other services RMB 6.2 billion.
+Kuaishou started out in 2011 as a GIF tool, pivoted to a short-video community in 2013 and listed on the Hong Kong Stock Exchange in February 2021 (ticker 01024) at an offer price of HKD 115, raising about HKD 41.3 billion. As of Q2 2026, DAU stood at 412 million and MAU at 797 million, with revenue split across three lines: online marketing RMB 20.6 billion, live streaming RMB 8.7 billion and other services RMB 6.2 billion.
 
-In July 2026, video-generation business Kling completed a USD 3 billion capital increase at a post-money valuation of USD 18 billion, cutting Kuaishou's stake to 83.3%. It is the company's biggest structural change in five years—its most imaginative asset now carries a separate price.
+In July 2026, video-generation business Kling completed a USD 3 billion capital increase at a post-money valuation of USD 18 billion, cutting Kuaishou's stake to 83.3%. It marks the company's biggest structural change in five years: its most imaginative asset now carries a separate price.
 
 Market cap is currently HKD 126.7 billion, with P/E (TTM) at about 10.5x. The share price is down 64.7% from its 52-week high of HKD 82.95 and sits just 2.5% above its low of HKD 28.54.
 
@@ -33,7 +33,7 @@ On ownership, total share capital is 4.33 billion shares under a dual-class stru
 
 ## II. Industry analysis
 
-China's short-video industry has shifted from growth to a stock market. The overall advertising market is growing around 6% in 2026, while short-video advertising has fallen from 40%+ in 2021 to single digits. Livestream tipping is being squeezed by both regulation and trade-down consumption, and the entire industry is shrinking; livestream e-commerce growth has dropped from 30%+ to around 10%, and platforms have begun shifting traffic toward shelf-based commerce.
+China's short-video industry has moved from growth to a stock market. The overall advertising market is growing around 6% in 2026, while short-video advertising has fallen from 40%+ in 2021 to single digits. Livestream tipping is being squeezed by both regulation and trade-down consumption, and the entire industry is shrinking; livestream e-commerce growth has dropped from 30%+ to around 10%, and platforms have begun shifting traffic toward shelf-based commerce.
 
 The only growth area is AI video. 2026 marks the second year of commercialization for global video generation, with ByteDance Seedance, Kuaishou Kling, Google Veo and Runway in the first tier. The economics of this track are "compute for revenue": every generation carries inference cost, and gross margin depends on chips and inference optimization—the opposite of advertising's "marginal cost approaching zero."
 
@@ -41,7 +41,7 @@ Advertiser structure determines its cyclical nature. Performance ads and e-comme
 
 ## III. Business model
 
-Kuaishou is at heart an attention wholesaler: it sources content and creator supply upstream, then sells attention downstream to advertisers and merchants. Four monetisation streams: advertising (RMB 20.6 billion, auction-priced), livestreaming (RMB 8.7 billion, tipping revenue share), e-commerce commission (consolidated into other services) and Kling (RMB 850 million, subscription plus usage-based).
+Kuaishou is at heart an attention wholesaler: it sources content and creator supply upstream, then sells attention downstream to advertisers and merchants. It monetises through four streams: advertising (RMB 20.6 billion, auction-priced), livestreaming (RMB 8.7 billion, tipping revenue share), e-commerce commission (consolidated into other services) and Kling (RMB 850 million, subscription plus usage-based).
 
 Unit economics: each DAU contributes RMB 86 per quarter (advertising 50, livestreaming 21, other 15), or RMB 344 annualised. That is low for the industry, reflecting a dual gap in user spending power and advertising product capability.
 
@@ -55,27 +55,27 @@ One easily overlooked revenue characteristic: Kuaishou's ad inventory is "self-p
 
 Revenue RMB 35.535 billion (+1.4%), gross profit RMB 18.34 billion (-6.0%), gross margin 51.6% (-4.1pct). R&D RMB 4.6 billion (+34.7%, expense ratio 12.9%), adjusted EBITDA RMB 7.1 billion (-7.7%), adjusted net profit RMB 3.913 billion (-30.3%), reported net profit RMB 3.152 billion (-36.0%).
 
-One key subtraction: revenue increment RMB 495 million, Kling increment RMB 567 million, all businesses excluding Kling combined -RMB 70 million. On the profit side, gross profit down RMB 1.18 billion plus R&D up RMB 1.185 billion equals RMB 2.36 billion — the entire source of the RMB 1.7 billion net profit decline, with the remainder offset by expense compression and interest income.
+One subtraction stands out: revenue rose RMB 495 million and Kling contributed RMB 567 million, so all businesses excluding Kling combined fell RMB 70 million. On profit, gross profit down RMB 1.18 billion plus R&D up RMB 1.185 billion equals RMB 2.36 billion — the entire source of the RMB 1.7 billion net profit decline, with the remainder offset by expense compression and interest income.
 
-Asset side: cash-like assets RMB 24.27 billion, 20.9% of market cap, capex down to RMB 5.9 billion. On accounting quality, all R&D is expensed, with no major capitalisation to flatter results, but disclosure has also narrowed (GMV no longer disclosed, Kling not broken out).
+Balance sheet: cash-like assets RMB 24.27 billion, 20.9% of market cap, capex down to RMB 5.9 billion. On accounting quality, all R&D is expensed, with no major capitalisation to flatter results, but disclosure has narrowed (GMV no longer disclosed, Kling not broken out).
 
-The three expense ratios total about 35%: sales and marketing about 20% (compressing), R&D 12.9% (rising), administrative about 2%. The shift in expense structure since 2024 is clear — money saved on marketing has moved into R&D. This is not cost cutting to lift efficiency; it is resource reallocation. Saving on marketing can improve a single quarter's profit but weakens user growth; raising R&D drags on current profit and bets on three years out.
+The three expense ratios total about 35%: sales and marketing about 20% (compressing), R&D 12.9% (rising), administrative about 2%. The shift in expense structure since 2024 is clear — money saved on marketing has moved into R&D. This is not cost cutting to lift efficiency but resource reallocation. Saving on marketing can lift a single quarter's profit but weakens user growth; raising R&D drags on current profit and bets on three years out.
 
-On cash flow, adjusted EBITDA of RMB 7.1 billion less capex of RMB 5.9 billion gives roughly RMB 1.2 billion of free cash flow. That number is not high, but it is positive. For a company funneling cash into AI, self-funding is the floor, and Kuaishou has held that line.
+On cash flow, adjusted EBITDA of RMB 7.1 billion less capex of RMB 5.9 billion gives roughly RMB 1.2 billion of free cash flow. That is not a high number, but it is positive. For a company funneling cash into AI, self-funding is the floor, and Kuaishou has held that line.
 
 ## V. Management
 
-Cheng Yixiao took over as CEO in October 2021. A product man by background, his most important call in the role was betting on video generation in June 2024, building Kling to USD 500 million ARR and a post-money valuation of USD 18 billion in two years. That call deserves credit.
+Cheng Yixiao became CEO in October 2021. A product man by background, his most important call in the role was betting on video generation in June 2024, building Kling to USD 500 million ARR and a post-money valuation of USD 18 billion in two years. That call deserves credit.
 
-The capital allocation record, however, is poor: in 2026Q2 he bought back HKD 880 million of stock at an average price of about HKD 45, versus HKD 29.26 now, a 35% unrealized loss; no cash dividend has been paid since listing; and under the dual-class structure the founder holds control while minority shareholders lack checks and balances.
+Capital allocation is another matter. In 2026Q2 he bought back HKD 880 million of stock at an average price of about HKD 45, against HKD 29.26 now — a 35% unrealized loss. No cash dividend has been paid since listing, and under the dual-class structure the founder retains control while minority shareholders have no checks and balances.
 
-Verdict: credible on strategy, not credible on capital allocation. The former determines whether one is willing to buy at the right price; the latter determines not buying at this price.
+Verdict: credible on strategy, not credible on capital allocation. The former determines whether one is willing to buy at the right price; the latter argues against buying at this one.
 
-On the organization side, three restructurings since 2023: commercialization merged with e-commerce, local life made independent, and the Kling team spun out into a subsidiary reporting directly to the CEO. The common thread is concentrating resources on the battlefields that can tell a story. The effect cuts both ways: Kling broke out, while the core advertising product team changed leaders twice in two years.
+On organization, three restructurings since 2023: commercialization merged with e-commerce, local life made independent, and the Kling team spun out into a subsidiary reporting directly to the CEO. The common thread is concentrating resources on the battlefields that can tell a story. The effect cuts both ways: Kling broke out, while the core advertising product team changed leaders twice in two years.
 
 ## VI. Growth drivers
 
-Four potential drivers, ranked by certainty: ① ad load and eCPM uplift (medium certainty, 20%–30% upside, but capped by user spending power); ② e-commerce commission rate uplift and shelf-based shopping (medium certainty, but GMV is no longer disclosed and cannot be verified); ③ Kling commercialization (low certainty, large upside, RMB 3.4 billion annualized; at RMB 15 billion in three years it would be equivalent to recreating half of Kuaishou); ④ overseas Kwai (low certainty, small scale, a free option).
+Four potential drivers, ranked by certainty: ① ad load and eCPM uplift (medium certainty, 20%–30% upside, though capped by user spending power); ② e-commerce commission rate uplift and shelf-based shopping (medium certainty, but GMV is no longer disclosed and so cannot be verified); ③ Kling commercialization (low certainty, large upside, RMB 3.4 billion annualized; at RMB 15 billion in three years it would be equivalent to recreating half of Kuaishou); ④ overseas Kwai (low certainty, small scale, a free option).
 
 Of the four, only the first can be verified within the next four quarters, which is why we treat ad growth as the core metric to watch.
 
@@ -95,7 +95,7 @@ Hongguo deserves separate mention. It is not short video but free short drama, y
 
 ## VIII. Risk factors
 
-① Core business decline risk: If ad growth turns negative, the valuation framework shifts from P/E to P/S or EV/EBITDA, implying a share price below HKD 18. ② AI investment with no return risk: R&D plus capex exceeds RMB 40 billion annually against Kling's annualised revenue of just RMB 3.4 billion — the input-output ratio is unbalanced. ③ Spin-off governance risk: Kling's losses stay on the consolidated statements while its valuation sits outside minority shareholders, so the parent's profit may be hit twice. ④ Valuation anchor break risk: If the USD 18 billion primary-market price is marked down to USD 8 billion, the parent's equity value falls by about HKD 64.6 billion. ⑤ Regulatory risk: Tipping limits, algorithm filing and AI content labelling are all tightening.
+① Core business decline risk: If ad growth turns negative, the valuation framework shifts from P/E to P/S or EV/EBITDA, implying a share price below HKD 18. ② AI investment with no return risk: R&D plus capex exceeds RMB 40 billion annually against Kling's annualised revenue of just RMB 3.4 billion — an unbalanced input-output ratio. ③ Spin-off governance risk: Kling's losses stay on the consolidated statements while its valuation sits outside minority shareholders, so the parent's profit may be hit twice. ④ Valuation anchor break risk: If the USD 18 billion primary-market price is marked down to USD 8 billion, the parent's equity value falls by about HKD 64.6 billion. ⑤ Regulatory risk: Tipping limits, algorithm filing and AI content labelling are all tightening.
 
 These five risks are not independent; they share a single factor — advertising budgets. In a macro downturn, advertisers cut budgets, merchants trim spend and AI clients reduce subscriptions, so all five deteriorate at once. Kuaishou's downside is therefore not linear but stepwise. Calculating expected value from single-risk probabilities understates it; a correlation adjustment is required.
 
@@ -103,7 +103,7 @@ These five risks are not independent; they share a single factor — advertising
 
 Assumption 1: advertising +3% in 2026 and +2% in 2027 (base case), -3% bear case, +8% bull case. Assumption 2: livestreaming -10% in both 2026 and 2027. Assumption 3: other services +20% in 2026 (Kling at RMB 4 billion annualised) and +25% in 2027 (Kling at RMB 6 billion).
 
-This gives 2026E revenue of about RMB 145 billion (+2%) and adjusted net profit of RMB 8.99 billion (consensus); 2027E base-case revenue of RMB 148 billion and net profit of RMB 9 billion, a net margin of 6.1% — profit no longer declines, but it no longer grows either; this is the most likely steady state.
+This yields 2026E revenue of about RMB 145 billion (+2%) and adjusted net profit of RMB 8.99 billion (consensus), and 2027E base-case revenue of RMB 148 billion with net profit of RMB 9 billion, a net margin of 6.1% — profit no longer declines, but it no longer grows either; this is the most likely steady state.
 
 Bear case net profit of RMB 5.5 billion (advertising turns negative and Kling falls behind), bull case RMB 11 billion (advertising +8% and Kling breaks even).
 
@@ -133,7 +133,7 @@ For existing holders the action is not "stop-loss" but "re-decide": assuming you
 
 ## XII. Appendix: Data Sources and Definitions
 
-Financial data is sourced from Kuaishou's Q2 2026 results and interim results announcements (2026/08/18); segment revenue, Kling revenue, DAU/MAU, R&D, capex and cash-like assets are all taken from the announcements. Q2 2025 line items are back-solved from the YoY growth rates disclosed in the announcements. Kling's post-money valuation and shareholding ratio are taken from the 2026/07/02 capital increase announcement. Share price and 52-week range are taken from batchdata (29.26 HKD at the 2026/10/12 close).
+Financial data is sourced from Kuaishou's Q2 2026 results and interim results announcements (2026/08/18), including segment revenue, Kling revenue, DAU/MAU, R&D, capex and cash-like assets. Q2 2025 line items are back-solved from the YoY growth rates disclosed in the announcements. Kling's post-money valuation and shareholding ratio are taken from the 2026/07/02 capital increase announcement. Share price and 52-week range are taken from batchdata (29.26 HKD at the 2026/10/12 close).
 
 Calculation basis: gross profit of RMB 18.34 billion = 355.35 × 51.6%; enterprise value = market cap of HKD 126.7 billion - net cash of RMB 24.27 billion × 1.092 = HKD 100.2 billion; share count 4.33 billion shares; RMB/HKD 1:1.092. All back-solved and rough-calculated figures are flagged in the text.
 
@@ -141,7 +141,7 @@ This report is based on public information available on and before the report da
 
 ## Sources
 
-- Kuaishou Technology: Q2 and Interim 2026 Results Announcement (2026/08/18, kuaishou.gcs-web.com)
+- Kuaishou Technology: 2026 Q2 and Interim Results Announcement (2026/08/18, kuaishou.gcs-web.com)
 - CMS: Kuaishou-W Q2 2026 review (2026/08/23) — segment revenue and margins
 - Daily Economic News: Kling AI revenue up more than 200% (August 23, 2026; R&D and Kling data)
 - Kuaishou announcement: Beijing Keling capital increase and share expansion at a post-money valuation of about USD 18 billion (2026/07/02)

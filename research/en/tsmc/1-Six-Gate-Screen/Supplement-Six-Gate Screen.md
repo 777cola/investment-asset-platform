@@ -12,15 +12,15 @@ Scoring: six gates, 10 points each, 60 maximum. The composite reflects only TSMC
 
 | "threshold", "determination", "score", "basis" |
 |---|
-| First gate: circle of competence, "Pass", 9/10 | Charges wafer processing fees priced by process node; the variable is the capacity cycle, not the business model |
+| First gate: circle of competence, "Pass", 9/10 | TSMC charges wafer processing fees by process node; the swing factor is the capacity cycle, not the business model |
 | Second gate: good business ", " passes ", " 10/10 | Gross margin 67.7%, operating margin around 57%, ROE roughly 33%: asset-heavy, yet every dollar of capex generates more than USD 1.5 of incremental revenue |
 | Gate 3: Moat", "Pass", "10/10 | Process leadership of one to two generations, a yield curve that cannot be replicated, and 12–18 months for customers to re-tape-out |
-| Stage four: management ", " passed ", " 9/10 | CEO C.C. Wei has held to a conservative expansion pace, with the 2026 capex increase driven by customers, while dividends have risen for consecutive years |
-| Gate 5: Margin of safety, "barely passes", "5/10 | 22.7x 2026E P/E, a 67.7% gross margin that is unsustainable, and the share price just 4% below its high |
+| Stage four: management ", " passed ", " 9/10 | C.C. Wei has kept expansion conservative; customers are driving the 2026 capex increase, while dividends have risen for consecutive years |
+| Gate 5: Margin of safety, "barely passes", "5/10 | 22.7x 2026E P/E, a 67.7% gross margin that is unsustainable, and the stock trading just 4% below its high |
 | Stage six: discipline", ", pass", ", 7/10 | Monthly revenue and quarterly guidance are both verifiable line by line. The drawback: an entry point is hard to wait for, and there is no information edge to monetise. |
-| Combined ", " through ", " 50/60 | Core holding; existing holders stay invested, those without a position wait for below RMB 2,000 |
+| Combined ", " through ", " 50/60 | Core holding; existing holders stay invested, while those without a position should wait for a pullback below RMB 2,000 |
 
-> Scoring basis: each checkpoint is assessed on a 10-point scale, on the company's own merits and without cross-sectional comparison against peers (see m11 for the cross-sectional view). Price-related data as of the 2026/09/11 close.
+> Scoring basis: each checkpoint is scored on a 10-point scale, assessed on the company's own merits with no cross-sectional comparison against peers (see m11 for the cross-sectional view). Price-related data as of the 2026/09/11 close.
 
 ## Gate one: circle of competence — 9/10
 
@@ -30,15 +30,15 @@ Where the money flows is equally legible: a 2nm fab starts at USD 20 billion, eq
 
 ## Stage two: good business — 10/10
 
-Foundry is a capital-intensive, deeply cyclical grind, and by conventional logic it should not earn a 10. But TSMC's heavy assets are not the same as everyone else's: its capacity is booked by customers first, then built with capital. 2026 capex was raised from USD 52–56 billion to USD 60–64 billion, not because "we want to expand" but because customers are pushing.
+Foundry is a capital-intensive, deeply cyclical grind and, by conventional logic, should not earn a 10. TSMC's heavy assets are not the same as everyone else's: its capacity is booked by customers first, then built with capital. 2026 capex was raised from USD 52–56 billion to USD 60–64 billion, not because "we want to expand" but because customers are pushing.
 
 By the numbers: 2026Q2 gross margin 67.7%, operating margin about 57%, net margin 55.6%, ROE about 33%. Install a set of equipment, recover the cost within the five-year depreciation period and still keep gross margin above 60% — a return profile with almost no second in manufacturing. Durability matters more: in the 2019 industry downturn its gross margin was 46%, still the highest among global foundries. The business does not lose money at its worst, and at its best it earns RMB 706.56 billion in a single quarter, so it gets full marks.
 
 ## Gate three: moat — 10/10
 
-Process leadership is an outcome, not a cause. Three things cause it: R&D and capex of about USD 40 billion a year, data accumulated along the yield learning curve, and the trust that lets customers hand over their most expensive chips. All three compound, and a challenger must close all three gaps at once.
+Process leadership is an outcome, not a cause. It rests on three things: R&D and capex of about USD 40 billion a year, data accumulated along the yield learning curve, and the trust that lets customers hand over their most expensive chips. All three compound, and a challenger must close all three gaps at once.
 
-The evidence sits in the customer list: Apple's A series and M series, Nvidia's Rubin generation, AMD's MI series — every launch is at TSMC. Samsung's 2nm is already in volume production, but it cannot win Nvidia's main training-card orders; Intel's 18A has US government backing yet still lacks scale and outside customer trust. The hardest part of the moat is switching cost: an advanced-process chip takes 12–18 months from design to volume production, and changing foundries means redoing the entire validation chain — no customer takes that risk during ramp.
+The customer list is the evidence: Apple's A series and M series, Nvidia's Rubin generation, AMD's MI series — every launch runs at TSMC. Samsung's 2nm is already in volume production but cannot win Nvidia's main training-card orders; Intel's 18A has US government backing yet still lacks scale and outside customer trust. The hardest part of the moat is switching cost: an advanced-process chip takes 12–18 months from design to volume production, and changing foundries means redoing the entire validation chain — no customer takes that risk during ramp.
 
 ## Gate 4: Management — 9/10
 
@@ -54,7 +54,7 @@ Both are reasonable, but neither leaves room for error. More important is the di
 
 ## Level six: Discipline — 7/10
 
-TSMC is one of the easiest companies to verify: it reports consolidated revenue around the 10th of each month, guides to three items—revenue, gross margin and capex—on every quarterly earnings call, and CoWoS capacity can be corroborated from equipment suppliers' order books. The thesis rests on numbers, not narrative.
+TSMC is among the easiest companies to verify: it reports consolidated revenue around the 10th of each month, guides to three items—revenue, gross margin and capex—on every quarterly earnings call, and CoWoS capacity can be corroborated from equipment suppliers' order books. The thesis rests on numbers, not narrative.
 
 That suits holders but penalises anyone trying to profit from an information edge—the market gets the data at the same time you do, so excess returns can only come from judging where we are in the cycle. The same point is where it loses marks: verification metrics this clear mean everyone is watching the entry point, and a price below 2,000 may need a genuine piece of bad news to materialise. The discipline test here is not the company—it is whether you can wait.
 
@@ -62,11 +62,11 @@ That suits holders but penalises anyone trying to profit from an information edg
 
 The structure is typical: business 29/30, price 5/10, discipline 7/10. That is not a score for "the company has several hard flaws" but for "the company is fine, the price is the problem."
 
-The approach follows: those already holding stay put, since there is no reason to sell an asset that can still grow 18% in 2027 with gross margin holding at 60%; those with no position should not chase RMB 2,410 and should wait for below RMB 2,000 (about 19x 2026E P/E) or for a signal that gross margin has bottomed.The difference between these two waits: the former waits for price, the latter waits for bad news.The latter is more reliable, because when bad news arrives, the market usually hits the price first and revises expectations afterward.
+The approach follows. Those already holding stay put: there is no reason to sell an asset that can still grow 18% in 2027 with gross margin holding at 60%. Those with no position should not chase RMB 2,410 and should instead wait for below RMB 2,000 (about 19x 2026E P/E) or for a signal that gross margin has bottomed.The difference between these two waits: the former waits for price, the latter waits for bad news.The latter is more reliable, because when bad news arrives, the market usually hits the price first and revises expectations afterward.
 
 ## Sources
 
-- TSMC Q2 2026 Earnings Conference: Presentation and Press Release (2026/07/16)
+- TSMC Q2 2026 Earnings Call: Presentation and Press Release (2026/07/16)
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)

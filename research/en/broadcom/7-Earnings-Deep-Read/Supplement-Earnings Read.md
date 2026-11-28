@@ -2,7 +2,7 @@
 
 - Research date：2026/10/02
 - Price：355.14 USD
-- Market cap：About USD 1.69 trillion (rough estimate on 4.77 billion shares)
+- Market cap：Roughly USD 1.69 trillion (based on 4.77 billion shares)
 
 ## Notes
 
@@ -39,7 +39,7 @@ Broadcom FY26Q3 results and earnings call (2026/09/02), quarter ended 2026/08/02
 | Fixed-rate debt | 59,600 | Notes to financial statements, long-term |
 | Interest coverage | Around 25x | Rough estimate, see m02 |
 
-> Free cash flow of 13,670 and fixed-rate debt of 59,600 are as disclosed in the financial statements; operating cash flow, capex, dividend payments and interest coverage are rough estimates.
+> Free cash flow of 13,670 and fixed-rate debt of 59,600 are as disclosed in the financial statements; operating cash flow, capex, dividend payments and interest coverage are estimates.
 
 ## Segment and customer mix (FY26Q3)
 
@@ -56,11 +56,11 @@ Broadcom FY26Q3 results and earnings call (2026/09/02), quarter ended 2026/08/02
 
 Total revenue USD 29.591 billion, +86% YoY, split as follows: AI semiconductor USD 16.7 billion (+221%), non-AI semiconductor USD 4.14 billion (+4.05%), infrastructure software USD 8.751 billion (+30.1%).
 
-Taken together, the message is clear: Broadcom now has only one leg running. Non-AI semiconductor is essentially flat, software holds 30% on VMware price hikes and subscription conversion, and all remaining incremental growth comes from AI. Of the USD 13.68 billion revenue increase, AI contributed USD 11.5 billion, or 84%.
+The message is clear: Broadcom now has only one leg running. Non-AI semiconductor is essentially flat, software holds 30% on VMware price hikes and subscription conversion, and all remaining incremental growth comes from AI. Of the USD 13.68 billion revenue increase, AI contributed USD 11.5 billion, or 84%.
 
 AI itself is splitting: XPU USD 12.19 billion (73%), AI networking USD 4.51 billion (27%). XPU is custom silicon with only six customers; networking chips sell to virtually everyone building AI data centers, with a more dispersed customer base and stronger cyclicality. The higher XPU's share, the more concentrated revenue and the lower gross margin—deteriorating on both fronts at once.
 
-## Layer two: gross margin — a 5-point decline in a year reflects structural pressure, not the cycle
+## Layer two: gross margin — a 5-point decline in a year points to structural pressure, not the cycle
 
 Non-GAAP gross margin 75.0%, down 2.1pct QoQ; GAAP 69%. The four-quarter trajectory: FY25Q4 78%, FY26Q2 77.1%, FY26Q3 75.0%, FY26Q4 guidance 73%.
 
@@ -70,17 +70,17 @@ Can this trend reverse? No. FY27 AI revenue guidance is USD 115 billion, double 
 
 ## Tier 3: costs and profit — a 55% net margin is the best on record
 
-Non-GAAP net income came in at USD 16.372 billion, up 95% YoY, for a net margin of 55.3%, 2.5 percentage points above the same period last year. Gross margin is falling while net margin is rising, and the reason is that the expense ratio is falling faster than gross margin.
+Non-GAAP net income was USD 16.372 billion, up 95% YoY, implying a 55.3% net margin, 2.5 percentage points above the prior-year period. Gross margin is declining while net margin is expanding, because the expense ratio is falling faster than gross margin.
 
-Broadcom's cost structure is very light: the R&D expense ratio has long been 9%–10% and SG&A 2%–3%, because it has only a few dozen customers and does not need a large sales force. Cutting costs after acquisitions is Hock Tan's signature move, and the expense ratio fell further after the VMware integration.
+Broadcom's cost structure is unusually light: the R&D expense ratio has long run at 9%–10% and SG&A at 2%–3%, reflecting a customer base of only a few dozen names that requires no large sales force. Cutting costs post-acquisition is Hock Tan's signature move, and the expense ratio fell further after the VMware integration.
 
-Two things need flagging, however. First, GAAP net income was 13.1 billion, up 216% YoY, far faster than the 95% Non-GAAP growth; the gap between the two is only 3.27 billion, indicating that the amortization burden is lightening and may also include one-off items that the financial statements do not separately disclose. Second, the 55% net margin is on a Non-GAAP basis, excluding stock-based compensation and acquisition amortization; on a GAAP basis it is 44.3%. Using the former for valuation is industry practice, but the latter must not be forgotten.
+Two points warrant flagging. First, GAAP net income was 13.1 billion, up 216% YoY, far outpacing the 95% Non-GAAP growth; the gap between the two is only 3.27 billion, indicating that the amortization burden is lightening and may also include one-off items not separately disclosed in the financial statements. Second, the 55% net margin is on a Non-GAAP basis, excluding stock-based compensation and acquisition amortization; on a GAAP basis it is 44.3%. Valuing the stock on the former is industry practice, but the latter must not be forgotten.
 
 ## Tier 4: Cash flow and balance sheet — strong cash generation, but conversion is falling
 
-Quarterly free cash flow of USD 13.67 billion, or roughly USD 52 billion annualized, equates to a 3.1% FCF yield on a USD 1.69 trillion market cap. With the dividend yield at 0.66%, the company retains most of its cash to pay down debt and buy back stock.
+Free cash flow of USD 13.67 billion for the quarter — roughly USD 52 billion annualized — equates to a 3.1% FCF yield on a USD 1.69 trillion market cap. With the dividend yield at 0.66%, the company retains most of its cash to pay down debt and buy back stock.
 
-The flaw lies in conversion: FCF/Non-GAAP net income of 0.83, down from last quarter. The reason: AI revenue rose 54% QoQ, and receivables and inventory expanded in tandem — a meaningful portion of revenue recognized this quarter has not yet been collected, while the company pre-builds inventory for next quarter's USD 21.7 billion of AI shipments.
+The flaw lies in conversion: FCF/Non-GAAP net income of 0.83, down from last quarter. The reason: AI revenue rose 54% QoQ, and receivables and inventory expanded in tandem. A meaningful portion of revenue recognized this quarter has not yet been collected, and the company is pre-building inventory for next quarter's USD 21.7 billion of AI shipments.
 
 The on-balance-sheet picture is clean: USD 59.6 billion of fixed-rate debt, long maturities, 25x interest coverage, half of it repayable within three years. Off-balance-sheet is another matter: the financing platform built for AI customers, size undisclosed, which BofA estimates could accumulate USD 370 billion of senior debt by mid-2029. That sentence is the only item in the entire report that cannot be quantified yet could change the conclusion.
 
@@ -114,5 +114,5 @@ Three things to check every quarter: - Whether gross margin can stop falling nea
 - Yicai: Broadcom guides AI revenue to double for a second straight fiscal year, yet the stock closed lower (2026/09/03)
 - Sinolink Securities reiterates Buy on Broadcom (2026/09/04)
 - Understanding the AI Era: "Broadcom's AI Chip Orders Surge, So Why Does the Stock Keep Falling" (2026/09/16)
-- Securities Star, "Revenue Surges 86%, AI Revenue Up 221%, So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
+- Securities Star, "Revenue Surges 86%, AI Revenue Up 221% — So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
 - Share price vs. 52-week range: batchdata daily data (as of the October 2, 2026 close)

@@ -12,19 +12,19 @@ Shareholding and compensation figures are approximate, based on the 2025 proxy s
 
 | Name | Position | Holding (approx.) | Compensation structure | Resume highlights |
 |---|---|---|---|---|
-| Lisa Su | Chairman, President and CEO | About 4 million shares (including unvested RSUs, rough estimate) | Equity-dominated, with total compensation for fiscal 2025 in the USD 30 million range | MIT PhD in electrical engineering; prior roles at TI, IBM (Cell processor) and Freescale; joined AMD in 2012 and became CEO in October 2014 |
+| Lisa Su | Chairman, President and CEO | About 4 million shares (including unvested RSUs, rough estimate) | Equity-dominated, with total compensation for fiscal 2025 in the USD 30 million range | MIT PhD in electrical engineering; prior roles at TI, IBM (Cell processor) and Freescale; joined AMD in 2012, became CEO in October 2014 |
 | Hu Zhengming, Jean Hu | Executive Vice President and CFO | Approximately 0.4 million shares (rough estimate) | Cash + equity | Former Marvell CFO and Broadcom finance executive; joined in 2023, led ZT Systems integration and capital structure |
-| Mark Papermaster | Executive Vice President and CTO | Approximately 0.8 million shares (rough estimate) | Cash + equity | Former Apple iPhone hardware lead and former Cisco engineer; joined in 2011 and served as technical lead for the Zen architecture and chiplet strategy |
-| Forrest Norrod | Executive Vice President, Data Center Business Unit | Approximately 600,000 shares (rough estimate) | Cash + equity + performance shares | Veteran of Dell's server business, joined in 2014 and has run both the EPYC and Instinct product lines |
-| John Caldwell | Lead Independent Director | — | Director's fee + equity | Former Visa executive; sits on the board's audit and governance committee |
+| Mark Papermaster | Executive Vice President and CTO | Approximately 0.8 million shares (rough estimate) | Cash + equity | Former Apple iPhone hardware lead and former Cisco engineer; joined in 2011, serving as technical lead for the Zen architecture and chiplet strategy |
+| Forrest Norrod | Executive Vice President, Data Center Business Unit | Approximately 600,000 shares (rough estimate) | Cash + equity + performance shares | A Dell server business veteran who joined in 2014 and has run both the EPYC and Instinct product lines |
+| John Caldwell | Lead Independent Director | — | Director's fee + equity | Former Visa executive; member of the board's audit and governance committee |
 
 > Shareholding and compensation figures are approximate, based on public proxy-statement data (2025 proxy; the 2026 proxy has not yet been released). They are labelled "rough estimate" and should not be cited as precise data. Biographical details are drawn from company IR pages and public reports.
 
-## The takeover hand: RMB 2.3 billion in cash, share price at USD 3
+## The takeover bid: RMB 2.3 billion in cash, with the share price at USD 3
 
-In October 2014, AMD stood on the brink of collapse. Revenue was USD 5.5 billion, the company had posted three consecutive years of losses, cash of USD 2.3 billion sat against USD 2 billion of debt, Intel had squeezed its x86 share below 10%, and its server share was in the single digits. The board cycled through three CEOs before finally choosing an internal technologist — Lisa Su, then COO.
+By October 2014 AMD stood on the brink of collapse. Revenue was USD 5.5 billion, the company had posted three consecutive years of losses, and cash of USD 2.3 billion sat against USD 2 billion of debt. Intel had squeezed its x86 share below 10%, and its server share was in the single digits. The board cycled through three CEOs before finally choosing an internal technologist — Lisa Su, then COO.
 
-Her first move was not to launch new products but to cut product lines: mobile chips, tablet chips and low-end APUs were all discontinued, with resources concentrated on the Zen architecture and servers. The second was to sell off manufacturing — in 2016 the packaging and testing plant went to Tongfu Microelectronics, and all wafer production was handed to GlobalFoundries and TSMC. The third was the 2017 Zen launch, which used chiplets to sidestep process-node disadvantages.
+Her first move was not to launch new products but to cut product lines, discontinuing mobile chips, tablet chips and low-end APUs and concentrating resources on the Zen architecture and servers. The second was to sell off manufacturing: in 2016 the packaging and testing plant went to Tongfu Microelectronics, and all wafer production was handed to GlobalFoundries and TSMC. The third was the 2017 Zen launch, which used chiplets to sidestep process-node disadvantages.
 
 The results are quantifiable: server CPU share rose from 1% in 2017 to more than 30% in 2026, while data center revenue went from USD 1.5 billion in 2019 to a 2026 annualized USD 27 billion. This is not luck — it is three correct strategic trade-offs.
 
@@ -34,19 +34,19 @@ Only five major moves in twelve years, each with a clear rationale:
 
 - 2016: Sold the packaging and testing plant to Tongfu Microelectronics in exchange for a long-term capacity agreement — the first step toward an asset-light model.
 
-- February 2022: All-stock acquisition of Xilinx for USD 49 billion. Gained FPGA, adaptive computing and a stable revenue stream from defense and communications, while expanding share count from 1.2 billion shares to 1.6 billion shares.
+- February 2022: All-stock acquisition of Xilinx for USD 49 billion. Added FPGA, adaptive computing and a stable revenue stream from defense and communications, while expanding the share count from 1.2 billion to 1.6 billion shares.
 
-- 2022: Acquired Pensando for USD 1.9 billion, gaining DPU and SmartNIC to complete the data center networking stack.
+- 2022: Acquired Pensando for USD 1.9 billion, adding DPU and SmartNIC to complete the data center networking stack.
 
 - 2024: Acquired Silo AI (a Finnish model team) for USD 665 million to bolster software and model adaptation capabilities.
 
-- 2025: Acquired ZT Systems for USD 4.9 billion, gaining rack-level system integration capability, then sold the manufacturing portion to Sanmina — retaining only design and integration. This deal is the precondition for on-time delivery of Helios racks.
+- 2025: Acquired ZT Systems for USD 4.9 billion, gaining rack-level system integration capability, then sold the manufacturing portion to Sanmina — retaining only design and integration. The deal is the precondition for on-time delivery of Helios racks.
 
 Dividends: zero. Buybacks: yes, but only large enough to offset equity incentive dilution, not a value-return tool. This is not in the same league as Nvidia (USD 26 billion returned in a single quarter of 2026). For a company still in expansion, this is reasonable; for a company at 125x P/E, it means shareholder returns depend entirely on the share price.
 
 Two deals warrant a question mark. ZT Systems' USD 4.9 billion bought "system integration capability," but the scarcity of that capability is declining — Dell, Hon Hai and Wistron can all build racks. Silo AI's USD 665 million bought a team, not a product. Neither deal is wrong, but neither was a must-buy.
 
-## Integrity and governance: no scandals, but structural issues
+## Integrity and governance: clean record, but structural concerns
 
 No accounting blemishes: no restatement, no SEC investigation, no substantive allegations from short sellers. Related-party transactions are clean, and the share of executive pay tied to performance is reasonable. That is not a given in semis—several companies ran into revenue recognition problems over the same period.
 
@@ -68,4 +68,4 @@ The metrics to watch are simple: whether the next 8-K discloses a COO or Preside
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

@@ -2,11 +2,11 @@
 
 - Research date：2026/09/04
 - Price：87.4 CNY
-- Market cap：RMB 796.8 billion market cap (91.17 billion total shares, A+H)
+- Market cap：Market cap RMB 796.8bn (91.17bn total shares, A+H)
 
 ## Notes
 
-This is a full 12-chapter sell-side research report. Financials: 2026 interim report (2026/08/28) and 2025 annual report (2026/03/28); share prices: A-share daily data through 2026/09/04, H-share through 2026/08/28; industry growth and competitive data from sell-side interim results reviews and public reports. Earnings forecasts and the target price are estimates of this report and do not constitute company guidance; 2026E/2027E are hypothetical projections, with EPS diluted on 9.117 billion shares. All derived/back-calculated values are flagged in the body text and table notes.
+Basis: full 12-chapter sell-side report. Financials from the 2026 interim report (2026/08/28) and 2025 annual report (2026/03/28); A-share prices are daily data through 2026/09/04, H-share through 2026/08/28; industry growth and competitive data are drawn from sell-side interim results reviews and public reports. Earnings forecasts and the target price are estimates of this report, not company guidance; 2026E/2027E are hypothetical projections, with EPS diluted on 9.117 billion shares. All derived and back-calculated values are flagged in the body text and table notes.
 
 ## Financial summary (RMB billion)
 
@@ -35,11 +35,11 @@ This is a full 12-chapter sell-side research report. Financials: 2026 interim re
 | EPS (RMB) | 3.58 | Approximately 3.02 | Approximately 3.73 |
 | P/E (RMB 87.4) | 24x | 29x | 23x |
 
-> 2025A net profit is as disclosed in the annual report; EPS is diluted on 9.117 billion shares. 2026E assumes H2 net profit of RMB 15.2 billion, with Q3 and Q4 improving sequentially but still declining YoY; 2027E assumes the domestic business stops declining, overseas growth slows to below 50% and the R&D expense ratio rebounds to 7%. These are estimates of this report, not company guidance.
+> 2025A net profit is as disclosed in the annual report; EPS is diluted on 9.117 billion shares. For 2026E we assume H2 net profit of RMB 15.2 billion, with Q3 and Q4 improving sequentially but still down YoY; 2027E assumes the domestic business stops declining, overseas growth slows to below 50% and the R&D expense ratio rebounds to 7%. These are our estimates, not company guidance.
 
 ## Chapter 1 Company Overview
 
-BYD Company Limited: A-share 002594 (SZSE Main Board), H-share 1211 (HKEX), total share capital 9.117 billion shares (A+H combined). The A-share closed at RMB 87.4 on 2026/09/04, implying a market cap of RMB 796.8 billion; the H-share closed at HKD 91.95 on 28 August, a market cap of HKD 838.3 billion.
+BYD Company Limited: A-share 002594 (SZSE Main Board), H-share 1211 (HKEX); total share capital 9.117 billion shares (A+H combined). The A-share closed at RMB 87.4 on 2026/09/04, implying a market cap of RMB 796.8 billion; the H-share closed at HKD 91.95 on 28 August, a market cap of HKD 838.3 billion.
 
 Two segments: automobiles and related products (2026H1 revenue RMB 275.3 billion, 79.8%) and handset components and assembly, etc. (mainly BYD Electronics, derived at roughly RMB 69.7 billion, 20.2%). Automotive spans five brands — Dynasty, Ocean, Fang Cheng Bao, Denza and Yangwang — covering the RMB 80,000 to RMB 1 million price band, and achieves vertical self-supply of batteries, motors, electronic controls and power semiconductors through FinDreams Battery, FinDreams Powertrain and BYD Semiconductor.
 
@@ -51,19 +51,19 @@ Governance strengths: audit opinions have been standard unqualified in all years
 
 ## Chapter 2 Industry Analysis
 
-China's new-energy passenger vehicle wholesale volume rose 7.3% YoY in 2026H1, with penetration exceeding 50%. This marks the industry's shift from an incremental phase of "replacing fuel vehicles" to a stock phase of "replacing each other." The most direct evidence of this shift is growth slowing from above 30% in 2023–2024 to the single digits.
+China's new-energy passenger vehicle (NEV) wholesale volume rose 7.3% YoY in 2026H1, with penetration exceeding 50%. The industry is shifting from an incremental phase of "replacing fuel vehicles" to a stock phase of "replacing each other." The clearest evidence: growth has slowed from above 30% in 2023–2024 to the single digits.
 
-Stock competition brings three consequences: normalized price wars (industry net margin below 3%), slow consolidation (autos have brand and channel stickiness, slower than solar), and overseas expansion as the only source of growth (export growth at major automakers generally above 50% in 2026H1).
+Stock competition has three consequences: price wars become the norm (industry net margin below 3%); consolidation is slow (autos carry brand and channel stickiness, unlike solar); and overseas expansion is the only source of growth (export growth at major automakers generally above 50% in 2026H1).
 
-Compare China's home appliance path from 2005 to 2015: after penetration passed 50%, the sector went through roughly a decade of price wars, ending with two leaders holding more than 60% share and net margins of 8%–10%, while the valuation center fell from 40x to 10x. Autos will most likely follow the same path, only over a longer period.
+China's home appliance sector from 2005 to 2015 offers a parallel: once penetration passed 50%, it endured roughly a decade of price wars that ended with two leaders holding more than 60% share and net margins of 8%–10%, while the valuation centre fell from 40x to 10x. Autos will most likely follow the same path, only over a longer period.
 
-Supply-demand gap: domestic new-energy passenger vehicle capacity utilization is estimated at 60%–70% in 2026, while capacity under construction is still rising. At this ratio, price wars will run at least two more years, until second-tier capacity exits in a substantive way.
+Supply-demand gap: domestic NEV passenger vehicle capacity utilisation is estimated at 60%–70% in 2026, while capacity under construction is still rising. At this ratio, price wars will run at least two more years, until second-tier capacity exits in a substantive way.
 
-By region, Southeast Asia contributes volume, Europe contributes profit, and Latin America contributes growth. The imbalance among the three (Europe's share is too low) is one reason its profit margin cannot rise.
+By region, Southeast Asia contributes volume, Europe contributes profit and Latin America contributes growth. The imbalance among the three (Europe's share is too low) is one reason its profit margin cannot rise.
 
 ## Chapter 3 Business model
 
-The core is vertical integration: battery self-supply above 80%, in-house IGBT/SiC, in-house tooling, in-house vehicle assembly. That delivers per-vehicle cost 10%–15% below rivals — on a RMB 150,000 vehicle carrying RMB 50,000 of battery cost at a 20%–24% cell gross margin, self-supply alone saves RMB 10,000–12,000.
+The core is vertical integration: over 80% battery self-supply, in-house IGBT/SiC, in-house tooling, in-house vehicle assembly. That delivers per-vehicle cost 10%–15% below rivals — on a RMB 150,000 vehicle carrying RMB 50,000 of battery cost at a 20%–24% cell gross margin, self-supply alone saves RMB 10,000–12,000.
 
 Revenue comes from two markets with entirely different logic: domestic (RMB 145.6 billion, -33.6%) is price-sensitive, trading value for volume; overseas (RMB 129.5 billion, +55.8%) is supply-scarce, where "the only one with cars in stock, after-sales service and a local plant" commands a premium.
 
@@ -89,7 +89,7 @@ An easily overlooked positive: 2026H1 net profit per vehicle recovered from RMB 
 
 Wang Chuanfu (Chairman and President, born 1966) holds about 18%. He founded the company in 1995 and entered vehicle manufacturing in 2003. His technology calls have an excellent record: Blade Battery (2020), DM-i (2021), e-Platform and flash charging (2024) all preceded the industry.
 
-Capital allocation: mainly organic capacity expansion, with very few acquisitions (Qinchuan Automobile in 2003 is the only major vehicle acquisition); an H-share placement of about HKD 29.9 billion in 2021; dividend payout has long been 20%–30%, leaving shareholder returns thin.R&D expense fell 21.2% in 2026H1, the first clear signal of short-termism.
+Capital allocation has centred on organic capacity expansion, with very few acquisitions (Qinchuan Automobile in 2003 is the only major vehicle acquisition), an H-share placement of about HKD 29.9 billion in 2021, and a dividend payout that has long sat at 20%–30%, leaving shareholder returns thin.R&D expense fell 21.2% in 2026H1, the first clear signal of short-termism.
 
 Governance: audit opinions have been standard unqualified every year, with no record of controlling-shareholder fund appropriation. Two blemishes — Great Wall's public emissions complaint in May 2023 and labor disputes during construction of the Brazil plant in late 2024 — neither involves financial authenticity.Succession arrangements remain undisclosed, and strategic decisions are highly concentrated in the founder, a valuation discount factor.
 
@@ -99,7 +99,7 @@ Governance versus peers:BYD's disclosure density exceeds that of most private au
 
 ## Chapter 6 Growth Drivers
 
-Driver 1: Overseas capacity comes online. Thailand 150,000 units is already in production; Brazil 150,000 units (production started July 2025, planned 300,000); Hungary 150,000 units (production in 2026); Uzbekistan 300,000 units — over 750,000 units in total. This is the only way around tariffs and the main source of profit in 2027.
+Driver 1: Overseas capacity comes online. Thailand (150,000 units) is already in production; Brazil (150,000 units, production started July 2025, planned 300,000); Hungary (150,000 units, production in 2026); Uzbekistan (300,000 units) — over 750,000 units in total. This is the only way around tariffs and the main source of profit in 2027.
 
 Driver 2: Export mix upgrades. 2026H1 exports reached 792,000 units (+67.8%), 43.8% of sales; overseas auto revenue accounts for 47.1% of the total, with gross margin above the domestic business. Europe, Southeast Asia and Latin America are advancing in parallel.
 
@@ -155,7 +155,7 @@ Forecast logic in one sentence: 2026 is the “bottom year”, 2027 the “recov
 
 ## Chapter 10 Valuation
 
-Methodology: based on 2027E net profit, applying a 20–27x P/E (the lower half of its 2023–2025 historical range of 20–30x), divided by 9.117 billion shares.
+Methodology: 2027E net profit, applying a 20–27x P/E (the lower half of the 2023–2025 historical range of 20–30x), divided by 9.117 billion shares.
 
 Bear case RMB 55 (RMB 25 billion × 20x): continued domestic share loss, a prolonged price war, export growth slowing below 20%. Base case RMB 90 (RMB 34 billion × 24x): domestic decline halts, overseas sustains above 50% growth. Bull case RMB 124 (RMB 42 billion × 27x): domestic returns to growth plus Hungary ramp-up.
 
@@ -195,5 +195,5 @@ Information to be added after the report date: Q3 results (late October), Septem
 - Jiemian News, "BYD earned RMB 3.2 billion less in the first half — where did the profit go?" (2026/08/29)
 - Sina Finance / Broker Research Report: "BYD 2026 Interim Results Review: Domestic Demand Recovers After Pressure, Exports Boom, 2Q26 Per-Vehicle Profit Up Sharply" (2026/08/29)
 - Securities Star, "BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead" (2026/08/27)
-- BYD 2025 annual report: net profit RMB 32.62 billion, -18.97% YoY (disclosed 2026/03/28)
+- BYD FY25: net profit RMB 32.62bn, -18.97% YoY (disclosed 28 March 2026)
 - Share price vs 52-week range: A-share daily data as of the 4 September 2026 close (52-week high RMB 110.63, low RMB 77.84)

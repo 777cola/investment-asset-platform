@@ -19,13 +19,13 @@
 | Kuaishou 01024 | 1,200 | +1.4% | 51.6% | Around 10–13x | Approximately 10% |
 | Baidu 09888 | Approximately 3,000 | Single digits | About 50% | 13.3x (2.8x ex-cash) | About 8% |
 
-> The 1-year forward P/E and ex-cash P/E are sourced from Citi's China Internet valuation report dated 2026/06/28. Tencent's revenue and gross margin are reported 2026Q2 figures; Kuaishou's are also for 2026Q2 (RMB 35.535 billion, +1.4%, gross margin 51.6%). Growth and gross margin for the remaining companies are range estimates drawn from public reports. Market caps are order-of-magnitude figures from a market snapshot rather than closing prices on 8/14, and ROE is a rough calculation.
+> The 1-year forward P/E and ex-cash P/E are taken from Citi's China Internet valuation report dated 2026/06/28. Tencent's revenue and gross margin are 2026Q2 reported figures; Kuaishou's are also for 2026Q2 (RMB 35.535 billion, +1.4%, gross margin 51.6%). Growth and gross margin for the remaining companies are range estimates drawn from public reports. Market caps are order-of-magnitude figures from a market snapshot rather than closing prices on 8/14, and ROE is a rough calculation.
 
 ## First-round screen: can it be bought at all?
 
-The first screen asks whether the business is understandable and whether it makes money. Five of the six pass: Tencent, Alibaba, NetEase, Kuaishou and Baidu are all profitable. Meituan's margins were squeezed thin in the local-services subsidy war, distorting its P/E, so it is screened out first — not because the company is bad, but because at this price it cannot be valued on P/E.
+The first screen tests whether the business is understandable and whether it makes money. Five of the six pass: Tencent, Alibaba, NetEase, Kuaishou and Baidu are all profitable. Meituan's margins were squeezed thin in the local-services subsidy war, distorting its P/E, so it is screened out first — not because the company is bad, but because at this price it cannot be valued on P/E.
 
-The five that remain share one trait: they own their traffic. That matters in 2026, with traffic costs rising and companies lacking proprietary traffic — pure agencies, pure e-commerce operators — being squeezed hardest.
+The five that remain share one trait: they own their traffic. That matters in 2026, as traffic costs rise and companies without proprietary traffic — pure agencies, pure e-commerce operators — come under the heaviest pressure.
 
 ## Round two: scoring on growth, gross margin and valuation
 
@@ -35,7 +35,7 @@ Of the five, only Tencent delivers double-digit growth, and only Tencent posts a
 
 ## Initial screen exclusions, explained one by one
 
-Alibaba: As cheap as Tencent on valuation, but its growth engine is cloud, and cloud capex came earlier and heavier than at Tencent. Buying Alibaba means buying a "cloud re-rating" — higher payoff, lower certainty. NetEase: 60% gross margin is good, but revenue is growing in the single digits and the product line is thin (one old game contributes the bulk), making it a "high-dividend value stock," not a "growth-recovery stock."
+Alibaba: As cheap as Tencent on valuation, but its growth engine is cloud, and cloud capex came earlier and heavier than at Tencent. Buying Alibaba means buying a "cloud re-rating" — higher payoff, lower certainty. NetEase: A 60% gross margin is good, but revenue is growing in the single digits and the product line is thin (one old game contributes the bulk), making it a "high-dividend value stock," not a "growth-recovery stock."
 
 Meituan: The subsidy war in local services is not over, and profit is unpredictable. Kuaishou: Revenue +1.4%, and the AI business (Kling) is too small a share to support the valuation. Baidu: A 2.8x P/E after deducting cash shows the market believes the core business is shrinking; it carries the greatest transformation uncertainty.
 
@@ -47,11 +47,11 @@ Why not Alibaba? Because Alibaba's problem is "how long before cloud can support
 
 ## A note beyond the funnel: why not buy the cheaper one
 
-NetEase trades at 8x ex-cash and Baidu at 2.8x ex-cash, both cheaper than Tencent. But they are cheap because they have "no growth" — the 108x cheapness reflects the market pricing in "no future growth", not a mispricing.
+NetEase trades at 8x ex-cash and Baidu at 2.8x ex-cash, both cheaper than Tencent. But they are cheap because they have "no growth": the 108x cheapness reflects the market pricing in "no future growth", not a mispricing.
 
 Tencent's 13x cheapness reflects the market pricing in "future growth but negative cash this year". The two kinds of cheapness differ in nature: the former is the classic shape of a value trap, the latter the classic shape of a cyclical mismatch. This is the final layer of the funnel — what you buy is not the cheapest, but the one whose "reason for being cheap will disappear".
 
-## One overlooked dimension: who delivers the highest shareholder returns
+## One overlooked dimension is who delivers the highest shareholder returns
 
 Tencent: HKD 80 billion of buybacks in 2025 plus RMB 41.6 billion of dividends, about RMB 115 billion in total, or 3.1% of market cap. Alibaba: buybacks are also large, but it is simultaneously committing heavy capital to cloud. NetEase: high payout ratio, but low growth. Meituan and Kuaishou: limited buybacks, cash reserved for competitive battles. Baidu: buybacks support valuation, but the core business is shrinking.
 
@@ -59,9 +59,9 @@ Tencent stands out by doing three things at once — buybacks, dividends and lar
 
 ## Boundaries of the funnel method
 
-The funnel misses two types of company: 1) those not yet profitable but operating in an excellent sector (e.g., pure AI application companies), which have no P/E comparables; 2) those at the bottom of a cycle with temporarily distorted profits (e.g., Meituan today), where neither P/E nor gross margin reflects the norm.
+The funnel excludes two types of company: 1) those not yet profitable but operating in an excellent sector (e.g., pure AI application companies), which have no P/E comparables; 2) those at the bottom of a cycle with temporarily distorted profits (e.g., Meituan today), where neither P/E nor gross margin reflects the norm.
 
-The funnel's conclusion therefore answers only "which one to buy at this price level," not "which company is best." Tencent winning here does not make it best on every dimension—it trails ByteDance in AI model capability and Alibaba in cloud. It wins because all three metrics qualify and the reason it is cheap will disappear.
+Its conclusion therefore answers only "which one to buy at this price level," not "which company is best." Tencent winning here does not make it best on every dimension—it trails ByteDance in AI model capability and Alibaba in cloud. It wins because all three metrics qualify and the reason it is cheap will disappear.
 
 ## Sources
 

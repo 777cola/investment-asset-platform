@@ -20,7 +20,7 @@ This report is point-in-time research as of November 2, 2026; all data reflect i
 | Capital expenditure | 34,910 | +85.6% | 140,000 | 160,000 |
 | Free cash flow | -2,120 | Turns negative | Approximately -5,000 | Approximately 5,000 |
 
-> 2026E revenue of 181,708 for the first three quarters plus a Q4 guidance midpoint of 74,500; 2027E is our own assumption in this report (revenue +15%, capex RMB 160 billion). Adjusted EPS is an estimate, not company guidance.
+> 2026E revenue comprises 181,708 for the first three quarters plus a Q4 guidance midpoint of 74,500. 2027E is our own assumption in this report (revenue +15%, capex RMB 160 billion). Adjusted EPS is an estimate, not company guidance.
 
 ## Earnings Forecasts and Valuation (Report Assumptions)
 
@@ -30,7 +30,7 @@ This report is point-in-time research as of November 2, 2026; all data reflect i
 | 2027E | 2,946 | +15.0% | 28 | 22x |
 | 2028E | 3,358 | +14.0% | 32 | 19x |
 
-> 2027 EPS is slightly below 2026 as depreciation begins to be recognised alongside 6% equity dilution — a core assumption of this report. 2028 assumes capex peaks and depreciation is absorbed by revenue.
+> 2027 EPS is slightly below 2026, as depreciation begins to be recognised alongside 6% equity dilution — a core assumption of this report. 2028 assumes capex peaks and revenue absorbs depreciation.
 
 ## Three-scenario valuation
 
@@ -69,7 +69,7 @@ Scale forecast: the three combined are at USD 658.8 billion annualized; at an 8%
 
 Wholesale attention: users consume it free, and the platform auctions impressions to advertisers. In 2026Q3 impressions rose 10% and unit price rose 14%, marking two consecutive quarters of gains in both volume and price. Gross margin was 79.3%, with marginal cost near zero.
 
-Muse is the second monetisation leg: the free tier grants roughly 100 million tokens per week, paid tiers cost USD 20/100 per month plus a transaction commission. It reached 10 million accounts within 40 days of launch, with daily actives at 25%, but cost per user runs at about USD 37 per month, so unit economics remain negative.
+Muse is the second monetisation leg: the free tier grants roughly 100 million tokens per week, while paid tiers cost USD 20/100 per month plus a transaction commission. It reached 10 million accounts within 40 days of launch, with daily actives at 25%, but cost per user runs at about USD 37 per month, so unit economics remain negative.
 
 Revenue decomposes into a product: daily actives × impressions per user × price per thousand impressions. In 2026Q3 the three factors moved +3%, +7% and +14% respectively (the 10% impression growth is the product of user count and time spent). Unit price is the only factor still accelerating, and it sits at the core of the margin.
 
@@ -81,21 +81,21 @@ Inventory merits separate mention. Reels monetisation long lagged the feed, and 
 
 ## Chapter 4 Financial Analysis
 
-Revenue was near-perfect: RMB 64.60 billion, +26.1%, with advertising at RMB 63.06 billion, +26.0%. Costs came under pressure: cost of revenue +45.2%, gross margin down from 82.0% to 79.3%, and R&D +32.4%. Profit was distorted by one-off items: a RMB 9.89 billion settlement pushed operating profit down to RMB 12.99 billion (-37%); excluding it, operating profit was RMB 22.88 billion (+11%).
+Revenue was near-flawless at RMB 64.60 billion, +26.1%, with advertising at RMB 63.06 billion, +26.0%. Costs came under pressure: cost of revenue +45.2%, gross margin down from 82.0% to 79.3%, and R&D +32.4%. Profit was distorted by one-offs: a RMB 9.89 billion settlement cut operating profit to RMB 12.99 billion (-37%); excluding it, operating profit was RMB 22.88 billion (+11%).
 
-Cash flow is the only red flag: operating cash flow RMB 32.79 billion, capex RMB 34.91 billion, free cash flow -RMB 2.12 billion. First three quarters capex RMB 83.06 billion, full-year guidance RMB 135–145 billion.
+Cash flow is the sole red flag: operating cash flow RMB 32.79 billion, capex RMB 34.91 billion, free cash flow -RMB 2.12 billion. First three quarters capex RMB 83.06 billion, full-year guidance RMB 135–145 billion.
 
-Earnings quality: adjusted operating margin 35%, flat YoY; GAAP 20%, depressed by the settlement charge. ROE roughly 33% (TTM net profit of about RMB 75 billion ÷ equity of about RMB 225 billion), ROIC roughly above 50%, though the denominator is being pushed up fast by capex.
+Earnings quality: adjusted operating margin 35%, flat YoY; GAAP 20%, depressed by the settlement charge. ROE roughly 33% (TTM net profit of about RMB 75 billion ÷ equity of about RMB 225 billion), ROIC roughly above 50%, though capex is rapidly inflating the denominator.
 
 Debt and liquidity: cash and marketable securities USD 82 billion, interest-bearing debt below cash, plus USD 825 billion of lease and purchase commitments off balance sheet. CDS spreads rose to elevated levels after the results.
 
 By segment: Family of Apps revenue RMB 64.16 billion, contributing almost all profit; Reality Labs revenue RMB 443 million, loss RMB 4.13 billion. In other words, for every 100 of profit earned, 18 is eaten by the hardware division.
 
-Breaking down the negative free cash flow: operating cash flow of RMB 32.79 billion is itself still growing; the problem is entirely on the spending side. Of the RMB 33.94 billion in purchases of property and equipment, about RMB 20 billion is maintenance spend (server replacement, data center upkeep) and about RMB 14 billion is expansion spend (new clusters, new data centers). The maintenance portion cannot stop; the expansion portion can stop—but stopping means exiting the race. That is the real trade-off management faces, and the bill shareholders pay.
+Breaking down the negative free cash flow: operating cash flow of RMB 32.79 billion is itself still growing; the problem sits entirely on the spending side. Of the RMB 33.94 billion in purchases of property and equipment, about RMB 20 billion is maintenance spend (server replacement, data center upkeep) and about RMB 14 billion is expansion spend (new clusters, new data centers). The maintenance portion cannot stop; the expansion portion can stop—but stopping means exiting the race. That is the real trade-off management faces, and the bill shareholders pay.
 
 ## Chapter 5 Management
 
-Zuckerberg holds 13.4% of shares and 60.6% of voting power (as of October 1). On October 21, Meta created a non-voting Class C share, effective January 19, 2027 and distributed 1:1. On October 26, it launched a USD 37.5 billion equity raise — USD 25 billion of common stock priced at USD 625 plus USD 12.5 billion of 6.5% coupon mandatory convertible preferred stock — with an additional USD 60 billion ATM. Repurchases were zero in the first nine months of 2026.
+Zuckerberg holds 13.4% of the shares and 60.6% of voting power (as of October 1). On October 21, Meta created a non-voting Class C share, effective January 19, 2027 and distributed 1:1. On October 26, it launched a USD 37.5 billion equity raise — USD 25 billion of common stock priced at USD 625 plus USD 12.5 billion of 6.5% coupon mandatory convertible preferred stock — alongside an additional USD 60 billion ATM. Repurchases were zero in the first nine months of 2026.
 
 Track record: the mobile transition (2012) succeeded, the short-video defence (2020–2022) succeeded, the metaverse (2021–2026) failed and the efficiency drive (2023) succeeded — three wins and one loss across four major decisions, with strong course-correction.
 
@@ -107,7 +107,7 @@ Two criteria are worth watching: first, whether he is willing to admit error in 
 
 ## Chapter 6 Growth Drivers
 
-Three drivers. First, ad unit pricing, where AI recommendations continue to lift conversion and prices rose 14% in 2026. Second, ad inventory, with Reels and WhatsApp monetisation still penetrating. Third, Muse subscriptions and transaction take rates, which have yet to contribute revenue. The first two are verifiable; the third is an option.
+Three drivers. First, ad unit pricing: AI recommendations continue to lift conversion, and prices rose 14% in 2026. Second, ad inventory, where Reels and WhatsApp monetisation are still penetrating. Third, Muse subscriptions and transaction take rates, which have yet to contribute revenue. The first two are verifiable; the third is an option.
 
 Q4 revenue guidance of USD 73–76 billion, up about +24% YoY at the midpoint, consistent with a mild deceleration slope.
 
@@ -127,7 +127,7 @@ On the time dimension, the short term (1 year) hinges on pressure from TikTok an
 
 ## Chapter 8 Risk factors
 
-First, unclear return on capex: 2027 costs are described only as "significantly increase," with no figure. Second, equity dilution: full issuance of the USD 95 billion financing dilutes about 6%. Third, depreciation squeezes profit: from 2027, annual depreciation rises by USD 23 to 28 billion. Fourth, advertising cyclicality: 97.6% of revenue depends on advertising. Fifth, regulation: changes to teen rules and EU fines. Sixth, gateway substitution: agents become the primary gateway.
+First, unclear return on capex: 2027 costs are guided only as "significantly increase," with no figure. Second, equity dilution: full issuance of the USD 95 billion financing dilutes about 6%. Third, depreciation squeezes profit: from 2027, annual depreciation rises by USD 23 to 28 billion. Fourth, advertising cyclicality: 97.6% of revenue depends on advertising. Fifth, regulation: changes to teen rules and EU fines. Sixth, gateway substitution: agents become the primary gateway.
 
 Sensitivity: every 5 percentage point decline in ad growth cuts 2027 EPS by about USD 2.5 (about 9%); every USD 20 billion increase in capex adds about USD 4 billion to annual depreciation and cuts EPS by about USD 1.2 (about 4%). If both variables turn adverse at once, EPS could fall to USD 22, implying 28x the current price.
 
@@ -147,7 +147,7 @@ Against the sell-side consensus, this report's 2027 EPS of USD 28 is low, with t
 
 ## Chapter 10 Valuation
 
-Method: 2027 EPS × 17–26x P/E. Base case USD 28 × 22x = USD 620; bear case 24 × 17 = 410; bull case 33 × 26 = 860. After 6% dilution, base case is about USD 580.
+Method: 2027 EPS × 17–26x P/E. Base case USD 28 × 22x = USD 620; bear case 24 × 17 = 410; bull case 33 × 26 = 860. After 6% dilution, the base case is about USD 580.
 
 No DCF: free cash flow is negative and any DCF rests on post-2029 assumptions. P/S has limited reference value given how much capital structures differ.
 
@@ -173,19 +173,19 @@ Advice for long-term capital: if the holding period is over five years, start bu
 
 ## Chapter 12 Appendix
 
-Basis of presentation: market cap of USD 1.575 trillion = USD 606.73 × 2.596 billion shares (excluding additional issuance); P/E 21x on a TTM basis; free cash flow = operating cash flow − purchases of property and equipment − finance lease principal; adjusted EPS excludes the USD 9.89 billion litigation settlement and related tax effects. Data as of the close on November 2, 2026.
+Basis of presentation: market cap of USD 1.575 trillion = USD 606.73 × 2.596 billion shares (excluding additional issuance); P/E 21x (TTM); free cash flow = operating cash flow − purchases of property and equipment − finance lease principal; adjusted EPS excludes the USD 9.89 billion litigation settlement and related tax effects. Data as of the close on November 2, 2026.
 
 Key dates: August 26, 2026 settlement agreement; September 8, 2026 Muse launch; October 21, 2026 Q3 results and Class C share announcement; October 26, 2026 USD 95 billion financing framework and EU fine; November 2, 2026 report date close of USD 606.73.
 
 Terminology: DAP is daily active users across the family of apps; adjusted EPS excludes the litigation settlement; free cash flow follows the company definition and includes finance lease principal.
 
-Data verification: this report is consistent with the m03 dual-source reconciliation table; six deviations are below 1%, and the 2.9% difference in capex definition is noted. All forecast values are labeled as assumptions of this report.
+Data verification: this report reconciles to the m03 dual-source reconciliation table; six deviations are below 1%, and the 2.9% difference in capex definition is noted. All forecast values are assumptions of this report.
 
 ## Sources
 
-- Meta Platforms Q3 2026 earnings: released after the close on 2026/10/21
+- Meta Platforms Q3 2026 results: due after the close on 2026/10/21
 - 21st Century Business Herald, "Meta Bets Tomorrow on Muse—Do the AI Numbers Add Up?" (October 22, 2026)
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
-- Cailianshe key takeaways from Meta's earnings call, October 21, 2026
+- Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
 - Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)

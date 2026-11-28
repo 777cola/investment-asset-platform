@@ -6,7 +6,7 @@
 
 ## Notes
 
-Data sources: Pop Mart 2026 interim report and 2026/09/07 close; MINISO 2026 interim report and 2026/08/31 close (HKD 18.57, market cap HKD 22.5 billion); Bloks 2026 Q1 report, with market cap and P/E approximated from public quotes; 52TOYS and Kayou data from 2026 industry research; major broker target prices from report summaries dated 2026/08/20–21 (JPMorgan 120, China Merchants International 121, HSBC 136.5, BofA 153). MINISO H1 revenue growth is disclosed only qualitatively as "topped RMB 10 billion"; no precise YoY figure was obtained, so it is marked "approx."
+Data sources: Pop Mart 2026 interim report and 2026/09/07 close; MINISO 2026 interim report and 2026/08/31 close (HKD 18.57, market cap HKD 22.5 billion); Bloks 2026 Q1 report, with market cap and P/E approximated from public quotes; 52TOYS and Kayou data from 2026 industry research; major broker target prices from report summaries dated 2026/08/20–21 (JPMorgan 120, China Merchants International 121, HSBC 136.5, BofA 153). MINISO discloses H1 revenue growth only qualitatively, as "topped RMB 10 billion"; no precise YoY figure was obtained, so it is marked "approx."
 
 ## Comparison of pop-toy sector names (early September 2026)
 
@@ -35,23 +35,23 @@ Kayou: A 71.1% share of trading cards, a good business, but the category is card
 
 Three reasons, all indispensable.
 
-First, it is the only Chinese designer-toy company with a global network of self-operated stores. 676 stores, 221 overseas — 86 in the Americas, 45 in Europe, 90 in Asia-Pacific. That network cannot be bought quickly: site selection, leases, local teams and supply chain each take time. Bloks relies mainly on distribution, TOP TOY on MINISO's channels; neither has its own overseas store system.
+First, it is the only Chinese designer-toy company with a global network of self-operated stores. It runs 676 stores, 221 of them overseas — 86 in the Americas, 45 in Europe and 90 in Asia-Pacific. That network cannot be bought quickly: site selection, leases, local teams and supply chain each take time. Bloks relies mainly on distribution and TOP TOY on MINISO's channels; neither has its own overseas store system.
 
-Second, it builds IP systematically rather than through a single hit. In the first half, 11 IPs exceeded RMB 100 million and 6 topped RMB 1 billion; Twinkle Twinkle grew from RMB 389 million to RMB 2.65 billion; MOLLY, at 20 years old, still did RMB 900 million. The portfolio shows a replicable incubation process, not luck. This is the biggest difference from Funko — Funko relies on licensing, Pop Mart on its own IP.
+Second, it builds IP systematically rather than through a single hit. In the first half, 11 IPs exceeded RMB 100 million and 6 topped RMB 1 billion; Twinkle Twinkle grew from RMB 389 million to RMB 2.65 billion, while MOLLY, at 20 years old, still did RMB 900 million. The portfolio points to a replicable incubation process, not luck. This is the biggest difference from Funko — Funko relies on licensing, Pop Mart on its own IP.
 
-Third, its balance sheet can withstand pressure. RMB 12.44 billion in cash, zero bank borrowings, 24.9% debt ratio. Even if overseas underperforms for another two years, it will not be forced to raise capital or sell assets. In an industry where hits disappear, resilience is the biggest advantage.
+Third, its balance sheet can withstand pressure. It holds RMB 12.44 billion in cash with zero bank borrowings and a 24.9% debt ratio. Even if overseas underperforms for another two years, it will not be forced to raise capital or sell assets. In an industry where hits disappear, resilience is the biggest advantage.
 
 ## But "most worth watching" does not mean "buy now"
 
 Screening is about finding companies worth researching, not stocks that will rise tomorrow. Pop Mart cleared the first hurdle but failed the second.
 
-PEG is the clearest gauge of valuation: P/E 14.2x (TTM) or 17.4x (2026E) against net profit growth of 10.1% gives a PEG of 1.4–1.7, above 1. Bloks, by contrast, trades on 21x P/E with 2.7% growth — a PEG near 8, and more expensive. Pop Mart is thus "the least expensive name in this track," but on an absolute basis it is still not cheap.
+PEG is the cleanest valuation gauge: a P/E of 14.2x (TTM), or 17.4x on 2026E, against net profit growth of 10.1% gives a PEG of 1.4–1.7, above 1. Bloks, by contrast, trades on 21x P/E with 2.7% growth — a PEG near 8, and more expensive. Pop Mart is thus "the least expensive name in this track," yet on an absolute basis it is still not cheap.
 
 Big-bank target prices offer a second reverse indicator. On August 20–21, JPMorgan set HKD 120 (underweight), CMS International HKD 121 (sell), HSBC HKD 136.5 and BofA HKD 153 (neutral). All four sit below or near the current price of HKD 156.2, and none carries a "buy" rating. That is no coincidence — it reflects the consensus of professional institutions on "profit downgrades."
 
 ## The funnel's conclusion: the top name on the watchlist
 
-Of the six, Pop Mart is the only one that simultaneously clears four hurdles: scale, genuine channels, a balance sheet that holds up, and a business model that can be understood. The other five fall short for different reasons: MINISO is not a pure play on designer toys, Bloks' growth has stalled, 52TOYS is too small, Kayou operates in a different category, and Jellycat cannot be bought.
+Of the six, Pop Mart is the only one that clears four hurdles at once: scale, genuine channels, a balance sheet that holds up, and a business model that can be understood. The other five fall short for different reasons: MINISO is not a pure play on designer toys, Bloks' growth has stalled, 52TOYS is too small, Kayou operates in a different category, and Jellycat cannot be bought.
 
 That puts it first on the watchlist, but not on the buy list. The watchlist and the buy list differ on one variable only: price. Below HKD 120 it enters the buy list; above HKD 180 it can be dropped even from the watchlist—by then the risk-reward has fully inverted.
 
@@ -59,9 +59,9 @@ And why not MINISO? Because net profit fell 15.7% in the first half of 2026 and 
 
 ## Sources
 
-- Pop Mart 2026 Interim Results Announcement (released after market close on 2026/08/20)
-- China Securities Journal · CSI Taurus "Pop Mart: 1H revenue RMB 17.17bn, up 23.8% YoY" (2026/08/20)
-- GPLP: "Pop Mart 1H results miss consensus as overseas revenue falls" (2026/08/20)
+- Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
+- CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
+- GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
 - Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

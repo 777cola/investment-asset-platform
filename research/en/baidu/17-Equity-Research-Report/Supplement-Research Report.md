@@ -20,7 +20,7 @@ This report follows the 12-chapter sell-side format, with data definitions consi
 | Non-GAAP net profit | Approximately 150 | 90 | 100 | +11.1% |
 | Non-GAAP EPS (HKD, rough estimate) | Approximately 6.2 | 3.74 | 4.16 | +11.2% |
 
-> 2025A and 2026E are annualised from the single-quarter 2026Q3 data (rough calculation): 2026E revenue = 308.07×4, while 2027E is this report's forecast. EPS is calculated on roughly 2.64 billion total shares and HKD 1 ≈ RMB 0.911. Forecasts are not company guidance.
+> 2025A and 2026E are annualised from the single-quarter 2026Q3 figures (rough calculation): 2026E revenue = 308.07×4; 2027E is this report's forecast. EPS is based on roughly 2.64 billion total shares and HKD 1 ≈ RMB 0.911. Forecasts are not company guidance.
 
 ## 2026Q3 segment revenue (RMB billion)
 
@@ -46,7 +46,7 @@ This report follows the 12-chapter sell-side format, with data definitions consi
 | Less: 30% holding company discount | -840 to -870 | -32 to -33 | -35 to -36 |
 | Neutral target price | 1,960–2,030 | 74–77 | 81–85 |
 
-> Total share capital of approximately 2.64 billion shares (Class A and B combined; 1 ADS = 8 shares); exchange rate HKD 1 ≈ RMB 0.911. Net cash after discount: RMB 160 billion, derived from gross cash of RMB 276.6 billion less interest-bearing debt, with long-term equity investments haircut by 50%. A 30% holding-company discount is the market-convention assumption.
+> Total share capital of approximately 2.64 billion shares (Class A and B combined; 1 ADS = 8 shares); exchange rate HKD 1 ≈ RMB 0.911. Net cash of RMB 160 billion after discount, derived from gross cash of RMB 276.6 billion less interest-bearing debt, with long-term equity investments haircut by 50%. A 30% holding-company discount is the market-convention assumption.
 
 ## Chapter 1 Company Overview
 
@@ -58,7 +58,7 @@ On ownership, Robin Li holds less than 20% of shares but controls more than half
 
 ## Chapter 2 Industry Analysis
 
-China's AI industry breaks into three layers. Upstream is compute — AI chips, servers, IDCs, power — and this layer sits at a cyclical high in 2026: global AI capex has been revised sharply upward, HBM and advanced process nodes remain tight, and the supply shortfall looks set to persist into 2027. Midstream is models and cloud, where compute is packaged into hours and sold to enterprises and developers; the segment is heavily commoditized and price is the main competitive lever. Downstream is applications and entry points — search, social, short video, AI assistants — where value capture is richest.
+China's AI industry splits into three layers. Upstream is compute — AI chips, servers, IDCs, power — and that layer sits at a cyclical high in 2026: global AI capex has been revised sharply upward, HBM and advanced process nodes remain tight, and the supply shortfall looks set to persist into 2027. Midstream is models and cloud, where compute is packaged into hours and sold to enterprises and developers; the segment is heavily commoditized and price is the main competitive lever. Downstream is applications and entry points — search, social, short video, AI assistants — where value capture is richest.
 
 Baidu spans all three layers but leads in none. Upstream it has Kunlun chips, mainly for internal use and not sold externally at scale; midstream its AI cloud is a third-tier player, smaller than Alibaba Cloud and Volcano Engine; downstream its search entry point is losing traffic. This "full-stack but not dominant" position shapes its gross margin structure: advertising above 70%, cloud 20%–30%, leaving overall gross margin at only 35.4% on a weighted basis (rough calculation).
 
@@ -68,7 +68,7 @@ On policy, autonomous driving commercialization depends on each city's road-test
 
 ## Chapter 3 Business model: three curves, one team
 
-Baidu's business model breaks into three curves, each with a fundamentally different return-on-capital structure.
+Baidu's business model comprises three curves, each with a fundamentally different return-on-capital structure.
 
 First, selling intent (search advertising). Users enter keywords and advertisers bid on that intent. The appeal: near-zero marginal cost, prepaid customers and no capex. The drawback: inventory depends on "links", and AI search does not generate links. Q3 2026 revenue was RMB 11.9 billion, down 22% YoY, or 39% of total revenue, versus more than 70% three years ago.
 
@@ -80,9 +80,9 @@ Together, the three curves form a structure of "complementary cash flow, mutuall
 
 ## Chapter 4 Financial analysis: the return to profit is an accounting phenomenon
 
-Income statement. 2026Q3 revenue totalled RMB 30.807 billion, -1.1% YoY, on cost of sales of RMB 19.9 billion (+9% YoY), giving gross profit of RMB 10.907 billion (rough calculation) and a 35.4% gross margin. Selling and administrative expenses were RMB 5.5 billion (-17%) and R&D RMB 4.8 billion (-7%). Operating profit was RMB 630 million (2.0% margin) and adjusted operating profit RMB 1.7 billion (5.6% margin). Net profit attributable to shareholders was RMB 1.395 billion, against -RMB 11.232 billion a year earlier (including RMB 16.190 billion of long-lived asset impairment); non-GAAP net profit was RMB 2.395 billion, -36% YoY.
+Income statement. 2026Q3 revenue was RMB 30.807 billion, -1.1% YoY, against cost of sales of RMB 19.9 billion (+9% YoY), for gross profit of RMB 10.907 billion (rough calculation) and a 35.4% gross margin. Selling and administrative expenses were RMB 5.5 billion (-17%) and R&D RMB 4.8 billion (-7%). Operating profit was RMB 630 million (2.0% margin) and adjusted operating profit RMB 1.7 billion (5.6% margin). Net profit attributable to shareholders was RMB 1.395 billion, versus -RMB 11.232 billion a year earlier (including RMB 16.190 billion of long-lived asset impairment); non-GAAP net profit was RMB 2.395 billion, -36% YoY.
 
-The "turnaround" in net profit attributable to shareholders is entirely a base effect. Last year's RMB 16.190 billion impairment was one-off and absent this year, which makes the YoY comparison look dramatic. Strip out non-recurring items and the core business is declining at -36% — that is the real trend. The RMB 630 million operating profit is a truer lens on this company than any non-GAAP metric.
+The "turnaround" in net profit attributable to shareholders is entirely a base effect. Last year's RMB 16.190 billion impairment was one-off and absent this year, which flatters the YoY comparison. Strip out non-recurring items and the core business is declining at -36% — that is the real trend. The RMB 630 million operating profit is a truer lens on this company than any non-GAAP metric.
 
 Costs and depreciation. Management is blunt about the 9% rise in cost of sales: higher cloud business costs and traffic acquisition costs. The latter deserves separate mention — a company that once monopolised Chinese search traffic has begun paying for traffic, the most direct financial evidence of an eroding gateway franchise. Depreciation and amortisation was about RMB 2.8 billion (derived: adjusted EBITDA 4.5 − adjusted operating profit 1.7), or 9% of revenue; with annualised capex of RMB 29.2 billion, depreciation will keep rising over the next 8–12 quarters.
 
@@ -100,7 +100,7 @@ This structure is at its most efficient while the founder is in place and at its
 
 ## Chapter 6 Growth Drivers: Three Verifiable Engines
 
-Engine one: AI cloud. Q3 2026 revenue was RMB 8.2 billion, +94% YoY, with GPU cloud up 191% and +43% QoQ. The drivers are compute supply shortages and secured supply of Kunlun chips. We forecast RMB 50 billion in 2027 (+52%), on the key assumption that the price war only begins in H2 2027; an earlier price war would cut growth to just 30%.
+Engine one: AI cloud. Q3 2026 revenue was RMB 8.2 billion, +94% YoY, with GPU cloud up 191% and +43% QoQ, driven by compute supply shortages and secured supply of Kunlun chips. We forecast RMB 50 billion in 2027 (+52%), on the key assumption that the price war only begins in H2 2027; an earlier price war would cut growth to just 30%.
 
 Engine two: AI applications bundled with models. RMB 2.6 billion, broadly flat. This segment does not target standalone profit; it sells enterprises a package of "model + cloud + private deployment" and exists to pull through cloud revenue. The right yardstick is not its own revenue growth but whether it lifts cloud revenue retention.
 
@@ -110,7 +110,7 @@ What the three engines share is that all of them need money. Cloud needs capex, 
 
 ## Chapter 7 Competitive Landscape: Four Battlegrounds, One Supporting Player
 
-The compute battlefield. Alibaba Cloud leads on scale at the lowest unit cost; Volcano Engine can draw on ByteDance's cash flow and in-house model demand, so it can fight without making money; the three telecom operators' clouds bring power and government-enterprise relationships. Baidu AI Cloud, at RMB 8.2 billion a quarter, is the fastest grower in the third tier (+94%), but the scale gap is plain. This battle turns on capex and electricity prices, not technology.
+The compute battlefield. Alibaba Cloud leads on scale and unit cost; Volcano Engine can lean on ByteDance's cash flow and captive model demand, so it can fight without turning a profit; the three telecom operators' clouds bring power and government-enterprise relationships. Baidu AI Cloud, at RMB 8.2 billion a quarter, is the fastest grower in the third tier (+94%), but the scale gap is plain. This battle turns on capex and electricity prices, not technology.
 
 The model battlefield. On the consumer side, Doubao (ByteDance), Quark (Alibaba) and Yuanbao (Tencent) have captured mindshare; Ernie is the one that "launched first but is not the easiest to use." Enterprise remains a melee, with model API prices driven below cost and sold as bundled "model + cloud + private deployment" packages—which favours Baidu, with its cloud and chips, but generates no profit.
 
@@ -120,7 +120,7 @@ The Robotaxi battlefield. Globally the players are Waymo and Baidu; domestically
 
 ## Chapter 8 Risk factors
 
-① Advertising decline accelerates (30% probability, high impact). If the Q4 YoY decline widens beyond -25%, total revenue turns negative by more. The decline is self-reinforcing: advertisers leave → ad inventory quality falls → user experience deteriorates → more users shift to AI → fewer ad slots.
+① Advertising decline accelerates (30% probability, high impact). A Q4 YoY decline widening beyond -25% would drag total revenue negative by a larger margin. The decline is self-reinforcing: advertisers leave → ad inventory quality falls → user experience deteriorates → more users shift to AI → fewer ad slots.
 
 ② AI cloud price war (40% probability, high impact). New capacity comes online in 2027, giving Alibaba Cloud and Volcano Engine an incentive to clear the field on price. Baidu's RMB 8.2 billion/quarter carries no cost advantage; growth could fall from 94% to below 20%, forcing a shift in valuation approach from "growth + assets" to "pure assets."
 
@@ -132,7 +132,7 @@ The Robotaxi battlefield. Globally the players are Waymo and Baidu; domestically
 
 ## Chapter 9 Earnings Forecasts
 
-Our forecast is bottom-up, sum-of-the-parts, built on four core assumptions. First, online marketing declines 15% YoY to RMB 47.6 billion in 2026E and RMB 40.5 billion in 2027E. Second, AI cloud reaches RMB 50 billion in 2027, up 52% from RMB 32.8 billion in 2026E. Third, AI applications grow 15% to RMB 12 billion while AI-native marketing falls 6% to RMB 9 billion. Fourth, consolidated businesses such as iQIYI are broadly flat at about RMB 23.5 billion.
+Our bottom-up sum-of-the-parts forecast rests on four core assumptions. First, online marketing declines 15% YoY to RMB 47.6 billion in 2026E and RMB 40.5 billion in 2027E. Second, AI cloud reaches RMB 50 billion in 2027, up 52% from RMB 32.8 billion in 2026E. Third, AI applications grow 15% to RMB 12 billion, while AI-native marketing falls 6% to RMB 9 billion. Fourth, consolidated businesses such as iQIYI are broadly flat at about RMB 23.5 billion.
 
 Summing these gives total revenue of RMB 123.6 billion in 2026E and RMB 135 billion in 2027E, up 9.2% YoY.All of this growth comes from AI cloud; traditional businesses remain a negative contribution.Excluding AI cloud, the remaining businesses total RMB 85 billion in 2027E, 6% below RMB 90.8 billion in 2026E.
 
@@ -142,9 +142,9 @@ Sensitivity:each 1 percentage point decline in gross margin cuts 2027E net profi
 
 ## Chapter 10 Valuation: SOTP fair value HKD 85
 
-Baidu is not suited to P/E valuation: the 2026 P/E of 19.7x is distorted by last year's RMB 16.19 billion impairment, making the denominator unreliable. P/S is no better: advertising and cloud are lumped together, and the two businesses warrant completely different multiples. EV/EBITDA is worse still—net cash is so large that EV is close to negative. The only appropriate method is SOTP.
+P/E is not a suitable valuation method for Baidu: the 2026 P/E of 19.7x is distorted by last year's RMB 16.19 billion impairment, leaving the denominator unreliable. P/S is no better, since advertising and cloud are lumped together despite warranting completely different multiples. EV/EBITDA is worse still—net cash is so large that EV is close to negative. SOTP is the only appropriate method.
 
-Component one, net cash and investments. Gross RMB 276.6 billion; after deducting interest-bearing debt and applying a 50% haircut to long-term equity investments, take RMB 160 billion, equivalent to RMB 60.6 per share, or about HKD 66.5. Component two, core business. 2027E net profit of RMB 10 billion × 12x = RMB 120 billion, equivalent to RMB 45.5 per share, or about HKD 49.9 (12x is a reasonable multiple for "zero-growth internet + AI optionality"). Component three, Robotaxi optionality RMB 0–10 billion, or HKD 0–4.2 per share.
+Component one, net cash and investments: gross RMB 276.6 billion; after deducting interest-bearing debt and applying a 50% haircut to long-term equity investments, RMB 160 billion, equivalent to RMB 60.6 per share, or about HKD 66.5. Component two, core business: 2027E net profit of RMB 10 billion × 12x = RMB 120 billion, equivalent to RMB 45.5 per share, or about HKD 49.9 (12x is a reasonable multiple for "zero-growth internet + AI optionality"). Component three, Robotaxi optionality: RMB 0–10 billion, or HKD 0–4.2 per share.
 
 The three components sum to HKD 116–121, then apply a 30% holding-company discount to arrive at HKD 81–85. The rationale for the discount is concrete: the cash sits with management, no dividends are paid, and minority shareholders cannot influence allocation—value that is "visible but unreachable."
 
@@ -152,11 +152,11 @@ Three-scenario cross-check: bear case HKD 45 (advertising fails to stabilize, ne
 
 ## Chapter 11 Investment Recommendation: Watch
 
-Rating "Watch, wait for inflection", 12-month target price HKD 85, implying 34% upside from the 2026/11/23 close of HKD 63.55. We stop short of "Buy" not because valuation is insufficiently cheap, but because catalysts are absent: advertising -22%, cloud segment profit not yet positive, dividend not yet implemented. If any one of the three conditions improves, the rating moves up; if none improve, 0.52x PB can hold for two years.
+Rating: "Watch, wait for inflection". 12-month target price HKD 85, implying 34% upside from the 2026/11/23 close of HKD 63.55. We stop short of "Buy" not because valuation is insufficiently cheap, but because catalysts are absent: advertising -22%, cloud segment profit not yet positive, dividend not yet implemented. If any one of the three conditions improves, the rating moves up; if none improve, 0.52x PB can hold for two years.
 
 Trigger conditions (any one met allows building a 3% position): ① online marketing YoY decline narrows to within -10%, confirmed for two consecutive quarters; ② AI cloud exceeds RMB 10 billion in a single quarter and segment operating profit turns positive; ③ annual dividend yield above 2%, or buyback authorization expanded to over 5% of market cap. If two conditions are met simultaneously, the position can be increased to 5%–6%.
 
-Falsification conditions (any one triggered means exit): advertising decline widens to beyond -30%; gross margin falls below 30%; single-quarter capex returns above RMB 10 billion with cloud growth below 40%; by mid-2027 there is still no dividend or stepped-up buyback. No price stop-loss—using a price stop-loss on a stock at 0.52x PB is equivalent to selling assets to the market at a discount.
+Falsification conditions (any one triggered means exit): advertising decline widens beyond -30%; gross margin falls below 30%; single-quarter capex returns above RMB 10 billion with cloud growth below 40%; by mid-2027 there is still no dividend or stepped-up buyback. No price stop-loss—using a price stop-loss on a stock at 0.52x PB is equivalent to selling assets to the market at a discount.
 
 Portfolio implications: this is an "asset-type option," highly correlated with Tencent and Alibaba (roughly 0.7–0.8), and on a combined basis should not exceed 15% of the portfolio. Single-name cap 6%, and only to be used after signals are confirmed.
 
@@ -171,9 +171,9 @@ Disclaimer and scope: this report is a research record and does not constitute i
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

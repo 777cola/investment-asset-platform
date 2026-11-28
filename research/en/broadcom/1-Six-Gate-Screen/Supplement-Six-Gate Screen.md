@@ -2,11 +2,11 @@
 
 - Research date：2026/10/02
 - Price：355.14 USD
-- Market cap：About USD 1.69 trillion (rough estimate on 4.77 billion shares)
+- Market cap：Roughly USD 1.69 trillion (based on 4.77 billion shares)
 
 ## Notes
 
-Scoring note: 10 points per gate, with standards set by this report and consistent with the working paper's determinations (gates one to three pass; gate four doubtful at 7 points; gate five 6 points; gate six fails at 4 points; total 43/60). Financials from Broadcom FY26Q3 results (2026/09/02), USD million: total revenue 29,591; semiconductor solutions 20,840, of which AI semiconductors 16,700; infrastructure software 8,751; GAAP net income 13,100; Non-GAAP net income 16,372. Non-AI semiconductors 4,140 = 20,840 − 16,700; AI is 80.1% of semiconductors and 56.4% of total revenue; software +30.1% YoY, derived from 8,751 versus 6,728. Market cap USD 1.69 trillion = USD 355.14 × 4.77 billion shares (rough calculation; share count per the working paper). FY26 EPS of USD 13.1 is an estimate: Q1 23.8 billion, Q2 26.3 billion, Q3 29.591 billion and Q4 guidance 34.8 billion total 114.491 billion; multiplied by a Non-GAAP net margin of 54.6% gives 62.5 billion, divided by 4.77 billion shares. Financing platform figures cited from BofA estimates; see the working paper and media reports of 2026/09/16.
+Scoring: 10 points per gate, with thresholds set by this report and consistent with the working paper's determinations (gates one to three pass; gate four doubtful at 7 points; gate five 6 points; gate six fails at 4 points; total 43/60). Financials from Broadcom FY26Q3 results (2026/09/02), USD million: total revenue 29,591; semiconductor solutions 20,840, of which AI semiconductors 16,700; infrastructure software 8,751; GAAP net income 13,100; Non-GAAP net income 16,372. Non-AI semiconductors 4,140 = 20,840 − 16,700; AI is 80.1% of semiconductors and 56.4% of total revenue; software +30.1% YoY, derived from 8,751 versus 6,728. Market cap USD 1.69 trillion = USD 355.14 × 4.77 billion shares (rough calculation; share count per the working paper). FY26 EPS of USD 13.1 is an estimate: Q1 23.8 billion, Q2 26.3 billion, Q3 29.591 billion and Q4 guidance 34.8 billion total 114.491 billion; multiplied by a Non-GAAP net margin of 54.6% gives 62.5 billion, divided by 4.77 billion shares. Financing platform figures cited from BofA estimates; see the working paper and media reports of 2026/09/16.
 
 ## Six-gate screen (10-point scale, 60 points total)
 
@@ -15,12 +15,12 @@ Scoring note: 10 points per gate, with standards set by this report and consiste
 | Gate one: circle of competence | Through | 9/10 | Custom ASICs, Ethernet switch chips and infrastructure software each rest on a defensible business case; the hard part is judging how many more years of spending the six largest customers can sustain |
 | Stage two: a good business | Through | 8/10 | Non-GAAP gross margin 75%, net margin 55%; switching suppliers takes customers two years. A rising XPU hardware mix, however, will drag gross margin down |
 | Stage three: moat | Passed | 9/10 | Seven generations of TPU collaboration with Google, in-house SerDes and advanced-packaging IP, and the world's leading Ethernet switch chip — none of the three is easy to replicate |
-| Stage 4: Management | Questionable | 7/10 | Chen Fuyang ranks among the best capital allocators in semiconductors, yet he chose to trade financing guarantees for orders — swapping operating risk for credit risk. |
-| Gate 5: Margin of safety | Through | 6/10 | At 18.3x FY27E earnings, Broadcom screens cheap versus AI semiconductor peers, though the FY27 EPS of USD 19.38 hinges on AI revenue doubling |
+| Stage 4: Management | Questionable | 7/10 | Chen Fuyang ranks among the best capital allocators in semiconductors, yet he has chosen to trade financing guarantees for orders — swapping operating risk for credit risk. |
+| Gate 5: Margin of safety | Through | 6/10 | At 18.3x FY27E earnings, Broadcom screens cheap versus AI semiconductor peers — though the FY27 EPS of USD 19.38 hinges on AI revenue doubling |
 | Level six: discipline | Fails to pass | 4/10 | One part of the buy case cannot be verified: the financing-platform exposure built for clients. A risk you cannot understand cannot be papered over with "it should be fine." |
-| Consensus | Passed | 43/60 | Best-in-class business at a reasonable price, but a questionable structure: wait for the December 9 earnings report to clarify 2027 orders and financing exposure |
+| Consensus | Passed | 43/60 | Best-in-class business at a reasonable price, but the structure is questionable: wait for the December 9 earnings report to clarify 2027 orders and financing exposure |
 
-> This report defines the scoring framework, which matches the six-gate assessment in the working papers (43/60). Sources: Broadcom FY26Q3 results and earnings call (2026/09/02); batchdata daily prices (close of USD 355.14 on 2026/10/02; 52-week range USD 293.41–481.57).
+> This report sets out the scoring framework, aligned with the six-gate assessment in the working papers (43/60). Sources: Broadcom FY26Q3 results and earnings call (2026/09/02); batchdata daily prices (close USD 355.14 on 2026/10/02; 52-week range USD 293.41–481.57).
 
 ## The first three hurdles: a business where customers cannot switch away
 
@@ -40,7 +40,7 @@ This is not financial fraud, nor even aggressive accounting. It is an extension 
 
 ## Level five: the arithmetic behind 18x is not hard; the hard part is the denominator
 
-USD 355.14 equates to a USD 1.69 trillion market cap on roughly 4.77 billion shares, 18.3x FY27 consensus EPS of USD 19.38 and 27.1x FY26 EPS of USD 13.1 on this report's rough estimate. The multiple compressed from 27x to 18x within a year not because the stock fell 26% but because earnings expectations rose 48%.
+USD 355.14 implies a USD 1.69 trillion market cap on roughly 4.77 billion shares, or 18.3x FY27 consensus EPS of USD 19.38 and 27.1x FY26 EPS of USD 13.1 on this report's rough estimate. The multiple compressed from 27x to 18x within a year not because the stock fell 26% but because earnings expectations rose 48%.
 
 At 18x, a company with AI revenue up 221% YoY and FY27 guidance of USD 115 billion is the cheapest tier in AI semiconductors. Nvidia trades at around 30x, more than half again as much as Broadcom. That gap is not the market erring; the market is pricing order quality—Nvidia collects cash, while part of Broadcom's orders are ones it helped finance itself.
 
@@ -48,7 +48,7 @@ Hence this gate scores 6 rather than 8: not because it is expensive, but because
 
 ## Gate six: what cannot be calculated cannot be papered over with "it should be fine"
 
-The discipline rule requires the buy thesis to be written as falsifiable numbers. Two of Broadcom's three premises can be written down: FY27 AI revenue of USD 115 billion, and Non-GAAP gross margin of no less than 71%. The third cannot: not a single word has been disclosed on the financing platform's actual exposure, guarantee tenor or trigger conditions.
+The discipline rule requires the buy thesis to be expressed as falsifiable numbers. Two of Broadcom's three premises can be: FY27 AI revenue of USD 115 billion, and Non-GAAP gross margin of no less than 71%. The third cannot — not a single word has been disclosed on the financing platform's actual exposure, guarantee tenor or trigger conditions.
 
 If it cannot be written down, it cannot be underwritten. This is not a question of "high risk" but of "unmeasurable risk." Risk you can understand can be bought at a discount; risk you cannot understand can only be waited on until it becomes understandable.
 
@@ -60,5 +60,5 @@ The FY26Q4 earnings report on 9 December is the window: if management is willing
 - Yicai: Broadcom guides AI revenue to double for a second straight fiscal year, yet the stock closed lower (2026/09/03)
 - Sinolink Securities reiterates Buy on Broadcom (2026/09/04)
 - Understanding the AI Era: "Broadcom's AI Chip Orders Surge, So Why Does the Stock Keep Falling" (2026/09/16)
-- Securities Star, "Revenue Surges 86%, AI Revenue Up 221%, So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
+- Securities Star, "Revenue Surges 86%, AI Revenue Up 221% — So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
 - Share price vs. 52-week range: batchdata daily data (as of the October 2, 2026 close)

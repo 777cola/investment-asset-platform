@@ -12,19 +12,19 @@ Industry-chain gross margin ranges are rough comparisons based on public fiscal-
 
 | Segment | Representative companies | Gross margin / value content | Bargaining power | Impact on Cambricon |
 |---|---|---|---|---|
-| EDA / IP | Synopsys, Cadence, Empyrean | 80%—90% | Strong (tool monopoly) | Constrained by export controls, incomplete domestic EDA coverage and difficult validation at advanced nodes |
+| EDA / IP | Synopsys, Cadence, Empyrean | 80%—90% | Strong (tool monopoly) | Export controls, incomplete domestic EDA coverage and difficult validation at advanced nodes remain binding constraints |
 | Wafer foundry (advanced process nodes) | TSMC, SMIC | TSMC about 58%, SMIC 20%–25% | Very strong (scarce capacity) | The first gate: SMIC N+2 allocation caps revenue |
 | HBM / Memory | SK hynix, Samsung, Micron, CXMT | 40%–60% (higher during upcycles) | Strong (demand exceeds supply) | Second gate: the 690 volume ramp hinges on HBM allocation, while price hikes feed straight through to gross margin |
-| Advanced packaging (2.5D/CoWoS) | TSMC, JCET, Tongfu | 20%—40% | Moderately strong | Dual-die packaging hinges on 2.5D capacity as domestic substitution ramps up |
+| Advanced packaging (2.5D/CoWoS) | TSMC, JCET, Tongfu | 20%—40% | Moderately strong | Dual-die packaging: 2.5D capacity is the bottleneck as domestic substitution ramps up |
 | AI chip design | NVIDIA, Cambricon, Hygon, Ascend | NVIDIA 70%+, Cambricon 55.25%, Hygon 55.21% | China (yes downstream, no upstream) | Cambricon's segment earns scarcity rents |
 | Boards / complete systems / servers | Inspur, Foxconn Industrial Internet, Sugon | 5%—12% | Weak | Channel and partners, weak bargaining power |
 | Cloud / intelligent computing centers | Alibaba Cloud, ByteDance, the three major telecom operators | Cloud 30%–40%, intelligent computing leasing 15%–25% | Strong (buy-side) | The ultimate payer is also the one driving down prices |
 
-> Gross margins below are rough ranges for representative companies in each segment, taken from the most recently disclosed fiscal year and intended for horizontal comparison rather than precise citation. For AI chip design, the Cambricon and Hygon figures are actual 2026H1 numbers (55.25%/55.21%); Nvidia's is a range drawn from public filings.
+> Gross margins below are approximate ranges for representative companies in each segment, based on the most recently disclosed fiscal year and intended for horizontal comparison rather than precise citation. In AI chip design, the Cambricon and Hygon figures are actual 2026H1 numbers (55.25%/55.21%), while Nvidia's is a range drawn from public filings.
 
 ## Upstream: two gates, each tighter than the last
 
-The first gate is wafer foundry. Following the December 2022 Entity List, TSMC halted 7nm-and-below supply to mainland AI chip customers, leaving advanced nodes largely to SMIC N+2 (7nm-equivalent). This is not a problem money can solve: SMIC's advanced capacity is finite, Huawei Ascend gets priority, and Cambricon sits further back in the queue. The RMB 2.914 billion prepayment in the first half (+291.37%) is essentially a queue deposit.
+The first gate is wafer foundry. After the December 2022 Entity List, TSMC halted 7nm-and-below supply to mainland AI chip customers, leaving advanced nodes largely to SMIC N+2 (7nm-equivalent). This is not a problem money can solve: SMIC's advanced capacity is finite, Huawei Ascend gets priority, and Cambricon sits further back in the queue. The RMB 2.914 billion prepayment in the first half (+291.37%) is essentially a queue deposit.
 
 The second gate is HBM. The global market is dominated by SK hynix, Samsung and Micron, while domestic CXMT's HBM3 has only just begun ramping. HBM will be in short supply with rising prices in 2026, and institutions expect the shortage to persist into 2027. The Siyuan 690 uses dual-die + HBM3: no HBM means no 690, and no 690 means no 2027 growth.
 
@@ -54,13 +54,13 @@ The cycle position is therefore this: demand is in the mid-to-late stage of the 
 
 ## Its position in the chain: in one sentence
 
-The scarce node on the design side, the weak customer on the manufacturing side. Downstream, it is the customer's only "second choice" and holds pricing power; upstream, it is one name on SMIC's and the memory makers' waiting lists, with no bargaining power. This asymmetry dictates its high gross margin and poor cash flow.It also dictates its valuation logic: the market pays for the "scarce node" (218x P/E), but cash flow exposes the "weak customer" side (cash conversion 0.135). The two cannot coexist for long—either cash flow improves and proves it is genuinely strong, or the valuation falls back to a level cash flow can support.
+The scarce node on the design side, the weak customer on the manufacturing side. Downstream, it is the customer's only "second choice" and holds pricing power; upstream, it is one name on SMIC's and the memory makers' waiting lists, with no bargaining power. That asymmetry dictates both its high gross margin and its poor cash flow.It also dictates the valuation logic: the market pays for the "scarce node" (218x P/E), but cash flow exposes the "weak customer" side (cash conversion 0.135). The two cannot coexist for long—either cash flow improves and proves it is genuinely strong, or the valuation falls back to a level cash flow can support.
 
 ## Sources
 
 - Cambricon 2026 Interim Report (disclosed August 7, 2026, SSE)
 - Sina Finance/China Securities Network: Cambricon 1H revenue RMB 5.996 billion, net profit RMB 2.311 billion (2026/08/07)
 - Guosheng Securities, "Cambricon: 26H1 results accelerate; supply ramp supports order delivery" (2026/08/11)
-- 21st Century Business Herald: Cambricon sets RMB 100 billion three-year revenue target in equity incentive assessment (2026/07/28)
-- East Money: shares fell 6.33% on the first trading day after the interim report, wiping about RMB 48 billion off market cap (2026/08/10)
+- 21st Century Business Herald: Cambricon sets RMB 100bn three-year revenue target in equity incentive assessment (2026/07/28)
+- East Money: the stock fell 6.33% on the first trading day after the interim results, wiping roughly RMB 48 billion off its market cap (2026/08/10)
 - Share price, 52-week range and market cap: batchdata quote snapshot (2026/08/17 close); total share capital 629 million shares

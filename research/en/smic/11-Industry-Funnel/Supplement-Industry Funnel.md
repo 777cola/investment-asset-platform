@@ -8,7 +8,7 @@
 
 Revenue and gross margin: TSMC 2026Q2 earnings call (2026/07/16), UMC 2026Q2 (2026/07/29), GlobalFoundries 2026Q2 (2026/08/05), and SMIC and Hua Hong 2026Q1 results announcements. Share is on Counterpoint's global pure-play foundry basis for Q1 2026. P/E and ROE are order-of-magnitude estimates (early August 2026) and not for precise citation; Hua Hong's high A-share P/E reflects its small free float.
 
-## Global pure-play foundry peer comparison (2026 latest quarter)
+## Global pure-play foundry peer comparison (latest quarter, 2026)
 
 | The company | Latest quarterly revenue | Year-on-year | Gross margin | Global share | PE magnitude | ROE | Positioning |
 |---|---|---|---|---|---|---|---|
@@ -19,13 +19,13 @@ Revenue and gross margin: TSMC 2026Q2 earnings call (2026/07/16), UMC 2026Q2 (20
 | GlobalFoundries | USD 1.786 billion | +5.8% | 28.3% | 3% | Approximately 20x | Approximately 5% | Specialty processes (RF, power) |
 | Hua Hong | USD 661 million | +22.2% | 13.0% | Approximately 2% | Approximately 40x (A-shares) | Approximately 2% | Specialty processes (power, analog) |
 
-> Revenue and gross margin reflect each company's latest reported quarter (TSMC, UMC and GlobalFoundries 2026Q2; SMIC and Hua Hong 2026Q1). Share is on Counterpoint's 2026Q1 basis. P/E and ROE are early-August magnitude estimates, used for ranking only and not for precise citation.
+> Revenue and gross margin are based on each company's latest reported quarter (TSMC, UMC and GlobalFoundries 2026Q2; SMIC and Hua Hong 2026Q1), with share on Counterpoint's 2026Q1 basis. P/E and ROE are magnitude estimates as of early August, used for ranking only and not for precise citation.
 
 ## Three-stage screening
 
 | Round | Standard | Eliminated | Stay |
 |---|---|---|---|
-| Initial screening | Pure-play foundry with monthly capacity above 500,000 wafers and positive revenue growth | PSMC, VIS, Nexchip (small scale) | TSMC, Samsung, SMIC, UMC, GlobalFoundries, Hua Hong |
+| Initial screening | Pure-play foundry with monthly capacity above 500,000 wafers and revenue growth | PSMC, VIS, Nexchip (small scale) | TSMC, Samsung, SMIC, UMC, GlobalFoundries, Hua Hong |
 | Mid-cap screen | Gross margin above 20%, operating cash flow positive | Hua Hong: 13% gross margin, with growth sustained by capacity expansion | TSMC, Samsung, SMIC, UMC, GlobalFoundries |
 | Final selection | Investable within China + has scaled advanced process | TSMC, Samsung, UMC and GlobalFoundries (not investable, or lacking leading-edge nodes) | SMIC |
 
@@ -33,7 +33,7 @@ Revenue and gross margin: TSMC 2026Q2 earnings call (2026/07/16), UMC 2026Q2 (20
 
 ## Initial screen: rank first by size and growth
 
-There are a dozen or so pure-play foundries worldwide; six are worth watching. TSMC is the undisputed leader at USD 40.2 billion per quarter and a 73% share; Samsung Foundry holds 6.4% but never discloses foundry P&L separately; SMIC at USD 2.506 billion and a 5% share; UMC at USD 2.18 billion and 4%; GlobalFoundries at USD 1.786 billion and 3%; Hua Hong at USD 661 million and about 2%.
+Around a dozen pure-play foundries operate worldwide; six are worth watching. TSMC is the undisputed leader at USD 40.2 billion per quarter and a 73% share. Samsung Foundry holds 6.4% but never discloses foundry P&L separately. SMIC ranks next at USD 2.506 billion and a 5% share, followed by UMC at USD 2.18 billion and 4%, GlobalFoundries at USD 1.786 billion and 3%, and Hua Hong at USD 661 million and about 2%.
 
 Gross margins across the six range from 67.7% to 13.0%, a fivefold spread. That gap reflects product mix, not management efficiency: TSMC sells 2nm at USD 30,000 a wafer, while Hua Hong sells 55nm power devices at a few hundred dollars a wafer. Same business, different price points, entirely different margins.
 
@@ -59,7 +59,7 @@ But "only one" does not equal "worth buying." Its 205x P/E is the most expensive
 
 The industry funnel answers "which company to pick," not "at what price to buy." SMIC has cleared the first three rounds and is stuck on the fourth: valuation. The same company at 205x P/E and at 60x P/E are two entirely different investments.
 
-Anchor against peers: UMC at 12x P/E, TSMC at 25–28x, GlobalFoundries at 20x. SMIC's growth is better than UMC's (+11.5% vs +17% — UMC is actually faster) and far worse than TSMC's. Even 40x P/E (implying 2026 net profit of RMB 6.255 billion, market cap of RMB 250 billion, share price around RMB 29) is generous; 205x is another world.
+Anchor against peers: UMC at 12x P/E, TSMC at 25–28x, GlobalFoundries at 20x. SMIC's growth beats UMC's (+11.5% vs +17% — UMC is actually faster) and lags TSMC's by a wide margin. Even 40x P/E (implying 2026 net profit of RMB 6.255 billion, market cap of RMB 250 billion, share price around RMB 29) is generous; 205x is another world.
 
 So the correct use of the funnel is: first screen for "companies worth researching," then wait for "prices worth buying." SMIC wins at the first layer and fails at the second.
 
@@ -69,7 +69,7 @@ One more methodological point: the most common mistake with an industry funnel i
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

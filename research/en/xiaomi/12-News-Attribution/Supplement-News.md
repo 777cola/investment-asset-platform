@@ -6,33 +6,33 @@
 
 ## Notes
 
-Share price series from batchdata (2026/05/26 29.76 → 2026/06/26 21.42 → 2026/07/29 31.88 → 2026/08/18 26.18 → 2026/08/21 29.02). Events: Q1 results and the HKD 20 billion buyback (2026/05/26) and Q2 results (2026/08/18) are company announcements; the memory contract price increases and Pengcheng presale cadence are drawn from public reports and channel checks, with attribution partly reflecting this report's inference.
+Share price: 2026/05/26 29.76 → 2026/06/26 21.42 → 2026/07/29 31.88 → 2026/08/18 26.18 → 2026/08/21 29.02 (source: batchdata). Q1 results and the HKD 20 billion buyback (2026/05/26) and Q2 results (2026/08/18) are company announcements; the memory contract price increases and Pengcheng presale cadence come from public reports and channel checks, with attribution partly reflecting this report's inference.
 
 ## Key events and share-price reactions over the past three months
 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
-| 2026/05/26 | Q1 results: adjusted net profit down c.40% YoY; company simultaneously announces HKD 20bn buyback | Next day -4.6% (29.76 → 28.40) | Fundamentals (bearish) offset by buyback (bullish); net effect negative |
-| 2026/06/26 | Memory contract prices raised again; Hang Seng Tech hits new low for the year | -3.9% to 21.42, 52-week low | Signal: cost shock + sector liquidity |
+| 2026/05/26 | Q1 results: adjusted net profit down c.40% YoY; company simultaneously announces HKD 20bn buyback | Next day -4.6% (29.76 → 28.40) | Fundamentals are bearish, the buyback is bullish; net effect negative |
+| 2026/06/26 | Memory contract prices have been revised higher again, while the Hang Seng Tech Index has fallen to a fresh low for the year | -3.9% to 21.42, 52-week low | Signal: cost shock + sector liquidity |
 | 2026/07/08 | No company announcements; Hang Seng Tech rebounds in a single day | +9.5%（23.10 → 25.30） | Noise: sector recovery + short covering |
 | 2026/07/27—07/29 | PENGCHENG pre-sale and delivery schedule disclosed early by channels, lifting market expectations | Three days +19.3% (26.72 → 31.88) | Half-signal: new model expectations not yet confirmed by order data |
 | 2026/07/31 | Spiked then pulled back, no substantive news | -7.3%（31.04 → 28.78） | Noise: profit-taking |
 | 2026/08/18 | Q2 results: revenue -6.1%, adjusted net profit -42.6%, automotive gross margin 19.2% | +1.2% on the day, +4.8% the next day | Signal: bad news fully priced in, expectations already cut to the bone |
 | 2026/08/21 | Four-day winning run; Hang Seng Tech firms | +4.5% to 29.02 | Noise + sentiment: oversold rebound |
 
-> Share prices are based on batchdata daily bars (2026/05/26–2026/08/21); event dates are sourced from company announcements and public reports. The attributions for 7/08, 7/27–7/29 and 8/21 are inferences of this report, with no corresponding company announcement, and are flagged as "noise/semi-signal".
+> Share prices use batchdata daily bars (2026/05/26–2026/08/21); event dates come from company announcements and public reports. The attributions for 7/08, 7/27–7/29 and 8/21 are inferences of this report, with no corresponding company announcement, and are flagged as "noise/semi-signal".
 
-## Signal one: June memory contract prices — the real fundamental inflection point
+## Signal one: June memory contract pricing — the true fundamental inflection point
 
 June 26 was the quarter's most important trading day — not for the size of the drop but for the reason behind it: memory contract prices were raised again, and the full-year DRAM price increase was revised up to 60%–70%. That day the market began to recognise that the 11.5% handset gross margin could not hold.
 
 The facts confirmed it quickly. In the August 18 earnings report, handset gross margin came in at 8.5%, down 3.0pct YoY. Between late June and mid-August the share price rebounded from 21.42 to around 26, even as earnings expectations for the handset business were cut all the way down. This is the classic divergence of a share price rebounding while fundamentals deteriorate — and it rarely lasts long.
 
-## Signal 2: Autos priced for volume in August — a change of valuation method
+## Signal 2: August auto pricing shifts to volume — a valuation methodology change
 
-The key takeaway from Q2 is not the -42.6% profit decline but the four auto metrics: deliveries +28.2%, ASP -9.6%, gross margin -7.2pct and an operating loss of RMB 2.6 billion. Together they put a definitive end to the "autos as an option" narrative.
+The key takeaway from Q2 is not the -42.6% profit decline but the four auto metrics: deliveries +28.2%, ASP -9.6%, gross margin -7.2pct and an operating loss of RMB 2.6 billion. Taken together, they put a definitive end to the "autos as an option" narrative.
 
-The market reaction is telling: a single day of decline (8/18 actually closed up), then three straight days of gains. The reason is that expectations were already low enough — sell-side analysts had cut 2026 net profit to around RMB 24 billion ahead of the results, and with the actual figure no worse, bad news was fully priced in.
+The market reaction is telling: one down day (8/18 actually closed up), then three straight days of gains. The reason is that expectations were already low enough — sell-side analysts had cut 2026 net profit to around RMB 24 billion ahead of the results, and with the actual figure no worse, bad news was fully priced in.
 
 The nature of this rebound, however, is short covering rather than longs building positions. The evidence is simple: volume expanded, yet the share price failed to break the July high of 31.88.
 
@@ -40,7 +40,7 @@ The nature of this rebound, however, is short covering rather than longs buildin
 
 Three rallies — +9.5% on 8 July, +19.3% over 27–29 July and +4.5% on 21 August — were driven by a sector rebound, new-model expectations and an oversold bounce respectively. None was backed by a company announcement; all were classic beta moves.
 
-Such moves are easily misread as a "reversal." The test is to compare the gain in the Hang Seng Tech Index over the same period: if the stock's gain is close to the index's, it is beta; only clear outperformance is alpha. On 29 July Xiaomi rose 9.0% while Hang Seng Tech gained about 3% that day — 6 points of outperformance. That one had an alpha component, but the source was Pengcheng expectations, not current-period results.
+Such moves are easily misread as a "reversal." The test: compare the gain in the Hang Seng Tech Index over the same period. If the stock's gain is close to the index's, it is beta; only clear outperformance is alpha. On 29 July Xiaomi rose 9.0% while Hang Seng Tech gained about 3% that day — 6 points of outperformance. That one had an alpha component, but the source was Pengcheng expectations, not current-period results.
 
 Pengcheng is the only thing left in 2026 that can still offer "option value." Its order and delivery ramp will determine whether the auto business can reach 50.0 thousand units in 2027. The late-July rally was therefore not pure noise — it was a "half signal." But expectations cannot be booked as results.
 
@@ -48,7 +48,7 @@ Pengcheng is the only thing left in 2026 that can still offer "option value." It
 
 Look past the events to the shareholder base. Between May and August 2026, Southbound holdings in Xiaomi fell, foreign active funds trimmed positions, and passive ETFs and retail investors absorbed the selling. That structure dictates the nature of any rebound: passive money will not add on improving fundamentals, only adjust with index weight changes.
 
-Contrast 2025, when Southbound funds were steady net buyers and the stock ran from HKD 15 to 59.45. The shift from "active buying" to "passive holding" is the clearest evidence of this name going from growth stock to value stock.
+Contrast 2025, when Southbound funds were steady net buyers and the stock ran from HKD 15 to 59.45. That shift from active buying to passive holding is the clearest evidence of this name going from growth stock to value stock.
 
 One indicator is therefore enough to judge whether a rebound can last: whether Southbound funds log two consecutive weeks of net buying. If not, every rally is a zero-sum game.
 
@@ -68,7 +68,7 @@ So the call on the near-term share price: a rebound is possible, a reversal is p
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

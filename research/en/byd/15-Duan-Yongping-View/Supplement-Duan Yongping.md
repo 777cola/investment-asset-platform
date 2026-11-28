@@ -2,11 +2,11 @@
 
 - Research date：2026/09/04
 - Price：87.4 CNY
-- Market cap：RMB 796.8 billion market cap (91.17 billion total shares, A+H)
+- Market cap：Market cap RMB 796.8bn (91.17bn total shares, A+H)
 
 ## Notes
 
-This report re-examines BYD through the lens of Duan Yongping's public investment framework: business essence, circle of competence, benfen and the stop-doing list. The Q&A below reflects our own reasoning, not his stated views. Data: 2026 interim report (revenue RMB 344.82 billion, net profit RMB 12.33 billion, gross margin 18.85%, R&D expense RMB 23.3 billion, net financial expense RMB 5.1 billion, overseas auto revenue RMB 129.5 billion); 2025 net profit RMB 32.619 billion; valuation based on 2027 neutral net profit of RMB 34 billion and 9.117 billion shares.
+This report re-examines BYD through Duan Yongping's public investment framework: business essence, circle of competence, benfen and the stop-doing list. The Q&A below reflects our own reasoning, not his stated views. Data: 2026 interim report (revenue RMB 344.82 billion, net profit RMB 12.33 billion, gross margin 18.85%, R&D expense RMB 23.3 billion, net financial expense RMB 5.1 billion, overseas auto revenue RMB 129.5 billion); 2025 net profit RMB 32.619 billion; valuation based on 2027 neutral net profit of RMB 34 billion and 9.117 billion shares.
 
 ## Q1: Is this a good business?
 
@@ -18,9 +18,9 @@ But you have to separate a "good company" from a "good business".A good company 
 
 ## Q2: Will it still be around in ten years?
 
-BYD will still be there. China will remain the world's largest auto market, and BYD will most likely still rank in the top five. That is not the real concern.
+BYD will still be around. China will remain the world's largest auto market, and BYD will most likely still rank in the top five. That is not the real concern.
 
-But being there is not the same as being good. In ten years the company could look like one of three things: first, the Toyota of autos, with a 10%–15% share and an 8% net margin — a good company; second, the Foxconn of autos, contract manufacturing for others and earning hard-won money, in which case the valuation should de-rate to 10x; third, falling behind on intelligence and retreating to the sub-RMB 100,000 market.
+Being around, however, is not the same as being good. In ten years the company could look like one of three things: first, the Toyota of autos, with a 10%–15% share and an 8% net margin — a good company; second, the Foxconn of autos, contract manufacturing for others and earning hard-won money, in which case the valuation should de-rate to 10x; third, falling behind on intelligence and retreating to the sub-RMB 100,000 market.
 
 I would not claim to know which. Where I cannot see clearly, I generally will not pay a high price. The current 27x assumes the first outcome is inevitable, and that assumption looks too generous to me.
 
@@ -66,5 +66,5 @@ So my answer is: this company deserves a place on the list and a monthly look at
 - Jiemian News, "BYD earned RMB 3.2 billion less in the first half — where did the profit go?" (2026/08/29)
 - Sina Finance / Broker Research Report: "BYD 2026 Interim Results Review: Domestic Demand Recovers After Pressure, Exports Boom, 2Q26 Per-Vehicle Profit Up Sharply" (2026/08/29)
 - Securities Star, "BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead" (2026/08/27)
-- BYD 2025 annual report: net profit RMB 32.62 billion, -18.97% YoY (disclosed 2026/03/28)
+- BYD FY25: net profit RMB 32.62bn, -18.97% YoY (disclosed 28 March 2026)
 - Share price vs 52-week range: A-share daily data as of the 4 September 2026 close (52-week high RMB 110.63, low RMB 77.84)

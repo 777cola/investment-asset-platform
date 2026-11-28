@@ -29,7 +29,7 @@ Second, is the foundry business profitable? Samsung Foundry is estimated to be l
 
 ## II. Comparing the remaining two: TSMC vs Samsung
 
-Samsung is the only rival keeping pace at the process node: its 2nm volume production lags TSMC by only a little, and it has sufficient EUV tools. The gap is yield — TSMC runs near 90% on SRAM test structures versus an estimated ~70% for Samsung (market estimate). A 20pp yield gap implies unit costs more than 30% higher, which is why Samsung's foundry business loses money.
+Samsung is the only rival keeping pace at the process node: its 2nm volume production trails TSMC by only a little and it has sufficient EUV tools. The gap is yield — TSMC runs near 90% on SRAM test structures versus an estimated ~70% for Samsung (market estimate). A 20pp yield gap implies unit costs more than 30% higher, which is why Samsung's foundry business loses money.
 
 Trust is the bigger problem: Samsung makes its own phones, memory and chip designs, so a customer handing it a flagship chip is handing its product roadmap to a competitor. That structural barrier has gone unresolved for a decade and will be hard to fix.
 
@@ -43,13 +43,13 @@ Yield is a composite of data, process and experience. It cannot be bought with e
 
 ## IV. The conclusion from this funnel is a bit dull
 
-An industry funnel normally screens ten candidates down to three, then picks one. In foundry it screens six down to one: economies of scale and the learning curve drive the industry toward extreme concentration. That suits investors—no need to pick stocks, only to pick the price.
+An industry funnel typically screens ten candidates down to three and then picks one. In foundry it screens six down to one: economies of scale and the learning curve push the industry toward extreme concentration. That suits investors—no need to pick stocks, only to pick the price.
 
 The downside is that there is no substitute to hedge with. To own the manufacturing leg of AI compute, you can only buy TSMC, or buy its upstream (ASML, Applied Materials) and downstream (NVIDIA). That also explains the persistent valuation premium: scarcity itself is part of the valuation.
 
 ## V. The valuation gap: why TSMC trades at 28x and Samsung at 10x
 
-In foundry, TSMC trades at 27.9x P/E (TTM), versus roughly 10–12x for Samsung Electronics, about 14x for UMC and about 80x for SMIC (A-share premium). That gap is not market bias: it prices three things — certainty (order visibility through 2027), capital returns (ROE of 33% vs 12%) and scarcity (no substitute).
+TSMC trades at 27.9x P/E (TTM) in foundry, versus roughly 10–12x for Samsung Electronics, about 14x for UMC and about 80x for SMIC (A-share premium). The gap is not market bias: it prices three things — certainty (order visibility through 2027), capital returns (ROE of 33% vs 12%) and scarcity (no substitute).
 
 SMIC's 80x follows a different logic — an A-share liquidity premium plus the domestic substitution narrative, with little connection to fundamentals. Excluding it, the reasonable P/E range for foundry is 12–28x, with TSMC at the top.
 
@@ -57,7 +57,7 @@ The implication: buying TSMC is buying "the most expensive certainty"; buying Sa
 
 ## Sources
 
-- TSMC Q2 2026 Earnings Conference: Presentation and Press Release (2026/07/16)
+- TSMC Q2 2026 Earnings Call: Presentation and Press Release (2026/07/16)
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)

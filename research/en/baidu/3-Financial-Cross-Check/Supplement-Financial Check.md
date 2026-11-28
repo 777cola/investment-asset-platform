@@ -8,7 +8,7 @@
 
 Verification scope: primarily 2026Q3 single-quarter data. Deviation formula |A−B|/B. Sources: Baidu Q3 2026 earnings report (2026/11/16); People's Daily Online, "Baidu: Q3 total revenue RMB 30.8 billion, AI business revenue share above half for three consecutive quarters" (2026/11/16); The Paper, "Robin Li: AI cloud investment payback period is shortening" (2026/11/15); Hong Kong Economic Journal, "Baidu adjusted profit down 36% last quarter; first dividend expected to be announced before year-end" (2026/11/15); stockanalysis.com/quote/hkg/9888/statistics/ (late November); batchdata B9.json (2026/11/23 close HKD 63.55, 52-week high 160.5). All values derived arithmetically from the above are marked "rough calculation/back-solved" in the relevant section.
 
-## Dual-source cross-check (2026Q3; RMB billion unless otherwise noted)
+## Dual-source cross-check (2026Q3; RMB bn unless otherwise noted)
 
 | Indicator | Source A | Source B | Deviation | Process |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Verification scope: primarily 2026Q3 single-quarter data. Deviation formula |A�
 
 Baidu's financial statements are more complex than those of most China concept stocks, with three structural pitfalls.
 
-The first is iQIYI. iQIYI is a consolidated subsidiary, but from 2025 the company has framed its story around the "Baidu general business" metric — RMB 25 billion, up 1% YoY — excluding iQIYI. In the same report, total revenue of RMB 30.807 billion and general business of RMB 25 billion differ by RMB 5.8 billion, mainly iQIYI. Which metric is used to calculate growth changes the conclusion entirely: total revenue -1.1%, general business +1%.This report uniformly uses total revenue to calculate growth and general business to examine structure.
+The first is iQIYI. iQIYI is a consolidated subsidiary, yet from 2025 the company has framed its story around the "Baidu general business" metric — RMB 25 billion, up 1% YoY — excluding iQIYI. In the same report, total revenue of RMB 30.807 billion and general business of RMB 25 billion differ by RMB 5.8 billion, mainly iQIYI. Which metric is used to calculate growth changes the conclusion entirely: total revenue -1.1%, general business +1%.This report uniformly uses total revenue to calculate growth and general business to examine structure.
 
 The second is non-GAAP. Non-GAAP net profit was RMB 2.395 billion, down 36% YoY, excluding share-based compensation, impairments and changes in the fair value of investments. That figure is RMB 1 billion higher than net profit attributable to the parent of RMB 1.395 billion, with the difference mainly share-based compensation. To judge the trend of the core business, look at non-GAAP; to judge accounting profit, look at GAAP. Both must be presented.
 
@@ -35,7 +35,7 @@ The third is share capital. Baidu's Hong Kong shares (9888) coexist with its US 
 
 ## Two deviations above 1%: market cap and PE
 
-2.1% market cap gap (HKD 168.0 billion vs HKD 164.3 billion). Not a calculation error — two causes overlap. First, the pricing timestamp: stockanalysis uses the close on a day in late November, whereas this report locks in the November 23 close of HKD 63.55. Second, the share count basis: third-party databases sometimes use ADS-converted equivalent share counts, where rounding creates a 10–20 million share difference. At 63.55 × 26.4 = HKD 167.77 billion, this report rounds to HKD 168.0 billion. This difference has no bearing on the conclusion — whether HKD 164.3 billion or HKD 168.0 billion, both are roughly 60% of the RMB 276.6 billion in cash and investments.
+2.1% market cap gap (HKD 168.0 billion vs HKD 164.3 billion). This is not a calculation error; two factors overlap. First, the pricing timestamp: stockanalysis uses the close on a day in late November, whereas this report locks in the November 23 close of HKD 63.55. Second, the share count basis: third-party databases sometimes use ADS-converted equivalent share counts, where rounding creates a 10–20 million share difference. At 63.55 × 26.4 = HKD 167.77 billion, this report rounds to HKD 168.0 billion. This difference has no bearing on the conclusion — whether HKD 164.3 billion or HKD 168.0 billion, both are roughly 60% of the RMB 276.6 billion in cash and investments.
 
 2.0% P/E gap (19.7x vs 19.31x). The numerator is market cap, which differs by 2.1%; the denominator is TTM net profit, and both use the same financial statements — the difference lies in whether the RMB 16.19 billion long-lived asset impairment is added back. 19.7x corresponds to TTM net profit of about HKD 8.53 billion (roughly RMB 7.77 billion), and 19.31x corresponds to about HKD 8.51 billion. The 19.7x P/E figure is meaningless in itself — last year's one-off impairment crushed TTM profit, mechanically inflating the P/E, so the report consistently labels it "reported basis, distorted by impairment" and does not use it as a valuation basis; valuation uses SOTP.
 
@@ -53,18 +53,18 @@ The third is share capital. Baidu's Hong Kong shares (9888) coexist with its US 
 
 - Not used: P/E 19.7x (distorted), P/S (cloud and advertising mixed together, meaningless), EV/EBITDA (net cash too large, EV negative).
 
-## Three items rely on a single source and are not treated as hard facts
+## Three items rest on a single source and are not treated as hard facts
 
-Three data points rely on a single source and have not been cross-checked; they are listed here for reference. First, cash and investments of RMB 276.6 billion: only the company's consolidated figures are available. Third-party databases typically split this into cash, short-term investments and long-term investments, and whether iQIYI sits within the consolidation scope has not been verified line by line. Second, Apollo Go's 30 cities and cumulative 390 million km: company-reported figures, not third-party audited; the quarterly mileage of 34 million km comes from the same source. Third, the first dividend "expected to be announced before year-end": cited by Hong Kong Economic Times; the company has not made a formal announcement.
+Three data points rest on a single source and have not been cross-checked; they are listed here for reference. First, cash and investments of RMB 276.6 billion: only the company's consolidated figures are available. Third-party databases typically split this into cash, short-term investments and long-term investments, and whether iQIYI sits within the consolidation scope has not been verified line by line. Second, Apollo Go's 30 cities and cumulative 390 million km: company-reported, not third-party audited; the quarterly mileage of 34 million km comes from the same source. Third, the first dividend "expected to be announced before year-end": cited by Hong Kong Economic Times; the company has not made a formal announcement.
 
 All three are flagged in the body as "company figures/media citation" and are not treated as hard facts. They shape the optimistic scenario, not the 0.52x PB conclusion — that number uses only market cap and net assets, both of which are hard.
 
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

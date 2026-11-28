@@ -6,7 +6,7 @@
 
 ## Notes
 
-① Gross margin ranges summarise disclosed financials for representative companies at each layer: AWS/Azure cloud businesses 35%–65%, Snowflake about 68%, Databricks about 75%, Palantir about 80%, Booz Allen about 22%. ② Value-share percentages are this report's rough estimate of relative share by global revenue scale, based on a sample of major listed companies outside China; they are not precise statistics. ③ Cycle-position judgments rest on subscription revenue share, the gap between customer-count growth and revenue growth, and TCV mix.
+① Gross margin ranges reflect disclosed financials for representative companies at each layer: AWS/Azure cloud businesses 35%–65%, Snowflake about 68%, Databricks about 75%, Palantir about 80%, Booz Allen about 22%. ② Value-share percentages are this report's rough estimate of relative share by global revenue scale, based on a sample of major listed companies outside China; they are not precise statistics. ③ Cycle-position judgments rest on subscription revenue share, the gap between customer-count growth and revenue growth, and TCV mix.
 
 ## Data software industry chain value distribution (2026)
 
@@ -18,13 +18,13 @@
 | Application and consulting delivery | Booz Allen, Accenture, Deloitte | 15%–25% | Weak (quoted per person-day) | Approximately 20% |
 | End user | Government, manufacturing, healthcare, energy | — | Diversification | Approximately 5% |
 
-> Gross margins are indicative ranges for each segment, based on public filings and industry reports (September–October 2026). "Share of value" is this report's rough estimate of relative share by global revenue scale for each segment, not a precise statistic.
+> Gross margin ranges by segment are indicative, drawn from public filings and industry reports (September–October 2026). "Share of value" is this report's rough estimate of each segment's relative share of global revenue scale, not a precise statistic.
 
 ## Upstream: compute and cloud, the most capital-intensive, with weakening bargaining power
 
-At the top sits compute. AWS, Azure and GCP supply the GPUs and storage; Palantir runs on top. The layer is defined by heavy capex, mid-range gross margins and very strong scale effects. In 2026, capex at North America's four largest cloud providers was raised again, with compute supply chasing demand.
+Compute sits at the top. AWS, Azure and GCP supply the GPUs and storage; Palantir runs on top. The layer is defined by heavy capex, mid-range gross margins and very strong scale effects. In 2026, capex at North America's four largest cloud providers was raised again, with compute supply chasing demand.
 
-Palantir holds pricing power over the cloud providers for a simple reason: customers can go multi-cloud, and so can Palantir. Its Apollo layer was built from the outset to "deploy in any environment" — customer data centers, air-gapped environments, any cloud. That cloud-agnostic architecture keeps it from being locked in by any single vendor.
+Palantir holds pricing power over the cloud providers for a simple reason: customers can go multi-cloud, and so can Palantir. Apollo was built from the outset to "deploy in any environment" — customer data centers, air-gapped environments, any cloud. That cloud-agnostic architecture keeps it from being locked in by any single vendor.
 
 But the upstream is moving down the stack. Microsoft's Fabric bundles data integration, governance and BI into the default Azure package; AWS's Bedrock turns model invocation and agent orchestration into standard services. They don't lack technology; they lack people who understand the customer's business — and that is precisely Palantir's moat.
 
@@ -38,7 +38,7 @@ Competition at this layer is not about technology but about "who gets into the c
 
 ## Downstream: governments and large enterprises; weakest bargaining power, but the most stable budgets
 
-Downstream customers split into two groups. Government (defense, intelligence, law enforcement) offers stable budgets, slow procurement and very high switching costs; large enterprises (manufacturing, energy, healthcare) have flexible budgets and move fast but are ROI-sensitive.
+Downstream customers fall into two groups. Government (defense, intelligence, law enforcement) offers stable budgets, slow procurement and very high switching costs; large enterprises (manufacturing, energy, healthcare) have flexible budgets and move fast but are ROI-sensitive.
 
 Neither group holds strong bargaining power, given the scarcity of substitutes. Their budget cycles, however, differ: government runs on the fiscal year and the NDAA, enterprises on annual IT budgets. When the two cycles are out of phase, revenue is smoother; when they align, volatility is amplified. In 2026 both cycles point up together — the best possible setup.
 
@@ -56,6 +56,6 @@ Cycle assessment: the company sits at the overlap of two cycles — late-stage s
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR) quote and share data from stockanalysis.com/stocks/pltr/, with market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers, of which 870 were commercial, for 2026Q2 (reported August 31, 2026)
+- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
+- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
 - Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)

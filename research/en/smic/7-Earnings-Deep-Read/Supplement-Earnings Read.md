@@ -35,13 +35,13 @@ All USD figures are sourced from SMIC's 2026Q1 results announcement (2026/05/14,
 | 12-inch / 8-inch | 76.4% / 23.6% | 12-inch down 1.7pct YoY | 8-inch supply is tighter and price hikes are sharper |
 | China region / US region | 88.9% / 9.3% | China segment improvement | Domestic demand dominates |
 
-> Product mix and YoY growth are from the results announcement and the May 14 briefing; size and regional mix from the announcement appendix.
+> Product mix and YoY growth are taken from the results announcement and the May 14 briefing; size and regional mix from the announcement appendix.
 
 ## Cash flow and balance sheet (end-2026Q1 / end-2025)
 
 | Project | Numerical values | Explanation |
 |---|---|---|
-| Net cash flow from operating activities | RMB 5.13 billion (prior-year period: -RMB 1.17 billion) | A-share reporting basis; adding back depreciation brings improvement |
+| Net cash flow from operating activities | RMB 5.13 billion (prior-year period: -RMB 1.17 billion) | A-share reporting basis; adding back depreciation points to improvement |
 | Capital expenditure | USD 1.563 billion (approx. RMB 10.871 billion) | Single-quarter operating cash flow is insufficient to cover |
 | Net cash flow from financing activities | +RMB 16.04 billion | Cover the capex gap |
 | Cash and cash equivalents | USD 7.279 billion | Up USD 5.873 billion from the prior quarter |
@@ -68,9 +68,9 @@ One point needs to be clear, however: the depreciation ratio will keep rising. F
 
 ## Tier 3: Costs and profit — net profit propped up by subsidies and financial expenses
 
-Net profit attributable to shareholders came in at USD 197 million, up 5% YoY, for a net margin of 7.9%. Revenue rose 11.5% while net profit grew only 5%, with the gap absorbed by three items: depreciation (USD 223 million incremental), silicon wafer price increases (12-inch cumulative up 15%–25%) and R&D spend (USD 774 million for full-year 2025, 8.3% of revenue).
+Net profit attributable to shareholders was USD 197 million, up 5% YoY, for a net margin of 7.9%. Revenue rose 11.5% but net profit grew only 5%, the gap absorbed by three items: depreciation (USD 223 million incremental), silicon wafer price increases (12-inch cumulative up 15%–25%) and R&D spend (USD 774 million for full-year 2025, 8.3% of revenue).
 
-Net profit was actually held up by two non-core items: other income (government subsidies) of about RMB 350 million, and lower finance costs (RMB appreciation plus higher interest income). A-share net profit was RMB 1.361 billion, up 0.36% YoY — essentially zero growth. That is the true operating result after stripping out FX effects.
+Net profit was in fact held up by two non-core items: other income (government subsidies) of about RMB 350 million, and lower finance costs (RMB appreciation plus higher interest income). A-share net profit was RMB 1.361 billion, up 0.36% YoY — essentially zero growth. That is the true operating result after stripping out FX effects.
 
 EBITDA margin was 57.3%, up 0.8 points YoY. This number matters: the operating level is improving, it is just being held down by depreciation. The question, then, is not whether the company makes money, but whether the money it makes is enough to pay for the equipment.
 
@@ -78,7 +78,7 @@ One more easily overlooked item: R&D spend of USD 774 million in 2025, 8.3% of r
 
 ## Layer four: cash flow and balance sheet — ample liquidity, but scarce free cash flow
 
-Operating cash flow was RMB 5.132 billion, a swing to positive from -RMB 1.172 billion YoY — a huge improvement at first glance. But quarterly capex was USD 1.563 billion (about RMB 10.871 billion), and operating cash flow cannot cover even half a quarter of capex; the gap is filled by financing, with a net financing inflow of RMB 16.044 billion in Q1.
+Operating cash flow came in at RMB 5.132 billion, a swing to positive from -RMB 1.172 billion YoY — a huge improvement at first glance. But quarterly capex was USD 1.563 billion (about RMB 10.871 billion), and operating cash flow cannot cover even half a quarter of capex; financing fills the gap, with a net financing inflow of RMB 16.044 billion in Q1.
 
 The balance sheet is solid: total assets USD 52.271 billion, total liabilities USD 17.250 billion, debt ratio 33%; cash USD 7.279 billion, net debt USD 660 million, net debt-to-equity 1.9%. That structure means it will not blow up in a downturn, but it also means it must keep raising money from capital markets — the 2020 STAR Market IPO of RMB 53.2 billion and the 2026 share issuance of RMB 40.6 billion, both equity financings.
 
@@ -94,7 +94,7 @@ This also answers half of the question "can price increases last": as long as ut
 
 ## August 13 Q2 results: just three numbers
 
-The company has said it will report Q2 results on 2026/08/13; this report does not cite its data. Three numbers matter: first, whether revenue reaches the top end of guidance (USD 2.86–2.91 billion), which determines whether the "AI spillover" is still intact; second, whether gross margin exceeds 21%, with the 21% midpoint the dividing line between price increases and depreciation; third, the gross margin direction in Q3 guidance — if guidance is below 22%, depreciation is starting to outweigh price increases.
+The company will report Q2 results on 2026/08/13; this report does not cite its data. Three numbers matter: first, whether revenue reaches the top end of guidance (USD 2.86–2.91 billion), which determines whether the "AI spillover" remains intact; second, whether gross margin exceeds 21%, with the 21% midpoint the dividing line between price increases and depreciation; third, the gross margin direction in Q3 guidance — if guidance is below 22%, depreciation is starting to outweigh price increases.
 
 One hidden metric: the quarter-on-quarter change in absolute depreciation. Q1 was USD 1.088 billion; if Q2 exceeds USD 1.2 billion, the full-year USD 5 billion guidance risks an upward revision, and the gross margin ceiling must be lowered.
 
@@ -104,7 +104,7 @@ Another yardstick: the top end of guidance of USD 2.91 billion is just 3% away f
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

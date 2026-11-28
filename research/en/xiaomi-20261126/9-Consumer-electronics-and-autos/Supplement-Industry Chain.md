@@ -6,7 +6,7 @@
 
 ## Notes
 
-Gross margin ranges and BOM shares are approximations drawn from publicly available industry research; Xiaomi figures are taken from its 2026Q3 results announcement. The cycle assessment is an inference from the historical pattern of the 3–4 year memory cycle and the NEV penetration curve.
+Gross margin ranges and BOM shares are approximations drawn from publicly available industry research; Xiaomi figures are taken from its 2026Q3 results announcement. The cycle assessment is inferred from the historical pattern of the 3–4 year memory cycle and the NEV penetration curve.
 
 ## Industry chain value distribution (2026)
 
@@ -15,12 +15,12 @@ Gross margin ranges and BOM shares are approximations drawn from publicly availa
 | Memory (DRAM/NAND/HBM) | Samsung, SK hynix, Micron, YMTC, CXMT | 40%–60% (higher for HBM) | Very strong (oligopoly + shortage) | 15–25% of phone BOM, so price hikes feed straight through to gross margin |
 | SoC and advanced-node foundry | Qualcomm, MediaTek, TSMC | 45%—58% | Strong | In-house Xuanjie chip covers flagships only; baseband still sourced externally |
 | Panels and structural parts | BOE, TCL CSOT, BYD Electronic | 10%—20% | Weak (overcapacity) | Costs can be squeezed, but they are not a profit pool |
-| Power batteries | CATL, BYD FinDreams | 18%—22% | Strong (30%–40% of vehicle cost) | The largest single item in the automotive BOM, with limited room for price negotiation |
-| Whole-vehicle and complete-machine manufacturing, where Xiaomi sits | Xiaomi, Hon Hai, Luxshare, BYD | 6%–20% (Xiaomi 20.2%) | Weak | Stuck in the middle, profiting through scale and efficiency |
-| Brand and channels | Xiaomi stores, carriers, e-commerce | 20%–25% (channel markup) | Mid | Xiaomi's self-operated channel is efficient, but it cannot command a premium |
+| Power batteries | CATL, BYD FinDreams | 18%—22% | Strong (30%–40% of vehicle cost) | The largest single line item in the automotive BOM, with limited scope for price negotiation |
+| Whole-vehicle and complete-machine manufacturing: where Xiaomi sits | Xiaomi, Hon Hai, Luxshare, BYD | 6%–20% (Xiaomi 20.2%) | Weak | Stuck in the middle, profiting through scale and efficiency |
+| Brand and channels | Xiaomi stores, carriers, e-commerce | 20%–25% (channel markup) | Mid | Xiaomi's self-operated channel is efficient but cannot command a premium |
 | Internet services | Xiaomi, Apple, Samsung | Above 70% | Strong | Xiaomi's segment is too small to support overall margins |
 
-> Gross margin ranges are approximate, based on publicly reported quarterly figures for the second half of 2026 and used for cross-sectional comparison; HBM and advanced process nodes sit at the upper end of the range on shortage premiums. Xiaomi's blended gross margin of 20.2% is the company-reported figure.
+> Gross margin ranges are approximate and based on publicly reported quarterly figures for the second half of 2026, used here for cross-sectional comparison; HBM and advanced process nodes sit at the upper end of the range on shortage premiums. Xiaomi's blended gross margin of 20.2% is the company-reported figure.
 
 ## Xiaomi's exposure by stage of the chain (rough estimate)
 
@@ -54,7 +54,7 @@ The car business pushes Xiaomi one step toward "heavy asset." Two plants, 300 st
 
 Xiaomi's channel efficiency is the industry benchmark: direct sales through Mi Home, uniform online and offline pricing, and inventory turnover days far below traditional channels. At the same gross margin, this lets it earn more from turnover than rivals.
 
-Brand premium, however, has yet to be established. Q3 2026 auto revenue fell 19% on flat deliveries, implying average selling price per vehicle dropped nearly 20%—a brand carrying a premium should not see this. Phones tell the same story: when memory prices rose, the company absorbed the cost rather than raise prices, a clear sign it knows a price hike would cost it volume.
+Brand premium, however, has yet to be established. Q3 2026 auto revenue fell 19% on flat deliveries, implying average selling price per vehicle dropped nearly 20%—not what a brand carrying a premium should deliver. Phones tell the same story: when memory prices rose, the company absorbed the cost rather than raise prices, a clear sign it knows a price hike would cost it volume.
 
 "Value for money" is a double-edged sword: it brings share, and it caps pricing. This is Xiaomi's most fundamental constraint in the chain.
 
@@ -78,9 +78,9 @@ Third bottleneck: can channels be bypassed? Already done. Mi Home direct sales p
 
 - Xiaomi Corporation Q3 2026 results announcement (HKEX, released after market close on 24 November 2026)
 - Xiaomi 2026Q3 Earnings Call Transcript (2026/11/24, remarks by Lu Weibing and Alain Lam)
-- Yicai: Xiaomi Q3 revenue RMB 107.2bn, adjusted net profit RMB 4.88bn (2026/11/25)
-- Cailianshe: Memory price rises squeeze smartphone gross margin; Xiaomi EV delivers first quarterly profit (2026/11/25)
+- Yicai: Xiaomi Q3 revenue RMB 107.2bn; adjusted net profit RMB 4.88bn (2026/11/25)
+- Cailianshe: memory price inflation squeezes smartphone gross margin; Xiaomi EV posts first quarterly profit (2026/11/25)
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741 billion shares, based on the share capital disclosed in the company's Q3 2026 announcement
+- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement

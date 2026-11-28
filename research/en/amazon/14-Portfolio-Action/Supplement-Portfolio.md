@@ -12,23 +12,23 @@ Position sizing draws on the three-scenario valuation in this report (bear case 
 
 | Scenario | Trigger conditions | Recommended position | Rationale |
 |---|---|---|---|
-| Initiate position | Current price near USD 259.30 | 3%–5% | Profit growth far outpaces share-price growth; the cost of waiting exceeds paying 5% too much |
-| Adding to positions on pessimism | Share price falls below USD 216 (bear case), or free cash flow turns positive | Raise to 7%–8% | The shift in odds from 1.6 to above 3 is the only point that justifies a heavy position |
+| Initiate position | Current price near USD 259.30 | 3%–5% | Earnings growth far outpaces share-price performance; the cost of waiting outweighs paying 5% too much |
+| Adding to positions on pessimism | Share price falls below USD 216 (bear case), or free cash flow turns positive | Raise to 7%–8% | The move in odds from 1.6 to above 3 is the sole justification for a heavy position |
 | Neutral Hold | AWS growth ≥35%, retail margin ≥7% | Maintain 5%–6% | The thesis holds, with no additions or reductions. |
-| Reduce position | Share price >USD 330 (neutral target) | Cut to 3% | Risk/reward has inverted; move into cash or low-correlation assets |
+| Reduce position | Share price >USD 330 (neutral target) | Cut to 3% | Risk/reward has inverted; rotate into cash or low-correlation assets |
 | Exit | AWS backlog has fallen QoQ for two consecutive quarters | Zeroed out | Cracks in demand emerge, investment thesis disproved |
 
 > Position is shown as a percentage of the equity portfolio, not of total assets. Price tiers correspond to the three-scenario valuation in this report (USD 216/330/438).
 
 ## Price discipline: three price levels, three actions
 
-USD 216 is the level to add, not the stop-loss. That is 18x 2027 EPS of USD 12, or 17.3x TTM EPS of USD 12.46 — clearly undervalued for a company with AWS growing 39%. USD 330 is the level to trim, 22x 2027 EPS of USD 15, where the risk-reward has already inverted. Set the stop on facts, not price: AWS backlog declining QoQ for two consecutive quarters.
+USD 216 is the level to add, not the stop-loss — 18x 2027 EPS of USD 12, or 17.3x TTM EPS of USD 12.46, clearly undervalued for a company with AWS growing 39%. USD 330 is the level to trim, 22x 2027 EPS of USD 15, where the risk-reward has already inverted. Set the stop on facts, not price: AWS backlog declining QoQ for two consecutive quarters.
 
-Why anchor the stop to facts rather than price? Because price volatility is 15.7% (three-month range 240.35–278.09), and a price stop would be knocked out by noise. Backlog is the hardest metric to fake and the most leading — once it declines, customers are cancelling or deferring orders, reflecting demand two quarters ahead of the share price.
+Why anchor the stop to facts rather than price? Because volatility is 15.7% (three-month range 240.35–278.09), and a price stop would be knocked out by noise. Backlog is the hardest metric to fake and the most leading — once it declines, customers are cancelling or deferring orders, a demand signal that runs two quarters ahead of the share price.
 
 ## Correlation: it is the same bet as your other AI holdings
 
-Amazon trades in lockstep with Microsoft, Alphabet, Nvidia and TSMC because they share a single revenue driver: hyperscaler capex. Amazon at USD 220 billion, Microsoft at USD 170 billion, Alphabet at USD 195–205 billion — combined, the four will spend over USD 200 billion per quarter in 2026. All four stocks rose 5%–6% on the same day, November 4, 2026 — direct proof of that correlation.
+Amazon trades in lockstep with Microsoft, Alphabet, Nvidia and TSMC because all five share a single revenue driver: hyperscaler capex. Amazon at USD 220 billion, Microsoft at USD 170 billion and Alphabet at USD 195–205 billion — combined, the four will spend over USD 200 billion per quarter in 2026. All four stocks rose 5%–6% on the same day, November 4, 2026, direct proof of that correlation.
 
 Manage exposure by factor, not by single stock. Recommendation: cap AI infrastructure (cloud + chips + optical modules + power equipment) at 25% of the portfolio combined, with Amazon at no more than 8%. If you already hold Nvidia and TSMC, cut Amazon to 3%–4%, because they will fall together.
 
@@ -46,5 +46,5 @@ Set one hard rule besides: when the unrealised gain on a single position exceeds
 - Amazon Q3 2026 Earnings Call Transcript (compiled by GuruFocus, 2026/10/30)
 - East Money: "Amazon Follows Google With After-Hours Plunge as Free Cash Flow Turns Negative at USD 42.4 billion" (2026/10/30)
 - 36Kr, "Amazon Adds 60,000 Staff as AWS Cloud Backlog Hits USD 3.85 Trillion" (2026/10/28)
-- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13)
-- Share price vs 52-week range: batchdata daily data (as of the November 6, 2026 close)
+- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13).
+- Share price vs 52-week range: batchdata daily data (as of the 6 November 2026 close)

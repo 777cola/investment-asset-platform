@@ -12,15 +12,15 @@ The scoring scale is 10 points, proprietary to this report, with six equally wei
 
 | Dimension | Rating | Based on | Weakness |
 |---|---|---|---|
-| Brand | 8/10 | Recognised in more than 100 countries worldwide; models priced above RMB 3,000 account for 32.1% of domestic sales; among the market share leaders in Europe | In the premium segment it still cannot beat Apple or Huawei, and brand premium is limited |
-| Channel efficiency | 8/10 | Xiaomi Home prices are consistent online and offline, with inventory turnover and sales per square metre leading the industry; for autos, Xiaomi uses direct sales plus delivery centres | Offline lower-tier markets still depend on distributors, and service experience remains uneven |
-| Ecosystem synergy | 7/10 | Human-car-home connectivity is a genuine differentiator: HyperOS links all three, and the larger the installed base, the stronger the lock-in | Drive retention through synergies without raising prices; near-term gross profit to stay neutral |
-| Cost control | 7/10 | Priced 20% below the comparable configuration on scale procurement and expense discipline; R&D expense ratio of 8.4% still trails most peers | No bargaining power on commodity components such as memory, leaving cost advantages eroded by upstream price hikes |
-| In-house technology development | 6/10 | Xuanjie O1 cumulative shipments top one million units; 3nm-class in-house SoC; full-stack in-house autonomous driving development | Baseband remains externally sourced, in-house chips cover only some flagships, and ADAS compute depends on Nvidia |
-| Switching costs | 6/10 | Accounts, cloud services and smart-home integration create switching costs | Replacement cycle of 30 months; users are highly price-sensitive and loyalty is eroded by discounts |
+| Brand | 8/10 | Recognised in more than 100 countries worldwide; models priced above RMB 3,000 account for 32.1% of domestic sales; among the market share leaders in Europe | In the premium segment, however, it still cannot beat Apple or Huawei, and brand premium remains limited |
+| Channel efficiency | 8/10 | Xiaomi Home prices are consistent online and offline, and inventory turnover and sales per square metre lead the industry. In autos, Xiaomi sells direct and operates delivery centres | Offline lower-tier markets still depend on distributors, and service quality remains uneven |
+| Ecosystem synergy | 7/10 | Human-car-home connectivity is a genuine differentiator: HyperOS links all three, and the larger the installed base, the stronger the lock-in. | Drive retention through synergies without raising prices; near-term gross profit to stay neutral |
+| Cost control | 7/10 | Priced 20% below the comparable configuration on scale procurement and expense discipline; R&D expense ratio of 8.4% still trails most peers | No bargaining power over commodity components such as memory, leaving cost advantages eroded by upstream price hikes |
+| In-house technology development | 6/10 | Xuanjie O1 cumulative shipments exceed one million units; 3nm-class in-house SoC; full-stack in-house autonomous driving development | Baseband is still sourced externally, in-house silicon covers only a subset of flagships, and ADAS compute remains dependent on Nvidia |
+| Switching costs | 6/10 | Accounts, cloud services and smart-home integration create switching costs | The replacement cycle is 30 months, users are highly price-sensitive, and loyalty is eroded by discounts |
 | Weighted total | 7/10 | Efficiency moat: blocks new entrants, not cost inflation | No pricing power — a structural problem |
 
-> Scores use this report's own methodology (10-point scale), drawing on company filings and public market data; weights are roughly 1/6 each across brand, channel, ecosystem, cost, technology and switching.
+> Scores are based on this report's own methodology (10-point scale), drawing on company filings and public market data, with roughly equal 1/6 weights across brand, channel, ecosystem, cost, technology and switching.
 
 ## Competitive landscape (mid-2026)
 
@@ -35,7 +35,7 @@ The scoring scale is 10 points, proprietary to this report, with six equally wei
 
 > Xiaomi is shown on its 2026Q2 reported basis; the remaining figures are rough market estimates, included for comparison only and not precise readings.
 
-## Position in the value chain: strong brand on the demand side, weak buyer on the supply side
+## Position in the value chain: strong brand on the demand side, weak buyer power on the supply side
 
 Upstream: memory (Samsung, SK hynix, YMTC, CXMT), SoC (Qualcomm, MediaTek, in-house Xuanjie), displays, batteries and structural components. Midstream: device assembly and car plants (Beijing Phase 1 and Phase 2). Downstream: online and offline channels, carriers and overseas markets.
 
@@ -61,25 +61,25 @@ The second-biggest danger is Huawei: HIMA collides head-on with Xiaomi in the RM
 
 ## Supply chain: in-house build versus outsourcing
 
-Xiaomi EV's supply-chain strategy is "core in-house plus key outsourcing": die-casting, body and e-drive developed in-house; batteries from CATL and BYD; autonomous-driving compute from Nvidia Orin/Thor; cockpit chips from Qualcomm. That let it build a car within two years, but it also leaves a large chunk of per-vehicle BOM priced by others.
+Xiaomi EV's supply-chain strategy is "core in-house plus key outsourcing": die-casting, body and e-drive developed in-house; batteries from CATL and BYD; autonomous-driving compute from Nvidia Orin/Thor; cockpit chips from Qualcomm. That got a car to market within two years, but it also leaves a large chunk of per-vehicle BOM priced by others.
 
 BYD, by contrast, supplies batteries, motors, electronic controls and chips in-house, with vertical integration near 75% — which is why it can hold gross margin at 18% through a price war.Xiaomi's integration is roughly 30%–40% (rough estimate), which is why its gross margin sits below BYD's and why it is more exposed to upstream price increases.
 
-On the phone side it is even clearer: SoC from Qualcomm and MediaTek, memory from the three oligopolists, panels from BOE — what Xiaomi controls is product definition, the system and channels.In the supply chain it has no ability to "choke others", only the risk of being choked. The Xuanjie O1 is the sole exception, but it covers only some flagships and the baseband is still outsourced.
+Phones make the point even more clearly: SoC from Qualcomm and MediaTek, memory from the three oligopolists, panels from BOE — what Xiaomi controls is product definition, the system and channels.In the supply chain it has no ability to "choke others", only the risk of being choked. The Xuanjie O1 is the sole exception, but it covers only some flagships and the baseband is still outsourced.
 
 ## Is the moat widening or narrowing?
 
-Three forces are widening: the ecosystem (a rising car parc and tighter human-car-home linkage), channels (Xiaomi Home paired with car delivery centres), and technology (XRing shipments above 1 million units, with iteration continuing).
+Three forces are widening: the ecosystem (a rising car parc and tighter human-car-home linkage), channels (Xiaomi Home paired with car delivery centres) and technology (XRing shipments above 1 million units, with iteration continuing).
 
 Two are narrowing: cost advantage (memory price increases are eating into the efficiency dividend) and switching costs (the car price war makes it easier for users to be pulled away by a rival's discounts).
 
-Net effect: the moat's width is unchanged, but its depth has shallowed. It still keeps out new entrants (no one can build 100,000 cars in two years), but it cannot stop price wars among incumbents, nor upstream cost pass-through.That is why gross margin is so volatile—the moat blocks "who gets in," not "who can make money."
+Net effect: the moat's width is unchanged, but its depth has shallowed. It still keeps out new entrants (no one can build 100,000 cars in two years), but it cannot stop price wars among incumbents, nor upstream cost pass-through. That is why gross margin is so volatile—the moat blocks "who gets in," not "who can make money."
 
 ## Sources
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

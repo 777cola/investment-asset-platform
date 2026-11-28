@@ -2,11 +2,11 @@
 
 - Research date：2026/10/02
 - Price：355.14 USD
-- Market cap：About USD 1.69 trillion (rough estimate on 4.77 billion shares)
+- Market cap：Roughly USD 1.69 trillion (based on 4.77 billion shares)
 
 ## Notes
 
-This is a public account post, text only, ready to copy. Sources: Broadcom FY26Q3 earnings and conference call (2026/09/02), Yicai (2026/09/03), Understanding the AI Era (2026/09/16), BofA estimates on financing platforms, batchdata daily chart (2026/10/02 close USD 355.14). Not investment advice.
+Sources: Broadcom FY26Q3 earnings and conference call (2026/09/02); Yicai (2026/09/03); Understanding the AI Era (2026/09/16); BofA estimates on financing platforms; batchdata daily chart (2026/10/02 close USD 355.14). Not investment advice.
 
 ## Revenue up 86%, stock still fell
 
@@ -20,13 +20,13 @@ What the market hammered was not the results, but two things unrelated to the re
 
 ## First point: it increasingly resembles a hardware company
 
-Broadcom's Non-GAAP gross margin has traced the following path over the year: 78%, 77.1%, 75.0%, 73% (Q4 guidance).
+Broadcom's Non-GAAP gross margin has followed a clear trajectory over the year: 78%, 77.1%, 75.0%, 73% (Q4 guidance).
 
 Why the decline? Management is blunt: XPU hardware is a rising share of the mix, and HBM memory is a rising share of cost.
 
-In plain terms, a growing share of what Broadcom sells is "reselling someone else's hardware," and a shrinking share is "selling its own designs." Custom chip design fees carry high margins and small revenue; volume-produced chips carry large revenue and low margins, because TSMC wafer costs and memory makers' HBM costs get passed through.
+In plain terms, a growing share of what Broadcom sells is "reselling someone else's hardware," and a shrinking share is "selling its own designs." Custom chip design fees carry high margins on small revenue; volume-produced chips carry large revenue at low margins, because TSMC wafer costs and memory makers' HBM costs are passed through.
 
-The brutal part is that this is the same thing as its success. The faster AI revenue grows, the higher the hardware mix and the lower the gross margin. The more successful custom ASIC becomes, the more the company resembles a manufacturer.
+The brutal part is that this is the same thing as its success. The faster AI revenue grows, the higher the hardware mix and the lower the gross margin; the more successful custom ASIC becomes, the more the company resembles a manufacturer.
 
 So is it still a good business? Yes. A 73% gross margin still tops TSMC's 58% and that of any large semiconductor company. But it no longer commands a "software company" valuation—the market will not pay 30x for a company whose gross margin drops two points a year. 18x is the price of that shift.
 
@@ -44,7 +44,7 @@ As a shareholder, you are buying a chip order with an implicit guarantee attache
 
 ## The third point: growth momentum is slowing
 
-Now consider a more interesting set of numbers: the single-quarter AI revenue trajectory, at roughly USD 8.76 billion in Q1, 10.84 billion in Q2 and 16.7 billion in Q3, with guidance of 21.7 billion for Q4. That implies quarter-on-quarter growth of +24%, +54% and +30%.
+Now consider a more interesting set of numbers: the single-quarter AI revenue trajectory, at roughly USD 8.76 billion in Q1, 10.84 billion in Q2 and 16.7 billion in Q3, with guidance of 21.7 billion for Q4. That implies QoQ growth of +24%, +54% and +30%.
 
 The +54% in Q3 is an outlier, reflecting Google's large-scale TPU v7 shipments plus Anthropic's initial deployment. The step down to +30% in Q4 signals that the high base has arrived.
 
@@ -78,5 +78,5 @@ One last point: a good company is not the same as a good stock. Broadcom is one 
 - Yicai: Broadcom guides AI revenue to double for a second straight fiscal year, yet the stock closed lower (2026/09/03)
 - Sinolink Securities reiterates Buy on Broadcom (2026/09/04)
 - Understanding the AI Era: "Broadcom's AI Chip Orders Surge, So Why Does the Stock Keep Falling" (2026/09/16)
-- Securities Star, "Revenue Surges 86%, AI Revenue Up 221%, So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
+- Securities Star, "Revenue Surges 86%, AI Revenue Up 221% — So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
 - Share price vs. 52-week range: batchdata daily data (as of the October 2, 2026 close)

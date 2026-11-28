@@ -6,7 +6,7 @@
 
 ## Notes
 
-Market caps: Meituan HKD 77.50 × 6.175 billion shares = HKD 478.56 billion; Alibaba HKD 112.50 × about 20.46 billion shares ≈ HKD 2.30 trillion (close of 2026/08/24); Pinduoduo and JD market caps are rough end-August estimates, not precise closing values. Financial data: Meituan 2026Q2 announcement; Alibaba FY2027 Q1 (disclosed 2026/08); JD 2026Q2 (2026/08/13); Pinduoduo 2026Q2. Share counts are Goldman Sachs 2026/03 estimates and media figures, and are not directly comparable across companies.
+Market caps: Meituan HKD 77.50 × 6.175 billion shares = HKD 478.56 billion; Alibaba HKD 112.50 × about 20.46 billion shares ≈ HKD 2.30 trillion (close of 2026/08/24); Pinduoduo and JD market caps are rough end-August estimates rather than precise closing values. Financial data: Meituan 2026Q2 announcement; Alibaba FY2027 Q1 (disclosed 2026/08); JD 2026Q2 (2026/08/13); Pinduoduo 2026Q2. Share counts are Goldman Sachs 2026/03 estimates and media figures, and are not directly comparable across companies.
 
 ## Peer comparison (late August 2026)
 
@@ -18,7 +18,7 @@ Market caps: Meituan HKD 77.50 × 6.175 billion shares = HKD 478.56 billion; Ali
 | Pinduoduo | About USD 115 billion | +8%（2026Q2） | 57.3% | Approximately 9x | Around 30% |
 | Douyin (unlisted) | — | — | — | — | — |
 
-> Meituan market cap based on HKD 77.50 × 6.175 billion shares; Alibaba market cap based on the 24 August 2026 close of HKD 112.50 and about 20.46 billion shares; Pinduoduo market cap roughly estimated from its late-August 2026 share price; JD.com market cap roughly estimated from 2.818 billion shares and its late-August share price. All figures are estimates. Gross margin and P/E are order-of-magnitude references drawn from public filings and market conventions; business structures differ widely, so they are not directly comparable across companies.
+> Meituan market cap: HKD 77.50 × 6.175 billion shares. Alibaba market cap: HKD 112.50 (24 August 2026 close) × about 20.46 billion shares. Pinduoduo market cap is a rough estimate from its late-August 2026 share price; JD.com's is a rough estimate from 2.818 billion shares and its late-August share price. All figures are estimates. Gross margin and P/E are order-of-magnitude references drawn from public filings and market conventions; business structures differ widely, so they are not directly comparable across companies.
 
 ## First-pass screen: who runs the same business
 
@@ -28,19 +28,19 @@ That layer alone eliminates two of them. Pinduoduo is the most profitable compan
 
 ## Second-layer screen: why JD.com drops out
 
-JD.com is the only case of "getting everything right yet still unable to win." It had Dada's delivery capacity, a quality-first brand perception and a compliance edge from its July 17 announcement of 100% full-time rider labour contracts plus social insurance and housing fund contributions—the direction was right, yet its share fell from a peak of 31% to 7% and new businesses lost about RMB 9.85 billion in a single quarter.
+JD.com is the only case of getting everything right and still losing. It had Dada's delivery capacity, a quality-first brand perception and a compliance edge from its July 17 announcement of 100% full-time rider labour contracts plus social insurance and housing fund contributions—the direction was right, yet its share fell from a peak of 31% to 7% and new businesses lost about RMB 9.85 billion in a single quarter.
 
-Its exit from the game is structural: JD.com has no merchant supply. Meituan's 8 million merchants were built over a decade of ground-level outreach; JD.com would have to start negotiating from zero, and the merchants it signs already have steady orders on Meituan, leaving them no reason to switch platforms.Food delivery is a business where "merchant density determines user experience," not one where "logistics capability determines experience"—JD.com applied its strength in the wrong place.
+Its exit is structural: JD.com has no merchant supply. Meituan's 8 million merchants were built over a decade of ground-level outreach; JD.com would have to start negotiating from zero, and the merchants it signs already have steady orders on Meituan, leaving them no reason to switch.Food delivery is a business where merchant density determines user experience, not one where logistics capability does—JD.com applied its strength in the wrong place.
 
-On valuation, JD.com is cheaper (single-digit P/E, cash at nearly 90% of market cap), but cheapness alone is not a reason to own it. Buying a company that spent two years on the wrong battlefield and lost about RMB 40 billion, betting it will "return to its core retail business," is a different story.
+On valuation, JD.com is cheaper (single-digit P/E, cash at nearly 90% of market cap), but cheapness alone is not a reason to own it. Buying a company that spent two years on the wrong battlefield and lost about RMB 40 billion, betting it will return to its core retail business, is a different story.
 
-## Third-round final pick: Alibaba is the only rival, but its capital has better places to go
+## Third-round final pick: Alibaba is the only real rival, and its capital has better places to go
 
 Alibaba is the only company with the wherewithal to fight Meituan to the end: 800 million users on its main site, Ele.me's delivery capacity base, Hema's fresh-grocery supply chain, and e-commerce profits to fund subsidies. That combination is precisely why Taobao Shangou reached over 40% order-volume share within a year.
 
 Yet it has also given its own exit signal. Media estimates put Taobao Shangou's cumulative losses at about RMB 100 billion over five quarters; after stripping out existing Ele.me and Hema revenue, incremental revenue was only RMB 33–35 billion; in August 2026 it raised HKD 80 billion in a placement, all directed to AI infrastructure; and according to 36Kr, investment in Taobao Shangou will be halved in the new fiscal year. When a company puts RMB 80 billion into A and halves its investment in B at the same time, it has already set its priorities.
 
-So Alibaba is not "unable to win" — it "ran the numbers." The implication for Meituan: its most dangerous rival has voluntarily downgraded this war. This is the most important industry change of August 2026, and the premise on which this investment rests.
+Alibaba is therefore not "unable to win" — it "ran the numbers." The implication for Meituan: its most dangerous rival has voluntarily downgraded this war. That is the most important industry change of August 2026, and the premise on which this investment rests.
 
 ## Why Meituan: three irreplaceable strengths
 
@@ -68,5 +68,5 @@ Conflating the two leads to the conclusion "Meituan is inferior to Moutai"—cor
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

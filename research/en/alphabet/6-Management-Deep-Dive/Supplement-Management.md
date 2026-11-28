@@ -6,19 +6,19 @@
 
 ## Notes
 
-Compensation data is taken from the company's proxy statement for the most recent period; the 2026 proxy has not yet been disclosed. Shareholding and voting power are approximate, based on public disclosures (Class A 1 vote, Class B 10 votes, Class C non-voting). The capital allocation event timeline is drawn from company press releases and 10-Qs. The EU fine is recorded at the original euro amount, before conversion at the exchange rate disclosed for the period.
+Compensation data is drawn from the company's proxy statement for the most recent period; the 2026 proxy has not yet been filed. Shareholding and voting power are approximate and based on public disclosures (Class A 1 vote, Class B 10 votes, Class C non-voting). The capital allocation event timeline is compiled from company press releases and 10-Qs. The EU fine is recorded at the original euro amount, before conversion at the exchange rate disclosed for the period.
 
 ## Key person: who makes the decisions
 
 | Name | Position | Shareholding/Voting rights | Compensation (latest disclosure) | Resume highlights |
 |---|---|---|---|---|
-| Sundar Pichai | CEO (since 2015), Alphabet CEO (since 2019) | Holding less than 0.1%, voting rights negligible | Total 2024 compensation was USD 10.7 million, comprising a USD 2 million base salary with the remainder covering security and personal use; no stock awards were granted | IIT → Stanford → Wharton; joined Google in 2004, led Chrome, Android and Drive |
+| Sundar Pichai | CEO (since 2015), Alphabet CEO (since 2019) | Holding less than 0.1%, voting rights negligible | Total 2024 compensation was USD 10.7 million, comprising a USD 2 million base salary, with the remainder covering security and personal use; no stock awards were granted | IIT → Stanford → Wharton; joined Google in 2004, led Chrome, Android and Drive |
 | Ruth Porat | President and Chief Investment Officer since 2024; previously CFO, 2015–2024 | — | USD tens of millions (including equity) | Morgan Stanley CFO; drove capital discipline and cost restructuring at Alphabet; now oversees Other Bets and capital allocation |
-| Anat Ashkenazi | CFO (since July 2024) | — | Eight-figure USD (including onboarding equity) | Eli Lilly CFO brings a pharma cost-management background; this is the first AI capex cycle since taking over |
-| John Hennessy | Chairman (since 2018) | — | Director compensation (mainly equity) | Former Stanford president and RISC architecture scholar who was an early backer of the TPU approach |
-| Larry Page / Sergey Brin | Co-founder, Director | Combined stake of about 11%, with voting power of about 51% (10 votes per Class B share) | USD 1 annual salary each (historical arrangement) | Stepped back from day-to-day management in 2019 but retains effective control of the board |
+| Anat Ashkenazi | CFO (since July 2024) | — | Eight-figure USD (including onboarding equity) | Eli Lilly's CFO brings a pharma cost-management background; this is the first AI capex cycle since taking over |
+| John Hennessy | Chairman (since 2018) | — | Director compensation (mainly equity) | Former Stanford president and RISC architecture scholar, an early backer of the TPU approach |
+| Larry Page / Sergey Brin | Co-founder, Director | Combined stake of about 11%, carrying about 51% of voting power (10 votes per Class B share) | USD 1 annual salary each (historical arrangement) | Stepped back from day-to-day management in 2019 but retains effective control of the board |
 
-> Shareholdings and voting power are approximate, based on public disclosures (Class B shares carry 10 votes each, Class A 1 vote, Class C non-voting). Compensation data are drawn from company proxy statements (DEF 14A); the 2026 proxy has not yet been filed, so the latest available period is used.
+> Shareholdings and voting power are approximate and based on public disclosures: Class B shares carry 10 votes each, Class A 1 vote and Class C no votes. Compensation data are drawn from company proxy statements (DEF 14A). The 2026 proxy has not yet been filed, so the latest available period is used.
 
 ## Capital allocation track record: from "buyback machine" to "borrowing to fund capacity expansion"
 
@@ -33,11 +33,11 @@ Compensation data is taken from the company's proxy statement for the most recen
 | 2026Q3 | Issue of 36 million shares | Net proceeds USD 12.4 billion | Dilution of about 0.3% — the signal matters more than the amount |
 | Full year 2026 | Capital expenditure guidance | USD 195–205 billion | Roughly doubled YoY; "significantly increase" in 2027 |
 
-> Source: Alphabet quarterly earnings reports and press releases, 2026Q3 10-Q. Buyback and bond issuance amounts are as disclosed by the company; annualised dividend is quarterly dividend × 4, rounded.
+> Source: Alphabet quarterly earnings reports and press releases; 2026Q3 10-Q. Buyback and bond issuance amounts as disclosed by the company; annualised dividend = quarterly dividend × 4, rounded
 
 ## Pichai's Three Years: From Firefighting to Regaining the Initiative
 
-When ChatGPT launched in 2023, the consensus was that Google had fallen behind in AI: rushed model releases, internal team splits, and search itself seen as ripe for disruption. Three years on, the Q3 numbers settle the question: cloud revenue of USD 30.71 billion, up 103% YoY, cloud operating margin of 36.2%, 1 billion Gemini App users, and 32 billion tokens per minute through the model API.
+When ChatGPT launched in 2023, consensus held that Google had fallen behind in AI: rushed model releases, internal team splits, and search itself seen as ripe for disruption. Three years on, the Q3 numbers settle the question: cloud revenue of USD 30.71 billion, up 103% YoY, cloud operating margin of 36.2%, 1 billion Gemini App users, and 32 billion tokens per minute through the model API.
 
 Three things were done right: merging Brain and DeepMind, turning TPU from an internal tool into an external product, and embedding Gemini into search and Workspace rather than launching a separate entry point. The third matters most—rather than build an "AI search" to compete with search, it made search itself into AI search. That reflects organisational capability, and it is why search still grew 12% in Q3.
 
@@ -51,13 +51,13 @@ What I focus on more is the detail of "doing three things at once": issuing debt
 
 ## Integrity and governance: fines are a cost, not a scandal
 
-Alphabet has a long regulatory record, though two categories must be distinguished. The first is business conduct violations, mainly EU antitrust fines: EUR 2.95 billion over ad tech in September 2025, EUR 890 million under the DMA in July 2026, EUR 460 million over self-preferencing in September 2026, plus the European Court of Justice's July 2026 rejection of the Android fine appeal, upholding EUR 4.1 billion. These are operating costs, not integrity issues—the company concealed nothing and fabricated nothing; the rules themselves are changing.
+Alphabet has a long regulatory record, but two categories should be kept distinct. The first is business conduct violations, chiefly EU antitrust fines: EUR 2.95 billion over ad tech in September 2025, EUR 890 million under the DMA in July 2026, EUR 460 million over self-preferencing in September 2026, plus the European Court of Justice's July 2026 rejection of the Android fine appeal, upholding EUR 4.1 billion. These are operating costs, not integrity issues—nothing was concealed or fabricated; the rules themselves are changing.
 
-The second category is governance structure. Dual-class shares give the founders control of about 51% of voting power on roughly 11% of economic interest, leaving outside shareholders no veto over major decisions (such as the RMB 200 billion in capital expenditure). This is a known structure that existed at the time of listing, not a new risk, but it means "voting with your feet" is the only check. The 2024 layoffs and the 2025 organizational flattening brought internal controversy, but no financial integrity incident emerged.
+The second is governance structure. Dual-class shares give the founders control of about 51% of voting power on roughly 11% of economic interest, leaving outside shareholders with no veto over major decisions (such as the RMB 200 billion in capital expenditure). The structure is known and predates the listing, so it is not a new risk, but it leaves "voting with your feet" as the only check. The 2024 layoffs and the 2025 organisational flattening drew internal controversy, but no financial integrity incident emerged.
 
 ## Succession: not a problem, but a hidden risk
 
-Born in 1968, Pichai is now around 58, so near-term succession pressure is limited. The real risk sits in the "number two" slot: Porat has moved from CFO to President and Chief Investment Officer, and Ashkenazi only became CFO in 2024 — together they have less than five years of tenure at Alphabet. Were Pichai to leave, the board would either have to look externally or hand over to someone unfamiliar with the AI capex cycle.
+Pichai was born in 1968 and is now around 58, so near-term succession pressure is limited. The real risk sits in the "number two" slot: Porat has moved from CFO to President and Chief Investment Officer, and Ashkenazi only became CFO in 2024 — together they have less than five years of tenure at Alphabet. Were Pichai to leave, the board would either have to look externally or hand over to someone unfamiliar with the AI capex cycle.
 
 The founders are the other risk. Page and Brin hold 51% of voting rights but do not run day-to-day operations; this "remote-control" structure works fine when the company is doing well, but becomes a decision-making bottleneck when a rapid pivot is needed. I give management 8 points; of the 2 points deducted, half is for the pace of capital allocation and half for the opacity of this governance structure.
 
@@ -69,9 +69,9 @@ So the 2026 pivot cannot simply be dismissed as "management getting carried away
 
 ## Sources
 
-- Alphabet Q3 2026 earnings and 10-Q, released after the US market close on October 28, 2026
+- Alphabet Q3 2026 results and 10-Q, published after the US close on October 28, 2026
 - Alphabet 2026Q3 earnings call transcript (2026/10/28)
-- Zhitong Finance, "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
+- Zhitong Finance: "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
 - Sina Finance, "Earnings Miss: Revenue and Profit Fall Short of Expectations; Google Falls as Much as 10% After Hours" (2026/10/28)
 - US DOJ search antitrust case: liability finding August 2024; remedies ruling December 2025 (no Chrome/Android divestiture required); Google appeal January 2026; choice-screen obligation effective April 2026
 - EU: EUR 2.95 billion antitrust fine over ad tech in September 2025; EUR 890 million DMA fine in July 2026; Court of Justice of the European Union dismissed the appeal against the EUR 4.1 billion Android fine in July 2026

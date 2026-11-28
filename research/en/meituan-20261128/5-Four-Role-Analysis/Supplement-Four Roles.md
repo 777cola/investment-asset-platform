@@ -10,7 +10,7 @@ This module runs a four-role parallel analysis: Business (Duan Yongping), Financ
 
 ## This module's structure: four roles plus one adjudicator
 
-Four independent analyses draw on the same dataset (2026Q3 results announcement, 2026 interim report, 2025 annual report, 27 November daily close), apply different frameworks and cross-check each other's conclusions.
+Four independent analyses use the same dataset (2026Q3 results announcement, 2026 interim report, 2025 annual report, 27 November daily close), apply different frameworks and cross-check each other's conclusions.
 
 - Business analysis (Duan Yongping): why users still open the app — revenue +21.6% answers that; merchant services growing only 8% is the concern.
 
@@ -28,7 +28,7 @@ Adjudication principle: verifiable evidence over inference, company disclosure o
 
 Duan Yongping: The business is still there, the users are still there, management has made the right calls, and the price is not expensive — though not extremely cheap either. First tranche 30%.
 
-Buffett: Thin but real profits, good cash flow, a clean balance sheet and conservative capital allocation. Intrinsic value HKD 94–102, so the current price sits at a 28%–33% discount — still 10 points short of the 40% he requires.
+Buffett: Thin but real profits, good cash flow, a clean balance sheet and conservative capital allocation. Intrinsic value of HKD 94–102 puts the current price at a 28%–33% discount — still 10 points short of the 40% he requires.
 
 Munger: Industry structure dictates that steady-state margins will not be high; the 20.9% in 2024 is an outlier. The three things that could ruin the business — rider costs becoming employee costs, technology erasing density, and the entry point migrating — have not happened, but all are on the way.
 
@@ -38,9 +38,9 @@ The four have no disagreement on "whether to buy" — the disagreement is on "ho
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

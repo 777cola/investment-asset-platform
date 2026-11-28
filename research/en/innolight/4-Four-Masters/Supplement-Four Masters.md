@@ -6,7 +6,7 @@
 
 ## Notes
 
-The three-scenario valuation follows the working-paper table and target prices with no adjustments; the expected target price is derived in this report, and the 30/45/25 probability weights are subjective assumptions rather than market consensus. Broker target prices: Goldman Sachs RMB 2,645 for A-shares and HKD 3,267 for H-shares (initiation/resumption of coverage on 2026/09/07), Nomura RMB 1,325 and BOCOM International RMB 1,488 (early September 2026). The historical gross margin series is sourced from the company's annual reports and data platforms (2025 42.04%, 2024 33.80%, 2023 32.99%).
+The three-scenario valuation follows the working-paper table and target prices without adjustment. The expected target price is derived in this report; the 30/45/25 probability weights are subjective assumptions, not market consensus. Broker target prices: Goldman Sachs RMB 2,645 for A-shares and HKD 3,267 for H-shares (initiation/resumption of coverage on 2026/09/07), Nomura RMB 1,325 and BOCOM International RMB 1,488 (early September 2026). Historical gross margin is sourced from company annual reports and data platforms (2025 42.04%, 2024 33.80%, 2023 32.99%).
 
 ## Three-scenario valuation (2027 net profit × P/E, divided by 1.178 billion shares)
 
@@ -16,11 +16,11 @@ The three-scenario valuation follows the working-paper table and target prices w
 | Neutral | 1.6T carries a 45% gross margin, 3.2T transitions smoothly, and 2027 net profit of RMB 35 billion at 26x | ¥772 | −17% |
 | Optimistic | Cloud capex again above consensus; silicon photonics share keeps rising; 2027 net profit RMB 43 billion, at 31x | ¥1,131 | +22% |
 
-> Target price is on a 12-month horizon. At RMB 925.24, the market cap is RMB 1.09 trillion, or 53.3x P/E (TTM) on TTM net profit of RMB 20.453 billion (derived), falling to about 35x 2026E P/E on 2026 net profit of roughly RMB 31 billion.
+> The target price is set on a 12-month horizon. At RMB 925.24 the market cap is RMB 1.09 trillion, equivalent to 53.3x P/E (TTM) on TTM net profit of RMB 20.453 billion (derived), falling to about 35x 2026E P/E on 2026 net profit of roughly RMB 31 billion.
 
 ## Duan Yongping: good companies, tough businesses — wait for the cycle low
 
-Duan Yongping would start with praise: a tough business executed to perfection. A 46.4% gross margin, a 32.7% net margin, RMB 13.651 billion earned in half a year, 23% global share and 21.09 million units shipped in 2025 — by these numbers management has done everything it needed to do right. It bet on 1.6T silicon photonics, locked in materials a year ahead and expanded capacity across five sites, timing its moves more accurately than rivals.
+Duan Yongping would start with praise: a tough business executed to perfection. A 46.4% gross margin, a 32.7% net margin, RMB 13.651 billion earned in half a year, 23% global share and 21.09 million units shipped in 2025 — on these numbers management has done everything it needed to do right. It bet on 1.6T silicon photonics, locked in materials a year ahead and expanded capacity across five sites, timing its moves more accurately than rivals.
 
 Then comes his question: will this company still be here in ten years, and will it still make money? The history of optical modules is a history of leadership changes — the leaders of the 100G era and those of the 400G era were not entirely the same group. This business has to be won anew every 18 months, and the way to win is to give up the previous generation's gross margin in exchange for share. By his standard, Zhongji Innolight is a "good company you can understand," not one "you can hold for ten years without touching."
 
@@ -44,7 +44,7 @@ He would be bluntest about the market's problem: in September 2026, Goldman Sach
 
 ## Li Lu: optical interconnect is the nervous system, but midstream is no rent-collecting position
 
-Li Lu's framework is one of civilizational evolution: the larger the compute cluster, the higher the value share captured by interconnect. The direction of travel from 800G to 1.6T to 3.2T is certain. Zhongji Innolight has genuine engineering capability here — 18.99 million units delivered in the half year, full mass production capability at its Thailand base, and 3.2T NPO and 6.4T NPO already developed.Only two or three companies worldwide can deliver at this scale; that is not luck.
+Li Lu's framework is one of civilizational evolution: the larger the compute cluster, the higher the value share captured by interconnect. The migration from 800G to 1.6T to 3.2T is a certainty. Zhongji Innolight has genuine engineering capability here — 18.99 million units delivered in the half year, full mass production capability at its Thailand base, and 3.2T NPO and 6.4T NPO already developed.Only two or three companies worldwide can deliver at this scale; that is not luck.
 
 His judgment, though, would turn on position in the chain: the certainty sits with the industry, not the company. The optical module landscape is a "duopoly plus a pack of chasers," with excess profit rotating among a handful of players. What durably locks in profit is upstream optical chips (Coherent and Lumentum control EML) and downstream cloud players (Nvidia and Google set the specs); midstream assembly has the weakest bargaining power. In 2026Q1 purchases from the company's largest supplier accounted for 38.3% of total procurement — evidence it has little negotiating room upstream either.
 
@@ -52,7 +52,7 @@ True to form, if he were to buy into this chain he would buy the "toll booth," n
 
 ## Odds assessment: −56% vs +22%, structurally unfavorable
 
-Lay out the probabilities of the three scenarios and the odds become clear. Assume 30% pessimistic, 45% neutral and 25% optimistic; expected target price = 407×0.3 + 772×0.45 + 1,131×0.25 = RMB 749, 19% below the current price. For expectancy to turn positive, the probability of the optimistic scenario must rise above 45% — that is, you must believe cloud capex will beat expectations for a fourth consecutive year.
+Assign probabilities to the three scenarios and the odds become clear. Assume 30% pessimistic, 45% neutral and 25% optimistic; expected target price = 407×0.3 + 772×0.45 + 1,131×0.25 = RMB 749, 19% below the current price. For expectancy to turn positive, the probability of the optimistic scenario must rise above 45% — that is, you must believe cloud capex will beat expectations for a fourth consecutive year.
 
 This is "good company, bad odds." It does not need to get worse to lose you money; it only needs to not get better, and the valuation gets killed. On 22 June 2026 the stock touched RMB 1,416.88 for a market cap of RMB 1.54 trillion; by 18 September it was RMB 925.24, down 33% in three months — a period in which the company reported its best interim results ever.
 
@@ -63,6 +63,6 @@ The four investors' consensus compresses into one line of action: do not buy at 
 - Zhongji Innolight 2026 Interim Report (released August 21, 2026)
 - Shanghai Securities News: "Zhongji Innolight 2025 Net Profit Up 108.78% YoY" (2026/03/30)
 - BT Finance, "Zhongji Innolight net profit RMB 13.65 billion, cash flow RMB 1.8 billion: where is the optical-module money tied up?" (2026/09/07)
-- 21st Century Business Herald: "First-half net profit tops full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
-- Sina Finance broker commentary: "Zhongji Innolight: sustained high earnings growth, global optical interconnect leadership remains solid" (2026/09/08)
-- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the September 18, 2026 close
+- 21st Century Business Herald: "First-half net profit exceeds full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
+- Sina Finance broker commentary: "Zhongji Innolight: high earnings growth sustained; global optical interconnect leadership intact" (2026/09/08)
+- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the 18 September 2026 close

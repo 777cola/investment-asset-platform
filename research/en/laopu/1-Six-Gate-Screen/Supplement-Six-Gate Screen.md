@@ -12,12 +12,12 @@ Data sources: Laopu Gold 2026 interim results announcement (2026/08/24) and inte
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
-| Gate One: Circle of Competence | Through | 7/10 | Sells traditional gold jewellery through directly operated stores, priced per piece — a simple business, though the gold-price variable sits outside its circle of competence |
-| Stage Two: A Good Business | Through | 7/10 | Gross margin 41.3%, net margin 21.5% — achieved at the cost of RMB 19 billion in inventory and 271 days of turnover |
-| Stage Three: Moat | Narrowly passed | 6/10 | Brand and craftsmanship command a premium, but ancient-method gold can be replicated. The moat lies in top-tier mall locations, not the product. |
-| Level 4: Management | Through | 7/10 | Direct-operated only, 75% payout ratio, with 10–12 stores to be proactively optimised in 2026 |
-| Gate 5: Margin of safety | Questionable | 6/10 | The 6.9x P/E is flattered by peak Q1 profit; on sustainable earnings it is 9–10x |
-| Level six: Discipline | Questionable | 5/10 | The buy case rests on "gold price will not fall" — a macro bet, not a verifiable company variable. |
+| Gate One: Circle of Competence | Through | 7/10 | Sells traditional gold jewellery through directly operated stores, priced per piece. A simple business — though the gold price is a variable outside its circle of competence |
+| Stage Two: A Good Business | Through | 7/10 | Gross margin 41.3%, net margin 21.5% — bought with RMB 19 billion of inventory and 271 days of turnover |
+| Stage Three: Moat | Narrowly passed | 6/10 | Brand and craftsmanship command a premium, yet ancient-method gold can be replicated. The moat lies in top-tier mall locations, not the product. |
+| Level 4: Management | Through | 7/10 | Direct-operated only, 75% payout ratio, with 10–12 stores earmarked for proactive optimisation in 2026 |
+| Gate 5: Margin of safety | Questionable | 6/10 | The 6.9x P/E flatters the stock on peak Q1 profit; on sustainable earnings it is 9–10x |
+| Level six: Discipline | Questionable | 5/10 | The buy case rests on "gold price will not fall" — a macro bet rather than a verifiable company variable. |
 | Comprehensive | Fails to pass | 38/60 | Good brand, reasonable price, earnings quality unproven; waiting for a quarter with falling gold prices |
 
 > Scoring: 10 points per checkpoint; 8 or above is "clear", 6–7 is "passable with conditions", below 5 is "fail". Scores reflect this report's subjective judgment, not company data.
@@ -32,13 +32,13 @@ The 3 points deducted are for the asset structure. Inventory of RMB 19.018 billi
 
 ## Gate three: the brand is real; the moat is location, not product
 
-This is the easiest test to misjudge. The criterion is not whether Laopu invented gufa gold, but whether rivals can make the same thing within two years. The answer has two layers.
+This is the easiest test to misjudge. The question is not whether Laopu invented gufa gold, but whether rivals can replicate it within two years. The answer splits into two layers.
 
-Product layer: yes. Chasing, filigree and enamelling carry no patents; Shenzhen Shuibei's copycat cycle runs in weeks, and Chow Tai Fook's "Heritage," Lao Feng Xiang's gufa line and Chow Tai Seng's filigree products all sit in the same aesthetic range. In late February 2026 Laopu raised prices 20%–30% across all channels, with some products topping RMB 2,500 per gram. Peers did not follow — not because they cannot, but because they dare not: their customer base will not pay that premium.
+Product layer: yes. Chasing, filigree and enamelling carry no patents; Shenzhen Shuibei's copycat cycle runs in weeks, and Chow Tai Fook's "Heritage," Lao Feng Xiang's gufa line and Chow Tai Seng's filigree products all occupy the same aesthetic range. In late February 2026 Laopu raised prices 20%–30% across all channels, with some products topping RMB 2,500 per gram. Peers did not follow — not because they cannot, but because they dare not: their customer base will not pay that premium.
 
-Channel layer: no. All 45 stores sit in top-tier commercial centres such as SKP, MixC, Plaza 66 and Taikoo, spanning 16 cities and 35 centres. Ground-floor space in top malls is limited supply; a mall reserves room for only one "China's No. 1 gufa gold brand," and whoever takes it first is not easily displaced. Laopu's moat is therefore channel scarcity plus customer perception: products can be copied, locations cannot. Score 6: adequate, but not enough to support a luxury valuation — the luxury barrier is "if you don't buy this, you can't buy an equivalent status symbol," and Laopu has not reached that point.
+Channel layer: no. All 45 stores sit in top-tier commercial centres such as SKP, MixC, Plaza 66 and Taikoo, spanning 16 cities and 35 centres. Ground-floor space in top malls is in limited supply; a mall reserves room for only one "China's No. 1 gufa gold brand," and whoever takes it first is not easily displaced. Laopu's moat is therefore channel scarcity plus customer perception: products can be copied, locations cannot. Score 6: adequate, but not enough to support a luxury valuation — the luxury barrier is "if you don't buy this, you can't buy an equivalent status symbol," and Laopu has not reached that point.
 
-## Stage four: no franchising and a 75% payout say more about management than growth does
+## Stage four: zero franchising and a 75% payout ratio tell you more about management than growth does
 
 Score 7. Three things matter.
 
@@ -52,9 +52,9 @@ Third, proactive store closures. The 2026 plan calls for optimising 10–12 stor
 
 ## Level five: the 6.9x P/E denominator was stacked up in Q1
 
-This is the crux of the report. A market cap of HKD 59.6 billion against TTM net profit of RMB 7.93 billion on the working-paper basis gives 6.9x. At first glance, 6.9x for a company still growing revenue at +60% looks absurdly cheap.
+This is the crux of the report. A market cap of HKD 59.6 billion against TTM net profit of RMB 7.93 billion on the working-paper basis gives 6.9x. At first glance, 6.9x looks absurdly cheap for a company still growing revenue at +60%.
 
-Open the interim report and it no longer is. H1 2026 net profit was RMB 4.267 billion, of which Q2 contributed only RMB 510–760 million, down more than 80% QoQ and 34%–56% YoY, while Q1 alone contributed over RMB 3.5 billion. The reason is simple: a 20%–30% across-the-board price increase in late February, layered on a buying rush ahead of the January peak in gold prices, pulled high-end customers' full-year purchases forward into the period around Chinese New Year; in Q2 gold prices reversed lower and domestic pure-gold retail prices fell more than 25%, flipping the "buy on the way up, not on the way down" consumer mentality outright.
+Open the interim report and it no longer is. H1 2026 net profit was RMB 4.267 billion, of which Q2 contributed only RMB 510–760 million, down more than 80% QoQ and 34%–56% YoY, while Q1 alone contributed over RMB 3.5 billion. The reason is simple: a 20%–30% across-the-board price increase in late February, layered on a buying rush ahead of the January peak in gold prices, pulled high-end customers' full-year purchases forward into the period around Chinese New Year; in Q2 gold prices reversed lower and domestic pure-gold retail prices fell more than 25%, flipping outright the "buy on the way up, not on the way down" consumer mentality.
 
 Part of the denominator behind 6.9x is therefore non-recurring. Annualise Q2 (roughly RMB 2.0–3.0 billion) as the norm and P/E is 20–30x; use the RMB 4.5–5.7 billion likely in 2027 as the denominator and P/E is 9.5–12x. The working paper's "9–10x on sustainable profit" holds up.
 
@@ -68,9 +68,9 @@ The real peak is not in gross margin but in revenue: Q1 tax-inclusive sales came
 
 ## Sources
 
-- Laopu Gold 2026 interim results announcement (2026/08/24, HKEX disclosure)
-- Laopu Gold 2026 Interim Report: inventory and cash flow data (disclosed 22 September 2026)
+- Laopu Gold 2026 interim results announcement (24 August 2026, HKEX disclosure)
+- Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
-- Zhitong Finance: Gold surges more than 4% in a single session; Laopu rebounds (2026/10/09)
+- Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
 - Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

@@ -35,7 +35,7 @@ The global 800G and 1.6T optical module market totals about USD 14.6 billion in 
 
 The key variable for the industry is the speed generation: 800G ramps in 2024–2025, 1.6T in 2026, and 3.2T is expected in 2027–2028.Each generation's price curve follows a "premium first, annual decline later" pattern, with annual declines of 3%–5%; whether gross margins hold depends on whether the next generation takes over in time. Industry growth is expected to slow from the doubling level of 2026 to 20%–30% in 2027.
 
-## III. Business model: design and packaging capture rent from the process-node gap
+## III. Business model: design and packaging capture the rent from the process-node gap
 
 The company sources optical chips (EML/CW) and electrical chips (DSP), designs its own optical path, and handles optical coupling, packaging and testing before selling modules to cloud providers and equipment vendors. It does not fabricate wafers, so capex stays relatively light (construction in progress of RMB 3.707 billion for the half-year), underpinning a high ROE (37.62% weighted for the half-year).
 
@@ -49,15 +49,15 @@ Cash flow is the weak spot: operating cash flow RMB 1.80 billion (−44.1%), net
 
 Balance sheet: total assets RMB 68.94 billion, net assets attributable to shareholders RMB 39.86 billion, liability ratio 42.2% (30.18% at end-2025), low interest-bearing debt, long-term payables RMB 5.06 billion. With H-share proceeds received, cash is ample and solvency risk is negligible; the main risk is inventory realization.
 
-## V. Management: technical team holds sway, capital allocation skews to expansion
+## V. Management: technical team in control, capital allocation skewed to expansion
 
-Liu Sheng (born 1971, PhD) was an R&D engineer at Lucent, headed Pine Photonics' China R&D centre and served as a senior manager at Opnext before founding Suzhou InnoLight in 2008. He became president of the listed company in 2017 and chairman and president in August 2023. 2025 compensation RMB 4.1834 million (+14.71%), holding 3.652 million shares.
+Liu Sheng (born 1971, PhD) worked as an R&D engineer at Lucent, headed Pine Photonics' China R&D centre and was a senior manager at Opnext before founding Suzhou InnoLight in 2008. He became president of the listed company in 2017 and chairman and president in August 2023. 2025 compensation RMB 4.1834 million (+14.71%), holding 3.652 million shares.
 
 The capital allocation throughline is financing to fund capacity expansion: a private placement in 2021 and HKD 53.4 billion raised via H shares in 2026, lifting total shares 47% over five years (800 million to 1.178 billion shares). Returns are improving: an interim dividend for 2026 of RMB 12 per 10 shares (about RMB 1.4 billion) and roughly RMB 5 billion of buybacks in August–September. Governance shows no hard flaws; in July 2026 the controlling shareholder and concert parties announced a change in shareholding exceeding 1% (including passive dilution and reductions).
 
 ## Six, growth drivers: three legs, none dispensable
 
-Driver one: rising 1.6T penetration. 2026 1.6T demand stands at 8.6–20 million units, and the company is a major supplier at an average price of RMB 2,178 per unit, with volume and price rising together. Driver two: 3.2T takes over. 3.2T NPO and 6.4T NPO are fully developed, while 2.4T silicon photonics + lithium niobate can iterate to 3.2T and is compatible with OCS; as of April the status was still "capacity in preparation, samples not yet shipped", with revenue expected to contribute in 2027.
+Driver one: rising 1.6T penetration. 2026 1.6T demand stands at 8.6–20 million units, with the company a major supplier at an average price of RMB 2,178 per unit, so volume and price rise together. Driver two: 3.2T takes over. 3.2T NPO and 6.4T NPO are fully developed, while 2.4T silicon photonics + lithium niobate can iterate to 3.2T and is compatible with OCS; as of April the status was still "capacity in preparation, samples not yet shipped", with revenue expected to contribute in 2027.
 
 Driver three: higher silicon photonics mix. Silicon photonics reduces reliance on EML and raises integration, providing structural support to gross margin. The risk across these three legs is a timing mismatch: the 1.6T premium narrows in 2027, and if 3.2T slips by two quarters, a gross-margin gap opens in between.
 
@@ -69,9 +69,9 @@ Gross margin, not share, decides this competition: share leader Zhongji's gross 
 
 ## 8. Risks to watch: five variables that demand attention
 
-① Price war: Eoptolink's 1.6T pricing has fallen since mass production began; an 8% decline in ASP implies a 4-5pct hit to gross margin.② Customer concentration: Top five customers account for 81.9% and the largest for 25.1%; a 20% order cut from a single customer would cost 5% of revenue.③ CPO substitution: Nvidia's Spectrum-X CPO entered full mass production in March 2026 and could capture 20% of new interconnect after 2028.
+① Price war: Eoptolink's 1.6T pricing has fallen since mass production began; an 8% decline in ASP implies a 4-5pct hit to gross margin.② Customer concentration: The top five customers account for 81.9% of revenue and the largest for 25.1%; a 20% order cut from a single customer would cost 5% of revenue.③ CPO substitution: Nvidia's Spectrum-X CPO entered full mass production in March 2026 and could capture 20% of new interconnect after 2028.
 
-④ Upstream bottleneck: The largest supplier accounts for 38.3% of procurement; optical and electrical chips are sourced overseas, leaving lead times and pricing beyond the company's control.⑤ Inventory impairment: RMB 19.826 billion of inventory, equal to roughly 160 days of turnover — the largest one-off loss should demand reverse.Three secondary risks remain: FX (94.8% of revenue overseas), geopolitics (US over 60%), and further share dilution.
+④ Upstream bottleneck: The largest supplier accounts for 38.3% of procurement, and optical and electrical chips are sourced overseas, leaving lead times and pricing beyond the company's control.⑤ Inventory impairment: RMB 19.826 billion of inventory, equal to roughly 160 days of turnover — the largest one-off loss should demand reverse.Three secondary risks remain: FX (94.8% of revenue overseas), geopolitics (US over 60%), and further share dilution.
 
 ## 9. Earnings forecast: RMB 31bn in 2026, RMB 35bn in 2027
 
@@ -85,9 +85,9 @@ The key assumption behind the forecast is a 42% gross margin, 4.4 percentage poi
 
 Basis for 26x 2027 P/E: ① growth remains high (+187% in 2026) but is unsustainable; ② the moat is speed-based rather than structural; ③ high customer concentration warrants a discount; ④ peers trade at roughly 40x H1 annualised P/E (Eoptolink) and roughly 126x (TFC).
 
-Three scenarios: bear case RMB 24 billion × 20x = RMB 407; base case RMB 35 billion × 26x = RMB 772; bull case RMB 43 billion × 31x = RMB 1,131. The current RMB 925.24 implies 35.2x 2026E, 31.1x 2027E and 53.3x TTM. On TTM multiples Zhongji trades above Eoptolink (40x H1 annualised); the premium reflects its leadership position, but the magnitude is already excessive.
+Three scenarios: bear case RMB 24 billion × 20x = RMB 407; base case RMB 35 billion × 26x = RMB 772; bull case RMB 43 billion × 31x = RMB 1,131. At the current RMB 925.24 the stock trades at 35.2x 2026E, 31.1x 2027E and 53.3x TTM. On TTM multiples Zhongji trades above Eoptolink (40x H1 annualised); the premium reflects its leadership position, but the magnitude is already excessive.
 
-## 11. Investment recommendation: Watch (Neutral); wait for a pullback below RMB 700
+## 11. Investment recommendation: Neutral; await a pullback below RMB 700
 
 Rating: Watch (Neutral). 12-month target price RMB 772, 17% downside from RMB 925.24. We would not build a position at the current price on three grounds: a three-scenario payoff of −56%/+22%, a net cash ratio of 13.2% and customer concentration of 81.9%.
 
@@ -97,15 +97,15 @@ Why "Watch" rather than "Avoid": this company's problems are entirely price prob
 
 ## XII. Appendix: Definitions and Data Sources
 
-Price and market cap: closed at RMB 925.236 on 2026/09/18, up 3.40%, for a market cap of about RMB 1.09 trillion (925.236 × 1.178 billion shares). 52-week closing high RMB 1,381.14 (intraday RMB 1,416.88 on 6/22), 33.0% below that high.
+Price and market cap: the stock closed at RMB 925.236 on 2026/09/18, up 3.40%, implying a market cap of about RMB 1.09 trillion (925.236 × 1.178 billion shares). The 52-week closing high was RMB 1,381.14 (intraday high of RMB 1,416.88 on 6/22), and the stock now sits 33.0% below that level.
 
-Financial data: 2026 interim report (2026/08/21), 2025 annual report (2026/03/30), 2026 Q1 report (2026/04/16). Industry data: LightCounting (as reported in September 2026), 2026Q2 capex of the four major North American cloud providers. Comparables: Eoptolink, T&S Communications and Accelink Technologies 2026 interim reports. All forecasts in this report come from our own model; EPS is calculated on 1.178 billion total shares (including the H-share over-allotment) and may differ slightly from the company's disclosed basis.
+Financial data: 2026 interim report (2026/08/21), 2025 annual report (2026/03/30), 2026 Q1 report (2026/04/16). Industry data: LightCounting (as reported in September 2026) and 2026Q2 capex from the four major North American cloud providers. Comparables: 2026 interim reports from Eoptolink, T&S Communications and Accelink Technologies. All forecasts in this report are from our own model; EPS is calculated on 1.178 billion total shares (including the H-share over-allotment) and may differ slightly from the company's disclosed basis.
 
 ## Sources
 
 - Zhongji Innolight 2026 Interim Report (released August 21, 2026)
 - Shanghai Securities News: "Zhongji Innolight 2025 Net Profit Up 108.78% YoY" (2026/03/30)
 - BT Finance, "Zhongji Innolight net profit RMB 13.65 billion, cash flow RMB 1.8 billion: where is the optical-module money tied up?" (2026/09/07)
-- 21st Century Business Herald: "First-half net profit tops full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
-- Sina Finance broker commentary: "Zhongji Innolight: sustained high earnings growth, global optical interconnect leadership remains solid" (2026/09/08)
-- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the September 18, 2026 close
+- 21st Century Business Herald: "First-half net profit exceeds full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
+- Sina Finance broker commentary: "Zhongji Innolight: high earnings growth sustained; global optical interconnect leadership intact" (2026/09/08)
+- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the 18 September 2026 close

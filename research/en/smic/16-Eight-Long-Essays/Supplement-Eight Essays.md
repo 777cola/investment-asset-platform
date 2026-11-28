@@ -13,7 +13,7 @@ Eight standalone articles drawn from the same dataset, with figures consistent w
 | Article | Angle | One-line conclusion |
 |---|---|---|
 | ① | Cognitive reset | It holds scarce capacity; it is not a technology leader. |
-| ② | The nature of the business | Strong ability both to generate and to consume cash; the net effect is that shareholders receive none |
+| ② | The nature of the business | Strong cash generation and equally strong cash consumption leave nothing for shareholders |
 | ③ | Moat anatomy | River width 6.6 points, shallow water 20.1% gross margin |
 | ④ | The Financial Truth | Cash flow covers opex but not equipment repayment. |
 | ⑤ | Industry and competition | Third in regional markets is not third in global technology |
@@ -25,21 +25,21 @@ Eight standalone articles drawn from the same dataset, with figures consistent w
 
 ## Why write eight articles
 
-A 40,000-word report gets read only for its conclusion. Split into eight pieces, each answering one question, and readers can read only the piece they care about. That is the formatting consideration.
+A 40,000-word report gets read only for its conclusion. Split it into eight pieces, each answering one question, and readers can go straight to the piece they care about. That is the formatting argument.
 
-Substance matters more: on SMIC, the bulls and the bears use entirely different frameworks. The bulls use "domestic substitution + AI demand"; the bears use "depreciation + valuation." The point of eight pieces is to lay out both frameworks so readers can judge for themselves which one holds up better.
+Substance matters more. On SMIC, the bulls and the bears use entirely different frameworks: the bulls lean on domestic substitution and AI demand, the bears on depreciation and valuation. The point of eight pieces is to lay out both frameworks so readers can judge for themselves which one holds up better.
 
 ## The shared foundation of all eight articles
 
 All eight pieces rest on the same numbers: 2026Q1 revenue of USD 2.506 billion, gross margin of 20.1%, net profit of USD 197 million, depreciation of USD 1.088 billion and utilization of 93.1%; 2025 revenue of USD 9.327 billion, net profit of USD 685 million, depreciation of USD 3.81 billion and capex of USD 8.1 billion; and 2026 guidance of roughly USD 5 billion in depreciation and roughly USD 8.1 billion in capex.
 
-Their conclusions must therefore agree—not through repetition, but because the same set of facts is being projected from different angles. If any one piece's conclusion conflicts with the other seven, its reasoning must be wrong.
+Their conclusions must therefore agree—not because they repeat one another, but because the same set of facts is being projected from different angles. If any one piece's conclusion conflicts with the other seven, its reasoning must be wrong.
 
 ## Sources
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

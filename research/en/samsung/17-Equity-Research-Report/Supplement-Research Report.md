@@ -27,7 +27,7 @@ This report does not constitute investment advice.
 | Earnings per share (KRW) | Approximately 4,600 | 42,178 | 55,982 | +817% |
 | Dividend per share (KRW) | 1,503 | 1,503 | 1,700 | Flat |
 
-> 2025A is this report's estimate, back-calculated from 2026Q1 +756.1% YoY, Q2 +1814% YoY and public quarterly data (marked "approx."); 2026E/2027E are this report's forecasts, not company guidance. EPS is based on 6.52 billion shares. The 2025 dividend is back-calculated as the KRW 9.8 trillion policy floor ÷ 6.52 billion shares.
+> 2025A is our estimate, back-calculated from 2026Q1 +756.1% YoY, Q2 +1814% YoY and public quarterly data (marked "approx."); 2026E/2027E are our forecasts, not company guidance. EPS is based on 6.52 billion shares. The 2025 dividend is back-calculated as the KRW 9.8 trillion policy floor ÷ 6.52 billion shares.
 
 ## Three-scenario valuation (2027 net profit as denominator)
 
@@ -37,17 +37,17 @@ This report does not constitute investment advice.
 | Neutral | 350 | 5.0x | ₩268,000 | -3% |
 | Optimistic | 400 | 6.5x | ₩399,000 | +45% |
 
-> Target price is net profit × multiple ÷ 6.52bn shares, over 12 months. The multiple range references actual trough (3.5–5x) and peak (6.5–8x) valuations in the 2018 and 2022 cycles. Current price KRW 275,000 (2026/09/21).
+> Target price is 12-month net profit × multiple ÷ 6.52bn shares. The multiple range references actual trough (3.5–5x) and peak (6.5–8x) valuations in the 2018 and 2022 cycles. Current price KRW 275,000 (2026/09/21).
 
 ## Chapter 1 Company Overview: A Memory Company Disguised as Consumer Electronics
 
-Samsung Electronics was founded in 1969 and is headquartered in Suwon. It is listed on the Korea Exchange (005930), with total share capital of about 6.52 billion shares (including preferred shares) and a market cap of KRW 1,793 trillion (about USD 1.20 trillion). Its business is divided into four major divisions: semiconductor (DS), mobile and network (MX), display (SDC), and TV and appliances (CE).
+Samsung Electronics was founded in 1969 and is headquartered in Suwon. It is listed on the Korea Exchange (005930), with total share capital of about 6.52 billion shares (including preferred shares) and a market cap of KRW 1,793 trillion (about USD 1.20 trillion). The business spans four divisions: semiconductors (DS), mobile and network (MX), display (SDC), and TV and appliances (CE).
 
-Revenue structure in 2026Q2: DS KRW 127.5 trillion (74.3%), MX KRW 33.2 trillion (19.4%), CE KRW 14.5 trillion (8.5%), SDC KRW 7.5 trillion (4.4%). The profit structure is even more extreme: DS KRW 89.2 trillion, accounting for 99.7%, while the other three divisions combined were negative.
+2026Q2 revenue split: DS KRW 127.5 trillion (74.3%), MX KRW 33.2 trillion (19.4%), CE KRW 14.5 trillion (8.5%), SDC KRW 7.5 trillion (4.4%). Profit is even more concentrated: DS contributed KRW 89.2 trillion, or 99.7% of the total, while the other three divisions combined were loss-making.
 
-On ownership, Lee Jae-yong maintains control through the Samsung C&T—Samsung Life—Samsung Electronics shareholding chain, and foreign investors hold about 50%, making them the main marginal buyers in this rally. The company has long maintained net cash and has no net interest-bearing debt.
+On ownership, Lee Jae-yong maintains control through the Samsung C&T—Samsung Life—Samsung Electronics shareholding chain, while foreign investors hold about 50% and have been the main marginal buyers in this rally. The company has long been net cash and carries no net interest-bearing debt.
 
-On production footprint, four domestic campuses in Korea—Pyeongtaek, Hwaseong, Giheung, and Cheonan—carry the main memory and foundry capacity; overseas there are three bases: Xi'an, China (NAND), Austin, USA (foundry), and Taylor, USA (2nm). The Xi'an plant is the main NAND production base and is also where geopolitical risk exposure lies. R&D staff have long accounted for more than 20% of employees, and R&D expense in 2026Q2 was KRW 16 trillion, +78% YoY.
+On production footprint, four domestic campuses—Pyeongtaek, Hwaseong, Giheung and Cheonan—carry the bulk of memory and foundry capacity, supplemented by three overseas bases: Xi'an, China (NAND), Austin, USA (foundry) and Taylor, USA (2nm). Xi'an is the main NAND production base and the locus of geopolitical risk exposure. R&D staff have long accounted for more than 20% of employees, and R&D expense in 2026Q2 was KRW 16 trillion, +78% YoY.
 
 ## Chapter 2 Industry Analysis: Oligopoly, AI Demand, Cycle Position
 
@@ -73,15 +73,15 @@ One further limit on pricing power: Samsung's pricing power in memory shows up o
 
 ## Chapter 4 Financial analysis: real profits, intercepted cash, clean balance sheet
 
-2026Q2 gross margin 69.6% (34.2% in 2025Q2), operating margin 52.2%, net margin 41.8%, effective tax rate 20.0%, no one-off gains (FX gain KRW 3.1 trillion, 3.5% of operating profit). Profit quality is clean, with no "other income" propping it up — all of it comes from the core business.
+2026Q2 gross margin 69.6% (34.2% in 2025Q2), operating margin 52.2%, net margin 41.8%, effective tax rate 20.0%, and no one-offs (FX gain of KRW 3.1 trillion, 3.5% of operating profit). Profit quality is clean: nothing is propped up by "other income" — it all comes from the core business.
 
-Capex is intercepting cash flow: net profit 71.62 trillion, and operating cash flow is higher once depreciation is added back, but Pyeongtaek P4/P5, the Taylor fab and dedicated HBM lines are all under construction at once, leaving free cash flow far below net profit. First-half net profit 118.7 trillion, dividends only 9.8 trillion (annualised), a payout ratio of about 4%.
+Capex is absorbing cash flow. Net profit was 71.62 trillion and operating cash flow is higher once depreciation is added back, but with Pyeongtaek P4/P5, the Taylor fab and dedicated HBM lines all under construction at once, free cash flow sits far below net profit. First-half net profit 118.7 trillion against dividends of only 9.8 trillion (annualised), a payout ratio of about 4%.
 
-Balance sheet: net assets of about KRW 996 trillion (backed out from 1.8x PB), net cash, no net interest-bearing debt. This balance sheet guarantees it needs no financing in any downturn, and explains why it dares to expand capacity counter-cyclically.
+Balance sheet: net assets of about KRW 996 trillion (backed out from 1.8x PB), net cash, no net interest-bearing debt. This balance sheet guarantees the company needs no financing in any downturn, and explains why it dares to expand capacity counter-cyclically.
 
-Two further balance sheet details bear watching. First, inventory: in a rising-price cycle, low-cost wafers and finished goods generate inventory valuation gains, which reverse into write-downs when prices turn down; the quarterly report does not disclose inventory turnover days, an information gap. Second, depreciation: 2026 capex is at a historical high, and depreciation will concentrate in 2027–2028; even if prices stay flat, rising depreciation will shave 3–5 percentage points off the operating margin.
+Two further balance sheet details bear watching. First, inventory: in a rising-price cycle, low-cost wafers and finished goods generate inventory valuation gains, which reverse into write-downs when prices turn down; the quarterly report does not disclose inventory turnover days — an information gap. Second, depreciation: 2026 capex is at a historical high, and depreciation will concentrate in 2027–2028; even if prices stay flat, rising depreciation will shave 3–5 percentage points off the operating margin.
 
-## Chapter 5 Management: First-class execution, zero checks and balances
+## Chapter 5 Management: first-class execution, zero checks and balances
 
 Chairman Lee Jae-yong (in office since October 2022) sets strategy and capex; DS division head Jun Young-hyun (since May 2024) leads the HBM catch-up; MX's Roh Tae-moon and CFO Park Hark-kyu handle execution. The decision chain is short and execution fast, but checks and balances are missing — falling a year behind on HBM3E in 2024–2025 is the price of a chain that is too long.
 
@@ -93,25 +93,25 @@ Organizationally, the three divisions (DX, DS, SDC) each hold independent P&L an
 
 ## Chapter 6 Growth Drivers: Three Engines, One Option
 
-Engine one: HBM share. Moving from 33% to 40% is the single biggest profit variable for 2027, worth roughly KRW 10 trillion of incremental annual profit on our rough calculation. The premise: HBM4E's 12-layer stack passes Nvidia certification before December.
+Engine one: HBM share. A move from 33% to 40% is the single biggest profit variable for 2027 — on our rough calculation, worth roughly KRW 10 trillion of incremental annual profit. The premise: HBM4E's 12-layer stack passes Nvidia certification before December.
 
 Engine two: AI server DRAM capacity. DRAM capacity doubles with each server platform generation — volume growth that does not depend on price increases. Even with flat pricing in 2027, bit shipments still grow 15%–20%.
 
 Engine three: foundry turning profitable. 2nm customer adoption and the Taylor fab ramp; profitability in 2027 could add KRW 2 trillion–3 trillion to consolidated profit and lift the valuation centre. This is an option, not an engine — it should be priced at zero today.
 
-Two further growth drivers are underappreciated. First, automotive-grade memory: smart driving requires 5–8x the DRAM and NAND capacity of internal-combustion vehicles, and Samsung's automotive-grade products are already in the supply chains of Tesla and most German automakers. This business carries higher gross margins than consumer-grade and has smaller cyclical swings. Second, on-device AI: phones and PCs are starting to run models locally, doubling memory capacity requirements, and Samsung is the only manufacturer supplying both memory and end devices.
+Two further growth drivers are underappreciated. First, automotive-grade memory: smart driving requires 5–8x the DRAM and NAND capacity of internal-combustion vehicles, and Samsung's automotive-grade products already sit in the supply chains of Tesla and most German automakers. This business carries higher gross margins than consumer-grade and has smaller cyclical swings. Second, on-device AI: phones and PCs are starting to run models locally, doubling memory capacity requirements, and Samsung is the only manufacturer supplying both memory and end devices.
 
 ## Chapter 7 Competitive landscape: three players coexist, with China setting the floor price
 
-The top three DRAM players hold 87.6% combined; the top three HBM players 101% (definitional differences); in NAND, Samsung leads with about 30%; in foundry, TSMC dominates at 67%. This is a stable oligopoly, not an industry facing disruption.
+The top three DRAM players hold 87.6% combined and the top three HBM players 101% (on differing definitions); in NAND, Samsung leads with about 30%, while in foundry TSMC dominates at 67%. This is a stable oligopoly, not an industry facing disruption.
 
 Samsung's position: first in memory, second in HBM, third in foundry, first in handsets. An all-round player: strongest in none, but present in every segment.
 
-The most dangerous competitor is not SK hynix (which captures the premium), but ChangXin Memory (CXMT), which drives down the floor price. CXMT now holds 9.5% share, trails by two technology generations and prices 20%–30% cheaper. It will turn Samsung's commodity DRAM from "profitable" into "thin-margin", but will not affect HBM or server DRAM.
+The most dangerous competitor is not SK hynix, which captures the premium, but ChangXin Memory (CXMT), which drives down the floor price. CXMT now holds 9.5% share, trails by two technology generations and prices 20%–30% cheaper. It will turn Samsung's commodity DRAM from "profitable" into "thin-margin", but will not affect HBM or server DRAM.
 
 The competitive landscape in NAND and foundry needs to be spelled out. NAND is a five-player contest (Samsung, Kioxia, SK, Western Digital, Micron), with lower concentration than DRAM and more frequent price wars; foundry is dominated by TSMC alone (67%), with Samsung at 10% and SMIC at 6%. Samsung is not a price-setter in either: NAND follows industry pricing, and foundry follows TSMC's capacity. Their valuation contribution should therefore be lower than that of the core memory business.
 
-## Chapter 8 Risk Warnings: Two Demand Position Changes, Three Must Simply Be Accepted
+## Chapter 8 Risk Warnings: Two Demand Position Changes, Three That Must Simply Be Accepted
 
 Price risk (high probability, high impact): DRAM contract prices turn down in 2027 and operating profit could fall 50%–70%. Observable: TrendForce monthly contract prices; two consecutive months of declines confirm it.
 
@@ -133,13 +133,13 @@ On sensitivity, price is the most important variable: every 10% change in DRAM c
 
 ## Chapter 10 Valuation: P/B Sets the Floor, Normalised Profit Sets the Midpoint
 
-Three methods cross-checked: P/B — net assets of KRW 996 trillion, or KRW 152,800 per share, against a historical range of 0.8–2.6x, with the current 1.8x above the midpoint; normalised P/E — normalised quarterly operating profit of KRW 25–35 trillion and full-year net profit of KRW 85–120 trillion, where 8–10x implies KRW 104,000–184,000; cyclical multiple — 2027E net profit of KRW 350 trillion × 5x = KRW 268,000.
+Three methods, cross-checked. P/B: net assets of KRW 996 trillion, or KRW 152,800 per share, against a historical range of 0.8–2.6x, with the current 1.8x above the midpoint. Normalised P/E: normalised quarterly operating profit of KRW 25–35 trillion and full-year net profit of KRW 85–120 trillion, where 8–10x implies KRW 104,000–184,000. Cyclical multiple: 2027E net profit of KRW 350 trillion × 5x = KRW 268,000.
 
 The three methods span a wide range (104,000–268,000), reflecting differing definitions of "normalised profit": build HBM's structural improvement into the norm and the midpoint rises; anchor on the 2015–2024 historical norm and it falls.
 
-We adopt the cyclical multiple method as primary (268,000 base, 399,000 bull, 110,000 bear), with the P/B method as downside protection (0.72x equates to 110,000). At 275,000 the stock sits near our base-case target, with upside from HBM share gains and downside cushioned by net assets.
+We adopt the cyclical multiple method as primary (268,000 base, 399,000 bull, 110,000 bear), with P/B as downside protection (0.72x equates to 110,000). At 275,000 the stock sits near our base-case target, with upside from HBM share gains and downside cushioned by net assets.
 
-Historical valuation range: Samsung's P/B has oscillated between 0.8–2.6x over the past decade, median about 1.4x, while P/E has oscillated between 6–20x, median about 10x. The current 1.8x P/B sits above the midpoint while 7.5x P/E sits at a historical low — precisely the signature of a cycle top. Dividend yield of 0.55% is low among large tech companies.
+Historical valuation range: Samsung's P/B has oscillated between 0.8–2.6x over the past decade, median about 1.4x, while P/E has oscillated between 6–20x, median about 10x. The current 1.8x P/B sits above the midpoint while 7.5x P/E sits at a historical low — precisely the signature of a cycle top. A dividend yield of 0.55% is low among large tech companies.
 
 A final methodological caveat: cyclicals offer two kinds of "cheap" — the false cheap caused by a denominator about to shrink (now), and the true cheap caused by a denominator that has already bottomed (as in 2023). Distinguishing the two depends not on P/E but on the quarter-on-quarter direction of contract prices. If QoQ is still rising, no matter how low the P/E, it is false cheap; two quarters after QoQ turns negative, no matter how high the P/E, it may be true cheap.
 
@@ -155,7 +155,7 @@ Portfolio level: Samsung's correlation with SK hynix and Micron exceeds 0.85, an
 
 ## Chapter 12 Appendix: Key Data and Definitions
 
-Share price and market cap: closed at KRW 275,000 on 2026/09/21 (+5.77%), against a 52-week high of KRW 362,500 and a low not obtained, 24.1% below the high; market cap of KRW 1,793 trillion (6.52 billion shares × 275,000), about USD 1.20 trillion at KRW 1,500/USD.
+Share price and market cap: closed at KRW 275,000 on 2026/09/21 (+5.77%), 24.1% below the 52-week high of KRW 362,500 (low not obtained); market cap of KRW 1,793 trillion (6.52 billion shares × 275,000), about USD 1.20 trillion at KRW 1,500/USD.
 
 Financial basis: 2026Q2 as disclosed by the company; Q1 operating profit of KRW 57.4 trillion back-solved from "+756.1% YoY"; Q1 net profit of KRW 47.1 trillion derived as 1H 118.7 less Q2 71.62; net assets of KRW 996 trillion back-solved at 1.8x P/B; ROE of 24% on a period-end net asset basis (the 40% in the working papers uses a 2023-2025 average net asset basis).
 
@@ -167,7 +167,7 @@ Appendix: the total share count of 6.52 billion shares includes preferred shares
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

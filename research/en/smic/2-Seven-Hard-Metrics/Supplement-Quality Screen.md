@@ -6,7 +6,7 @@
 
 ## Notes
 
-Total assets of USD 52.271 billion and total liabilities of USD 17.250 billion as of 2025 are taken from the consolidated statement of financial position in the 2025 annual report; net debt of USD 660 million and a net debt-to-equity ratio of 1.9% are from the 2025 annual report. Operating cash flow of RMB 5.132 billion in 2026Q1 versus negative RMB 1.172 billion in the prior-year period is from the A-share Q1 report. Capex of USD 8.1 billion in 2025 and guidance for flat capex in 2026 are from the company earnings call (2026/02/10). Free cash flow is our rough estimate; the company does not disclose this metric.
+As of 2025, total assets were USD 52.271 billion and total liabilities USD 17.250 billion, per the consolidated statement of financial position in the 2025 annual report; net debt of USD 660 million and a net debt-to-equity ratio of 1.9% are also from the 2025 annual report. Operating cash flow was RMB 5.132 billion in 2026Q1 versus negative RMB 1.172 billion in the prior-year period, per the A-share Q1 report. Capex was USD 8.1 billion in 2025, with guidance for flat capex in 2026, per the company earnings call (2026/02/10). Free cash flow is our rough estimate; the company does not disclose this metric.
 
 ## Seven hard metrics (data as of 2026Q1 / 2025 annual report)
 
@@ -16,12 +16,12 @@ Total assets of USD 52.271 billion and total liabilities of USD 17.250 billion a
 | Gross margin | 20.1% (2026Q1), 21.0% in 2025 | ≥30% and stable | However |
 | Debt-to-asset ratio | 33.0% (total liabilities USD 17.25 billion / total assets USD 52.27 billion) | ＜50% | Exceeded |
 | Operating cash flow / net profit | 3.8x (Q1 2026 operating cash flow of RMB 5.132 billion vs net profit attributable to shareholders of RMB 1.361 billion) | ≥1.0 | Exceeded |
-| Free cash flow | Negative: 2025 capex of USD 8.1 billion, leaving a net outflow of roughly USD 3–4 billion after operating cash flow less capex (rough estimate) | ＞0 | However |
-| Shareholder returns | No dividend, no bonus shares and no capitalisation of reserves for fiscal year 2025; no share buyback | Continuous dividends or buybacks | However |
-| Revenue growth | USD 9.327 billion in 2025, implying a roughly 19% five-year CAGR from about USD 3.9 billion in 2020 | ≥10% and sustainable | Above |
+| Free cash flow | Negative: 2025 capex of USD 8.1 billion leaves a net outflow of roughly USD 3–4 billion after operating cash flow less capex (rough estimate) | ＞0 | However |
+| Shareholder returns | No dividend, bonus shares or capitalisation of reserves for fiscal year 2025; no share buyback | Continuous dividends or buybacks | However |
+| Revenue growth | Global foundry revenue reached USD 9.327 billion in 2025, implying a roughly 19% five-year CAGR from about USD 3.9 billion in 2020 | ≥10% and sustainable | Above |
 | Total | 3 passed / 4 failed | — | Below standard |
 
-> ROE is approximated as net profit attributable to the parent ÷ parent equity at period-end (parent equity of RMB 172.9 billion, converted at 6.7367 to USD 25.7 billion and approximated as USD 25 billion). Free cash flow is not disclosed separately and is approximated as operating cash flow − capex, with a note.
+> ROE is approximated as net profit attributable to the parent ÷ parent equity at period-end; parent equity of RMB 172.9 billion converts at 6.7367 to USD 25.7 billion, approximated here as USD 25 billion. Free cash flow is not disclosed separately and is approximated as operating cash flow − capex, with a note.
 
 ## Which items failed, and why did they fail?
 
@@ -51,7 +51,7 @@ One line to close: what this framework really screens out is "buying a cyclical 
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

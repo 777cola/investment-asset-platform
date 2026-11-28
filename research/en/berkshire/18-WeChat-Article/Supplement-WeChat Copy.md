@@ -18,11 +18,11 @@ Berkshire reported its first full quarter under Abel on November 7. The market b
 
 ## I. First, the numbers: what fell fell, and what rose rose
 
-Operating profit USD 12.705 billion, -5.8% YoY; net profit USD 22.112 billion, -28.2% YoY. Insurance underwriting profit USD 1.352 billion, -43% YoY, of which GEICO USD 982 million, -45%.
+Operating profit USD 12.705 billion, -5.8% YoY; net profit USD 22.112 billion, -28.2% YoY. Insurance underwriting profit USD 1.352 billion, -43% YoY, including GEICO at USD 982 million, -45%.
 
-On that reading the story ends here: auto insurance is broken.
+On that reading, the story ends here: auto insurance is broken.
 
-But the other half of the same statement tells a different story: BNSF Railway USD 1.729 billion, +19.3%; Berkshire Hathaway Energy USD 1.612 billion, +8.3%; manufacturing, services and retail USD 4.042 billion, +11.8%. Together these three total USD 7.383 billion, +12.6% YoY, filling most of the insurance hole.
+The other half of the same statement tells a different story: BNSF Railway USD 1.729 billion, +19.3%; Berkshire Hathaway Energy USD 1.612 billion, +8.3%; manufacturing, services and retail USD 4.042 billion, +11.8%. Together these three total USD 7.383 billion, +12.6% YoY, filling most of the insurance hole.
 
 The -5.8% headline is therefore the net of insurance down 26% and the real businesses up 12.6%: not a broad collapse, but half retreating and half advancing.
 
@@ -38,7 +38,7 @@ The real warning line is 100%. It is still 8.6 points away.
 
 ## III. Why the stock keeps rising: panicked capital has found a landing spot
 
-The AI trade swung violently in mid-November. CoreWeave fell more than 70% from its high, and single-day swings in tech stocks ran to double digits.
+The AI trade swung violently in mid-November: CoreWeave fell more than 70% from its high, and single-day swings in tech stocks ran to double digits.
 
 Where did the money go? Into an asset with no position in any AI theme, two-thirds of its profit drawn from railroads, power and manufacturing, and USD 377.4 billion of short-term Treasuries on the balance sheet.
 
@@ -48,11 +48,11 @@ This is not earnings-driven; it is flow-driven. It does not require the company 
 
 ## IV. The real question: where will the USD 377.4 billion go
 
-Cash of USD 40.7 billion plus short-term Treasuries of USD 336.7 billion totals USD 377.4 billion, equal to 30% of market cap.
+Cash of USD 40.7 billion plus short-term Treasuries of USD 336.7 billion totals USD 377.4 billion, or 30% of market cap.
 
-That money earns 4.4%–4.6% a year, or over USD 10 billion. It does not lose value, but it does not generate excess returns either.
+That money earns 4.4%–4.6% a year, or over USD 10 billion. It does not lose value, but it generates no excess return either.
 
-Meanwhile, Q3 buybacks totaled USD 9.647 billion, more than double Q2 and the most aggressive quarter since 2018. First three quarters: USD 14.4 billion of buybacks and USD 16.2 billion of M&A spend (including USD 6.8 billion for Taylor Morrison). USD 30.6 billion spent, and cash still rose — the arithmetic proof that the money cannot be spent fast enough.
+Meanwhile, Q3 buybacks totaled USD 9.647 billion, more than double Q2 and the most aggressive quarter since 2018. Across the first three quarters: USD 14.4 billion of buybacks and USD 16.2 billion of M&A spend (including USD 6.8 billion for Taylor Morrison). USD 30.6 billion deployed, and cash still rose — the arithmetic proof that the money cannot be spent fast enough.
 
 Three destinations, three outcomes: keep buying short-term debt and the company becomes a 4.5% quasi-bond; large-scale M&A and earnings per share step up immediately; buybacks at high prices amount to paying USD 1.66 for USD 1. The valuation the market assigns today already prices in the second outcome.
 
@@ -66,9 +66,9 @@ Buffett's legend rests not on the 19.9% annualised return but on his record as a
 
 ## VI. Valuation: 6% upside, 18% downside
 
-Book value per share is USD 536,590 for A shares and USD 357.7 for B shares. At a share price of 592.85, P/B is 1.66x against a historical range of 1.2–1.9x and a midpoint of 1.4x.
+Book value per share is USD 536,590 for A shares and USD 357.7 for B shares. At a share price of 592.85, P/B is 1.66x, against a historical range of 1.2–1.9x and a midpoint of 1.4x.
 
-On a different yardstick, annualised operating profit this quarter was USD 50.8 billion against a market cap of USD 1.26 trillion, or 24.8x. For a company growing 8%–10% a year, that multiple is not cheap.
+On a different measure, annualised operating profit this quarter was USD 50.8 billion against a market cap of USD 1.26 trillion, or 24.8x. For a company growing 8%–10% a year, that multiple is not cheap.
 
 Three scenarios: bear case USD 488 (-18%), base case USD 626 (+6%), bull case USD 734 (+24%). Weighted at 30/50/20 probabilities, expected return is +2.4% — barely above short-term bonds, yet carrying 18% downside.
 
@@ -85,9 +85,9 @@ This company is worth waiting for. It is not worth chasing.
 ## Sources
 
 - Berkshire Hathaway Q3 2026 results and 10-Q (released November 7, 2026)
-- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion repurchased in the first three quarters)
+- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion of stock repurchased in the first three quarters)
 - Zhitong Finance, "Outperforming the S&P by 19.2 Percentage Points in One Month" (2026/11/12)
-- Securities Times / East Money: "Record Cash Plus Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
+- Securities Times / East Money: "Record Cash and Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
 - 21st Century Business Herald, "Berkshire's Latest Holdings Revealed" (2026/11/16, Q3 13F)
-- stockanalysis.com/stocks/brk.b/statistics/ (market cap USD 1.23 trillion, P/E 16.11, P/B 1.61, mid-November data)
-- Share price vs 52-week range: batchdata B9.json (close of USD 592.85 on 2026/11/16)
+- Berkshire Hathaway (BRK.B) trades on 16.11x P/E and 1.61x P/B against a USD 1.23 trillion market cap, per stockanalysis.com/stocks/brk.b/statistics/ (mid-November data)
+- Share price vs 52-week range: batchdata B9.json (close USD 592.85, 2026/11/16)

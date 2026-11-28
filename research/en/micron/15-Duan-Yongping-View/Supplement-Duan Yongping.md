@@ -2,7 +2,7 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion (on a rough estimate of 1.13 billion shares)
+- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
@@ -18,7 +18,7 @@ The character of this business, then, is extremely good in good years, extremely
 
 ## Q: Will it still be around in ten years?
 
-Answer: yes. This does not worry me. Memory is non-negotiable: AI needs HBM, phones need DRAM, cars need NAND, and in ten years that demand will only be larger. The three-player oligopoly is equally hard to break—an advanced DRAM fab costs tens of billions of dollars and thousands of engineers, and money alone will not get you in.
+Answer: yes, and it does not worry me. Memory demand is non-negotiable: AI needs HBM, phones need DRAM, cars need NAND, and in ten years that demand will only be larger. The three-player oligopoly is just as hard to break—an advanced DRAM fab costs tens of billions of dollars and thousands of engineers, and money alone will not get you in.
 
 But "still there" and "how much it earns" are two different things. In ten years it will most likely still be one of the three, with a share of around 20% and gross margin fluctuating between 35% and 45%. It will not disappear, and it will not become TSMC.
 
@@ -26,7 +26,7 @@ On the USD 250 billion US investment, I think the number is right—but it is "a
 
 ## Q: Can you understand it?
 
-Answer: I understand the business; I do not understand the price. These are two different things, and many people cannot tell them apart.
+Answer: I understand the business; I do not understand the price. Those are two different things, and many people cannot tell them apart.
 
 What I understand: what it does, who it sells to, that its costs are lower than competitors', that its HBM certification is done, that long-term contracts are signed. I can figure these out in an hour. What I do not understand: whether DRAM contract prices will rise or fall in 2027. Even their CEO cannot say — on the call he himself said he "cannot see clearly when supply will catch up with demand."
 
@@ -58,10 +58,10 @@ Equanimity. This is a good company, but this is not a good price. Wait for it to
 
 ## Sources
 
-- Micron FY2026 Q3 results and earnings call (after the close on 2026/06/24)
+- Micron FY2026 Q3 results and earnings call, after the close on 2026/06/24
 - Chip Insight, "Micron gross margin climbs to 85%; USD 100bn of long-term contracts locked in through 2030" (2026/06/25)
 - TrendForce: Micron fiscal Q3 revenue well above consensus (2026/06/25)
 - Jinshi Data, "After Micron Surged 226%, Wall Street Starts Reworking Its Math" (2026/09/16)
-- Counterpoint Research: Q2 2026 global HBM market share (2026/09/02)
+- Counterpoint Research: global HBM market share, Q2 2026 (2026/09/02)
 - Micron to report FY2026 fourth-quarter results on 2026/09/30 (2026/08/25)
 - Share price vs 52-week range: batchdata daily data (as of the September 25, 2026 close)

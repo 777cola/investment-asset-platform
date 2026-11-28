@@ -6,7 +6,7 @@
 
 ## Notes
 
-Share-price reactions are based on Nasdaq daily closes through 2026/08/03 (close 303.42, prior close 308.91). Events and dates are drawn from company announcements, launch events and public reports: WWDC (6/8–12), memory contract price adjustments (late June), tariff rulings and rebates (early July), the TSMC earnings call (7/15) and sell-side target-price revisions (7/31–8/2). Event classification reflects this report's judgment as to whether an event changes the next-12-month EPS estimate.
+Share-price reactions use Nasdaq daily closes through 2026/08/03 (close 303.42, prior close 308.91). Events and dates are sourced from company announcements, launch events and public reports: WWDC (6/8–12), memory contract price adjustments (late June), tariff rulings and rebates (early July), the TSMC earnings call (7/15) and sell-side target-price revisions (7/31–8/2). Event classification reflects this report's judgment on whether an event changes the next-12-month EPS estimate.
 
 ## Key events and share-price reactions over the past three months
 
@@ -14,13 +14,13 @@ Share-price reactions are based on Nasdaq daily closes through 2026/08/03 (close
 |---|---|---|---|
 | 2026/06/08–09 | WWDC unveils Siri AI with on-device model and cross-app actions; public beta reviews positive | 6/9 −3.64% | Signal: narrative not monetized, market sells first |
 | 2026/06/25 | Samsung and SK hynix have notified customers of a further 15%–20% increase in Q3 DRAM contract prices | −6.12% | Cost-side deterioration is directly squeezing gross margin |
-| 2026/07/02 | US court rules some tariffs exceeded authority; Apple gets about USD 1.6 billion refund | +4.84% | One-off: Q3 EPS of USD 0.11 |
+| 2026/07/02 | US court finds some tariffs exceeded authority; Apple to receive about USD 1.6 billion refund | +4.84% | One-off: Q3 EPS of USD 0.11 |
 | 2026/07/15 | TSMC Q2 beat; full-year guidance raised | +4.01% | Noise: spillover effect, not Apple itself |
-| 2026/07/24–28 | Supply-chain restocking estimates revised higher; foldable-phone speculation builds; shares touch a 52-week high of 340.08 | +3.53% | Expectations are running ahead of fundamentals, with no earnings support |
+| 2026/07/24–28 | Supply-chain restocking estimates revised higher; foldable-phone speculation builds; shares hit a 52-week high of 340.08 | +3.53% | Expectations are running ahead of fundamentals, with no earnings support |
 | 2026/07/31 | FY2026Q3 results: revenue beat consensus by 0.5%, though gross margin guidance came in at 47%–48% | −7.35% | Signal: core, valuation premium compresses |
 | 2026/08/02–03 | Morgan Stanley cuts its price target to USD 360; Daiwa raises its to USD 335 | −1.78% | Noise: sell-side ratification, fundamentals unchanged |
 
-> Share-price reaction based on Nasdaq daily closes (previous close → same-day close): 6/8 301.54→6/9 290.55; 6/24 293.08→6/25 275.15; 7/1 294.38→7/2 308.63; 7/14 314.86→7/15 327.50; 7/23 321.66→7/24 333.02; 7/30 333.43→7/31 308.91; 7/31 308.91→8/3 303.42. Event dates are sourced from company announcements and public reports.
+> Share-price reaction (Nasdaq daily closes, previous close → same-day close): 6/8 301.54→6/9 290.55; 6/24 293.08→6/25 275.15; 7/1 294.38→7/2 308.63; 7/14 314.86→7/15 327.50; 7/23 321.66→7/24 333.02; 7/30 333.43→7/31 308.91; 7/31 308.91→8/3 303.42. Event dates are taken from company announcements and public reports.
 
 ## Two real signals: both point to costs, not demand
 
@@ -56,8 +56,8 @@ This stretch of trading offers a practical observation: the only days in the yea
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

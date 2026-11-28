@@ -13,14 +13,14 @@ The three-scenario EPS figures are analyst assumptions, not company guidance. FY
 | Scenario | Core assumptions | Target price | Relative to current | Corresponding EV/EBITDA |
 |---|---|---|---|---|
 | Pessimistic | OpenAI has cut orders, RPO conversion is running below 8% and financing costs are rising; FY28E EPS USD 7.5, 13x | USD 98 | -32% | About 9x |
-| Neutral | RPO conversion running at 12%, capex peaking; FY28E EPS USD 9.5 at 17x | USD 162 | +12% | Approximately 13x |
+| Neutral | RPO conversion at 12%, capex peaking; FY28E EPS USD 9.5 at 17x | USD 162 | +12% | Approximately 13x |
 | Optimistic | AI order acceleration and a higher customer prepayment ratio; FY28E EPS USD 11, 20x | USD 220 | +52% | Approximately 17x |
 
 > Current price USD 144.79 (September 14, 2026), equivalent to 23.5x GAAP P/E (TTM) and 17.9x FY27 non-GAAP P/E (guidance USD 8.10). EV/EBITDA is our rough estimate: enterprise value = market cap + net debt of approximately USD 100 billion, with EBITDA derived from revenue and margin under each scenario rather than from company guidance.
 
-## Duan Yongping: This is not differentiation, it is a capital contest
+## Duan Yongping: this is not differentiation, it is a capital contest
 
-Duan Yongping starts with a simple question: can a company explain in one sentence why it makes this money and why others cannot take it away? Ten years ago the answer was clear: enterprises cannot do without databases, they pay maintenance fees every year, and they accept price increases. Today the answer is: renting GPU racks, cheaper or faster than Microsoft, Amazon or CoreWeave.
+Duan Yongping starts with a simple question: can a company explain in one sentence why it makes this money, and why others cannot take it away? Ten years ago the answer was clear: enterprises cannot do without databases, they pay maintenance fees every year, and they accept price increases. Today the answer is: renting GPU racks, cheaper or faster than Microsoft, Amazon or CoreWeave.
 
 The gap between those two statements is life-or-death. The first is differentiation; the second is cost competition. "Dare to be last to the world" only works if the latecomer can make something different; Oracle is a latecomer in OCI, but it makes the same thing as everyone else and can only buy time by burning money. His test is simple: if a business needs continuous heavy capital investment to sustain growth, it is not a good business—at most "hard work that makes money." Add USD 129.5 billion of debt and it is already beyond what he is willing to understand. His move is "don't touch," not "bearish"—don't touch because he does not understand it, not because he thinks it will fall.
 
@@ -38,13 +38,13 @@ If any one of these four occurs, the market's valuation of the company switches 
 
 ## Li Lu: Right trend, wrong position
 
-Li Lu would start with the trend: compute is the civilisation-scale infrastructure investment of this generation, larger and more durable than 5G or fibre-to-the-home. He would also concede that Oracle has secured a position — the Abilene campus delivered 131,000 GPUs in a single quarter and cleared acceptance in 24 hours. That kind of engineering capability is real skill, not luck.
+Li Lu would start with the trend: compute is the civilisation-scale infrastructure investment of this generation, larger and more durable than 5G or fibre-to-the-home. He would concede, too, that Oracle has secured a position — the Abilene campus delivered 131,000 GPUs in a single quarter and cleared acceptance in 24 hours. That kind of engineering capability is real skill, not luck.
 
 But he would point to the historical pattern: the gains from infrastructure buildouts ultimately flow to capital providers and equipment suppliers, not to the builders themselves. In railroads, the money was made by Morgan and Carnegie, not by railroad shareholders; in fibre, by Corning and Cisco, not by Level 3; in aviation, by Boeing and aircraft lessors, not by the airlines. Oracle now plays both builder and borrower — the bigger the orders, the tighter the balance sheet. Unless it can lock in long-term pricing power in its contracts (not visible today; AI customers have far stronger bargaining power than traditional enterprise customers), it is trading shareholder money for scale. His conclusion would be milder than Munger's, but his action the same: wait until the business proves it can generate free cash flow.
 
-## Odds assessment: 1 to 1.6 payoff, but the win rate is not yours to set
+## Odds: 1 to 1.6 payoff, but the win rate is not yours to set
 
-Three scenarios: downside -32%, base +12%, upside +52%. Weighted at 30/50/20, the expected return is roughly +0.2%—essentially zero. The payoff ratio looks like 1:1.6, but that assumes the optimistic case is an independent event with 20% probability, when it actually requires three things to hold at once: OpenAI honours its commitments, financing costs do not rise, and GPUs do not depreciate. All three are highly correlated—they all hinge on the AI capex cycle not peaking—so the true joint probability is below the apparent 20%.
+Three scenarios: downside -32%, base +12%, upside +52%. Weighted 30/50/20, that gives an expected return of roughly +0.2%—essentially zero. The payoff ratio looks like 1:1.6, but that assumes the optimistic case is an independent event with 20% probability, when in fact it requires three things to hold at once: OpenAI honours its commitments, financing costs do not rise, and GPUs do not depreciate. All three are highly correlated—they all hinge on the AI capex cycle not peaking—so the true joint probability is below the apparent 20%.
 
 A better framework is to treat it as a quasi-bond: enterprise value of RMB 540 billion, FY27 EBITDA of about RMB 40 billion, EV/EBITDA of 13.5x, rating BBB-. In bond language, you are getting roughly 9% expected annualised return (if all goes well) while bearing the risk of equity halving on a downgrade to junk. That risk-reward is not worth sizing up. Only at USD 100 (EV/EBITDA of about 9.5x) does the payoff flip.
 
@@ -52,8 +52,8 @@ A better framework is to treat it as a quasi-bond: enterprise value of RMB 540 b
 
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
-- Business Insider: Oracle holds capex guidance, cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion in orders, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
+- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
-- iFast research report "Oracle Downgraded to BBB-" (2026/07/29)
+- iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

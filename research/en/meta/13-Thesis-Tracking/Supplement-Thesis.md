@@ -13,10 +13,10 @@ Hypothesis-tracking table for the watchlist, not a holdings record. Status crite
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
 | Ad pricing power persists, with unit prices up more than 10% a year | Q3 impressions +10%, price per unit +14%; Q2 was +14%/+12% | Next quarter's ASP growth ≥10% | Incorporated |
-| Capex peaks in 2027 | 2026 guidance RMB 135–145 billion, with the Q3 lower bound raised by RMB 5 billion; the CFO sees flexibility only in 2028 | 2027 capex guidance ≤ RMB 150 billion | Unverified (deteriorating) |
-| Expense growth below revenue growth | 2026 expenses of RMB 175–179 billion; for 2027, guidance is limited to "increase significantly" | <p class='txt'>2027 expense guidance growth < revenue growth</p> | Unverified |
+| Capex peaks in 2027 | 2026 guidance is RMB 135–145 billion, with the Q3 lower bound raised by RMB 5 billion; the CFO sees flexibility only in 2028 | 2027 capex guidance ≤ RMB 150 billion | Unverified (deteriorating) |
+| Expense growth below revenue growth | 2026 expenses of RMB 175–179 billion; 2027 guidance limited to "increase significantly" | <p class='txt'>2027 expense guidance growth < revenue growth</p> | Unverified |
 | Muse to cut costs 10x in 2027 as subscriptions scale | 10mn accounts in 40 days, 25% daily active; cost per user about USD 37 per month | Subscription revenue is disclosed separately, with gross margin turning positive | Unverified |
-| Shareholders not diluted, buyback continues | Zero buybacks in the first nine months of 2026; RMB 3.75 billion in equity already priced + RMB 60 billion ATM | Share capital change <2%/year | Disproven |
+| Shareholders not diluted, buyback continues | Zero buybacks in the first nine months of 2026, with RMB 3.75 billion of equity already priced plus a RMB 60 billion ATM | Share capital change <2%/year | Disproven |
 
 > Evidence sources: Meta 2026Q2 and Q3 earnings releases and conference calls; the October 26 follow-on offering announcement; Jiemian News AIX Finance (2026/10/23) on Morgan Stanley's per-user cost estimates. Status determinations follow this report's definitions: Confirmed = supported by two consecutive quarters of data; Unverified = no data; Disproven = facts contradict the assumption.
 
@@ -28,7 +28,7 @@ The value of this thesis: as long as unit price can still rise more than 10%, th
 
 ## Writing research without holding the stock is meant to guard against hindsight bias
 
-There is a human instinct at work here: when a call works, it was sharp judgment; when it fails, the market was irrational. Writing a paper pins "what I thought at the time" to the page, so that when the books are reconciled three months later there is no room to argue.
+A human instinct is at work here: when a call works it was sharp judgment, and when it fails the market was irrational. Writing a paper pins "what I thought at the time" to the page, so that when the books are reconciled three months later there is no room to argue.
 
 This paper deliberately uses specific numbers and dates: which year, which metric, what threshold. "Cost growth falls below revenue growth in 2027" can be proven true or false; "long-term bullish on AI" cannot. In investment research, only judgments that can be written as true-or-false sentences have value.
 
@@ -36,19 +36,19 @@ This paper deliberately uses specific numbers and dates: which year, which metri
 
 "Shareholders are not diluted" was a cornerstone of the buy thesis: Meta has repurchased USD 20–30 billion a year for the past seven years, shrinking its share count 2%–3% annually — a hidden return for long-term holders. In the first nine months of 2026 buybacks were zero; on October 26 the company reverse-issued USD 37.5 billion and reserved USD 60 billion under an ATM program.
 
-From "-2% a year" to "+6% a year" — that shift is worth 8 percentage points of long-term compounding. Many investors look only at the P/E and ignore share-count changes, systematically overstating returns. That assumption has now been falsified, so the old valuation model must be rebuilt.
+From "-2% a year" to "+6% a year" — that shift is worth 8 percentage points of long-term compounding. Many investors fixate on the P/E and ignore share-count changes, systematically overstating returns. That assumption has now been falsified, so the old valuation model must be rebuilt.
 
 ## Falsification conditions: when to abandon the thesis entirely
 
-Three hard stop conditions — any one triggered removes it from the watchlist: ① advertising growth below 10% for two consecutive quarters (pricing power has failed); ② 2027 capex guidance above USD 170 billion (spending has no boundary); ③ depreciation drives EPS cuts of more than 10% for three consecutive quarters (growth cannot absorb the spending).
+Three hard stop conditions, any one of which removes it from the watchlist: ① advertising growth below 10% for two consecutive quarters (pricing power has failed); ② 2027 capex guidance above USD 170 billion (spending has no boundary); ③ depreciation drives EPS cuts of more than 10% for three consecutive quarters (growth cannot absorb the spending).
 
 Conversely, three conditions would accelerate purchases: ① 2027 expense growth guidance below revenue growth; ② free cash flow turns positive; ③ the share price falls below USD 500. The conditions are fixed in advance to avoid deciding on "gut feel" when the time comes.
 
 ## Watch calendar for next steps
 
-December 2026: Muse launches on smart glasses; watch whether hardware becomes a new distribution channel. January 19, 2027: Class C shares take effect; watch first-day trading volume and whether the ATM is activated. Late January 2027: Q4 earnings — the most important call of the year, as it must provide 2027 expense guidance. April 2027: Q1 earnings; watch whether depreciation growth starts to outpace revenue growth.
+December 2026: Muse launches on smart glasses — watch whether hardware becomes a new distribution channel. January 19, 2027: Class C shares take effect — watch first-day trading volume and whether the ATM is activated. Late January 2027: Q4 earnings — the most important call of the year, as it must provide 2027 expense guidance. April 2027: Q1 earnings — watch whether depreciation growth starts to outpace revenue growth.
 
-Four dates: the first two concern structure, the last two the numbers. Structure determines the story; numbers determine the price.
+The first two dates concern structure, the last two the numbers. Structure sets the narrative; numbers set the price.
 
 ## At each quarterly reconciliation, ask only three questions
 
@@ -58,9 +58,9 @@ The answers combine into only four outcomes: three point to "keep watching", one
 
 ## Sources
 
-- Meta Platforms Q3 2026 earnings: released after the close on 2026/10/21
+- Meta Platforms Q3 2026 results: due after the close on 2026/10/21
 - 21st Century Business Herald, "Meta Bets Tomorrow on Muse—Do the AI Numbers Add Up?" (October 22, 2026)
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
-- Cailianshe key takeaways from Meta's earnings call, October 21, 2026
+- Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
 - Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)

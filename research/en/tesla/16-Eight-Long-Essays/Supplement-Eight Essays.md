@@ -17,4 +17,4 @@ Work through it in this order: 01 get the classification right, 02 examine the n
 - Tesla 2026Q2 results (released after the close on 2026/07/22)
 - stockanalysis.com/stocks/tsla/financials/
 - Company delivery announcement and earnings call transcript (2026/07/22)
-- Share price vs. 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)
+- Share price vs 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)

@@ -16,7 +16,7 @@ Historical drawdowns (-38% in 2018, -40% in 2022) are public market retrospectiv
 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
-| 06/18 | The National Staff Employees Union (NSEU) began a three-day strike to press for higher performance bonuses. | Trading in a narrow range and holding above the 5-day moving average | Rigidly rising labour costs are a genuine signal, even with production unaffected |
+| 06/18 | The National Staff Employees Union (NSEU) began a three-day strike to press for higher performance bonuses. | Trading in a narrow range, holding above the 5-day moving average | Rising labour costs are a genuine signal, even if production is unaffected |
 | 07/06 | Shares hit a 52-week high of KRW 362,500, front-running Q2 guidance | — | Signal: expectations fully priced in |
 | 07/07 | Q2 preliminary guidance: operating profit KRW 89.4 trillion, above consensus | Rose on the day, gave up all gains within a week | Signal: above expectations but already priced in |
 | 07/30 | Q2 results and earnings call: HBM4 mass production confirmed, MX swings to a loss, Q3 guidance conservative | Post-earnings pullback continues; "good news fully priced in" | Key signal: the first official sign that profit has peaked |
@@ -38,21 +38,21 @@ The third was the 2 September disclosure of a 33% HBM share. This was the only e
 
 The union strike is noise, but not irrelevant noise. Production was unaffected over the three days (memory lines are highly automated) and the stock did not react; but it marks the end of Samsung's "union-free" era, and labour costs will rise rigidly. The impact will be felt in three years, not within three months.
 
-TrendForce's September 7 data is noise: it is a retrospective tally of Q2 that the market already knew from July earnings reports. Such "lagging-confirmation" data typically produces only one day of volatility and does not change the trend.
+TrendForce's September 7 data is noise: a retrospective tally of Q2 that the market already knew from July earnings reports. Such "lagging-confirmation" data typically produces only one day of volatility and does not change the trend.
 
 The +5.77% on September 21 also warrants a calmer read. There was no company-specific news that day; the entire memory sector rose, with foreign capital re-entry, short covering and quarter-end rebalancing all possible factors. A single-day surge in cyclical stocks is often a "bounce" rather than a "reversal"; the test is whether the price can hold above its moving averages for three consecutive days.
 
 ## Down 24%: valuation, not news
 
-Decompose the three-month move: earnings upgrades contributed + (profit rose), multiple compression contributed − (valuation fell). Q2 operating profit rose 1814% YoY, yet the stock fell 24%. The only explanation: the valuation de-rated from "10x mid-cycle" to "7.5x cycle peak."
+Decomposing the three-month move: earnings upgrades contributed + (profit rose), multiple compression contributed − (valuation fell). Q2 operating profit rose 1814% YoY, yet the stock fell 24%. The only explanation: the valuation de-rated from "10x mid-cycle" to "7.5x cycle peak."
 
-Is that de-rating reasonable? Versus history: in the 2018 cycle, Samsung fell 38% from its high while operating profit was still hitting new records; in the 2022 cycle it fell 40%, with the decline starting two quarters before profit peaked. This cycle's 24% drop is the shallowest of the three — a sign the market gives some credence to "structural AI memory demand."
+Is that de-rating reasonable? History says: in the 2018 cycle, Samsung fell 38% from its high while operating profit was still hitting new records; in the 2022 cycle it fell 40%, with the decline starting two quarters before profit peaked. This cycle's 24% drop is the shallowest of the three — a sign the market gives some credence to "structural AI memory demand."
 
 In other words, −24% has already priced in "the cycle will turn," but not "how deep the turn will be." If 2027 brings merely flat prices (not a decline), the current price is cheap; if prices fall 30%, there is still 30%–40% downside. That is why the position can only be 5%, not 15%.
 
 ## What to watch next: three dates
 
-Q3 preliminary guidance in early October is the first checkpoint. Consensus looks for operating profit above KRW 95 trillion. Below KRW 90 trillion would signal that price-hike pass-through has run its course, and the stock would step down again; above KRW 100 trillion would signal Q3 is still accelerating, with a near-term rebound to follow.
+Q3 preliminary guidance in early October is the first checkpoint. Consensus looks for operating profit above KRW 95 trillion; below KRW 90 trillion would signal that price-hike pass-through has run its course and the stock would step down again, while above KRW 100 trillion would signal Q3 is still accelerating, with a near-term rebound to follow.
 
 The formal Q3 report in late October is the second checkpoint. The focus is not profit but three structural data points: HBM as a share of memory revenue, whether the MX division stops losing money, and whether capex guidance is raised. A capex increase is bad news—it means more supply in 2028.
 
@@ -62,7 +62,7 @@ The HBM4E certification result in December is the third checkpoint and the most 
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

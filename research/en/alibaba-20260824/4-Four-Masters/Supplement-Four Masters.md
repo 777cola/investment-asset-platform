@@ -8,15 +8,15 @@
 
 SOTP valuation. Bear case: e-commerce 1,400×7 (RMB 0.98 trillion) + cloud 1,850×4 (0.74) + AI applications -554×1 (-0.055) = RMB 1.665 trillion → RMB 81.4/share → HKD 88. Base case: 1,590×9 (1.43) + 1,937×6 (1.16) + -554×3 (-0.166) = RMB 2.424 trillion → RMB 118.5 → HKD 129. Bull case: 1,650×10 (1.65) + 2,000×8 (1.60) + -277×1 (-0.03) = RMB 3.22 trillion → RMB 157.3 → HKD 171. Units: RMB billion, except per-share and target price. Conversion: RMB per share ÷ 0.92 = HKD. Annualised e-commerce EBITA = 397.5×4; annualised cloud revenue = 484.4×4; annualised AI application loss = 138.6×4.
 
-## Three-scenario sum-of-the-parts (SOTP) valuation, 12-month target price
+## Three-scenario sum-of-the-parts (SOTP) valuation; 12-month target price
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
 | Pessimistic | Cloud growth decelerated to 25%, customer management remains at -7% and FCF has turned negative for a second consecutive period; e-commerce trades at 7x EBITA and cloud at 4x revenue | HK$88 | -22% |
-| Neutral | Cloud sustains 40%+ growth with an 11.6% margin, e-commerce EBITA holds flat and AI application losses stop widening; e-commerce at 9x plus cloud at 6x | HK$129 | +15% |
+| Neutral | Cloud sustains 40%+ growth at an 11.6% margin, e-commerce EBITA holds flat and AI application losses stop widening; e-commerce at 9x plus cloud at 6x | HK$129 | +15% |
 | Optimistic | Cloud growth holds firm at 45% with margin up to 14%, while AI applications are set to halve losses by 2027; e-commerce trades at 10x, cloud at 8x | HK$171 | +52% |
 
-> Post-placement share count is 20.46bn; HKD 1 = RMB 0.92. Calculation notes are in this module.
+> Post-placement share count 20.46bn; HKD 1 = RMB 0.92. Calculation notes in this module.
 
 ## Duan Yongping: Has the Nature of Business Changed?
 
@@ -36,7 +36,7 @@ There is really only one question: what return will the RMB 380 billion of compu
 
 ## Munger's inversion: what would drive a further 30% de-rating?
 
-From the current HKD 112.5, three specific paths could take the stock to HKD 80. ① Cloud growth decelerates from 45% to below 25%: the multiple contracts from 6x revenue to 4x, cloud value shrinks from RMB 1.16 trillion to RMB 0.77 trillion, removing HKD 19 per share. ② Customer management revenue stays at -7%: e-commerce EBITA slides from an annualised RMB 159 billion to RMB 140 billion, the multiple compresses from 9x to 7x, removing HKD 15 per share. ③ Capex continues unabated and free cash flow stays negative for four consecutive quarters: the market reprices the business as a "heavy-asset utility" and assigns cloud 3x P/S.
+Three specific paths could take the stock from HKD 112.5 to HKD 80. ① Cloud growth decelerates from 45% to below 25%: the multiple contracts from 6x revenue to 4x, cloud value shrinks from RMB 1.16 trillion to RMB 0.77 trillion, removing HKD 19 per share. ② Customer management revenue stays at -7%: e-commerce EBITA slides from an annualised RMB 159 billion to RMB 140 billion, the multiple compresses from 9x to 7x, removing HKD 15 per share. ③ Capex continues unabated and free cash flow stays negative for four consecutive quarters: the market reprices the business as a "heavy-asset utility" and assigns cloud 3x P/S.
 
 The second scenario is already playing out—even on a like-for-like basis growth is only +1%. The first hinges on competition: Volcano Engine and Tencent Cloud are both taking share, and Huawei Cloud is more aggressive in government and enterprise. The third is a management choice, and the placement has just extended that optionality by another two years.
 

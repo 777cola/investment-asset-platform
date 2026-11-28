@@ -12,13 +12,13 @@ Sources: Microsoft FY2026Q4 earnings release and earnings call (2026/07/29); Sha
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| Azure sustains above 35% growth in each of the four quarters of FY2027 | Q4 +43%, with guidance of 45% for the next quarter in constant currency — the second consecutive quarter of acceleration | Quarterly Azure constant-currency growth | Established |
+| Azure sustains above 35% growth in each quarter of FY2027 | Q4 +43%, with guidance of 45% for the next quarter in constant currency — the second consecutive quarter of acceleration | Quarterly Azure constant-currency growth | Established |
 | Of the RMB 678 billion RPO, 30% converts to revenue within 12 months | The company disclosed a weighted term of 2.3 years, with 30% recognised within 12 months | Quarterly conversion of commercial unearned revenue | To be verified |
 | Copilot seats climb from 30 million to 60 million, with ARPU disclosure beginning | Q4 30 million (prior quarter 20 million), net additions doubled QoQ; ARPU not disclosed | Seat count, ARPU, renewal rate | Partly true |
 | Capex peaks in FY2027; free cash flow returns to growth in FY2028 | FY2027 plan of RMB 175 billion, free cash flow -23% YoY | Quarterly capital expenditure and free cash flow | Not established |
-| Cloud gross margin holds above 60% | Cloud gross margin 65%, down YoY; overall gross margin 67.2%, -1.4pct | Cloud gross margin, blended gross margin | Established, but the trend is downward |
+| Cloud gross margin holds above 60% | Cloud gross margin 65%, down YoY; total gross margin 67.2%, -1.4pct | Cloud gross margin, blended gross margin | Established, but the trend is downward |
 
-> The evidence is drawn from Microsoft's FY2026Q4 earnings release and earnings call (2026/07/29). Status assessments are subjective: Confirmed = the evidence clearly supports the hypothesis; Partially confirmed = the direction is right but key metrics are missing; Not confirmed = the evidence contradicts the hypothesis.
+> The evidence is drawn from Microsoft's FY2026Q4 earnings release and earnings call (2026/07/29). Status assessments are subjective: Confirmed = the evidence clearly supports the hypothesis; Partially confirmed = directionally right but key metrics are missing; Not confirmed = the evidence contradicts the hypothesis.
 
 ## Three things still hold: demand, orders and gross margin
 
@@ -30,7 +30,7 @@ Cloud gross margin of 65%, though down YoY, remains above 60%. With Azure's shar
 
 ## Partially holds: Copilot has volume but no pricing power
 
-30 million seats, with net new seats doubling QoQ — the volume side beat expectations. The price side, however, is a complete blank: no ARPU, no renewal rate, no disclosure of the revenue contribution from usage-based billing.
+30 million seats, with net new seats doubling QoQ — volume beat expectations. Pricing is a complete blank, however: no ARPU, no renewal rate, no disclosure of the revenue contribution from usage-based billing.
 
 At the USD 30 list price, that annualises to roughly USD 10.8 billion, or 3.3% of revenue — not enough to move the valuation, but enough to prove demand. We therefore set the status as "partially confirmed": the hypothesis was right on direction, but the validating metrics are not yet in hand. If ARPU is still undisclosed at the next earnings report, this item should be downgraded from "pending verification" to "unverifiable".
 
@@ -42,7 +42,7 @@ That assumption needs rewriting, not discarding. The revised version: capex peak
 
 ## Falsification conditions: when to abandon the thesis entirely
 
-Three triggers: cut the position if any one appears; exit fully if two appear at the same time:
+Three triggers — cut the position if any one appears; exit fully if two appear at the same time:
 
 - Azure growth below 30% for two consecutive quarters, with management attributing it to "slowing demand" rather than "capacity constraints".
 
@@ -54,18 +54,18 @@ Note: a falling share price is not a falsification condition. A 30% drop with in
 
 ## Watch calendar for next steps
 
-- Late October 2026 (FY2027Q1): Whether Azure growth is ≥40% (the first checkpoint against the 45% guidance), whether quarterly capex exceeds 45 billion, and whether Copilot seats reach 40 million.
+- Late October 2026 (FY2027Q1): Azure growth ≥40% — the first checkpoint against the 45% guidance; quarterly capex above 45 billion; Copilot seats at 40 million.
 
-- Late January 2027 (FY2027Q2): YoY depreciation growth (to judge whether the depreciation curve is steep) and whether cloud gross margin holds at 62%.
+- Late January 2027 (FY2027Q2): YoY depreciation growth, to gauge the steepness of the depreciation curve; cloud gross margin holding at 62%.
 
-- Late April 2027 (FY2027Q3): The final landing point for FY2027 capex — whether it truly comes in at 175 billion.
+- Late April 2027 (FY2027Q3): Where FY2027 capex finally lands — whether it truly comes in at 175 billion.
 
 - July 2027 (FY2027 annual report): FY2028 capex guidance — the only evidence for whether the "peak" thesis holds.
 
 ## Sources
 
-- Microsoft FY2026Q4 and full-year results, released after the market close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
+- Microsoft FY2026Q4 and full-year results, released after the close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
 - Microsoft FY2026Q4 earnings call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
-- Citi lifted its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026); the post-earnings sell-side average target sits at about USD 561
+- Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561
 - stockanalysis.com/stocks/msft/financials/ (quarterly income statement and free cash flow, through FY2026Q4); share price and 52-week range as of the 2026/07/31 close

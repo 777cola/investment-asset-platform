@@ -12,12 +12,12 @@ Scoring: six gates, each scored 0–10, with 6 or above a pass; "doubtful" count
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
-| Gate one: circle of competence | Passed | 8/10 | Search ads, AI cloud and autonomous driving are businesses with understandable models; the hard part is judging whether AI search destroys the advertising model |
-| Stage two: a good business | Does not pass | 4/10 | Advertising is high-margin and asset-light, whereas AI cloud is low-margin and asset-heavy, so the revenue mix is shifting for the worse |
-| Stage three: the moat | Questionable | 5/10 | APP MAU 604 million, but users now get information by "asking AI" rather than "searching", bypassing the moat |
-| Stage 4: Management | Through | 6/10 | Right direction, execution not slow; but buybacks total only USD 373 million year to date, and the first dividend is still to be announced |
-| Gate 5: Margin of safety | Through | 8/10 | Market cap RMB 153.0 billion against cash and investments of RMB 276.6 billion, with the stock on 0.52x PB — the core business is priced at close to zero |
-| Level six: discipline | Through | 6/10 | The buy case needs to be verifiable — advertising stops declining, cloud profit turns positive — not a macro bet on a "China internet rebound" |
+| Gate one: circle of competence | Passed | 8/10 | Search advertising, AI cloud and autonomous driving are all businesses with intelligible models; the hard part is judging whether AI search destroys the advertising model |
+| Stage two: a good business | Does not pass | 4/10 | Advertising is high-margin and asset-light; AI cloud is low-margin and asset-heavy. The revenue mix is therefore shifting for the worse. |
+| Stage three: the moat | Questionable | 5/10 | App MAU stands at 604 million, yet users increasingly get information by "asking AI" rather than "searching", bypassing the moat |
+| Stage 4: Management | Through | 6/10 | Right direction and execution is not slow, but buybacks total only USD 373 million year to date and the first dividend is still to be announced |
+| Gate 5: Margin of safety | Through | 8/10 | Market cap of RMB 153.0 billion against RMB 276.6 billion in cash and investments, with the stock on 0.52x PB — the core business is effectively priced at zero |
+| Level six: discipline | Through | 6/10 | The buy case needs to rest on verifiable catalysts — advertising declines bottoming out, cloud profitability turning positive — rather than a macro bet on a "China internet rebound" |
 | Consensus | Watch | 37/60 | Cheap assets, shrinking business. Wait for ad decline to narrow to within -10%, or for AI cloud to top RMB 10 billion in a single quarter with operating profit turning positive |
 
 > Scoring: 0–10, with 6 and above a pass; "questionable" counts as 0.5 of a criterion. A composite score of 37 maps to "Watch, await inflection point".
@@ -30,7 +30,7 @@ Baidu itself is still testing this question. AI-native marketing came in at RMB 
 
 ## Stage two: a good business — trading high gross margin for low gross margin
 
-Search advertising was once the best business on the Chinese internet: near-zero marginal cost, gross margins above 70%, almost no capex, hundreds of thousands of SME customers, prepayment, no receivables. That business is now shrinking: online marketing revenue came in at RMB 11.9 billion, -22% YoY, down from over 70% of total revenue a few years ago to 39%.
+Search advertising was once the best business on the Chinese internet: near-zero marginal cost, gross margins above 70%, almost no capex, hundreds of thousands of SME customers, prepayment, no receivables. It is now shrinking. Online marketing revenue came in at RMB 11.9 billion, -22% YoY, and its share of total revenue has fallen from over 70% a few years ago to 39%.
 
 AI cloud is picking up the slack: RMB 8.2 billion, +94% YoY, with GPU cloud +191% and +43% QoQ. The numbers look good, but the economics of cloud are entirely different — you buy cards, rent data centers and pay for power first, then sell capacity by the hour. Cost of sales this quarter was RMB 19.9 billion, +9% YoY, compressing overall gross margin to 35.4% (rough calculation: (308.07−199)/308.07). On the same RMB 100 of revenue, advertising leaves RMB 70 of gross profit; cloud gross margin is only in the 20%–30% range (rough calculation), and requires billions in capex upfront.
 
@@ -38,11 +38,11 @@ So this is not "the business got worse" — it is "the business changed, and cha
 
 ## Stage three: the moat — not breached, but bypassed
 
-Baidu still owns four assets rivals would struggle to replicate: an app gateway with 604 million MAU, two decades of accumulated Chinese search corpus and user intent data, compute supply security via Kunlun chips, and Apollo Go's footprint across 30 cities with 390 million cumulative autonomous driving kilometers.
+Baidu still owns four assets rivals would struggle to replicate: an app gateway with 604 million MAU, two decades of accumulated Chinese search corpus and user intent data, compute supply security via Kunlun chips, and Apollo Go's footprint across 30 cities with 390 million cumulative autonomous driving kilometres.
 
-The problem is that a moat is by definition "something rivals cannot get around." Today ByteDance's Doubao, Alibaba's Quark and Tencent's Yuanbao are not attacking search head-on—they are changing user habits: people ask AI directly instead of opening a search box. The riverbed remains, but the water has changed course. The 604 million MAU is real, but MAU does not equal gateway value; gateway value depends on "users arriving with intent," and intent is flowing to the chat box.
+The problem is that a moat is by definition "something rivals cannot get around." Today ByteDance's Doubao, Alibaba's Quark and Tencent's Yuanbao are not attacking search head-on—they are changing user habits: people ask AI directly instead of opening a search box. The riverbed remains, but the water has changed course. The 604 million MAU is real, but MAU does not equal gateway value; gateway value depends on users arriving with intent, and that intent is flowing to the chat box.
 
-We score it 5 rather than lower because Apollo Go is genuinely scarce: 30 cities and 34 million autonomous driving kilometers in a single quarter make it one of the broadest Robotaxi operations globally. No one can close that gap in the near term—it simply has not yet turned into profit.
+We score it 5 rather than lower because Apollo Go is genuinely scarce: 30 cities and 34 million autonomous driving kilometres in a single quarter make it one of the broadest Robotaxi operations globally. No one can close that gap in the near term—it simply has not yet turned into profit.
 
 ## Stage four: management — right direction, low returns
 
@@ -50,9 +50,9 @@ Robin Li's AI calls ran five years ahead of most peers: he founded the Institute
 
 The deduction is for capital allocation. Buybacks of USD 373 million during the year amount to less than 2% of the USD 21.5 billion market cap. The company holds RMB 276.6 billion in cash and investments, 1.8 times its market cap, yet has never paid a dividend, and the first payout remains stuck at "expected to be announced before year-end" (Hong Kong Economic Journal, 2026/11/15). Net cash above the market cap, and a company buying back less than 2% of itself — that is not conservatism, it is a choice. Management has chosen to keep the money on the balance sheet and keep investing in AI. Understandable, but it turns "cheap" into "cheap for a long time." Score: 6.
 
-## Gate 5: Margin of safety — the market is pricing the core business at close to zero
+## Gate 5: Margin of safety — the market is ascribing close to zero value to the core business
 
-This is the simplest of the three to calculate. A market cap of HKD 168 billion converts at 63.55 to roughly RMB 153 billion against RMB 276.6 billion of cash and investments, implying 0.52x PB. Even halving the RMB 276.6 billion of long-term equity investments and deducting all interest-bearing debt leaves a net amount above the current market cap—in other words, the market is ascribing zero, or even negative, value to AI cloud, search and Apollo Go.
+This is the simplest of the three to calculate. A HKD 168 billion market cap converts at 63.55 to roughly RMB 153 billion, against RMB 276.6 billion of cash and investments—implying 0.52x PB. Even halving the RMB 276.6 billion of long-term equity investments and deducting all interest-bearing debt still leaves a net amount above the current market cap—in other words, the market is ascribing zero, or even negative, value to AI cloud, search and Apollo Go.
 
 A 0.52x PB is an extreme among Hong Kong internet names. Tencent trades above 3x PB and Alibaba above 1.5x (rough calculation, based on Hong Kong quotes and the latest net assets). Baidu is not "cheaply valued"—its assets are being discounted. Score: 8.
 
@@ -60,7 +60,7 @@ One boundary condition needs stating clearly: this margin of safety holds only i
 
 ## Gate six: discipline — the buy thesis must be verifiable
 
-This test is about you, not the company. The easiest way to talk yourself into buying Baidu is the line that China ADRs have fallen for so long they must eventually rebound — a macro bet, unverifiable, and impossible to set a stop-loss against. Only two verifiable reasons exist: the YoY decline in advertising narrows to within -10%, or AI cloud quarterly revenue exceeds RMB 10 billion and segment operating profit turns positive. Both are hard metrics visible in quarterly earnings.
+This is a test of you, not of the company. The easiest way to talk yourself into buying Baidu is the line that China ADRs have fallen for so long they must eventually rebound — a macro bet, unverifiable, and impossible to set a stop-loss against. Only two verifiable reasons exist: the YoY decline in advertising narrows to within -10%, or AI cloud quarterly revenue exceeds RMB 10 billion and segment operating profit turns positive. Both are hard metrics visible in quarterly earnings.
 
 I frame these as trigger conditions, not as "long-term bullish on AI." Score 6: the discipline framework is clear, but execution is easy to break — because the stock is too cheap, and cheapness itself is the biggest temptation.
 
@@ -79,9 +79,9 @@ Disqualifier: the core business is shrinking. Online marketing has now fallen do
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

@@ -19,13 +19,13 @@ Value-chain margins at each link are industry-level estimates (rough calculation
 | Downstream: regulated power and utilities | BHE, NextEra, Duke, Southern Company | Regulated ROE 9%–11% | Weak (rates set by state commission) | BHE: RMB 1.612 billion/quarter, +8.3% |
 | Downstream: manufacturing, services and retail | Precision Castparts、Lubrizol、Clayton、McLane | Operating margin 10%–18% | Moderate (dispersed, by industry) | RMB 4.04 billion/quarter, +11.8% |
 
-> Margin ranges are order-of-magnitude estimates derived from public industry data (rough calculations) and are not precise figures for any single company; Berkshire segment data is sourced from the 2026Q3 financial report.
+> Margin ranges are order-of-magnitude estimates based on public industry data (rough calculations), not precise figures for any single company; Berkshire segment data is sourced from the 2026Q3 financial report.
 
 ## Upstream: it sells "certainty", not insurance
 
-At the top of the insurance value chain, what matters is not product design but claims-paying capacity. In a USD 50 billion catastrophe, no more than five companies worldwide can pay out in one go without affecting their ratings, and Berkshire is one of them. That gives it absolute pricing power in categories others dare not underwrite: large liability, terrorism and stadium cover.
+At the top of the insurance value chain, claims-paying capacity matters more than product design. In a USD 50 billion catastrophe, no more than five companies worldwide can pay out in one go without affecting their ratings, and Berkshire is one of them. That gives it absolute pricing power in categories others dare not underwrite: large liability, terrorism and stadium cover.
 
-Auto insurance sits at the other end. GEICO sells a standardized product, and customers compare price and claims speed with no loyalty. Here margins are being continuously compressed by Progressive's data-driven pricing, and this quarter's -45% is the evidence.
+Auto insurance sits at the other end. GEICO sells a standardized product, and customers compare price and claims speed with no loyalty. Margins here are being continuously compressed by Progressive's data-driven pricing, and this quarter's -45% is the evidence.
 
 The "upstream" therefore has to be viewed in two halves: commercial insurance is the moat, auto insurance is the battlefield. The former delivers stable but limited scale; the latter delivers large scale but thin profit.
 
@@ -39,9 +39,9 @@ The problem now is no price: RMB 377.4 billion in cash, three years without a si
 
 ## Downstream: three regulated cash-flow machines
 
-BNSF is one of two oligopolists in the western United States, with a rail network that cannot be replicated, but its freight rates are constrained by truck competition and the Surface Transportation Board. Its value lies not in growth but in "replacement cost far above book value"—building a transcontinental railroad today would cost several hundred billion dollars.
+BNSF is one of two oligopolists in the western United States, with a rail network that cannot be replicated, but truck competition and the Surface Transportation Board cap its freight rates. Its value lies not in growth but in "replacement cost far above book value": building a transcontinental railroad today would cost several hundred billion dollars.
 
-BHE is the most capital-rich player among regulated utilities, and data-center electricity demand is turning the industry from a "bond substitute" into a "utility with volume." Wildfire litigation, however, is a long-term tail risk; several cases combined could reach USD 10 billion or more.
+BHE is the most capital-rich of the regulated utilities, and data-center power demand is turning the industry from a "bond substitute" into a "utility with volume." Wildfire litigation, however, is a long-term tail risk; several cases combined could reach USD 10 billion or more.
 
 Manufacturing, services and retail is a grab bag: aerospace forgings (PCP), lubricant additives (Lubrizol), prefabricated housing (Clayton), food distribution (McLane). There is no synergy, but each piece generates cash flow, totaling RMB 4.04 billion per quarter, +11.8%.
 
@@ -54,9 +54,9 @@ The four clocks do not point in the same direction at once; combined, they produ
 ## Sources
 
 - Berkshire Hathaway Q3 2026 results and 10-Q (released November 7, 2026)
-- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion repurchased in the first three quarters)
+- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion of stock repurchased in the first three quarters)
 - Zhitong Finance, "Outperforming the S&P by 19.2 Percentage Points in One Month" (2026/11/12)
-- Securities Times / East Money: "Record Cash Plus Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
+- Securities Times / East Money: "Record Cash and Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
 - 21st Century Business Herald, "Berkshire's Latest Holdings Revealed" (2026/11/16, Q3 13F)
-- stockanalysis.com/stocks/brk.b/statistics/ (market cap USD 1.23 trillion, P/E 16.11, P/B 1.61, mid-November data)
-- Share price vs 52-week range: batchdata B9.json (close of USD 592.85 on 2026/11/16)
+- Berkshire Hathaway (BRK.B) trades on 16.11x P/E and 1.61x P/B against a USD 1.23 trillion market cap, per stockanalysis.com/stocks/brk.b/statistics/ (mid-November data)
+- Share price vs 52-week range: batchdata B9.json (close USD 592.85, 2026/11/16)

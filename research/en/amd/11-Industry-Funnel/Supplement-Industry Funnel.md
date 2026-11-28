@@ -6,9 +6,9 @@
 
 ## Notes
 
-Screening thresholds: revenue growth ≥30%, gross margin ≥45%, ROE ≥15% — the criteria this report applies to the AI compute chain, stricter than the general seven. Market caps and multiples are magnitudes as of early August 2026; all are marked "approx." except AMD. Sources: each company's latest reported quarter (NVIDIA FY2027Q1, TSMC 2026Q2, AMD 2026Q2, Broadcom FY26Q2/Q3, Marvell FY26Q2, Intel 2026Q2) and public reports.
+Screening thresholds: revenue growth ≥30%, gross margin ≥45%, ROE ≥15%. These are the criteria this report applies to the AI compute chain, stricter than the general seven. Market caps and multiples are magnitudes as of early August 2026; all are marked "approx." except AMD. Sources: each company's latest reported quarter (NVIDIA FY2027Q1, TSMC 2026Q2, AMD 2026Q2, Broadcom FY26Q2/Q3, Marvell FY26Q2, Intel 2026Q2) and public reports.
 
-## Comparison of six companies in the AI compute chain (early August 2026)
+## Comparison of six companies in the AI compute chain, early August 2026
 
 | The company | Market cap (approx.) | Revenue growth in the most recent quarter | Gross margin | PE | ROE | Initial screen |
 |---|---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Screening thresholds: revenue growth ≥30%, gross margin ≥45%, ROE ≥15% —
 | Marvell | About USD 100 billion | Approximately +40% | Approximately 60% | Approximately 35x (TTM) | 10% | ROE is merely |
 | Intel | About USD 200 billion | Low single digits | Approximately 35% | — (profit too low) | Negative | Fails all three |
 
-> Market caps and multiples are rough order-of-magnitude estimates from early August 2026, for cross-sectional comparison only and not for precise citation; the exception is AMD (USD 483.36 at the 2026/08/07 close, 1.66 billion shares). Gross margins and growth rates for Broadcom, Marvell and Intel are approximations based on publicly reported quarterly figures. ROE is on a TTM basis.
+> Market caps and multiples are approximate as of early August 2026, intended for cross-sectional comparison only rather than precise citation; the exception is AMD (USD 483.36 at the 2026/08/07 close, 1.66 billion shares). Gross margins and growth rates for Broadcom, Marvell and Intel are approximations based on publicly reported quarterly figures. ROE is on a TTM basis.
 
 ## Initial screen: three hard metrics cut the list by half
 
@@ -39,7 +39,7 @@ Forced to pick one "challenger" between AMD and Broadcom, this report picks Broa
 
 ## Why it matters: the report's actual conclusion
 
-Strictly speaking, this is not a "recommendation on AMD" but an "assessment of AMD." The conclusion: it is the most elastic name in this chain, and also the most expensive.
+Strictly speaking, this is less a "recommendation on AMD" than an "assessment of AMD." The conclusion: it is the most elastic name in this chain, and also the most expensive.
 
 If the investor's goal is "exposure to AI compute," the optimal solution is not AMD but TSMC (manufacturing monopoly + 28x) or Nvidia (ecosystem monopoly + 28x).AMD suits investors who "believe the second supplier's share will rise from 9% to 20%" — a judgment that must be verified each quarter against earnings.So the funnel's conclusion: AMD stays on the watchlist, not the buy list. Wait for its price to fall to a level where "even if share only reaches 15%, you don't lose" — below USD 350.
 
@@ -55,4 +55,4 @@ Intel is the cautionary tale in this table. It has three things AMD lacks: its o
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

@@ -6,7 +6,7 @@
 
 ## Notes
 
-Gross margin ranges are based on each company's latest 2026 filings and consensus estimates; CoWoS gross margin is not disclosed separately and is an estimate. The global semiconductor market size of roughly USD 700–800 billion and foundry's share of about 25% follow industry-agency definitions. Supply-chain value figures are qualitative judgments and have not been precisely broken down.
+Gross margin ranges draw on each company's latest 2026 filings and consensus estimates; CoWoS gross margin is not disclosed separately and is an estimate. The global semiconductor market size of roughly USD 700–800 billion, and foundry's share of about 25%, follow industry-agency definitions. Supply-chain value figures are qualitative judgments and have not been precisely broken down.
 
 ## AI chip supply chain value distribution (2026)
 
@@ -21,7 +21,7 @@ Gross margin ranges are based on each company's latest 2026 filings and consensu
 | Chip design | NVIDIA, AMD, Broadcom, Qualcomm, Apple | NVIDIA above 70% / others 50%–60% | High (NVIDIA) / Medium (others) |
 | Cloud providers and terminals | Microsoft, Amazon, Google, Meta, Apple | 30%–65% | Medium (large customer but dependent on compute supply) |
 
-> Gross margin is a range based on public filings and market estimates for 2026, not a precise figure. TSMC does not disclose advanced packaging gross margin separately; the 50% figure is a market estimate.
+> Gross margin is shown as a range, based on public filings and market estimates for 2026 rather than a precise figure. TSMC does not disclose advanced packaging gross margin separately; the 50% figure is a market estimate.
 
 ## TSMC's capacity and customers across two bottlenecks
 
@@ -42,13 +42,13 @@ Materials are a weaker lever: silicon wafers (Shin-Etsu, SUMCO), photoresist (JS
 
 ## II. Midstream: the dual stronghold of process and packaging
 
-This is TSMC's most profitable segment and the core of this report. The delivery bottleneck for AI chips was CoWoS in 2024 and 2nm capacity in 2025–2026, and both bottlenecks point to the same company. This "dual chokepoint" gives it pricing power over both upstream and downstream: upstream equipment makers need its orders, downstream design companies need its capacity.
+This is TSMC's most profitable segment and the core of this report. The delivery bottleneck for AI chips was CoWoS in 2024 and 2nm capacity in 2025–2026, and both bottlenecks point to the same company. This dual chokepoint gives TSMC pricing power over both upstream and downstream: upstream equipment makers need its orders, downstream design companies need its capacity.
 
 Technically, CoWoS stacks the GPU and HBM on the same interposer, connected by through-silicon vias. CoWoS-L uses local silicon bridges, supports larger package sizes and is key to Nvidia's Blackwell and Rubin. TSMC is the only company globally capable of mass-producing CoWoS-L; ASE and Amkor make traditional packaging and are not in the same tier.
 
 ## III. Downstream: customers are highly profitable but cannot do without it
 
-NVIDIA's gross margin exceeds 70% in fiscal 2026, making it the most profitable company in the chain. But TSMC caps its output—CoWoS allocation directly determines how much NVIDIA can ship. The relationship resembles that of a brand and its sole foundry: who holds the upper hand depends on where scarcity sits. Today scarcity sits in capacity, so TSMC holds the upper hand.
+NVIDIA's gross margin exceeds 70% in fiscal 2026, making it the most profitable company in the chain. But TSMC caps its output: CoWoS allocation directly determines how much NVIDIA can ship. The relationship resembles that between a brand and its sole foundry—who holds the upper hand depends on where scarcity sits. Today scarcity sits in capacity, so TSMC holds the upper hand.
 
 That shifts over time. Customers are cultivating second sources (Samsung, Intel) and weighing moving mature-node orders elsewhere. This will not shake TSMC's advanced-node position, but it thins the buffer in utilization—once demand turns down, customers flee faster than anyone.
 
@@ -62,19 +62,19 @@ Two of the three top signals have appeared: capex at a record high (USD 60–64 
 
 ## V. Memory: HBM is a second bottleneck, though not one TSMC manages
 
-HBM (high-bandwidth memory) accounts for a substantial share of the AI chip cost structure. In 2026, HBM supply falls short of demand, and with the market an oligopoly of SK hynix, Samsung and Micron, price increases are running at double-digit percentages. TSMC does not produce HBM, but CoWoS packaging requires HBM to be stacked with the GPU—making TSMC the largest "assembler" of HBM and an indirect beneficiary of tight HBM supply, via higher packaging value per unit.
+HBM (high-bandwidth memory) accounts for a substantial share of AI chip costs. HBM supply falls short of demand in 2026 and, with the market an oligopoly of SK hynix, Samsung and Micron, prices are rising at double-digit rates. TSMC does not produce HBM, but CoWoS packaging requires HBM to be stacked with the GPU—making TSMC the largest "assembler" of HBM and an indirect beneficiary of tight HBM supply, via higher packaging value per unit.
 
 The division of labour along the chain is clear: memory makers earn cyclical money (high price elasticity), while TSMC earns processing money (stable pricing, charged per wafer). For investors, HBM offers greater elasticity and TSMC greater certainty. The two assets have entirely different risk-return profiles and are not substitutes for each other.
 
 ## VI. Regions and customers: North America 70%, China 10%
 
-By customer headquarters: North America accounts for about 70% (Apple, Nvidia, AMD, Qualcomm, Broadcom, cloud providers), China just over 10% (advanced nodes essentially zeroed out under export controls), and the rest of Asia-Pacific plus Europe about 20% combined. This mix makes TSMC highly sensitive to US policy—tariffs, export controls and subsidy conditions each directly affect orders.
+By customer headquarters, North America accounts for about 70% (Apple, Nvidia, AMD, Qualcomm, Broadcom, cloud providers), China just over 10% (advanced nodes essentially zeroed out under export controls), and the rest of Asia-Pacific plus Europe about 20% combined. This mix leaves TSMC highly sensitive to US policy: tariffs, export controls and subsidy conditions each feed directly into orders.
 
-Node mix is the other moat: 7nm and below accounts for 77%, of which 5nm is 33% and 3nm 30%. The higher the share of advanced nodes, the harder it is to replace—it is the only foundry globally that can make them, and customers have no second option. This is the quantitative source of its bargaining power in the chain.
+Node mix is the other moat. 7nm and below accounts for 77%, of which 5nm is 33% and 3nm 30%. The higher the share of advanced nodes, the harder TSMC is to replace—it is the only foundry globally that can make them, and customers have no second option. That is the quantitative source of its bargaining power in the chain.
 
 ## Sources
 
-- TSMC Q2 2026 Earnings Conference: Presentation and Press Release (2026/07/16)
+- TSMC Q2 2026 Earnings Call: Presentation and Press Release (2026/07/16)
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)

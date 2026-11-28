@@ -6,7 +6,7 @@
 
 ## Notes
 
-This module poses hypothetical questions on Oracle, framed around the investment principles Warren Buffett has publicly articulated: stay within your circle of competence, avoid what you do not understand, seek differentiation, dare to be last to act, and do not try to time the market. The answers are not his views and do not represent any actual position or statement.
+This module poses hypothetical questions on Oracle framed around the investment principles Warren Buffett has publicly articulated: stay within your circle of competence, avoid what you do not understand, seek differentiation, dare to be last to act, and do not try to time the market. The answers are not his views and do not represent any actual position or statement.
 
 ## Q: Is this a good business?
 
@@ -16,7 +16,7 @@ Some will point to its RMB 664 billion order book. Orders are orders; business i
 
 ## Q: Will it still be around in ten years?
 
-Yes. Ten years from now the database will still be there, and banks, telecoms and governments will still be paying maintenance fees — on that I have no concern at all. The question is what will underpin its market cap in ten years. If by then it is an IDC with a software business attached, it should trade on an IDC valuation, not a software valuation.
+Yes. Ten years from now the database will still be there, and banks, telecoms and governments will still be paying maintenance fees — on that I have no concern at all. The question is what will underpin its market cap by then. If it has become an IDC with a software business attached, it should trade on an IDC valuation, not a software valuation.
 
 I am not much good at forecasting EPS ten years out. I ask only one question: in ten years, will it need to spend USD 90 billion a year just to sustain revenue? If so, it is not the company I am looking for. The answer is very likely yes, because AI compute refreshes so fast that the cards bought this year are obsolete three years later.
 
@@ -28,13 +28,13 @@ Don't do what you don't understand—that is the baseline. Not because I think i
 
 ## Q: At what price would you buy?
 
-Honestly, I probably would not buy at any price. This is not a question of price; it is a question of business model. If a business can only grow by continuously raising capital, then no matter how low its price, it is merely "cheap leverage," not a "cheap good company."
+Honestly, I probably wouldn't buy at any price. This isn't about price; it's about the business model. A business that can only grow by continuously raising capital is "cheap leverage" no matter how low the price—not a "cheap good company."
 
-If I had to name a number: I would only start working out what it is worth once its free cash flow turns positive and stays positive for several consecutive quarters. Before that, whether the price falls to 100 or 80 makes no difference to me—that is gambling, not investing. I don't gamble.
+If I had to put a number on it: I would only start working out what it's worth once free cash flow turns positive and stays positive for several consecutive quarters. Before that, whether the price falls to 100 or 80 makes no difference to me—that is gambling, not investing. I don't gamble.
 
 ## Q: What is the biggest fear
 
-I don't own it, so I'm not worried about the downside. But if I did, my biggest fear wouldn't be OpenAI cutting orders or a ratings downgrade—those are visible. It would be "invisible depreciation." The company depreciates over six years; if the actual useful life is four, it understates cost by several hundred million dollars a year, and every number on the income statement is fiction—and that only surfaces two or three years from now.
+I don't own it, so the downside doesn't worry me. If I did, my biggest fear wouldn't be OpenAI cutting orders or a ratings downgrade—those are visible. It would be "invisible depreciation." The company depreciates over six years; if the actual useful life is four, cost is understated by several hundred million dollars a year, every number on the income statement is fiction, and it only surfaces two or three years from now.
 
 Optimistic accounting assumptions are the hardest risk for investors to guard against. They don't arrive suddenly like bad news; they build slowly, then erupt all at once on some single day.
 
@@ -48,8 +48,8 @@ My approach is simple: stay away, watch, and let it prove itself. The market is 
 
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
-- Business Insider: Oracle holds capex guidance, cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion in orders, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
+- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
-- iFast research report "Oracle Downgraded to BBB-" (2026/07/29)
+- iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

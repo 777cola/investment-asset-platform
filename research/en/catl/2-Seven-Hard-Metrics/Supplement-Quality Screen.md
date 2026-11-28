@@ -20,7 +20,7 @@ The metrics apply the seven deterioration filters used throughout this series: (
 | ⑥ Long-term net margin | 15.6% (2026H1), 10%–18% over the past five years | >5% | Passed |
 | ⑦ Five-year share count dilution | About 2.4 billion shares → 4.627 billion shares, nominal +93% | <20% | However (due to the capitalization issue) |
 
-> Each figure is approximate, based on public annual and interim reports; ROE and OCF/net profit are estimated averages for 2016–2025 and are not listed year by year. See the note below for changes in share capital.
+> All figures are approximate, based on public annual and interim reports. ROE and OCF/net profit are estimated averages for 2016–2025 and are not listed year by year. Share capital changes are set out in the note below.
 
 ## Three markers of comfort: ROE, gross margin, net margin
 
@@ -42,14 +42,14 @@ So the item is "a fail in name, a pass in substance." Its value in the report is
 
 ## But is it fatal? Not fatal, but keep an eye on refinancing
 
-None of the seven, however, reaches the "business model is broken" level. Gross margin, net margin and ROE all clear the thresholds with room to spare; cash flow is thin but positive, and interest coverage is under no pressure at all. Two things genuinely need watching: first, where the money for the 764GWh of capacity under construction will come from (another equity raise would turn item 7 from "collateral damage" into "real damage"); second, the pace of the gross margin decline (below 19%, item 4 still passes, but the business's pricing power has changed in nature).
+None of the seven, however, reaches the "business model is broken" level. Gross margin, net margin and ROE all clear their thresholds with room to spare; cash flow is thin but positive, and interest coverage is under no pressure at all. Two things genuinely warrant watching: first, where the funding for the 764GWh of capacity under construction will come from (another equity raise would turn item 7 from "collateral damage" into "real damage"); second, the pace of the gross margin decline (below 19%, item 4 still passes, but the nature of the business's pricing power has changed).
 
 ## Sources
 
 - CATL 2026 Interim Report (2026/07/24)
-- CATL H1 net profit up 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
+- CATL H1 net profit rises 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
 - International Financial News, "Automakers Accelerate 'De-CATL' Shift as CATL Suffers Valuation Selloff" (2026/09/18)
-- East Money: "Stock Hits New Low for the Year as Investors 'Flee' CATL" (2026/09/15)
+- East Money: "CATL Hits New Low for the Year as Investors 'Flee'" (2026/09/15)
 - CATL Q1 2026 Report (2026/04/15)
 - Hua Chuang Securities interim review: 2026–2028 net profit of RMB 95.2/116.5/143.2bn; target price RMB 514.46 (2026/07)
 - Share price vs. 52-week range: batchdata daily data (as of the September 28, 2026 close)

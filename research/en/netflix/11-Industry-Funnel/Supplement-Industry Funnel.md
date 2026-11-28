@@ -6,7 +6,7 @@
 
 ## Notes
 
-The funnel screen is a qualitative comparison. Only Netflix uses verified 2026 financials (31.5% operating margin, FCF of USD 12 billion, Q3 buybacks of USD 4.8 billion); the 2026 figures for the other companies are unverified, so we present qualitative judgements only and leave specific values blank to avoid misleading comparisons across differing bases. Deal size and structure for Paramount's acquisition of WBD reflect public reporting as of February 2026. Basis: all share prices and per-share data in this module are on the post-split basis of the 10-for-1 split effective 2025/11/17 (pre-split equivalent price ×10; 52-week high of USD 109.35 = USD 1,093.5 pre-split).
+The funnel screen is a qualitative comparison. Netflix is the only company with verified 2026 financials (31.5% operating margin, USD 12 billion of free cash flow, USD 4.8 billion of Q3 buybacks); 2026 figures for the other companies are unverified, so we present qualitative judgements only and leave specific values blank to avoid misleading comparisons across differing bases. Deal size and structure for Paramount's acquisition of WBD reflect public reporting as of February 2026. Basis: all share prices and per-share data in this module are on the post-split basis of the 10-for-1 split effective 2025/11/17 (pre-split equivalent price ×10; 52-week high of USD 109.35 = USD 1,093.5 pre-split).
 
 ## Funnel screening of six candidates
 
@@ -16,24 +16,24 @@ The funnel screen is a qualitative comparison. Only Netflix uses verified 2026 f
 | Disney+ | Strongest IP, second in global distribution | Streaming margins in the single digits to low double digits | Group valuation dragged down by parks and cable | Eliminated: streaming margins too thin |
 | Paramount Skydance | Cinemas + streaming | Consolidation phase, profit under pressure | Acquired WBD for about USD 110 billion in February 2026, leaving debt high | Eliminated: leverage and integration risk |
 | Warner Bros. Discovery | Traditional cable + streaming | Offline declines, streaming just turned profitable | Acquired, no longer independently listed | Eliminated: target removed |
-| Amazon Prime Video | Bundled into Prime | Not disclosed separately; video profitability is not broken out | Cannot be priced separately | Eliminated: not priceable |
+| Amazon Prime Video | Bundled into Prime | Video profitability is not broken out or disclosed separately | Cannot be priced separately | Eliminated: not priceable |
 | YouTube | US viewing share 14% | High ad monetization efficiency | Part of Alphabet, not separately listed | Eliminated: not directly investable |
 
-> Netflix figures are Q3 2026 results and full-year guidance; peer comparisons are qualitative only, with no unverified 2026 financials cited. Paramount's acquisition of WBD reflects publicly reported terms as of February 2026 (about USD 110 billion, USD 31 per share).
+> Netflix figures are Q3 2026 results and full-year guidance. Peer comparisons are qualitative only; no unverified 2026 financials are cited. Paramount's acquisition of WBD reflects publicly reported terms as of February 2026 (about USD 110 billion, USD 31 per share).
 
 ## Coarse screen: three elimination lines — first cut those that cannot generate their own cash flow
 
-The first test: can it generate its own cash? The streaming business must produce positive free cash flow on its own rather than rely on cash infusions from other group businesses. On this test Disney fails outright — its streaming business has only just turned profitable, margins are thin and there is little room to raise prices (IP dependence means users leave once they finish watching).
+Test one: can it generate its own cash? Streaming must stand on its own free cash flow rather than rely on cash infusions from other group businesses. Disney fails outright: streaming has only just turned profitable, margins are thin and there is little room to raise prices — IP dependence means users churn once they finish watching.
 
-The second test: does it have global distribution? A company running streaming in only two or three markets cannot spread content costs thin enough. Paramount and WBD both have this problem: neither has the scale to support global content investment, so one chose to merge and the other chose to be acquired.
+Test two: does it have global distribution? A streamer operating in only two or three markets cannot spread content costs thin enough. Paramount and WBD share this problem: neither has the scale to support global content investment, so one chose to merge and the other chose to be acquired.
 
-The third test: is shareholder return positive? This cuts out companies that survive on equity issuance and debt. After acquiring WBD, Paramount carries high debt, and its cash flow over the next three years must go to debt repayment — buybacks are impossible.
+Test three: is shareholder return positive? This screens out companies that survive on equity issuance and debt. Post-WBD, Paramount carries high debt, and its cash flow over the next three years must go to debt repayment — buybacks are impossible.
 
 ## The four eliminated players: what killed each of them
 
-Disney: Killed by "streaming margins too thin." It owns the world's best IP, but IP cuts both ways: users come for one show, leave when it ends, and retention hinges on "waiting for the next one." That model supports only 2%–3% pricing power, versus 5%–8% for Netflix. Strong IP does not equal strong pricing power.
+Disney: Killed by "streaming margins too thin." It owns the world's best IP, but IP cuts both ways: users come for one show and leave when it ends, so retention hinges on "waiting for the next one." That model supports only 2%–3% pricing power, versus 5%–8% for Netflix. Strong IP does not equal strong pricing power.
 
-Paramount Skydance: Killed by leverage. Its roughly USD 110 billion acquisition of WBD in February 2026 piles on debt that must be repaid in coming years. Integration takes two years, leaving no spare capacity for content investment or buybacks. Bought right, but bought expensive.
+Paramount Skydance: Killed by leverage. Its roughly USD 110 billion acquisition of WBD in February 2026 piles on debt that must be repaid in coming years, and integration takes two years, leaving no spare capacity for content investment or buybacks. Bought right, but bought expensive.
 
 WBD: Killed by scale. Streaming has only just turned profitable while cable is in rapid decline—stuck in the middle. Being acquired is the best outcome it could get.
 
@@ -49,9 +49,9 @@ But note: none of the answers to "why this one" is "fastest-growing." Its growth
 
 ## Sources
 
-- Netflix Q3 2026 earnings and shareholder letter (released after the US close on October 20, 2026)
+- Netflix Q3 2026 results and shareholder letter, released after the US close on October 20, 2026
 - Netflix Q3 2026 earnings call transcript (2026/10/20)
-- Zhitong Finance: Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut (2026/10/21)
-- Netflix 10-for-1 stock split: board approval 2025/10/30, record date 2025/11/10, effective 2025/11/17 (TheStreet, Nasdaq)
+- Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut
+- Netflix 10-for-1 stock split: board approval 2025/10/30; record date 2025/11/10; effective 2025/11/17 (TheStreet, Nasdaq)
 - Netflix layoffs and restructuring: co-CEOs' internal memo, 2026/10/13, cutting roughly 6% of staff (nearly 1,000 people), per AP and SETN
-- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all on a post-split basis
+- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all post-split

@@ -20,7 +20,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 | Capital expenditure (cash) | 44,477 | 64,551 | 115,900 | +79.6% |
 | Free cash flow | 74,071 | 71,611 | 67,000 | -6.4% |
 
-> FY2024 and FY2025 are based on public filings. FY2026 revenue of RMB 331.0 billion, free cash flow of RMB 67.0 billion and cash capex of RMB 115.9 billion are taken from company disclosures. Net profit of RMB 133.7 billion is backed out from 25.8x P/E and a market cap of RMB 3.45 trillion; operating profit of RMB 149.0 billion is a rough estimate at a 45% operating margin; operating cash flow of RMB 182.9 billion is backed out from free cash flow plus capex. All three are estimates. EPS is calculated on a diluted 7.43 billion shares.
+> FY2024 and FY2025 are based on public filings. For FY2026, revenue of RMB 331.0 billion, free cash flow of RMB 67.0 billion and cash capex of RMB 115.9 billion are taken from company disclosures. Net profit of RMB 133.7 billion is derived from a 25.8x P/E and a market cap of RMB 3.45 trillion; operating profit of RMB 149.0 billion is a rough estimate assuming a 45% operating margin; operating cash flow of RMB 182.9 billion is derived from free cash flow plus capex. All three are estimates. EPS is calculated on a diluted 7.43 billion shares.
 
 ## Earnings forecast (report assumptions, USD million)
 
@@ -31,7 +31,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 | Net profit | 133,700 | 150,000 | 174,500 | Effective tax rate back to 19% |
 | Diluted EPS (USD) | 18.0 | 20.2 | 23.5 | Share capital essentially unchanged |
 | Capital expenditure (cash) | 115,900 | 175,000 | 185,000 | FY2027 company guidance RMB 175 billion |
-| Free cash flow | 67,000 | 44,500 | 70,000 | Trough in FY2027; recovery in FY2028 once depreciation peaks |
+| Free cash flow | 67,000 | 44,500 | 70,000 | Trough in FY2027, with recovery in FY2028 once depreciation peaks |
 
 > For FY2026A, revenue, capex and free cash flow are company-disclosed; all other figures are derived. The forecasts reflect my own assumptions, not company guidance or sell-side consensus.
 
@@ -43,11 +43,11 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 | Neutral | USD 23.5 | 24x | USD 564 | +21% |
 | Optimistic | USD 26.0 | 27x | USD 700 | +51% |
 
-> Current price USD 464.72 (close of 2026/07/31). The multiple sits within the company's 22–32x range over the past five years; the bear case rests on Azure growth decelerating plus depreciation pressure, the bull case on Copilot usage-based billing scaling and cloud gross margin stabilising.
+> Current price USD 464.72 (close of 2026/07/31). The multiple sits within the company's 22–32x range over the past five years. The bear case rests on Azure growth decelerating plus depreciation pressure; the bull case on Copilot usage-based billing scaling and cloud gross margin stabilising.
 
 ## Chapter 1 Company Overview
 
-Microsoft (NASDAQ: MSFT) is one of the world's largest enterprise software and cloud computing companies. FY2026 revenue was USD 331 billion, net income about USD 133.7 billion, market cap USD 3.45 trillion and P/E 25.8x (TTM). It reports three segments: Intelligent Cloud (Azure, server products, enterprise services), Productivity and Business Processes (Office 365, LinkedIn, Dynamics) and More Personal Computing (Windows, gaming, search advertising).
+Microsoft (NASDAQ: MSFT) is one of the world's largest enterprise software and cloud computing companies. FY2026 revenue was USD 331 billion, net income about USD 133.7 billion, market cap USD 3.45 trillion and P/E (TTM) 25.8x. It reports three segments: Intelligent Cloud (Azure, server products, enterprise services), Productivity and Business Processes (Office 365, LinkedIn, Dynamics) and More Personal Computing (Windows, gaming, search advertising).
 
 In FY2026Q4, Intelligent Cloud revenue was USD 39.3 billion, up 32% YoY; Microsoft Cloud totaled USD 59.3 billion, up 27% YoY, and USD 214 billion for the full year. Microsoft is the world's second-largest public cloud and the only cloud vendor that also owns an enterprise software distribution channel.
 
@@ -83,17 +83,17 @@ From the customer's perspective, what Microsoft really sells is "the choice you 
 
 FY2026Q4: revenue RMB 90.01 billion (+17.8%), gross profit RMB 60.49 billion (gross margin 67.2%, -1.4pct), operating profit RMB 40.6 billion (margin 45.1%), net income RMB 35.77 billion (+31.3%, including a RMB 3.2 billion gain on the Anthropic investment), diluted EPS USD 4.81. Excluding one-off gains, net income grew about +21% YoY.
 
-Cash flow: operating cash flow RMB 55.4 billion (+30%), cash capex RMB 35.76 billion, free cash flow RMB 19.6 billion (-23%). Full-year operating cash flow RMB 182.9 billion, capex RMB 115.9 billion, free cash flow RMB 67 billion, yield 1.94%. Operating cash flow covers net income 1.55x, so earnings are high quality; but capex/operating cash flow reached 74% (quarter) and 63% (full year), the only one of the seven hard metrics it fails.
+Cash flow: operating cash flow RMB 55.4 billion (+30%), cash capex RMB 35.76 billion, free cash flow RMB 19.6 billion (-23%). Full-year operating cash flow RMB 182.9 billion, capex RMB 115.9 billion, free cash flow RMB 67 billion, yield 1.94%. Operating cash flow covers net income 1.55x, pointing to high earnings quality; capex/operating cash flow, however, reached 74% in the quarter and 63% for the full year — the only one of the seven hard metrics it fails.
 
-Two quality issues: the effective tax rate of 17% is below the statutory 21% and unsustainable; depreciation lives were extended from 15 to 25 years, which by rough calculation cuts annual depreciation by RMB 4–5 billion, or about USD 0.5 of EPS, and the company did not quantify it.
+Two quality issues: the effective tax rate of 17% sits below the statutory 21% and is unsustainable; depreciation lives were extended from 15 to 25 years, which by rough calculation cuts annual depreciation by RMB 4–5 billion, or about USD 0.5 of EPS, and the company did not quantify it.
 
-By segment: Intelligent Cloud operating margin about 40%, Productivity and Business Processes about 55%, Personal Computing about 30%. The mix is shifting toward Intelligent Cloud, which dilutes the overall margin — a long-term trend, not quarterly noise.
+By segment: Intelligent Cloud operating margin about 40%, Productivity and Business Processes about 55%, Personal Computing about 30%. The mix is shifting toward Intelligent Cloud, diluting the overall margin — a long-term trend, not quarterly noise.
 
-Shareholder returns and financing: FY2026 shareholder returns RMB 43 billion, but capex is RMB 115.9 billion, and operating cash flow covers the gap. If FY2027 capex does reach RMB 175 billion, free cash flow will fall to RMB 44.5 billion, squeezing room for dividends and buybacks — a layer that must be factored into valuation.
+Shareholder returns and financing: FY2026 shareholder returns RMB 43 billion against capex of RMB 115.9 billion, with operating cash flow covering the gap. If FY2027 capex does reach RMB 175 billion, free cash flow will fall to RMB 44.5 billion, squeezing room for dividends and buybacks — a layer that must be factored into valuation.
 
 ## Chapter 5 Management
 
-Nadella's capital allocation track record: LinkedIn at USD 26.2 billion (2016), GitHub at USD 7.5 billion (2018), Nuance at USD 19.7 billion (2022) and Activision Blizzard at USD 68.7 billion (completed 2023). None of the four major deals has become an impairment black hole. Cumulative OpenAI investment of about USD 13 billion; following the October 2025 restructuring, a stake of about 27% and IP usage rights through 2032.
+Nadella's capital allocation record: LinkedIn at USD 26.2 billion (2016), GitHub at USD 7.5 billion (2018), Nuance at USD 19.7 billion (2022) and Activision Blizzard at USD 68.7 billion (completed 2023). None of the four major deals has turned into an impairment black hole. Cumulative OpenAI investment of about USD 13 billion; following the October 2025 restructuring, a stake of about 27% and IP usage rights through 2032.
 
 Shareholder returns: USD 43 billion for full-year FY2026 (dividends of about USD 25.8 billion, buybacks of about USD 17.2 billion, rough split). Dividends have grown every year, but buybacks look small against a USD 3.45 trillion market cap.
 
@@ -103,11 +103,11 @@ On incentives, Nadella's pay is almost entirely stock, tied to three-year shareh
 
 ## Chapter 6 Growth Drivers
 
-- Azure supply unlock: Faster capacity onboarding and higher GPU utilization lifted Azure growth from 40% to 43%, with guidance of 45% next quarter (constant currency).
+- Azure supply unlock: Faster capacity onboarding and higher GPU utilisation lifted Azure growth from 40% to 43%, with guidance of 45% for next quarter (constant currency).
 
-- Order book conversion: RPO of RMB 678 billion, up 84% YoY, 30% of which will be recognized within 12 months, implying roughly USD 203.4 billion of revenue over the next four quarters (rough calculation); still up 25% excluding OpenAI.
+- Order book conversion: RPO of RMB 678 billion, up 84% YoY, 30% of which will be recognised within 12 months, implying roughly USD 203.4 billion of revenue over the next four quarters (rough calculation); still up 25% excluding OpenAI.
 
-- Copilot penetration: 30 million seats (20 million last quarter), roughly 7.5% penetration of the more than 400 million M365 seats (rough calculation), or about USD 10.8 billion annualized at list price.
+- Copilot penetration: 30 million seats (20 million last quarter), roughly 7.5% penetration of the more than 400 million M365 seats (rough calculation), or about USD 10.8 billion annualised at list price.
 
 - AI consumption-based pricing: Usage in customer-service scenarios rose 4x QoQ; a shift from per-seat to per-seat plus consumption-based pricing would move the TAM from headcount to call volume.
 
@@ -121,7 +121,7 @@ Four main rivals. Amazon leads on scale and cost with the broadest customer base
 
 Google is the most dangerous rival. Microsoft's AI stack depends on OpenAI for models and Nvidia for chips, paying at both ends; Google pays at neither. If inference cost becomes the core competitive variable, Microsoft's structural disadvantage will become more evident each year.
 
-The second threat is open-source models, which commoditise the model layer to rock-bottom prices, leaving Azure's premium to come only from compute and compliance rather than from "exclusive models." Together these two threats are the fundamental reason Microsoft's valuation multiple cannot exceed 30x.
+The second threat is open-source models, which commoditise the model layer to rock-bottom prices and leave Azure's premium resting on compute and compliance rather than "exclusive models." Together these two threats are the fundamental reason Microsoft's valuation multiple cannot exceed 30x.
 
 Share data: Azure holds about 25% of global cloud share (rough estimate), AWS about 30% and Google about 12%. This ranking is unlikely to change within three years, but the gap is narrowing — Google's growth has outpaced Azure for four consecutive quarters.
 
@@ -149,13 +149,13 @@ FY2027E: revenue RMB 381 billion (+15%), operating profit RMB 170 billion (44.6%
 
 FY2028E: revenue RMB 438 billion (+15%), operating profit RMB 197 billion (45.0% margin; depreciation peaks while costs dilute), net income RMB 174.5 billion, EPS USD 23.5; capex RMB 185 billion, free cash flow recovering to c.RMB 70 billion.
 
-Three key assumptions: Azure growth holds above 35% in FY2027 before easing to 28%–30% in FY2028; the effective tax rate normalises to 19% from 17%; and the share count is broadly unchanged as buybacks offset option dilution. A deviation in any one of the three moves EPS by about 10%.
+Three key assumptions underpin this: Azure growth holds above 35% in FY2027 before easing to 28%–30% in FY2028; the effective tax rate normalises to 19% from 17%; and the share count is broadly unchanged as buybacks offset option dilution. A deviation in any one of the three moves EPS by about 10%.
 
 Decomposing further: if FY2028 Azure growth comes in at only 20% rather than 28%, revenue is about RMB 30 billion lower and EPS falls to around USD 21 — precisely the bear case. Valuation is clearly highly sensitive to Azure growth.
 
 ## Chapter 10 Valuation
 
-At USD 464.72, the stock trades on 25.8x FY2026, 23.0x FY2027E and 19.8x FY2028E, with P/B at 10.1x (USD 3.45 trillion ÷ equity of USD 340 billion) and P/S at 10.4x (USD 3.45 trillion ÷ USD 331 billion).
+At USD 464.72 the stock trades on 25.8x FY2026, 23.0x FY2027E and 19.8x FY2028E, with P/B at 10.1x (USD 3.45 trillion ÷ equity of USD 340 billion) and P/S at 10.4x (USD 3.45 trillion ÷ USD 331 billion).
 
 Method: we anchor on FY2028 EPS, which avoids the distortion to FY2027 profit from peak capex, and assign 24x — the lower-middle of the company's 22–32x range over the past five years. The lower-middle multiple reflects rising capital intensity, ROIC drifting from 31% to 22%, and a free cash flow yield below 2%.
 
@@ -179,18 +179,18 @@ Tracking cadence: update three numbers after each quarterly report — Azure gro
 
 ## Chapter 12 Appendix
 
-Basis of presentation: financials are GAAP; capex is on a finance-lease-inclusive basis unless stated otherwise (RMB 41.0 billion for the quarter), with a cash basis of RMB 35.76 billion (operating cash flow of RMB 55.4 billion less free cash flow of RMB 19.64 billion); free cash flow is company-defined; market cap uses USD 464.72 × about 7.42 billion shares (share count derived as market cap ÷ share price).
+Basis of presentation: financials are GAAP. Capex is on a finance-lease-inclusive basis unless stated otherwise (RMB 41.0 billion for the quarter); on a cash basis it is RMB 35.76 billion (operating cash flow of RMB 55.4 billion less free cash flow of RMB 19.64 billion). Free cash flow is company-defined. Market cap uses USD 464.72 × about 7.42 billion shares (share count derived as market cap ÷ share price).
 
 Sources: Microsoft FY2026Q4 earnings release and earnings call (2026/07/29); Shanghai Securities News, "Microsoft, Major Changes! Shares Already Up Sharply After Hours!" (2026/07/30); Zhitong Caijing conference call transcript (2026/07/30); Citi (USD 600) and Goldman Sachs (USD 640) price targets (2026/07/30–31); stockanalysis.com/stocks/msft/financials/; batchdata share price data (2026/07/31 close USD 464.72, +3.02%, 52-week high 492.02, -5.6% from the high).
 
 Disclaimer: This report is a personal research record and does not constitute investment advice. Forecasts and scenario assumptions are the author's estimates and may differ materially from actual results.
 
-Note: 52-week range USD 388.9–492.02, with the current price -5.6% from the high. Before the results the market priced 20.5x FY2027; after the results, 23x — the entire re-rating came from revised growth assumptions.
+Note: 52-week range USD 388.9–492.02, with the current price -5.6% from the high. Before the results the market priced the stock at 20.5x FY2027; after the results, 23x — the entire re-rating came from revised growth assumptions.
 
 ## Sources
 
-- Microsoft FY2026Q4 and full-year results, released after the market close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
+- Microsoft FY2026Q4 and full-year results, released after the close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
 - Microsoft FY2026Q4 earnings call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
-- Citi lifted its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026); the post-earnings sell-side average target sits at about USD 561
+- Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561
 - stockanalysis.com/stocks/msft/financials/ (quarterly income statement and free cash flow, through FY2026Q4); share price and 52-week range as of the 2026/07/31 close

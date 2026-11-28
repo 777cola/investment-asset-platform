@@ -2,7 +2,7 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion (on a rough estimate of 1.13 billion shares)
+- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
@@ -43,7 +43,7 @@ Financial data is sourced from Micron's FY26Q3 earnings release and conference c
 | Cash and investments | 30,200 | — | Total liquidity 32,200 |
 | Customer deposits (SCA) | Approximately 22,000 (committed amount) | — | Counted in contract liabilities, not revenue |
 
-> Data source: Micron FY26Q3 financial report. Customer deposits comprise cumulative cash deposits and financial commitments under 16 SCAs (about USD 22 billion); they are a balance-sheet item and do not enter current-period revenue.
+> Data source: Micron FY26Q3 results. Customer deposits comprise cumulative cash deposits and financial commitments under 16 SCAs (about USD 22 billion); they are a balance-sheet item and do not enter current-period revenue.
 
 ## Comparison of three cycle peaks (annual basis)
 
@@ -56,11 +56,11 @@ Financial data is sourced from Micron's FY26Q3 earnings release and conference c
 | Next fiscal year | FY19 revenue -23%, net profit -55% | FY23 revenue -50%, net loss of RMB 5.8 billion | Unknown |
 | Maximum drawdown from the peak share price | Approximately -40% | Approximately -50% | Unknown |
 
-> Historical data is annual (Micron financial reports by year); media retrospectives draw on 21st Century Business Herald and Nasdaq coverage of FY22/FY23. FY2026E is approximated as Q1–Q3 actuals plus the midpoint of Q4 guidance. Stock price drawdown is estimated from the earnings-season high to the subsequent trough.
+> Historical data is annual, based on Micron's financial reports by year; media retrospectives draw on 21st Century Business Herald and Nasdaq coverage of FY22/FY23. FY2026E is approximated as Q1–Q3 actuals plus the midpoint of Q4 guidance. Stock price drawdown is estimated from the earnings-season high to the subsequent trough.
 
 ## Tier-one revenue structure: flat volumes, rising prices, all four segments up together
 
-Total revenue RMB 41.456 billion, +345.7% YoY and +73.8% QoQ — the fifth consecutive record quarter and RMB 7.9 billion above the top end of guidance (RMB 33.57 billion ± 0.75 billion). Consensus ahead of the print was about RMB 35.69 billion; the actual came in 16% above it.
+Total revenue RMB 41.456 billion, +345.7% YoY and +73.8% QoQ — a fifth consecutive record quarter and RMB 7.9 billion above the top end of guidance (RMB 33.57 billion ± 0.75 billion). Consensus ahead of the print was roughly RMB 35.69 billion, so the actual beat by 16%.
 
 By product: DRAM revenue RMB 31.3 billion, 76% of total, +343% YoY and +67% QoQ; NAND revenue RMB 9.9 billion, 24% of total, +361% YoY. DRAM bit shipments rose only low single digits QoQ, with ASP up just over 60%; NAND bits rose mid single digits, with ASP up about 85%. At unchanged prices, revenue this quarter would have been only about RMB 26 billion — the extra RMB 15 billion is entirely price.
 
@@ -76,7 +76,7 @@ Q4 guidance is about 86%, only +1pct QoQ—the first guidance in this cycle in w
 
 A simple stress test: if ASPs return to 2025 levels in 2027 (about 45%–50% of current), quarterly revenue would fall to around USD 20 billion, gross margin would return to the 45%–55% range and net margin would be around 30%. That is not a disaster but a return to normal—but for a share price priced on an 84.9% gross margin, it is a disaster.
 
-## Layer three: costs and profit — how the 68% net margin is generated
+## Layer three: cost and profit — how the 68% net margin is generated
 
 Revenue growth fully diluted operating expenses. A gross margin of 84.9% and an operating margin near 75% mean sales, R&D and G&A combined account for only about 10% of revenue—in a normal year that ratio is 25%–30%. This is not better cost control; it is a bigger denominator.
 
@@ -86,9 +86,9 @@ The key watch item is not the tax rate or expenses but the 68% net margin itself
 
 One more layer: net income contains no large non-operating gains. Interest income rose on USD 30.2 billion of cash, but it is a rounding error against RMB 28.2 billion of net income; there were no asset disposals, no investment gains and no tax rebates. These are statements with clean profit sources and fragile sources.
 
-## Layer four: cash flow and balance sheet — RMB 18.3 billion of free cash flow, but at a discount
+## Layer four: cash flow and balance sheet — free cash flow of RMB 18.3 billion, albeit at a discount
 
-Operating cash flow of RMB 25.39 billion (RMB 11.9 billion last quarter, RMB 4.61 billion a year earlier), less net capex of RMB 7.084 billion, yields adjusted free cash flow of RMB 18.304 billion — a single-quarter record. Cash and investments RMB 30.2 billion; liquidity RMB 32.2 billion.
+Operating cash flow of RMB 25.39 billion (RMB 11.9 billion last quarter, RMB 4.61 billion a year earlier), less net capex of RMB 7.084 billion, gives adjusted free cash flow of RMB 18.304 billion — a single-quarter record. Cash and investments RMB 30.2 billion; liquidity RMB 32.2 billion.
 
 One cross-statement tie-out needs explaining: net profit of RMB 28.24 billion against operating cash flow of RMB 25.39 billion, a ratio of 0.90x. The gap reflects working-capital absorption — revenue up 74% QoQ, with receivables and inventory expanding in step. That is normal in a high-growth phase, not a fraud signal. Nor does it warrant a "high-quality cash flow" verdict; the real test is the next down quarter: when revenue falls 40%, does inventory turn into impairments?
 
@@ -104,7 +104,7 @@ The one difference is the SCA long-term contract. Neither of the prior two peaks
 
 ## Three things to watch most closely
 
-- Has gross margin peaked? Q4 guidance of 86% implies only +1pct QoQ; any sequential decline in 2027 would be the first hard signal that this cycle is topping out
+- Has gross margin peaked? Q4 guidance of 86% implies only +1pct QoQ, and any sequential decline in 2027 would be the first hard signal that this cycle is topping out
 
 - SCA coverage: currently about 20% (RMB 100 billion minimum revenue ÷ five years ≈ RMB 20 billion a year, against FY26 revenue of RMB 129 billion). Reaching 50% is what determines whether the valuation can re-rate from 6.5x to 10x
 
@@ -112,10 +112,10 @@ The one difference is the SCA long-term contract. Neither of the prior two peaks
 
 ## Sources
 
-- Micron FY2026 Q3 results and earnings call (after the close on 2026/06/24)
+- Micron FY2026 Q3 results and earnings call, after the close on 2026/06/24
 - Chip Insight, "Micron gross margin climbs to 85%; USD 100bn of long-term contracts locked in through 2030" (2026/06/25)
 - TrendForce: Micron fiscal Q3 revenue well above consensus (2026/06/25)
 - Jinshi Data, "After Micron Surged 226%, Wall Street Starts Reworking Its Math" (2026/09/16)
-- Counterpoint Research: Q2 2026 global HBM market share (2026/09/02)
+- Counterpoint Research: global HBM market share, Q2 2026 (2026/09/02)
 - Micron to report FY2026 fourth-quarter results on 2026/09/30 (2026/08/25)
 - Share price vs 52-week range: batchdata daily data (as of the September 25, 2026 close)

@@ -19,7 +19,7 @@ Of the three tables in this module, revenue, net profit, gross margin, EPS, cape
 | Net margin | 55.6% | 50.5% | 42.6% | +13.0pct |
 | Earnings per share (RMB) | 27.25 | 22.08 | 15.36 | +77.4% |
 
-> Revenue, net profit, gross margin and EPS are as disclosed. Gross profit and operating profit are our estimates derived from disclosed ratios. For 2025Q2, each line item is back-solved from YoY growth rates rather than reported figures.
+> Revenue, net profit, gross margin and EPS are as disclosed; gross profit and operating profit are our estimates derived from disclosed ratios. For 2025Q2, each line item is back-solved from YoY growth rates rather than reported figures.
 
 ## Cash flow and balance sheet (TWD billion, rough estimate)
 
@@ -32,7 +32,7 @@ Of the three tables in this module, revenue, net profit, gross margin, EPS, cape
 | Interest-bearing debt | Approximately 10,000 | Primarily corporate bonds, largely denominated in New Taiwan dollars and US dollars |
 | Net cash | Approximately 25,000 | No debt pressure |
 
-> All figures in this table are rough estimates, derived from the company's disclosed capex (USD 15.7 billion) and net profit, with depreciation and working capital changes assumed at historical quarterly averages. For gauging magnitude only; not a precise basis.
+> All figures are rough estimates derived from disclosed capex of USD 15.7 billion and net profit, with depreciation and working capital changes assumed at historical quarterly averages. For gauging magnitude only, not a precise basis.
 
 ## Revenue structure (as % of revenue)
 
@@ -64,9 +64,9 @@ One more detail on process economics: 2nm yields fewer good dies per wafer than 
 
 ## Layer two: gross margin — what 67.7% actually means
 
-Historical foundry gross margins: UMC 30%–35%, GlobalFoundries 25%, SMIC 20%–25%, Samsung Foundry an estimated 30%–40%. TSMC at 67.7% is more than double the industry average. The read-across: absolute pricing power over every wafer.
+Historical foundry gross margins: UMC 30%–35%, GlobalFoundries 25%, SMIC 20%–25%, Samsung Foundry an estimated 30%–40%. At 67.7%, TSMC is more than double the industry average. The read-across: absolute pricing power over every wafer.
 
-Decomposing the gross margin change: of the +9.1pct YoY, roughly 5–6pct came from pricing and product mix (a higher 3nm share), 2–3pct from fixed-cost dilution on full utilisation, and 1–2pct from FX and cost improvements (estimated). All three legs are cyclical; none is permanent.
+Decomposing the gross margin change: of the +9.1pct YoY, roughly 5–6pct came from pricing and product mix (a higher 3nm share), 2–3pct from fixed-cost dilution on full utilisation and 1–2pct from FX and cost improvements (estimated). All three legs are cyclical; none is permanent.
 
 That makes the Q3 guidance of 65%–67% more significant than it looks: not "seasonal fluctuation" but the first leg (pricing) starting to exhaust, with the second and third legs offset by the 2nm ramp.
 
@@ -74,7 +74,7 @@ The peer comparison makes it clearer: UMC about 30%, GlobalFoundries about 25%, 
 
 ## Tier 3: Costs and profit — operating margin around 57%
 
-A 67.7% gross margin less roughly 10.7pp of opex yields an operating margin of about 57%. Within opex, R&D accounts for 6%–7% (2026 R&D spending estimated at roughly TWD 250 billion) and administrative expenses about 3%. R&D intensity sits in the upper-middle range of the semiconductor industry, and in absolute terms ranks top three globally.
+A 67.7% gross margin less roughly 10.7pp of opex yields an operating margin of about 57%. Within opex, R&D accounts for 6%–7% (2026 R&D spending estimated at roughly TWD 250 billion) and administrative expenses about 3%. R&D intensity sits in the upper-middle range of the semiconductor industry and ranks top three globally in absolute terms.
 
 Net margin 55.6%, up 13.0pct YoY. That jump exceeds the +9.1pct rise in gross margin, and the gap has two sources: operating expense ratio diluted by revenue, and interest income growing with cash scale.Both are "tailwinds of a good year" and will not repeat every year.
 
@@ -92,7 +92,7 @@ A depreciation sensitivity: 2026 capex of USD 60–64 billion, depreciated over 
 
 ## The three things to watch most closely
 
-First, gross margin trajectory. The Q3 midpoint is 66%; a Q4 print below 63% would signal that 2nm dilution and overseas fab costs are weighing more heavily than guidance implies, in which case 2027 EPS estimates would need to be cut by more than 10%.
+First, the gross margin trajectory. The Q3 midpoint is 66%; a Q4 print below 63% would signal that 2nm dilution and overseas fab costs are weighing more heavily than guidance implies, in which case 2027 EPS estimates would need to be cut by more than 10%.
 
 Second, 2027 capex. Further upward revisions signal strong demand; a halt to upward revisions may mean customers are tapping the brakes. This is the most sensitive leading indicator.
 
@@ -100,7 +100,7 @@ Third, month-over-month revenue. August's RMB 514.806 billion is a record high; 
 
 ## Sources
 
-- TSMC Q2 2026 Earnings Conference: Presentation and Press Release (2026/07/16)
+- TSMC Q2 2026 Earnings Call: Presentation and Press Release (2026/07/16)
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)

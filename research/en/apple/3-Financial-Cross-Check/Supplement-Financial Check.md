@@ -6,7 +6,7 @@
 
 ## Notes
 
-Reconciliation method: for each metric, use two sources — the company's original financial report and at least one independent media/sell-side summary. Deviation = (B−A)/A; any deviation above 1% must be explained. Original financial report sources: Apple's FY2026Q3 (2026/07/30 after-hours) consolidated income statement and segment revenue table. Media sources: Wall Street CN (2026/07/30) and National Business Daily (2026/07/31). The USD 1.6 billion tax refund is a rough calculation based on EPS of USD 0.11 × 14.7 billion diluted shares; the company did not disclose this line item separately. Market cap is calculated on three share-count bases: basic 14.53 billion, diluted 14.71 billion, and shares outstanding at quarter-end 14.79 billion (rough calculation; the share capital changes table was not checked line by line).
+Reconciliation method: for each metric, cross-check two sources — the company's original financial report and at least one independent media or sell-side summary. Deviation = (B−A)/A; any deviation above 1% must be explained. Original financial report sources: Apple's FY2026Q3 (2026/07/30 after-hours) consolidated income statement and segment revenue table. Media sources: Wall Street CN (2026/07/30) and National Business Daily (2026/07/31). The USD 1.6 billion tax refund is a rough calculation based on EPS of USD 0.11 × 14.7 billion diluted shares; the company did not disclose this line item separately. Market cap is calculated on three share-count bases: basic 14.53 billion, diluted 14.71 billion, and shares outstanding at quarter-end 14.79 billion (rough calculation; the share capital changes table was not checked line by line).
 
 ## Dual-source cross-reconciliation (FY2026Q3, USD million)
 
@@ -21,19 +21,19 @@ Reconciliation method: for each metric, use two sources — the company's origin
 | Gross margin | 50.1% (company basis) | 50.06% (calculated as 54,770/109,417) | 0.04pct | Adopted 50.1%; calculated value for reference |
 | Market cap | 4.41 trillion (303.42 × 14.53 billion shares) | 4.35 trillion (on 14.71 billion diluted shares) | 1.4% | Use 4.41, noting the basic share count basis |
 
-> Source A: Apple's FY2026Q3 consolidated income statement and segment tables (2026/07/30). Source B: same-day coverage from Reuters, Wallstreetcn and National Business Daily, plus sell-side consensus. Deviation = (B−A)/A.
+> Source A: Apple FY2026Q3 consolidated income statement and segment tables (2026/07/30). Source B: same-day coverage from Reuters, Wallstreetcn and National Business Daily, plus sell-side consensus. Deviation = (B−A)/A.
 
 ## Basis gap of 1.4%: three ways to calculate share count
 
-Market cap is the only line item above 1%, for a mundane reason: Apple's share count comes in three measures—145.3 billion basic shares outstanding, 147.1 billion diluted shares, and 147.9 billion actual shares outstanding at quarter-end (including unvested RSUs). Applying the same share price to different denominators can swing market cap by USD 60 billion.
+Market cap is the only line item above 1%, for a mundane reason: Apple reports its share count three ways—145.3 billion basic shares outstanding, 147.1 billion diluted shares, and 147.9 billion actual shares outstanding at quarter-end (including unvested RSUs). Applying the same share price to different denominators can swing market cap by USD 60 billion.
 
-We use 145.3 billion shares throughout, as that is the denominator for per-share metrics and the measure most widely used by the market; the trade-off is a market cap slightly below the figures shown on some terminals.This difference does not affect any conclusion—34x or 33.6x makes no difference to the judgment of whether it is expensive.
+We use 145.3 billion shares throughout, as that is the denominator for per-share metrics and the measure most widely used by the market; the trade-off is a market cap slightly below the figures shown on some terminals. This difference does not affect any conclusion—34x or 33.6x makes no difference to the judgment of whether it is expensive.
 
-Note that the numerator and denominator of P/E must be on the same basis: if market cap is calculated on diluted shares, diluted EPS must be used; mixing the two creates a 1% valuation gap out of thin air.This report uses one consistent basis throughout: basic-share market cap of RMB 4.41 trillion ÷ TTM net profit of RMB 129.6 billion = 34.0x.
+Note that the numerator and denominator of P/E must be on the same basis: if market cap is calculated on diluted shares, diluted EPS must be used; mixing the two creates a 1% valuation gap out of thin air. This report uses one consistent basis throughout: basic-share market cap of RMB 4.41 trillion ÷ TTM net profit of RMB 129.6 billion = 34.0x.
 
 ## Two substantive expectation gaps matter more than the data deviation
 
-Services revenue of RMB 30.739 billion came in 2.0% below the RMB 31.36 billion consensus — a gap of USD 620 million. Note the magnitude: the "USD 6.2 billion below expectations" figure circulating in the market is a magnitude error that turns 620 million into 6.2 billion; this report treats it as USD 620 million. Yet even at just 2%, the nature of the miss matters: this is the first quarter in more than three years that services revenue has fallen short of expectations.
+Services revenue of RMB 30.739 billion came in 2.0% below the RMB 31.36 billion consensus — a gap of USD 620 million. The magnitude matters: the "USD 6.2 billion below expectations" figure circulating in the market is a magnitude error that turns 620 million into 6.2 billion; this report treats it as USD 620 million. Yet even at just 2%, the nature of the miss matters: this is the first quarter in more than three years that services revenue has fallen short of expectations.
 
 Greater China revenue was RMB 18.816 billion against RMB 19.58 billion expected, 3.9% below, or roughly USD 760 million. The gap itself is not large, but set beside a flattering +22.4% YoY print it is easy to overlook. The market had looked for +25% or more; the actual 22.4% shows share gains are not as fast as imagined.
 
@@ -59,8 +59,8 @@ One item cannot be cross-verified: operating cash flow. Apple does not disclose 
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

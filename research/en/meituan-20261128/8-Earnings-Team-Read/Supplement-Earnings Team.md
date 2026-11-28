@@ -6,7 +6,7 @@
 
 ## Notes
 
-This module sets out the earnings team's interpretation. Each of the four masters writes one in-depth quarterly report read focused on the 2026Q3 results, after which the editor synthesises the views and polishes them into a publishable version. Data sources match meta.json. The views in each piece are scenario projections made for this report and do not represent the masters themselves.
+This module sets out the earnings team's interpretation. Each of the four masters writes one in-depth quarterly report read focused on the 2026Q3 results; the editor then synthesises the views and polishes them into a publishable version. Data sources match meta.json. The views in each piece are scenario projections made for this report and do not represent the masters themselves.
 
 ## This module's structure: four close readings → synthesis → publishable draft
 
@@ -26,9 +26,9 @@ Six pages, one pipeline: four readers each take the same quarterly report (about
 
 ## The three synthesized conclusions
 
-Consensus one: the inflection point is real. Revenue +21.6%, net profit RMB 2.071 billion, core local commerce profitable at the operating level for two consecutive quarters and the marketing expense ratio down from 40% to 22.9% — four people reached the same conclusion from different angles.
+Consensus one: the inflection point is real. Revenue rose 21.6%, net profit reached RMB 2.071 billion, core local commerce was profitable at the operating level for a second consecutive quarter, and the marketing expense ratio fell from 40% to 22.9% — four people, four angles, one conclusion.
 
-Consensus two: profit quality is mediocre. Operating profit was only RMB 1.71 billion, a 1.5% margin, and roughly RMB 360 million of the RMB 2.071 billion net profit was non-operating. Single-quarter profit cannot be annualised: 20.71×4 = RMB 8.28 billion implies 46x, an absurd valuation.
+Consensus two: profit quality is mediocre. Operating profit was just RMB 1.71 billion, a 1.5% margin, and roughly RMB 360 million of the RMB 2.071 billion net profit was non-operating. Single-quarter profit cannot be annualised: 20.71×4 = RMB 8.28 billion implies 46x, an absurd valuation.
 
 Consensus three: capital allocation is conservative. RMB 120 billion of net cash, buybacks of just 0.4% of market cap, no dividend, and USD 1 billion committed to Brazil.
 
@@ -36,9 +36,9 @@ The first disagreement — how long profit can last (Duan Yongping optimistic, M
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

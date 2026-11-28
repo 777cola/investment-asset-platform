@@ -6,7 +6,7 @@
 
 ## Notes
 
-Comparable company data: Meta figures from its Q3 2026 earnings report; Google, Amazon and Microsoft from Everbright Securities (2026/10/30) and public market quotes from late October; Pinterest and Reddit from their respective 2026/10/28 earnings reports. Market caps are approximate; P/E is TTM. Snap has not yet reported Q3, so Q2 data is used and flagged as such.
+Comparable company data: Meta figures are from its Q3 2026 earnings report; Google, Amazon and Microsoft from Everbright Securities (2026/10/30), with public market quotes from late October; Pinterest and Reddit from their respective 2026/10/28 earnings reports. Market caps are approximate; P/E is TTM. Snap has not yet reported Q3, so Q2 data is used and flagged accordingly.
 
 ## Peer comparison (2026Q3 data; market cap and P/E as of end-October)
 
@@ -19,13 +19,13 @@ Comparable company data: Meta figures from its Q3 2026 earnings report; Google, 
 | Pinterest | — | +11.9% | Advertising +11.9% | — | — | First-round elimination |
 | Reddit | — | +53% | Advertising +53% | — | — | First-round elimination |
 
-> Meta market cap is based on USD 606.73 × 2.596 billion shares; Google, Amazon and Microsoft market caps and P/E ratios use public quotes as of end-October 2026 (East Money/Yahoo basis) and are approximate only. Revenue and advertising growth figures are cited from an Everbright Securities compilation dated 2026/10/30. Of the four major cloud players, only Microsoft generates positive free cash flow (USD 18.63 billion); the rest are negative, totaling -USD 27.31 billion. Pinterest and Reddit market caps and P/E ratios are unverified and left blank.
+> Meta’s market cap is based on USD 606.73 × 2.596 billion shares. Google, Amazon and Microsoft market caps and P/E ratios use public quotes as of end-October 2026 (East Money/Yahoo basis) and are approximate only. Revenue and advertising growth figures are cited from an Everbright Securities compilation dated 2026/10/30. Of the four major cloud players, only Microsoft generates positive free cash flow (USD 18.63 billion); the rest are negative, totaling -USD 27.31 billion. Pinterest and Reddit market caps and P/E ratios are unverified and left blank.
 
 ## Four funnel criteria: define first, then screen
 
-Set the criteria before looking at the data, otherwise it becomes "conclusion first, justification second." Four rules: first, advertising or core business must account for more than half of total revenue, so that like is compared with like; second, revenue of USD 50 billion or more a year, excluding long-tail small companies; third, advertising growth positive in the trailing four quarters, excluding those in structural decline; fourth, free cash flow must not be negative for four consecutive quarters — an exclusion criterion, not a weighted one.
+Set the criteria before looking at the data, otherwise it becomes "conclusion first, justification second." Four rules. First, advertising or the core business must account for more than half of total revenue, so that like is compared with like. Second, revenue of USD 50 billion or more a year, which excludes long-tail small companies. Third, advertising growth positive in the trailing four quarters, which excludes those in structural decline. Fourth, free cash flow must not be negative for four consecutive quarters — an exclusion criterion, not a weighted one.
 
-The fourth rule flags Meta itself — Q3 free cash flow was -USD 2.12 billion, negative for the first time and not yet "four consecutive quarters," so it stays under observation. If free cash flow remains negative through the first half of 2027, it too will be screened out by its own funnel. That is the point of discipline: the criteria apply equally to everyone.
+The fourth rule flags Meta itself — Q3 free cash flow was -USD 2.12 billion, negative for the first time and not yet "four consecutive quarters," so it stays under observation. If free cash flow remains negative through the first half of 2027, Meta too will be screened out by its own funnel. That is the point of discipline: the criteria apply equally to everyone.
 
 ## First round: start by cutting those that are "not big enough"
 
@@ -53,15 +53,15 @@ None of the three solves one problem: cash flow. So at the final step of the fun
 
 ## There is another option beyond the funnel: buy nothing
 
-The industry funnel exists to identify "the best company in this lane," not "something that must be bought." If the best one is mispriced, the right answer is to hold cash and wait, not to settle for second-best.
+The industry funnel is there to identify "the best company in this lane," not "something that must be bought." If the best one is mispriced, the right answer is to hold cash and wait, not to settle for second-best.
 
-Buy Google? 14.8x is cheap, but ad growth is only 10.6%, AI summaries are still eroding search clicks, and the 13% drop on October 29 shows the market hasn't figured it out either. Buying a "cheap but unclear" stock means trading price for certainty—that is not how value investing works.
+Buy Google? At 14.8x it looks cheap, but ad growth is only 10.6%, AI summaries are still eroding search clicks, and the 13% drop on October 29 shows the market hasn't figured it out either. Buying a "cheap but unclear" stock means trading price for certainty—that is not how value investing works.
 
 ## Sources
 
-- Meta Platforms Q3 2026 earnings: released after the close on 2026/10/21
+- Meta Platforms Q3 2026 results: due after the close on 2026/10/21
 - 21st Century Business Herald, "Meta Bets Tomorrow on Muse—Do the AI Numbers Add Up?" (October 22, 2026)
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
-- Cailianshe key takeaways from Meta's earnings call, October 21, 2026
+- Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
 - Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)

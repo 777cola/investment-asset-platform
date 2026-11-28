@@ -2,7 +2,7 @@
 
 - Research date：2026/10/02
 - Price：355.14 USD
-- Market cap：About USD 1.69 trillion (rough estimate on 4.77 billion shares)
+- Market cap：Roughly USD 1.69 trillion (based on 4.77 billion shares)
 
 ## Notes
 
@@ -14,7 +14,7 @@ Comparison table basis: Broadcom figures are FY26Q3 reported (revenue USD 29,591
 |---|---|---|---|---|---|---|
 | NVIDIA | General-purpose GPU + ecosystem | USD 100 billion-plus per quarter | Around 70% | Around 30x | Very high | Remains in the final selection: strongest ecosystem, but the most expensive valuation |
 | Broadcom | XPU + networking + software | USD 29.591 billion/quarter | 75%（Non-GAAP） | 18x（FY27） | Approximately 60% | Final selection |
-| AMD | GPU + CPU | USD 10 billion-plus per quarter | Around 50% | Around 25x | Mid | Broadcom: small share of AI accelerators and a weak software ecosystem |
+| AMD | GPU + CPU | USD 10 billion-plus per quarter | Around 50% | Around 25x | Mid | Broadcom: limited AI accelerator share and a weak software ecosystem |
 | Marvell | Custom ASIC + optical interconnect | USD 2–2.5 billion per quarter | Around 60% | Around 25x | Mid | Eliminated: one tier behind on scale and IP depth |
 | MediaTek | Smartphone SoC + TPU second supplier | NTD hundred-billion level/quarter | Around 45% | Around 15x | Mid-to-high | Eliminated: small AI exposure, second-supplier status |
 | Alchip | Design services | USD 500 million per quarter | Around 30% | Around 30x | The middle | Eliminated: project-based, no moat |
@@ -27,7 +27,7 @@ The first round screens on two things: AI revenue share and whether the moat is 
 
 AMD is out. Its MI-series AI accelerators are closing the hardware gap fast, but the software ecosystem (ROCm) still trails CUDA by a clear margin, customer migration costs are high, and its 2026 share remains in the single digits. Hardware can be caught up; ecosystems cannot.
 
-Alchip is out. It is a design services business earning NRE plus a small volume-production cut, project-based, with no customer lock-in and 30% gross margins. Such companies see orders surge in boom times and drop to zero in downturns.
+Alchip is out. A design services business earning NRE plus a small cut of volume production, it is project-based, with no customer lock-in and 30% gross margins. Such companies see orders surge in boom times and drop to zero in downturns.
 
 MediaTek is out. Its AI exposure is too small. Winning Google's TPU V80 is a positive, but as a second source its share and pricing are set by Google, and its core business remains smartphone SoCs, with limited correlation to AI compute.
 
@@ -65,5 +65,5 @@ Two risks could break that: gross margin falling below 70%, and a blow-up in fin
 - Yicai: Broadcom guides AI revenue to double for a second straight fiscal year, yet the stock closed lower (2026/09/03)
 - Sinolink Securities reiterates Buy on Broadcom (2026/09/04)
 - Understanding the AI Era: "Broadcom's AI Chip Orders Surge, So Why Does the Stock Keep Falling" (2026/09/16)
-- Securities Star, "Revenue Surges 86%, AI Revenue Up 221%, So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
+- Securities Star, "Revenue Surges 86%, AI Revenue Up 221% — So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
 - Share price vs. 52-week range: batchdata daily data (as of the October 2, 2026 close)

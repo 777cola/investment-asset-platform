@@ -6,43 +6,43 @@
 
 ## Notes
 
-The six-gate score uses the AI Berkshire pre-purchase checklist, with 6 the pass line for each gate. Financials are from CoreWeave's 2026Q3 earnings release and 10-Q (published after market close on 2026/11/10). Net debt is total debt of USD 46.873 billion less cash of about USD 5.5 billion, or about USD 41.4 billion; including operating lease liabilities, enterprise value is about USD 83.5 billion (this report uses the USD 61 billion net debt basis, including leases; see the m03 basis note). Market cap: USD 39.51 × 556.13 million shares = USD 21.98 billion.
+The six-gate score applies the AI Berkshire pre-purchase checklist, with 6 the pass line for each gate. Financials are drawn from CoreWeave's 2026Q3 earnings release and 10-Q (published after market close on 2026/11/10). Net debt is total debt of USD 46.873 billion less cash of about USD 5.5 billion, or about USD 41.4 billion; including operating lease liabilities, enterprise value is about USD 83.5 billion (this report uses the USD 61 billion net debt basis, including leases; see the m03 basis note). Market cap: USD 39.51 × 556.13 million shares = USD 21.98 billion.
 
 ## Six-gate quick screen (2026/11/20, close USD 39.51)
 
 | Checkpoint | Determination | Score | Based on |
 |---|---|---|---|
 | Gate one: circle of competence | Narrowly passed | 6/10 | Borrowing to buy GPUs, build data centres and lease them out under contract is easy to state; the hard part is judging what a GPU will be worth in three years |
-| Stage two: a good business | Fails | 3/10 | Adjusted EBITDA margin of 62% against a GAAP operating margin of just 5.7%, the gap being depreciation; net interest of RMB 84.6 million swallowed operating profit of RMB 20.7 million |
+| Stage two: a good business | Fails | 3/10 | Adjusted EBITDA margin of 62% versus a GAAP operating margin of just 5.7%, the gap reflecting depreciation; net interest of RMB 84.6 million more than absorbed operating profit of RMB 20.7 million |
 | Stage three: the moat | Fails | 3/10 | Compute is a commodity: customers can build their own capacity or switch suppliers. Microsoft is reviewing USD 80 billion of external compute and has cancelled a USD 322 million Nscale order. |
 | Stage 4: Management | Questionable | 5/10 | Delivery execution sets the industry benchmark, but with RMB 4.2 billion in convertible bonds, RMB 2.6 billion in delayed-drawdown loans and a 35 million share placement all advancing at once, the capital structure is overly aggressive |
-| Gate 5: Margin of safety | Fails to pass | 1/10 | Market cap RMB 22 billion versus RMB 46.9 billion of debt and roughly RMB 61 billion of net debt; bond yields climbed to about 15% in mid-November |
-| Level six: discipline | Fails to pass | 2/10 | The only buy case rests on "AI demand will not stop" — a narrative with no verifiable cash-flow premise |
+| Gate 5: Margin of safety | Fails to pass | 1/10 | Market cap RMB 22 billion against RMB 46.9 billion of debt and roughly RMB 61 billion of net debt, with bond yields climbing to about 15% in mid-November |
+| Level six: discipline | Fails to pass | 2/10 | The sole bull case rests on "AI demand will not stop" — a narrative with no verifiable cash-flow premise |
 | Consensus | Does not pass | 20/60 | Demand is not the problem; the balance sheet is fundamentally impaired. Until the debt issue is resolved, no price is cheap. |
 
-> Scoring: 10-point subjective score, pass mark 6; composite is the sum of six gates (60 maximum). Sources: CoreWeave 2026Q3 financial report and 10-Q (2026/11/10); batchdata closing price.
+> Scoring: subjective 10-point score, pass mark 6; composite is the sum of six gates (60 maximum). Sources: CoreWeave 2026Q3 financial report and 10-Q (2026/11/10); batchdata closing price.
 
 ## Gate one: the lease is legible; the depreciation is not
 
-A score of 6 — not because the model is hard to understand, but precisely because it is too easy to understand, which invites underestimating the risk. The business model in three sentences: sign 5-year contracts with AI labs, use those contracts to borrow from banks and bond markets, buy Nvidia cards, rent power, build data centers, then collect rent monthly. Anyone can grasp this layer.
+A score of 6 — not because the model is hard to understand, but precisely because it is too easy to understand, which invites underestimating the risk. The business model in three sentences: sign 5-year contracts with AI labs, borrow against those contracts from banks and bond markets, buy Nvidia cards, rent power, build data centers, then collect rent monthly. Anyone can grasp this layer.
 
 The real dividing line is the second-layer judgment: whether the economic life of an H100 or GB300 is 3 years or 6 years. The company depreciates over 6 years. If reality is 3–4 years — Nvidia ships a new generation every year, and Hopper rents will fall once Rubin launches — then current operating profit on the books is fictitious, and future catch-up depreciation will blow through the income statement. The useful-life assumption in the 10-Q matters more than any USD 20 billion order announcement. I cannot answer this layer, so the stock only barely passes.
 
 ## The second hurdle: 62% of EBITDA is an accounting illusion
 
-Management leaned repeatedly on adjusted EBITDA of USD 2.256 billion and a 62% margin. Yet GAAP operating margin over the same period was just 5.7% (USD 207 million / USD 3.661 billion), and depreciation accounts for the entire 57-percentage-point gap. Below the operating line, USD 846 million of net interest swallowed the USD 207 million of operating profit and left a USD 639 million shortfall, driving a net loss of USD 709 million.
+Management leaned repeatedly on adjusted EBITDA of USD 2.256 billion and a 62% margin. Yet GAAP operating margin over the same period was just 5.7% (USD 207 million / USD 3.661 billion), with depreciation accounting for the entire 57-percentage-point gap. Below the operating line, USD 846 million of net interest more than absorbed the USD 207 million of operating profit, leaving a USD 639 million shortfall and driving a net loss of USD 709 million.
 
-This is not a case of "things will be fine once scale arrives."Greater scale means more cards to buy, more debt to carry and more interest to pay. Q4 interest guidance of USD 1.05–1.15 billion is 2.8–3x this quarter's adjusted operating profit. When every extra USD 1 of revenue requires USD 2 of debt and USD 0.2 of interest, operating leverage breaks down at the interest line.
+This is not a case of "things will be fine once scale arrives." Greater scale means more cards to buy, more debt to carry and more interest to pay. Q4 interest guidance of USD 1.05–1.15 billion is 2.8–3x this quarter's adjusted operating profit. When every extra USD 1 of revenue requires USD 2 of debt and USD 0.2 of interest, operating leverage breaks down at the interest line.
 
 ## Round three: the biggest customer becomes the biggest rival
 
-Compute is a commodity. For identical GB300 racks, customers gravitate to wherever power is cheapest, PUE is lowest and energisation is fastest. CoreWeave's first-mover advantage — securing cards 9 months and power 6 months ahead of rivals — is a time window, not a structural moat.
+Compute is a commodity. For identical GB300 racks, customers go wherever power is cheapest, PUE lowest and energisation fastest. CoreWeave's first-mover advantage — securing cards 9 months and power 6 months ahead of rivals — is a time window, not a structural moat.
 
-The hardest evidence comes from the buyers themselves. On 18 November, Nadella said publicly that "selling to only one or two customers is not a business". Microsoft spent USD 45.2 billion on capex this quarter and roughly USD 170 billion for the full year, even as it was reported to be reviewing more than USD 80 billion of external AI compute commitments and to have cancelled a USD 3.22 billion Nscale order.Buyers are shifting spend from "renting" back to "building", and the spread that gets squeezed is precisely the middleman's.
+The hardest evidence comes from the buyers themselves. On 18 November, Nadella said publicly that "selling to only one or two customers is not a business". Microsoft spent USD 45.2 billion on capex this quarter and roughly USD 170 billion for the full year, even as reports emerged that it was reviewing more than USD 80 billion of external AI compute commitments and had cancelled a USD 3.22 billion Nscale order.Buyers are shifting spend from "renting" back to "building", and the spread that gets squeezed is precisely the middleman's.
 
 ## Stage four: execution A, capital structure D
 
-Management's delivery is genuinely strong: 900MW of contracted power added in the quarter, 200MW brought online, and 1.7GW of the 4.6GW contracted already running — the fastest pace among global neoclouds. A 25% price increase in July and a further 10% at quarter-end show management is willing to raise prices with customers, and that this is a seller's market.
+Management execution is genuinely strong: 900MW of contracted power added in the quarter, 200MW brought online, and 1.7GW of the 4.6GW contracted already running — the fastest pace among global neoclouds. A 25% price increase in July and a further 10% at quarter-end show management is willing to raise prices with customers, and that this is a seller's market.
 
 Yet in the same quarter the company pushed a USD 4.2 billion convertible bond and a USD 2.6 billion delayed-draw term loan, lined up a 35 million share placement, and staked its funding for the next three months on roughly USD 9 billion of customer prepayments. This is not "seizing the opportunity" — it is opening every financing channel to maximum at once. For a company with a USD 22 billion market cap, that financing density makes its dependence on the credit window survival-level. Score 5; the deductions are all in the capital structure.
 
@@ -54,13 +54,13 @@ The price signal is more direct still: yields on the 9.625% unsecured notes issu
 
 ## Level six: the buy case is a narrative, not a premise
 
-The only reason to buy CoreWeave now is a belief that AI compute demand will keep outpacing supply, so its orders will keep converting, rents won't fall and financing will always be available. None of these four can be verified from the financials; all are faith in the future.
+The only reason to buy CoreWeave now is a belief that AI compute demand will keep outpacing supply, so orders keep converting, rents hold and financing stays available. None of these four can be verified from the financials; all are faith in the future.
 
 Verifiable preconditions should look like this: free cash flow turns positive in some quarter of 2027, debt duration extends from 2 years to more than 5 years, and at least one major customer converts its "maximum commitment" into a "minimum payment guarantee." Buying before these three things happen is essentially betting on the credit market, not investing in a business.
 
 ## Veto items and items to be verified
 
-Dealbreaker: capital structure. Debt of RMB 46.87 billion at an average cost of 7.9%, with about RMB 13.4 billion maturing within two years, against quarterly free cash flow of -RMB 7.466 billion and roughly RMB 5.5 billion of cash on hand. This is not growth-stock volatility; it is a model that cannot operate without continuous refinancing. If the credit window shuts, RMB 132.5 billion of orders will not convert into a single yuan of cash.
+Dealbreaker: capital structure. The company carries RMB 46.87 billion of debt at an average cost of 7.9%, with about RMB 13.4 billion maturing within two years, against quarterly free cash flow of -RMB 7.466 billion and roughly RMB 5.5 billion of cash on hand. This is not growth-stock volatility; it is a model that cannot operate without continuous refinancing. If the credit window shuts, RMB 132.5 billion of orders will not convert into a single yuan of cash.
 
 Items to verify (in order of importance):
 - Whether management has given a quarterly path for 2027 capex guidance and the point at which free cash flow turns positive
@@ -72,12 +72,12 @@ Items to verify (in order of importance):
 ## Sources
 
 - CoreWeave Q3 2026 results and 10-Q filed after the close on 2026/11/10
-- CoreWeave's $2.1B in Customer Advances Topped Its Operating Cash Flow
+- CoreWeave's $2.1B Customer Advances Topped Its Operating Cash Flow
 
-Global Data Center Hub, 2026/11/18 — line-by-line breakdown of the 10-Q
+Global Data Center Hub, 2026/11/18 — a line-by-line breakdown of the 10-Q
 - CoreWeave 2026Q3 10-Q (filed November 10, 2026; customer concentration, debt maturities and lease liabilities)
 - Ainvest, "CoreWeave Raised Its Forecast. The Market Was Never Worried About Demand." (2026/11/09)
 - Cailianshe, "Huang Jen-hsun 'Falls From Grace': Who Gets Hurt?", 2026/11/17 — bonds enter distress territory
 - China Securities Network, "Sudden Negative News: Nvidia Falls Over 14%" (2026/11/20; Nasdaq -5.28%, Philadelphia Semiconductor Index -10.73%)
-- CoreWeave (CRWV) statistics, per stockanalysis.com/stocks/crwv/statistics/: 556.13 million shares outstanding, debt/equity 16.45, data as of mid-November
+- CoreWeave (CRWV): 556.13 million shares outstanding and debt/equity of 16.45, per stockanalysis.com/stocks/crwv/statistics/; data as of mid-November
 - Share price vs 52-week range: batchdata B9.json (close USD 39.51, 2026/11/20)

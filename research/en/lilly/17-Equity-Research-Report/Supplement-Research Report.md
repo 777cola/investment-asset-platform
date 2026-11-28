@@ -29,7 +29,7 @@
 | Neutral | USD 42 | 32x | USD 1,344 | -5% |
 | Optimistic | USD 47 | 38x | USD 1,786 | +26% |
 
-> EPS figures in this report are forecasts, not company disclosures. The target P/E references the lower half of Eli Lilly's 30–60x five-year range, discounted for remaining patent life (expiring in 2036). Current price USD 1,411.95 (close of November 9, 2026).
+> EPS figures in this report are forecasts, not company disclosures. The target P/E is set at the lower half of Eli Lilly's 30–60x five-year range, discounted for remaining patent life (expiring in 2036). Current price USD 1,411.95 (close of November 9, 2026).
 
 ## Segment revenue forecast (USD million)
 
@@ -40,7 +40,7 @@
 | Other products (oncology, immunology, neurology, etc.) | 30,200 | 31,500 | 32,500 | +4% |
 | Total | 91,500 | 108,000 | 121,000 | +18% |
 
-> Tirzepatide 2026E: RMB 43.77 billion for the first three quarters plus approximately RMB 16.2 billion in Q4. Foundayo 2026E is based on the downward-revised sell-side consensus of USD 1.3 billion (Jiemian News / Pojian Bio, 2026/11/09); other products are extrapolated from Q3 annualised, at +8.4% YoY. 2027E/2028E are forecasts of this report.
+> Tirzepatide 2026E: RMB 43.77 billion for the first three quarters plus approximately RMB 16.2 billion in Q4. Foundayo 2026E is based on downward-revised sell-side consensus of USD 1.3 billion (Jiemian News / Pojian Bio, 2026/11/09); other products are extrapolated from Q3 annualised, at +8.4% YoY. 2027E/2028E are forecasts of this report.
 
 ## I. Company Overview
 
@@ -54,7 +54,7 @@ For context, Eli Lilly's 2024 revenue was USD 45.043 billion with Non-GAAP EPS o
 
 ## II. Industry analysis
 
-Global GLP-1 is the fastest-growing major category in pharmaceutical history: in the first three quarters of 2026, tirzepatide at USD 43.768 billion and semaglutide at USD 26.864 billion combined for USD 70.6 billion. On demand, more than 100 million obese Americans meet treatment criteria but only a few million are on therapy, implying single-digit penetration; on supply, peptide manufacturing capacity is the bottleneck, and 2023–2024 saw global shortages.
+Global GLP-1 is the fastest-growing major category in pharmaceutical history: in the first three quarters of 2026, tirzepatide at USD 43.768 billion and semaglutide at USD 26.864 billion combined for USD 70.6 billion. On demand, more than 100 million obese Americans meet treatment criteria but only a few million are on therapy, implying single-digit penetration. On supply, peptide manufacturing capacity is the bottleneck, and 2023–2024 saw global shortages.
 
 2026 is the "year of oral GLP-1": oral Wegovy launched in January and Foundayo (orforglipron) was approved in April, shifting the industry from a "duopoly selling injectables" to a "duopoly selling tablets plus injectables." On policy, the November 2025 MFN agreement set the Medicare net price at USD 245 per month with a USD 50 patient out-of-pocket cap, putting prices on a one-way downward path.
 
@@ -62,7 +62,7 @@ Three policy dates matter: November 2025, the MFN agreement with the US governme
 
 ## III. Business model
 
-Business model in one sentence: collect rent on an exclusive molecule during the patent term. The same drug trades at four prices — list price USD 1,000–1,350 per month, Medicare net price USD 245, cash-pay channel USD 149, and a patient out-of-pocket cap of USD 50. Eli Lilly earns the spread between net price and cost, with a gross margin of 84.4% and a net margin of 26.4% in Q3 2026.
+Business model in one sentence: collect rent on an exclusive molecule during the patent term. The same drug trades at four prices — a list price of USD 1,000–1,350 per month, a Medicare net price of USD 245, USD 149 through the cash-pay channel, and a USD 50 patient out-of-pocket cap. Eli Lilly earns the spread between net price and cost, with a gross margin of 84.4% and a net margin of 26.4% in Q3 2026.
 
 On cost structure, Eli Lilly is pursuing vertical integration: it is building its own peptide API and fill-finish capacity (USD 27 billion announced in February 2025 to build four sites) and using LillyDirect direct sales and telehealth (partnership with Hims & Hers in November 2026) to bypass some PBMs. In Foundayo's early launch, 45% of prescriptions came from LillyDirect, 35% from telehealth and 20% from traditional pharmacies.
 
@@ -80,11 +80,11 @@ One more detail: 2026Q3 diluted EPS USD 7.22, +16% YoY, in line with net profit 
 
 ## V. Management and governance
 
-Chairman and CEO David Ricks joined Lilly in 1996 and took over in 2017, an internally grown manager. Three key decisions in his tenure—betting on the GIP/GLP-1 dual target, building USD 27 billion of capacity in-house and selling direct through LillyDirect—each took three to five years to pay off, and with hindsight all three were right.
+Chairman and CEO David Ricks joined Lilly in 1996 and took over in 2017—an internally grown manager. Three key decisions in his tenure—betting on the GIP/GLP-1 dual target, building USD 27 billion of capacity in-house and selling direct through LillyDirect—each took three to five years to pay off, and with hindsight all three were right.
 
 On capital allocation, capital goes mainly into capacity and M&A (Verve at about USD 1.3 billion and Adverum at about USD 225 million in 2025), while shareholder returns stay conservative: an annual dividend of about USD 4.5 per share, a 0.3% yield, and buybacks that only offset dilution. Governance is single-class stock with no dual voting rights. The risk is a blank succession plan: Ricks turns 60 in 2026.
 
-The M&A list deserves a closer look: Verve Therapeutics (base editing, about USD 1.3 billion) and Adverum Biotechnologies (ophthalmic gene therapy, about USD 225 million) in 2025, plus about USD 4.2 billion of acquired in-process R&D expensed in one hit in Q3 2026. Such deals are expensed in the current period and pay back three to five years later; the benefit is no goodwill buildup, the drawback is quarterly earnings distortion. The company does not disclose ROIIC for the three years after an acquisition, a governance gap.
+The M&A list deserves a closer look: Verve Therapeutics (base editing, about USD 1.3 billion) and Adverum Biotechnologies (ophthalmic gene therapy, about USD 225 million) in 2025, plus about USD 4.2 billion of acquired in-process R&D expensed in one hit in Q3 2026. Such deals are expensed in the current period and pay back three to five years later; the benefit is no goodwill buildup, the drawback is quarterly earnings distortion. The company does not disclose ROIIC for the three years after an acquisition—a governance gap.
 
 The incentive structure also merits a look: more than 80% of Ricks's pay package is stock and performance shares, and the metrics are usually revenue growth, EPS and pipeline milestones, rarely relative shareholder return. That explains why the company dares to spend USD 27 billion on capacity—revenue and share are the metrics, return on capital is not.
 
@@ -94,7 +94,7 @@ Three growth drivers, ranked by certainty. ① Penetration: more than 100 millio
 
 The downside: oral drug Foundayo posted just USD 184 million in Q3 (USD 124 million in the US), about USD 50 million below consensus, and the sell-side has cut 2026 estimates from USD 3 billion to USD 1.3 billion. Oral is the bridge for the post-2028 period, and that bridge is not yet built.
 
-The indication-expansion timeline is worth tracking: Foundayo has already shown improvement in sleep apnea, and the company says it will file for the new indication with the FDA before year-end; tirzepatide's cardiovascular benefit and metabolic fatty liver data are accumulating; beyond TRIUMPH-2 (type 2 diabetes with obesity, 20.8% weight loss at 80 weeks), retatrutide's Phase III programme has several obesity indications reading out. Selling the same molecule more than once is the most cost-effective growth in this kind of business.
+Watch the indication-expansion timeline: Foundayo has already shown improvement in sleep apnea and the company says it will file with the FDA before year-end; tirzepatide's cardiovascular benefit and metabolic fatty liver data are accumulating; beyond TRIUMPH-2 (type 2 diabetes with obesity, 20.8% weight loss at 80 weeks), several of retatrutide's Phase III obesity indications are due to read out. Selling the same molecule more than once is the most cost-effective growth in this kind of business.
 
 One contrarian angle: Eli Lilly is putting money into capacity and M&A at its most profitable moment rather than buying back stock, which is right at 48x P/E (a buyback would mean buying itself at a high price). But if growth falls below 10%, the same "invest in capacity" playbook becomes capital misallocation; whether management then pivots to buybacks is the key test of their honesty.
 
@@ -110,7 +110,7 @@ The time dimension of competition must be kept clear: injectables are "a war alr
 
 ## VIII. Risk factors
 
-Risks ranked by probability × impact.① Valuation risk (high):48.2x TTM; any quarter below expectations could trigger a 20% drawdown; annualised volatility 31.6%, implying a probability above 60% of a 20% drawdown within one year.② Payer price pressure (high):Medicare at USD 245/month, overseas pricing -29%; price cuts only go one way.③ Oral competition (medium):losing the oral market would dismantle the bridge to the post-2028 transition.
+Risks ranked by probability × impact.① Valuation risk (high):48.2x TTM; any quarter below expectations could trigger a 20% drawdown, and with annualised volatility at 31.6% the probability of a 20% drawdown within one year exceeds 60%.② Payer price pressure (high):Medicare at USD 245/month and overseas pricing -29%; price cuts only go one way.③ Oral competition (medium):losing the oral market would dismantle the bridge to the post-2028 transition.
 
 ④ Capacity impairment (medium-low):USD 27 billion of capacity may run into leftover demand growth in 2028.⑤ Patent cliff (certain but distant):US expiry in May 2036.⑥ Regulation (low):on November 9 the FDA required a NAION eye-risk warning; impact is close to zero, but it opens a gap.
 
@@ -120,9 +120,9 @@ One more structural risk: tirzepatide accounts for 65.9% of revenue, at USD 43.7
 
 ## 9. Earnings forecast
 
-Forecast assumptions: 2026 uses the midpoint of company guidance (revenue USD 91.5 billion, Non-GAAP EPS USD 35.50); 2027 revenue +18% to USD 108 billion, with tirzepatide growth slowing to 15% and Foundayo ramping to USD 4–5 billion; 2028 +15% to USD 124.2 billion. Gross margin declines each year—84.0% in 2026, 82.0% in 2027 and 79.0% in 2028—as US net prices converge toward overseas levels and depreciation rises.
+Forecast assumptions: 2026 revenue at the midpoint of company guidance (USD 91.5 billion) and Non-GAAP EPS of USD 35.50; 2027 revenue +18% to USD 108 billion, with tirzepatide growth slowing to 15% and Foundayo ramping to USD 4–5 billion; 2028 +15% to USD 124.2 billion. Gross margin declines each year—84.0% in 2026, 82.0% in 2027 and 79.0% in 2028—as US net prices converge toward overseas levels and depreciation rises.
 
-Corresponding Non-GAAP EPS: USD 35.50 in 2026, USD 42.00 in 2027 and USD 48.00 in 2028. Conservative versus sell-side—RBC raised its 2027 EPS forecast to USD 49.33 in July 2026. Two assumptions drive the gap: we see the 2027 oral ramp as slower than the sell-side expects, and gross margin declining faster.
+Corresponding Non-GAAP EPS: USD 35.50 in 2026, USD 42.00 in 2027 and USD 48.00 in 2028. Conservative versus sell-side—RBC raised its 2027 EPS forecast to USD 49.33 in July 2026. Two assumptions drive the gap: we see a slower 2027 oral ramp than the sell-side expects, and a faster decline in gross margin.
 
 Segment forecast logic: tirzepatide at USD 60 billion in 2026 (USD 43.768 billion for the first three quarters plus about USD 16.2 billion in Q4), +18% to USD 71 billion in 2027 and +13% to USD 80 billion in 2028; Foundayo at USD 1.3 billion in 2026 (consensus after sell-side cuts), USD 5.5 billion in 2027 and USD 8.5 billion in 2028; other products growing at a low +4%. The key variable is the slope of tirzepatide growth, which determines whether 2027 is +18% or +12%.
 
@@ -159,9 +159,9 @@ Assumption list (for review): ① tirzepatide growth of 18% in 2027 and 13% in 2
 ## Sources
 
 - Eli Lilly Q3 2026 earnings (released October 29, 2026)
-- Cailianshe: "Blockbuster Weight-Loss Drug Demand Surges Again; Eli Lilly Beats Consensus by a Wide Margin, Lifts Full-Year Revenue Guidance" (2026/10/29)
+- Cailianshe: Blockbuster obesity drug demand surges again; Eli Lilly beats consensus by a wide margin and lifts full-year revenue guidance (2026/10/29)
 - Zhitong Finance: Eli Lilly Q3 beats; FY revenue guidance raised to USD 91–92bn (2026/10/28)
-- PharmCube: "Lilly Delivers 39% Q3'26 Growth as Tirzepatide Approaches USD 44bn" (2026/10/30)
+- PharmCube: Lilly posts 39% Q3'26 growth as tirzepatide nears USD 44bn (2026/10/30)
 - BT Finance: "FDA Adds Warning for Eye-Disease Risk—Why Did the Weight-Loss Drug Giant Rise Against the Trend" (2026/11/11, citing the 2026/11/09 closing price of USD 1,411.95)
-- East Money page for Eli Lilly: 941 million shares outstanding; EPS (TTM) USD 29.32 (as of 2026/11/23)
+- Eli Lilly (LLY) East Money page: 941 million shares outstanding; EPS (TTM) USD 29.32 as of 2026/11/23
 - Share price vs 52-week range: batchdata daily data (as of the 2026/11/09 close)

@@ -12,13 +12,13 @@ Holds 870.6 million shares / 3.58% per the company's 2026 proxy disclosure (as o
 
 | Name | Position | Shareholding / Compensation | Resume highlights |
 |---|---|---|---|
-| Jensen Huang | Founder, President, CEO, Director | 870.6 million shares (3.58%, 2026/03/23); FY2026 compensation USD 36.34 million (base salary USD 1.49 million + stock USD 24.80 million + cash bonus USD 6.00 million + other USD 4.05 million) | Co-founded the company in 1993 with Chris Malachowsky and Curtis Priem; holds a BS from Oregon State University and an MS from Stanford University; previously at LSI Logic and AMD |
+| Jensen Huang | Founder, President, CEO, Director | 870.6 million shares (3.58%, 2026/03/23); FY2026 compensation USD 36.34 million, comprising base salary USD 1.49 million, stock USD 24.80 million, cash bonus USD 6.00 million and other USD 4.05 million | Co-founded the company in 1993 with Chris Malachowsky and Curtis Priem. Holds a BS from Oregon State University and an MS from Stanford University; previously at LSI Logic and AMD |
 | Colette Kress | Executive Vice President, CFO | Not separately disclosed | Joined in 2013; previously held senior finance roles at Cisco and Microsoft; leads guidance and off-balance-sheet metrics on quarterly earnings calls |
-| Jay Puri | Executive Vice President of Global Operations | Not separately disclosed | Oversees the global sales and operations organisation and serves as the company's second public face |
+| Jay Puri | Executive Vice President of Global Operations | Not separately disclosed | Runs the global sales and operations organisation and acts as the company's second public face |
 | Ian Buck | Head of Accelerated Computing | Not separately disclosed | Early CUDA proponent; joined in 2004 with PeakStream |
-| Board of Directors | No chairman (Chair vacant) | — | Board leadership rotates among independent directors; Jensen Huang is the sole executive director |
+| Board of Directors | No chairman (Chair vacant) | — | Board leadership rotates among the independent directors, with Jensen Huang the sole executive director |
 
-> Shareholding and compensation data are drawn from Nvidia's 2026 annual meeting proxy statement (holdings as of 2026/03/23) and media reports; where executive compensation is not separately disclosed, this report does not estimate it. The company has had no chairman role since 2024, with an independent director presiding over the board.
+> Shareholding and compensation data are drawn from Nvidia's 2026 annual meeting proxy statement (holdings as of 2026/03/23) and from media reports; where executive compensation is not separately disclosed, we do not estimate it. Nvidia has had no chairman role since 2024, with an independent director presiding over the board.
 
 ## Capital allocation: three data points for A and one new data point
 
@@ -38,15 +38,15 @@ Now what is present: three structural flaws.
 
 First, no chairman. The company has had no chairman since 2024, with independent directors taking turns presiding over the board. The official rationale is "avoiding concentration of power"; the practical effect is that Jensen Huang, as the sole executive director, has no peer counterweight on the board.
 
-Second, no public succession plan. The company has no COO and no clear number two. CFO Colette Kress is the only near-term successor, but her background is finance, not product. For a company that depends on an architecture roadmap, this is not an ideal backup.
+Second, no public succession plan. There is no COO and no clear number two. CFO Colette Kress is the only near-term successor, but her background is finance, not product. For a company that depends on an architecture roadmap, this is not an ideal backup.
 
 Third, family presence. Huang's children work at the company (in Omniverse and robotics-related teams respectively), rare among large Silicon Valley firms. This is not a violation, but it adds a layer of explanation cost to a "merit-first" hiring culture.
 
 One more external pressure: on June 11, 2026, Huang is due to testify at a Senate hearing on chip export compliance at Senator Warren's invitation; on June 5, the day the news broke, the stock fell more than 6%. The China business is no longer just a commercial issue — it is a political one.
 
-## Incentive structure: is he on the same side as shareholders?
+## Incentive structure: is he aligned with shareholders?
 
-Jensen Huang's total FY2026 compensation was USD 36.34 million, down 27% from USD 49.90 million the prior year, comprising USD 24.80 million in stock awards and USD 6.00 million in cash bonus. Against a USD 5.33 trillion market cap, that is negligible.
+Jensen Huang's total FY2026 compensation was USD 36.34 million, down 27% from USD 49.90 million the prior year, comprising USD 24.80 million in stock awards and a USD 6.00 million cash bonus. Against a USD 5.33 trillion market cap, that is negligible.
 
 The real incentive is ownership: 870.6 million shares × USD 220.78 ≈ USD 192.2 billion, the overwhelming majority of his personal wealth. Nvidia has a single class of stock and no dual-class AB structure, so his voting power aligns with his economic interest—the best feature of Nvidia's governance structure, and stronger than at many tech companies.
 
@@ -54,7 +54,7 @@ It also means his wealth is highly concentrated in one stock, and that stock's v
 
 ## Succession: the question that most needs an answer within five years
 
-Jensen Huang was born in 1963 and turns 63 in 2026. On his current energy, another five years is not in doubt. But investors need to ask: if he were gone tomorrow, what happens to the company?
+Jensen Huang was born in 1963 and turns 63 in 2026. On current form, another five years looks assured. But investors should ask: if he were gone tomorrow, what happens to the company?
 
 Today, nobody knows. There is no public succession plan, no designated number two, and no board transition mechanism beyond a lead independent director. For a USD 5.33 trillion company, this is the single biggest key-man risk, and it appears in no financial report.
 
@@ -67,6 +67,6 @@ My approach: price this risk into position sizing, not valuation. The 8% positio
 - NVIDIA FY2027 Q2 results and business update (released after the US close on 2026/08/26)
 - Jiemian News, "NVIDIA FY2027 Q2: The AI Capex Cycle Has Not Peaked, but It Has Become More Expensive" (2026/08/27)
 - AAStocks earnings snapshot (2026/08/26): Q2 revenue USD 96.2 billion, adjusted EPS USD 2.22, gross margin 75%
-- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion; data center USD 75.2 billion
+- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion, data center USD 75.2 billion
 - Share price vs 52-week range: daily data as of the August 31, 2026 close (52-week high USD 235.74, low USD 165.17)
 - Total shares 24.15 billion; market cap per financecharts.com and market data terminals (late August 2026)

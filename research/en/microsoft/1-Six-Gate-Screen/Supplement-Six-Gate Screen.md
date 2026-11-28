@@ -6,7 +6,7 @@
 
 ## Notes
 
-Data sources: Microsoft FY2026Q4 and full-year results (after market close on 2026/07/29); earnings call transcript (2026/07/29); Shanghai Securities News, "Microsoft, Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance conference call minutes (2026/07/30); Citi and Goldman Sachs target price revisions (2026/07/30–31); stockanalysis.com/stocks/msft/financials/; share price and 52-week range as of the 2026/07/31 close. Calculations: share count USD 3.45 trillion ÷ 464.72 = 7.42 billion shares (back-solved); FY2026 net income USD 3.45 trillion ÷ 25.8 = USD 133.7 billion (back-solved); FY2026 free cash flow yield 670 ÷ 34,500 = 1.94%; the USD 4–5 billion impact from the depreciation change is a rough estimate assuming affected assets account for half the depreciation base, as the company did not quantify it separately; capex intensity 41,000 ÷ 55,400 = 74%. Ratings, grades and underlying workpapers are consistent.
+Sources: Microsoft FY2026Q4 and full-year results (released after the 2026/07/29 close); earnings call transcript (2026/07/29); Shanghai Securities News, "Microsoft, Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance conference call minutes (2026/07/30); Citi and Goldman Sachs target price revisions (2026/07/30–31); stockanalysis.com/stocks/msft/financials/; share price and 52-week range as of the 2026/07/31 close. Calculations: share count back-solved as USD 3.45 trillion ÷ 464.72 = 7.42 billion shares; FY2026 net income back-solved as USD 3.45 trillion ÷ 25.8 = USD 133.7 billion; FY2026 free cash flow yield 670 ÷ 34,500 = 1.94%; the USD 4–5 billion impact from the depreciation change is a rough estimate assuming affected assets account for half the depreciation base, since the company did not quantify it separately; capex intensity 41,000 ÷ 55,400 = 74%. Ratings, grades and underlying workpapers are consistent.
 
 ## Six-gate score (10 points each, 60 total)
 
@@ -14,11 +14,11 @@ Data sources: Microsoft FY2026Q4 and full-year results (after market close on 20
 |---|---|---|---|
 | Gate one: circle of competence | Through | 9/10 | Selling subscriptions (M365), compute (Azure) and seats (Copilot): a revenue mix that is decomposable and predictable |
 | Stage two: a good business | Through | 9/10 | Gross margin 67.2%, operating margin 45.1%, advance-payment model. The flaw: it increasingly resembles a heavy-asset company |
-| Stage three: the moat | Passed | 9/10 | Identity, compliance, audit and document-format lock-in across four layers, with migration costs measured in years; Azure competes on capacity and compliance credentials |
+| Stage three: the moat | Passed | 9/10 | Identity, compliance, audit and document-format lock-in span four layers, with migration costs measured in years; Azure competes on capacity and compliance credentials |
 | Level four: management | Through | 8/10 | Nadella has turned AI from narrative into revenue; the blemish is the change in depreciation life from 15 to 25 years |
 | Stage five: margin of safety | Narrowly passed | 6/10 | 23x FY2027, 1.9% free cash flow yield; Neutral USD 564 implies only 21% upside to the current price |
-| Level six: discipline | Passed | 7/10 | The buy case rests on three verifiable premises: Azure growth, RPO conversion and Copilot seats |
-| Comprehensive | Buy | 48/60 | High scores in the first four hurdles and a pass in the last two; build the position in three tranches and double down if it falls back below 430 |
+| Level six: discipline | Passed | 7/10 | The buy case rests on three verifiable premises: Azure growth, RPO conversion and Copilot seats. |
+| Comprehensive | Buy | 48/60 | High scores on the first four hurdles and a pass on the last two; build in three tranches and double down on a pullback below 430 |
 
 > Scores use the working-paper basis. Market cap of USD 3.45 trillion = USD 464.72 × about 7.42 billion shares (rough calculation; shares outstanding back-solved as market cap ÷ share price). The 25.8x is on an FY2026 GAAP net profit basis, with FY2026 net profit of about USD 133.7 billion (back-solved as 3.45 trillion ÷ 25.8).
 
@@ -38,9 +38,9 @@ The deduction relates to one item: the depreciation life was extended from 15 ye
 
 Score: 8. Capable enough, transparency discounted, but not enough to warrant a veto.
 
-## Gate Five: margin-of-safety math hinges on cash flow, not P/E
+## Gate Five: margin of safety rests on cash flow, not P/E
 
-At 25.8x TTM against 18% revenue growth and over 20% EPS growth, the PEG is roughly 1.2 — expensive by 2020 standards, mid-range against Microsoft's own 22–32x band over the past five years. The real issue is not the P/E but cash: FY2026 free cash flow of USD 67 billion on a USD 3.45 trillion market cap, a 1.94% yield, with quarterly capex of USD 41 billion, +70% YoY, and free cash flow of USD 19.6 billion, -23% YoY.
+At 25.8x TTM against 18% revenue growth and over 20% EPS growth, the PEG is roughly 1.2 — expensive by 2020 standards, mid-range versus Microsoft's own 22–32x band over the past five years. The real issue is not the P/E but cash: FY2026 free cash flow of USD 67 billion on a USD 3.45 trillion market cap, a 1.94% yield, with quarterly capex of USD 41 billion, +70% YoY, and free cash flow of USD 19.6 billion, -23% YoY.
 
 In other words, you are buying rising profit alongside shrinking cash. That is normal in a capex upcycle, but it caps the valuation: until capex peaks, Microsoft's cash flow cannot support a multiple above 30x. The base case of USD 564 (FY2028 EPS 23.5 × 24x) implies just 21% upside from the current USD 464.72; the bear case of USD 400 is -14%, a reward-to-risk ratio of 1.5:1. That is enough for a company this certain, but not enough to build the full position in one go. Score 6, a marginal pass.
 
@@ -52,14 +52,14 @@ All three can be reconciled quarterly, which is Microsoft's biggest advantage: i
 
 ## Beyond the six gates: two things easily overlooked
 
-First, RPO quality matters more than the headline number. RPO stands at RMB 678 billion, up 84% YoY, but only +25% excluding OpenAI. Non-frontier-model customers are providing a floor, yet OpenAI alone accounts for a large chunk of the increment. Weighted duration is 2.3 years, with only 30% recognised within 12 months—the order book is not revenue, it is a commitment.
+First, RPO quality matters more than the headline number. RPO stands at RMB 678 billion, up 84% YoY, but only +25% excluding OpenAI. Non-frontier-model customers provide a floor, yet OpenAI alone accounts for a large chunk of the increment. Weighted duration is 2.3 years, with only 30% recognised within 12 months—the order book is not revenue, it is a commitment.
 
 Second, the counterparty on the other side of capex is shifting. Microsoft plans to invest USD 175 billion in FY2027, equivalent to 53% of full-year FY2026 revenue. Amazon and Google are doing the same, and Oracle is taking OpenAI orders to grab capacity. The three no longer compete on whose technology is better, but on whose money is cheaper and whose power arrives sooner. This layer of competition does not show up in the financials.
 
 ## Sources
 
-- Microsoft FY2026Q4 and full-year results, released after the market close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
+- Microsoft FY2026Q4 and full-year results, released after the close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
 - Microsoft FY2026Q4 earnings call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
-- Citi lifted its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026); the post-earnings sell-side average target sits at about USD 561
+- Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561
 - stockanalysis.com/stocks/msft/financials/ (quarterly income statement and free cash flow, through FY2026Q4); share price and 52-week range as of the 2026/07/31 close

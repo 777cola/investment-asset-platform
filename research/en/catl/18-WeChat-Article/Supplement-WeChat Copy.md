@@ -10,7 +10,7 @@ Data sources: CATL 2026 interim report (2026/07/24), Q1 report (2026/04/15), pol
 
 ## I. First, what I did
 
-CATL closed at RMB 291.99 on September 28, down 0.51% to a 52-week low. The stock is down 36.3% from RMB 458.60 in February, and across A+H shares RMB 770 billion of market value has been wiped out.
+CATL closed at RMB 291.99 on September 28, down 0.51% to a 52-week low. The stock is down 36.3% from RMB 458.60 in February, and RMB 770 billion of market value has been wiped out across the A+H shares.
 
 I bought my first tranche at this level, one-third of my planned position. Not much, because I know I don't know where the bottom is.
 
@@ -18,13 +18,13 @@ Before buying, I went through the interim report three times. The conclusion is 
 
 ## II. How good was the interim report
 
-1H revenue RMB 276.92 billion, +54.8% YoY; net profit attributable to shareholders RMB 43.28 billion, +42.0% YoY — equivalent to RMB 240 million earned per day.
+1H revenue RMB 276.92 billion, +54.8% YoY, with net profit attributable to shareholders of RMB 43.28 billion, +42.0% YoY — equivalent to RMB 240 million earned per day.
 
 Power battery revenue RMB 192.13 billion, +46%; energy storage revenue RMB 53.26 billion, +87.5%, growing at twice the pace of power batteries. Overseas revenue RMB 87.13 billion, +42.4%, with gross margin of 29.97%, 8.8pp above domestic.
 
 Global power battery share 40.2%; domestic passenger vehicle installation share 46.7%; NCM domestic market share above 75%. First-half output 498GWh with capacity utilisation of 94.86% — lines are running full, not idle.
 
-Yet the stock price is hitting new lows — what I mean by "fundamentals intact, expectations broken."
+Yet the stock is hitting new lows — what I mean by "fundamentals intact, expectations broken."
 
 ## III. What Is the Market Actually Selling?
 
@@ -42,7 +42,7 @@ Sizing it: first-half battery revenue was RMB 245.386 billion, or RMB 490.8 bill
 
 Overseas gross margin 29.97%.
 
-In plain terms, the same battery cell earns nearly half again as much gross profit in Europe as it does at home: domestic gross margin is roughly 21.2% versus 29.97% overseas.
+Put simply, the same battery cell earns nearly half again as much gross profit in Europe as it does at home: domestic gross margin is roughly 21.2% versus 29.97% overseas.
 
 That is the real gap between CATL and second-tier makers. Second-tier players can fight price wars in China, but they cannot get into Europe's automotive-grade supply chain. The Hungary plant starts production this year, with its initial 40GWh already fully booked; Indonesia begins mass production by year-end; the Stellantis joint venture in Spain is advancing.
 
@@ -64,7 +64,7 @@ The first third of the position has already been bought.
 
 When the Q3 report lands in late October, watch two numbers: whether single-quarter net profit holds 25% YoY, and whether domestic passenger-vehicle share holds 44%. If both hold, add the second tranche. If share falls below 40%, or power-battery gross margin drops below 19%, cut half the position—these two conditions are the foundation of the thesis; if the foundation cracks, walk away, regardless of the share price at the time.
 
-If it rises above RMB 450 (18x 2027), halve the position. A manufacturer should not command 18x.
+Above RMB 450 (18x 2027), halve the position. A manufacturer should not command 18x.
 
 One honest note to close: this is not a bottom-fishing story. CATL will not return to 40x; it will be a 15–20x manufacturing leader going forward. What you earn from owning it is profit growth, not multiple re-rating. Be clear on that before deciding whether to buy.
 
@@ -83,9 +83,9 @@ None of these three can be verified in advance, so position sizing is the only l
 ## Sources
 
 - CATL 2026 Interim Report (2026/07/24)
-- CATL H1 net profit up 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
+- CATL H1 net profit rises 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
 - International Financial News, "Automakers Accelerate 'De-CATL' Shift as CATL Suffers Valuation Selloff" (2026/09/18)
-- East Money: "Stock Hits New Low for the Year as Investors 'Flee' CATL" (2026/09/15)
+- East Money: "CATL Hits New Low for the Year as Investors 'Flee'" (2026/09/15)
 - CATL Q1 2026 Report (2026/04/15)
 - Hua Chuang Securities interim review: 2026–2028 net profit of RMB 95.2/116.5/143.2bn; target price RMB 514.46 (2026/07)
 - Share price vs. 52-week range: batchdata daily data (as of the September 28, 2026 close)

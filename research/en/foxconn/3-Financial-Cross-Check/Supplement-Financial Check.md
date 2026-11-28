@@ -6,7 +6,7 @@
 
 ## Notes
 
-Deviation = |A−B|/A. Q3 total of 946.5 + 921.8 + 1,158.6 = 3,026.9 (TWD bn), in line with the announced 3,026.9. H1 EPS = 3.56 + 4.27 = TWD 7.83; implied H2 = 19.06 − 7.83 = TWD 11.23; Q3 EPS of roughly 3,026.9 × 2.37% / 14.06 ≈ TWD 5.1 (on 14.06bn shares). Market cap = TWD 239.5 × 14.06bn shares = TWD 3,367.4bn, or TWD 3.37tn. All EPS estimates are sell-side models, not company guidance.
+Deviation = |A−B|/A. Q3 revenue of 946.5 + 921.8 + 1,158.6 = TWD 3,026.9bn, in line with the announced TWD 3,026.9bn. H1 EPS = 3.56 + 4.27 = TWD 7.83, implying H2 EPS of 19.06 − 7.83 = TWD 11.23; Q3 EPS is roughly TWD 5.1 (3,026.9 × 2.37% / 14.06, on 14.06bn shares). Market cap = TWD 239.5 × 14.06bn shares = TWD 3,367.4bn, or TWD 3.37tn. All EPS estimates are sell-side models, not company guidance.
 
 ## Core figures cross-checked against two sources (as of October 19, 2026)
 
@@ -31,7 +31,7 @@ The two foreign brokers' EPS estimates differ by RMB 0.02 (19.06 vs 19.04; 22.52
 
 ## Deviation one: AI server revenue — a 30% gap is not a calculation error
 
-Management guides to "multiple growth for the full year, exceeding a trillion," while sell-side models sit at about 1.4 trillion — a 30% gap. Revenue recognition explains it: in rack-level business, booking high-priced components such as GPUs and HBM gross on a buy-and-sell basis inflates revenue several-fold, whereas under consignment, where the customer supplies the materials, only processing fees are recognised. The same shipment can differ by a factor of two between the two methods. Management did not specify on the earnings call which basis its AI server revenue uses, so the figure is not comparable across companies.
+Management guides to "multiple growth for the full year, exceeding a trillion," against sell-side models of about 1.4 trillion — a 30% gap. Revenue recognition explains the difference: in rack-level business, booking high-priced components such as GPUs and HBM gross on a buy-and-sell basis inflates revenue several-fold, whereas under consignment, where the customer supplies the materials, only processing fees are recognised. The same shipment can differ by a factor of two between the two methods. Management did not specify on the earnings call which basis its AI server revenue uses, so the figure is not comparable across companies.
 
 The fix is simple: write only "multiple growth" and "cloud and networking products account for more than 40% of revenue (rough calculation)" throughout, and cite no absolute AI server revenue figure. Where a sense of scale is needed, use verifiable proxies — total quarterly revenue of 3.03 trillion and single-month September revenue of 1.16 trillion, breaching the trillion mark. Both are statutory disclosures and cannot be argued away.
 
@@ -43,7 +43,7 @@ The same calculation yields a checkpoint: H2 EPS of RMB 11.23 requires an H2 net
 
 ## Final adopted basis
 
-Revenue, gross margin, operating margin and EPS are company-disclosed; 2026E/2027E EPS are taken from foreign-brokerage models and labelled "sell-side estimates, not company guidance". Market cap is RMB 239.5 × about 14.06 billion shares = TWD 3.37 trillion, consistent with the working papers. PB is roughly 1.5x on 2026Q2 equity attributable to the parent.EV/EBITDA is not used — Foxconn's depreciation lives and lease treatment are opaque, and the EV-based error exceeds the P/E-based error.
+Revenue, gross margin, operating margin and EPS are company-disclosed. 2026E/2027E EPS are drawn from foreign-brokerage models and labelled "sell-side estimates, not company guidance". Market cap is RMB 239.5 × about 14.06 billion shares = TWD 3.37 trillion, consistent with the working papers. PB is roughly 1.5x on 2026Q2 equity attributable to the parent.EV/EBITDA is not used: Foxconn's depreciation lives and lease treatment are opaque, and the EV-based error exceeds the P/E-based error.
 
 Two further disciplines apply. First, no absolute figures are given other than "AI server revenue share". Second, all cash-flow statements give direction only ("negative", "under pressure") rather than amounts, because the earnings call did not break them out and any specific number would be fabricated.
 

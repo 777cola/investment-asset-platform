@@ -6,19 +6,19 @@
 
 ## Notes
 
-① Correlation: the Pearson correlation of daily returns between Palantir and Broadcom is 0.246 over 62 trading days (2026/07/07–10/02) and 0.193 with Alphabet over 43 trading days (2026/08/03–10/02). Data from batchdata daily bars. ② Implied share price from P/S: 6.162 billion × 30 ÷ 2.41 billion shares = USD 76.7 (rounded to 80); × 20 ÷ 2.41 = USD 51.1 (rounded to 55). ③ "Expected value of a 1% position −0.34%" = 3% × 1% − 37% × 1% = −0.34% (rough estimate). ④ Annualised volatility of 60% is a rough estimate derived from three-month daily volatility, not a precise calculation.
+① Correlation: Palantir's daily-return correlation with Broadcom is 0.246 over 62 trading days (2026/07/07–10/02) and 0.193 with Alphabet over 43 trading days (2026/08/03–10/02). Data from batchdata daily bars. ② Implied share price from P/S: 6.162 billion × 30 ÷ 2.41 billion shares = USD 76.7 (rounded to 80); × 20 ÷ 2.41 = USD 51.1 (rounded to 55). ③ "Expected value of a 1% position −0.34%" = 3% × 1% − 37% × 1% = −0.34% (rough estimate). ④ Annualised volatility of 60% is a rough estimate derived from three-month daily volatility, not a precise calculation.
 
 ## Position versus price
 
 | Scenario | Corresponding share price | Recommended position | Rationale |
 |---|---|---|---|
 | Current (PS 74x) | USD 189 | 0% | Neutral scenario −37%, risk-reward inverted |
-| Already held (low cost) | — | ≤2% | Trim to a size that no longer affects the portfolio; retain a tracking position |
+| Already held (low cost) | — | ≤2% | Trim the position to a size that no longer affects the portfolio, retaining a tracking position |
 | PS 40x | About USD 102 | 0–1% | Still above neutral valuation; tracking position only |
 | PS 30x | Around USD 80 | 3% (initial position) | Near the neutral scenario, the risk-reward turns positive |
 | PS 20x | About USD 55 | 5% (cap) | Near the pessimistic scenario, margin of safety emerges |
 
-> PS-implied share price = TTM revenue of USD 6.162 billion × target multiple ÷ 2.41 billion shares (rough calculation; TTM revenue is independent of the share price). Position size is shown as a percentage of the equity portfolio, excluding cash.
+> PS-implied share price = TTM revenue of USD 6.162 billion × target multiple ÷ 2.41 billion shares (rough calculation; TTM revenue does not depend on the share price). Position size is shown as a percentage of the equity portfolio, excluding cash.
 
 ## Why 0%, not "try a small position"
 
@@ -60,9 +60,9 @@ Price decides only "whether to buy," not "whether to sell." That division of lab
 
 ## Correlation: low on a daily basis, high in the tails
 
-On daily returns from 2026/07/07–10/02, Palantir's correlation with Broadcom is 0.25 and with Alphabet 0.19 (43 trading-day sample). That looks low and suggests diversification.
+On daily returns from 2026/07/07–10/02, Palantir's correlation with Broadcom is 0.25 and with Alphabet 0.19 (43 trading-day sample) — low enough to suggest diversification.
 
-It is an illusion. Low daily correlation does not mean low tail correlation. The risk is not that Palantir moves in lockstep with AI hardware, but that high-multiple assets are sold off together when the AI narrative as a whole retreats. On such days, correlation jumps above 0.8 in an instant.
+That is an illusion. Low daily correlation does not mean low tail correlation. The risk is not that Palantir moves in lockstep with AI hardware, but that high-multiple assets are sold off together when the AI narrative as a whole retreats; on such days, correlation jumps above 0.8 in an instant.
 
 Portfolio-level rules should therefore be set by narrative exposure, not by correlation coefficient: AI-related holdings (compute, cloud, applications) combined must not exceed 25% of the portfolio, of which the high-multiple portion (PS>20x) must not exceed 8%. Palantir falls in the latter bucket; even a 5% position uses up most of that slot.
 
@@ -70,6 +70,6 @@ Portfolio-level rules should therefore be set by narrative exposure, not by corr
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR) quote and share data from stockanalysis.com/stocks/pltr/, with market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers, of which 870 were commercial, for 2026Q2 (reported August 31, 2026)
+- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
+- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
 - Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)

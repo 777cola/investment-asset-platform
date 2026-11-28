@@ -6,7 +6,7 @@
 
 ## Notes
 
-This module runs to 5 pages covering business, financials, industry, risk and summary. Customer mix, market share and risk probabilities are estimates, flagged as such throughout. Sources: AMD 2026Q2 results and earnings call (2026/08/04), NVIDIA FY2027Q1 results (2026/05/20), batchdata daily line (2026/08/07).
+This module runs to 5 pages, covering business, financials, industry, risk and summary. Customer mix, market share and risk probabilities are estimates and are flagged as such throughout. Sources: AMD 2026Q2 results and earnings call (2026/08/04), NVIDIA FY2027Q1 results (2026/05/20), batchdata daily line (2026/08/07).
 
 ## How to read this report
 
@@ -20,4 +20,4 @@ Every percentage, amount and customer name is sourced from public materials; est
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

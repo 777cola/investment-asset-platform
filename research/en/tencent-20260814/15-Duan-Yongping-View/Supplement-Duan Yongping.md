@@ -10,7 +10,7 @@ This Q&A applies Duan Yongping's publicly stated investment framework — busine
 
 ## Question 1: Is this a good business?
 
-Good. Gross margin 57.8%, net profit of RMB 56 billion in a single quarter, 1.439 billion users — if that isn't good, what is? And it doesn't live off one product: advertising, games and payments give it three legs. If one gives out, two remain.
+Good? Gross margin of 57.8%, net profit of RMB 56 billion in a single quarter and 1.439 billion users — by what measure is that not good? Nor does it live off one product: advertising, games and payments give it three legs. If one gives out, two remain.
 
 Look closer, though: it is spending heavily right now. Capex of RMB 52.784 billion in one quarter, a quarter of revenue. Whether that money turns into assets or into expenses, nobody can say today. A good business does not mean the money is being spent wisely — those are two separate things.
 
@@ -18,7 +18,7 @@ Look closer, though: it is spending heavily right now. Capex of RMB 52.784 billi
 
 It will. Ask yourself: will Chinese people still be using WeChat in ten years? I think so. Replacing WeChat would mean migrating your contacts, groups, payments, mini programs and your employer's WeCom all at once. Who would do that? Something with no reason to happen will not happen.
 
-But "still there" and "good" are two different things. In ten years it may still be around, but growing only 5%, which makes it a utility, and a 12x PE would be fair. So I don't much care whether it is still there in ten years; I care whether it can still raise prices in ten years. Only pricing power makes a good business; merely surviving makes infrastructure.
+But "still there" and "good" are two different things. In ten years it may still be around, but growing only 5%, which makes it a utility, and a 12x P/E would be fair. So I don't much care whether it is still there in ten years; I care whether it can still raise prices in ten years. Only pricing power makes a good business; merely surviving makes infrastructure.
 
 ## Question three: Can you understand it?
 
@@ -34,9 +34,9 @@ But I wouldn't buy it all at once. Why? Because I don't know whether that capex 
 
 ## Question 5: What worries you most?
 
-My biggest fear is that it pours every yuan it earns into a business I don't understand, and gets addicted to doing so. RMB 200 billion a year, and three years of that is RMB 600 billion. If the AI side still cannot report revenue on a standalone basis three years from now, that RMB 600 billion turns into depreciation and impairment, and whether profit can withstand that is anyone's guess.
+My biggest fear is that it pours every yuan it earns into a business I don't understand and gets addicted to doing so. RMB 200 billion a year, and three years of that is RMB 600 billion. If the AI side still cannot report revenue on a standalone basis three years from now, that RMB 600 billion turns into depreciation and impairment, and whether profit can withstand that is anyone's guess.
 
-My second fear is that it sharply raises ad load to save money. That is squeezing out the last copper coin: short-term profit looks good, but users leave over the long run. Tencent hasn't done this in the past decade, and I hope it keeps not doing it.
+My second fear is that it sharply raises ad load to save money — squeezing out the last copper coin. Short-term profit looks good, but users leave over the long run. Tencent hasn't done this in the past decade, and I hope it keeps not doing it.
 
 What I don't fear is the share price falling. A fall is better; I can buy more. What I fear is the business deteriorating — that is the real loss.
 
@@ -58,7 +58,7 @@ The dividend does not worry me. HKD 5.30 per share, a 1.2% yield—neither high 
 
 Tencent — not because it is the best. ByteDance is not listed on the HKEX, so it cannot be bought; Alibaba is stronger in cloud but has more to explain than Tencent; NetEase has high gross margins but no growth; Meituan is still fighting.
 
-The reason to buy Tencent is that it requires the least explanation.1.4 billion people use it, advertising is rising, gross margins are expanding, management is buying back stock — all of it visible. I am not paying for the invisible part (AI); if it succeeds, I count that as a bonus.
+The reason to buy Tencent is that it requires the least explanation. 1.4 billion people use it, advertising is rising, gross margins are expanding, management is buying back stock — all of it visible. I am not paying for the invisible part (AI); if it succeeds, I count that as a bonus.
 
 That is enough. In investing, what you earn comes from the part you understand, not the part you guessed right.
 

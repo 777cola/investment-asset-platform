@@ -14,17 +14,17 @@ Score in line with the working papers (43/60; six gates 9/7/8/7/6/6). Financials
 |---|---|---|---|
 | Gate one: circle of competence | Passed | 9/10 | Food delivery, in-store and instant retail: three businesses that can be explained in half an hour. The hard part is judging when subsidies end—an industry question. |
 | Stage two: a good business | Through | 7/10 | Steady-state unit economics are excellent — core local commerce operating margin reached 20.9% in 2024 — but scale effects have geographic limits and are repeatedly taxed by rider costs |
-| Stage three: the moat | Through | 8/10 | 6 million riders, 8 million merchants and delivery density across 2,800 counties and cities — yet it lost 14 percentage points of share in a year |
-| Stage 4: Management | Passed | 7/10 | When subsidies peaked, it defended UE over order volume and kept AI investment restrained; overseas expansion is now the new capital drain |
+| Stage three: the moat | Through | 8/10 | 6 million riders, 8 million merchants and delivery density across 2,800 counties and cities — yet it shed 14 percentage points of share in a year |
+| Stage 4: Management | Passed | 7/10 | When subsidies peaked, Meituan defended UE at the expense of order volume and kept AI investment restrained. Overseas expansion is now the new capital drain. |
 | Level five: margin of safety | Narrowly passed | 6/10 | After deducting roughly RMB 120 billion of net cash, 2027 normalised profit implies 11–13x — though "normalised" is itself an assumption |
 | Level six: discipline | Through | 6/10 | Buy premise verifiable within three months: Q3 core local commerce operating profit of no less than RMB 2 billion |
 | Comprehensive | Buy (small position) | 43/60 | The inflection point is real; the slope depends on the competition. Build positions in tranches and hold back capital for worse prices. |
 
-> Data source: Meituan 2026 interim results announcement, released after market close on 2026/08/28; share price and market cap as of HKEX close on 2026/08/28 (6.175 billion shares). All scores in this report are assigned on a 60-point scale.
+> Data source: Meituan 2026 interim results announcement, released after market close on 2026/08/28; share price and market cap as of HKEX close on 2026/08/28 (6.175 billion shares). All scores in this report use a 60-point scale.
 
 ## Gate 1: Circle of competence (9/10, pass)
 
-Meituan's revenue rests on just two legs: Core Local Commerce at RMB 71.53 billion and New Initiatives at RMB 33.11 billion, for a total of RMB 104.64 billion in 2026Q2. Core Local Commerce breaks into three blocks — delivery services at RMB 26.78 billion (+13.1%), merchant services at RMB 39.60 billion (+4.0%), and product sales of about RMB 5.15 billion (derived by subtracting the first two from segment revenue, +78.9% YoY, mainly self-operated categories such as pharmaceuticals and liquor). New Initiatives spans grocery retail (Xiaoxiang Supermarket across 68 cities, 40 Happy Monkey stores, Kuailv) plus overseas Keeta.Reading the financials comes down to three lines: delivery services revenue, merchant services revenue and Core Local Commerce operating profit.
+Meituan's revenue rests on just two legs: Core Local Commerce at RMB 71.53 billion and New Initiatives at RMB 33.11 billion, for a total of RMB 104.64 billion in 2026Q2. Core Local Commerce splits into three blocks — delivery services at RMB 26.78 billion (+13.1%), merchant services at RMB 39.60 billion (+4.0%), and product sales of about RMB 5.15 billion (derived by subtracting the first two from segment revenue, +78.9% YoY, mainly self-operated categories such as pharmaceuticals and liquor). New Initiatives spans grocery retail (Xiaoxiang Supermarket across 68 cities, 40 Happy Monkey stores, Kuailv) plus overseas Keeta.Reading the financials comes down to three lines: delivery services revenue, merchant services revenue and Core Local Commerce operating profit.
 
 Understanding the business is not the same as forecasting it. Revenue is forecastable: order volume × average order value, merchant count × commission rate, ad load — all three variables have historical ranges. Profit is not: it depends on how much management and rivals are each willing to burn in a given quarter. Full-year 2025 revenue was RMB 364.85 billion, up only 8.1%, yet operating profit swung from +RMB 45.1 billion in 2024 to -RMB 17.0 billion,an 8-point gap in revenue against a RMB 62.1 billion gap in profit — that is what this business looks like now.The 1.0-point deduction comes here.
 
@@ -32,13 +32,13 @@ Understanding the business is not the same as forecasting it. Revenue is forecas
 
 Start with the best case: 2024 core local commerce operating margin of 20.9% and operating profit of RMB 45.1 billion (group basis) — a business with a 33% gross margin, almost no capex and cash collected before it is paid out. That is one of the best business models in Chinese internet. Now the worst case: core local commerce posted an operating loss of RMB 6.9 billion in 2025 and lost a further RMB 2.03 billion in 2026Q1. The same business line went from +20.9% to -2.6% within two years.
 
-The essence is trading fulfillment density for time value: delivery within three kilometers in thirty minutes, with per-order cost falling as order density rises — genuine economies of scale. But the curve has two ceilings. First, density is geographic — density in Beijing's Chaoyang district cannot dilute the cost of a county town in Hebei, so economies of scale hold only segment by segment across 2,800 counties and districts. Second, the largest cost item is riders, a labour cost that can only rise, never fall; nationwide coverage of the "new occupational injury" insurance for riders from July 1, 2026, with premiums fully borne by the platform, is an irreversible step up in cost.
+The essence is trading fulfillment density for time value: delivery within three kilometers in thirty minutes, with per-order cost falling as order density rises — genuine economies of scale. But the curve has two ceilings. First, density is geographic — density in Beijing's Chaoyang district cannot dilute the cost of a county town in Hebei, so economies of scale hold only segment by segment across 2,800 counties and districts. Second, riders are the largest cost item, a labour cost that can only rise, never fall; nationwide coverage of the "new occupational injury" insurance for riders from July 1, 2026, with premiums fully borne by the platform, is an irreversible step up in cost.
 
 What the 7 means: in steady state it is a good business, but half its income statement will always be decided by others — rivals' subsidies, regulatory costs, rider supply.
 
 ## Gate 3: Moat (8/10, pass)
 
-Three things competitors cannot build in the short term: the fulfillment network (about 6 million riders with active orders, 2,800 counties and districts, a minute-level dispatch system), merchant supply (about 8 million active merchants, especially small and mid-sized restaurants with dine-in), and user mindshare ("order delivery on Meituan," with almost no substitute for high-ticket full meals). These three reinforce each other: more merchants brings more users, more users brings more riders, more riders brings faster delivery, and faster delivery makes merchants more dependent.
+Three things competitors cannot build in the short term: the fulfillment network (about 6 million riders with active orders, 2,800 counties and districts, a minute-level dispatch system), merchant supply (about 8 million active merchants, especially small and mid-sized restaurants with dine-in), and user mindshare ("order delivery on Meituan," with almost no substitute for high-ticket full meals). These three reinforce each other: more merchants bring more users, more users bring more riders, more riders mean faster delivery, and faster delivery makes merchants more dependent.
 
 But the 2025 battle proved one thing: this moat keeps out new entrants, but not giants willing to lose money. On Goldman Sachs' March 2026 order-volume estimates, Meituan's share fell from about 65% in early 2025 to about 51% in February 2026; the "GTV share above 60%" the company emphasised in its 2025 annual report is on a value basis. Both numbers are correct and describe different things: Meituan held high-ticket orders and lost low-price orders. The moat remains, but it has narrowed, and for the first time it has been quantitatively proven purchasable.
 
@@ -54,7 +54,7 @@ Capital allocation cuts both ways. The good: AI spending is restrained, with Q2 
 
 ## Gate 5: Margin of safety (6/10, barely passes)
 
-Start with the arithmetic. HKD 77.50 × 6.175 billion shares = HKD 478.56 billion, which at HKD 1 ≈ RMB 0.92 converts to RMB 440.3 billion. As of 30 June 2026, cash and equivalents on the books stood at RMB 104.7 billion and short-term wealth management products at RMB 63.6 billion, for a total of RMB 168.3 billion; after deducting interest-bearing debt and restricted funds, the working paper uses net cash of about RMB 120 billion (a media-basis estimate, not a disclosed figure). Enterprise value is about RMB 320.3 billion.
+Start with the arithmetic. HKD 77.50 × 6.175 billion shares = HKD 478.56 billion, which at HKD 1 ≈ RMB 0.92 converts to RMB 440.3 billion. As of 30 June 2026, cash and equivalents stood at RMB 104.7 billion and short-term wealth management products at RMB 63.6 billion, for a total of RMB 168.3 billion; after deducting interest-bearing debt and restricted funds, the working paper uses net cash of about RMB 120 billion (a media-basis estimate, not a disclosed figure). Enterprise value is about RMB 320.3 billion.
 
 The denominator has two versions. Conservative case: 2027 net profit of RMB 25.0 billion (core local commerce operating profit RMB 37.5 billion, new businesses -RMB 3.0 billion, AI and other unallocated -RMB 5.0 billion, rough after-tax calculation), implying 17.6x market cap and 12.8x EV. Slightly more optimistic case: normalized profit of RMB 29.0 billion, implying 15.2x and 11.0x EV. The working paper's "about 15x, about 12x ex-net cash" is simply the top and bottom of these two versions — a range, not a contradiction.
 
@@ -70,7 +70,7 @@ A score of 6 because the probability of the premises holding is not high: Q3 is 
 
 ## Veto items and items to be verified
 
-Veto items: none. No single item is enough to veto the thesis, but one hard constraint comes first: Q3 core local commerce operating profit below RMB 2 billion would show that the Q2 improvement was mainly a peak-season effect, and the rating drops immediately from "Buy" to "Watch" without waiting for the next earnings report.
+Veto items: none. No single item vetoes the thesis, but one hard constraint comes first: Q3 core local commerce operating profit below RMB 2 billion would indicate that the Q2 improvement was largely a peak-season effect, and the rating drops immediately from "Buy" to "Watch" without waiting for the next earnings report.
 
 To verify 1: the sequential direction of subsidies. Management explicitly said industry subsidies remain above 2024 levels and need "several quarters" to normalize. Watch two external signals: Alibaba's Taobao Shangou investment for the new fiscal year was reportedly halved, per 36Kr, and JD.com announced on July 17 that 100% of its full-time riders would sign labor contracts with full social insurance contributions — rising costs will force it to pull back.
 
@@ -86,5 +86,5 @@ To verify 4: Keeta Brazil. USD 1 billion over 5 years is a commitment, not a cap
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

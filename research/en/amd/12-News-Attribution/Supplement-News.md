@@ -6,7 +6,7 @@
 
 ## Notes
 
-Stock price data is from batchdata daily bars (2026/05/11–2026/08/07, closing prices), with a ±5% single-day threshold for abnormal moves. Of the event attributions, only 5/20 (NVIDIA earnings), 8/4 (AMD earnings) and 8/5 (earnings interpretation) are supported by public information; the remainder are inferences from sector and fund-flow conditions, as marked in the table. No information after the report date is cited.
+Stock price data is drawn from batchdata daily bars (2026/05/11–2026/08/07, closing prices), with a ±5% single-day threshold defining abnormal moves. Of the event attributions, only 5/20 (NVIDIA earnings), 8/4 (AMD earnings) and 8/5 (earnings interpretation) are supported by public information; the rest are inferences from sector and fund-flow conditions, as flagged in the table. No information after the report date is cited.
 
 ## Key events and share-price reactions over the past three months
 
@@ -24,15 +24,15 @@ Stock price data is from batchdata daily bars (2026/05/11–2026/08/07, closing 
 
 ## The only clear signal: down 7% after earnings
 
-AMD reported its strongest quarter on record after the close on August 4: revenue of 11.536 billion, up 50% YoY; data center 6.718 billion, up 107% YoY; Q3 guidance of 13 billion, above the consensus of 500 million. The stock had already risen 7.0% during the August 4 session (484.64 to 518.58), suggesting some funds positioned ahead of the print.
+AMD reported its strongest quarter on record after the close on August 4: revenue of 11.536 billion, up 50% YoY, data center 6.718 billion, up 107% YoY, and Q3 guidance of 13 billion, above the consensus of 500 million. The stock had already risen 7.0% in the August 4 session (484.64 to 518.58), suggesting some funds positioned ahead of the print.
 
 On August 5 the stock fell from 518.58 to 482.05, down 7.0%, surrendering the entire prior-day gain. The pattern is worth remembering: the results themselves had no flaws; what fell was the "expectations gap" — the market wanted guidance well above consensus plus a raised 2027 target, and got "in line" instead.
 
-Contrast May 20, the day of Nvidia's results: AMD rose 8.1%. Same sector, same logic — why did it rise once and fall once? Because in May AMD traded at 90x, and in August at 125x. The same good news, at different valuations, produces opposite reactions.
+Contrast May 20, the day of Nvidia's results: AMD rose 8.1%. Same sector, same logic — so why did it rise once and fall once? Because in May AMD traded at 90x, and in August at 125x. The same good news, at different valuations, produces opposite reactions.
 
 ## The two weeks at the end of July: a selloff without news
 
-On July 28 it fell 8.2%, then another 5.5% on July 29 — from 494.95 to 429.56 in two days, -13.2%. No company announcement, no earnings report, no regulatory filing. Semiconductors pulled back broadly over the same stretch and AI-themed funds saw redemptions.
+On July 28 it fell 8.2%, then another 5.5% on July 29 — from 494.95 to 429.56 in two days, a 13.2% decline. No company announcement, no earnings report, no regulatory filing. Semiconductors pulled back broadly over the same stretch and AI-themed funds saw redemptions.
 
 This kind of decline is the hardest to explain, and the most worth remembering. It shows one thing: a large part of AMD's current share price reflects "positioning," not "value." When funds need to cut risk, the first things they sell are the names that have risen the most and have the best liquidity — AMD is both.
 
@@ -58,4 +58,4 @@ One last counterintuitive point: this was AMD's best quarter ever, yet the stock
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

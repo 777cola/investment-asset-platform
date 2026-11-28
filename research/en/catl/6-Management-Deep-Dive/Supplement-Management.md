@@ -6,14 +6,14 @@
 
 ## Notes
 
-Biographies and titles are drawn from company annual reports and public reporting. Shareholdings are approximate indirect holdings (including concert parties) and are not directly registered data. Compensation is not listed because it is not disclosed on an individual basis. Capital allocation amounts are all on a publicly disclosed basis: the 2018 IPO of approximately RMB 5.46 billion, the 2022 private placement of RMB 45 billion and the 2025 H-share IPO of approximately HKD 35.6 billion. The 2026H1 interim dividend total of RMB 6.53 billion is a rough calculation (RMB 1.411 per share × 4.627 billion shares). The U.S. Department of Defense 1260H list matter arose in early 2025, and the company has filed a lawsuit.
+Biographies and titles are sourced from company annual reports and public reporting. Shareholdings are approximate indirect holdings (including concert parties), not directly registered data. Compensation is not listed, as it is not disclosed on an individual basis. Capital allocation figures are all publicly disclosed: the 2018 IPO of approximately RMB 5.46 billion, the 2022 private placement of RMB 45 billion and the 2025 H-share IPO of approximately HKD 35.6 billion. The 2026H1 interim dividend of RMB 6.53 billion is our estimate (RMB 1.411 per share × 4.627 billion shares). The U.S. Department of Defense 1260H list issue arose in early 2025, and the company has filed a lawsuit.
 
 ## Key figures (September 2026)
 
 | People | Position | Shareholding | Resume and role | Implications for investors |
 |---|---|---|---|---|
-| Zeng Yuqun | Chairman | ~23% (indirect, including Ruiting Investment and concert parties) | Born in 1968 and trained in physics, he founded ATL in 1999 to make consumer batteries before spinning off the power battery business in 2011 to establish CATL. | The final decision-maker on technology roadmaps and customer relationships; the executive who placed two early bets |
-| Huang Shilin | Co-founder (stepped back from day-to-day management in 2022) | About 9% (indirect) | One of CATL's early technical leads, who drove the buildout of the energy-storage business | Energy-storage strategy originated with the founder, who remains the largest shareholder post-exit, keeping interests aligned with the company |
+| Zeng Yuqun | Chairman | ~23% (indirect, including Ruiting Investment and concert parties) | Born in 1968 and trained in physics, he founded ATL in 1999 to make consumer batteries, then spun off the power battery business in 2011 to establish CATL. | The final decision-maker on technology roadmaps and customer relationships — the executive who placed two early bets |
+| Huang Shilin | Co-founder (stepped back from day-to-day management in 2022) | About 9% (indirect) | One of CATL's early technical leads, who drove the buildout of the energy-storage business | The energy-storage strategy originated with the founder, who remains the largest shareholder post-exit, keeping interests aligned with the company |
 | Wu Kai | Chief Scientist | Not separately disclosed | Long-tenured head of cell and materials R&D; technical lead behind the Qilin and Shenxing ultra-fast-charging batteries | Execution layer of technology iteration; key person for solid-state battery progress |
 | Zhou Jia | General Manager | Not separately disclosed | Oversees daily operations and the ramp-up of overseas bases | Executor of overseas capacity rollout |
 
@@ -58,18 +58,18 @@ The consumption tax is likewise a test of governance capability. On 1 September 
 
 ## Succession: no answer — the biggest gap in this report
 
-No publicly available information points to a succession plan. Zeng Yuqun, 58, still personally oversees the technology roadmap; Huang Shilin has exited; Wu Kai is chief scientist, not an operational successor; Zhou Jia runs day-to-day operations but has no final say on the technology roadmap.
+No public information points to a succession plan. Zeng Yuqun, 58, still personally owns the technology roadmap; Huang Shilin has exited; Wu Kai is chief scientist rather than an operational successor; Zhou Jia runs day-to-day operations but has no final say on the technology roadmap.
 
-For comparison, Buffett spent a decade choosing a successor, TSMC has an explicit dual-leadership structure, and BYD has Wang Chuanfu plus a group of executive vice presidents.CATL follows a "founder-as-strategy" model, which is most efficient before the founder turns 60 and carries the greatest risk after 60.
+By contrast, Buffett spent a decade choosing a successor, TSMC has an explicit dual-leadership structure, and BYD has Wang Chuanfu plus a group of executive vice presidents.CATL runs a "founder-as-strategy" model — most efficient before the founder turns 60, and carrying the greatest risk after 60.
 
-The investment implication is not to sell now, but to withhold a "founder premium" — one reason the report caps valuation at 11–20x rather than granting a growth stock 25x.Holders with a ten-year horizon must treat "who comes after Zeng Yuqun" as a genuine discount factor.
+The investment implication is not to sell now but to withhold a "founder premium" — one reason the report caps valuation at 11–20x rather than granting a growth stock 25x.Holders with a ten-year horizon must treat "who comes after Zeng Yuqun" as a genuine discount factor.
 
 ## Sources
 
 - CATL 2026 Interim Report (2026/07/24)
-- CATL H1 net profit up 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
+- CATL H1 net profit rises 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
 - International Financial News, "Automakers Accelerate 'De-CATL' Shift as CATL Suffers Valuation Selloff" (2026/09/18)
-- East Money: "Stock Hits New Low for the Year as Investors 'Flee' CATL" (2026/09/15)
+- East Money: "CATL Hits New Low for the Year as Investors 'Flee'" (2026/09/15)
 - CATL Q1 2026 Report (2026/04/15)
 - Hua Chuang Securities interim review: 2026–2028 net profit of RMB 95.2/116.5/143.2bn; target price RMB 514.46 (2026/07)
 - Share price vs. 52-week range: batchdata daily data (as of the September 28, 2026 close)

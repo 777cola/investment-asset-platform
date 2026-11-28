@@ -14,35 +14,35 @@ Moat scores are subjective, on a 10-point scale. Competitor data: Douyin in-stor
 |---|---|---|---|
 | Cloud and computing power | 8/10 | China AI cloud ranks first with 38.1% share; EBITA margin 11.6%, +133% | Thicken |
 | Trading mindset | 8/10 | 88VIP reached about 64 million, up double digits, with Taobao remaining the top shopping destination | Thinner |
-| In-house chip development | 7/10 | Zhenwu M890 serves 650+ external customers across 20+ industries, with process-node constraints creating a generation gap | Thicken |
+| In-house chip development | 7/10 | Zhenwu M890 serves 650+ external customers across 20+ industries, where process-node constraints have opened up a generation gap | Thicken |
 | Network effects (merchants-consumers) | 7/10 | Two-sided scale remains intact, though Pinduoduo and Douyin are diverting traffic | Thinning |
 | Instant retail fulfillment density | 6/10 | Taobao Shangou holds roughly 41% order-volume share, bought with subsidies | Undecided |
-| Switching costs | 6/10 | Multi-platform merchant operations become the norm; moderate cloud customer migration costs | Stable |
+| Switching costs | 6/10 | Multi-platform merchant operations are becoming the norm; cloud customer migration costs remain moderate | Stable |
 | Licences and policy | 5/10 | Full suite of payment and credit-reporting licences, though regulatory and geopolitical risks persist | Stable |
 
-> The score is a subjective rating on a 10-point scale. All figures in the basis column are sourced from company announcements or third-party research (Omdia, Guosen Securities channel checks).
+> The score is a subjective rating on a 10-point scale. All figures in the basis column come from company announcements or third-party research (Omdia, Guosen Securities channel checks).
 
 ## Competitive landscape (August 2026)
 
 | The company | Main battlefield | Key data | The threat to Alibaba |
 |---|---|---|---|
-| ByteDance | Douyin E-commerce + Volcano Engine | Douyin in-store GTV surpassed RMB 800 billion in 2025, up nearly +60% YoY | Expand the e-commerce denominator while lifting the AI cloud numerator |
+| ByteDance | Douyin E-commerce + Volcano Engine | Douyin in-store GTV exceeded RMB 800 billion in 2025, up nearly +60% YoY | Expand the e-commerce denominator while lifting the AI cloud numerator |
 | Tencent | Social + cloud + models | 2026Q2 capex came in at RMB 52.8 billion, up 176% YoY, against a market cap of roughly RMB 3.49 trillion | Direct comparison of cloud and AI compute |
 | Pinduoduo | Low-price e-commerce | Market cap approximately RMB 839.9 billion (August 2026) | Erodes long-term growth in customer management revenue |
 | Meituan | Food delivery + in-store | Food delivery order volume share ~52%; Q2 core local commerce revenue RMB 71.53bn | In instant retail, the most contested battleground, unit economics are further advanced |
 | JD.com | First-party e-commerce + instant retail | Food delivery order volume share of about 7% | The third player in the instant retail price war |
 
-> Share data is based on Guosen Securities' June 2026 channel survey and Goldman Sachs' 2026/03 research report (estimated from average daily order volume); market cap is taken from CSI Global China Internet Index constituent data as of 2026/08 (Tencent 8/18, PDD 8/18). ByteDance is unlisted and has no market cap.
+> Share data draws on Guosen Securities' June 2026 channel survey and Goldman Sachs' 2026/03 research report (estimated from average daily order volume); market cap is taken from CSI Global China Internet Index constituent data as of 2026/08 (Tencent 8/18, PDD 8/18). ByteDance is unlisted, so no market cap applies.
 
 ## Position in the supply chain: three roles within the chain
 
-Alibaba is the "landlord" of the e-commerce chain: customer management revenue of RMB 82.55 billion at gross margin above 70%, with merchants paying advertising fees and commissions in exchange for traffic. It is the "wholesaler" of the AI compute chain: RMB 48.44 billion in revenue at an 11.6% EBITA margin, buying chips and selling compute. It is the "fulfillment provider" of the instant retail chain: RMB 53.3 billion in revenue at a 10%–15% gross margin, using riders and front warehouses to deliver goods to customers' doors.Three identities, three business models, three competitive logics.
+Alibaba is the "landlord" of the e-commerce chain: customer management revenue of RMB 82.55 billion at a gross margin above 70%, with merchants paying advertising fees and commissions in exchange for traffic. It is the "wholesaler" of the AI compute chain: RMB 48.44 billion in revenue at an 11.6% EBITA margin, buying chips and selling compute. And it is the "fulfillment provider" of the instant retail chain: RMB 53.3 billion in revenue at a 10%–15% gross margin, using riders and front warehouses to deliver goods to customers' doors.Three identities, three business models, three competitive logics.
 
-These multiple identities are synergistic in an upcycle (scenarios cultivate customers, customers cultivate compute) and a burden in a downcycle, when all three lines need money at once.This quarter is a downcycle sample: cash from e-commerce was drained to subsidize instant retail, drained again to build data centers, and finally had to be backfilled through a placement.
+These multiple identities are synergistic in an upcycle (scenarios cultivate customers, customers cultivate compute) and a burden in a downcycle, when all three lines need money at once.This quarter is a downcycle sample: cash from e-commerce was drained to subsidise instant retail, drained again to build data centers, and finally had to be backfilled through a placement.
 
 ## Moat breakdown: where the moat is widening, where it is narrowing
 
-Two layers thickening: cloud and chips. Alibaba Cloud's 38.1% share of China's AI cloud market and Zhenwu M890's 650 external customers should thicken over time, because compute scale effects are cumulative: more customers mean lower unit costs, more room to undercut on price and win share. This is the only flywheel that can make Alibaba "stronger the more it does."
+Two layers thickening: cloud and chips. Alibaba Cloud's 38.1% share of China's AI cloud market and Zhenwu M890's 650 external customers should thicken over time, because compute scale effects are cumulative: more customers mean lower unit costs and more room to undercut on price and win share. This is the only flywheel that can make Alibaba "stronger the more it does."
 
 Two layers thinning: transaction mindshare and network effects. 64 million 88VIP members are an asset, but flat customer management revenue shows "members are there, ad spend is not." A moat's width is ultimately tested by whether you can raise prices — and Taobao Tmall cannot raise them now. Pinduoduo's low prices and Douyin's content-driven arena have turned "you must come to Taobao to buy" into "you can compare everywhere."
 

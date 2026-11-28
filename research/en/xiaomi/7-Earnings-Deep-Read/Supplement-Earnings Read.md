@@ -36,7 +36,7 @@ All data are from Xiaomi's 2026Q2 results announcement (2026/08/18). Unit econom
 | Smartphone gross margin | 8.5% | 11.5% | -3.0pct |
 | IoT revenue | 313 | 387 | -19.2% |
 
-> Deliveries, segment gross margins and operating loss are as reported in company filings. 2025Q2 deliveries and average selling price per vehicle are back-calculated from YoY growth rates; IoT 2025Q2 revenue is back-calculated from -19.2%.
+> Deliveries, segment gross margins and operating loss are as reported in company filings. 2025Q2 deliveries and average selling price per vehicle are back-calculated from YoY growth rates; 2025Q2 IoT revenue is back-calculated from -19.2%.
 
 ## Unit economics (estimated, to gauge profit per unit sold)
 
@@ -54,15 +54,15 @@ All data are from Xiaomi's 2026Q2 results announcement (2026/08/18). Unit econom
 
 ## Layer one: revenue mix is improving, but not enough to lift the total
 
-Revenue of RMB 108.92 billion, down 6.1% YoY, marks Xiaomi's first negative quarterly revenue growth in nearly three years. By segment: automotive and AI innovation RMB 24.90 billion, up 17.1% YoY, with its share rising from 17.9% to 22.9%; smartphones RMB 42.1 billion, down 7.5% YoY; IoT RMB 31.3 billion, down 19.2% YoY.
+Revenue of RMB 108.92 billion, down 6.1% YoY, marks Xiaomi's first negative quarterly revenue growth in nearly three years. By segment, automotive and AI innovation generated RMB 24.90 billion, up 17.1% YoY, lifting its share of revenue from 17.9% to 22.9%; smartphones contributed RMB 42.1 billion, down 7.5% YoY; IoT contributed RMB 31.3 billion, down 19.2% YoY.
 
-The arithmetic is clear: smartphones fell RMB 3.4 billion and IoT fell RMB 7.4 billion, a combined RMB 10.8 billion decline; automotive added RMB 3.3 billion, recovering only a third.The growth engine has shifted to automotive, but automotive is not yet large enough to offset the decline in the other two segments.
+The arithmetic is clear: smartphones fell RMB 3.4 billion and IoT fell RMB 7.4 billion, a combined RMB 10.8 billion decline, while automotive added RMB 3.3 billion, recovering only a third of the shortfall.The growth engine has shifted to automotive, but automotive is not yet large enough to offset the decline in the other two segments.
 
-The good news on structure is that "quality" is improving: the average selling price of automotive is RMB 229,300, 170 times that of smartphones. More expensive, more durable goods should in theory be more stable.The bad news is that gross margin on this new business is trending down, so structural improvement has not translated into profit improvement.
+On structure, the good news is that quality is improving: automotive ASP of RMB 229,300 is 170 times that of smartphones, and more expensive, more durable goods should in theory be more stable.The bad news is that gross margin on this new business is trending down, so structural improvement has not translated into profit improvement.
 
 ## Layer two: gross margin — the whole story is here
 
-Blended gross margin of 19.8%, down 2.7pct YoY, equates to RMB 4.52 billion less gross profit. By segment:
+Blended gross margin of 19.8%, down 2.7pct YoY, equates to RMB 4.52 billion of lost gross profit. By segment:
 
 - Smartphones 8.5% (11.5% last year): memory price hikes hit margins directly. At an ASP of RMB 1,322, gross profit per unit is RMB 112, down 31% YoY (smartphone gross profit about RMB 3.6 billion).
 
@@ -72,9 +72,9 @@ Blended gross margin of 19.8%, down 2.7pct YoY, equates to RMB 4.52 billion less
 
 All three segments falling at once is no "mix shift" — it is a squeeze from three directions at once. Smartphones squeezed by upstream memory, EVs by downstream price wars, IoT by the fading national subsidy.
 
-## Tier 3: Costs and profit — R&D rises against the cycle, profit falls passively
+## Tier 3: Cost and profit — R&D rises against the cycle; profit falls passively
 
-R&D came in at RMB 9.2 billion, +18.9% YoY and 8.4% of revenue. Lifting R&D 19% in a quarter when revenue fell 6.1% was a deliberate choice: none of the three tracks — auto platform, Xuanjie chip, AI large models — can pause. The money is well spent, but it makes quarterly profit look worse.
+R&D came in at RMB 9.2 billion, up 18.9% YoY and 8.4% of revenue. Raising R&D 19% in a quarter when revenue fell 6.1% was a deliberate choice: none of the three tracks — auto platform, Xuanjie chip, AI large models — can pause. The money is well spent, but it makes quarterly profit look worse.
 
 Net profit was RMB 9.463 billion, -20.3% YoY, and adjusted net profit RMB 6.219 billion, -42.6% YoY. The RMB 3.244 billion gap is mainly fair-value changes and disposal gains on investments. In other words, the core business earned RMB 6.2 billion and investments earned RMB 3.2 billion, together producing the RMB 9.4 billion book profit.
 
@@ -110,7 +110,7 @@ All three gaps point to one judgment: the "bad" in this report is certain; "how 
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

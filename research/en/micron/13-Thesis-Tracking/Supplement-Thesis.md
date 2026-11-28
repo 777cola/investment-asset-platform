@@ -2,28 +2,28 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion (on a rough estimate of 1.13 billion shares)
+- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
-The assumptions and verification indicators in this report are our own. Supply and demand data are drawn from SK hynix's CEO's public remarks in July 2026 and from TrendForce/media reports; share data are from Counterpoint (2026/09/02) and TrendForce (2026/09/07).
+The assumptions and verification indicators in this report are our own. Supply and demand data are drawn from SK hynix's CEO's public remarks in July 2026 and from TrendForce and media reports; share data are from Counterpoint (2026/09/02) and TrendForce (2026/09/07).
 
 ## Core holding assumptions tracker (as of 2026/09/25)
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| DRAM supply and demand will remain in deficit in 2027 | Conventional DRAM bit supply growth of 15% against demand of 22% (SK hynix CEO, July); Samsung and SK hynix inventories below 10 days; no meaningful supply growth until 2028 | Quarterly contract prices QoQ, inventory days, TrendForce supply-demand forecast | Established |
+| DRAM supply and demand will remain in deficit in 2027 | Conventional DRAM bit supply growth of 15% versus demand of 22% (SK hynix CEO, July), with Samsung and SK hynix inventories below 10 days and no meaningful supply growth until 2028 | Quarterly contract prices QoQ, inventory days, TrendForce supply-demand forecast | Established |
 | Gross margin will not peak in 2027 | Q3 gross margin 84.9%; Q4 guidance 86% (+1pct QoQ). Growth decelerated from +90% YoY to +10%–15% QoQ | Quarterly gross margin: guidance vs actual; contract pricing QoQ | Critical |
-| SCA coverage rises from 20% to 30%–50% | 16 agreements with five-year terms, USD 100 billion minimum revenue and USD 22 billion of customer deposits | Financial-report disclosure coverage, number of new SCAs | Unverified |
+| SCA coverage rises from 20% to 30%–50% | 16 agreements on five-year terms, with USD 100 billion of minimum revenue and USD 22 billion of customer deposits | Financial-report disclosure coverage, number of new SCAs | Unverified |
 | HBM share holds at 18% | 2026Q2 18%, down 3pct QoQ; Samsung rose from 21% to 33%, having brought HBM4 to mass production first globally in February | Counterpoint quarterly share, Vera Rubin supply structure | Deterioration |
 | Capex expands but stays in check | FY26 capex of RMB 27 billion, FY27 guidance above RMB 40 billion and roughly RMB 10 billion in Q4; all three expand capacity in step | FY27 capex details, equipment orders, 2028 supply forecast | Established (requires caution) |
-| Net cash, no dilution, modest shareholder returns | Cash and investments of USD 30.2 billion and liquidity of USD 32.2 billion; share count of 1.13 billion, flat for five years; dividend of USD 0.15 per quarter | Quarterly cash flow, changes in share capital, buyback announcements | Established |
+| Net cash, no dilution, modest shareholder returns | Cash and investments of USD 30.2 billion, liquidity of USD 32.2 billion, a share count of 1.13 billion that has been flat for five years, and a dividend of USD 0.15 per quarter | Quarterly cash flow, changes in share capital, buyback announcements | Established |
 
-> Status definitions: Confirmed (evidence supports), Borderline (mixed evidence), Unverified (no data yet), Deteriorating (evidence contradicts). All verification indicators rely on publicly available data.
+> Status definitions: Confirmed (evidence supports), Borderline (mixed evidence), Unverified (no data yet), Deteriorating (evidence contradicts). All verification indicators draw on publicly available data.
 
 ## Three assumptions that hold: they guarantee "no death"
 
-Supply-demand gap: this is arithmetic, not a forecast. Wafer supply rises 12% in 2027, half of it absorbed by HBM; ordinary DRAM bit growth of 15% against 22% demand leaves a 7-percentage-point gap; finished-goods inventory at Samsung and SK hynix covers less than 10 days. Absent a sudden brake on AI capex, a shortage in the first half of 2027 is highly likely.
+Supply-demand gap: the arithmetic, not a forecast. Wafer supply rises 12% in 2027, half of it absorbed by HBM; ordinary DRAM bit growth of 15% against 22% demand leaves a 7-percentage-point gap; finished-goods inventory at Samsung and SK hynix covers less than 10 days. Barring a sudden brake on AI capex, a shortage in the first half of 2027 is highly likely.
 
 Capex cadence: USD 27 billion in FY26 and over USD 40 billion in FY27 looks aggressive, but the ramp is gradual — USD 7.1 billion in Q3, about USD 10 billion in Q4, and roughly USD 11.5 billion per quarter in FY27. Management is not betting everything at once, which is right. The risk to watch is another upward revision in 2027 — that would signal a loss of control.
 
@@ -47,7 +47,7 @@ Counter-evidence deserves fair recording too: Micron's monthly HBM capacity will
 
 - Contract prices turn negative MoM for two consecutive months: the first hard signal of a cycle reversal. The share price has historically peaked 3–6 months ahead of it, but the decline accelerates once the reversal is confirmed
 
-- Gross margin guidance falls below 80%: pricing has begun to erode profit, invalidating the 2027 EPS assumption of USD 166 and immediately taking 6.5x to 9–10x on the revised-down E
+- Gross margin guidance falls below 80%: pricing has begun to erode profit, invalidating the 2027 EPS assumption of USD 166 and immediately taking the multiple from 6.5x to 9–10x on the revised-down E
 
 - HBM share falls below 15% while Samsung's share exceeds 40%: the HBM competitive landscape has settled, Micron is relegated to third supplier and the product-mix upgrade story is over
 
@@ -55,10 +55,10 @@ The reverse confirmation conditions are equally clear: disclosure that SCA cover
 
 ## Sources
 
-- Micron FY2026 Q3 results and earnings call (after the close on 2026/06/24)
+- Micron FY2026 Q3 results and earnings call, after the close on 2026/06/24
 - Chip Insight, "Micron gross margin climbs to 85%; USD 100bn of long-term contracts locked in through 2030" (2026/06/25)
 - TrendForce: Micron fiscal Q3 revenue well above consensus (2026/06/25)
 - Jinshi Data, "After Micron Surged 226%, Wall Street Starts Reworking Its Math" (2026/09/16)
-- Counterpoint Research: Q2 2026 global HBM market share (2026/09/02)
+- Counterpoint Research: global HBM market share, Q2 2026 (2026/09/02)
 - Micron to report FY2026 fourth-quarter results on 2026/09/30 (2026/08/25)
 - Share price vs 52-week range: batchdata daily data (as of the September 25, 2026 close)

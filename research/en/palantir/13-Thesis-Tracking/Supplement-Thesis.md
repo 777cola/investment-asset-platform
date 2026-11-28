@@ -13,11 +13,11 @@
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
 | AIP is driving US commercial growth of more than 40% YoY (2027) | US commercial revenue reached USD 764 million in 2026Q2, up 149%, with TCV +153% and RDV +124% | Quarterly US commercial revenue growth ≥40% | Established in China |
-| US government business growth holds above 20% | 2026Q2 revenue of $809 million, +90% YoY; government TCV was not disclosed separately, however, and total TCV rose just 49% | US government quarterly growth ≥20% | To be verified |
+| US government business growth holds above 20% | 2026Q2 revenue came in at $809 million, up 90% YoY. Government TCV was not disclosed separately, however, and total TCV rose just 49% | US government quarterly growth ≥20% | To be verified |
 | GAAP operating margin holds above 45% | Q2 2026 47.1%, expanding for four consecutive quarters | Quarterly GAAP operating margin ≥45% | Established |
 | Order TCV growth is no lower than revenue growth | TCV +49% vs revenue +93%, a 44 percentage point gap | TCV/revenue ≥1.5x | Partly disproven |
 | Equity incentives fall below 10% of revenue | 2026Q2 13.7%, with no downward trend | Quarterly SBC/revenue ≤10% | Not improved |
-| The market is willing to sustain a price-to-sales ratio above 30x over the long term | Currently 74x TTM; since August 4 the multiple has expanded from 33x to 39x on a 2027 basis | PS (TTM) holds at ≥30x | Formed but fragile |
+| The market is willing to sustain a price-to-sales ratio above 30x over the long term. | Palantir trades at 74x TTM; since August 4 the multiple has re-rated from 33x to 39x on a 2027 basis | PS (TTM) holds at ≥30x | Formed but fragile |
 
 > Status definitions: Confirmed = verified over two consecutive quarters; Pending verification = insufficient evidence or unclear direction; Partially falsified = at least one key metric moved in the opposite direction; No improvement = no change for four consecutive quarters. Data from the 2026Q2 financial report (2026/08/03) and the 2026/10/05 closing price.
 
@@ -25,7 +25,7 @@
 
 This is the foundation of the entire thesis. If it fails, Palantir is a government IT contractor and should trade at 8–12x price-to-sales.
 
-Strength of evidence: high. Q2 US commercial revenue USD 764 million, +149% YoY; TCV USD 2.132 billion, +153%; RDV USD 6.238 billion, +124%. The three figures corroborate one another — more signed (TCV), more retained (RDV), more recognised (revenue). This is no one-quarter fluke but the product of four consecutive quarters of acceleration.
+Strength of evidence: high. Q2 US commercial revenue of USD 764 million, +149% YoY; TCV of USD 2.132 billion, +153%; RDV of USD 6.238 billion, +124%. The three figures corroborate one another — more signed (TCV), more retained (RDV), more recognised (revenue). This is no one-quarter fluke but the product of four consecutive quarters of acceleration.
 
 The base is the risk. The 149% growth rests on a base of USD 307 million last year (derived). By 2027 the base will exceed USD 1.5 billion and growth will naturally fall to 40%–50%. The test for this assumption is therefore not "sustain 149%" but "no lower than 40%." Below 30%, and the foundation shifts.
 
@@ -39,15 +39,15 @@ What to watch: AI programme appropriations in the NDAA (National Defense Authori
 
 ## Assumption 3 and 4: margins and orders, one good and one bad
 
-The margin thesis holds: a 47.1% GAAP operating margin, four consecutive quarters of expansion, and the expense ratio compressed from 46% to 33%. The operating leverage is real, not a one-off cost cut. Test: quarterly margin ≥45%; as long as it stays above that line, the business model is fine.
+The margin thesis holds: a 47.1% GAAP operating margin, four consecutive quarters of expansion, and an expense ratio compressed from 46% to 33%. The operating leverage is real, not a one-off cost cut. Test: quarterly margin ≥45%; so long as it stays above that line, the business model is fine.
 
-Orders are flashing red: TCV +49% vs revenue +93%, a 44-percentage-point gap. As analysed in m07, this is structural (no large government deals, slow international), not an accounting issue. The test is not "TCV growth catching up to revenue" — that is impossible; it is "TCV/revenue ≥1.5x." It is currently 1.74x, still healthy, but trending down.
+Orders are flashing red: TCV +49% vs revenue +93%, a 44-percentage-point gap. As analysed in m07, this is structural (no large government deals, slow international), not an accounting issue. The test is not "TCV growth catching up to revenue" — that is impossible; it is "TCV/revenue ≥1.5x." That ratio is currently 1.74x, still healthy, but trending down.
 
-If this ratio falls below 1.2, it means "new contracts cover only 1.2 years of revenue" — at that point, even if revenue is still growing, it is living off the backlog.
+Below 1.2, new contracts would cover only 1.2 years of revenue — at that point, even with revenue still growing, the company is living off the backlog.
 
 ## Assumptions 5 and 6: dilution and multiples, two soft constraints
 
-SBC has not improved: 13.7% of revenue and 2% annual dilution — three years of the same story, nothing has changed. This is not a case of management being unable to do it; they do not want to — Silicon Valley's stock-based retention logic is deeply entrenched, and Karp's own USD 1.1 billion pay package is also stock.
+SBC has not improved: 13.7% of revenue and 2% annual dilution — three years of the same story, nothing has changed. This is not a case of management being unable to fix it; they do not want to — Silicon Valley's stock-based retention logic is deeply entrenched, and Karp's own USD 1.1 billion pay package is also stock.
 
 The multiple is the most fragile leg. It currently sits at 74x TTM and 39x 2027 revenue. For this investment to pay off, the multiple must hold or expand. And the multiple is the only one of these six assumptions the company does not control. It is driven by rates, risk appetite and the AI narrative cycle.
 
@@ -73,6 +73,6 @@ Price watching needs no calendar, only a condition: revalue when P/S (TTM) ≤30
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR) quote and share data from stockanalysis.com/stocks/pltr/, with market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers, of which 870 were commercial, for 2026Q2 (reported August 31, 2026)
+- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
+- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
 - Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)

@@ -12,16 +12,16 @@ Shareholding percentages are approximate economic interests as disclosed in the 
 
 | People | Position | Shareholding/Voting rights | Background and responsibilities |
 |---|---|---|---|
-| Wang Xing | Chairman and CEO | About 9% (Class A shares, over 40% voting power) | Born 1979; studied electronic engineering at Tsinghua University; founder of Xiaonei and Fanfou; founded Meituan in 2010 and oversees strategy and overseas operations |
-| Mu Rongjun | Co-founder, Senior Vice President | Approximately 2% | Tsinghua University, computer science; oversees technology infrastructure, data and compliance; the company's internal "second decision-maker" |
-| Wang Puzhong | CEO of Core Local Commerce | Not disclosed | Joined in 2015, rose through the food delivery business to head of Core Local Commerce (appointed April 2024), and led the response to questions on the Q3 earnings call |
-| Chen Shaohui | CFO | Not disclosed | Joined in 2014, led the USD 10 billion-plus financing in 2021 and has overseen buyback execution since 2024; publicly stated in June 2026 that the stock is "severely undervalued" |
+| Wang Xing | Chairman and CEO | About 9% (Class A shares, over 40% voting power) | Born 1979; studied electronic engineering at Tsinghua University; founder of Xiaonei and Fanfou; founded Meituan in 2010 and now oversees strategy and overseas operations |
+| Mu Rongjun | Co-founder, Senior Vice President | Approximately 2% | Tsinghua University, computer science. Oversees technology infrastructure, data and compliance; the company's internal "second decision-maker" |
+| Wang Puzhong | CEO of Core Local Commerce | Not disclosed | Joined in 2015, rose through the food delivery business to head of Core Local Commerce (appointed April 2024) and led the response to questions on the Q3 earnings call |
+| Chen Shaohui | CFO | Not disclosed | Joined in 2014, led the USD 10 billion-plus financing in 2021 and has overseen buyback execution since 2024; said publicly in June 2026 that the stock is "severely undervalued" |
 
-> Shareholdings are approximate economic-interest figures disclosed in the 2025 annual report; voting power is amplified by the A/B share structure, and exact percentages are subject to the annual report. Compensation is not disclosed separately: cash compensation for senior executives sits in the single-digit millions, with equity providing the main incentive. Wang Huiwen stepped back from day-to-day management in 2023 and is not involved in this quarter's operations.
+> Shareholdings are approximate economic-interest figures disclosed in the 2025 annual report; the A/B share structure amplifies voting power, and exact percentages are subject to the annual report. Compensation is not disclosed separately: senior executive cash pay sits in the single-digit millions, with equity providing the main incentive. Wang Huiwen stepped back from day-to-day management in 2023 and is not involved in this quarter's operations.
 
 ## Capital allocation: three lines, two good and one bad
 
-First, buybacks. A USD 2 billion programme was approved in June 2024; following shareholder re-authorisation in June 2026, it has been executed only in small size within the HKD 66.5–69 range, with 2.9248 million shares bought over two days for about HKD 200 million.The problem is scale: USD 2 billion is just 0.4% of the HKD 419 billion market cap, and at the current pace it would take ten years to complete.For a company sitting on RMB 120 billion of net cash that considers itself undervalued, this is insufficient—our main reservation about management.
+First, buybacks. A USD 2 billion programme was approved in June 2024 and re-authorised by shareholders in June 2026, yet execution has been minimal: just 2.9248 million shares bought over two days for about HKD 200 million, all within the HKD 66.5–69 range.The problem is scale: USD 2 billion is only 0.4% of the HKD 419 billion market cap, and at the current pace completion would take ten years.For a company with RMB 120 billion of net cash that considers itself undervalued, this is insufficient—our main reservation about management.
 
 Second, R&D and AI. 2026Q3 R&D was about RMB 8.65 billion (estimated), +11.3% YoY and 7.5% of revenue, 10 points below revenue growth—the result of deliberate restraint.Wang Xing said in 2025 that the company would not "build a Token factory," and reiterated in 2026 that it would not join the compute arms race. With every major player scrambling for chips, that stance carries a cost (share, narrative, valuation), but it preserves cash flow.
 
@@ -29,27 +29,27 @@ Third, overseas expansion. Keeta reached unit-economic profitability in Hong Kon
 
 ## Integrity and governance: three tests
 
-The first was the October 2021 antitrust penalty: RMB 3.442 billion and an order to refund merchants' exclusive-cooperation deposits. The company did not appeal, paid in full on schedule and subsequently scrapped "choose one of two." Its approach was to accept the penalty and change its structure, without delay. The second was rider rights in 2025: algorithm adjustments to satisfy regulators, social-insurance pilots, and nationwide coverage of "new occupational injury" insurance from July 1, 2026, with the platform bearing the full premium — compliance bought with real money, at an annual cost in the RMB 10 billion range. The third is the 2026 subsidy war. On the earnings call, management was asked how it would respond to a 14-point share loss and answered that "share is not the goal, unit economics is." Q3 numbers later validated that statement.
+The first was the October 2021 antitrust penalty: RMB 3.442 billion plus an order to refund merchants' exclusive-cooperation deposits. Meituan did not appeal, paid in full on schedule and subsequently scrapped "choose one of two." Its approach was to accept the penalty and change its structure, without delay. The second was rider rights in 2025: algorithm adjustments to satisfy regulators, social-insurance pilots, and nationwide coverage of "new occupational injury" insurance from July 1, 2026, with the platform bearing the full premium — compliance bought with real money, at an annual cost in the RMB 10 billion range. The third is the 2026 subsidy war. On the earnings call, management was asked how it would respond to a 14-point share loss and answered that "share is not the goal, unit economics is." Q3 numbers later validated that statement.
 
 The governance concern is the dual-class share structure: Wang Xing holds more than 40% of voting power on roughly 9% of economic interest, which limits shareholders' checks on management. Fortunately, there has been no history of major-shareholder cash-outs or related-party disputes; Mu Rongjun and Chen Shaohui hold deeply committed stakes. This can only be observed, not quantified.
 
 ## Succession: not a problem, but no answer either
 
-At 47, Wang Xing is a long way from retirement, so succession is not a risk today. But one thing needs to be clear: the company currently has no explicit "number two" arrangement. Mu Rongjun runs technology and compliance, Wang Puzhong runs core local commerce (69% of revenue) and Chen Shaohui runs capital — three people each own a piece, and none has been publicly positioned as the next CEO.
+At 47, Wang Xing is a long way from retirement, so succession is not a risk today. But one point needs to be clear: the company currently has no explicit "number two" arrangement. Mu Rongjun runs technology and compliance, Wang Puzhong runs core local commerce (69% of revenue) and Chen Shaohui runs capital — three people each own a piece, and none has been publicly positioned as the next CEO.
 
-Compare with peers: Alibaba has an explicit partnership system and job rotation, JD.com has a tier of leaders behind Xu Lei, and Pinduoduo has Chen Lei. Meituan's organisation looks more like "Wang Xing plus a group of business unit heads" — high strategic concentration, high execution efficiency, but also concentrated succession risk. That is not a deduction today but a discount ten years out: if no clear leadership tier is visible by 2027–2028, valuation should take a further 5%–10% discount.
+The peer comparison is instructive: Alibaba has an explicit partnership system and job rotation, JD.com has a tier of leaders behind Xu Lei, and Pinduoduo has Chen Lei. Meituan's organisation looks more like "Wang Xing plus a group of business unit heads" — high strategic concentration, high execution efficiency, but also concentrated succession risk. That is not a deduction today but a discount ten years out: if no clear leadership tier is visible by 2027–2028, valuation should take a further 5%–10% discount.
 
-## Give management 8 out of 10 — where do the 2 deducted points come from?
+## Management scores 8 out of 10 — where do the 2 deducted points come from?
 
-The positives are specific: it defended UE in the worst quarter; when everyone was chasing compute, it said it would not be a "token factory"; in August it proactively guided that Q3 would be worse than Q2, and the November numbers matched. The last point is the most valuable — management giving bad guidance and delivering on it is rarer than giving good guidance.
+The positives are specific: it defended UE in the worst quarter; when everyone else was chasing compute, it said it would not be a "token factory"; in August it proactively guided that Q3 would be worse than Q2, and the November numbers matched. The last point matters most — management that guides down and then delivers is rarer than management that guides up and delivers.
 
-Two negatives. First, shareholder returns are too conservative: RMB 120 billion in net cash and a 0.4% buyback mean capital-allocation authority stays in its own hands indefinitely. Second, overseas expansion is rushed: Saudi Arabia reaching profitability in 22 months is a strong result, but entering Brazil at the same point puts the money just earned into a harder battlefield. If Brazil's losses exceed RMB 5 billion in 2027, this goes from a negative to a deduction.
+Two negatives. First, shareholder returns are too conservative: with RMB 120 billion of net cash and a 0.4% buyback, capital-allocation authority stays in its own hands indefinitely. Second, overseas expansion looks rushed: Saudi Arabia reaching profitability in 22 months is a strong result, but entering Brazil at the same point commits the money just earned to a harder battlefield. If Brazil's losses exceed RMB 5 billion in 2027, this goes from a negative to a deduction.
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

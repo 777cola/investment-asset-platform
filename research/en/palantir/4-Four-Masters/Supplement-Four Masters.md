@@ -12,11 +12,11 @@
 
 | Scenario | Core assumptions | Target price | Relative to the current price of USD 189.40 |
 |---|---|---|---|
-| Bearish | 2027 revenue USD 10.5 billion at 16x P/S: growth decelerating to 29% points to multiple mean reversion | $70 | −63% |
+| Bearish | 2027 revenue of USD 10.5 billion at 16x P/S: growth decelerating to 29% points to multiple mean reversion | $70 | −63% |
 | Neutral | 2027 revenue USD 11.8 billion (2026 guidance +45%), 24x price-to-sales ratio | $120 | −37% |
 | Optimistic | 2027 revenue of USD 13 billion, with the market still applying a 36x price-to-sales ratio | $195 | +3% |
 
-> Valuation: 2027 revenue × P/S multiple. No P/E — GAAP net income is distorted by interest income and share-based compensation. Share count 2.41 billion (A/B shares, options undiluted). Target price = revenue × multiple ÷ share count.
+> Valuation: 2027 revenue × P/S multiple. We do not use P/E, as GAAP net income is distorted by interest income and share-based compensation. Share count of 2.41 billion (A/B shares, options undiluted). Target price = revenue × multiple ÷ share count.
 
 ## Duan Yongping: I understand the business, not the price
 
@@ -36,9 +36,9 @@ He would also be wary of one thing: the political nature of government contracts
 
 ## Munger: Invert — what would make it fall 70%
 
-Munger's approach is to invert the question: under what circumstances does Palantir fall 70%? He would probably list three. ① Federal budgets tighten, or the government standardises AI procurement into framework agreements, shifting bargaining power back to the buyer; ② Microsoft and Databricks build the "ontology layer" into default cloud platform packages, turning it from the only option into one of many; ③ Growth drops from 93% to 40%, and the market cuts growth and multiple at the same time—a valuation double-kill.
+Munger would invert the question: what would have to happen for Palantir to fall 70%? He would probably list three scenarios. ① Federal budgets tighten, or the government standardises AI procurement into framework agreements, shifting bargaining power back to the buyer; ② Microsoft and Databricks build the "ontology layer" into default cloud platform packages, turning it from the only option into one of many; ③ Growth drops from 93% to 40% and the market de-rates earnings and multiple simultaneously—a valuation double-kill.
 
-The first two take time; the third does not.A 93% growth rate is mathematically impossible to sustain—the base grows, the denominator grows; this is arithmetic, not judgment.Yet a 74x price-to-sales multiple assumes it persists. Munger said "risk comes from not knowing what you don't know"—apt here: everyone knows it will decelerate, but no one is willing to price the deceleration.
+The first two take time; the third does not.A 93% growth rate is mathematically impossible to sustain—the base grows, the denominator grows; this is arithmetic, not judgment.Yet a 74x price-to-sales multiple assumes it persists. Munger said "risk comes from not knowing what you don't know"—apt here: everyone knows growth will decelerate, but no one is willing to price the deceleration.
 
 He would add a statistical point: a company de-rating from 74x sales to 24x sales sees its stock fall 68%, while the fundamentals may only reflect "growth going from 93% to 45%"—still a good company. That is the terrifying thing about multiple risk:it does not require you to be wrong about the company, only wrong about the price.
 
@@ -64,6 +64,6 @@ Four people would say the same thing: this is a good company, not a good investm
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR) quote and share data from stockanalysis.com/stocks/pltr/, with market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers, of which 870 were commercial, for 2026Q2 (reported August 31, 2026)
+- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
+- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
 - Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)

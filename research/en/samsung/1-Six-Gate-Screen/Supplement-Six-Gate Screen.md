@@ -17,18 +17,18 @@ Scoring basis: 10 points per gate, 6 points to pass, subjective judgment, consis
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
 | Gate one: circle of competence | Passed | 9/10 | Storage, foundry and end-demand: all three storylines can be laid out clearly; the hard part is judging which stage of the cycle we are in |
-| Stage two: a good business | Through | 8/10 | Three oligopolists set prices; gross margin 69.6% and operating margin 52.2% in Q2 2026 |
+| Stage two: a good business | Through | 8/10 | Three oligopolists set prices, with gross margin at 69.6% and operating margin at 52.2% in Q2 2026 |
 | Stage three: the moat | Passed | 8/10 | DRAM share of 39.4%, No. 1 globally; first to mass-produce HBM4; moat rests on cost and capacity |
-| Level four: management | Questionable | 6/10 | HBM3E qualification is running a year behind, and the decision chain is slow; course correction accelerates markedly in 2026 |
-| Gate 5: Margin of safety | Barely passed | 5/10 | 7.5x annualised P/E, 1.8x P/B — but the denominator sits at a cyclical extreme |
+| Level four: management | Questionable | 6/10 | HBM3E qualification is running a year behind and the decision chain is slow; course correction accelerates markedly in 2026 |
+| Gate 5: Margin of safety | Barely passed | 5/10 | 7.5x annualised P/E and 1.8x P/B, though the denominator sits at a cyclical extreme |
 | Level six: discipline | Through | 7/10 | The buy case rests on verifiable share gains and mass production, not on an "AI narrative" |
 | Consensus | Buy (staged) | 43/60 | Buy it as a cyclical: scale in, cap position size, pre-set a price-decline scenario |
 
-> Scoring: 10 points per gate, with 6 or above a pass and "questionable" counting as half a gate. A composite score of 43 means "a position can be initiated, but the first tranche must not exceed one-third." The score is this report's subjective judgment, not company data.
+> Scoring: 10 points per gate; 6 or above passes, with "questionable" counting as half a gate. A composite score of 43 means a position can be initiated, but the first tranche must not exceed one-third. The score reflects this report's subjective judgment, not company data.
 
 ## Gate one: circle of competence — all three lines are understandable; the hard part is the cycle position
 
-Samsung makes money in three ways: selling DRAM and NAND at contract prices to server, handset and PC makers; selling leading-edge capacity by the wafer to design companies; and selling phones and TVs by the unit to consumers. Three sentences and you're done — no technical background required. This gate scores 9; the 1 point deducted reflects a failure to understand the cycle, not the business.
+Samsung generates revenue three ways: selling DRAM and NAND at contract prices to server, handset and PC makers; selling leading-edge capacity by the wafer to design companies; and selling phones and TVs by the unit to consumers. Three sentences and you're done — no technical background required. This gate scores 9; the 1 point deducted reflects a failure to understand the cycle, not the business.
 
 Judging where memory stocks sit requires three data sets: QoQ contract price changes, channel inventory in weeks, and the capex cadence of the big three. All three are available, but all three lag — contract prices are published monthly, and by the time you see them turn down, the stock has already fallen 20%. "Understanding the company" and "understanding the stock price" are therefore two different things, and the edge of the circle of competence lies in the latter.
 
@@ -42,7 +42,7 @@ A good business meets three tests: customers cannot do without it, competitors c
 
 The 2-point deduction reflects unstable cash flow. A good business should still earn money in a downturn; memory cannot: the semiconductor division lost KRW 4.36 trillion in 2023Q2 and earned KRW 89.2 trillion in 2026Q2. A twentyfold swing in three years makes this a commodity, not a consumer product.
 
-## Stage three: the moat lies in cost and capacity, not technological leadership
+## Stage three: the moat rests on cost and capacity, not technological leadership
 
 DRAM revenue share of 39.4%, 14.5 percentage points ahead of second-placed SK hynix at 24.9%; HBM share of 33%, up 12 percentage points from 21% last quarter; HBM4 the first in the world to ship in mass production. Taken together, these three numbers show it has at least not fallen behind.
 
@@ -58,7 +58,7 @@ From 2024 to the first half of 2025, Samsung trailed SK hynix by a full year on 
 
 Capital allocation is another layer. First-half 2026 net profit reached KRW 118.7 trillion, yet dividends remain at the KRW 9.8 trillion floor, a payout ratio of about 4%. The money stayed on the company's books rather than returning to shareholders—at the top of the cycle this is conservative, and possibly wasteful. Read this item alongside the sixth gate, so it scores only 6.
 
-## Gate Five: Margin of safety — the P/E is cheap, not the business
+## Gate Five: Margin of safety — a cheap P/E, not a cheap business
 
 At 7.5x P/E and 1.8x P/B, Samsung's market cap is KRW 1,793 trillion (about USD 1.20 trillion). On the numbers alone it is one of the cheapest large-cap tech companies in the world: on the same 2026Q2 profit, Nvidia trades at more than six times its valuation and TSMC at four times.
 
@@ -86,7 +86,7 @@ The biggest risk is not the company, it is the price. The stock trades below 5x 
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

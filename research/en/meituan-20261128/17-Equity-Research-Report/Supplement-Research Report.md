@@ -22,7 +22,7 @@ This report follows a sell-side research report format; all forecasts are assump
 | Net margin | 10.6% | -6.4% | 0.0% | 4.7% |
 | Adjusted net profit | 438 | -215 | 15 | 255 |
 
-> 2024A and 2025A are on the company's annual report basis (2024 operating profit RMB 45.1bn, net profit RMB 35.8bn; 2025 revenue RMB 364.85bn, net loss RMB 23.355bn, operating loss RMB 17bn). 2026E = Q1 91.04 + Q2 104.64 + Q3 115.56 + Q4E 118.0 (+2% QoQ; Q4 is seasonally slow but subsidies taper off); 2026E operating profit = Q1 -6.47 + Q2 2.69 + Q3 1.71 + Q4E 4.5. 2027E reflects this report's assumptions: core local commerce operating margin 10%, new initiatives loss RMB 2bn, unallocated RMB 5bn. All figures are forecasts, not company guidance.
+> 2024A and 2025A follow the company's annual report basis (2024 operating profit RMB 45.1bn, net profit RMB 35.8bn; 2025 revenue RMB 364.85bn, net loss RMB 23.355bn, operating loss RMB 17bn). 2026E = Q1 91.04 + Q2 104.64 + Q3 115.56 + Q4E 118.0 (+2% QoQ; Q4 is seasonally slow, though subsidies taper off); 2026E operating profit = Q1 -6.47 + Q2 2.69 + Q3 1.71 + Q4E 4.5. 2027E reflects this report's assumptions: core local commerce operating margin 10%, new initiatives loss RMB 2bn, unallocated RMB 5bn. All figures are forecasts, not company guidance.
 
 ## Three-scenario valuation (2027E as base)
 
@@ -36,7 +36,7 @@ This report follows a sell-side research report format; all forecasts are assump
 
 ## Chapter 1 Company Overview
 
-Meituan (03690.HK) is China's largest local life services platform. Wang Xing founded the company in 2010 and it listed on the Hong Kong Stock Exchange in September 2018 with weighted voting rights; in April 2021 it raised approximately USD 10bn through a share placement and convertible bonds. Market cap at the close on 27 November 2026 was HKD 419bn, ranking among the top ten Hong Kong-listed tech companies by market cap.
+Meituan (03690.HK) is China's largest local life services platform. Wang Xing founded the company in 2010; it listed on the Hong Kong Stock Exchange in September 2018 with weighted voting rights and raised approximately USD 10bn in April 2021 through a share placement and convertible bonds. Market cap at the close on 27 November 2026 was HKD 419bn, ranking among the top ten Hong Kong-listed tech companies by market cap.
 
 The business has two segments: Core Local Commerce (food delivery, Meituan Instashopping/instant retail, in-store dining and travel), which generated revenue of approximately RMB 80.02bn in Q3 2026, or 69.3%; and New Initiatives (Xiaoxiang Supermarket, Kuailv, Happy Monkey community supermarkets and Keeta overseas), with revenue of RMB 35.54bn, or 30.7%.
 
@@ -44,7 +44,7 @@ Infrastructure: approximately 6 million active delivery riders, approximately 8 
 
 ## Chapter 2 Industry Analysis
 
-China's local life services market is worth roughly RMB 2.5 trillion — food delivery at RMB 550 billion, plus in-store services and instant retail — with online penetration around 30%. Food delivery penetration sits at roughly 25% (RMB 140 billion GTV), while instant retail penetration remains below 5% (deliverable categories approximately RMB 800 billion).
+China's local life services market is worth roughly RMB 2.5 trillion — RMB 550 billion of food delivery plus in-store services and instant retail — with online penetration around 30%. Food delivery penetration sits at roughly 25% (RMB 140 billion GTV), while instant retail penetration remains below 5% (deliverable categories approximately RMB 800 billion).
 
 2025 marked an inflection point for the industry: JD.com entered in February, Alibaba upgraded "Hourly Delivery" to "Taobao Shangou" in April, and subsidy spending topped RMB 100 billion for the full year. The outcome is a 50/43/7 stalemate among the three players — no one exited, but all stopped bidding up prices.
 
@@ -126,7 +126,7 @@ Buy in tranches: 30% at HKD 67.85, scale to 60% below HKD 58, fill to 5% once 20
 
 Exit triggers: 2026Q4 core local commerce operating profit <RMB 3.5 billion, unit volume share <48%, or marketing expense ratio back above 26% — any one cuts the position to below 0.5%.
 
-Difference vs. consensus: the market reads +8.21% as "the subsidy war is over"; we see only a ceasefire. The market values Meituan on 2026 losses; we value it on 2027 normalized profit. The disagreement is how long the ceasefire holds — we assume 4–6 quarters.
+Where we differ from consensus: the market reads +8.21% as "the subsidy war is over"; we see only a ceasefire. The market values Meituan on 2026 losses; we value it on 2027 normalized profit. The disagreement is how long the ceasefire holds — we assume 4–6 quarters.
 
 ## Chapter 12 Appendix: Key Data Tables
 
@@ -138,9 +138,9 @@ Basis of presentation: company-disclosed items are limited to revenue, net profi
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

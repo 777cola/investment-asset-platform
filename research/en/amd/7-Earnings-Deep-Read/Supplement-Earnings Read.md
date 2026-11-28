@@ -21,7 +21,7 @@ Data source: AMD 2026Q2 earnings release (after market close on 2026/08/04) and 
 | Diluted EPS (USD) | 1.39 | 0.53 | +162% |
 | Non-GAAP EPS (USD) | 1.66 | — | Above the consensus of 1.62 |
 
-> Data source: AMD 2026Q2 earnings (after market close on 2026/08/04). Gross margin is GAAP per stockanalysis.com; non-GAAP net income of USD 2.76 billion is from company disclosures.
+> Data source: AMD 2026Q2 results, released after the close on 2026/08/04. Gross margin is GAAP per stockanalysis.com; non-GAAP net income of USD 2.76 billion is from company disclosures.
 
 ## Segment revenue and profitability (USD million)
 
@@ -72,7 +72,7 @@ A bucket of cold water: 56% still trails Nvidia's 74.9% by 19 points. Roughly ha
 
 One offsetting pressure on cost: HBM4. MI450 carries 432GB of HBM4 per card; at mid-2026 contract prices, HBM costs USD 6,000–8,000 per GPU, more than 40% of the card's bill of materials. How much memory makers raise prices in 2027 directly determines whether AMD can hold gross margin at 55%. Attributing the entire gross-margin improvement to product mix is incomplete—it is also a dividend from memory prices not yet having risen fully.
 
-## Tier 3: Costs and profit — R&D fully expensed in the current period
+## Tier 3: Costs and profit — R&D fully expensed in the period
 
 Operating profit was RMB 1.99 billion, a 17.3% margin. The low headline margin reflects full expensing of R&D in the period: R&D was about RMB 2.4 billion this quarter and SG&A about RMB 1.1 billion, RMB 3.5 billion combined, or 30% of revenue. This is standard semiconductor accounting, not AMD being unusually conservative.
 
@@ -84,7 +84,7 @@ On the EPS basis: non-GAAP EPS of USD 1.66 excludes about USD 400 million of sto
 
 ## Tier four: cash flow and balance sheet — inventory build-up has begun
 
-Net profit of RMB 2.297 billion and operating cash flow of about RMB 3 billion give 1.3x coverage — healthy. But capex jumped from RMB 150 million a year ago to RMB 808 million, leaving free cash flow at only about RMB 2.2 billion.
+Net profit of RMB 2.297 billion and operating cash flow of about RMB 3 billion give 1.3x coverage — healthy. Capex, however, jumped from RMB 150 million a year ago to RMB 808 million, leaving free cash flow at only about RMB 2.2 billion.
 
 Why would a fabless company spend RMB 800 million on capex? Two possibilities: prepaying TSMC for CoWoS capacity, or building its own test and system-integration lines (the capability brought by ZT Systems). Either way, it shows 2027 orders are already being scheduled. This is the most informative number in the report — it says more about what management sees than the RMB 13 billion guidance does.
 
@@ -94,7 +94,7 @@ Watch inventory and receivables. Stocking up for MI450 in the second half likely
 
 ## Definitional traps: three easy misreadings
 
-First, segment margin is not company margin. Data Center's 31.3% operating margin looks impressive, but it carries no allocation of company-level R&D headquarters costs and no interest. Treating 31.3% as company profitability would overstate it by 14 percentage points. Second, the high YoY growth has a low base. In Q2 2025, Data Center revenue was only RMB 3.240 billion, a quarter when MI300 was being destocked and MI355X had yet to ramp. Against that base, the Q2 2026 figure of RMB 6.718 billion yields +107%, of which roughly 15 percentage points is base effect. The true two-year compound growth rate is about 45%—still fast, but not a doubling. Third, the midpoint of guidance is not a commitment. Q3 guidance is RMB 13 billion ±0.3 billion, a range of 2.3% either side. Management has historically favored "guidance it can beat," but this quarter's variables sit on the supply side (HBM4 and CoWoS), not the demand side, so the guidance is less credible than usual.
+First, segment margin is not company margin. Data Center's 31.3% operating margin looks impressive, but it excludes any allocation of company-level R&D and headquarters costs, as well as interest. Treating 31.3% as company profitability would overstate it by 14 percentage points. Second, the high YoY growth has a low base. Data Center revenue was only RMB 3.240 billion in Q2 2025, a quarter when MI300 was being destocked and MI355X had yet to ramp. Against that base, the Q2 2026 figure of RMB 6.718 billion yields +107%, of which roughly 15 percentage points is base effect. The true two-year compound growth rate is about 45%—still fast, but not a doubling. Third, the midpoint of guidance is not a commitment. Q3 guidance is RMB 13 billion ±0.3 billion, a range of 2.3% either side. Management has historically favored "guidance it can beat," but this quarter's variables sit on the supply side (HBM4 and CoWoS), not the demand side, so the guidance is less credible than usual.
 
 ## Sources
 
@@ -102,4 +102,4 @@ First, segment margin is not company margin. Data Center's 31.3% operating margi
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

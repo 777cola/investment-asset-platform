@@ -10,9 +10,9 @@ WeChat article copy, plain-text version, no tables used. Figures match the sourc
 
 ## The world's most expensive machine is sold out through 2028
 
-One company sells a single machine for more than EUR 200 million; customers queue two years in advance and must pay upfront. Its pricier model, at EUR 350 million a unit, no one else in the world can build.
+One company sells a single machine for more than EUR 200 million; customers queue two years in advance and pay upfront. Its pricier model, at EUR 350 million a unit, no one else in the world can build.
 
-On 13 October it delivered the strongest quarterly report in its history: net sales of EUR 11.662 billion, up 55.2% YoY; gross margin of 57.5%, up 3.5 percentage points QoQ; net profit of EUR 4.960 billion, up 133.4% YoY. Full-year guidance was raised to EUR 44–45 billion.
+On 13 October it reported the strongest quarter in its history: net sales of EUR 11.662 billion, up 55.2% YoY; gross margin of 57.5%, up 3.5 percentage points QoQ; net profit of EUR 4.960 billion, up 133.4% YoY. Full-year guidance was raised to EUR 44–45 billion.
 
 On the earnings call, management said something more important than any of the numbers: under current capacity plans, it cannot meet customer demand in either 2027 or 2028, and the company is studying further capacity expansion. Customers are already discussing orders for 2029 to 2030.
 
@@ -28,17 +28,17 @@ The market is not wrong. Your method may be.
 
 ## Start with three overlooked details
 
-First, the 133.4% net profit figure is inflated. Of the EUR 4.960 billion, roughly EUR 500 million is a revaluation gain on the Mistral AI stake — paper only, with no cash behind it. Strip that out and net profit is EUR 4.46 billion, up about 110% YoY — still extremely strong, but short of the exaggerated "doubling."
+First, the 133.4% net profit figure is inflated. Of the EUR 4.960 billion, roughly EUR 500 million is a paper revaluation gain on the Mistral AI stake, with no cash behind it. Strip that out and net profit is EUR 4.46 billion, up about 110% YoY — still extremely strong, but short of the exaggerated "doubling."
 
 Second, China's share rebounding to 23% does not signal better demand. It was just 14% last quarter because delayed licence approvals pushed orders into this quarter for delivery. Full-year guidance remains 20%. This is delivery timing, not a change in demand.
 
 Third, and most telling: cash and short-term investments rose from EUR 7.582 billion to EUR 12.735 billion, up EUR 5.15 billion in a single quarter, while the company also spent EUR 4.1 billion on buybacks over the same period. Add the two together and single-quarter operating cash flow exceeds EUR 8 billion — that is the company's true earning power.
 
-## Run another calculation: what is the return if you buy at the current price?
+## Run the numbers again: what return do you get buying at the current price?
 
 Current price USD 1,641.52, or 41x P/E (TTM) — about 43x excluding one-offs — and roughly 31x 2027E EPS of EUR 46.
 
-Base case: 2027 revenue of EUR 52 billion, a 32% net margin and a 32x P/E. That gives a target price of USD 1,708, 4% above the current price.
+Base case: 2027 revenue of EUR 52 billion, a 32% net margin and a 32x P/E, giving a target price of USD 1,708, 4% above the current price.
 
 In other words, even if the company gets everything right — sells out capacity, achieves value-based pricing and lifts gross margin above 57% — the return over the next twelve months is in the single digits.
 
@@ -80,9 +80,9 @@ Your job is not to judge whether the house is any good, but to wait for an after
 
 ## Sources
 
-- ASML Q3 2026 results and earnings call (released October 13, 2026; net sales, gross margin, guidance)
+- ASML Q3 2026 results and earnings call: net sales, gross margin and guidance (released October 13, 2026)
 - ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue of EUR 3.289 billion; China at 23% of net system sales; one-off equity revaluation gain of about EUR 500 million
-- AWP/Alliance News: ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
+- ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
 - China Electronics News, "ASML: Quarterly Sales Hit Record High" (2026/10/13): China at 20% of guidance; EUV and non-EUV growth rates
 
 Zhitong Finance (2026/10/13): EUV system sales EUR 4.1 billion, up 94% YoY

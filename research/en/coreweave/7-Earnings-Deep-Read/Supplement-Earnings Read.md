@@ -21,7 +21,7 @@ Reporting period: Q3 FY2026 (July–September 2026), released after market close
 | Net loss | — | — | -709 | Same period last year -110 |
 | Free cash flow | -4,711 | -5,743 | -7,466 | The gap widens |
 
-> Q1/Q2 revenue is back-solved from Q3's +42% QoQ growth (36.61/1.42≈25.8; 25.8/1.42≈18.2), and Q2 adjusted operating income from the 5.0% margin disclosed by management. Q1/Q2 free cash flow is taken from the quarterly series cited in the working papers. Source: Q3 2026 earnings release and 10-Q.
+> Q1/Q2 revenue is back-solved from Q3's +42% QoQ growth (36.61/1.42≈25.8; 25.8/1.42≈18.2), and Q2 adjusted operating income from management's disclosed 5.0% margin. Q1/Q2 free cash flow is taken from the quarterly series cited in the working papers. Source: Q3 2026 earnings release and 10-Q.
 
 ## Operating metrics and orders
 
@@ -38,7 +38,7 @@ Reporting period: Q3 FY2026 (July–September 2026), released after market close
 
 ## Layer one: revenue mix — growth is entirely from newly energised racks
 
-GPU compute rented by the hour accounts for the vast majority of the RMB 3.661 billion in revenue. The +42% quarter-on-quarter was driven not by price increases—which phase in gradually under contracts—but by new racks coming online: power in operation rose from about 1.5GW to 1.7GW in the quarter, with utilisation of the existing fleet also improving. This also explains why the 25% price hike in July did not accelerate QoQ growth: only newly signed contracts carry the new price, while existing contracts wait for renewal.
+Hourly GPU compute rental accounts for the vast majority of the RMB 3.661 billion in revenue. The +42% QoQ was driven not by pricing—which phases in gradually under contracts—but by new racks coming online: power in operation rose from about 1.5GW to 1.7GW in the quarter, with utilisation of the existing fleet also improving. That also explains why the 25% price hike in July did not accelerate QoQ growth: only newly signed contracts carry the new price, while existing contracts wait for renewal.
 
 Customer concentration warrants the most caution: the top two customers account for 54% of revenue, and contracts are written as a "maximum commitment amount" rather than a "guaranteed minimum payment." Revenue visibility therefore hinges on the capex decisions of two companies rather than on diversified market demand. The industry generally treats any single customer above 20% as a warning sign; here it is 54%.
 
@@ -50,13 +50,13 @@ Cost growth is more telling. Revenue rose 168% YoY, yet the adjusted operating m
 
 ## Tier 3: Expenses and profit — interest is the real expense line
 
-Adjusted operating profit of RMB 379 million becomes a net loss of RMB -709 million, and three items bridge the gap: share-based compensation of about RMB 170 million (back-solved from 379−207), net interest of RMB 846 million, and a small residual. Of these, net interest of RMB 846 million equals 23.1% of revenue and 2.2x adjusted operating profit. That is the company's real "expense sheet," and the non-GAAP presentation strips it out entirely.
+Adjusted operating profit of RMB 379 million becomes a net loss of RMB -709 million, bridged by three items: share-based compensation of about RMB 170 million (back-solved from 379−207), net interest of RMB 846 million, and a small residual. Of these, net interest of RMB 846 million equals 23.1% of revenue and 2.2x adjusted operating profit. That is the company's real "expense sheet," and the non-GAAP presentation strips it out entirely.
 
 Q4 guidance pushes interest to USD 1.05–1.15 billion, implying full-year interest expense of nearly USD 3.5 billion. For comparison, full-year 2026 revenue guidance is USD 13.0–13.3 billion, so interest exceeds 26% of revenue. When a company pays more than a quarter of its revenue to creditors, its income statement structurally does not belong to shareholders.
 
 ## Layer four: cash flow and balance sheet — the gap is widening, not narrowing
 
-Operating cash flow was RMB 1.975 billion, of which RMB 2.127 billion came from an increase in customer prepayments; excluding prepayments, day-to-day operations generated a net cash outflow. Capex cash outlay was RMB 9.441 billion (RMB 14.5 billion on an accrual basis) and free cash flow was -RMB 7.466 billion, with the shortfall widening every quarter: Q1 -47.11, Q2 -57.43, Q3 -74.66.
+Operating cash flow was RMB 1.975 billion, of which RMB 2.127 billion came from an increase in customer prepayments; excluding prepayments, day-to-day operations generated a net cash outflow. Capex cash outlay was RMB 9.441 billion (RMB 14.5 billion on an accrual basis), and free cash flow was -RMB 7.466 billion, with the shortfall widening every quarter: Q1 -47.11, Q2 -57.43, Q3 -74.66.
 
 On the asset side, 4.6GW of contracted power and 1.7GW in operation imply very large equipment and construction-in-progress balances. On the liability side, total debt stands at RMB 46.873 billion (RMB 41.6 billion with recourse) at an average cost of 7.9%, with about RMB 13.4 billion maturing over the next two years. Against a market cap of RMB 22 billion, equity accounts for only 26% of an enterprise value of about USD 83.5 billion. That structure determines one thing: leverage amplifies any bad news on cash flow 4x on its way to the share price.
 
@@ -73,12 +73,12 @@ One more item to watch: prepayments are booked as "deferred revenue" — a liabi
 ## Sources
 
 - CoreWeave Q3 2026 results and 10-Q filed after the close on 2026/11/10
-- CoreWeave's $2.1B in Customer Advances Topped Its Operating Cash Flow
+- CoreWeave's $2.1B Customer Advances Topped Its Operating Cash Flow
 
-Global Data Center Hub, 2026/11/18 — line-by-line breakdown of the 10-Q
+Global Data Center Hub, 2026/11/18 — a line-by-line breakdown of the 10-Q
 - CoreWeave 2026Q3 10-Q (filed November 10, 2026; customer concentration, debt maturities and lease liabilities)
 - Ainvest, "CoreWeave Raised Its Forecast. The Market Was Never Worried About Demand." (2026/11/09)
 - Cailianshe, "Huang Jen-hsun 'Falls From Grace': Who Gets Hurt?", 2026/11/17 — bonds enter distress territory
 - China Securities Network, "Sudden Negative News: Nvidia Falls Over 14%" (2026/11/20; Nasdaq -5.28%, Philadelphia Semiconductor Index -10.73%)
-- CoreWeave (CRWV) statistics, per stockanalysis.com/stocks/crwv/statistics/: 556.13 million shares outstanding, debt/equity 16.45, data as of mid-November
+- CoreWeave (CRWV): 556.13 million shares outstanding and debt/equity of 16.45, per stockanalysis.com/stocks/crwv/statistics/; data as of mid-November
 - Share price vs 52-week range: batchdata B9.json (close USD 39.51, 2026/11/20)

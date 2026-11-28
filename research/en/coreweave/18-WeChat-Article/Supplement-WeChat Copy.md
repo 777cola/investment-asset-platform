@@ -10,7 +10,7 @@ WeChat article copy, plain text ready to copy. Sources: CoreWeave 2026Q3 earning
 
 ## Title options (choose one)
 
-- Revenue doubled and orders hit RMB 132.5 billion, yet the stock is down 71% — demand is not this company's problem
+- Revenue doubled and orders reached RMB 132.5 billion, yet the stock is down 71% — demand is not this company's problem
 
 - Burning USD 7.5 billion a quarter with interest at 2.2x profit: inside CoreWeave's books
 
@@ -40,7 +40,7 @@ Hence a strange phenomenon: revenue is flying, cash is leaking. Growth is not or
 
 ## Part Two: The RMB 132.5 billion order is real, but only on paper
 
-Backlog rose from RMB 104.0 billion to RMB 132.5 billion in a single quarter, an increase of RMB 28.5 billion. The number is real, and the cross-checks hold up.
+Backlog rose by RMB 28.5 billion in a single quarter, from RMB 104.0 billion to RMB 132.5 billion. The number is real, and the cross-checks hold up.
 
 But orders and cash are two different things. Most of these contracts are "maximum commitment" agreements: customers pay for actual usage, not "pay whether they use it or not." If customers use less, the company does not collect the full amount, yet the racks, power and debt have all been provisioned for full capacity.
 
@@ -48,9 +48,9 @@ The conversion rate makes this clear: single-quarter revenue of RMB 3.661 billio
 
 ## Part Three: Why a 71% drop still leaves it expensive
 
-This is where most people get it wrong: cheapness is about enterprise value, not market cap.
+Most people get this wrong: cheapness is about enterprise value, not market cap.
 
-Market cap is now USD 22 billion, but add debt and lease liabilities and enterprise value reaches USD 83.5 billion. In other words, equity accounts for only 26% of enterprise value; the remaining 74% belongs to creditors.
+Market cap is now USD 22 billion, but adding debt and lease liabilities takes enterprise value to USD 83.5 billion. In other words, equity accounts for only 26% of enterprise value; the remaining 74% belongs to creditors.
 
 That structure cuts one way: a 10% fall in enterprise value wipes 38% off equity. The stock can double on the way up and halve twice over on the way down.
 
@@ -66,13 +66,13 @@ Pricing tells the same story. The ability to raise prices shows cards are scarce
 
 ## Closing: what signals I will watch
 
-I would neither buy nor short. For a company like this, the right stance is to put it on the watchlist and wait for conditions to change. Three conditions, all of which must be met:
+I would neither buy nor short. For a company like this, the right stance is to keep it on the watchlist and wait for conditions to change. Three conditions, all of which must be met:
 
-- The free cash flow gap narrows for two consecutive quarters, and management can say which year and which quarter it turns positive
+- The free cash flow gap narrows for two consecutive quarters, and management can specify which year and which quarter it turns positive
 
 - Debt duration extends: the RMB 13.4 billion maturing within two years is swapped into 5-year-plus maturities, or new bonds are issued at a coupon below 10%
 
-- At least one major customer changes its contract from a "maximum commitment amount" to "guaranteed minimum payment"
+- At least one major customer shifts its contract from a "maximum commitment amount" to "guaranteed minimum payment"
 
 None of these three can be solved by "better AI demand." They are all about the capital structure.
 
@@ -81,12 +81,12 @@ So my conclusion is simple: a 71% drop is not a reason to buy. What fell is shar
 ## Sources
 
 - CoreWeave Q3 2026 results and 10-Q filed after the close on 2026/11/10
-- CoreWeave's $2.1B in Customer Advances Topped Its Operating Cash Flow
+- CoreWeave's $2.1B Customer Advances Topped Its Operating Cash Flow
 
-Global Data Center Hub, 2026/11/18 — line-by-line breakdown of the 10-Q
+Global Data Center Hub, 2026/11/18 — a line-by-line breakdown of the 10-Q
 - CoreWeave 2026Q3 10-Q (filed November 10, 2026; customer concentration, debt maturities and lease liabilities)
 - Ainvest, "CoreWeave Raised Its Forecast. The Market Was Never Worried About Demand." (2026/11/09)
 - Cailianshe, "Huang Jen-hsun 'Falls From Grace': Who Gets Hurt?", 2026/11/17 — bonds enter distress territory
 - China Securities Network, "Sudden Negative News: Nvidia Falls Over 14%" (2026/11/20; Nasdaq -5.28%, Philadelphia Semiconductor Index -10.73%)
-- CoreWeave (CRWV) statistics, per stockanalysis.com/stocks/crwv/statistics/: 556.13 million shares outstanding, debt/equity 16.45, data as of mid-November
+- CoreWeave (CRWV): 556.13 million shares outstanding and debt/equity of 16.45, per stockanalysis.com/stocks/crwv/statistics/; data as of mid-November
 - Share price vs 52-week range: batchdata B9.json (close USD 39.51, 2026/11/20)

@@ -6,7 +6,7 @@
 
 ## Notes
 
-Market caps are approximate as of late November 2026; P/E and ROE are indicative and used only for cross-sectional ranking. The screening funnel (30→14→9→6) is this report's own coarse filter, not a quantitative model.
+Market caps are approximate as of late November 2026; P/E and ROE are indicative only and serve solely for cross-sectional ranking. The screening funnel (30→14→9→6) is this report's own coarse filter rather than a quantitative model.
 
 ## Peer comparison (second half of 2026)
 
@@ -16,22 +16,22 @@ Market caps are approximate as of late November 2026; P/E and ROE are indicative
 | Apple | About USD 4 trillion | +6% | Approximately 46% | Approximately 33x | Approximately 140% | Eliminated: same valuation, gross margin twice as high |
 | Samsung Electronics | Approximately KRW 500 trillion | +8% | About 32% | Approximately 12x | Approximately 9% | Memory-cycle beneficiary, not a competitor to Xiaomi |
 | BYD | Around RMB 800 billion | +5% | Approximately 18% | Approximately 22x | Approximately 18% | Eliminate: pure automakers, no ecosystem premium |
-| Li Auto | About HKD 180 billion | -10% | Approximately 19% | Approximately 15x | Approximately 8% | Single-category players have been eliminated; the EREV segment faces direct pressure from Pengcheng |
+| Li Auto | About HKD 180 billion | -10% | Approximately 19% | Approximately 15x | Approximately 8% | Single-category players have been eliminated, and the EREV segment faces direct pressure from Pengcheng |
 | Transsion Holdings | Approximately RMB 80 billion | -8% | Approximately 21% | Around 14x | Approximately 15% | Eliminated: no high-end, no automotive, no ecosystem |
 
-> Market caps are approximate as of late November 2026 and are used only for relative ranking, not for precise citation. Growth and gross margin reflect each company's latest reported quarter. P/E is trailing 12-month or annualised, with Samsung and BYD calculated on local-currency market caps; ROE is an approximate annualised figure. Xiaomi's P/E is based on annualised Q3 adjusted net profit.
+> Market caps are approximate as of late November 2026 and serve only to rank the companies, not as precise citations. Growth and gross margin are for each company's latest reported quarter. P/E is trailing 12-month or annualised, with Samsung and BYD calculated on local-currency market caps; ROE is approximate and annualised. Xiaomi's P/E is based on annualised Q3 adjusted net profit.
 
 ## Step 1: Narrow 30 companies down to 6
 
-The screen starts with roughly 30 Chinese and global leaders across two chains: consumer electronics and new energy vehicles. The first filter — "own brand, own channel, own R&D" — eliminates pure contract manufacturers (Hon Hai, Luxshare, Wingtech) and pure component makers (Sunny Optical, BOE, Inovance), leaving 14.
+The screen begins with roughly 30 Chinese and global leaders across two chains: consumer electronics and new energy vehicles. The first filter — "own brand, own channel, own R&D" — removes pure contract manufacturers (Hon Hai, Luxshare, Wingtech) and pure component makers (Sunny Optical, BOE, Inovance), leaving 14.
 
-The second filter, "consistently profitable over the last four quarters", eliminates loss-making NIO, XPeng and Leapmotor, plus tail-end automakers reliant on subsidies, leaving 9. The third, "market cap above the equivalent of RMB 50 billion", eliminates small consumer-electronics companies, leaving 6.
+The second filter, "consistently profitable over the last four quarters", removes loss-making NIO, XPeng and Leapmotor, along with tail-end automakers reliant on subsidies, leaving 9. The third, "market cap above the equivalent of RMB 50 billion", removes small consumer-electronics companies, leaving 6.
 
-Of these 6, only Xiaomi spans all three lines: phones, IoT and cars. The "final pick is Xiaomi" conclusion therefore carries no intellectual content — it is the inevitable output of the filters, not a research finding. The real question for research is a different one: do these three lines, taken together, add or subtract value.
+Of these 6, only Xiaomi spans all three lines: phones, IoT and cars. The conclusion that Xiaomi is the final pick therefore carries no intellectual content — it is the inevitable output of the filters, not a research finding. The real research question is different: do these three lines, taken together, add or subtract value.
 
 ## Step two: why the other five were eliminated
 
-Apple was screened out not because it is inferior but because it cannot be compared. A 46% gross margin and 140% ROE are the financial hallmarks of a "standard setter"; Xiaomi's 20.2% gross margin is the hallmark of a "standard executor." At the same 33x, buying Apple is buying certainty; buying Xiaomi is buying possibility.
+Apple was screened out not because it is inferior but because it cannot be compared. A 46% gross margin and 140% ROE are the financial hallmarks of a "standard setter"; Xiaomi's 20.2% gross margin marks it out as a "standard executor." At the same 33x, buying Apple is buying certainty; buying Xiaomi is buying possibility.
 
 Samsung was screened out because it sits on the opposite side of Xiaomi. Memory price increases are a positive for Samsung and a negative for Xiaomi—holding this pair in the same portfolio is essentially a hedge, not stock selection.
 
@@ -51,9 +51,9 @@ One more note on what "ranking" means here. The business models of these six com
 
 - Xiaomi Corporation Q3 2026 results announcement (HKEX, released after market close on 24 November 2026)
 - Xiaomi 2026Q3 Earnings Call Transcript (2026/11/24, remarks by Lu Weibing and Alain Lam)
-- Yicai: Xiaomi Q3 revenue RMB 107.2bn, adjusted net profit RMB 4.88bn (2026/11/25)
-- Cailianshe: Memory price rises squeeze smartphone gross margin; Xiaomi EV delivers first quarterly profit (2026/11/25)
+- Yicai: Xiaomi Q3 revenue RMB 107.2bn; adjusted net profit RMB 4.88bn (2026/11/25)
+- Cailianshe: memory price inflation squeezes smartphone gross margin; Xiaomi EV posts first quarterly profit (2026/11/25)
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741 billion shares, based on the share capital disclosed in the company's Q3 2026 announcement
+- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement

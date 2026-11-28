@@ -2,7 +2,7 @@
 
 - Research date：2026/07/27
 - Price：1816000 KRW
-- Market cap：Approximately KRW 1,291 trillion (approximately USD 920 billion)
+- Market cap：About KRW 1,291trn (about USD 920bn)
 
 ## Notes
 
@@ -16,16 +16,16 @@ The Q&A format follows the style of Duan Yongping's public interviews. The views
 | Will it still be around in ten years? | The upside is there, but a profit margin ten years out has no bearing on today. | Three-player oligopoly, backed by Korean industrial policy |
 | Can you understand it? | The business is easy to understand; the inflection point is not. | Inventory, capex and contract prices are the three variables worth tracking; the inflection point cannot be predicted |
 | At what price to buy | Below KRW 1.65 million (6x 2027) | A 10% margin of safety; only below 1.4 million is it enough to go heavy |
-| What is there to fear most? | The biggest trap is mistaking "fallen a lot" for "cheap" | After the 38% drop, our neutral target still sits 9% below the current price |
+| What is there to fear most? | The biggest trap is mistaking "fallen a lot" for "cheap" | After the 38% drop, our neutral target still sits 9% below the current price. |
 | What if you already hold it? | Hold, no add; add only on a break below 1.4 million | Sell only when a falsifying signal appears |
 
-> Price is based on the 2026/07/27 close of KRW 1,816,000. The valuation method is consistent with m04 (2027 operating profit × multiple + net cash).
+> Price is based on the 2026/07/27 close of KRW 1,816,000, with the valuation methodology consistent with m04 (2027 operating profit × multiple + net cash).
 
 ## Q: Is this a good business?
 
-Answer: a good industry and a good company, but not a good business. A good industry means only three players plus one chaser remain in memory and the ten-way melee is over for good; a good company means SK hynix has built a genuine HBM lead that others cannot close within two years; not a good business means raising prices loses customers — when commodity DRAM prices rose 60%, customers did not run because they had no choice, not because they could not do without it.
+Answer: a good industry and a good company, but not a good business. A good industry because memory now has only three players plus one chaser — the ten-way melee is over for good. A good company because SK hynix has built a genuine HBM lead that others cannot close within two years. Not a good business because raising prices loses customers: when commodity DRAM prices rose 60%, customers did not run because they had no choice, not because they could not do without it.
 
-The real dividing line is the small HBM slice: prices there tripled and customers still scrambled to sign long-term agreements, so that segment counts as a good business. But that slice is only 30-40% of revenue, and its contracts run on annual terms. Applying a ten-tenths valuation to four-tenths of business quality is why many people lose money.
+The real dividing line is the small HBM slice. Prices there tripled and customers still scrambled to sign long-term agreements, so that segment counts as a good business. But that slice is only 30-40% of revenue, and its contracts run on annual terms. Applying a ten-tenths valuation to four-tenths of business quality is why many people lose money.
 
 ## Q: Will it still be around in ten years?
 
@@ -43,7 +43,7 @@ The inflection point is not understandable. The CEO said on July 10 that 2027 wi
 
 ## Q: At what price to buy?
 
-Answer: below KRW 1.65 million — 6x 2027 operating profit plus net cash, with a 10% margin of safety. The stock is now KRW 1.816 million, 9% more expensive.
+Answer: below KRW 1.65 million — 6x 2027 operating profit plus net cash, with a 10% margin of safety. At KRW 1.816 million the stock is now 9% more expensive.
 
 Why not wait for KRW 1.4 million? Because good companies are rarely "cheap enough," and KRW 1.4 million may never come. Scaling in makes sense: buy a third at KRW 1.65 million, add to half at KRW 1.4 million; if it falls further, the thesis is wrong, not the price.
 
@@ -67,6 +67,6 @@ If your cost is above 2.5 million, ask yourself one question: why did you buy it
 
 - SK hynix Q1 FY2026 results and earnings call (2026/04/22–23): revenue KRW 52.58 trillion, operating profit KRW 37.61 trillion
 - KIS Korea Q2 earnings preview (2026/07/12), via Sina Finance/Gelonghui: revenue KRW 80.9 trillion, operating profit KRW 60.4 trillion, operating margin 65%
-- SK hynix's US ADR listed on Nasdaq on 2026/07/10; the stock has since retreated 33% from its late-June high within three weeks (reported 2026/07/13)
+- SK hynix's US ADR listed on Nasdaq on 2026/07/10, and the stock has since retreated 33% from its late-June high within three weeks (reported 2026/07/13)
 - stockanalysis.com/quote/krx/000660/financials/ (quarterly income statement and free cash flow, through 2026Q1)
-- Share price, 52-week range and market cap: Korea Exchange daily data as of the 27 July 2026 close; market cap based on 711 million shares
+- Share price, 52-week range and market cap: Korea Exchange daily data as of the 27 July 2026 close; market cap on 711 million shares

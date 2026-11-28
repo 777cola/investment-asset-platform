@@ -6,9 +6,9 @@
 
 ## Notes
 
-Market caps are based on mid-September 2026 quotes. Zhongji closed at RMB 925.236 on 9/18; Eoptolink and TFC use 9/16 closing prices and total market caps (RMB 435.35 / RMB 607.2 billion and RMB 278.40 / RMB 303.7 billion, respectively); Accelink is a rough estimate based on the 9/15 close of RMB 185.21 and about 790 million shares. 2026H1 financials are taken from each company's interim report. P/E (H1 annualised) is this report's rough calculation, not consensus.
+Market caps are based on mid-September 2026 quotes. Zhongji closed at RMB 925.236 on 9/18. For Eoptolink and TFC we use 9/16 closing prices and total market caps (RMB 435.35 / RMB 607.2 billion and RMB 278.40 / RMB 303.7 billion, respectively). Accelink is a rough estimate based on the 9/15 close of RMB 185.21 and about 790 million shares. 2026H1 financials are taken from each company's interim report. P/E (H1 annualised) is our rough calculation, not consensus.
 
-## Six-peer comparison: 2026H1 financials, market cap as of mid-September
+## Six-peer comparison: 2026H1 financials; market cap as of mid-September
 
 | The company | Market cap | 2026H1 revenue | Growth rate | Gross margin | Net margin | PE (H1 annualized) | ROE |
 |---|---|---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Market caps are based on mid-September 2026 quotes. Zhongji closed at RMB 925.23
 | Coherent | — (US stocks) | — | — | — | — | — | — |
 | Lumentum | — (US stocks) | — | — | — | — | — | — |
 
-> P/E (H1 annualised) = market cap / (2026H1 net profit × 2); a rough calculation, not a forecast. Market cap: Zhongji at the September 18 close of RMB 925.236 × 1.178 billion shares; Eoptolink at the September 16 close of RMB 435.35, implying RMB 607.2 billion; TFC at RMB 278.40 on September 16, implying RMB 303.7 billion; Accelink at the September 15 close of RMB 185.21 × about 790 million shares. Coherent and Lumentum report on different fiscal-year bases, so no quantitative comparison is made.
+> P/E (1H annualised) = market cap / (2026H1 net profit × 2); a rough calculation, not a forecast. Market cap: Zhongji at the September 18 close of RMB 925.236 × 1.178 billion shares; Eoptolink at the September 16 close of RMB 435.35, implying RMB 607.2 billion; TFC at RMB 278.40 on September 16, implying RMB 303.7 billion; Accelink at the September 15 close of RMB 185.21 × about 790 million shares. Coherent and Lumentum report on different fiscal-year bases, so no quantitative comparison is made.
 
 ## Step 1 screening: 20 companies down to 6
 
@@ -37,7 +37,7 @@ Coherent, Lumentum: They control EML optical chips, the link in this chain with 
 
 ## Final pick: Zhongji vs. Eoptolink — what decides the choice
 
-The gap between the two is narrower than expected. Zhongji's revenue is twice Eoptolink's and it ranks first globally by share; but Eoptolink's 48.44% gross margin is 2pp higher, its 36.0% net margin is 3.3pp higher, its 21.5% net cash ratio beats Zhongji's 13.2%, and its valuation (40.3x H1 annualised) is below Zhongji's (53.3x TTM).
+The gap between the two is narrower than expected. Zhongji's revenue is twice Eoptolink's and it ranks first globally by share; but Eoptolink's 48.44% gross margin is 2pp higher, its 36.0% net margin is 3.3pp higher, its 21.5% net cash ratio beats Zhongji's 13.2%, and its valuation (40.3x H1 annualised) sits below Zhongji's (53.3x TTM).
 
 So why still pick Zhongji as the research subject? Three reasons. ① Scale determines supply-chain position: 18.99 million units shipped in the half-year gives it a notch more bargaining power on chip procurement and capacity priority; ② deeper in-house silicon photonics: 1.6T silicon photonics, 3.2T NPO and 6.4T NPO are already developed, and 2.4T silicon photonics + lithium niobate can iterate toward 3.2T — a fuller technology roadmap than its rival's; ③ a more "NVIDIA" customer structure: top customer at 25.1%, directly tied to GPU shipment cadence.
 
@@ -54,6 +54,6 @@ Why not buy now is equally clear: a 53.3x P/E (TTM) and a 39.9x annualised 1H P/
 - Zhongji Innolight 2026 Interim Report (released August 21, 2026)
 - Shanghai Securities News: "Zhongji Innolight 2025 Net Profit Up 108.78% YoY" (2026/03/30)
 - BT Finance, "Zhongji Innolight net profit RMB 13.65 billion, cash flow RMB 1.8 billion: where is the optical-module money tied up?" (2026/09/07)
-- 21st Century Business Herald: "First-half net profit tops full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
-- Sina Finance broker commentary: "Zhongji Innolight: sustained high earnings growth, global optical interconnect leadership remains solid" (2026/09/08)
-- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the September 18, 2026 close
+- 21st Century Business Herald: "First-half net profit exceeds full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
+- Sina Finance broker commentary: "Zhongji Innolight: high earnings growth sustained; global optical interconnect leadership intact" (2026/09/08)
+- Share price, 52-week range and total share capital: batchdata market data and public disclosures, as of the 18 September 2026 close

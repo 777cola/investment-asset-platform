@@ -40,23 +40,23 @@ No mechanical averaging between the two levels. If the stock falls to 55 because
 
 Do not use a price stop on this stock. Volatility is simply too high: down 29% year to date and 39.8% from its high, so any 15% price stop would be triggered repeatedly. A stop-loss exists to control losses, not to control volatility.
 
-The right approach is a thesis stop: of the five assumptions written at purchase, if any one is disproven, trim the position. Single-digit revenue growth guidance for 2027, for example, would break the assumption that "price increases plus advertising sustain double-digit growth", warranting a cut to 2%; a 2027 operating margin below 30% would break "costs are controllable", warranting a full exit.
+The right approach is a thesis stop: if any one of the five assumptions written at purchase is disproven, trim the position. Single-digit revenue growth guidance for 2027, for example, would break the assumption that "price increases plus advertising sustain double-digit growth", warranting a cut to 2%; a 2027 operating margin below 30% would break "costs are controllable", warranting a full exit.
 
 The cost of this method is slow reaction — earnings come four times a year and events a few times a year, so stops always lag. But it avoids the risk of being washed out by noise, and that risk does greater damage to long-term holding.
 
 ## Calculate the three exposures separately to gauge correlation with other holdings
 
-Advertising-cycle exposure. Moves with Meta and Alphabet: strong advertiser budgets lift all three, weak budgets drag all three. Advertising is just 5.3% of Netflix's business, so the exposure is small, but the direction is the same.
+Advertising-cycle exposure. Netflix trades with Meta and Alphabet: strong advertiser budgets lift all three, weak budgets drag all three. Advertising is only 5.3% of Netflix's business, so the exposure is small, but the direction is the same.
 
-Content and IP-cycle exposure. More often inverse than aligned with Disney, since the two compete for the same users' subscription fees. Holding Disney alongside amounts to running a hedge, but neither side makes money.
+Content and IP-cycle exposure. More often inverse than aligned with Disney, as the two compete for the same subscribers' fees. Holding Disney alongside amounts to a hedge, but neither side makes money.
 
 Rate exposure. Negatively correlated. Netflix's valuation rests on discounted cash flow, so rising rates compress the multiple. Its debt is fixed-rate, locking in interest costs, so rising rates barely affect profit but hit valuation hard. If the portfolio already holds a lot of long-duration assets (e.g., high-multiple software stocks), adding Netflix increases rate sensitivity.
 
 ## Sources
 
-- Netflix Q3 2026 earnings and shareholder letter (released after the US close on October 20, 2026)
+- Netflix Q3 2026 results and shareholder letter, released after the US close on October 20, 2026
 - Netflix Q3 2026 earnings call transcript (2026/10/20)
-- Zhitong Finance: Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut (2026/10/21)
-- Netflix 10-for-1 stock split: board approval 2025/10/30, record date 2025/11/10, effective 2025/11/17 (TheStreet, Nasdaq)
+- Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut
+- Netflix 10-for-1 stock split: board approval 2025/10/30; record date 2025/11/10; effective 2025/11/17 (TheStreet, Nasdaq)
 - Netflix layoffs and restructuring: co-CEOs' internal memo, 2026/10/13, cutting roughly 6% of staff (nearly 1,000 people), per AP and SETN
-- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all on a post-split basis
+- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all post-split

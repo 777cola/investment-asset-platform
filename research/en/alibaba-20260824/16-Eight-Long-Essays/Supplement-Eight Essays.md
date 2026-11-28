@@ -6,7 +6,7 @@
 
 ## Notes
 
-The eight sections are eight facets of a single underlying model. All figures are drawn consistently from the FY2027 Q1 announcement and this report's SOTP, and no information after the report date has been introduced.
+These eight sections are eight facets of one underlying model. All figures are drawn consistently from the FY2027 Q1 announcement and this report's SOTP, and no information after the report date has been introduced.
 
 ## Sources
 

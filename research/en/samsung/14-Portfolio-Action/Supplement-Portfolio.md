@@ -6,7 +6,7 @@
 
 ## Notes
 
-Positioning recommendations reflect the views of this report and are not investment advice. PB-implied price levels: net assets per share KRW 152,800 (KRW 996 trillion ÷ 6.52 billion shares); 240,000→1.57x, 330,000→2.16x, 400,000→2.62x (minor differences from the table due to rounding).
+Positioning recommendations reflect the views of this report and are not investment advice. PB-implied price levels: net assets per share of KRW 152,800 (KRW 996 trillion ÷ 6.52 billion shares); 240,000→1.57x, 330,000→2.16x, 400,000→2.62x (minor differences from the table due to rounding).
 
 Correlation coefficients are this report's subjective estimates, based on daily returns from 2024–2026 rather than precise regression results.
 
@@ -16,9 +16,9 @@ The 2022 drawdown and rebound are a review of publicly available market data.
 
 | Scenario | Position | Trigger conditions | Rationale |
 |---|---|---|---|
-| Initial position | 1.5% | Current price around KRW 275,000 | HBM share and results confirmed; the stock trades at a 24% discount |
-| Second batch | 1.5% | Share price ≤KRW 240,000 (PB 1.55x) | Average cost now down to around 257,000; the neutral scenario still delivers a positive return |
-| Third batch | 2.0% | Q3 operating profit of at least 95 trillion won, with HBM4E certification secured | Go full weight only when both conditions hold, avoiding heavy positioning at the cycle peak |
+| Initial position | 1.5% | Current price around KRW 275,000 | HBM share and results confirmed; stock trades at a 24% discount |
+| Second batch | 1.5% | Share price ≤KRW 240,000 (PB 1.55x) | Average cost is now down to around 257,000, and the neutral scenario still delivers a positive return |
+| Third batch | 2.0% | Samsung's Q3 operating profit of at least KRW95trn, with HBM4E certification secured | Go full weight only when both conditions hold, and avoid heavy positioning at the cycle peak |
 | Trim position by one notch | -1/3 | Share price ≥KRW 330,000 (PB 2.2x) | Odds gone, recover cost first |
 | Cut position by half | -50% | DRAM contract prices fall MoM for a second straight month | Logical stop-loss, regardless of profit or loss |
 
@@ -34,15 +34,15 @@ Position sizing is capped by the damage in the worst case, not by the return in 
 
 ## Position-building pace: three tranches, at least one month apart
 
-Buy the first tranche now, 1.5%. This is not a call that we are at the bottom; it is an admission that we may be buying at the cycle top — paying 1.5% for not being absent, at a controllable cost.
+Buy the first tranche now at 1.5%. This is not a call that we are at the bottom; it is an admission that we may be buying at the cycle top — paying 1.5% for not being absent, at a controllable cost.
 
-The second tranche goes in below KRW 240,000, 1.5%. That level equates to 1.55x P/B, close to the median of Samsung's historical valuation range of 1.4-1.6x. If it never falls to that level, the market is more optimistic than I thought, so I won't add and won't chase.
+The second tranche goes in below KRW 240,000, 1.5%. That level equates to 1.55x P/B, close to the 1.4-1.6x median of Samsung's historical valuation range. If it never falls to that level, the market is more optimistic than I thought, so I won't add and won't chase.
 
 The third tranche executes only when two conditions hold simultaneously: Q3 operating profit ≥ KRW 95 trillion (price increases still passing through) plus HBM4E certification secured (share can reach 40%). If either condition is missing, do not fill the position — this is the only mechanism preventing us from filling the position to the max at the cycle top.
 
 ## Trim and stop-loss: trim on price, exit on thesis
 
-Trim on price in two tiers: cut one-third at KRW 330,000 (PB 2.13x) and another half at KRW 400,000 (PB 2.6x). The logic is simple: the payoff disappears. At that price the optimistic scenario is already in the price, leaving only risk.
+Trim in two tiers on price: cut one-third at KRW 330,000 (PB 2.13x) and another half at KRW 400,000 (PB 2.6x). The logic is simple: the payoff disappears. At that price the optimistic scenario is already discounted, leaving only risk.
 
 There is only one logical stop: if DRAM contract prices fall MoM for two consecutive months, cut half the position. The rule ignores the share price, the financials and management commentary; it looks only at TrendForce's monthly data. Its purpose is to prevent "telling a story during a decline" — the main way investors lose money in cyclicals is persuading themselves not to stop out on "long-term demand" while profits slide.
 
@@ -50,7 +50,7 @@ Why no price stop (say -20%)? Because cyclicals naturally swing more than 20%, a
 
 ## Correlation: it is the same bet as your other holdings
 
-Samsung's correlation with SK hynix and Micron exceeds 0.85 — same price cycle, same customers, same industry data. With TSMC and Nvidia, both part of the AI capex chain, it sits at 0.6–0.7, and with A-share semiconductors at around 0.5 on sentiment transmission. This is not a diversification tool but another expression of the same bet.
+Samsung's correlation with SK hynix and Micron exceeds 0.85 — the same price cycle, the same customers, the same industry data. Against TSMC and Nvidia, both part of the AI capex chain, it runs at 0.6–0.7, and against A-share semiconductors at around 0.5 on sentiment transmission. This is not a diversification tool but another expression of the same bet.
 
 Position sizing must therefore be calculated on a combined basis: if the portfolio already holds Micron, SK hynix, Nvidia and TSMC, total exposure to memory and AI chips should not exceed 15%. Samsung's 5% must be counted within that 15%, not added on top.
 
@@ -60,7 +60,7 @@ FX is another dimension. Samsung is denominated in Korean won, and the won is we
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

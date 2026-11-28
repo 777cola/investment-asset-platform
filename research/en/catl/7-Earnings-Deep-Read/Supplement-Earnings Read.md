@@ -37,16 +37,16 @@ Data source: CATL 2026 interim report (2026/07/24) and 2026 Q1 report (2026/04/1
 
 > Q2 figures are derived as the interim report less the Q1 report; Q1 figures are as reported. Volumes are approximate sell-side estimates. Unit net profit is an inferred metric, not company-disclosed, and is used only for trend comparison.
 
-## Bridge from gross profit to net profit (2026H1, RMB 100 million)
+## Bridge from gross profit to net profit (2026H1, RMB 100mn)
 
 | Item | Amount | Note |
 |---|---|---|
 | Consolidated gross profit | 662.66 | 2,769.17 × 23.93% |
 | Less: R&D expenses | 113.76 | Expense ratio 4.11% |
-| Less: net selling/admin/finance expenses, tax and minority interest (derived as the balancing figure) | 229.82 | Including other income, investment income, income tax and minority interests, not broken out item by item |
+| Less: net selling, admin and finance expenses, tax and minority interest (derived as the balancing figure) | 229.82 | Including other income, investment income, income tax and minority interests, not broken out item by item |
 | Net profit attributable to shareholders | 432.84 | 662.66 − 113.76 − 229.82 |
 
-> The bridge table is indicative only: gross profit, R&D and net profit attributable to shareholders are the sole disclosed figures, with intermediate items derived as residuals that do not reflect the company's cost structure. The interim report summary does not break out selling expenses or administrative expenses line by line, so they are excluded here.
+> The bridge table is indicative only. Gross profit, R&D and net profit attributable to shareholders are the sole disclosed figures; intermediate items are derived as residuals and do not reflect the company's cost structure. The interim report summary does not break out selling expenses or administrative expenses line by line, so they are excluded here.
 
 ## Tier-one revenue mix: power is the base, energy storage the accelerator, materials the profit patch
 
@@ -56,17 +56,17 @@ The geographic split offers a counterintuitive read: overseas RMB 87.129 billion
 
 On volume: about 440GWh in the first half, +60% YoY, above revenue growth of 54.8%, implying falling unit prices (revenue per GWh down from about RMB 660 million last year to RMB 629 million, on our rough calculation). Rising volume, falling price — that is the underlying fact of this earnings report.
 
-## Second-layer gross profit: power batteries front costs for customers
+## Second-layer gross profit: power battery costs are front-loaded for customers
 
-Power battery gross margin of 20.63%, down 1.78 points YoY, is the single most important line in this report. On revenue of RMB 192.125 billion, that 1.78 points equals RMB 3.42 billion of forgone gross profit, close to 8% of H1 net profit. Energy storage gross margin of 23.96%, down 1.56 points, shows the price war has spread from vehicles to the grid side.
+The power battery gross margin of 20.63%, down 1.78 points YoY, is the single most important line in this report. Against revenue of RMB 192.125 billion, that 1.78 points equals RMB 3.42 billion of forgone gross profit, close to 8% of H1 net profit. Energy storage gross margin of 23.96%, down 1.56 points, shows the price war has spread from vehicles to the grid side.
 
-Why can't the gross margin hold? Two mechanisms. First, prices of raw materials such as lithium carbonate have rebounded, pressuring costs; second, once automakers bring in second and third suppliers, tenders become price comparisons, and CATL's quotes must follow the second tier. Its cost advantage guarantees it earns more than the second tier, but cannot guarantee it earns more than last year.
+Why can't the gross margin hold? Two mechanisms are at work. First, prices of raw materials such as lithium carbonate have rebounded, pressuring costs. Second, once automakers bring in second and third suppliers, tenders become price comparisons and CATL's quotes must follow the second tier. Its cost advantage guarantees it earns more than the second tier, but cannot guarantee it earns more than last year.
 
 The only structural improvement comes from overseas: overseas gross margin is 29.97%, 8.8 points above domestic. A rough sensitivity check: every 10-point rise in the overseas share lifts blended gross margin by about 0.9 points. This is the most certain profit source over the next three years, and the entire rationale for the three bases in Hungary (initial 40GWh already booked), Indonesia and Spain.
 
 ## The third layer, costs and profit: R&D intensity is declining
 
-R&D spending was RMB 11.376 billion, up only 12.7% YoY against revenue growth of 54.8%, pushing the R&D expense ratio down from 5.64% to 4.11%. There are two readings: the optimistic one is scale dilution and improving R&D efficiency; the pessimistic one is belt-tightening at the very moment when solid-state batteries most warrant heavy spending.
+R&D spending came in at RMB 11.376 billion, up only 12.7% YoY against revenue growth of 54.8%, pushing the R&D expense ratio down from 5.64% to 4.11%. There are two ways to read this: the bull case is scale dilution and improving R&D efficiency; the bear case is belt-tightening precisely when solid-state batteries most warrant heavy spending.
 
 Given that its solid-state progress is not leading, I lean half toward the latter and half toward the former. Absolute R&D spending is still growing, but not fast enough to keep pace with revenue — not a good signal on the eve of a technology transition. The key metric to watch is whether the R&D expense ratio can return above 4.5% in the second half of 2026.
 
@@ -74,7 +74,7 @@ Net margin was 15.6%, down 1.4pp YoY. The quarterly picture is clearer: 16.1% in
 
 ## Layer four: cash flow and balance sheet — earnings are real, but cash is tight
 
-The interim report summary does not disclose a full cash flow statement. Extrapolating from the 2023–2025 operating cash flow/net profit range of 1.8–2.1x, H1 operating cash flow should be RMB 78–90 billion (rough estimate). Cash collection in the battery business is not bad — the customers are automakers; payment terms are long but bad debt is low.
+The interim report summary does not disclose a full cash flow statement. Applying the 2023–2025 operating cash flow/net profit range of 1.8–2.1x implies H1 operating cash flow of RMB 78–90 billion (rough estimate). Cash collection in the battery business is not bad — the customers are automakers; payment terms are long but bad debt is low.
 
 Investment is the tight side: 764GWh under construction, which at an intensity of RMB 300–400 million/GWh implies roughly RMB 230–310 billion of capex. That is why five-year cumulative free cash flow only barely clears the threshold, and why it still needs to raise funds in Hong Kong in 2026. It is not short of money; it has staked everything on capacity.
 
@@ -82,7 +82,7 @@ On balance-sheet structure, the debt-to-assets ratio has long stood at 60%–65%
 
 ## The three most common mistakes when reading this earnings report
 
-Error one: reading energy storage's share as 25%. The correct figures are 19.2% of total revenue and 21.7% of battery revenue. A 5-point gap overstates energy storage's contribution to gross profit, and with it the speed at which the "second curve takes over." Energy storage gross profit was RMB 12.76 billion, 19.3% of consolidated gross profit—that is its true weight.
+Error one: reading energy storage's share as 25%. The correct figures are 19.2% of total revenue and 21.7% of battery revenue. A 5-point gap overstates energy storage's contribution to gross profit—and with it the speed at which the "second curve takes over." Energy storage gross profit was RMB 12.76 billion, 19.3% of consolidated gross profit: that is its true weight.
 
 Error two: treating 525GWh as full-year capacity. It is effective capacity for the first half (498÷94.86%), or roughly 1,050GWh annualized. Misreading it yields a "189% capacity utilization rate," and also counts the 764GWh under construction as 1.45x capacity (actually 0.73x), doubling the estimated capex pressure.
 
@@ -92,16 +92,16 @@ Conversely, the report also holds an overlooked good number: overseas gross marg
 
 ## One addition: two numbers outside the financial statements
 
-Two figures absent from the statements but material to the judgment: revenue per GWh of RMB 629 million (about RMB 660 million last year) and gross profit per GWh of RMB 151 million (662.66÷440, rough calculation). Unit price fell about 5% while unit gross profit fell further — the price cut was not "passing on cost reductions" but "ceding profit".
+Two figures absent from the statements but material to the judgment: revenue per GWh of RMB 629 million (about RMB 660 million last year) and gross profit per GWh of RMB 151 million (662.66÷440, rough calculation). Unit price fell about 5%, and unit gross profit fell further still: the price cut was not "passing on cost reductions" but "ceding profit".
 
 The other is per capita: CATL's global workforce is on the order of 100,000, implying first-half revenue per employee of about RMB 2.77 million and profit per employee of about RMB 430,000 (rough calculation). For a manufacturer this is very high efficiency, and it explains how the company held net margin above 15% while cutting prices — it relies on automation and line cycle times, not on squeezing labour.
 
 ## Sources
 
 - CATL 2026 Interim Report (2026/07/24)
-- CATL H1 net profit up 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
+- CATL H1 net profit rises 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
 - International Financial News, "Automakers Accelerate 'De-CATL' Shift as CATL Suffers Valuation Selloff" (2026/09/18)
-- East Money: "Stock Hits New Low for the Year as Investors 'Flee' CATL" (2026/09/15)
+- East Money: "CATL Hits New Low for the Year as Investors 'Flee'" (2026/09/15)
 - CATL Q1 2026 Report (2026/04/15)
 - Hua Chuang Securities interim review: 2026–2028 net profit of RMB 95.2/116.5/143.2bn; target price RMB 514.46 (2026/07)
 - Share price vs. 52-week range: batchdata daily data (as of the September 28, 2026 close)

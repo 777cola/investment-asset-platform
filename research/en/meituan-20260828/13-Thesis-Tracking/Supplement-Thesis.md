@@ -16,14 +16,14 @@ All assumptions and verification metrics in this report are ours, not company gu
 | Meituan's order volume share held steady above 50% | 51% (Goldman Sachs, February 2026, order-volume basis); GTV share above 60% | Quarterly order volume share, GTV share | Established |
 | Core local commerce margin to return above 12% in 2027 | Q2 was 7.9% (up 2.2pct YoY); Q1 was -2.8% | Q3 requires ≥ RMB 2 billion profit; quarterly operating margin | Unverified |
 | New businesses to break even in 2027 | Q2 loss of RMB 1.74 billion, loss ratio 5.3% (7.1% last year) | Can the quarterly loss ratio fall below 3%? | Partially valid |
-| Keeta's overseas expansion model is replicable | Hong Kong unit economics turned positive in 2025Q4, with Saudi Arabia reaching profitability by July 2026 (22 months) | Brazil quarterly UE, Brazil investment pace | Unverified |
+| Keeta's overseas expansion model is replicable | Hong Kong unit economics turned positive in 2025Q4, and Saudi Arabia reached profitability by July 2026, 22 months after launch | Brazil quarterly UE, Brazil investment pace | Unverified |
 | Capital allocation shifts toward shareholder returns | June 2026 buyback of HKD 200 million, 0.04% of market cap | Can cumulative buybacks in 2H exceed HKD 2 billion? | Not established |
 
 > Status criteria: Confirmed = quantitative evidence with a clear direction; Partially confirmed = evidence exists but magnitude or persistence is insufficient; Unverified = no data yet; Not confirmed = evidence contradicts the hypothesis.
 
 ## The one that held: share was defended
 
-This is the most counterintuitive point. In 2025 the consensus was that Meituan would lose half its share, yet it held 51% of order volume and over 60% of GTV.
+This is the most counterintuitive point. In 2025 consensus expected Meituan to lose half its share; it held 51% of order volume and over 60% of GTV.
 
 Why? Because what it defended was high-ticket orders: full-service meals above RMB 30, chain brands, office-district lunches. These orders are time-sensitive and price-insensitive, and subsidies cannot move them. And the low-price orders that subsidies captured were never profitable in the first place — losing them costs little.
 
@@ -31,9 +31,9 @@ Verdict: holds. But with a caveat — this is "defending the floor," not "reclai
 
 ## Three unverified items: three "ifs" for 2027
 
-First, core local commerce margin back to 12%. Q2 was 7.9%, and the return to 12% hinges on three conditions holding simultaneously: subsidies stop rising, in-store margins hold, and rider costs stay contained. Management has already flagged higher in-store investment and rising rider costs in Q3 — both are headwinds.
+First, core local commerce margin back to 12%. Q2 was 7.9%, and getting back to 12% hinges on three conditions holding at once: subsidies stop rising, in-store margins hold, and rider costs stay contained. Management has already flagged higher in-store investment and rising rider costs in Q3 — both are headwinds.
 
-Second, new initiatives break even in 2027. The Q2 loss ratio was 5.3%, a trajectory on which breaking even in 2027 is achievable. But Xiaoxiang Supermarket is expanding from 39 cities to 68 and Happy Monkey is opening 40 stores, and loss ratios typically fluctuate during expansion.
+Second, new initiatives break even in 2027. The Q2 loss ratio was 5.3%, a trajectory that makes breaking even in 2027 achievable. But Xiaoxiang Supermarket is expanding from 39 cities to 68 and Happy Monkey is opening 40 stores, and loss ratios typically fluctuate during expansion.
 
 Third, replicating Keeta. Saudi Arabia reaching profitability in 22 months is strong evidence, but Brazil is the rival's home turf. My view: Brazil cannot be profitable in 2027; containing losses would count as success. If Brazil's quarterly loss exceeds RMB 2 billion in 2027, the RMB 25 billion profit in the base case gets cut by 20%.
 
@@ -61,7 +61,7 @@ March 2027: 2026 annual report. Watch the full-year loss (expected -RMB 5 billio
 
 My base case is Q3 core local commerce operating profit of RMB 3.0–4.5 billion, versus RMB 5.67 billion in Q2. A print above RMB 4.5 billion would signal three things at once: subsidies are retreating faster than expected, rider cost inflation is being absorbed, and in-store investment is less aggressive than feared.
 
-In that case, the 2027 assumption of RMB 25 billion can be raised to RMB 29 billion, and the neutral target price rises from HKD 110 to HKD 128. More importantly, "certainty" rises from 50% to 70%, allowing the position to go from 2% to 5%.
+That would allow us to raise our 2027 assumption from RMB 25 billion to RMB 29 billion and lift the neutral target price from HKD 110 to HKD 128. More importantly, "certainty" rises from 50% to 70%, allowing the position to go from 2% to 5%.
 
 But watch for one trap: Q3 is peak season, so good data may just be seasonal. The test is not the absolute number but the YoY comparison — if Q3 core local commerce operating profit grows more than 30% YoY, that is real improvement, because last year's Q3 was the height of the subsidy war (a low base).
 
@@ -71,5 +71,5 @@ But watch for one trap: Q3 is peak season, so good data may just be seasonal. Th
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

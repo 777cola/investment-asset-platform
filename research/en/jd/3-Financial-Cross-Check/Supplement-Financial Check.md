@@ -33,13 +33,13 @@ Third, the definition of adjusted: JD's non-GAAP measure excludes share-based co
 
 ## Two deviations above 1%: share and cash
 
-Point one: delivery share differs by a factor of two. UBS's March 2026 instant retail tracker, on an order-volume basis, puts Meituan at 51%, Taobao Shangou at 42% and JD at 7%; iResearch 2026Q2, on a composite basis (in-store, flash purchase and food delivery combined), puts Meituan at 43%, Taobao Shangou at 42% and JD at 15%.Neither number is wrong; they answer different questions: the order-volume basis answers "who delivers more meals", the composite basis answers "who holds the larger share of the instant retail pie". This report uses 7%–15% throughout and treats the slide from the 2025 peak of 31% as the real conclusion — the trend points the same way under both bases, which matters more than the precise value.
+Point one: delivery share differs by a factor of two. UBS's March 2026 instant retail tracker puts Meituan at 51%, Taobao Shangou at 42% and JD at 7% on an order-volume basis; iResearch 2026Q2 puts them at 43%, 42% and 15% respectively on a composite basis (in-store, flash purchase and food delivery combined). Neither number is wrong; they answer different questions — order volume answers "who delivers more meals", the composite answers "who holds the larger share of the instant retail pie". This report uses 7%–15% throughout and treats the slide from the 2025 peak of 31% as the real conclusion: the trend points the same way under both bases, which matters more than the precise value.
 
 Point two: the cash basis. The announced RMB 235.1 billion of "cash and short-term investments" comprises cash equivalents, restricted cash and short-term investments. Restricted cash is mainly deposits and platform merchant funds and cannot fund buybacks or dividends; media citing "cash of about RMB 230 billion" are counting the restricted portion. This report cites the announced gross amount but explicitly flags in the valuation section that it is "not net of interest-bearing debt, includes restricted cash" — these two qualifiers determine how strong the claim that nine-tenths of market cap is cash really is: an order-of-magnitude judgment, not liquidation value.
 
 ## Final adopted basis and three in-house estimates
 
-Basis: RMB, consolidated statements, FY2026 Q2 (2026/04–06). Segment margins are calculated as segment operating profit divided by segment revenue, with no elimination adjustments. For YoY data, disclosed percentage figures in the announcements take priority; base-period back-calculated values are used only where the announcements do not give absolute figures, and are flagged as such.
+Basis: RMB, consolidated statements, FY2026 Q2 (2026/04–06). Segment margins = segment operating profit ÷ segment revenue, with no elimination adjustments. For YoY data, disclosed percentage figures in the announcements take priority; base-period back-calculated values are used only where the announcements do not give absolute figures, and are flagged as such.
 
 Three self-built estimates, each with sources and methodology flagged: ① 2025Q2 base of RMB 356.7 billion = 346.4 ÷ (1−2.9%), back-calculated on the same basis as general merchandise 282.3, electronics and appliances 179.0, daily necessities 103.4 and services 74.2; these are estimated values; ② 2026 adjusted net profit of approximately RMB 34 billion, from our own model (derived by back-calculating from BofA's 2026/10/13 report, where 11x P/E corresponds to a HKD 145 target price); this is not company guidance; ③ net cash per share of RMB 83.5, approximately HKD 91 = 235.1 ÷ 2.818 billion shares, then converted at 1.09.
 
@@ -47,8 +47,8 @@ Three self-built estimates, each with sources and methodology flagged: ① 2025Q
 
 - JD.com Q2 and Interim 2026 Results Announcement (2026/08/13)
 - JD.com Q1 2026 Results Announcement (2026/05/11)
-- Wall Street CN, "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
+- Wall Street CN: "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
 - iResearch 2026Q2 food-delivery market blended share (published 2026/08/11, cited via Sina Finance); UBS instant-retail monthly tracker (2026/03)
 - BofA Securities on JD.com (2026/10/13): target price HKD 145, 11x 2026 adjusted P/E. JPMorgan (2026/10/04): HKD 148. Morgan Stanley (2026/10/12): underweight
-- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running to November 14 (100EC.CN, 2026/10/11)
-- Share price, 52-week range and market cap: HKEX daily chart, as of the 26 October 2026 close; total share capital 2.818 billion shares
+- 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running through November 14 (100EC.CN, 2026/10/11)
+- Share price, 52-week range and market cap: HKEX daily chart, based on the 26 October 2026 close; total share capital 2.818 billion shares

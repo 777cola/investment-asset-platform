@@ -13,16 +13,16 @@ Basis of presentation: (1) Revenue, margins and cash flow are 2026Q2 (April–Ju
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
 | Gate One: Circle of Competence | Through | 8/10 | Connect scattered data into an ontology, run decisions on top of it and charge by subscription—that is the model in one sentence |
-| Stage Two: A Good Business | Through | 9/10 | GAAP operating margin 47%, adjusted 62%, free cash flow margin 63% — pricing power of this order is rare |
+| Stage Two: A Good Business | Through | 9/10 | GAAP operating margin 47%, adjusted 62%, free cash flow margin 63% — pricing power on this scale is rare |
 | Stage Three: Moat | Passed | 8/10 | Government security clearance, the Ontology data model and the migration cost of on-site implementation are all real |
 | Level 4: Management | Questionable | 6/10 | Strong product judgement, but stock-based compensation of RMB 265 million in the quarter, 13.7% of revenue, and continued selling by the team |
-| Level 5 Margin of safety | Does not pass | 1/10 | 74x price-to-sales and roughly 140x P/E (TTM) leave no cushion whatsoever |
+| Level 5 Margin of safety | Does not pass | 1/10 | At 74x price-to-sales and roughly 140x P/E (TTM), there is no cushion whatsoever |
 | Level Six: Discipline | Fails | 3/10 | The buy case rests on "a greater fool paying up" rather than on any verifiable value premise |
-| Comprehensive | Does not pass | 35/60 | Palantir: good business, extreme valuation. On the watchlist; not participating in current pricing. |
+| Comprehensive | Does not pass | 35/60 | Palantir: a good business at an extreme valuation. On the watchlist; we are not participating at current pricing. |
 
 > Scoring: 8 and above is "clear", 6–7 is "passable with conditions", below 5 is "fail". Scores reflect this report's subjective judgment, not company data.
 
-## Gate one: the business can be summed up in a sentence, but truly understanding it is not easy
+## The business can be summed up in a sentence, but truly understanding it is not easy
 
 What Palantir does, in one sentence: it links a client's data scattered across dozens of systems into a single "Ontology", defines business objects, permissions and actions on that graph, and then lets AI run decisions on top of it. Governments use it to find intelligence leads and schedule logistics; enterprises use it for production scheduling, fraud detection and supply-chain management. The charging model is subscription plus implementation projects, with contracts of three years or more and high renewal rates.
 
@@ -30,7 +30,7 @@ I give it 8 rather than 10 because "understanding the product" and "understandin
 
 But it passes the circle-of-competence test. No commodity prices, no inventory, no regulated pricing, no FX exposure — only three variables: number of customers, budget per customer, renewal rate. All three can be tracked quarterly.
 
-## Second hurdle: a 47% GAAP operating margin — no other software company comes close
+## Second hurdle: a 47% GAAP operating margin, with no other software company close
 
 2026Q2 revenue USD 1.935 billion, +93% YoY; GAAP operating profit USD 912 million, a 47.1% margin; adjusted operating profit USD 1.194 billion, a 61.7% margin; free cash flow USD 1.220 billion, a 63.1% margin. Put those three together and you get "margins a company growing 93% should not have."
 
@@ -40,7 +40,7 @@ On the "Rule of 40" it scores 156 (growth 93 + free cash flow margin 63). Few so
 
 ## Gate three: three genuine moats, one of which is exposure rather than a barrier
 
-Security clearance 9/10. Deployable in air-gapped environments and cleared to handle classified data — a barrier that alone shuts out most software companies. This is not technology but credentials plus history, and new entrants cannot buy it at any price.
+Security clearance 9/10. Deployable in air-gapped environments and cleared to handle classified data — a barrier that alone shuts out most software companies. This is not technology but credentials plus history, and no new entrant can buy it at any price.
 
 Ontology 8/10. Once a client's business logic, metric definitions and permission structures are encoded in this graph, switching vendors means redoing the past five years of process. Rebuild cost is measured in years, not months.
 
@@ -70,6 +70,6 @@ Gate 5 scoring 1 point and Gate 6 scoring 3 points both follow from this arithme
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR) quote and share data from stockanalysis.com/stocks/pltr/, with market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers, of which 870 were commercial, for 2026Q2 (reported August 31, 2026)
+- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
+- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
 - Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)

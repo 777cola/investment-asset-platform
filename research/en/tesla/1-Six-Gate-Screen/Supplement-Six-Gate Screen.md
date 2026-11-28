@@ -12,15 +12,15 @@ The six-gate score and verdict follow the working paper "Tesla 2026-07-22 Six-Ga
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
-| Gate one: circle of competence | Through | 8/10 | Selling cars, storage, software and capacity: the car maths works, the Robotaxi unit economics don't |
+| Gate one: circle of competence | Through | 8/10 | Selling cars, storage, software and capacity: the car maths works, Robotaxi unit economics don't |
 | Stage two: a good business | Narrowly passed | 6/10 | Auto gross margin 16.9%, operating margin 1.4%; quarterly capex of RMB 5.79 billion exceeds operating cash flow |
-| Stage three: the moat | Through | 8/10 | Brand, 70,000 superchargers, vertical integration and the FSD data loop; but the price war is eroding the brand, and the supercharger network is now open |
+| Stage three: the moat | Through | 8/10 | Brand, 70,000 superchargers, vertical integration and the FSD data loop — but the price war is eroding the brand, and the supercharger network is now open |
 | Stage four: management | Questionable | 6/10 | Musk's USD 1 trillion pay package locks in ten years; attention split across xAI, SpaceX and politics |
-| Gate 5: Margin of safety | Fail | 2/10 | Auto plus energy storage plus net cash support at most RMB 570 billion against a market cap of RMB 1.48 trillion, leaving 62% as optionality |
-| Level six: discipline | Does not pass | 3/10 | The buy case rests on the Robotaxi and Optimus timelines, both of which are narrative-driven and unverifiable |
-| Comprehensive | Fails to pass | 33/60 | Added to the watchlist; waiting for a pullback below USD 300 or for FSD revenue to be disclosed separately |
+| Gate 5: Margin of safety | Fail | 2/10 | Auto, energy storage and net cash together support at most RMB 570 billion against a market cap of RMB 1.48 trillion, leaving 62% as optionality |
+| Level six: discipline | Does not pass | 3/10 | The buy case rests on the Robotaxi and Optimus timelines, both narrative-driven and unverifiable |
+| Comprehensive | Fails to pass | 33/60 | Added to the watchlist; awaiting a pullback below USD 300 or separate disclosure of FSD revenue |
 
-> Scores follow the working paper's six-gate quick screen, with the total being the sum of the six items. Financial data are from Tesla's 2026Q2 earnings release (after market close on 2026/07/22).
+> Scores use the working paper's six-gate quick screen; the total is the sum of the six items. Financial data are from Tesla's 2026Q2 earnings release (after market close on 2026/07/22).
 
 ## Gate 1 Circle of Competence: 8/10 — the car is quantifiable, capacity is not
 
@@ -40,15 +40,15 @@ Energy storage was meant to be the second leg: 13.5GWh, +41% YoY, but segment gr
 
 ## Gate three, moat: 8/10 — four genuine moats, two of them thinning
 
-Brand: the default EV choice in North America, but BYD and Xiaomi are eroding its China share, with 2025 China sales of 626,000 units, down 4.8% YoY.Supercharging network: about 70,000 connectors globally; opening it to other brands turned an exclusive asset into fee-charging infrastructure—steadier cash flow, a shallower moat.
+Brand: the default EV choice in North America, though BYD and Xiaomi are eroding its China share, with 2025 China sales of 626,000 units, down 4.8% YoY.Supercharging network: about 70,000 connectors globally; opening it to other brands turned an exclusive asset into fee-charging infrastructure—steadier cash flow, a shallower moat.
 
-Vertical integration is real: more than 40GWh of 4680 cells in Texas, 7GWh of LFP in Nevada, 10GWh of cathode, 30GWh of lithium refining, and per-vehicle manufacturing costs a notch below traditional automakers. The FSD data loop is real too: fleet size plus combined Cortex 1/2 training compute of over 200MW, a scale no other automaker globally possesses.
+Vertical integration is real: more than 40GWh of 4680 cells in Texas, 7GWh of LFP in Nevada, 10GWh of cathode, 30GWh of lithium refining, and per-vehicle manufacturing costs a notch below traditional automakers. So is the FSD data loop: fleet size plus combined Cortex 1/2 training compute of over 200MW, a scale no other automaker globally possesses.
 
 But the test of a moat is whether you can charge full price. FSD at USD 8,000 found no buyers; only the USD 99/month subscription moved it. Robotaxi is running in Austin, Dallas and Houston, while Waymo hit 500,000 rides per week across 10 cities over the same period.The moat is still there; the definition of its width has changed.
 
 ## Level 4 Management: 6/10 — capable, but attention is elsewhere
 
-Musk's product judgement and engineering ability are beyond doubt: the Model 3/Y platform, single-piece die-casting, 4680 cells, end-to-end autonomous driving — every step has put him two to three years ahead of peers. On 6 November 2025, shareholders approved his ten-year compensation plan with over 75% support and a maximum payout of close to USD 1 trillion, tied to market cap and operating milestones — the plan forcibly aligns management and shareholder interests for ten years.
+Musk's product judgement and engineering ability are beyond doubt: the Model 3/Y platform, single-piece die-casting, 4680 cells and end-to-end autonomous driving have each put him two to three years ahead of peers. On 6 November 2025, shareholders approved his ten-year compensation plan with over 75% support and a maximum payout of close to USD 1 trillion, tied to market cap and operating milestones — the plan forcibly aligns management and shareholder interests for ten years.
 
 Two marks against him. First, attention: xAI, SpaceX and politics take turns occupying his time; on the 2026Q2 earnings call he discussed the Cybercab line, Optimus volume production and a self-built wafer fab, and spent only ten minutes on the auto business. Second, capital allocation: tearing out the Model S/X line at Fremont to build the first-generation Optimus volume line swaps certain cash flow for an uncertain option.
 
@@ -56,7 +56,7 @@ From a shareholder's perspective, neither move is necessarily wrong — if Optim
 
 ## Gate 5 Margin of safety: 2/10; USD 230 of the USD 374 is option value
 
-Sum-of-the-parts: the auto business, at 1.9 million vehicles in 2027 and USD 950 net profit per vehicle, is worth USD 1.81 billion; at 25x that is USD 450 billion. Energy storage, on USD 12 billion of 2026 revenue at a 20% net margin and 30x, adds USD 80 billion, and net cash is USD 40 billion. The three together total USD 570 billion, or USD 144 per share.
+Sum-of-the-parts: the auto business, at 1.9 million vehicles in 2027 and USD 950 net profit per vehicle, is worth USD 1.81 billion; at 25x that is USD 450 billion. Energy storage adds USD 80 billion on USD 12 billion of 2026 revenue at a 20% net margin and 30x, and net cash is USD 40 billion. The three together total USD 570 billion, or USD 144 per share.
 
 A USD 1.48 trillion market cap less that USD 570 billion leaves USD 910 billion — 61% of the total, or USD 230 per share. That USD 230 buys three things: Robotaxi at ten times Waymo's scale by 2030, Optimus at a million units a year, and FSD penetration above half. If all three land, USD 230 is not expensive; if one fails, it goes to zero.
 
@@ -72,7 +72,7 @@ The verifiable metrics are in fact clear: whether FSD revenue is broken out sepa
 
 ## Veto items and items to be verified
 
-Two veto items: margin of safety and discipline. The first is a price issue—an operating business worth RMB 570 billion against a market cap of RMB 1.48 trillion. The second is a method issue—using businesses that have yet to materialise to justify the current price. Both point to the same action: do not buy. Four items to verify:- The number of cities where Robotaxi operates without safety drivers, and weekly trips. The earnings report cites only "seven major metropolitan areas," while Waymo over the same period covers 10 cities at 50.0 thousand trips per week—that gap is the anchor for valuation.
+Two veto items: margin of safety and discipline. The first is a price issue—an operating business worth RMB 570 billion against a market cap of RMB 1.48 trillion. The second is a method issue—using businesses that have yet to materialise to justify the current price. Both point to the same action: do not buy. Four items to verify:- The number of cities where Robotaxi operates without safety drivers, and weekly trips. The earnings report cites only "seven major metropolitan areas," while Waymo covered 10 cities at 50.0 thousand trips per week over the same period—that gap anchors the valuation.
 
 - Whether FSD revenue is separately disclosed in the financial statements. As long as it stays buried in the RMB 4.58 billion of "services and other," the value of the option cannot be verified.
 
@@ -87,4 +87,4 @@ The first item determines "whether the story starts to deliver"; the fourth dete
 - Tesla 2026Q2 results (released after the close on 2026/07/22)
 - stockanalysis.com/stocks/tsla/financials/
 - Company delivery announcement and earnings call transcript (2026/07/22)
-- Share price vs. 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)
+- Share price vs 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)

@@ -13,10 +13,10 @@ Sources for event timing and share-price reaction: 21st Century Business Herald 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
 | Mid-June to mid-July | The 2026 World Cup kicks off, with LABUBU becoming the first Chinese original IP invited to the tournament and featuring at the opening ceremony, closing ceremony and official music video | No significant single-day anomaly | Brand event: positive long term, noise short term |
-| July 6 (disclosed July 10) | Duan Yongping's H&H International raised its stake from 6.85% to 7.65%, or 102 million shares | No single-day surge; downtrend unchanged | Funding-side signal: mildly positive |
+| July 6 (disclosed July 10) | Duan Yongping's H&H International lifted its stake from 6.85% to 7.65%, or 102 million shares | No single-day surge; downtrend unchanged | Funding-side signal: mildly positive |
 | August 20 | 2026 interim results: revenue RMB 17.17 billion, +23.8%; net profit attributable to shareholders RMB 5.04 billion, +10.1%; overseas -11.1%; THE MONSTERS -7.5% | Closed at HKD 153.7, market cap HKD 204.69 billion | Fundamental signals (core) |
-| August 20 | Announces an HKD 2–5 billion buyback to be executed over the next 6 months, disclosed for the first time at its results briefing since listing | Pop Mart rebounded more than 4% on 24 August, intraday high HKD 154.9, market cap HKD 206.4bn | Liquidity signals: support the floor, not growth |
-| August 20, 22:00 | Star People's debut vinyl plush line, "Animal Farm", sells out online within seconds of launch | No independent reaction, masked by the interim results the same day | Structural signal: new IP succession has empirical support |
+| August 20 | Announces an HKD 2–5 billion buyback to be executed over the next 6 months, disclosed for the first time at its post-listing results briefing | Pop Mart rebounded more than 4% on 24 August to an intraday high of HKD 154.9, giving it a market cap of HKD 206.4bn | Liquidity signals: support the floor, not growth |
+| August 20, 22:00 | Pop Mart's debut vinyl plush line for Star People, "Animal Farm", sold out online within seconds of launch | No independent reaction, masked by the interim results the same day | Structural signal: new IP succession has empirical support |
 | August 20–21 | Major brokers cut targets across the board: JPMorgan HKD 120 (underweight), CMS International HKD 121 (sell), HSBC HKD 136.5 and BofA HKD 153 (neutral) | August 21: down more than 6% | Valuation signal (core) |
 | Early September | No new announcements. The stock remains range-bound between HKD 150 and 160, closing at HKD 156.2 on 9/7, up 1.6% from the earnings date. | Shrinking turnover | Noise |
 
@@ -24,13 +24,13 @@ Sources for event timing and share-price reaction: 21st Century Business Herald 
 
 ## Signal one: interim results turn "peak growth" from speculation into data
 
-Before August 20, the market's worry about Pop Mart was "will Labubu fade?"—a qualitative question open to debate. The interim results turned it into a quantitative one: THE MONSTERS RMB 4.454 billion, -7.5%, share of revenue 34.7%→26.0%; overseas RMB 4.972 billion, -11.1%; net profit +10.1%, 13.7 percentage points slower than revenue.
+Before August 20, the market's concern about Pop Mart was qualitative and open to debate: "will Labubu fade?" The interim results made it quantitative: THE MONSTERS RMB 4.454 billion, -7.5%, share of revenue 34.7%→26.0%; overseas RMB 4.972 billion, -11.1%; net profit +10.1%, 13.7 percentage points slower than revenue.
 
-Put the three numbers together and the story is complete: a single IP is fading, overseas is fading, and profit is being dragged down by the first two. Domestic +47.3% is real, but it cannot offset the first two—the domestic base is small (RMB 12.2 billion vs overseas RMB 5.0 billion), and domestic growth is itself falling from 135.2%.
+Taken together, the three numbers tell a complete story: a single IP is fading, overseas is fading, and profit is being dragged down by both. Domestic +47.3% is real, but it cannot offset the first two—the domestic base is small (RMB 12.2 billion vs overseas RMB 5.0 billion), and domestic growth is itself decelerating from 135.2%.
 
-That day the stock fell only to HKD 153.7, a modest decline. Not because the market was unconcerned, but because it had already priced in "slowing growth"—from HKD 288.2 in February to HKD 153.7 in August, a 47% drop. The interim results were confirmation, not surprise. The real surprise came the next day.
+That day the stock fell only to HKD 153.7, a modest decline—not because the market was unconcerned, but because it had already priced in "slowing growth": from HKD 288.2 in February to HKD 153.7 in August, a 47% drop. The interim results were confirmation, not surprise. The real surprise came the next day.
 
-## Signal two: the major banks are cutting the earnings model, not the target price
+## Signal two: the major banks are cutting their earnings models, not their target prices
 
 On August 20–21, four major banks moved at once and in the same direction. JPMorgan cut to "Underweight" from "Neutral" with a target price of HKD 165→120; China Merchants Securities International initiated at "Sell" with a target price of HKD 121 and cut 2026–2028 earnings forecasts by an average of 25%; HSBC set a target price of HKD 168.9→136.5; BofA moved from HKD 160→153, maintaining "Neutral."
 
@@ -56,9 +56,9 @@ But it is also a trap. "Sold out in seconds" was the refrain around Labubu throu
 
 ## Sources
 
-- Pop Mart 2026 Interim Results Announcement (released after market close on 2026/08/20)
-- China Securities Journal · CSI Taurus "Pop Mart: 1H revenue RMB 17.17bn, up 23.8% YoY" (2026/08/20)
-- GPLP: "Pop Mart 1H results miss consensus as overseas revenue falls" (2026/08/20)
+- Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
+- CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
+- GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
 - Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

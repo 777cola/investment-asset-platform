@@ -6,7 +6,7 @@
 
 ## Notes
 
-Position sizing is expressed as a percentage of total equity exposure and is a discipline set for this report, not investment advice. Odds follow the m04 three-scenario framework: bull HKD 40.1, base HKD 25.3, bear HKD 12.7, with probabilities of 20%/45%/35%, giving an expected value of HKD 22.6. Correlations are rough estimates based on 2026 price direction and business attributes rather than precise regression results.
+Position sizing is shown as a percentage of total equity exposure; it is a discipline set for this report, not investment advice. Odds follow the m04 three-scenario framework: bull HKD 40.1, base HKD 25.3, bear HKD 12.7, with probabilities of 20%/45%/35%, giving an expected value of HKD 22.6. Correlations are rough estimates based on 2026 price direction and business attributes rather than precise regression results.
 
 ## Scenario-based position recommendations (portfolio weight)
 
@@ -14,9 +14,9 @@ Position sizing is expressed as a percentage of total equity exposure and is a d
 |---|---|---|---|
 | Now | HKD 29.02 (28x 2026E) | 0% | Risk/reward is negative at 1:0.68, with an expected value of HKD 22.6 below the current price |
 | Price trigger | ≤HKD 24 (about 23x 2026E) | 3% | Expectations turn positive, margin of safety emerges |
-| Deep discount | ≤HKD 19 (about 18x 2026E) | 6% | Near the upper limit of manufacturing valuations, limited downside |
+| Deep discount | ≤HKD 19 (about 18x 2026E) | 6% | Near the upper limit of manufacturing valuations, limited upside |
 | Fundamental trigger | Handset gross margin held at or above 10% for a second consecutive quarter | 8% | Memory pressure peaks, profit inflection confirmed |
-| Dual trigger | Price ≤24 and gross margin ≥10% | 10% | The odds and win rate have both improved, so we can raise the position to the single-name cap |
+| Dual trigger | Price ≤24 and gross margin ≥10% | 10% | The odds and win rate have both improved, so we can raise the position to the single-name cap. |
 | Reduce position | Share price ≥HKD 40 (bull case achieved) | Cut to 3% | Optimistic scenario realized, take profits |
 | Liquidate the position | Auto gross margin <15% or phone gross margin <7% | 0% | Business deterioration, not a cycle |
 
@@ -32,9 +32,9 @@ Run the numbers: 2026 net profit of RMB 24.6 billion at 28x implies a market cap
 
 ## Why HKD 24 is the first entry point
 
-HKD 24 equates to 23x 2026E and 20x 2027E (base case RMB 30 billion). What that multiple implies: the market is pricing "manufacturing plus a bit of growth," not an "ecosystem premium."
+At HKD 24 the stock trades on 23x 2026E and 20x 2027E (base case RMB 30 billion). The multiple implies the market is pricing "manufacturing plus a bit of growth," not an "ecosystem premium."
 
-At HKD 24, risk/reward across the three scenarios is: bull 40.1 (+67%), base 25.3 (+5%), bear 12.7 (-47%). Expected value of about HKD 24.5 sits slightly above the entry price — negative expectancy turns marginally positive.
+Risk/reward across the three scenarios at HKD 24: bull 40.1 (+67%), base 25.3 (+5%), bear 12.7 (-47%). An expected value of about HKD 24.5 sits slightly above the entry price — negative expectancy turns marginally positive.
 
 This is not "so cheap you buy with your eyes closed"; it is "the risk/reward is finally no longer a loss." Hence a 3% position only, with no adds.
 
@@ -52,7 +52,7 @@ Xiaomi's correlation with several asset classes is roughly as follows (rough est
 
 - Hang Seng Tech: around 0.8. Highly correlated — owning Xiaomi is effectively levered exposure to Hong Kong tech.
 
-- New-energy vehicles (BYD, Li Auto, Tesla): 0.6–0.7. The auto business makes Xiaomi look increasingly like an automaker.
+- New-energy vehicles (BYD, Li Auto, Tesla): 0.6–0.7. With its auto business, Xiaomi increasingly trades like an automaker.
 
 - Memory stocks (Samsung, SK hynix, GigaDevice): around negative 0.3. The relationship runs opposite on the cost side — memory prices rise, Xiaomi's gross margin falls.
 
@@ -62,19 +62,19 @@ Conclusion: Xiaomi cannot diversify Hong Kong tech exposure; it only amplifies i
 
 ## Three portfolio-level disciplines
 
-First, cap any single position at 10%. Xiaomi's governance structure — one-man decision-making — warrants a position cap, however bullish the view.
+First, cap any single position at 10%. Xiaomi's governance structure — decision-making concentrated in one man — warrants a position cap, however bullish the view.
 
 Second, avoid overlap with similar holdings. If BYD or a Hang Seng Tech ETF is already held, scale the Xiaomi position down accordingly.
 
 Third, hard-code trigger conditions; no judgment calls in the moment. Buy 3% at HKD 24, buy 6% at HKD 19, add to 8% if gross margin holds at 10% or above for two quarters, exit in full on a line break — four rules written in advance, so execution needs no "let me think again."
 
-The core of this discipline: separate "I like this company" from "do I buy it now." The former is a research conclusion (a good company); the latter is an odds calculation (not cheap).
+The core of this discipline: separate "I like this company" from "do I buy it now." The former is a research conclusion (a good company); the latter an odds calculation (not cheap).
 
 ## Sources
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

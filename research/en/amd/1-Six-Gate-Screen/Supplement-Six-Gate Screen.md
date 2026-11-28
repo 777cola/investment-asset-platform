@@ -6,25 +6,25 @@
 
 ## Notes
 
-Data sources: AMD 2026Q2 results (reported after the close on 2026/08/04: revenue USD 11.536 billion, gross margin 56.0%, GAAP net income USD 2.297 billion, non-GAAP EPS USD 1.66); earnings call (2026/08/04: Q3 guidance USD 13 billion ±0.3 billion, data center revenue to double in 2027, EPS above USD 20); NVIDIA FY2027Q1 results (2026/05/20: data center USD 75.2 billion, GAAP gross margin 74.9%); batchdata daily (2026/08/07 close USD 483.36). Market cap = 483.36 × 1.66 billion shares = USD 802.4 billion. TTM net income of USD 6.4 billion is derived as the sum of GAAP net income for the last four quarters, with 2025Q3 and 2025Q4 roughly estimated from publicly reported quarterly figures; TTM EPS is about USD 3.87, giving 483.36/3.87 = 125x. The "above 30%" server CPU share is an approximate figure on the Mercury Research basis and was not checked quarter by quarter.
+Data sources: AMD 2026Q2 results (reported after the close on 2026/08/04: revenue USD 11.536 billion, gross margin 56.0%, GAAP net income USD 2.297 billion, non-GAAP EPS USD 1.66); earnings call (2026/08/04: Q3 guidance USD 13 billion ±0.3 billion, data center revenue to double in 2027, EPS above USD 20); NVIDIA FY2027Q1 results (2026/05/20: data center USD 75.2 billion, GAAP gross margin 74.9%); batchdata daily (2026/08/07 close USD 483.36). Market cap = 483.36 × 1.66 billion shares = USD 802.4 billion. TTM net income of USD 6.4 billion is the sum of GAAP net income for the last four quarters, with 2025Q3 and 2025Q4 roughly estimated from publicly reported quarterly figures; TTM EPS is about USD 3.87, implying 483.36/3.87 = 125x. The "above 30%" server CPU share is an approximate figure on the Mercury Research basis and was not checked quarter by quarter.
 
 ## Six-gate screen (10-point scale, 60 points total)
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
-| Gate one: circle of competence | Through | 8/10 | AMD is a fabless vendor of CPUs and GPUs, with TSMC as its foundry—that much is clear in one sentence. What remains unclear is the yield ramp and delivery cadence for MI450. |
+| Gate one: circle of competence | Through | 8/10 | AMD is a fabless CPU and GPU vendor that uses TSMC as its foundry. What remains unclear is the yield ramp and delivery cadence for MI450. |
 | Stage two: a good business | Through | 7/10 | Gross margin 56.0%, data center segment operating margin 31.3%; the deduction is customer concentration, with the top five customers accounting for more than half of revenue |
 | Stage three: the moat | Questionable | 5/10 | x86 licensing and chiplets are genuine barriers, but they sit on the CPU side. On the GPU side it comes down to cost-performance, and customers are willing to switch but lack the capability |
 | Level four: management | Passed | 9/10 | Lisa Su's twelve years: spinning off manufacturing, acquiring Xilinx and ZT, betting on chiplets, and winning 6GW from OpenAI and 2GW from Anthropic |
-| Gate 5: Margin of safety | Fails to pass | 2/10 | 125x TTM; even on the most optimistic 2027 EPS of USD 20, it is still 24x, and that EPS rests on "data center doubling" |
+| Gate 5: Margin of safety | Fails to pass | 2/10 | 125x P/E (TTM); even on the most optimistic 2027 EPS of USD 20, that is still 24x — and that EPS rests on "data center doubling" |
 | Level six: discipline | Does not pass | 4/10 | Every buy case rests on 2027 deliveries and is story-driven. The stock fell 7.0% after the August 5 earnings, and the market is still waiting for evidence. |
 | Consensus | Watch | 35/60 | The strongest challenger, but the most expensive way to own it: wait for MI450 revenue to hit the books, or for the stock to fall below USD 350 |
 
-> The scoring methodology is defined by this report and matches the six-gate worksheet item by item (8+7+5+9+2+4=35). Sources: AMD 2026Q2 earnings release (after market close on 2026/08/04), earnings call (2026/08/04), closing price USD 483.36 (2026/08/07).
+> The scoring methodology is defined in this report and matches the six-gate worksheet item by item (8+7+5+9+2+4=35). Sources: AMD 2026Q2 earnings release (after market close on 2026/08/04), earnings call (2026/08/04), closing price USD 483.36 (2026/08/07).
 
 ## The first two hurdles: the reported numbers hold up
 
-2026Q2 revenue was USD 11.536 billion, up 50.1% YoY and roughly 12% QoQ to a record high. By segment: Data Center 6.718 billion (+107%), Client 3.062 billion (+23%), Gaming 779 million (-31%), Embedded 977 million (+18%). Of the 3.85 billion YoY revenue increase, 3.48 billion came from Data Center alone—a single business line now drives the valuation.
+2026Q2 revenue reached a record USD 11.536 billion, up 50.1% YoY and roughly 12% QoQ. By segment: Data Center 6.718 billion (+107%), Client 3.062 billion (+23%), Gaming 779 million (-31%), Embedded 977 million (+18%). Of the 3.85 billion YoY revenue increase, 3.48 billion came from Data Center alone—a single business line now drives the valuation.
 
 The income statement improved far more sharply than revenue. Gross profit was 6.463 billion at a 56.0% gross margin, versus 43.2% a year earlier; operating income 1.990 billion at a 17.3% operating margin, versus a loss of 134 million a year earlier; GAAP net income 2.297 billion, diluted EPS USD 1.39; non-GAAP net income 2.76 billion, EPS USD 1.66, above the consensus of 1.62.
 
@@ -56,4 +56,4 @@ Gate six scores 4. The buy premise can be written down: MI450 quarterly revenue 
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

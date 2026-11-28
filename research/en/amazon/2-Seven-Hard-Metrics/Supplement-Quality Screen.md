@@ -20,7 +20,7 @@ Basis: all figures as of end-Q3 2026 or the first nine months (company financial
 | Free cash flow | -USD 42.4 billion (TTM, prior year +USD 14.8 billion) | >0 | However |
 | Interest coverage (operating profit/interest expense) | 16.6x (2026Q3) | ≥8x | Past |
 
-> Basis of presentation: gross margin = (584,069-277,814)/584,069, from the consolidated income statement for the first nine months; net margin = 113,587/584,069; excluding unrealized gains, adjusted using other income of 68,359 × (1-23%). ROE and ROIC are rough calculations: equity and invested capital are taken from the company's balance sheet and not verified line by line. Interest coverage = 28,076/1,691. Sources: Amazon 2026Q3 financial report (2026/10/29), earnings call transcript.
+> Basis of presentation: gross margin = (584,069-277,814)/584,069, derived from the consolidated income statement for the first nine months; net margin = 113,587/584,069; excluding unrealised gains, adjusted using other income of 68,359 × (1-23%). ROE and ROIC are rough calculations: equity and invested capital are taken from the company's balance sheet and not verified line by line. Interest coverage = 28,076/1,691. Sources: Amazon 2026Q3 financial report (2026/10/29), earnings call transcript.
 
 ## Of the six criteria met, one was discounted
 
@@ -38,7 +38,7 @@ Is it fatal? That depends on the nature of the capex. Amazon's spending is almos
 
 ## Three things this indicator set cannot see
 
-First, depreciation elasticity. Servers are depreciated over 5–6 years, and brokers estimate that new computing assets in 2026 will carry roughly USD 40 billion of annual incremental depreciation. Extending useful life by one year inflates current-period profit substantially, with no effect on cash flow. This is the easiest lever for such companies to "engineer" profit, so useful-life assumptions must be checked in the annual report notes.
+First, depreciation elasticity. Servers are depreciated over 5–6 years, and brokers estimate that new computing assets in 2026 will carry roughly USD 40 billion of annual incremental depreciation. Extending useful life by one year inflates current-period profit substantially, with no effect on cash flow. It is the easiest lever for such companies to "engineer" profit, so useful-life assumptions must be checked in the annual report notes.
 
 Second, the denominator effect of capex. ROIC's denominator is invested capital: RMB 220 billion of spending enters the denominator now, while the return enters the numerator two to three years later. Today's 15% ROIC has therefore been diluted by new capacity, and the denominator is still expanding.
 
@@ -50,5 +50,5 @@ Third, profit concentration in advertising and AWS. AWS alone contributes RMB 17
 - Amazon Q3 2026 Earnings Call Transcript (compiled by GuruFocus, 2026/10/30)
 - East Money: "Amazon Follows Google With After-Hours Plunge as Free Cash Flow Turns Negative at USD 42.4 billion" (2026/10/30)
 - 36Kr, "Amazon Adds 60,000 Staff as AWS Cloud Backlog Hits USD 3.85 Trillion" (2026/10/28)
-- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13)
-- Share price vs 52-week range: batchdata daily data (as of the November 6, 2026 close)
+- East Money's Amazon stock page shows 10.81 billion shares outstanding and EPS (TTM) of USD 12.46 (read on 2026/11/13).
+- Share price vs 52-week range: batchdata daily data (as of the 6 November 2026 close)

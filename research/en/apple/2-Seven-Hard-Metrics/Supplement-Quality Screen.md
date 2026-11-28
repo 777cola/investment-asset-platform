@@ -18,7 +18,7 @@ Revenue: FY2023 USD 383.287 billion, FY2024 USD 391.035 billion and FY2025 USD 4
 | 4) Three-year revenue CAGR | 4.2% (FY23 RMB 383.3 billion → FY25 RMB 416.2 billion) | ≥5% | However |
 | ⑤ Interest-bearing debt/net profit | About 0.7x (debt of about RMB 98.0 billion / FY26E net profit of RMB 133.3 billion) | <2x | Through |
 | ⑥ Operating cash flow/net profit | Approximately 1.0x (rough TTM calculation) | ≥0.8x | Through |
-| ⑦ Shareholder returns | TTM buybacks of roughly USD 100 billion, plus about USD 15.6 billion of dividends | Sustained dividends or buybacks | Through |
+| ⑦ Shareholder returns | TTM buybacks of roughly USD 100 billion, plus dividends of about USD 15.6 billion | Sustained dividends or buybacks | Through |
 
 > These thresholds are set by our framework. ROE, debt and cash flow are approximations: Apple's heavy buybacks leave it with very thin net assets, making ROE non-comparable, so we exclude it from the peer ranking. Revenue is taken from company annual reports (FY2023 USD 383.29 billion, FY2025 USD 416.16 billion).
 
@@ -34,13 +34,13 @@ One more word on the quality of the services business. USD 30.739 billion in ser
 
 ## Article 4 passes, though for historical rather than present-day reasons
 
-FY2023 revenue was RMB 383.29 billion, FY2024 RMB 391.04 billion and FY2025 RMB 416.16 billion, a two-year CAGR of 4.2%. Apple delivered no volume growth over these three years: iPhone shipments flatlined between 220 and 230 million units, with all growth coming from ASP (Pro mix) and services. That 4.2% shows buying Apple as a growth stock is wrong.
+Revenue was RMB 383.29 billion in FY2023, RMB 391.04 billion in FY2024 and RMB 416.16 billion in FY2025, a two-year CAGR of 4.2%. Apple delivered no volume growth over these three years: iPhone shipments flatlined at 220–230 million units, with all growth coming from ASP (Pro mix) and services. On that 4.2%, buying Apple as a growth stock does not work.
 
-FY2026 changes the slope. Q3 revenue +16.4%, iPhone +21.7%, Mac +28.7%; extrapolating the first three quarters gives FY2026 revenue of about USD 469 billion, +12.7% YoY. This acceleration comes from the replacement cycle (delayed release of the iPhone 17 cycle) and the Mac M5 refresh, not from new categories.
+FY2026 changes the slope. Q3 revenue rose 16.4%, iPhone 21.7% and Mac 28.7%; extrapolating the first three quarters implies FY2026 revenue of about USD 469 billion, +12.7% YoY. The acceleration comes from the replacement cycle (a delayed iPhone 17 cycle) and the Mac M5 refresh, not from new categories.
 
-So I score this criterion a fail, but not a veto. The hard metrics screen for whether a company is first-rate, and Apple's answer is unaffected by this item; what this item does affect is the multiple valuation should command — for a company compounding at 4% over three years and 12% in the current year, the fair multiple is 25–30x, not 40x.
+I therefore score this criterion a fail, but not a veto. The hard metrics screen for whether a company is first-rate, and Apple's answer is unaffected by this item; what it does affect is the multiple the valuation should command — for a company compounding at 4% over three years and 12% in the current year, the fair multiple is 25–30x, not 40x.
 
-## Will the one that falls short prove fatal? No, but it determines the purchase price
+## Will the one that falls short prove fatal? No, but it sets the purchase price
 
 Put the seven tests in one table and the conclusion is that Apple's problem was never "will the business deteriorate" but "does the price fit." Not one of the seven points to "the company is in trouble": gross margin sits at a historical high, net margin is 27%, cash flow covers profit, and shareholder returns have run for thirteen consecutive years.
 
@@ -50,16 +50,16 @@ Trading implication: passing six of seven means it can enter the watchlist, not 
 
 ## Three of the seven rank first in their industries; two look overvalued
 
-Against consumer-electronics peers, Apple's gross margin of 50.1% compares with 35% at Samsung, 19.8% at Xiaomi and 6.1% at Hon Hai; net margin of 27.2% versus 12% at Samsung, 8.5% at Xiaomi and 2.4% at Hon Hai; and operating cash flow/net profit of 1.0x, which among peers only Samsung comes close to. On all three, Apple ranks first, and first by a wide margin.
+Against consumer-electronics peers, Apple's 50.1% gross margin compares with 35% at Samsung, 19.8% at Xiaomi and 6.1% at Hon Hai; its 27.2% net margin with 12%, 8.5% and 2.4% respectively; and its operating cash flow/net profit of 1.0x is approached among peers only by Samsung. On all three, Apple ranks first, and first by a wide margin.
 
-What is overstated is ROE and revenue growth. ROE above 200% reflects equity compressed by buybacks to USD 57 billion — not efficiency but a leverage-driven accounting effect: for the same net profit, the thinner the equity, the higher the ROE. Scoring Apple on ROE is like grading someone who mortgaged their own house as "excellent asset turnover."
+ROE and revenue growth are where the picture is overstated. ROE above 200% reflects equity compressed by buybacks to USD 57 billion — not efficiency but a leverage-driven accounting effect: for the same net profit, the thinner the equity, the higher the ROE. Scoring Apple on ROE is like grading someone who mortgaged their own house as "excellent asset turnover."
 
 Revenue growth needs a caveat on the base. The +12.7% in 2026 rests on a 4% base across 2024–2025 — a rebound after a trough, not an accelerating trend. The test is simple: whether FY2027 can hold above 8%; if it falls back to 5%, the fourth criterion still fails.
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

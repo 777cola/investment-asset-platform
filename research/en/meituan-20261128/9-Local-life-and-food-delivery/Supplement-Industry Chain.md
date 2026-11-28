@@ -6,7 +6,7 @@
 
 ## Notes
 
-Industry-chain segments and gross-margin ranges are drawn from public industry information and the estimates in this report. A 2%–10% commission rate on food-service orders and gross margins above 80% are common industry knowledge for on-demand delivery platforms. Per-order fulfillment gross profit of RMB 1–2 is our rough calculation, based on delivery revenue of roughly RMB 30 billion per quarter and average daily orders of roughly 80 million; it is not company disclosure. Nationwide coverage of "new occupational injury" insurance for riders from 2026/07/01, with premiums fully borne by the platform, comes from public policy and company statements; the resulting per-order cost increase of RMB 0.1–0.2 is a rough calculation in this report.
+Industry-chain segments and gross-margin ranges are drawn from public industry information and the estimates in this report. For on-demand delivery platforms, a 2%–10% commission rate on food-service orders and gross margins above 80% are common industry knowledge. Our per-order fulfillment gross profit of RMB 1–2 is a rough calculation based on delivery revenue of roughly RMB 30 billion per quarter and average daily orders of roughly 80 million, and is not company disclosure. Nationwide coverage of "new occupational injury" insurance for riders from 2026/07/01, with premiums fully borne by the platform, comes from public policy and company statements; the resulting per-order cost increase of RMB 0.1–0.2 is a rough calculation in this report.
 
 ## Value distribution across the local life industry chain, 2026
 
@@ -15,24 +15,24 @@ Industry-chain segments and gross-margin ranges are drawn from public industry i
 | Ingredients and commodity supply | Farmers, food brands, supermarkets, pharmacies | Gross margin 15%–40% | Weak (fragmented, squeezed by platform centralized procurement) |
 | Catering merchants | 8 million small and mid-sized restaurants plus chain brands | Dine-in gross margin 60%, delivery gross margin 30%–40% | Moderately weak (traffic-dependent platform) |
 | In-store platform | Meituan in-store, Douyin Life Services, Xiaohongshu | Gross margin above 80%, commission 2%–10% | Strong (determines exposure) |
-| Fulfillment network | Meituan's dedicated delivery and crowdsourced delivery, Fengniao, Dada, Shansong | Gross profit of RMB 1–2 per order, gross margin around 10% | China (rider supply determines costs) |
+| Fulfillment network | Meituan's dedicated delivery network and its crowdsourced platforms — Fengniao, Dada and Shansong | Gross profit of RMB 1–2 per order, gross margin around 10% | China (rider supply determines costs) |
 | Instant retail platforms | Meituan Instashopping, Taobao Shangou, JD Miaosong | Gross margin 15%–25% | Moderately strong (amid category expansion) |
 | Traffic gateway | WeChat, Douyin, Alipay, smartphone makers | Traffic diversion costs account for 2%–5% of GMV | Strong (determines new user acquisition) |
 | Consumer | About 800 million annual transacting users | Average order value RMB 45–55 | Strong (switchable at any time, price-sensitive) |
 
-> Gross margin and value-per-order figures are public industry ranges and estimates from this report rather than company disclosures; the in-store commission-rate range draws on restaurant SaaS and publicly disclosed platform fee rates; and gross profit per delivered order is a rough calculation based on Meituan's delivery revenue and rider costs (delivery revenue of roughly RMB 30 billion per quarter, order volume estimated at 80 million orders per day).
+> Gross margin and value-per-order figures are public industry ranges and estimates from this report, not company disclosures. The in-store commission-rate range draws on restaurant SaaS and publicly disclosed platform fee rates, while gross profit per delivered order is a rough calculation based on Meituan's delivery revenue and rider costs (delivery revenue of roughly RMB 30 billion per quarter; order volume estimated at 80 million orders per day).
 
 ## Three profit pools in the chain, Meituan captures two
 
-There are only three pools of money in the local services chain. The first is "exposure": merchants pay commissions and advertising to be seen, a segment with gross margins above 80% — the fattest in the chain. The second is "fulfillment": delivering meals from restaurant to home, charging a 6–9 yuan delivery fee and paying riders 7–8 yuan, for a gross profit of 1–2 yuan per order — a scale business. The third is "goods": self-operated pharmaceuticals, liquor and fresh produce, with gross margins of 15%–25%.
+Local services has only three profit pools. The first is "exposure": merchants pay commissions and advertising to be seen, a segment with gross margins above 80% — the fattest in the chain. The second is "fulfillment": delivering meals from restaurant to home, charging a 6–9 yuan delivery fee against 7–8 yuan paid to riders, for 1–2 yuan of gross profit per order — a scale business. The third is "goods": self-operated pharmaceuticals, liquor and fresh produce, at 15%–25% gross margins.
 
-Meituan holds the first two at once; the third has only just started.That is its structural advantage: high-margin in-store subsidizes low-margin fulfillment, forming a closed loop. Douyin has only the first, so its in-store business must make big money on its own; JD has only the second, so its food delivery must buy scale with subsidies; Meituan has both and can reprice between the two ends.
+Meituan holds the first two at once and has only just started the third. That is its structural advantage: high-margin in-store subsidises low-margin fulfillment, forming a closed loop. Douyin holds only the first, so its in-store business must make big money on its own; JD holds only the second, so its food delivery must buy scale with subsidies; Meituan holds both and can reprice between the two ends.
 
 But "having both ends" also means "defending both ends." In the 2025 battle, Douyin attacked in-store and Alibaba attacked fulfillment, squeezing Meituan's profit from both sides at once. That is the structural reason it was dragged into a RMB 23.36 billion loss — not a management failure.
 
 ## Meituan's position in the value chain: thickest in the middle, and most easily squeezed
 
-Upstream sit 8 million merchants and several million farmers and brands, over whom Meituan has pricing power: commission rates, ad slots and campaign participation are all set by the platform. That pricing power is weakening, however. Q3 merchant services revenue was about RMB 44 billion, up only 8% YoY, indicating merchants are either pushing down commissions or cutting spend. Merchants are not unprofitable; they were scarred by the 2025 subsidy war and are recovering more slowly than users.
+Upstream sit 8 million merchants plus several million farmers and brands, over whom Meituan holds pricing power: commission rates, ad slots and campaign participation are all set by the platform. That pricing power is weakening, however. Q3 merchant services revenue was about RMB 44 billion, up only 8% YoY, indicating merchants are either pushing down commissions or cutting spend. Merchants are not unprofitable; they were scarred by the 2025 subsidy war and are recovering more slowly than users.
 
 Downstream sit about 800 million annual transacting users, over whom Meituan has almost zero pricing power—for the same braised chicken dish, a RMB 3 price gap across three platforms is enough to make users leave. That is why the market's first reaction when subsidies stop is "will order volume fall"; Q3's answer is that it did not, and revenue even accelerated—the most important evidence in this earnings report.
 
@@ -48,9 +48,9 @@ Note that the cycle in this chain is set not by Meituan but by the capex cadence
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

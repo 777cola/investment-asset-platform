@@ -12,8 +12,8 @@ Xiaomi figures are from its 2026Q2 results announcement (2026/08/18): handset gr
 
 | Segment | Representative companies | Gross margin / value content | Bargaining power | Impact on Xiaomi |
 |---|---|---|---|---|
-| Memory (DRAM/NAND/HBM) | Samsung, SK hynix, Micron, YMTC, CXMT | 35%–50% (higher at cycle peaks) | Very strong (triopoly pricing) | 15–25% of phone BOM, so price hikes directly wipe out gross margin |
-| Advanced process nodes and SoCs | TSMC, Qualcomm, MediaTek | 40%—55% | Strong | Flagship chips rely on external suppliers, with Xuanjie covering only some models |
+| Memory (DRAM/NAND/HBM) | Samsung, SK hynix, Micron, YMTC, CXMT | 35%–50% (higher at cycle peaks) | Very strong (triopoly pricing) | Memory accounts for 15–25% of phone BOM, so price hikes flow straight through to gross margin |
+| Advanced process nodes and SoCs | TSMC, Qualcomm, MediaTek | 40%—55% | Strong | Flagship chips depend on external suppliers, with Xuanjie covering only some models |
 | Panels and structural components | BOE, TCL CSOT, Lens | 10%—20% | Moderately weak | You can push the price down, but not by much |
 | Batteries and electric powertrains | CATL, BYD | 20%—25% | China (relatively strong for automakers) | Auto costs dominate; Xiaomi has no in-house supply |
 | Smart-driving and cockpit chips | NVIDIA, Horizon Robotics, Huawei | 30%—60% | Strong | Autonomous-driving compute is sourced externally, a key source of differentiation |
@@ -21,7 +21,7 @@ Xiaomi figures are from its 2026Q2 results announcement (2026/08/18): handset gr
 | Vehicle manufacturing | Xiaomi, BYD, Tesla, Li Auto | 15%—25% | China (strong brands stay strong) | Xiaomi 19.2%, down 7.2pct YoY |
 | Channel and internet services | Xiaomi, Apple, Huawei | 60%—75% | Strong | Xiaomi's profit cushion, but small in scale |
 
-> Gross margin ranges are approximate, based on public industry data and sell-side estimates rather than precise readings from each company's 2026 interim report; Xiaomi's own figures are taken from its 2026Q2 results announcement.
+> Gross margin ranges are approximate, drawn from public industry data and sell-side estimates rather than precise readings from each company's 2026 interim report; Xiaomi's own figures come from its 2026Q2 results announcement.
 
 ## Upstream: memory is the real rent collector in this chain
 
@@ -39,9 +39,9 @@ The contrast is stark. Apple's gross margin on finished devices is 46%, as its b
 
 Autos fare slightly better, with vehicle gross margin at 19.2%, 10 points above phones, as cars carry brand attributes, safety-certification barriers and regional channel barriers.But the 2026 price war has stripped 7.2 points off that premium too.
 
-## Downstream: channels and internet services, Xiaomi's only high-margin zone
+## Downstream: channels and internet services, Xiaomi's only high-margin segment
 
-Internet services — advertising, gaming, fintech and memberships — have historically carried gross margins above 70%, and this is the main reason Xiaomi's blended gross margin holds at 19.8%. In 2026Q2, smartphone x AIoT revenue was RMB 84.03 billion, down 11.3% YoY; internet services track the smartphone installed base and engagement, and are under pressure too.
+Internet services — advertising, gaming, fintech and memberships — have historically carried gross margins above 70%, which is the main reason Xiaomi's blended gross margin holds at 19.8%. In 2026Q2, smartphone x AIoT revenue was RMB 84.03 billion, down 11.3% YoY; internet services, which track the smartphone installed base and engagement, are under pressure too.
 
 Distribution is where Xiaomi's real strength lies: Mi Home prices are identical online and offline, inventory turnover leads the industry, and sales per square metre exceed those of traditional retail chains. That distribution efficiency underpins its "same specs at 20% lower prices" attack on the market.
 
@@ -59,7 +59,7 @@ That also explains why the market was willing to give a rally in August: investo
 
 Xiaomi's position in the industry chain, in one sentence: brand power with users, no bargaining power with upstream suppliers.
 
-The financial signature of that position: gross margin swings with upstream costs, revenue swings with downstream competition. Upstream costs were cheap and competition mild in 2024–2025, lifting gross margin to 22.5%; in 2026, upstream prices rose and competition intensified, and it fell to 19.8%. The same company, a 2.7-point gap across two years, entirely determined by external factors.
+That position has a clear financial signature: gross margin swings with upstream costs, revenue with downstream competition. In 2024–2025, cheap upstream costs and mild competition lifted gross margin to 22.5%; in 2026, upstream prices rose and competition intensified, and it fell to 19.8%. Same company, a 2.7-point gap across two years, entirely determined by external factors.
 
 EVs changed this—they gave Xiaomi heavy assets and large-scale manufacturing capability for the first time, and saddled it with a fixed-cost burden for the first time. From then on, its income statement gained a new line item—capacity utilisation—a variable it never had before.
 
@@ -67,7 +67,7 @@ EVs changed this—they gave Xiaomi heavy assets and large-scale manufacturing c
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

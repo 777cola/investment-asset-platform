@@ -24,9 +24,9 @@ Why?
 
 ## Because it really is shrinking.
 
-Baidu reported third-quarter results on November 16. Total revenue came in at RMB 30.807 billion, down 1.1% YoY.
+Baidu reported third-quarter results on November 16, with total revenue of RMB 30.807 billion, down 1.1% YoY.
 
-The headline decline of just 1 point is easy to overlook, but the underlying mix reveals two sharply divergent trajectories:
+That headline decline of just 1 point is easy to overlook, but the underlying mix reveals two sharply divergent trajectories:
 
 AI cloud infrastructure: RMB 8.2 billion, up 94% YoY, with GPU cloud up 191%.
 
@@ -42,19 +42,19 @@ Advertising's share of Baidu's revenue has fallen from over 70% three years ago 
 
 ## "Turning a loss into a profit" is accounting magic
 
-On earnings day, many headlines declared "Baidu turned profitable."
+On earnings day, many headlines declared that "Baidu turned profitable."
 
-Net profit attributable to shareholders was RMB 1.395 billion, versus a loss of RMB 11.232 billion a year earlier — on the face of it, a dramatic reversal.
+Net profit attributable to shareholders was RMB 1.395 billion, against a loss of RMB 11.232 billion a year earlier — on the face of it, a dramatic reversal.
 
-But last year's RMB 11.2 billion loss included an RMB 16.190 billion impairment on long-lived assets, a one-off absent this year. So the "turnaround" was not earned back — last year's hole was simply too deep.
+But last year's RMB 11.2 billion loss included an RMB 16.190 billion impairment on long-lived assets, a one-off absent this year. So the "turnaround" was not earned — last year's hole was simply too deep.
 
 Strip out one-off items and non-GAAP net profit was RMB 2.395 billion, down 36% YoY.
 
-Operating profit was RMB 630 million, a 2.0% margin. For a company with annual revenue on the order of RMB 120 billion, a quarter of operations yields just RMB 600 million.
+Operating profit was RMB 630 million, a 2.0% margin. For a company generating roughly RMB 120 billion of revenue a year, a quarter of operations yields just RMB 600 million.
 
 Of RMB 10.9 billion in gross profit, RMB 5.5 billion went to sales and administrative expenses and RMB 4.8 billion to R&D — 94% consumed, leaving RMB 600 million.
 
-And a bill is coming due: depreciation and amortization now runs at RMB 2.8 billion a quarter, 9% of revenue. Over the past two quarters the company spent RMB 11.4 billion and RMB 7.3 billion on chips and data centers. That spending will convert into depreciation over the next two to three years, weighing on gross margin.
+And a bill is coming due: depreciation and amortisation now runs at RMB 2.8 billion a quarter, 9% of revenue. Over the past two quarters the company spent RMB 11.4 billion and RMB 7.3 billion on chips and data centres. That spending will convert into depreciation over the next two to three years, weighing on gross margin.
 
 ## Three reasons it is cheap, each a hard one
 
@@ -96,7 +96,7 @@ On the sell side: exit if the advertising decline widens beyond -30% or gross ma
 
 Baidu is not "absurdly expensive" — it has simply been "cheap for too long."
 
-The assets offer downside protection, AI cloud offers the imagination, and the advertising decline is the reality. All three coexist, which makes this a "look, don't touch" name.
+The assets offer downside protection, AI cloud offers the upside, and the advertising decline is the reality. All three coexist, which makes this a "look, don't touch" name.
 
 HKD 63.55, rating: Watch, pending an inflection point.
 
@@ -107,9 +107,9 @@ Wait for advertising to stop falling, or for management to start returning cash.
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

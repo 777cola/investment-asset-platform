@@ -6,7 +6,7 @@
 
 ## Notes
 
-Basis: 2026Q2 revenue TWD 2,525.9 billion, gross margin 6.12%, operating margin 3.75%, net margin 2.37% and EPS TWD 4.27, all as disclosed by the company; gross profit of TWD 154.5 billion and operating expenses of TWD 59.7 billion are back-solved from the disclosed margins. 2025Q2 line items are back-solved from the announced YoY growth rates. Revenue mix percentages are rough estimates based on the earnings-call basis and each segment's YoY growth rate; the company did not disclose amounts by item. The cash flow statement is a directional assessment with no amounts cited, as the earnings call did not break them out.
+Basis: 2026Q2 revenue TWD 2,525.9 billion, gross margin 6.12%, operating margin 3.75%, net margin 2.37% and EPS TWD 4.27, all as disclosed by the company. Gross profit of TWD 154.5 billion and operating expenses of TWD 59.7 billion are back-solved from the disclosed margins; 2025Q2 line items are back-solved from the announced YoY growth rates. Revenue mix percentages are rough estimates based on the earnings-call basis and each segment's YoY growth rate, as the company did not disclose amounts by item. The cash flow statement is a directional assessment with no amounts cited, as the earnings call did not break them out.
 
 ## Key income statement items (NTD billion)
 
@@ -34,7 +34,7 @@ Basis: 2026Q2 revenue TWD 2,525.9 billion, gross margin 6.12%, operating margin 
 | 2026Q3 total | 3,026.9 | +47.12% | Up 20.44% quarter over quarter |
 | First three quarters of 2026 | 7,669.8 | +39.53% | A record high for the period |
 
-> Source: Hon Hai monthly revenue announcement, September, published 2026/10/05. The Q3 total matches the sum of the three months exactly, providing an internal cross-check.
+> Source: Hon Hai monthly revenue announcement for September, published 2026/10/05. The Q3 total matches the sum of the three months exactly, an internal cross-check.
 
 ## Cash flow and working capital (directional view)
 
@@ -46,19 +46,19 @@ Basis: 2026Q2 revenue TWD 2,525.9 billion, gross margin 6.12%, operating margin 
 | Accounts receivable | Expanding in step with revenue | High per-container unit price and long CSP payment cycles |
 | Inventory | As the material preparation cycle lengthens | Long GPU and HBM lead times require advance material stocking |
 
-> The call did not break out absolute cash flow or working capital figures; the table below is a directional assessment rather than a set of reported numbers. It draws on revenue growth of 39% YoY, a net margin of 2.37% and public statements on capacity expansion across four locations.
+> The call did not break out absolute cash flow or working capital figures, so the table below is a directional assessment rather than a set of reported numbers. It draws on 39% YoY revenue growth, a 2.37% net margin and public statements on capacity expansion across four locations.
 
 ## Layer one: revenue mix — Cloud & Network is already the largest segment
 
-On our rough earnings-call-based estimate, the 2026Q2 revenue mix is approximately: cloud and networking products (AI servers, racks, networking) about 45%, consumer smart products (phones, wearables) about 28%, PC terminals about 12%, and components and others (connectors, PCB, mechanical parts, optics) about 15%. Three years ago this mix was inverted—consumer smart products accounted for over 40% and cloud and networking for less than 30%.
+By our rough earnings-call-based estimate, the 2026Q2 revenue mix is approximately: cloud and networking products (AI servers, racks, networking) about 45%, consumer smart products (phones, wearables) about 28%, PC terminals about 12%, and components and others (connectors, PCB, mechanical parts, optics) about 15%. Three years ago this mix was inverted—consumer smart products accounted for over 40% and cloud and networking for less than 30%.
 
-The mix shift explains how revenue can grow 47%: an NVL72 rack carries an ASP more than ten times that of a general-purpose server, so the same capacity generates entirely different revenue. It also explains why gross margin is falling—a full rack has the highest component share and the lowest assembly-fee share. Mix upgrading and margin-structure downgrading are two sides of the same coin.
+The mix shift explains how revenue can grow 47%: an NVL72 rack carries an ASP more than ten times that of a general-purpose server, so the same capacity generates entirely different revenue. It also explains the gross margin decline—a full rack has the highest component share and the lowest assembly-fee share. Mix upgrading and margin-structure downgrading are two sides of the same coin.
 
 One level further: within cloud and networking, the increment comes almost entirely from AI racks, with networking (switches, routers) the existing base; within consumer smart products, phone assembly share is stable but unit prices are not rising; components and others is the highest-gross-margin segment and Hon Hai's real profit buffer. The growth ranking across the four segments is cloud and networking > components and others > PC terminals > consumer smart products, but the gross-margin ranking is exactly the reverse. That is why mix upgrading inevitably comes with gross-margin decline.
 
-## Layer two: gross margin. Not a single basis point of the 6.12% came from price increases
+## Layer two: gross margin. None of the 6.12% came from price increases
 
-Gross margin of 6.12% came in 0.06pct below 6.18% in 2026Q1 and 0.21pct below 6.33% in 2025Q2. Two consecutive quarters of decline—and both fell in the two quarters with the fastest revenue growth. That is not coincidence but mechanism: the faster revenue grows, the higher the share of high-priced components, and the more gross margin is diluted.
+Gross margin of 6.12% came in 0.06pct below 6.18% in 2026Q1 and 0.21pct below 6.33% in 2025Q2. Two consecutive quarters of decline, both falling in the two quarters with the fastest revenue growth. That is no coincidence but mechanism: the faster revenue grows, the higher the share of high-priced components, and the more gross margin is diluted.
 
 Three specific drivers: ① GPUs and HBM are booked at market prices; 2026 DRAM contract prices rose 60%–70% and NAND more than 100%, and those increases pass straight through the income statement; ② the mix shifts toward full-rack systems, where buy-and-sell full recognition enlarges the denominator; ③ a stronger New Taiwan dollar compresses gross profit once USD revenue is converted. None of the three is within Hon Hai's control—that is the concrete meaning of "gross margin is not set by the company itself."
 
@@ -70,7 +70,7 @@ That leverage, however, is nearly exhausted. The expense ratio has already falle
 
 ## Layer four: cash flow and balance sheet — growth is eating cash
 
-Free cash flow was negative in the first half. The mechanism is simple: revenue rose 39%, receivables and inventory rose with it, and AI racks carry high unit prices and an 8–12 week component lead time, so cash goes out first; capacity is also being expanded across four locations, with capex well above last year. A company with a 2.37% net margin has no internal accumulation to pay this bill and can only rely on rolling operating cash flow and external financing.
+Free cash flow was negative in the first half. The mechanism is simple: revenue rose 39%, receivables and inventory rose with it, and AI racks carry high unit prices and an 8–12 week component lead time, so cash goes out first. Capacity is also being expanded across four locations, with capex well above last year. A company with a 2.37% net margin has no internal accumulation to pay this bill and can only rely on rolling operating cash flow and external financing.
 
 The balance sheet remains reasonably stable: net debt ratio of about 15%, interest coverage of about 10x (rough calculation), no solvency risk. But assets are getting heavier — plant, equipment and inventory are all low-turnover assets, and from 2027 depreciation will begin to weigh on gross margin. The one sentence to remember from this report: profit can be generated through turnover, but cash depends on customers paying on time.
 
@@ -86,11 +86,11 @@ The third contradiction is a timing gap: capex lands this year, depreciation sta
 
 ## Three things to watch most closely
 
-- Gross margin trajectory (highest weight).This is the first question on the 2026Q3 earnings call. A print below 6.0% immediately invalidates the base-case EPS of 22.5; a print above 6.3% would signal that the mix improvement is starting to bite. The 6.5% threshold is the buy trigger in our model.
+- Gross margin trajectory (highest weight). This is the first question on the 2026Q3 earnings call. A print below 6.0% immediately invalidates our base-case EPS of 22.5; above 6.3% would signal that mix improvement is starting to bite. The 6.5% threshold is the buy trigger in our model.
 
-- Free cash flow.Focus on the cash flow statements in the interim and annual reports. The absolute number matters less than the ratio of operating cash flow to net profit; below 0.8 means profit is not converting into cash.
+- Free cash flow. Focus on the cash flow statements in the interim and annual reports. The absolute number matters less than the ratio of operating cash flow to net profit; below 0.8 means profit is not converting into cash.
 
-- Receivables and inventory turnover days.Both will inevitably rise as revenue doubles; the question is whether they rise faster than revenue. If turnover days increase by more than 15 days YoY, customers are using their own payment terms to tie up Hon Hai's capital.
+- Receivables and inventory turnover days. Both will inevitably rise as revenue doubles; the question is whether they rise faster than revenue. If turnover days increase by more than 15 days YoY, customers are using their own payment terms to tie up Hon Hai's capital.
 
 ## Sources
 

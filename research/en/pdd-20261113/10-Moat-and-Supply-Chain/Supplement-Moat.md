@@ -14,14 +14,14 @@ The moat score is a subjective rating under this framework, consistent with "Sta
 |---|---|---|---|
 | Low-price mindset | 9 | Once "cheap" takes hold, it is very hard to dislodge: Taobao and JD.com spent three years and tens of billions in subsidies and still could not win it back | Stable |
 | Cost structure | 9 | Gross margin 57.3%, net margin 24.2%, zero interest-bearing debt — peers trail by an order of magnitude | Stable |
-| Direct supply chain connection | 8 | Direct factory links to industrial-belt plants and C2M reverse customisation cut prices while protecting gross margin | Stable |
+| Direct supply chain connection | 8 | Direct factory links to industrial-belt plants and C2M reverse customisation lower prices while protecting gross margin | Stable |
 | Network effects | 6 | The two-sided network holds, but with no social lock-in on the user side it is sustained by price | Decline |
 | Switching costs | 4 | Users can switch platforms at zero cost, and merchants routinely run stores across multiple platforms | Low |
 | Data and algorithms | 7 | Recommendation and pricing algorithms remain the core competitive strength, though rivals are catching up | Rise |
 | Licences and market access | 3 | The cross-border small-parcel duty exemption is gone, EU fees have been added and product-safety cases have been opened — market access is tightening | Decline |
 | Capital strength | 8 | RMB 456.4bn of cash — the only player in the industry with the balance sheet to absorb compliance spending | Rising |
 
-> Scores are subjective ratings under this framework, drawing on public financial reports and regulatory filings; trend denotes the direction of marginal change over the next 12 months.
+> Scores are subjective ratings under this framework, based on public financial reports and regulatory filings; trend denotes the direction of marginal change over the next 12 months.
 
 ## Main competitors (latest disclosed quarter in 2026)
 
@@ -35,7 +35,7 @@ The moat score is a subjective rating under this framework, consistent with "Sta
 
 > Market cap basis: PDD 78.97 × 1.423 billion ADS; Alibaba 249 million shares × USD 94.38; JD.com 134.5 million shares × USD 27.91; Amazon 1.081 billion shares × about USD 266. All converted at the November 13, 2026 closing price. Operating margin = operating profit ÷ revenue.
 
-## Position in the value chain: a chain leader in China, a single node in the overseas chain
+## Position in the value chain: a chain leader in China, but only a single node in the overseas chain
 
 In China, Pinduoduo is the chain master: it decides how traffic is allocated, how prices are set and how long payment terms run, and factories and couriers must follow its rules. That position rests on demand aggregation—over 800 million users compare prices in a single pool, and anyone outside it forfeits half their orders. The mark of a chain master is not scale; it is the ability to change the rules unilaterally.
 
@@ -43,19 +43,19 @@ Overseas, it is merely a node. Temu must clear customs, comply with EU product-s
 
 ## Moat score: three criteria above 8, two below 4
 
-Only three moats are real: low-price mindshare 9, cost structure 9, direct supply-chain links 8. They reinforce one another — low prices bring orders, orders bring bargaining power over factories, and that bargaining power in turn sustains low prices. This closed loop has run for ten years without breaking.
+Only three moats are real: low-price mindshare 9, cost structure 9 and direct supply-chain links 8. They reinforce one another — low prices bring orders, orders bring bargaining power over factories, and that bargaining power in turn sustains low prices. This closed loop has run for ten years without breaking.
 
-Three moats are illusory. Network effects 6: a two-sided network sounds appealing, but the user side has no social graph, the WeChat viral-growth dividend is exhausted, and what holds users now is price, not relationships. Switching costs 4: users move from Pinduoduo to Taobao in three seconds, and merchants already operate on multiple platforms. Licenses and market access 3: cross-border not only lacks licence protection but is actively pursued by regulators adding costs.
+Three moats are illusory. Network effects 6: a two-sided network sounds appealing, but the user side has no social graph, the WeChat viral-growth dividend is exhausted, and what holds users now is price, not relationships. Switching costs 4: users move from Pinduoduo to Taobao in three seconds, and merchants already operate on multiple platforms. Licences and market access 3: cross-border not only lacks licence protection but is actively pursued by regulators adding costs.
 
 The investment implication is clear: the moat is enough to defend the domestic stock, but not enough to support a from-zero-to-one overseas expansion. It should therefore be valued as a stable cash cow, not a global growth stock.
 
 ## Who to fight: four rivals, four playbooks
 
-Alibaba competes on brand and ecosystem. June 2026 quarter revenue was RMB 268.95 billion, +9%, with AI cloud growing 45%, but operating profit fell 57% YoY as it pays for AI and instant retail, leaving no bandwidth for a price war with Pinduoduo. That is Pinduoduo's good fortune.
+Alibaba competes on brand and ecosystem. Revenue in the June 2026 quarter was RMB 268.95 billion, +9%, with AI cloud growing 45%, but operating profit fell 57% YoY as it funds AI and instant retail, leaving no bandwidth for a price war with Pinduoduo. That is Pinduoduo's good fortune.
 
 JD.com competes on experience and authentic goods. Q2 2026 revenue was RMB 346.4 billion, −2.9%, with a net margin of 2.0%. Its model is not built for high gross margins, and it does not share a battlefield with Pinduoduo. Douyin competes for time: users buy in passing while scrolling videos, with no need to open a price-comparison app. This threat is the most insidious, because it does not capture "cheap"; it captures the moment of deciding what to buy.
 
-## The most easily overlooked question: are merchants still willing to stay?
+## The most easily overlooked question: will merchants stay?
 
 Pinduoduo's moat rests on a two-sided user-merchant network. The user side is solid; the merchant side is in fact loosening. Refund-only, penalty rules and price-comparison mechanisms have squeezed merchant gross margins to the limit, and the 2025 "hundred-billion support" programme is essentially a transfer of profit to merchants — an implicit acknowledgement by the platform itself.
 
@@ -75,7 +75,7 @@ The second threat is Douyin. It does not go directly after low-price users; it g
 - Economic Observer: "Pinduoduo Q2 2026 revenue RMB 112.36 billion, up 8% YoY" (August 25, 2026)
 - Gelonghui China Concept Research Institute, "PDD Holdings 2Q26 Update Report" (2026/8/25)
 - Shenwan Hongyuan, "PDD 26Q2 profit above expectations" (2026/8/25); Soochow Securities, "Earnings forecast cut to RMB 99.50 billion" (2026/8/29)
-- AMZ123: "US Customs announces tighter rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)
+- AMZ123: "US Customs tightens rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)
 - Yahoo Finance, "Europe Wants €6 Billion From Cheap Parcels" (November 7, 2026; notes the share price at the time of USD 83, 7.2x forward P/E, and Q3 results expected in late November)
-- East Money Pinduoduo stock page: 1.423 billion ADSs (as of 2026/11/24)
+- East Money Pinduoduo stock page: 1.423 billion ADSs as of 2026/11/24
 - Share price vs 52-week range: batchdata daily data (as of the 13 November 2026 close)

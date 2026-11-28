@@ -14,7 +14,7 @@ The four close readings are framework-based inferences, not statements by the fo
 |---|---|---|
 | Duan Yongping | Where did the money go | Scale grows, profitability falls—shareholders are the ones putting up the capital |
 | Buffett | How many dollars can one dollar grow into? | Safety 9, return 3 — no margin of safety to be computed |
-| Munger | Where will it break | Depreciation 43.4%, capex 87%, single region 88.9% — strong tailwinds, fragile headwinds |
+| Munger | Where will it break | Depreciation 43.4%, capex 87%, single-region exposure 88.9% — strong tailwinds, fragile headwinds |
 | Li Lu | Who gets the rent | Industry succeeds, shareholders get nothing; wait for structural indicators to turn |
 
 > Four close readings of about 600 characters each; see the six pages in this folder.
@@ -25,13 +25,13 @@ A financial report is a pile of numbers; how you read them determines your concl
 
 ## Three synthetic judgments
 
-First, the revenue mix shift is structural rather than a cyclical rebound: the downstream base has moved from a single handset leg to three — consumer, industrial and automotive. Second, profit stays capped by depreciation through at least 2027, as four new 12-inch lines are still ramping and capex of USD 8.1 billion is not coming down, so depreciation will not peak. Third, the absence of shareholder returns is dictated by the ownership structure — no dividend, no buyback, and further share issuance — and this will not change near term.
+First, the revenue mix shift is structural, not a cyclical rebound: the downstream base has broadened from a single handset leg to three — consumer, industrial and automotive. Second, profit stays capped by depreciation through at least 2027: four new 12-inch lines are still ramping and capex of USD 8.1 billion is not coming down, so depreciation will not peak. Third, the absence of shareholder returns is dictated by the ownership structure — no dividend, no buyback, and further share issuance — and this will not change near term.
 
 ## Sources
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

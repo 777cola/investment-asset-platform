@@ -12,12 +12,12 @@ All five pages in this module draw on the 2026Q2 earnings report (2026/07/22) an
 
 | Perspective | Key findings | Conclusion | Contribution to rating |
 |---|---|---|---|
-| Business (Duan Yongping) | Net profit per vehicle is USD 2,320, of which vehicle manufacturing accounts for only about USD 900 | You can read the cars, but not the capacity | Not rated Buy |
+| Business (Duan Yongping) | Net profit per vehicle is USD 2,320, of which vehicle manufacturing contributes only about USD 900 | You can read the cars, but not the capacity | Not rated Buy |
 | Financials (Buffett) | Operating margin 1.4%, ROIC about 2%, FCF -RMB 1.09 billion | No margin of safety | Not rated Buy |
 | Industry (Munger) | Overcapacity in complete vehicles; intelligent driving still immature; energy storage expanding but under price pressure | Three clocks counted as one | Not rated Buy |
 | Risk (Li Lu) | FSD regulation and key-person dependence are thesis-level risks | Do not take exposure at this price | Not rated Buy |
 
-> Four perspectives were developed independently, without cross-calibration, and the Team Lead adjudicated the conclusion on a sum-of-the-parts basis.
+> Four perspectives were developed independently and without cross-calibration; the Team Lead then adjudicated the conclusion on a sum-of-the-parts basis.
 
 ## How to read these five reports
 
@@ -28,4 +28,4 @@ The first four are independent assignments, each reasoning from a different angl
 - Tesla 2026Q2 results (released after the close on 2026/07/22)
 - stockanalysis.com/stocks/tsla/financials/
 - Company delivery announcement and earnings call transcript (2026/07/22)
-- Share price vs. 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)
+- Share price vs 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)

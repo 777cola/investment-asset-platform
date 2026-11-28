@@ -14,7 +14,7 @@ Title: Meituan earned RMB 2.69 billion — but this is not money won back
 
 Subtitle: Q2 beat the RMB 3.5 billion consensus — why I only dare buy 2%
 
-Meituan reported Q2 2026 results on the evening of August 28. Revenue came in at RMB 104.64 billion, +14.4% YoY, with operating profit of RMB 2.69 billion — a swing back into the black. Consensus had looked for a RMB 850 million loss.
+Meituan reported Q2 2026 results on the evening of August 28. Revenue came in at RMB 104.64 billion, +14.4% YoY, and operating profit of RMB 2.69 billion marked a swing back into the black; consensus had looked for a RMB 850 million loss.
 
 It is the best report since the food-delivery war began in 2025.
 
@@ -22,9 +22,9 @@ Yet my first move after reading it was not to add to my position but to cut my b
 
 ## I. First, the good news: three areas improved at once
 
-First, revenue is back. RMB 104.64 billion, +14.4%, with delivery services contributing RMB 26.78 billion, +13.1%, returning to positive growth. The announcement cites "prudent investment in incentives" — in plain terms, fewer subsidies, while order volume and ticket size held up.
+First, revenue is back. RMB 104.64 billion, +14.4%, with delivery services contributing RMB 26.78 billion, +13.1% and returning to positive growth. The announcement cites "prudent investment in incentives" — in plain terms, fewer subsidies, with order volume and ticket size holding up.
 
-Second, the core business is profitable. Core local commerce revenue was RMB 71.53 billion, +10.1%, operating profit RMB 5.67 billion, +52.3% YoY, margin 7.9%, up 2.2 percentage points YoY. This segment is Meituan's entire source of profit.
+Second, the core business is profitable. Core local commerce revenue was RMB 71.53 billion, +10.1%, operating profit RMB 5.67 billion, +52.3% YoY, and margin 7.9%, up 2.2 percentage points YoY. This segment is Meituan's entire source of profit.
 
 Third, new initiatives lost less. Losses were RMB 1.74 billion, with the loss ratio narrowing from 7.1% to 5.3%. Xiaoxiang Supermarket covers 68 cities (39 cities at end-2025), Kuailehou has 40 stores, and Keeta is already profitable in Hong Kong and Saudi Arabia.
 
@@ -32,7 +32,7 @@ One easily overlooked figure: net operating cash inflow in the second quarter wa
 
 A swing to positive cash flow is harder to fake than a swing to positive profit.
 
-## Less charitably, the RMB 2.69 billion was squeezed out of cost savings
+## Less charitably, the RMB 2.69 billion came from cost savings
 
 Profit margin 2.6%, versus 13.4% for full-year 2024.
 
@@ -64,9 +64,9 @@ That is more worrying than delivery share falling from 65% to 51% — what is be
 
 ## IV. So what is it worth
 
-HKD 77.5, market cap HKD 478.6 billion (6.175 billion shares). Cash and short-term wealth management products on the balance sheet total RMB 168.3 billion; net of interest-bearing debt and restricted funds, net cash is about RMB 120 billion.
+HKD 77.5, market cap HKD 478.6 billion (6.175 billion shares). Cash and short-term wealth management products total RMB 168.3 billion; net of interest-bearing debt and restricted funds, net cash is about RMB 120 billion.
 
-2026 losses leave no P/E to speak of. On normalized 2027 net profit of RMB 25 billion the stock trades at 17.6x, or 12.8x net of cash; on RMB 29 billion, 15.2x and 11x.
+2026 losses leave no meaningful P/E. On normalized 2027 net profit of RMB 25 billion the stock trades at 17.6x, or 12.8x net of cash; on RMB 29 billion, 15.2x and 11x.
 
 Three scenarios:
 
@@ -80,21 +80,21 @@ Odds 1:1.8. Enough to buy, not enough to size up.
 
 ## Seven: Finally, this money could have bought something else
 
-A note on my own position sizing: this capital was originally earmarked for Tencent. I switched to Meituan because the same money offers 1:1.8 upside/(downside) on Meituan versus 1:2 on Tencent, albeit with far greater certainty on Tencent. I bought both, but sized the Meituan position at just one quarter of the Tencent position. That reflects no lack of conviction in Meituan, only a lack of conviction that "competitors will behave rationally."
+On my own sizing: this capital was originally earmarked for Tencent. I switched to Meituan because the same money offers 1:1.8 upside/(downside) on Meituan versus 1:2 on Tencent, albeit with far greater certainty on Tencent. I bought both, but sized the Meituan position at just one quarter of the Tencent position. That reflects no lack of conviction in Meituan, only a lack of conviction that "competitors will behave rationally."
 
 ## V. My approach
 
 Buy 2% at HKD 77.5.
 
-Add to 5% at HKD 65, a level backed by the company's own June buyback (HKD 66.5–69) and the 52-week low of HKD 64.25. That takes the payoff ratio to 1:3.
+Add to 5% at HKD 65, a level underpinned by the company's own June buyback (HKD 66.5–69) and the 52-week low of HKD 64.25, taking the payoff ratio to 1:3.
 
 Cut half at HKD 110. Exit fully at HKD 150.
 
-Hold steady as long as three lines hold: Q3 core local commerce operating profit no lower than RMB 2 billion; industry subsidies stop rising; merchant services revenue growth does not turn negative.
+Stay the course while three lines hold: Q3 core local commerce operating profit no lower than RMB 2 billion; industry subsidies stop rising; merchant services revenue growth does not turn negative.
 
 If any one breaks, cut below 1%.
 
-This is not a "long-term bullish" story; it is an investment validated by quarterly reports. October will settle it — no need to wait three years.
+This is not a "long-term bullish" story but an investment validated by quarterly reports. October will settle it — no need to wait three years.
 
 ## Six, a comparison: how it differs from JD
 
@@ -110,5 +110,5 @@ That is why I say food delivery is a "merchant density business," not a "logisti
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

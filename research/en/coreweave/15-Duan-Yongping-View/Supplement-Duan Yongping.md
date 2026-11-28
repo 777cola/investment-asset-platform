@@ -6,13 +6,13 @@
 
 ## Notes
 
-This note restates the CoreWeave call in Duan Yongping's public style — its emphasis on "business model", "benfen", "circle of competence" and not doing what you don't understand. The views draw on the methodology set out in his public interviews and are not his own statements about this company. Financial figures are taken from the 2026Q3 earnings report.
+This note restates the CoreWeave call in Duan Yongping's public style, with its emphasis on "business model", "benfen", "circle of competence" and not doing what you don't understand. The views draw on the methodology set out in his public interviews and are not his own statements about this company. Financial figures are taken from the 2026Q3 earnings report.
 
 ## 1. Is this a good business?
 
-Not good. I'm talking about the business, not the demand. Good demand and a good business are two different things. VCDs had great demand back in the day—did a pile of companies actually make money? No.
+Not good — and I mean the business, not the demand. Good demand and a good business are two different things. VCDs had great demand back in the day; did a pile of companies actually make money? No.
 
-Strip it back and CoreWeave does this: borrow money to buy machines, rent the machines out, collect the rent. The rent is decent—USD 3.6 billion a quarter. But look at the interest bill—USD 846 million. What it earns doesn't cover the interest, so it has to borrow more. A business that can only keep running by borrowing nonstop isn't a business—it's financing.
+Strip it back and CoreWeave does this: borrow money to buy machines, rent the machines out, collect the rent. The rent is decent — USD 3.6 billion a quarter. But look at the interest bill: USD 846 million. What it earns doesn't cover the interest, so it has to borrow more. A business that can only keep running by borrowing nonstop isn't a business — it's financing.
 
 I don't like this model. What I like is a business where what you earn this year, you don't have to spend it all next year and still have a little left over. Apple is like that. Moutai is like that. This one is the reverse: it earns USD 3.6 billion and has to spend USD 9.4 billion on equipment.
 
@@ -36,7 +36,7 @@ By my standards, it fails at this gate. Not that it's necessarily bad — I just
 
 Honestly, I can't put a price on it right now. A cheap price won't fix its problems.
 
-Consider: a RMB 22 billion market cap against RMB 46.9 billion of debt — RMB 83.5 billion of enterprise value in total. A 71% decline sounds dramatic, but the debt hasn't shrunk by a cent. If it can't borrow next year, a 10 yuan share price won't help, because this company doesn't belong to shareholders — it belongs to the creditors.
+Consider the numbers: a RMB 22 billion market cap against RMB 46.9 billion of debt — RMB 83.5 billion of enterprise value in total. A 71% decline sounds dramatic, but the debt hasn't shrunk by a cent. If it can't borrow next year, a 10 yuan share price won't help, because this company doesn't belong to shareholders — it belongs to the creditors.
 
 So when would I start looking? Three conditions: first, it can survive without borrowing more; second, it can borrow for more than five years at under 10% interest; third, its customers will sign take-or-pay contracts. Meet all three and I'll work out a price. Fail any one and I won't look at 20 yuan either.
 
@@ -59,12 +59,12 @@ That's all I have to say. I understand this company, but I don't want to own it.
 ## Sources
 
 - CoreWeave Q3 2026 results and 10-Q filed after the close on 2026/11/10
-- CoreWeave's $2.1B in Customer Advances Topped Its Operating Cash Flow
+- CoreWeave's $2.1B Customer Advances Topped Its Operating Cash Flow
 
-Global Data Center Hub, 2026/11/18 — line-by-line breakdown of the 10-Q
+Global Data Center Hub, 2026/11/18 — a line-by-line breakdown of the 10-Q
 - CoreWeave 2026Q3 10-Q (filed November 10, 2026; customer concentration, debt maturities and lease liabilities)
 - Ainvest, "CoreWeave Raised Its Forecast. The Market Was Never Worried About Demand." (2026/11/09)
 - Cailianshe, "Huang Jen-hsun 'Falls From Grace': Who Gets Hurt?", 2026/11/17 — bonds enter distress territory
 - China Securities Network, "Sudden Negative News: Nvidia Falls Over 14%" (2026/11/20; Nasdaq -5.28%, Philadelphia Semiconductor Index -10.73%)
-- CoreWeave (CRWV) statistics, per stockanalysis.com/stocks/crwv/statistics/: 556.13 million shares outstanding, debt/equity 16.45, data as of mid-November
+- CoreWeave (CRWV): 556.13 million shares outstanding and debt/equity of 16.45, per stockanalysis.com/stocks/crwv/statistics/; data as of mid-November
 - Share price vs 52-week range: batchdata B9.json (close USD 39.51, 2026/11/20)

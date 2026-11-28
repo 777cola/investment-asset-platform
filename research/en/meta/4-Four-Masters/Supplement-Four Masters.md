@@ -12,16 +12,16 @@ The four-master framework follows the AI Berkshire standard. Duan Yongping tests
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
-| Pessimistic | In 2027, expenses grow faster than revenue, advertising drops to 12% and EPS comes in at about USD 24 | $410 | -32% |
-| Neutral | Advertising growth holds at around 15%, with costs tracking in line and EPS of about USD 28 | $620 | +2% |
-| Optimistic | Muse subscriptions are ramping, depreciation is being absorbed by revenue growth, and EPS is tracking at about USD 33 | $860 | +42% |
+| Pessimistic | In 2027, expenses outpace revenue growth, advertising falls to 12% and EPS comes in at around USD 24 | $410 | -32% |
+| Neutral | Advertising growth holds at around 15%, costs are tracking in line and EPS is about USD 28 | $620 | +2% |
+| Optimistic | Muse subscriptions are ramping, revenue growth is absorbing depreciation, and EPS is tracking at about USD 33 | $860 | +42% |
 | Neutral (accounting for dilution from the share issuance) | Same as above: 6% dilution on a full USD 95 billion issuance | $580 | -4% |
 
 > Working-paper basis: 2027 EPS on a 17–26x P/E range, with EPS estimated from 2026 TTM EPS of about USD 29 per share. The fourth row is a dilution scenario added in this report; it does not change the working-paper target price of USD 620.
 
 ## It made the same bet last time.
 
-In October 2021, Zuckerberg renamed the company Meta and pledged USD 10 billion a year to the metaverse. Over the following four years, Reality Labs accumulated losses of more than USD 100 billion, and the stock fell from USD 384 in September 2021 to USD 88 in November 2022, a 77% decline. It then rebounded in 2023 on advertising efficiency and ranked among the best performers in the Magnificent Seven in 2024–2025.
+In October 2021, Zuckerberg renamed the company Meta and pledged USD 10 billion a year to the metaverse. Over the next four years, Reality Labs racked up losses of more than USD 100 billion, and the stock fell 77%, from USD 384 in September 2021 to USD 88 in November 2022. It then rebounded in 2023 on advertising efficiency and ranked among the best performers in the Magnificent Seven in 2024–2025.
 
 That history cuts both ways today. On the positive side, it proves the company can rebuild its core business after massive spending. On the negative side, it also proves that in the two years when the market did not trust the return on that spending, the valuation could be cut by three-quarters, regardless of whether the advertising business itself was healthy.
 
@@ -29,7 +29,7 @@ This round differs in scale and in how it is funded. In 2022, the money came out
 
 ## Duan Yongping: I understand the business, but not where the money goes
 
-This is the kind of business Duan Yongping likes best: users come back on their own every day, advertisers queue up to bid, and you don't have to win customers over again every year. 3.64 billion daily active users, 79% gross margin, 26% growth — put all three together and you can't find five companies in the world that match. He himself has said that a good business model is one where "profit and net cash flow are always solid, and competitors can't take it away even given a long time."
+This is the kind of business Duan Yongping likes best: users come back on their own every day, advertisers queue up to bid, and you don't have to win customers over again every year. 3.64 billion daily active users, 79% gross margin, 26% growth — put all three together and you won't find five companies in the world that match. He himself has said that a good business model is one where "profit and net cash flow are always solid, and competitors can't take it away even given a long time."
 
 But he would get stuck on one question: where does the money earned go. USD 135–145 billion in capex a year, more than full-year operating cash flow. He can understand the returns on the advertising algorithm; he can't understand the returns on artificial general intelligence. The part you can't understand shouldn't be bought with all shareholders' money — on October 26 the company added another USD 95 billion in equity financing capacity, which is essentially opening up shareholders' wallets.
 
@@ -67,21 +67,21 @@ Disagreement two: is Muse an option or a story. Duan Yongping would say that wha
 
 ## One number decides this debate
 
-2027 total cost growth. Run it below revenue growth and operating leverage turns positive again: growth absorbs depreciation, the 21x P/E becomes 18x, and the fifth gate is overturned outright. Run it above revenue growth for two quarters and EPS gets cut repeatedly, the 21x becomes 28x, and the valuation halves.
+2027 total cost growth. Keep it below revenue growth and operating leverage turns positive again: growth absorbs depreciation, the 21x P/E becomes 18x, and the fifth gate is overturned outright. Keep it above revenue growth for two quarters and EPS gets cut repeatedly, the 21x becomes 28x, and the valuation halves.
 
-That is why the report's conclusion says "wait for 2027 cost guidance" rather than "wait for AI monetisation." The former is a number published within a quarter; the latter an answer only known three years out. Investing must rest on verifiable things—the one point on which all four of us agree.
+That is why the report concludes "wait for 2027 cost guidance" rather than "wait for AI monetisation." The former is a number published within a quarter; the latter an answer only known three years out. Investing must rest on verifiable things—the one point on which all four of us agree.
 
 ## Odds assessment: why USD 620 is not a buying point
 
-Weigh the odds across the three scenarios: bear case 410 (-32%), base case 620 (+2%), bull case 860 (+42%). Assigning each scenario a 1/3 probability gives an expected value of USD 630, 4% above the current price — those odds are not good enough, because you are taking on 32% downside volatility in exchange for a 4% expected return.
+Weigh the odds across three scenarios: bear case 410 (-32%), base case 620 (+2%), bull case 860 (+42%). At a 1/3 probability on each, the expected value is USD 630, 4% above the current price — those odds are not good enough: you are taking on 32% downside volatility for a 4% expected return.
 
-For the odds to work, either the price has to come down (at USD 500, bear case -18%, base case +24%, bull case +72%, expected +26%), or the probability of the bull case has to rise (Muse has paid data, cost guidance lands). Neither condition holds now, so the four of us agree: don't buy, wait.
+For the odds to work, either the price has to come down (at USD 500: bear case -18%, base case +24%, bull case +72%, expected +26%), or the probability of the bull case has to rise (Muse has paid data, cost guidance lands). Neither condition holds today, so the four of us agree: don't buy, wait.
 
 ## Sources
 
-- Meta Platforms Q3 2026 earnings: released after the close on 2026/10/21
+- Meta Platforms Q3 2026 results: due after the close on 2026/10/21
 - 21st Century Business Herald, "Meta Bets Tomorrow on Muse—Do the AI Numbers Add Up?" (October 22, 2026)
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
-- Cailianshe key takeaways from Meta's earnings call, October 21, 2026
+- Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
 - Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)

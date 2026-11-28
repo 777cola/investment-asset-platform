@@ -6,7 +6,7 @@
 
 ## Notes
 
-This note infers a view from the investment principles Duan Yongping has stated publicly — circle of competence, business model first, payback period rather than P/E, don't do what you don't understand. It is not his own view. Financials are from the 2026 interim results announcement and the 2025 annual report; the gold price is from the January–October 2026 spot trend; National Day sales are per China Times, October 8, 2026. The HKD 140–170 range is based on sustainable profit of RMB 4.5–5.7 billion, 5–6x P/E, 176.75 million shares and an exchange rate of 1:1.092.
+This note infers a view from the investment principles Duan Yongping has stated publicly: circle of competence, business model first, payback period rather than P/E, and don't do what you don't understand. It is not his own view. Financials are from the 2026 interim results announcement and the 2025 annual report; the gold price is from the January–October 2026 spot trend; National Day sales are per China Times, October 8, 2026. The HKD 140–170 range is based on sustainable profit of RMB 4.5–5.7 billion, 5–6x P/E, 176.75 million shares and an exchange rate of 1:1.092.
 
 ## Question 1: Is this a good business?
 
@@ -68,7 +68,7 @@ If this trend persists for two years, it will no longer be "China's Tiffany" but
 
 Ask yourself one question first: did you buy it because "gold prices will rise," or because "this brand will keep growing"?
 
-If it was the former, your thesis is gone — gold peaked in January and broke below 4,000 in June — and you should exit. If it was the latter, look at same-store sales: in Q2 2026 they already turned negative, and National Day discounting failed to drive volume, so that thesis is weakening too.
+If the former, your thesis is gone — gold peaked in January and broke below 4,000 in June — and you should exit. If the latter, look at same-store sales: they already turned negative in Q2 2026, and National Day discounting failed to drive volume, so that thesis is weakening too.
 
 I don't recommend "holding on because it has fallen a lot." Falling a lot is not a reason; it only means it was previously expensive. One standard for buying and holding: if you were flat today, would you still buy at this price? If not, you should sell.
 
@@ -76,9 +76,9 @@ As for me, what would I do at HKD 337? Nothing. Add it to the watchlist and wait
 
 ## Sources
 
-- Laopu Gold 2026 interim results announcement (2026/08/24, HKEX disclosure)
-- Laopu Gold 2026 Interim Report: inventory and cash flow data (disclosed 22 September 2026)
+- Laopu Gold 2026 interim results announcement (24 August 2026, HKEX disclosure)
+- Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
-- Zhitong Finance: Gold surges more than 4% in a single session; Laopu rebounds (2026/10/09)
+- Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
 - Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

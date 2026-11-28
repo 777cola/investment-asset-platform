@@ -6,15 +6,15 @@
 
 ## Notes
 
-Shareholding and compensation are taken at approximate magnitude from the proxy statement; Ternus's compensation is on an SVP basis, while the CEO package has yet to be disclosed. Capital allocation amounts are multi-year cumulative figures aggregated from annual report cash flow line items and have not been verified year by year. The EUR 13 billion Irish back-tax payment and the EUR 1.84 billion EU fine are per public regulatory filings. We estimate R&D and capex in this report from the expense ratio (revenue of RMB 469 billion × 8.5%). The January 2019 guidance cut refers to the company's public letter of January 2, 2019.
+Shareholding and compensation are approximate magnitudes taken from the proxy statement; Ternus's compensation is on an SVP basis, while the CEO package has yet to be disclosed. Capital allocation figures are multi-year cumulative amounts aggregated from annual report cash flow line items and have not been verified year by year. The EUR 13 billion Irish back-tax payment and the EUR 1.84 billion EU fine are per public regulatory filings. We estimate R&D and capex in this report from the expense ratio (revenue of RMB 469 billion × 8.5%). The January 2019 guidance cut refers to the company's public letter of January 2, 2019.
 
 ## Key people and governance structure (August 2026)
 
 | Name | Position | Shareholding | Compensation (prior fiscal year) | Resume highlights |
 |---|---|---|---|---|
 | Tim Cook | CEO (as of September 1) | Approximately 3.3 million shares (0.02%) | Approximately USD 74.6 million | Joined in 1998 to run the supply chain and became CEO in 2011, nearly quadrupling revenue during his tenure |
-| John Ternus | CEO (from September 1) | About 500,000 shares (rough estimate) | About USD 27 million (SVP basis) | John Ternus, Senior Vice President of Hardware Engineering, joined in 2001 and has led Mac custom silicon, iPad and AirPods |
-| Kevin Parekh | CFO | Approximately 200,000 shares (rough estimate) | About USD 10 million | Appointed CFO in 2025, having previously led financial planning and analysis |
+| John Ternus | CEO (from September 1) | About 500,000 shares (rough estimate) | About USD 27 million (SVP basis) | John Ternus, Senior Vice President of Hardware Engineering, joined Apple in 2001 and has led Mac custom silicon, iPad and AirPods |
+| Kevin Parekh | CFO | Approximately 200,000 shares (rough estimate) | About USD 10 million | Appointed CFO in 2025, having previously headed financial planning and analysis |
 | Sabih Khan | COO | Approximately 30 million shares (rough estimate) | Approximately USD 15 million | Joined in 1995 and has overseen global supply chain and operations; became COO in 2025 |
 | Craig Federighi | Senior Vice President of Software Engineering | Approximately 0.4 million shares (rough estimate) | About USD 20 million | The executive directly responsible for iOS and Siri AI is the one actually delivering on the AI narrative |
 | Arthur Levinson | Chairman | About 200,000 shares (rough estimate) | Director compensation of approximately USD 400,000 | Former Google CEO, chairman since 2011, led CEO succession |
@@ -25,14 +25,14 @@ Shareholding and compensation are taken at approximate magnitude from the proxy 
 
 | Project | Amount | Nature | Comment |
 |---|---|---|---|
-| Cumulative buyback | About USD 500 billion (seven years) | Ordinary shareholder returns | Roughly RMB 70 billion a year on average; the 2026 annualised run rate has reached RMB 100 billion, achieved at the cost of buying at highs |
-| Dividend | About USD 15.6 billion annually, up for 13 consecutive years | Regular dividend | Dividend yield of about 0.35%, below government bonds; returns come from buybacks, not dividends |
+| Cumulative buyback | About USD 500 billion (seven years) | Ordinary shareholder returns | Roughly RMB 70 billion a year on average; the 2026 annualised run rate has reached RMB 100 billion, achieved by buying at highs |
+| Dividend | Roughly USD 15.6 billion a year, rising for 13 consecutive years | Regular dividend | Dividend yield of about 0.35%, below government bonds; returns come from buybacks, not dividends |
 | R&D investment | About USD 40 billion in FY2026 (8.5% of revenue) | Operating investment | AI and in-house baseband chips remain the key focus, though the results have yet to show up in revenue |
-| Capital expenditure | About USD 12 billion annually | Operating investment | Ultra-light asset structure; AI servers and data centres are starting to push this item higher |
-| M&A | Beats at USD 3bn (2014), Intel's baseband unit at USD 1bn (2019) and roughly 20 small AI acquisitions (2024–2026) | Closing the gaps | No large-scale M&A is itself a form of discipline; building AI through in-house development plus bolt-on acquisitions is the slower route |
+| Capital expenditure | About USD 12 billion annually | Operating investment | Ultra-light asset structure; AI servers and data centres are starting to push this line item higher |
+| M&A | Apple's acquisitions include Beats at USD 3bn (2014), Intel's baseband unit at USD 1bn (2019) and roughly 20 small AI deals (2024–2026) | Closing the gaps | No large-scale M&A is itself a form of discipline; building AI through in-house development plus bolt-on acquisitions is the slower route |
 | Irish back taxes | EUR 13 billion (final ruling in 2024) | One-off expense | Already fully paid; no impact on current-period cash flow |
 
-> Buybacks and dividends are cumulative multi-year figures aggregated from cash-flow line items in company annual and quarterly reports (approximate, not verified year by year). M&A amounts are as publicly disclosed. R&D and capex are estimated in this report from expense ratios.
+> Buybacks and dividends are cumulative multi-year figures aggregated from cash-flow line items in company annual and quarterly reports; they are approximate and have not been verified year by year. M&A amounts are as publicly disclosed. R&D and capex are estimated in this report from expense ratios.
 
 ## Cook: supply-chain master and buyback machine, right on both bets
 
@@ -46,7 +46,7 @@ His second win was capital allocation. Dividends resumed in 2012, large-scale bu
 
 John Ternus joined Apple in 2001 in product design, took over hardware engineering in 2013 and has run the Mac, iPad and AirPods lines. His standout achievement is the Mac's in-house silicon transition—moving the entire product line from Intel to the M series within three years, with gains in both performance and battery life, an extreme demonstration of hardware engineering capability.
 
-His weaknesses are equally clear. First, no capital allocation track record: whether to continue the USD 100 billion annual buyback, at what price to buy back, and whether to raise the dividend—he has never made these decisions. And that is exactly the judgment Apple needs most right now—continuing large buybacks at a 34x P/E is effectively converting shareholder money into more expensive stock.
+His weaknesses are equally clear. First, no capital allocation track record: he has never decided whether to continue the USD 100 billion annual buyback, at what price to buy back, or whether to raise the dividend. And that is exactly the judgment Apple needs most right now—continuing large buybacks at a 34x P/E effectively converts shareholder money into more expensive stock.
 
 Second, no cycle experience. Cook lived through three downturns—2008, 2019 and 2022—and knows when to pull back. Ternus has stayed on the product lines and has never made the call to "cut capacity, cut projects, cut headcount." If memory costs keep rising and demand weakens in 2027, his first stress test will be a hard one.
 
@@ -72,8 +72,8 @@ Third, team retention. Whether core executives (Federighi, Parekh, Sabih Khan) s
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

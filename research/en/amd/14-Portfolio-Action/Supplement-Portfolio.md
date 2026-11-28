@@ -13,9 +13,9 @@ Correlations are rough approximations based on daily returns from 2026/05/11 to 
 | Scenario | Trigger conditions | Recommended position | Rationale |
 |---|---|---|---|
 | At present (USD 483) | — | 0% | 125x TTM, 24x 2027 optimistic EPS; odds of 1:1 but with heavier downside |
-| Price pullback | ≤USD 350 | 3% | At 18x neutral-case 2027 EPS, with half of the bear case already priced in |
+| Price pullback | ≤USD 350 | 3% | At 18x neutral-case 2027 EPS, with half the bear case already priced in |
 | Sharp pullback | ≤USD 300 | 5% | That equates to 16x; even on just 15% share, it is not a loss-making position |
-| Evidence first | MI450 quarterly revenue ≥ RMB 3 billion and gross margin ≥ 55% | 2% (can be below 450) | Trade realized results for valuation—lowest risk |
+| Evidence first | MI450 quarterly revenue ≥ RMB 3 billion, gross margin ≥ 55% | 2% (can be below 450) | Trade realized results for valuation—lowest risk |
 | Disconfirmed | Gross margin <52% or DC declining QoQ | 0%, and avoid | Paper invalidated; ignore price |
 
 > Position sizing is shown as a percentage of the equity portfolio, excluding cash. Price levels map to three scenarios for 2027 EPS of USD 12/19/24 across a 20–30x range. Correlations are the report's own rough calculations based on daily returns from May to August 2026, at 5.0.
@@ -28,11 +28,11 @@ Put differently, making money at the current price requires 2027 EPS above USD 2
 
 ## Correlation: Buying it does not equal diversification
 
-AMD's daily return correlation is about 0.85 with Nvidia, about 0.9 with the Philadelphia Semiconductor Index and about 0.7 with Broadcom. The implication is straightforward: if the portfolio already holds Nvidia or a semiconductor ETF, adding AMD simply amplifies the same risk 1.3x without reducing volatility.
+AMD's daily return correlation is roughly 0.85 with Nvidia, 0.9 with the Philadelphia Semiconductor Index and 0.7 with Broadcom. The implication is straightforward: for a portfolio that already holds Nvidia or a semiconductor ETF, adding AMD simply amplifies the same risk 1.3x without reducing volatility.
 
-Narrative overlap is the bigger problem. Nvidia, Broadcom, AMD and TSMC are all driven by the same variable — AI capex — so when that variable turns, all four fall together and the diversification proves illusory. True diversification must span industries, not stocks.
+Narrative overlap is the bigger problem. Nvidia, Broadcom, AMD and TSMC all hinge on the same variable — AI capex — so when that variable turns, all four fall together and the diversification proves illusory. True diversification must span industries, not stocks.
 
-For those who must allocate within semiconductors, this report's ranking is: TSMC (certainty) > Nvidia (ecosystem) > Broadcom (valuation) > AMD (elasticity). AMD ranks last not because it is the worst business, but because it is the most expensive.
+For those who must allocate within semiconductors, this report ranks them: TSMC (certainty) > Nvidia (ecosystem) > Broadcom (valuation) > AMD (elasticity). AMD ranks last not because it is the worst business, but because it is the most expensive.
 
 ## Stop-loss and rebalancing discipline
 
@@ -52,4 +52,4 @@ One practical addition: if you built 3% at USD 350 and it later rises to 500, do
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

@@ -16,9 +16,9 @@ Position sizing reflects each name's share of portfolio market value, assuming t
 | Buy the dip, go all in | USD 240–270 | 8% | About 18x EV/EBIT, leaving a buffer for depreciation risk |
 | Extreme decline | <200 USD | 10% (cap) | About 14x EV/EBIT, with the market pricing it as an asset-heavy company |
 | Do not chase the rally | >USD 350 | Hold, no add | At 25x 2027 EPS, the AI option is already priced in |
-| Thesis falsified | — | Halved to 2% | Cloud growth <30% with capex not falling, or operating margin <26% |
+| Thesis falsified | — | Halved to 2% | Cloud growth below 30% with capex not falling, or operating margin below 26% |
 
-> Weights are a single name's share of portfolio market value. Price range versus multiple: 279.84 implies about 20x 2027 EPS of USD 14; 240 about 17x; 200 about 14x; 350 about 25x.
+> Weight is a single name's share of portfolio market value. Price range versus multiple: 279.84 implies about 20x 2027 EPS of USD 14; 240 about 17x; 200 about 14x; 350 about 25x.
 
 ## Correlation with other holdings (qualitative)
 
@@ -46,29 +46,29 @@ The thesis levels matter more and take priority over the price levels: ① cloud
 
 ## Rebalancing: When to Sell
 
-Three sell scenarios, in priority order: ① Thesis invalidated (the three points above); ② Valuation overshoot — above USD 450, equivalent to 32x 2027 EPS and above the upper end of the historical range, trim to 4%; ③ Position imbalance — if gains push the weight above 12%, trim back to 8%.
+Three sell scenarios, in priority order: ① Thesis invalidated (the three points above); ② Valuation overshoot — above USD 450, equivalent to 32x 2027 EPS and above the upper end of the historical range; trim to 4%; ③ Position imbalance — if gains push the weight above 12%, trim back to 8%.
 
-The no-sell scenarios must also be spelled out: do not sell on negative single-quarter FCF, do not sell on EU fines, do not sell on net profit decline from equity gains/losses, do not sell if the stock falls to 240 (that is an add point). Writing down the reasons not to sell in advance means no on-the-spot judgment is needed when sentiment is at its worst.
+The no-sell scenarios must also be spelled out: do not sell on negative single-quarter FCF, do not sell on EU fines, do not sell on a net profit decline driven by equity gains/losses, and do not sell if the stock falls to 240 — that is an add point. Pre-committing the reasons not to sell removes the need for on-the-spot judgment when sentiment is at its worst.
 
 ## Stress test: portfolio impact under three scenarios
 
 Assume a total portfolio market value of 100 with an 8% Alphabet position. In the base case the stock reaches 350 (+25.1%), adding +2.0% to the portfolio; in the bull case it reaches 450 (+60.8%), adding +4.9%; in the bear case it falls to 200 (-28.5%), dragging the portfolio down -2.3%.
 
-With a 4% initial position, the impact in all three scenarios halves: +1.0% / +2.4% / -1.1%. That is the mathematical point of scaling in — it compresses the worst-case portfolio impact from -2.3% to -1.1%, at the cost of compressing the best case from +4.9% to +2.4%.
+With a 4% initial position, the impact halves in all three scenarios: +1.0% / +2.4% / -1.1%. That is the mathematical point of scaling in — it compresses the worst-case portfolio impact from -2.3% to -1.1%, at the cost of compressing the best case from +4.9% to +2.4%.
 
 Now add correlation: hold Microsoft, Amazon and Meta at 5% each alongside it and combined exposure to the AI capex theme is 23%. In the bear case — a broad de-rating of the AI trade — all four fall 30% simultaneously and the portfolio impact is -6.9%; that is the number that actually needs managing, not the 8% in a single stock.
 
-## Why not buy to full allocation in one go: the relationship with cash
+## Why not buy to full allocation in one go: the cash relationship
 
-If the target is 8%, buy 4% at the current price and hold the remaining 4% in cash waiting for USD 240. The opportunity cost is that "if the stock does not fall, the remaining 4% can only be put into something else or sit idle." For a name with "negative free cash flow over the next 4–6 quarters," though, holding cash is reasonable—it gives you the ability to add on bad news.
+If the target is 8%, buy 4% at the current price and hold the remaining 4% in cash waiting for USD 240. The opportunity cost: if the stock does not fall, the remaining 4% can only go into something else or sit idle. For a name with "negative free cash flow over the next 4–6 quarters," though, holding cash is reasonable—it preserves the ability to add on bad news.
 
-In other words, scaling in is not just risk control; it is also preserving optionality. A fully invested investor can only watch at USD 200; a half-position investor can buy.
+In other words, scaling in is not just risk control; it preserves optionality. A fully invested investor can only watch at USD 200; a half-position investor can buy.
 
 ## Sources
 
-- Alphabet Q3 2026 earnings and 10-Q, released after the US market close on October 28, 2026
+- Alphabet Q3 2026 results and 10-Q, published after the US close on October 28, 2026
 - Alphabet 2026Q3 earnings call transcript (2026/10/28)
-- Zhitong Finance, "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
+- Zhitong Finance: "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
 - Sina Finance, "Earnings Miss: Revenue and Profit Fall Short of Expectations; Google Falls as Much as 10% After Hours" (2026/10/28)
 - US DOJ search antitrust case: liability finding August 2024; remedies ruling December 2025 (no Chrome/Android divestiture required); Google appeal January 2026; choice-screen obligation effective April 2026
 - EU: EUR 2.95 billion antitrust fine over ad tech in September 2025; EUR 890 million DMA fine in July 2026; Court of Justice of the European Union dismissed the appeal against the EUR 4.1 billion Android fine in July 2026

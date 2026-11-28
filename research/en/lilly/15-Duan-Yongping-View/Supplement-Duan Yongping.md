@@ -6,11 +6,11 @@
 
 ## Notes
 
-This Q&A applies Duan Yongping's publicly stated investment philosophy — buying a stock is buying a company, don't invest in what you don't understand, a good company needs a good price, a ten-year horizon. It is not his own view and does not represent his actual view on Eli Lilly. Figures are from Eli Lilly's 2026Q3 financial report and batchdata's closing price on 2026/11/09; the September 11 low of USD 1,115.70 is the daily closing price.
+This Q&A applies Duan Yongping's publicly stated investment philosophy — buying a stock is buying a company, don't invest in what you don't understand, a good company needs a good price, a ten-year horizon. It does not represent his own view or his actual view on Eli Lilly. Figures are from Eli Lilly's 2026Q3 financial report and batchdata's closing price on 2026/11/09; the September 11 low of USD 1,115.70 is the daily closing price.
 
 ## 1. Is this a good business?
 
-Good. What makes it good? You do not need to be especially smart to understand how it makes money — make a drug others cannot make, sell it during the patent period, and patients keep taking it after they start. Gross margin 84.4%, net margin 26.4% — this is not squeezed out through management; it comes from "only it can make this."
+Good. What makes it good? You do not need to be especially smart to understand how it makes money — make a drug others cannot make, sell it during the patent period, and patients keep taking it once they start. Gross margin 84.4%, net margin 26.4% — this is not squeezed out through management; it comes from "only it can make this."
 
 I often say the business model matters most. Lilly's model is "one-time R&D investment plus long-term rent collection," and the best part is that repeat purchases need no selling: obese people do not keep taking the drug because of advertising; they keep taking it because stopping causes rebound. This demand comes from the body, not from marketing — that is a good business.
 
@@ -18,7 +18,7 @@ Another point I care about: this company does not need to live on borrowed money
 
 ## II. Will it still be around in ten years?
 
-Yes. But the question is not whether the company still exists; it is what it is still selling. Ten years from now tirzepatide's patent will have expired (May 2036 in the US), and by then Eli Lilly will be selling retatrutide, or some other molecule. So what you buy with Eli Lilly is not tirzepatide but the company's ability to keep producing blockbuster drugs.
+Yes. But the question is not whether the company still exists; it is what it is still selling. Ten years from now the tirzepatide patent will have expired (May 2036 in the US), and by then Eli Lilly will be selling retatrutide, or some other molecule. So what you buy with Eli Lilly is not tirzepatide but the company's ability to keep producing blockbuster drugs.
 
 Does it have that ability? I think so. It has walked the GLP-1 road for over a decade, from dulaglutide to tirzepatide to retatrutide, one generation after another — not luck. But having the ability and knowing what that ability is worth are two different things: the former is qualitative, the latter has to be calculated. When I can't calculate it, I use common sense: USD 1.33 trillion, earning 33 billion a year (rough Non-GAAP), takes 40 years to pay back — that math doesn't look worthwhile to me.
 
@@ -49,9 +49,9 @@ If your cost basis is very low (bought two years ago, say), it's even simpler: d
 ## Sources
 
 - Eli Lilly Q3 2026 earnings (released October 29, 2026)
-- Cailianshe: "Blockbuster Weight-Loss Drug Demand Surges Again; Eli Lilly Beats Consensus by a Wide Margin, Lifts Full-Year Revenue Guidance" (2026/10/29)
+- Cailianshe: Blockbuster obesity drug demand surges again; Eli Lilly beats consensus by a wide margin and lifts full-year revenue guidance (2026/10/29)
 - Zhitong Finance: Eli Lilly Q3 beats; FY revenue guidance raised to USD 91–92bn (2026/10/28)
-- PharmCube: "Lilly Delivers 39% Q3'26 Growth as Tirzepatide Approaches USD 44bn" (2026/10/30)
+- PharmCube: Lilly posts 39% Q3'26 growth as tirzepatide nears USD 44bn (2026/10/30)
 - BT Finance: "FDA Adds Warning for Eye-Disease Risk—Why Did the Weight-Loss Drug Giant Rise Against the Trend" (2026/11/11, citing the 2026/11/09 closing price of USD 1,411.95)
-- East Money page for Eli Lilly: 941 million shares outstanding; EPS (TTM) USD 29.32 (as of 2026/11/23)
+- Eli Lilly (LLY) East Money page: 941 million shares outstanding; EPS (TTM) USD 29.32 as of 2026/11/23
 - Share price vs 52-week range: batchdata daily data (as of the 2026/11/09 close)

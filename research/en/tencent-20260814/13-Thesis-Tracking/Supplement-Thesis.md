@@ -17,11 +17,11 @@ Analyst assumptions underpin this note; verification metrics follow company disc
 | Gross margin can hold above 57% | 57.8%, up 1.0pct YoY | Quarterly gross margin | Incorporated |
 | Cloud revenue growth back above 20% | Q1 up a dozen or so points → Q2 down twenty-some points | Cloud growth rate (management basis) | Partly valid |
 | Capex is a one-off start-up investment and should fall back in 2027 | Management commentary; depreciation has not yet climbed sharply | Quarterly capex, depreciation policy | To be verified |
-| Shareholder return (buybacks + dividends) ≥3% | In 2026H1, buybacks totalled HKD 24.4 billion and dividends RMB 41.6 billion | Quarterly buyback amount, FCF | Waver |
+| Shareholder return (buybacks + dividends) ≥3% | Buybacks totalled HKD 24.4 billion in 2026H1, alongside dividends of RMB 41.6 billion | Quarterly buyback amount, FCF | Waver |
 
 > Assumptions are analyst estimates, not company guidance. Evidence is drawn from the 2026Q2 results announcement and interim results; cloud growth reflects qualitative management commentary at the results call ("high teens" to "low twenties").
 
-## How the assumptions were documented: begin by stating "where I am wrong"
+## How the assumptions were documented: start with "where I am wrong"
 
 The order in which assumptions are written matters. Most people reach a conclusion first and then hunt for evidence; the right approach is to ask first "if this judgment is wrong, where would it break," then write that down as a verifiable sentence.
 
@@ -31,19 +31,19 @@ The benefit of writing it this way: after each quarterly report there is no need
 
 ## Four hold up, with varying degrees of substance
 
-The strongest is the first: MAU of 1.439 billion, +2%, still edging up in a Chinese internet market where penetration has peaked — evidence the social graph remains intact. The third is the next strongest: gross margin of 57.8%, +1pct, and lifting margin in a year of rising costs is something only pricing power can achieve.
+The first is the strongest: MAU of 1.439 billion, +2%, still edging up in a Chinese internet market where penetration has peaked — evidence the social graph remains intact. Next strongest is the third: gross margin of 57.8%, +1pct, and lifting margin in a year of rising costs is something only pricing power can achieve.
 
 The second (advertising) and fourth (cloud) are "valid but need to persist": advertising +22% had a one-off factor from 618, and cloud's low-twenties growth had a price-increase factor from the AI compute shortage.If these two pull back next quarter, it does not mean the thesis is wrong, only that the pace has slowed.
 
 ## The one still to be verified is the most important one.
 
-"Capex is a one-time startup investment" — that is management's line, not mine. It settles two things: if it holds, 2026 is the investment year and 2027 the harvest year, and 13x P/E is clearly undervalued; if it does not, asset-heavy operations become the norm and fair value is only 10–11x.
+"Capex is a one-time startup investment" is management's line, not mine. It settles two things: if it holds, 2026 is the investment year and 2027 the harvest year, and 13x P/E is clearly undervalued; if it does not, asset-heavy operations become the norm and fair value is only 10–11x.
 
 The verification windows are 2026Q3 and 2027Q1: watch whether quarterly capex falls from RMB 52.784 billion back below RMB 40 billion, and whether the company begins separately disclosing AI revenue or utilization rates on its compute assets. If neither metric appears, treat it as "does not hold."
 
 ## The one wavering item: 3% shareholder return
 
-HKD 24.4 billion of buybacks and RMB 41.6 billion of dividends in H1 2026 annualise to roughly 2.3%, barely clearing the threshold. But that threshold rests on free cash flow, and free cash flow was negative RMB 13.8 billion this quarter. If Q3 and Q4 stay negative, the buyback must shrink.
+HKD 24.4 billion of buybacks plus RMB 41.6 billion of dividends in H1 2026 annualise to roughly 2.3%, barely clearing the threshold. But that threshold rests on free cash flow, and free cash flow was negative RMB 13.8 billion this quarter. If Q3 and Q4 stay negative, the buyback has to shrink.
 
 Wavering is not rupture. Tencent still holds RMB 58.191 billion of net cash and a USD 72 billion investment portfolio to fund buybacks—enough to last two to three years. But it means "buybacks put a floor under the share price" cannot be the main thesis this year—one reason I opened a 4% initial position rather than 8%.
 
@@ -55,9 +55,9 @@ One soft condition also applies: MAU of Doubao-style AI assistants exceeds 300 m
 
 ## Watch calendar for next steps
 
-November 2026 (Q3 results): whether capex falls back below RMB 40 billion, whether operating cash flow returns above RMB 70 billion, and whether marketing services growth holds at 18%. March 2027 (annual report): the full-year 2026 capex landing point (RMB 180 billion or RMB 220 billion), whether depreciation policy changes, and whether AI revenue is broken out separately for the first time.
+November 2026 (Q3 results): does capex fall back below RMB 40 billion, does operating cash flow return above RMB 70 billion, and does marketing services growth hold at 18%? March 2027 (annual report): the full-year 2026 capex landing point (RMB 180 billion or RMB 220 billion), whether depreciation policy changes, and whether AI revenue is broken out separately for the first time.
 
-May 2027 (Q1): Spring Festival game grossings, cloud growth, and whether buybacks resume. August 2027 (Q2): the tough base for domestic games (RMB 47.3 billion in Q2 2026), whether Hy4 launches commercially, and mini-program user scale. March 2027 matters most of these four dates—it decides whether the stock trades at 13x or 17x.
+May 2027 (Q1): Spring Festival game grossings, cloud growth, and whether buybacks resume. August 2027 (Q2): the tough base for domestic games (RMB 47.3 billion in Q2 2026), whether Hy4 launches commercially, and mini-program user scale. Of these four dates, March 2027 matters most—it decides whether the stock trades at 13x or 17x.
 
 ## One-line status
 

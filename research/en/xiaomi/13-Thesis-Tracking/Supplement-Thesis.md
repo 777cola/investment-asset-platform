@@ -6,7 +6,7 @@
 
 ## Notes
 
-The assumptions are consistent with the working-paper rating of "Watch, awaiting a bottom in handset gross margin", so assumption ① is the core premise. Annualised deliveries of 417,000 units = 104,199 × 4 (rough calculation); 125,000 units in a single quarter equates to 500,000 units in annual sales; gross profit per vehicle of RMB 34,000 = 22.93 × 15%; fixed costs and expenses per vehicle of RMB 69,000 = 4.4 + 2.5. Earnings dates follow the company's historical disclosure cadence (Q3 typically in mid-to-late November).
+The assumptions are consistent with the working-paper rating of "Watch, awaiting a bottom in handset gross margin", making assumption ① the core premise. Annualised deliveries of 417,000 units = 104,199 × 4 (rough calculation); 125,000 units in a single quarter equates to 500,000 units in annual sales; gross profit per vehicle of RMB 34,000 = 22.93 × 15%; fixed costs and expenses per vehicle of RMB 69,000 = 4.4 + 2.5. Earnings dates follow the company's historical disclosure cadence (Q3 typically in mid-to-late November).
 
 ## Core assumptions and validation status
 
@@ -17,13 +17,13 @@ The assumptions are consistent with the working-paper rating of "Watch, awaiting
 | ③ Annual vehicle sales reach 500,000 units | Q2 deliveries of 104,199 units annualise to roughly 41.7 thousand vehicles | Quarterly deliveries ≥12.5 thousand vehicles | In progress |
 | ④ Auto turns profitable in 2027 | Q2 operating loss RMB 2.6 billion, widened 8.7x YoY | Quarterly loss narrows to ≤RMB 1 billion | Not met (opposite direction) |
 | ⑤ Ecosystem synergies drive incremental internet services | Q2 smartphone × AIoT revenue -11.3%; services revenue not disclosed separately | Internet services revenue turned positive year on year | To be verified |
-| ⑥ 28x 2026E offers a margin of safety | Current price HKD 29.02, corresponding to 28x; neutral target 25.3 | Share price ≤HKD 24 (23x) | Already broken |
+| ⑥ 28x 2026E offers a margin of safety | Current price HKD 29.02, implying 28x; Neutral target 25.3 | Share price ≤HKD 24 (23x) | Already broken |
 
-> Assumptions ①⑥ underpin the draft rating; both have now broken, so the rating sits at "Under Review" rather than "Hold". Data are drawn from the 2026Q2 results announcement and batchdata closing prices on 2026/08/21.
+> Assumptions ①⑥ underpinned the draft rating; both have now broken, so the rating sits at "Under Review" rather than "Hold". Data are drawn from the 2026Q2 results announcement and batchdata closing prices on 2026/08/21.
 
 ## Two already broken: gross margin recovery and valuation safety
 
-Assumption ①: We originally forecast handset gross margin of around 9% in 2026Q1, with memory price inflation easing in Q2 and margin recovering to 10%. Actual: 8.5%, down 3.0pct YoY and still deteriorating QoQ. This assumption has broken, so the timeline for "waiting for gross margin to bottom" must be pushed back by at least one quarter.
+Assumption ①: We originally forecast handset gross margin of around 9% for 2026Q1, with memory price inflation easing in Q2 and margin recovering to 10%. Actual: 8.5%, down 3.0pct YoY and still deteriorating QoQ. This assumption has broken, so the timeline for "waiting for gross margin to bottom" must be pushed back by at least one quarter.
 
 Assumption ⑥: We originally argued that after a 51% share price decline, 19.6x TTM offered a margin of safety. Actual: the TTM denominator includes two good quarters uncontaminated by memory, and on 2026 net profit of RMB 24.6 billion the multiple is 28x. This assumption has also broken — a 51% decline still does not make it cheap.
 
@@ -33,13 +33,13 @@ Both assumptions breaking at once points to one thing: what the market is cuttin
 
 This is the most critical of the six supports. At 19.2%, gross margin is down 7.2pct from 26.4% last year but still above the industry average (most new EV makers sit below 15%), which shows Xiaomi EV's BOM control and manufacturing efficiency are real.
 
-The fragility is this: the gross margin is propped up by "scale of 10.4 million units in a single quarter." If Pengcheng cuts prices again post-launch to chase volume and gross margin falls below 18%, this support breaks too. Watch 2026Q4 to 2027Q1.
+The fragility: gross margin is propped up by "scale of 10.4 million units in a single quarter." If Pengcheng cuts prices again post-launch to chase volume and gross margin falls below 18%, this support breaks too. Watch 2026Q4 to 2027Q1.
 
 Another angle: gross profit per vehicle of RMB 4.4 million against an operating loss per vehicle of RMB 2.5 million. As long as gross margin holds at 19%, annual sales above 60.0 million units would break even. "Holding 19%" is therefore a more important precondition than "sales growth."
 
 ## Three ongoing: scale, monetization, buybacks
 
-Scale: Q2 annualised 417,000 units; hitting 500,000 requires 125,000 in a single quarter. Pengcheng is key — if it replicates SU7's ramp curve, that arrives in H1 2027. This is the most achievable of the six.
+Scale: Q2 annualised 417,000 units; reaching 500,000 requires 125,000 in a single quarter. Pengcheng is key — if it replicates SU7's ramp curve, that arrives in H1 2027. This is the most achievable of the six.
 
 Monetisation: Ecosystem synergy (people, car, home) could in theory lift internet services revenue, but Q2 smartphone × AIoT revenue fell 11.3% and services revenue was not disclosed separately. This cannot be verified for now; it is a "narrative" and should not be given valuation credit.
 
@@ -51,7 +51,7 @@ Three red lines — breach any one and Xiaomi comes off the watchlist:
 
 - Handset gross margin below 7%: memory cost pressure exceeds what the business can absorb, tipping the handset segment from thin profit into loss.
 
-- Auto gross margin below 15%: per-vehicle gross profit drops to just RMB 34,000, insufficient to cover the RMB 69,000 fixed cost, widening losses to RMB 4 billion per quarter.
+- Auto gross margin below 15%: per-vehicle gross profit falls to just RMB 34,000, insufficient to cover the RMB 69,000 fixed cost, widening losses to RMB 4 billion per quarter.
 
 - Quarterly auto deliveries down sequentially for two consecutive quarters: the price-for-volume strategy has failed and the scale story is over.
 
@@ -71,7 +71,7 @@ March 2027: Full-year results and 2027 guidance, which set the timetable for the
 
 - Xiaomi Corporation Q2 2026 Results Announcement (18 August 2026, HKEX)
 - East Money / Southern Metropolis Daily: Xiaomi Q2 revenue RMB 108.92bn, adjusted net profit RMB 6.219bn, deliveries 104,199 units (2026/08/18)
-- Jiemian News: Xiaomi stacks up the "debuffs" (August 19, 2026, on smartphone shipments and gross margin basis)
+- Jiemian News: Xiaomi's "debuffs" pile up (August 19, 2026, on smartphone shipments and gross margin basis)
 - Tianfeng Securities and Soochow Securities on Xiaomi's 2026Q2 results (2026/08/31–09/06, on segment gross margin and ASP basis)
-- Xiaomi Q1 2026 results: 2026/05/26, Q1 base and HKD 20 billion buyback
+- Xiaomi Q1 2026 results due 2026/05/26; Q1 base plus HKD 20 billion buyback
 - Share price, 52-week range and market cap: Batchdata quote snapshot (close 2026/08/21); total share capital 25.741bn shares

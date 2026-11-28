@@ -20,21 +20,21 @@ Seven metric definitions: revenue growth is latest-quarter YoY; gross and net ma
 | Interest-bearing debt / EBITDA | Net cash (long-term debt in the region of USD 3 billion) | ≤2x | Through |
 | Valuation | PE (TTM) 125x; PEG about 2.5 | PE ≤ 30 or PEG ≤ 1.5 | Fails to pass |
 
-> The ROE numerator is an estimate derived from TTM GAAP net profit of about USD 6.4 billion; the denominator is shareholders' equity of about USD 63 billion at end-2026Q2 (roughly USD 61 billion at end-2025 plus this quarter's retained earnings). Operating cash flow of about USD 3 billion is a rough calculation of "net profit 2.297 billion + depreciation and amortization of about 800 million"; the original cash flow statement was not checked, so this serves only as a directional judgment. PEG = 125 / 50.
+> ROE is estimated using TTM GAAP net profit of about USD 6.4 billion over shareholders' equity of about USD 63 billion at end-2026Q2 (roughly USD 61 billion at end-2025 plus this quarter's retained earnings). Operating cash flow of about USD 3 billion is a rough calculation of "net profit 2.297 billion + depreciation and amortization of about 800 million"; the original cash flow statement was not checked, so treat this as a directional judgment only. PEG = 125 / 50.
 
 ## Five points that passed: the income statement has genuinely improved
 
-Revenue growth of 50%, a 56.0% gross margin and a 19.9% net margin all at once is unusual in semiconductors. Most companies are either high-growth, low-margin (memory modules, ODM) or high-margin, low-growth (EDA, IP). AMD is now "high growth + high margin," driven by a rising Instinct accelerator mix — the same die sold as a USD 30,000 MI450 versus a USD 300 Ryzen carries a gross margin gap of an entire order of magnitude.
+Revenue growth of 50%, a 56.0% gross margin and a 19.9% net margin all at once is unusual in semiconductors. Most companies are either high-growth, low-margin (memory modules, ODM) or high-margin, low-growth (EDA, IP). AMD now combines high growth with high margins, driven by a rising Instinct accelerator mix: the same die sold as a USD 30,000 MI450 versus a USD 300 Ryzen carries a gross margin gap of an entire order of magnitude.
 
-The cash flow figure is rough, but the direction is clear: net income of USD 2.297 billion, depreciation and amortization of about USD 800 million, operating cash flow of roughly USD 3 billion, capex of USD 808 million and free cash flow of about USD 2.2 billion. This is the benefit of fabless — the company does not fund expansion capex; TSMC does.
+The cash flow figure is rough, but the direction is clear: net income of USD 2.297 billion, depreciation and amortization of about USD 800 million, operating cash flow of roughly USD 3 billion, capex of USD 808 million and free cash flow of about USD 2.2 billion. This is the fabless benefit — the company does not fund expansion capex; TSMC does.
 
 Leverage also passes. Long-term debt is on the order of USD 3 billion, cash and short-term investments exceed debt, and EBITDA (TTM of about USD 8.5 billion) covers interest dozens of times over. The leverage from the 2022 Xilinx acquisition was paid down long ago. The balance sheet poses no risk — one of the few certainties in this report.
 
 ## Two caveats: ROE is a backward-looking ledger; valuation is a forward-looking one
 
-The drivers of the 10% ROE need spelling out. AMD acquired Xilinx in February 2022 for USD 49 billion in an all-stock deal, lifting its share count from 1.2 billion to 1.6 billion, pushing goodwill to USD 24 billion and net assets above USD 55 billion. The denominator grew, but the numerator (profit) fell to a cyclical trough in 2023–2024, with GAAP net income of just USD 1.6 billion in 2024. ROE returns to 10% only once profit recovers to USD 6.4 billion in 2026.
+The 10% ROE needs unpacking. AMD acquired Xilinx in February 2022 for USD 49 billion in an all-stock deal, lifting the share count from 1.2 billion to 1.6 billion, goodwill to USD 24 billion and net assets above USD 55 billion. The denominator grew; the numerator did not. Profit hit a cyclical trough in 2023–2024, with GAAP net income of just USD 1.6 billion in 2024, and ROE returns to 10% only once profit recovers to USD 6.4 billion in 2026.
 
-Failing this test means "capital efficiency has not yet recovered," not "the business is broken." On the same basis, Nvidia's ROE exceeds 80% and Broadcom's is about 25%, placing AMD's 10% in the second tier.Excluding the USD 24 billion of goodwill, return on tangible net assets would roughly double—but accounting rules do not allow that, so the verdict remains a fail.
+Failing this test means capital efficiency has not yet recovered, not that the business is broken. On the same basis Nvidia's ROE exceeds 80% and Broadcom's is about 25%, which puts AMD's 10% in the second tier.Excluding the USD 24 billion of goodwill, return on tangible net assets would roughly double—but accounting rules do not allow that, so the verdict remains a fail.
 
 The valuation test leaves no room for interpretation. At 125x TTM against 50% growth, PEG is 2.5—the only one of the seven fails that is a price problem rather than an operating problem. A PEG of 1.5 implies a share price of about USD 290, which this report regards as the level at which the stock comes into range.
 
@@ -42,7 +42,7 @@ The valuation test leaves no room for interpretation. At 125x TTM against 50% gr
 
 ROE is not fatal. It is an accounting consequence, not an operating one: absent goodwill impairment, with profit growing and buybacks sustained, ROE will be revised upward year after year. On TTM net profit of RMB 6.4 billion and net assets of RMB 63 billion, if net profit reaches RMB 33 billion in 2027 (EPS 20 × 1.66 billion shares), ROE jumps above 45% — this metric will resolve itself.
 
-Valuation is fatal, because it is the only metric that no amount of operating improvement can resolve, however good the company. There are only two solutions to 125x: earnings go up, or the share price comes down. Earnings would have to rise 5x to get back to 25x, and that is a 2029 story; a 50% share-price decline needs only one quarter of sentiment reversal.The seven screens are not there to pick good companies; they are there to exclude the "good company + bad price" combination, and AMD currently sits squarely in that cell.
+Valuation is fatal, because it is the one metric that no amount of operating improvement can resolve, however good the company. There are only two solutions to 125x: earnings go up, or the share price comes down. Earnings would have to rise 5x to get back to 25x, and that is a 2029 story; a 50% share-price decline needs only one quarter of sentiment reversal.The seven screens are not there to pick good companies; they are there to exclude the "good company + bad price" combination, and AMD currently sits squarely in that cell.
 
 One more point on the limits of the threshold itself. These seven criteria are designed for "mature companies with stable earnings" and will misfire on cyclical growth stocks: AMD's ROE was just 1% in 2024, and the screens would have rejected it outright then — yet that was precisely the starting point for its threefold rise by 2026. So the seven can only be used as a process of elimination, not as a process of discovery — which is why six more gates and the Four Masters follow this one.
 
@@ -52,4 +52,4 @@ One more point on the limits of the threshold itself. These seven criteria are d
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

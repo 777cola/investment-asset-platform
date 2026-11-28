@@ -6,17 +6,17 @@
 
 ## Notes
 
-The four sections are a framework-based projection; tone and focus are summarised from each person's public remarks, not their own views. The three-scenario EPS figures are my own estimates: base case USD 19 = 2027 data centre revenue of about USD 100 billion × segment margin of 31% + about USD 7 billion profit from other segments, divided by 1.66 billion shares after tax (rough calculation, ±10% margin of error); bear case 12 and bull case 24 adjust share and gross margin assumptions in the same way. Probability weights are set subjectively for this report (35/45/20); expected price USD 442 = 240×0.35+475×0.45+720×0.20. Data sources: AMD 2026Q2 earnings and conference call (2026/08/04), NVIDIA FY2027Q1 earnings (2026/05/20).
+The four sections are a framework-based projection; tone and focus are summarised from each person's public remarks, not their own views. The three-scenario EPS figures are my own estimates. Base case USD 19 = 2027 data centre revenue of about USD 100 billion × segment margin of 31% + about USD 7 billion profit from other segments, divided by 1.66 billion shares after tax (rough calculation, ±10% margin of error); bear case 12 and bull case 24 adjust share and gross margin assumptions in the same way. Probability weights are set subjectively for this report (35/45/20); expected price USD 442 = 240×0.35+475×0.45+720×0.20. Data sources: AMD 2026Q2 earnings and conference call (2026/08/04), NVIDIA FY2027Q1 earnings (2026/05/20).
 
 ## Three-scenario valuation (anchored on 2027 EPS)
 
 | Scenario | Core assumptions | 2027 EPS | Multiple | Target price | Relative to the current price |
 |---|---|---|---|---|---|
 | Pessimistic | MI450 ramp misses expectations; share stuck in single digits; cloud capex growth slows to 10% | USD 12 | 20x | USD 240 | -50% |
-| Neutral | Data center revenue of about USD 100 billion in 2027 (roughly 25% share), with gross margin holding at 55% | 19 USD | 25x | USD 475 | -2% |
+| Neutral | Data centre revenue of about USD 100 billion in 2027 (roughly 25% share), with gross margin holding at 55% | 19 USD | 25x | USD 475 | -2% |
 | Optimistic | Data center capacity doubled as promised, and EPS beat the company's USD 20 target | USD 24 | 30x | USD 720 | +49% |
 
-> EPS is derived in-house from data center revenue and gross margin assumptions, not from sell-side consensus. On the August 4, 2026 earnings call, the company set a target of "doubling data center revenue and EPS above USD 20 in 2027." Our neutral case of USD 19 sits slightly below the company's target, while the optimistic case of USD 24 exceeds it. Multiples reference the 20–30x range for PHLX Semiconductor Index leaders. Current price USD 483.36 (close of August 7, 2026).
+> EPS is derived in-house from data centre revenue and gross margin assumptions, not from sell-side consensus. On the August 4, 2026 earnings call, management set a target of "doubling data center revenue and EPS above USD 20 in 2027." Our base case of USD 19 sits slightly below that target, while our bull case of USD 24 exceeds it. Multiples reference the 20–30x range for PHLX Semiconductor Index leaders. Current price USD 483.36 (close of August 7, 2026).
 
 ## Duan Yongping: With the right people, a business that falls just short
 
@@ -30,7 +30,7 @@ He has only one criterion for picking companies: will this company still exist i
 
 ## Buffett: the shovels are good shovels, but two companies are selling them
 
-Buffett would start by drawing a circle of competence. He understands the model of "selling chips to cloud providers"; he does not understand HBM4 yields, CoWoS capacity allocation or ROCm operator coverage. So AMD goes at the edge of the "too hard" pile—not that he does not understand it at all, but that he does not understand it well enough to make a heavy bet.
+Buffett would start by drawing a circle of competence. He understands the "sell chips to cloud providers" model; he does not understand HBM4 yields, CoWoS capacity allocation or ROCm operator coverage. AMD therefore sits at the edge of the "too hard" pile—not that he cannot understand it at all, but that he does not understand it well enough to make a heavy bet.
 
 He would also see the good side: fabless, 56% gross margin, customers order first and take delivery later, capex of only USD 800 million. See's Candies-style asset-light, only far more cyclical. And he would look at AMD alongside Nvidia: same customer, same business, a 19 percentage point gross margin gap.
 
@@ -58,19 +58,19 @@ He would also offer a counterexample, and a serious one: Samsung succeeded withi
 
 Geopolitics is another layer. All of AMD's advanced capacity sits with TSMC, and TSMC's advanced capacity sits in Hsinchu and Tainan. This is a risk AMD cannot control, but it sets AMD's valuation floor—once the Taiwan Strait is disturbed, 125x becomes 60x first, and only then do we discuss fundamentals. Li Lu's usual way of handling this kind of risk: prefer a lower position size in exchange for higher certainty.
 
-## Risk/reward 1:1 upside versus downside; 2:1 probability of downside
+## Risk/reward of 1:1 upside versus downside, with a 2:1 probability skew to the downside
 
 Probability-weight the three scenarios: bear 35% (share stagnation and capex deceleration, the industry norm), base 45% (doubling delivered but the multiple compresses), bull 20% (above expectations). Expected price = 240×0.35 + 475×0.45 + 720×0.20 = USD 442, 8.6% below the current price.
 
-This is not a "buy and lose money" call; it is a "buy and not get paid" call. Upside requires beating the company's own most optimistic target; downside requires only industry normalization. The risk/reward is asymmetric, and the direction is inverted.
+This is not a "buy and lose money" call but a "buy and not get paid" call. Upside requires beating the company's own most optimistic target; downside requires only industry normalization. The risk/reward is asymmetric, and the direction is inverted.
 
 What flips the risk/reward? Two cases: the stock falls to USD 350 (36% upside in the base case), or MI450 quarterly revenue exceeds USD 3 billion and 2027 EPS actually reaches USD 24, making the bull case the base case. The first waits on price, the second on earnings — neither requires a guess.
 
-The probabilities are subjective, but they rest on historical frequency: over the past two decades, the chance that the semiconductor runner-up's EPS CAGR over the three years following a cycle peak landed below 0 or within 10% was about one-third, and the chance of 20%+ about one-fifth. That is where 35/45/20 comes from — not guesswork.
+The probabilities are subjective but rest on historical frequency: over the past two decades, the chance that the semiconductor runner-up's EPS CAGR over the three years following a cycle peak landed below 0 or within 10% was about one-third, and the chance of 20%+ about one-fifth. That is where 35/45/20 comes from — not guesswork.
 
-## Where we differ: why we are more conservative than the sell side
+## Where we differ: why we sit below consensus
 
-Sell-side consensus for AMD's 2027 EPS is USD 21–23, 10%–20% above our neutral assumption of USD 19. The gap sits not in revenue but in gross margin: consensus assumes 2027 gross margin reaches 60%, versus our 55%–57%.
+Sell-side consensus for AMD's 2027 EPS is USD 21–23, 10%–20% above our neutral assumption of USD 19. The gap is not in revenue but in gross margin: consensus assumes 2027 gross margin reaches 60%, versus our 55%–57%.
 
 Our reasoning centres on HBM4. MI450 carries 432GB of HBM4, with per-card HBM cost more than 40% above MI355X, and the HBM price upcycle is not over. Memory price inflation eats into accelerator gross margin, as it did in 2018 and 2021. If HBM4 rises another 30% in 2027, AMD cannot hold gross margin at 57%, and the sell-side's 60% does not hold.
 
@@ -84,4 +84,4 @@ A more fundamental disagreement: the sell-side treats 2027 as the endpoint; we t
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

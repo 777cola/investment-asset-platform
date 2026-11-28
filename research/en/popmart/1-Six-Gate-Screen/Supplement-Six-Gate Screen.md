@@ -12,10 +12,10 @@ Data sources: Pop Mart 2026 interim results announcement (2026/08/20); 2025 annu
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
-| Gate One: Circle of Competence | Through | 8/10 | Selling IP, selling toys, opening proprietary stores—the revenue mix is clear at a glance; what remains unknowable is where the next blockbuster comes from |
+| Gate One: Circle of Competence | Through | 8/10 | Selling IP, selling toys, opening proprietary stores: the revenue mix is clear at a glance. What remains unknowable is where the next blockbuster comes from. |
 | Stage Two: A Good Business | Through | 8/10 | Gross margin 69.7%, net margin 29.3%. Stores pay back quickly on light capex, but repeat purchases rest on novelty rather than necessity |
 | Stage 3: Moat | Narrowly passed | 6/10 | 676 stores, 100mn members and a 92.9% membership sales share are real; IP longevity is not a moat |
-| Level 4: Management | Passed | 7/10 | Wang Ning openly concedes the target will not be met while announcing an HKD 2–5 billion buyback; his 48.73% stake aligns interests |
+| Level 4: Management | Passed | 7/10 | Wang Ning openly concedes the target will not be met, while announcing an HKD 2–5 billion buyback; his 48.73% stake aligns interests |
 | Gate 5: Margin of safety | Narrowly passed | 6/10 | The 14.2x TTM P/E is flattered by peak profits in the denominator; on 2026 net profit of RMB 1.1 billion it is 17.4x |
 | Level Six: Discipline | Does not pass | 4/10 | The buy case rests on "new IP taking over" or "overseas recovery", neither of which can be verified in advance. |
 | Consensus | Does not pass | 39/60 | Good company, reasonable price, poor timing. Wait for overseas revenue to stop falling in the Q3 report, or for the share price to return to around HKD 120 |
@@ -44,7 +44,7 @@ Management comes down to two things: the record of telling the truth, and the re
 
 Telling the truth: on the August 20, 2026 earnings call, Wang Ning framed 2026 as a "year of operational adjustment," stating plainly that boosting sales is not the primary goal and that last year's "one good thing covering a hundred flaws" — stores either sold out or queuing — was not normal. Of the 30% growth target set at the start of the year, he conceded it will most likely not be met and cut guidance to no less than 20%.A company that has just posted 184.7% growth and voluntarily slows down is more trustworthy than one propping up an unachievable target.
 
-Returning cash: 2025 final dividend of RMB 2.3817 per share, about RMB 3.15 billion in total; in the first half of 2026, 11.22 million shares repurchased and cancelled for HKD 1.74 billion at HKD 140.9–194.9; the interim report announced a further HKD 2–5 billion buyback, the first time since listing that a program of this size has been disclosed at an earnings call. With RMB 12.44 billion in cash, zero bank borrowings and a debt-to-asset ratio of 24.9%, this buyback is not putting on a brave face.
+Returning cash: a 2025 final dividend of RMB 2.3817 per share, about RMB 3.15 billion in total; 11.22 million shares repurchased and cancelled in the first half of 2026 for HKD 1.74 billion at HKD 140.9–194.9; and a further HKD 2–5 billion buyback announced in the interim report — the first time since listing that a program of this size has been disclosed at an earnings call. With RMB 12.44 billion in cash, zero bank borrowings and a debt-to-asset ratio of 24.9%, this buyback is not putting on a brave face.
 
 Deduct 3 points for governance: Wang Ning holds 49.14% through trusts and holding platforms — one dominant shareholder, no checks and balances. The upside is fast decisions and the ability to withstand short-term pressure; the downside is that no one can stop him from putting money into city theme parks, desserts and accessories, businesses with unclear returns.
 
@@ -68,9 +68,9 @@ Veto item: both revenue and profit are decelerating, and profit is falling faste
 
 ## Sources
 
-- Pop Mart 2026 Interim Results Announcement (released after market close on 2026/08/20)
-- China Securities Journal · CSI Taurus "Pop Mart: 1H revenue RMB 17.17bn, up 23.8% YoY" (2026/08/20)
-- GPLP: "Pop Mart 1H results miss consensus as overseas revenue falls" (2026/08/20)
+- Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
+- CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
+- GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
 - Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

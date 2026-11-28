@@ -6,16 +6,16 @@
 
 ## Notes
 
-This report's framework rests on its own assumptions and status. Evidence is drawn from Apple's FY2026Q3 results (2026/07/30) and earnings call remarks; management stated verbatim on the call that "paid value-added services have not yet generated revenue at scale". The USD 270 average buyback price is a rough estimate back-solved from quarterly buyback amounts and the share price range, not a company disclosure. Calendar milestones are based on company announcements and the timing of past launch events.
+This report's framework rests on its own assumptions and status. Evidence is drawn from Apple's FY2026Q3 results (2026/07/30) and earnings call remarks; on the call, management stated verbatim that "paid value-added services have not yet generated revenue at scale". The USD 270 average buyback price is a rough estimate back-solved from quarterly buyback amounts and the share price range, not a company disclosure. Calendar milestones are based on company announcements and the timing of past launch events.
 
 ## Core assumptions and validation status
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
 | ① iPhone has pricing power | iPhone revenue RMB 54.25 billion, +21.7%, on single-digit shipment growth; share 20% | Average price, share, Pro mix | Established |
-| 2) Services are the second growth curve | Services RMB 30.74bn, +12.1%, missing consensus for the first time in over three years | Can service growth return to 15%? | Weaken |
+| 2) Services are the second growth curve | Services revenue of RMB 30.74bn, up 12.1%, missed consensus for the first time in more than three years | Can service growth return to 15%? | Weaken |
 | ③ Gross margin can hold above 47% | 50.1% this quarter, guidance of 47%–48% for next quarter | Quarterly gross margin actual | To be verified |
-| ④ Greater China share stable | RMB 18.82 billion, +22.4% but 3.9% below consensus, flattered by a low base | Can Greater China grow ≥15% year on year? | Weaken |
+| ④ Greater China share stable | RMB 18.82bn, +22.4% but 3.9% below consensus, flattered by a low base | Can Greater China grow ≥15% year on year? | Weaken |
 | ⑤ Continued buybacks enhance per-share value | TTM buybacks of about USD 100 billion, share count −1.9% | Average repurchase price vs intrinsic value | Established (at a cost) |
 | ⑥ AI can translate into revenue | Siri AI launched, "paid services not yet at scale" | Whether AI revenue is reported separately | Unverified |
 
@@ -55,15 +55,15 @@ The ecosystem thesis needs the least validation. With 2.3 billion active devices
 
 ## One unverified point: AI monetisation needs to show "one line" first
 
-The AI hypothesis is neither confirmed nor falsified. Siri AI has launched and public beta feedback is positive, but the company itself says "paid value-added services have not yet formed meaningful revenue." In other words, it does not yet show up in the financials.
+The AI hypothesis is neither confirmed nor falsified. Siri AI has launched and public beta feedback is positive, but management itself says "paid value-added services have not yet formed meaningful revenue." In other words, it does not yet show up in the financials.
 
 The verification path is clear, with only two possibilities: ① an independent "AI subscription" line item appears in services revenue; ② the earnings call discloses paying users and ARPU. Until then, any AI valuation is option pricing, not discounted cash flow.
 
 That is why I value AI at 0. Not because I do not believe in it, but because "anything that cannot be reconciled does not go into the model." If fees are actually charged in 2027, buying at 30x then would not be a loss—earning certain money is steadier than earning money from guessing right.
 
-## Watchlist calendar: just six catalysts over the next twelve months
+## Watchlist calendar: only six catalysts over the next twelve months
 
-September 1, 2026: Ternus formally takes over as CEO. Three things to watch: the capital allocation stance in his first public remarks, whether core executives stay, and whether AI investment shifts toward in-house buildout. This is the first read on governance.
+September 1, 2026: Ternus formally takes over as CEO. Three things to watch: his capital allocation stance in his first public remarks, whether core executives stay, and whether AI investment shifts toward in-house buildout. This is the first read on governance.
 
 Mid-September 2026: iPhone 18 launch. Two numbers to watch: the starting price — whether it rises to offset memory costs — and first-sale channel inventory. If Apple chooses not to raise prices, it is trading gross margin for share, and the 47% gross margin guidance will fall further.
 
@@ -73,8 +73,8 @@ Late January 2027: FY2027Q1 results (holiday quarter). Watch actual iPhone 18 un
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

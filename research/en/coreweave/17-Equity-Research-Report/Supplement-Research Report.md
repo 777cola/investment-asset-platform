@@ -35,11 +35,11 @@ This chapter's 12 sections follow the standard sell-side report structure. Earni
 | Free cash flow | -295 | +40 | Re-rating hinges on a sharp step-down in capex |
 | Net debt (including leases) | 650 | 650 | The neutral scenario assumes no further net additions |
 
-> The base case assumes capex falls to USD 7 billion in 2027E. Should capex stay above USD 15 billion, the base-case target price drops to USD 25–30. Our forecasts come from our own model, not company guidance.
+> The base case assumes capex falls to USD 7 billion in 2027E; should capex stay above USD 15 billion, the base-case target price drops to USD 25–30. Our forecasts come from our own model, not company guidance.
 
 ## I. Company Overview: From Mining Farm to 4.6GW
 
-CoreWeave (NASDAQ: CRWV) was founded in 2017 as an Ethereum miner; after the coin-price crash in 2019 it converted its rigs into a GPU cloud, which is where the real business began. It listed in March 2025 at USD 40 per share, raising about USD 1.5 billion, with Nvidia as an anchor investor subscribing USD 250 million. It opened at about USD 57 on its first trading day and was once billed as the "first AI infrastructure stock."
+CoreWeave (NASDAQ: CRWV) was founded in 2017 as an Ethereum miner and converted its rigs into a GPU cloud after the 2019 coin-price crash — the point at which the real business began. It listed in March 2025 at USD 40 per share, raising about USD 1.5 billion, with Nvidia as an anchor investor subscribing USD 250 million. It opened at about USD 57 on its first trading day and was once billed as the "first AI infrastructure stock."
 
 As of Q3 2026: contracted power 4.6GW, operating 1.7GW, quarterly revenue USD 3.661 billion, market cap about USD 22 billion, enterprise value about USD 83.5 billion. The business is heavily US-concentrated, with Meta, OpenAI and Microsoft on the buy side. It has a single product line: renting GPU compute under contract, billed by usage.
 
@@ -47,15 +47,15 @@ On ownership, the three founders control super-voting rights through Class B sha
 
 The company reports no segment data, only one business line, but it does disclose two operating metrics — contracted power and operating power. For this company those two numbers say more about scale than revenue does, because revenue is capacity in operation × rent, and capacity is what represents the future.
 
-## II. Industry analysis: demand surges, the bottleneck shifts to power
+## II. Industry analysis: demand surges, and the bottleneck shifts to power
 
 Demand-side visibility is high. NVIDIA's FY2027Q3 (November 17) revenue reached USD 115.8 billion, up +103% YoY, while the four major North American cloud providers sharply raised 2026 capex—Microsoft at USD 45.2 billion for the quarter and about USD 170 billion for the full year. The compute gap for AI training and inference remains unfilled in 2026.
 
 Supply, however, is expanding in tandem, and the bottleneck has shifted from GPUs to power and grid interconnection. Transformer lead times run 2–3 years, and GW-scale campuses in some US regions face 5–7 year interconnection queues. The industry sits "mid-expansion, before the shakeout": prices are still rising (a 25% increase in July, a further 10% at quarter-end), but the smartest buyer (Microsoft) has begun pulling back outsourcing—a classic late-cycle signature.
 
-On valuation transmission, industry momentum and its share price have a non-linear relationship: when demand beats expectations it rises the most (leverage amplification), and when demand peaks it falls first (bonds move first). Judging industry position therefore matters more than judging company operations, and the current industry position is "mid-expansion, buyers beginning to contract."
+Valuation transmission is non-linear: industry momentum and the share price are linked only loosely. When demand beats expectations the stock rises the most (leverage amplification); when demand peaks it falls first (bonds move first). Judging where the industry sits therefore matters more than judging company operations, and the current position is "mid-expansion, buyers beginning to contract."
 
-Implication for investors: the beta opportunity in this industry has passed (2024–2025); 2026–2027 is the phase of "picking stocks and picking position," and upstream and hyperscaler positions are superior to intermediaries—the industry basis for this report not assigning neocloud a Buy rating.
+Implication for investors: the beta opportunity in this industry has passed (2024–2025). 2026–2027 is the phase of "picking stocks and picking position," and upstream and hyperscaler positions are superior to intermediaries—the industry basis for this report not assigning neocloud a Buy rating.
 
 ## III. Business model: a contractor with leverage
 
@@ -67,19 +67,19 @@ Power is an easily overlooked cost item. Of the 4.6GW contracted power, the 2.9G
 
 Competitors can replicate this model: Nebius, Crusoe and IREN use the same template, differing only in leverage and customers. The "model" itself is therefore no barrier; the only barriers are cost of capital and power resources — and it holds an advantage in neither.
 
-## IV. Financial analysis: growth and cash burn moving in lockstep
+## IV. Financial analysis: growth and cash burn move in lockstep
 
-Growth quality: revenue beat guidance for three consecutive quarters, yet adjusted operating margin fell from 15.9% a year earlier to 10.4%, showing expenses outrunning revenue with no scale effect yet. The bright spot is GAAP operating profit turning positive for the first time (RMB 207 million), genuine improvement at the operating level.
+Growth quality: revenue beat guidance for three consecutive quarters, yet adjusted operating margin fell from 15.9% a year earlier to 10.4% — expenses are outrunning revenue, with no scale effect yet. The bright spot is GAAP operating profit turning positive for the first time (RMB 207 million), a genuine improvement at the operating level.
 
 Cash quality is the weak spot: operating cash flow was RMB 1.975 billion, of which RMB 2.127 billion was customer prepayments, leaving a negative figure after exclusion; capex cash spending was RMB 9.441 billion (RMB 14.5 billion on an accrual basis), and free cash flow was negative RMB 7.466 billion, widening each quarter (-4.71 / -5.74 / -7.47). Debt: RMB 46.873 billion at a cost of 7.9%, RMB 41.6 billion with recourse, RMB 13.4 billion due within two years, cash of RMB 5.5 billion.
 
-Across the three quarters of 2026 the trend is clear: revenue of RMB 1.82 → 2.58 → 3.66 billion (the latter two derived), free cash flow of negative RMB 4.71 → 5.74 → 7.47 billion. For every RMB 100 million of additional revenue, the cash shortfall widens by about RMB 140 million — direct evidence of negative operating leverage.
+The trend across the three quarters of 2026 is clear: revenue of RMB 1.82 → 2.58 → 3.66 billion (the latter two derived), free cash flow of negative RMB 4.71 → 5.74 → 7.47 billion. For every RMB 100 million of additional revenue, the cash shortfall widens by about RMB 140 million — direct evidence of negative operating leverage.
 
-One item deserves separate accounting: customer prepayments are booked as deferred revenue (a liability). The RMB 2.127 billion increase this quarter means equivalent compute must be delivered in future to convert it into revenue; if delivery slips, the money must be refunded or compensated, and with only 1.7GW of 4.6GW in operation, delivery risk is not hypothetical.
+One item deserves separate accounting: customer prepayments are booked as deferred revenue (a liability). The RMB 2.127 billion increase this quarter means equivalent compute must be delivered in future to convert it into revenue; if delivery slips, the money must be refunded or compensated — and with only 1.7GW of 4.6GW in operation, delivery risk is not hypothetical.
 
 ## V. Management: score execution and capital allocation separately
 
-The three founders divide responsibilities cleanly: Michael Intrator (CEO; founded former energy trading software company GasTech) oversees strategy and external affairs, Brian Venturo (CSO; former hedge fund trader) oversees capital, and Brannin McBee (CDO) oversees site selection, power and contracts. Delivery speed is the industry benchmark: 900MW of contracts added and 200MW brought online in a single quarter.
+The three founders split responsibilities cleanly: Michael Intrator (CEO; founded former energy trading software company GasTech) runs strategy and external affairs, Brian Venturo (CSO; former hedge fund trader) runs capital, and Brannin McBee (CDO) runs site selection, power and contracts. Delivery speed is the industry benchmark: 900MW of contracts added and 200MW brought online in a single quarter.
 
 Capital allocation is aggressive. In 2025 it planned to acquire Core Scientific (gaining power and ready-built data centers) with about USD 9 billion in stock, which the target's shareholders rejected in October; it then shifted to leasing power and self-building, and in 2026 is simultaneously pursuing RMB 4.2 billion in convertible bonds, RMB 2.6 billion in delayed-draw loans and a 35 million share follow-on offering. Dual-class shares and the Nvidia affiliation triangle (supplier + shareholder + backstop) constitute a governance discount.
 
@@ -95,11 +95,11 @@ On customer mix: the top two customers at 54% of revenue is a 2026Q3 figure, whe
 
 One ratio captures the quality of the growth drivers: new orders of USD 28.5 billion ÷ new cash capex of USD 9.441 billion ≈ 3.0. That implies RMB 0.33 of equipment investment per RMB 1 of orders — not bad on the face of it, but orders are paid in installments over 5 years while equipment is paid in cash up front; the timing mismatch is the problem.
 
-## VII. Competitive landscape: the middleman sits in the most awkward position
+## VII. Competitive landscape: the middleman occupies the most awkward position
 
 Four player types: NVIDIA (70%+ gross margin, ecosystem lock-in), hyperscalers (4%–5% cost of capital, own both customers and grid access), neoclouds (CoreWeave, Nebius, Crusoe, IREN — fast delivery but no pricing power), and sovereign and regional clouds (subsidies, preferential power tariffs).
 
-CoreWeave is the largest neocloud by scale, yet its size is negligible against Microsoft's single-quarter capex of USD 45.2 billion. Microsoft is the most dangerous rival: simultaneously customer, supplier (via in-house Maia chips) and competitor, it is reviewing USD 80 billion of external compute commitments and cancelling a USD 3.22 billion Nscale order. A buyer pulling back outsourcing is the most structural blow an intermediary can suffer.
+CoreWeave is the largest neocloud by scale, yet its size is negligible against Microsoft's single-quarter capex of USD 45.2 billion. Microsoft is the most dangerous rival: customer, supplier (via in-house Maia chips) and competitor at once, it is reviewing USD 80 billion of external compute commitments and cancelling a USD 3.22 billion Nscale order. A buyer pulling back outsourcing is the most structural blow an intermediary can suffer.
 
 The comparison with Nebius and IREN is telling: revenue models are similar across the three, but CoreWeave carries the highest leverage (D/E 16.5), the most concentrated customer base (54%) and the most expensive capital (7.9%). In the same sector selloff it fell 71% while the other two drew down around 50% — that gap is the price of leverage.
 
@@ -117,15 +117,15 @@ Risk control hinges not on the company but on the portfolio: cap any single high
 
 2026E: revenue USD 13.15 billion (midpoint of guidance), adjusted EBITDA USD 8.15 billion (62%), net interest USD 3.5 billion, operating cash flow USD 5.5 billion, capex USD 37 billion, free cash flow -USD 29.5 billion. The company burns nearly USD 30 billion for the full year, more than twice its revenue.
 
-2027E: revenue USD 25 billion, EBITDA USD 13 billion, interest USD 4.5 billion, operating cash flow USD 11 billion, free cash flow +USD 4 billion — but the swing to positive depends entirely on capex falling from USD 37 billion to USD 7 billion (from 290% to 28% of revenue). If capex stays above USD 15 billion, free cash flow remains -USD 4 billion and the neutral target price drops to USD 25–30.
+2027E: revenue USD 25 billion, EBITDA USD 13 billion, interest USD 4.5 billion, operating cash flow USD 11 billion, free cash flow +USD 4 billion — but the swing to positive hinges entirely on capex falling from USD 37 billion to USD 7 billion (from 290% to 28% of revenue). If capex stays above USD 15 billion, free cash flow remains -USD 4 billion and the neutral target price drops to USD 25–30.
 
-Forecast sensitivity: every 10% shortfall in 2027 revenue cuts EBITDA by about USD 1.3 billion, which at 7x reduces EV by USD 9.1 billion and equity value by USD 9.1 billion (about -USD 15/share); every additional USD 5 billion of capex adds USD 5 billion of net debt, likewise -USD 8/share. The sensitivity is asymmetric in both directions — downside elasticity far exceeds upside.
+Forecast sensitivity: every 10% shortfall in 2027 revenue cuts EBITDA by about USD 1.3 billion, which at 7x reduces EV by USD 9.1 billion and equity value by USD 9.1 billion (about -USD 15/share); every additional USD 5 billion of capex adds USD 5 billion of net debt, likewise -USD 8/share. Sensitivity is asymmetric in both directions — downside elasticity far exceeds upside.
 
 On a timeline, these risks converge on 2027 as the key node: USD 13.4 billion maturing, the first GPU cohort entering mid-life depreciation, and Microsoft Maia 300 reaching mass production. Three events colliding in the same year is the combination this report least wants to see, but one with a non-trivial probability.
 
 ## 10. Valuation: three scenarios, one conclusion
 
-Method: EV/EBITDA less net debt to derive equity value; share count of 560–620 million shares (including potential issuance). Bear case USD 12 (credit tightening, equity financing needed, 30% dilution); Base case USD 43 (7x × 13 billion = EV 91 billion, less net debt 65 billion, divided by 605 million shares); Bull case USD 97 (8x × 16 billion = 128 billion, less 68 billion, divided by 620 million shares).
+Method: EV/EBITDA less net debt to derive equity value, on 560–620 million shares (including potential issuance). Bear case USD 12 (credit tightening, equity financing needed, 30% dilution); Base case USD 43 (7x × 13 billion = EV 91 billion, less net debt 65 billion, divided by 605 million shares); Bull case USD 97 (8x × 16 billion = 128 billion, less 68 billion, divided by 620 million shares).
 
 No P/E — GAAP losses persist, rendering P/E meaningless; no P/S either — a P/S of 2.4x looks cheap, but revenue quality hinges on 258% capex intensity. The base case sits just 9% above the current price and the bear case -70% — the quantitative expression of "risk/reward does not work." Probability-weighted (35/45/20), expected value USD 43.
 
@@ -135,7 +135,7 @@ The asset method offers another lens: 4.6GW × USD 30 million/MW ≈ USD 138 bil
 
 The core argument is not that "AI demand will fall" — that probability is very low. It is that equity is priced off the credit market, not off AI demand. In mid-November its unsecured bond yield was about 15%: the bond market is already pricing default, while the equity market is still pricing the RMB 132.5 billion order book.
 
-Three conditions must all be met for a reassessment: ① free cash flow gap narrows for two consecutive quarters, with management specifying the quarter it turns positive; ② debt duration extended beyond 5 years, or a successful new issue with a coupon below 10%; ③ at least one major customer contract converted to guaranteed payment. Alternatively, express the same view through NVIDIA, TSMC, the three HBM players, or Microsoft.
+A reassessment requires all three of the following: ① free cash flow gap narrows for two consecutive quarters, with management specifying the quarter it turns positive; ② debt duration extended beyond 5 years, or a successful new issue with a coupon below 10%; ③ at least one major customer contract converted to guaranteed payment. Alternatively, express the same view through NVIDIA, TSMC, the three HBM players, or Microsoft.
 
 If a price must be attached to "buy," it can only be recalculated once the three structural conditions are met — not a number picked now. This is also why this report gives no target price range: for a company where equity is 26% of EV, any point valuation is false precision.
 
@@ -143,21 +143,21 @@ The conclusion is the same for every investor type, only the framing differs: va
 
 ## 12. Appendix: Debt, Operations and Methodology Notes
 
-Debt: Total debt RMB 46.873 billion at an average cost of 7.9%, of which recourse debt RMB 41.6 billion and roughly RMB 13.4 billion maturing within two years; the 9.625% unsecured notes issued in June traded at a secondary-market yield of about 15% in mid-November. Operations: 4.6GW contracted / 1.7GW in operation, with +900MW contracted and +200MW brought into operation in the quarter.
+Debt: Total debt of RMB 46.873 billion at an average cost of 7.9%, comprising RMB 41.6 billion of recourse debt, with roughly RMB 13.4 billion maturing within two years; the 9.625% unsecured notes issued in June traded at a secondary-market yield of about 15% in mid-November. Operations: 4.6GW contracted and 1.7GW in operation, with +900MW contracted and +200MW brought into operation in the quarter.
 
-Guidance: Full-year capex RMB 37–39 billion and revenue RMB 13–13.3 billion; Q4 interest RMB 1.05–1.15 billion; customer prepayments about RMB 9 billion. Definitions: Free cash flow = operating cash flow − cash capex (−RMB 7.466 billion, the most optimistic basis); net debt including lease liabilities about RMB 61 billion; market cap = 39.51 × 556.13 million shares = USD 21.98 billion.
+Guidance: Full-year capex of RMB 37–39 billion and revenue of RMB 13–13.3 billion; Q4 interest of RMB 1.05–1.15 billion; customer prepayments of about RMB 9 billion. Definitions: Free cash flow = operating cash flow − cash capex (−RMB 7.466 billion, the most optimistic basis); net debt including lease liabilities of about RMB 61 billion; market cap = 39.51 × 556.13 million shares = USD 21.98 billion.
 
 A final note on data definitions: throughout this report "USD billion" means 100 million = 1 unit; free cash flow is consistently on a cash-capex basis; net debt includes lease liabilities when discussing EV. m03 reconciles these three definitions in detail for readers to cross-check.
 
 ## Sources
 
 - CoreWeave Q3 2026 results and 10-Q filed after the close on 2026/11/10
-- CoreWeave's $2.1B in Customer Advances Topped Its Operating Cash Flow
+- CoreWeave's $2.1B Customer Advances Topped Its Operating Cash Flow
 
-Global Data Center Hub, 2026/11/18 — line-by-line breakdown of the 10-Q
+Global Data Center Hub, 2026/11/18 — a line-by-line breakdown of the 10-Q
 - CoreWeave 2026Q3 10-Q (filed November 10, 2026; customer concentration, debt maturities and lease liabilities)
 - Ainvest, "CoreWeave Raised Its Forecast. The Market Was Never Worried About Demand." (2026/11/09)
 - Cailianshe, "Huang Jen-hsun 'Falls From Grace': Who Gets Hurt?", 2026/11/17 — bonds enter distress territory
 - China Securities Network, "Sudden Negative News: Nvidia Falls Over 14%" (2026/11/20; Nasdaq -5.28%, Philadelphia Semiconductor Index -10.73%)
-- CoreWeave (CRWV) statistics, per stockanalysis.com/stocks/crwv/statistics/: 556.13 million shares outstanding, debt/equity 16.45, data as of mid-November
+- CoreWeave (CRWV): 556.13 million shares outstanding and debt/equity of 16.45, per stockanalysis.com/stocks/crwv/statistics/; data as of mid-November
 - Share price vs 52-week range: batchdata B9.json (close USD 39.51, 2026/11/20)

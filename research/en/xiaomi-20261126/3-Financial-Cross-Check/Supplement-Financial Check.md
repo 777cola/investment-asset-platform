@@ -18,54 +18,54 @@ Verification method: anchor on company announcements, cross-check against media 
 | Blended gross margin | 20.2% | Gross profit 216.6 ÷ revenue 1,072.39 = 20.20% | 0.0% | Both algorithms agree, at 20.2% |
 | Vehicle deliveries | 108,800 vehicles | Monthly deliveries came in at 10.88 thousand vehicles | 0.0% | Adopt the announcement |
 | Automotive segment revenue | Approximately RMB 22.9 billion | Back out RMB 22.92 billion from the -19% YoY change | 0.1% | Adopt the announced figures; use back-solved values for verification only |
-| Operating profit of the automotive segment | Turned positive (absolute value not disclosed) | Sell-side back-solves about RMB 1.2 billion; this report back-solves RMB 500 million | >100% | Take only the "turned positive" direction; do not cite amounts |
+| Operating profit of the automotive segment | Turned positive (absolute value not disclosed) | Sell-side back-solves about RMB 1.2 billion; this report back-solves RMB 500 million | >100% | Profit turned positive; do not cite amounts |
 | Total share capital | 25.741 billion shares | HKEXnews 25.736 billion shares | 0.02% | Using 25.741 billion shares (as disclosed) |
 
-> Deviation = |B−A|/A. Source A is Xiaomi's 2026Q3 results announcement (2026/11/24); Source B is Yicai, Cailian Press and Jiemian News flash reports (2026/11/25), sell-side Q3 reviews and consensus estimates. Automotive segment revenue is an approximation back-solved from "-19% YoY"; the company disclosed a segment basis that includes the AI innovation business in its announcement.
+> Deviation = |B−A|/A. Source A is Xiaomi's 2026Q3 results announcement (2026/11/24); Source B is flash reports from Yicai, Cailian Press and Jiemian News (2026/11/25), sell-side Q3 reviews and consensus estimates. Automotive segment revenue is approximated by back-solving from "-19% YoY"; the segment basis disclosed in the announcement includes the AI innovation business.
 
-## The over-50% deviation: what exactly is the auto segment's profit
+## What exactly is driving the over-50% deviation in auto segment profit?
 
-Start with the facts. The announcement states only that "the Smart EV and AI innovation business segment achieved operating profit for the first time in a single quarter" and discloses no absolute figure. The market has therefore been running its own numbers: some sell-side analysts assume a 26% gross margin and RMB 4.8 billion of expenses, deriving RMB 1.2 billion; I assume a 21.5% gross margin and RMB 4.5 billion of expenses, deriving about RMB 500 million. The two estimates differ by more than a factor of two.
+Start with the facts. The announcement says only that "the Smart EV and AI innovation business segment achieved operating profit for the first time in a single quarter", and discloses no absolute figure. The market has therefore been running its own numbers: some sell-side analysts assume a 26% gross margin and RMB 4.8 billion of expenses, deriving RMB 1.2 billion; I assume a 21.5% gross margin and RMB 4.5 billion of expenses, deriving about RMB 500 million. The two estimates differ by more than a factor of two.
 
 Three factors explain the gap. First, scope of the denominator: the company's segment includes AI innovation businesses (chips, robotics and so on), with revenue of about RMB 300-500 million and meaningful expenses, which sell-side analysts often strip out. Second, expense allocation: the company gives no rules for allocating shared procurement between autos and phones, cloud services and store costs. Third, one-off items: 2026Q2 included one-off provisions related to stores and capacity (the market broadly reads it this way), which normalized in Q3; this item may have contributed more to the "swing to positive on a sequential basis" than gross margin improvement did.
 
-The approach is to cite no absolute figures.The text uses only the directional statement "first single-quarter operating profit"; the m07 breakdown explicitly states that "profit came from expenses normalizing, not from gross margin expansion," and sets out what it would mean if that judgment is wrong—if the auto gross margin really is above 25%, that is better news and does not affect the "Watch" conclusion.
+The approach is to cite no absolute figures. The text uses only the directional statement "first single-quarter operating profit"; the m07 breakdown explicitly states that "profit came from expenses normalizing, not from gross margin expansion", and sets out what it would mean if that judgment is wrong—if the auto gross margin really is above 25%, that is better news and does not affect the "Watch" conclusion.
 
 ## Revenue, deliveries and total share capital all came in without deviation
 
-Revenue of RMB 107.24 billion came in 0.8% ahead of the RMB 106.4 billion consensus — the only "beat" this quarter, and it was a beat against a downwardly revised estimate. Sell-side analysts cut Q3 revenue forecasts from RMB 112 billion to RMB 106.4 billion over the past three months, so the "beat" really means "didn't fall as much."
+Revenue of RMB 107.24 billion came in 0.8% ahead of the RMB 106.4 billion consensus — the only beat this quarter, and it was a beat against a downwardly revised estimate. Sell-side analysts cut Q3 revenue forecasts from RMB 112 billion to RMB 106.4 billion over the past three months, so the beat really means it didn't fall as much.
 
 Deliveries of 108,800 units match the sum of the monthly announcements — the hardest item to get wrong, given the company discloses it on the 1st of every month. Total shares of 25.741 billion versus 25.736 billion on HKEXnews, a 0.02% difference stemming from the timing of buyback cancellations. We use the announcement figure, as market cap calculation requires the latest share count.
 
-## Back-solving the 2025Q3 base: three figures that cross-check
+## Back-solving the 2025Q3 base: three cross-checks
 
 The announcement discloses only YoY growth rates, not absolute prior-year comparatives, so the base must be derived: revenue 1,072.39÷0.948 = RMB 113.12 billion; net profit 38.76÷0.316 = RMB 12.27 billion; adjusted net profit 48.84÷0.432 = RMB 11.31 billion.
 
-The three figures cross-check: 2025Q3 net margin 122.7÷1,131.2 = 10.85%, adjusted net margin 10.0%, consistent with the basis disclosed in the 2025 third-quarter report (consensus at the time was "RMB 11.3 billion profit in the quarter, 10% net margin"). The derived figures match the public record and can be used.
+The three figures cross-check: 2025Q3 net margin 122.7÷1,131.2 = 10.85% and adjusted net margin 10.0%, consistent with the basis disclosed in the 2025 third-quarter report (consensus at the time was "RMB 11.3 billion profit in the quarter, 10% net margin"). The derived figures match the public record and can be used.
 
 Gross profit of RMB 25.90 billion is calculated as 1,131.2×22.9%; the error depends on the decimal places of the gross margin — at 22.85%, gross profit differs by RMB 60 million, which does not affect the conclusion that gross profit fell by RMB 4.24 billion.
 
 ## Final adopted basis
 
-- Revenue, gross margin, net profit and adjusted net profit: as reported by the company, with no adjustments.
+- Revenue, gross margin, net profit and adjusted net profit: as reported, with no adjustments
 
-- Vehicle deliveries: 108,800 units, as reported.
+- Vehicle deliveries: 108,800 units, as reported
 
-- Vehicle segment revenue: RMB 22.9 billion, derived from the -19% YoY change; labelled "approximately" throughout.
+- Vehicle segment revenue: RMB 22.9 billion, derived from the -19% YoY change; labelled "approximately" throughout
 
-- Vehicle segment operating profit: direction only ("turned positive"), with no amount disclosed.
+- Vehicle segment operating profit: direction only ("turned positive"), with no amount disclosed
 
-- Segment revenue split (smartphone x AIoT approximately RMB 83.6 billion, others approximately RMB 0.7 billion): derived as "total revenue minus vehicle segment", labelled "derived".
+- Segment revenue split (smartphone x AIoT approximately RMB 83.6 billion, others approximately RMB 0.7 billion): derived as "total revenue minus vehicle segment", labelled "derived"
 
-- Valuation: market cap HKD 685 billion, RMB conversion 0.92, P/E on an annualised basis, all noted in m04 and m17.
+- Valuation: market cap HKD 685 billion, RMB conversion 0.92, P/E on an annualised basis, all noted in m04 and m17
 
 ## Sources
 
 - Xiaomi Corporation Q3 2026 results announcement (HKEX, released after market close on 24 November 2026)
 - Xiaomi 2026Q3 Earnings Call Transcript (2026/11/24, remarks by Lu Weibing and Alain Lam)
-- Yicai: Xiaomi Q3 revenue RMB 107.2bn, adjusted net profit RMB 4.88bn (2026/11/25)
-- Cailianshe: Memory price rises squeeze smartphone gross margin; Xiaomi EV delivers first quarterly profit (2026/11/25)
+- Yicai: Xiaomi Q3 revenue RMB 107.2bn; adjusted net profit RMB 4.88bn (2026/11/25)
+- Cailianshe: memory price inflation squeezes smartphone gross margin; Xiaomi EV posts first quarterly profit (2026/11/25)
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741 billion shares, based on the share capital disclosed in the company's Q3 2026 announcement
+- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement

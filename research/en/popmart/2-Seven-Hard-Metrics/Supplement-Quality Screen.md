@@ -38,9 +38,9 @@ The half that does not hold: overseas revenue is falling even as stores are adde
 
 At 201 days, inventory is not fatal for a company with a 70% gross margin — designer toys do not go out of season, rot, or face much pressure to be cleared at a discount. It is, however, a signal on profit quality: if overseas destocking falls short of expectations in the second half, impairments will hit gross profit directly. On this item I grade it "fail but fixable," with a two-quarter observation window.
 
-## But two points stand out: net profit growth lags, and cash flow has not kept pace with profit
+## Two points stand out, however: net profit growth lags, and cash flow has not kept pace with profit
 
-Net profit +10.1% against revenue +23.8% — a 13.7 percentage point gap. Management attributes it to FX: an H1 FX loss of RMB 720 million versus a RMB 120 million gain last year, an RMB 840 million swing. Ex-FX, profit growth is about 28%, in line with revenue. The explanation is genuine, but FX is not a one-off — overseas revenue is 29% of the total, and as long as the RMB keeps moving against the USD and Southeast Asian currencies, this line item will recur every year.
+Net profit +10.1% against revenue +23.8% — a 13.7pp gap. Management blames FX: an H1 FX loss of RMB 720 million versus a RMB 120 million gain last year, an RMB 840 million swing. Ex-FX, profit growth is about 28%, in line with revenue. The explanation is genuine, but FX is not a one-off — overseas revenue is 29% of the total, and as long as the RMB keeps moving against the USD and Southeast Asian currencies, this line item will recur every year.
 
 Cash conversion is the bigger worry. Backing out from the change in cash, H1 operating cash flow was about RMB 3.5 billion, only 0.7x net profit. Where did the money go? Inventory build (+78 days turnover), receivables (overseas channels), and RMB 3.15 billion of dividends plus RMB 1.55 billion of buybacks. The first two are working capital; the last two are deliberate choices.
 
@@ -48,15 +48,15 @@ Verdict: failing these three tests is not a failure of accounting fraud — it i
 
 ## But is it fatal? Not fatal, but it caps the valuation.
 
-The seven hard metrics are a weed-out tool, not a pick-the-best tool: their job is to exclude companies that look cheap but are in fact leaking cash. Pop Mart does not fall into that bucket — it is cash-rich, debt-free and runs very high gross margins, so the worst case is profit reverting to 2024 levels, not bankruptcy.
+The seven hard metrics are a weed-out tool, not a pick-the-best tool: they exist to exclude companies that look cheap but are in fact leaking cash. Pop Mart does not fall into that bucket — it is cash-rich, debt-free and runs very high gross margins, so the worst case is profit reverting to 2024 levels, not bankruptcy.
 
 Failing these three metrics, however, caps the valuation. A company with 201 days of inventory turnover, 10% net profit growth and a 0.7 net cash ratio will not command 25x P/E from the market. 14x TTM and 17x 2026E is the fair price for this state of affairs. A re-rating requires fixing all three first: inventory turnover back to 150 days, net profit growth back above 15%, and the net cash ratio back to 1x.
 
 ## Sources
 
-- Pop Mart 2026 Interim Results Announcement (released after market close on 2026/08/20)
-- China Securities Journal · CSI Taurus "Pop Mart: 1H revenue RMB 17.17bn, up 23.8% YoY" (2026/08/20)
-- GPLP: "Pop Mart 1H results miss consensus as overseas revenue falls" (2026/08/20)
+- Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
+- CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
+- GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
 - Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

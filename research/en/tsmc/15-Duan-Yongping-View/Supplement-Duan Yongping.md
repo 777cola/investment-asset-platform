@@ -16,7 +16,7 @@ One demerit, though: the money it earns must be continuously reinvested in machi
 
 ## Question 2: Will it still be around in ten years?
 
-It will. So long as humanity wants faster computing, someone will need to make transistors smaller. That demand will not disappear; it will only fluctuate with cycles. A decade from now, TSMC will most likely still be global number one, though its share may fall from 70% to 60% and gross margin from 67.7% back to 55%.
+It will. As long as humanity wants faster computing, someone will have to make transistors smaller. That demand will not disappear; it will only fluctuate with cycles. A decade from now, TSMC will most likely still be global number one, though its share may fall from 70% to 60% and gross margin from 67.7% back to 55%.
 
 The real uncertainty is not whether it survives, but whether it still makes money. If customers all learn to build their own chips, or technology roadmaps bypass advanced logic processes, its toll-booth position will depreciate. That probability is not high, but it cannot be treated as zero.
 
@@ -30,21 +30,21 @@ He would add his own standard: understanding means "being able to judge whether 
 
 ## Question 4: At what price to buy?
 
-Rough math: TWD 4.4 trillion of earnings in 2031 (TWD 3.24 trillion in 2027, then 8% annual growth) at 15x gives a TWD 66 trillion market cap; on 25.93 billion shares that is TWD 2,545 per share. Against the current TWD 2,410, that is 5.6% upside over five years, or 2% annualised including a 1% dividend.
+Rough math: TWD 4.4 trillion of earnings in 2031 (TWD 3.24 trillion in 2027, then 8% annual growth) at 15x gives a TWD 66 trillion market cap, or TWD 2,545 per share on 25.93 billion shares. Against the current TWD 2,410, that implies 5.6% upside over five years — 2% annualised including a 1% dividend.
 
 Not the return he wants. His hurdle is roughly "double in five years" (15% annualised), which implies either a TWD 1,270 entry price or higher 2031 earnings. So he will not buy; he will wait. He waits for market panic to compress the P/E to 12–15x, i.e. TWD 1,500–1,900.
 
 ## Question 5: What is the biggest fear?
 
-The biggest fear is not Samsung catching up, nor Intel turning itself around—both would take a decade and would most likely fail. It is buying the best company at the highest point.
+The biggest fear is not Samsung catching up, nor Intel turning itself around—both would take a decade and would most likely fail. It is buying the best company at the top.
 
-The cost of this kind of mistake is not losing money, it is losing time. Buy at 2,410 yuan, and if it returns to 2,000 yuan three years later, you have not only lost 17%, you have also missed other opportunities. Duan Yongping often says the biggest cost of investing is opportunity cost, not paper losses.
+The cost of this kind of mistake is not losing money but losing time. Buy at 2,410 yuan and, if the stock returns to 2,000 yuan three years later, you have not only lost 17% but also missed other opportunities. Duan Yongping often says the biggest cost of investing is opportunity cost, not paper losses.
 
-Another of his old sayings sums it up: do the right thing, and do things right. Buying TSMC is the right thing; buying at 2,410 yuan is getting the price wrong. Look at the two separately, and you will not ignore price because you are bullish on the company.
+Another of his old sayings sums it up: do the right thing, and do things right. Buying TSMC is the right thing; buying at 2,410 yuan gets the price wrong. Keep the two separate and you will not ignore price because you are bullish on the company.
 
 ## Question 6: What if I can't hold on?
 
-If you can't hold it, don't buy too much. His rule is to "buy to a position size you can sleep with": if share price swings keep you awake, the position is too large — the thesis isn't wrong. TSMC's volatility runs above 30% annualised, so with a 10% position a 30% drawdown within a year is a normal event.
+If you can't hold it, don't buy too much. His rule: "buy to a position size you can sleep with." If share price swings keep you awake, the position is too large — the thesis isn't wrong. TSMC's volatility runs above 30% annualised, so with a 10% position a 30% drawdown within a year is a normal event.
 
 Alternatively, shift your attention from the share price to the business: monthly revenue, quarterly gross margin. Whether the business is getting better or worse matters a hundred times more than whether the stock goes up or down.If you can answer "is this business better this year than last year," you can hold it.
 
@@ -56,7 +56,7 @@ But "hardest to replace" does not equal "most worth buying." If you could only b
 
 ## Sources
 
-- TSMC Q2 2026 Earnings Conference: Presentation and Press Release (2026/07/16)
+- TSMC Q2 2026 Earnings Call: Presentation and Press Release (2026/07/16)
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)

@@ -13,10 +13,10 @@ Financial data: 2026 interim results announcement and interim report, 2025 annua
 | Scenario | Core assumptions | Target price | Relative to the current price of HKD 337 |
 |---|---|---|---|
 | Pessimistic | Gold price down 15%, same-store sales turn negative, 2027 net profit RMB 4.5 billion, 8x | HK$222 | -34% |
-| Neutral | Gold price flat, revenue +15%, net margin 19%, 2027 net profit RMB 5.7 billion, at 10x | HK$352 | +4% |
+| Neutral | Gold price flat; revenue +15%, net margin 19%, 2027 net profit RMB 5.7 billion at 10x | HK$352 | +4% |
 | Optimistic | Gold price stabilises and rebounds; 3.0 overseas stores opened; 2027 net profit RMB 7.4bn at 13x | HK$595 | +77% |
 
-> Valuation: 2027 net profit × 8–13x P/E (consumer retail range; Hong Kong-listed jewellery peers trade at 10–15x; growth supports the upper bound, cyclicality the lower bound), not 2026 peak profit. Share count 176.75 million; RMB/HKD at 1:1.092. Target price = net profit × P/E ÷ share count × exchange rate.
+> Valuation: 2027 net profit × 8–13x P/E, not 2026 peak profit. The range reflects consumer retail multiples; Hong Kong-listed jewellery peers trade at 10–15x, with growth supporting the upper bound and cyclicality the lower. Share count 176.75 million; RMB/HKD at 1:1.092. Target price = net profit × P/E ÷ share count × exchange rate.
 
 ## Duan Yongping: It can raise prices, but the ceiling on price increases is the gold price
 
@@ -28,7 +28,7 @@ The second fails. RMB 19 billion of inventory and 271 days of turnover make this
 
 So his verdict would be roughly this: a good brand, but not a good business. The brand buys you a few points of gross margin; the business underneath is still the gold price. He would look at it, but not buy at the top of the cycle—because "I can't read the gold price" means, in his book, it sits outside his circle.
 
-## Buffett: look at the P/E of cyclicals at the earnings trough
+## Buffett: value cyclicals on trough-earnings P/E
 
 Buffett would compare Laopu with See's Candies. See's average ticket is a few dozen dollars, sugar accounts for less than 20% of cost, and brand power turns USD 1 of sugar into USD 3 of sales, leaving it largely insulated from swings in gold and sugar prices. Raw materials make up 60% of Laopu's costs, and its brand premium shows up in labor and design, so gross margin jumps whenever the gold price moves.
 
@@ -50,17 +50,17 @@ He would also point to a more hidden mechanism: price hikes, inventory stockpili
 
 ## Li Lu: cultural trends are real, and so are brand life cycles
 
-Li Lu takes the longest time horizon. He would acknowledge one fact: Chinese consumers' willingness to pay for "cultural identity" is rising. Ancient-method gold is a successful attempt to turn traditional culture into a wearable product; the craft set of chiseling, filigree and enameling carries explicit intangible-cultural-heritage endorsement, and the customer base has expanded from wedding-driven necessity to self-reward. The trend is not confined to China: with a store opened at Marina Bay Sands in Singapore in June 2025, overseas revenue reached RMB 3.32 billion in the first half of 2026, up 107.8% YoY, or roughly RMB 1 billion annualized per store—evidence that overseas Chinese and local customers also recognise this symbol.
+Li Lu takes the longest time horizon. He would concede one fact: Chinese consumers' willingness to pay for "cultural identity" is rising. Ancient-method gold is a successful attempt to turn traditional culture into a wearable product; its chiselling, filigree and enamelling craft set carries explicit intangible-cultural-heritage endorsement, and the customer base has broadened from wedding-driven necessity to self-reward. The trend is not confined to China: with a store opened at Marina Bay Sands in Singapore in June 2025, overseas revenue reached RMB 3.32 billion in the first half of 2026, up 107.8% YoY, or roughly RMB 1 billion annualised per store—evidence that overseas Chinese and local customers also recognise this symbol.
 
 But he would flag two things. First, brands have life cycles. The luxury industry has rotated through several leaders over seventy years, and fewer than one in ten brands survives beyond thirty years. Laopu opened its first store in 2009 and has a seventeen-year brand history; it has not yet lived through a full down-cycle in the gold price, let alone a generational shift in consumer taste.
 
-Second, its current position is "the number one in high-end gold jewelry," not "luxury." Luxury rests on "you cannot buy an equivalent status symbol anywhere else"; Laopu rests on the middle ground of "pricier than Chow Tai Fook, cheaper than Cartier." That position is valuable—a 41.3% gross margin proves it—but it should not be valued as luxury, and 13x P/E is already a reasonable ceiling for this position.
+Second, its current position is "the number one in high-end gold jewellery," not "luxury." Luxury rests on "you cannot buy an equivalent status symbol anywhere else"; Laopu rests on the middle ground of "pricier than Chow Tai Fook, cheaper than Cartier." That position is valuable—a 41.3% gross margin proves it—but it should not be valued as luxury, and 13x P/E is already a reasonable ceiling for this position.
 
 His conclusion would be milder: this is a company worth tracking over the long term, but now is an "observation period," not an "entry period."
 
 ## Four-person panel split: gross margin is the misread piece
 
-Gross margin was the only point of contention. The working paper framed it as "a timing gap on low-cost inventory," but the longer series tells a different story: 41.2% in 2021, 41.9% in 2022, 41.9% in 2023, 41.2% in 2024, 37.6% in 2025 and 41.3% in 2026H1. 41%–42% is the company's norm; 37.6% in 2025 is the outlier.
+Gross margin was the only real point of contention. The working paper framed it as "a timing gap on low-cost inventory," but the longer series tells a different story: 41.2% in 2021, 41.9% in 2022, 41.9% in 2023, 41.2% in 2024, 37.6% in 2025 and 41.3% in 2026H1. 41%–42% is the company's norm; 37.6% in 2025 is the outlier.
 
 That correction trims the bear case slightly and adds modestly to the bull case, but does not change the conclusion. The real peak sits not in gross margin but in revenue: Q1 tax-inclusive sales of about RMB 19 billion, a single quarter running at twice the whole of 2024. That demand was pulled forward, not incremental. Gross margin can normalise; revenue cannot.
 
@@ -68,9 +68,9 @@ On this the four agree: a valuation can be built on normal gross margin, not on 
 
 ## Sources
 
-- Laopu Gold 2026 interim results announcement (2026/08/24, HKEX disclosure)
-- Laopu Gold 2026 Interim Report: inventory and cash flow data (disclosed 22 September 2026)
+- Laopu Gold 2026 interim results announcement (24 August 2026, HKEX disclosure)
+- Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
-- Zhitong Finance: Gold surges more than 4% in a single session; Laopu rebounds (2026/10/09)
+- Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
 - Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

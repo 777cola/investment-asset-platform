@@ -16,12 +16,12 @@ Share data from Counterpoint global pure-play foundry data for Q1 2026. Gross ma
 | Semiconductor equipment | ASML, Applied Materials, Tokyo Electron, KLA | 45%–55% | Very high (SMIC has no access to EUV, and DUV is restricted too) |
 | Materials | Shin-Etsu, SUMCO, National Silicon Industry Group, Anji Microelectronics | 25%–35% | Medium-high (12-inch wafers to rise 15%–25% in 2026) |
 | Wafer foundry (advanced) | TSMC, Samsung Foundry, Intel | TSMC 67.7% | Very high (only one player in volume production at 2nm) |
-| Wafer foundry (mature) | SMIC, UMC, GlobalFoundries, Hua Hong | SMIC 20.1% / UMC 32.5% / GlobalFoundries 28.3% / Hua Hong 13.0% | Mid-cycle (strong in capacity shortages, weak in oversupply) |
+| Wafer foundry (mature) | SMIC, UMC, GlobalFoundries, Hua Hong | SMIC 20.1% / UMC 32.5% / GlobalFoundries 28.3% / Hua Hong 13.0% | Mid-cycle: strong in capacity shortages, weak in oversupply |
 | Packaging and testing | ASE Technology, JCET, Tongfu Microelectronics | 15%–25% | Mid-to-low |
 | Chip design | NVIDIA, HiSilicon, Cambricon, Will Semiconductor | NVIDIA 70% / domestic 30%–50% | High (NVIDIA) / Medium (domestic) |
 | Terminal | Apple, Huawei, cloud providers, automakers | 20%–60% | Mid |
 
-> Gross margin is based on each company's latest disclosed quarter or, for 2026, market-estimated magnitude, and is intended solely for cross-sectional comparison: SMIC 2026Q1, UMC and GlobalFoundries 2026Q2, Hua Hong 2026Q1.
+> Gross margin uses each company's latest disclosed quarter — SMIC 2026Q1, Hua Hong 2026Q1, UMC and GlobalFoundries 2026Q2 — or, for 2026, market-estimated magnitude, and is intended solely for cross-sectional comparison.
 
 ## SMIC's three position indicators in the supply chain
 
@@ -29,15 +29,15 @@ Share data from Counterpoint global pure-play foundry data for Q1 2026. Gross ma
 |---|---|---|
 | Global pure-play foundry share | About 5% (third) | It ranks second tier by scale and first in mainland China |
 | China revenue share | 88.9% | The customer base is fully localized. |
-| Equipment localization rate | Etching and deposition are partly localised; lithography remains import-dependent | Upstream dependence sets the ceiling on capacity expansion |
+| Equipment localization rate | Etching and deposition are partly localised, though lithography remains import-dependent | Upstream dependence sets the ceiling on capacity expansion |
 
 > Share data from Counterpoint for 2026Q1; revenue breakdown from the company's 2026Q1 results announcement.
 
-## Upstream: access to leading-edge equipment remains capped; materials prices are rising
+## Upstream: access to leading-edge equipment remains capped, while materials prices are rising
 
-Equipment is the one link in this chain that can choke SMIC. ASML is the only company globally capable of making EUV lithography machines, and SMIC cannot obtain them, so N+2 and N+3 can rely only on DUV multi-patterning—more exposures per wafer, lower yield, higher cost. In April 2026, the US plans to extend its China ban to DUV; if implemented, even mature-node capacity expansion would be affected.
+Equipment is the one link in the chain that can choke SMIC. ASML is the only company globally capable of building EUV lithography tools, and SMIC cannot obtain them, so N+2 and N+3 must rely on DUV multi-patterning alone—more exposures per wafer, lower yield, higher cost. In April 2026, the US plans to extend its China ban to DUV; if implemented, even mature-node capacity expansion would be hit.
 
-Materials are in relatively better shape, but the trend is also reversing. In 2026, 12-inch silicon wafers rose 15%–25% cumulatively, while 8-inch wafers rose 8%–12% and were raised a further 5%–10% in the second quarter. Silicon wafers account for about 10%–15% of foundry costs, and this round of price increases directly costs 1–2 points of gross margin. Domestic substitution (Shanghai Silicon, Hangzhou Lion, Anji) is advancing, but high-end silicon wafers and photoresist still rely on imports.
+Materials are in relatively better shape, but the trend is reversing here too. In 2026, 12-inch silicon wafers rose 15%–25% cumulatively, while 8-inch wafers rose 8%–12% and were raised a further 5%–10% in the second quarter. Silicon wafers account for about 10%–15% of foundry costs, and this round of price increases directly costs 1–2 points of gross margin. Domestic substitution (Shanghai Silicon, Hangzhou Lion, Anji) is advancing, but high-end silicon wafers and photoresist still rely on imports.
 
 Equipment and materials share one trait: SMIC has no bargaining power over them, only the right to choose the timing of purchases. This is one of the structural reasons its gross margin is only 20% versus TSMC's 67.7%—TSMC buys equipment at "major customer prices," while SMIC buys at "license + premium."
 
@@ -69,7 +69,7 @@ Policy cuts both ways for SMIC. Big Fund injections, capacity quotas and tax bre
 
 Three top signals: capex at a record high (USD 8.1 billion, 87% of revenue — already present); gross margin at a record high (20.1%, far below the 38% of 2022 — not present); customers starting to cut orders (not present). So the position is "late upcycle," not the top.
 
-But the supply-side clock is already ticking: mainland China's mature-node capacity is forecast to reach 33% of global share in 2027, with four new 12-inch fabs ramping simultaneously. Supply typically lags demand by 18–24 months, meaning the 2026 shortage turns into a glut in the second half of 2027.
+But the supply-side clock is already ticking: mainland China's mature-node capacity is forecast to reach 33% of global share in 2027, with four new 12-inch fabs ramping simultaneously. Supply typically lags demand by 18–24 months, which means the 2026 shortage turns into a glut in the second half of 2027.
 
 Implication for the stock: fundamentals have another two to three good quarters, while valuation already prices in 2029. The two are not contradictory — precisely the reason to "watch."
 
@@ -77,7 +77,7 @@ Implication for the stock: fundamentals have another two to three good quarters,
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

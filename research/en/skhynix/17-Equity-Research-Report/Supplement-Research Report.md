@@ -2,7 +2,7 @@
 
 - Research date：2026/07/27
 - Price：1816000 KRW
-- Market cap：Approximately KRW 1,291 trillion (approximately USD 920 billion)
+- Market cap：About KRW 1,291trn (about USD 920bn)
 
 ## Notes
 
@@ -33,27 +33,27 @@ Full 12-chapter report; data as of 2026/07/27. The 2026E/2027E earnings forecast
 
 ## Chapter 1 Company Overview
 
-SK hynix (000660.KS) is the world's second-largest DRAM maker and largest HBM supplier. Headquartered in Icheon, South Korea, it is listed on KOSPI, with ADRs listed on Nasdaq on July 10, 2026 (ticker SKHY). Total shares outstanding are about 711 million, market cap KRW 1,291 trillion (about USD 920 billion), making it the world's most valuable memory company.
+SK hynix (000660.KS) is the world's second-largest DRAM maker and the largest HBM supplier. Headquartered in Icheon, South Korea, it is listed on KOSPI, with ADRs due to list on Nasdaq on July 10, 2026 (ticker SKHY). With roughly 711 million shares outstanding and a market cap of KRW 1,291 trillion (about USD 920 billion), it is the world's most valuable memory company.
 
-Capacity footprint: Icheon M10/M14 (DRAM), Cheongju M15/M15X/M11 (DRAM and HBM packaging), Wuxi C2/C2F (DRAM, serving the China market), Dalian (NAND, Solidigm), Yongin (first phase starting production in 2027). Product lines: DRAM (DDR5, LPDDR5X, GDDR7, HBM3E/HBM4), NAND (321-layer 4D NAND, enterprise SSD), and non-memory businesses such as CIS (a very small share).
+Capacity footprint: Icheon M10/M14 (DRAM); Cheongju M15/M15X/M11 (DRAM and HBM packaging); Wuxi C2/C2F (DRAM, serving the China market); Dalian (NAND, Solidigm); and Yongin, where the first phase starts production in 2027. Product lines span DRAM (DDR5, LPDDR5X, GDDR7, HBM3E/HBM4), NAND (321-layer 4D NAND, enterprise SSD) and non-memory businesses such as CIS, which account for a very small share.
 
-Revenue mix (rough estimate for 2026Q1): DRAM about 80%, NAND about 20%; HBM accounts for around 40% of DRAM. Customers include Nvidia, AMD, Broadcom, Microsoft, Amazon, Google, Meta, Apple and Samsung Mobile.
+Revenue mix (rough estimate for 2026Q1): DRAM about 80%, NAND about 20%, with HBM accounting for around 40% of DRAM. Customers include Nvidia, AMD, Broadcom, Microsoft, Amazon, Google, Meta, Apple and Samsung Mobile.
 
 ## Chapter 2 Industry Analysis
 
-DRAM has settled into a "three plus one challenger" structure: Samsung c.38%, SK hynix c.30%, Micron c.22% and ChangXin c.8% (2026Q1 revenue basis). NAND has five major players, with concentration one notch lower. Only three can make HBM, the tightest link in the entire chain.
+DRAM has settled into a "three plus one challenger" structure: Samsung c.38%, SK hynix c.30%, Micron c.22% and ChangXin c.8% (2026Q1 revenue basis). NAND has five major players and is one notch less concentrated. Only three of them can make HBM, the tightest link in the entire chain.
 
-In 2026 the industry sits mid-way through its third AI-driven super-cycle: general DRAM contract prices rose 100% in the first quarter (Samsung repricing) and a further 58%–63% in the second quarter; NAND rose 70%–75% in the second quarter; H2 SLC NAND is expected to rise 120%–170% versus the first half. Industry capex is +40% YoY in 2026, and JPMorgan expects a further +74% to USD 144 billion in 2027, yet actual bit supply grows only about 13%.
+In 2026 the industry sits mid-way through its third AI-driven super-cycle. General DRAM contract prices rose 100% in the first quarter on Samsung repricing and a further 58%–63% in the second quarter; NAND rose 70%–75% in the second quarter; H2 SLC NAND is expected to rise 120%–170% versus the first half. Industry capex is +40% YoY in 2026, and JPMorgan expects a further +74% to USD 144 billion in 2027, yet actual bit supply grows only about 13%.
 
 On the demand side, AI server memory capacity is 3–5x that of ordinary servers, and HBM usage is tied to GPU shipments. UBS expects global memory industry revenue of USD 992 billion in 2026 and USD 1.76 trillion in 2027.
 
 ## Chapter 3 Business model
 
-Heavy-asset manufacturing with exogenous pricing. An advanced DRAM fab costs KRW 8–10 trillion, takes 18–24 months to build and depreciates over 5 years. Materials and manufacturing account for 20% of the cost structure and depreciation and expenses around 10%, so every 10% rise in price lifts operating profit by 15%–20%, while every 10% fall cuts it by more than 20%.
+A heavy-asset manufacturer exposed to exogenous pricing. An advanced DRAM fab costs KRW 8–10 trillion, takes 18–24 months to build and depreciates over 5 years. Materials and manufacturing account for 20% of the cost structure, depreciation and expenses around 10%; every 10% rise in price therefore lifts operating profit by 15%–20%, while every 10% fall cuts it by more than 20%.
 
-HBM changes one segment of this: standard products become custom parts, customers engage at the product-definition stage, qualification cycles run in quarters and prices are locked in multi-year long-term agreements. Unit prices in this segment run about 3x those of commodity DRAM and are the main source of the 71.5% operating margin.
+HBM changes one segment of this: standard products become custom parts, customers engage at the product-definition stage, qualification cycles run in quarters and prices are locked in multi-year long-term agreements. Unit prices in this segment run at about 3x commodity DRAM and are the main source of the 71.5% operating margin.
 
-The flip side of custom parts is asset specificity: HBM lines are built for specific GPUs and cannot be repurposed if the customer switches designs. That explains why the company would rather earn less on commodity DRAM and prioritise capacity for HBM and high-density server modules.
+The flip side of custom parts is asset specificity: HBM lines are built for specific GPUs and cannot be repurposed if the customer switches designs. That is why the company would rather earn less on commodity DRAM and prioritise capacity for HBM and high-density server modules.
 
 ## Chapter 4 Financial Analysis
 
@@ -79,7 +79,7 @@ All three drivers land at once in 2027 — which is precisely why "supply loosen
 
 ## Chapter 7 Competitive Landscape
 
-HBM market shares: SK hynix 54%, Samsung 28%, Micron about 18% (Counterpoint 2026 estimate). SK hynix's edge rests on its earlier 12-layer mass-production ramp, MR-MUF packaging yield and the depth of its joint development with Nvidia; its constraints are capacity scale (Samsung's DRAM capacity is 1.3 times its own) and group resources.
+HBM market share: SK hynix 54%, Samsung 28%, Micron about 18% (Counterpoint 2026 estimate). SK hynix's edge rests on its earlier 12-layer mass-production ramp, MR-MUF packaging yield and the depth of its joint development with Nvidia; capacity scale (Samsung's DRAM capacity is 1.3 times its own) and group resources are the constraints.
 
 On June 8, 2026, Nvidia confirmed all three had passed HBM4 certification, ending exclusive supply. Samsung's share rose from 20% in 2025 to 28%, the largest marginal change. In commodity DRAM, CXMT is testing the price floor with an 8% share and 48% bit growth.
 
@@ -91,23 +91,23 @@ Our view: SK hynix can hold above 50% share through 2028, but the HBM premium wi
 
 ## Chapter 9 Earnings Forecast
 
-2026E: revenue of c.KRW 300tn, operating profit of c.KRW 230tn. By quarter: Q1 52.58/37.61 (actual), Q2 80.9/60.4 (KIS forecast), Q3 c.85/65 (contract price growth narrowing to below 20%), Q4 c.82/67 (prices peak but remain elevated).
+2026E: revenue c.KRW 300tn, operating profit c.KRW 230tn. By quarter: Q1 52.58/37.61 (actual), Q2 80.9/60.4 (KIS forecast), Q3 c.85/65 (contract price growth narrowing to below 20%), Q4 c.82/67 (prices peak but stay elevated).
 
-2027E: revenue of c.KRW 320tn, operating profit of c.KRW 180tn. Key assumptions: HBM bit growth of 30% with the premium narrowing from 3x to 2.5x; commodity DRAM contract prices flat to slightly down for the full year; depreciation up KRW 5tn. This is our base case; the bear case is KRW 110tn and the bull case KRW 250tn.
+2027E: revenue c.KRW 320tn, operating profit c.KRW 180tn. Key assumptions: HBM bit growth of 30% with the premium narrowing from 3x to 2.5x; commodity DRAM contract prices flat to slightly down for the full year; depreciation up KRW 5tn. Base case; bear case KRW 110tn, bull case KRW 250tn.
 
 ## Chapter 10 Valuation
 
-P/E (TTM) is not the right metric: the denominator is peak-cycle profit, so 17.2x tells you nothing. Nor is a DCF: pricing beyond 2028 cannot be forecast. Use 2027 operating profit × a mid-cycle multiple, plus net cash.
+P/E (TTM) is the wrong metric here: the denominator is peak-cycle profit, so 17.2x tells you nothing. A DCF is no better, since pricing beyond 2028 cannot be forecast. Use 2027 operating profit × a mid-cycle multiple, plus net cash.
 
 Neutral: 180 trillion × 6x + 95 trillion = 1,175 trillion market cap = KRW 1.65 million/share, 9% downside to the current price. Bear: 110 × 4.6 + 120 = 626 trillion = KRW 880,000 (-52%). Bull: 250 × 7 + 100 = 1,850 trillion = KRW 2.6 million (+43%). Probability-weighted expected return: -9%.
 
-Cross-check: the current price implies 5.4x 2026E net profit of 240 trillion and 13x owner earnings (roughly 100 trillion). That spread is the gap between cycle peak and normalized earnings.
+Cross-check: the current price implies 5.4x 2026E net profit of 240 trillion and 13x owner earnings (roughly 100 trillion). That spread captures the gap between cycle-peak and normalized earnings.
 
 ## Chapter 11 Investment Recommendations
 
-Rating "Under Review", target price KRW 1.65 million (-9%). Three reasons: first-class company quality (54% HBM share, net cash, management execution), an elevated cycle position (71.5% operating margin is a historical extreme) and poor timing (July 29 earnings; 7% gap between KIS and consensus unresolved).
+Rating: Under Review; target price KRW 1.65 million (-9%). Three reasons: first-class company quality (54% HBM share, net cash, management execution), an elevated cycle position (71.5% operating margin is a historical extreme) and poor timing (July 29 earnings; 7% gap between KIS and consensus unresolved).
 
-Entry conditions: build a 1/3 position below KRW 1.65 million (6x 2027), add to 1/2 below KRW 1.40 million; or, if July 29 operating profit ≥ KRW 65 trillion and management maintains tight-supply guidance for 2027, build 1/3 below KRW 1.75 million. Falsification conditions: DRAM contract prices fall quarter-on-quarter for two consecutive quarters, or Samsung HBM share exceeds 35%; either triggers a full exit.
+Entry conditions: build a 1/3 position below KRW 1.65 million (6x 2027), add to 1/2 below KRW 1.40 million; alternatively, if July 29 operating profit ≥ KRW 65 trillion and management maintains tight-supply guidance for 2027, build 1/3 below KRW 1.75 million. Falsification conditions: DRAM contract prices fall quarter-on-quarter for two consecutive quarters, or Samsung HBM share exceeds 35%; either triggers a full exit.
 
 ## Chapter 12 Appendix: Data Sources and Definitions
 
@@ -127,6 +127,6 @@ Scenario 3 (25% probability): operating profit falls below 60 trillion, or manag
 
 - SK hynix Q1 FY2026 results and earnings call (2026/04/22–23): revenue KRW 52.58 trillion, operating profit KRW 37.61 trillion
 - KIS Korea Q2 earnings preview (2026/07/12), via Sina Finance/Gelonghui: revenue KRW 80.9 trillion, operating profit KRW 60.4 trillion, operating margin 65%
-- SK hynix's US ADR listed on Nasdaq on 2026/07/10; the stock has since retreated 33% from its late-June high within three weeks (reported 2026/07/13)
+- SK hynix's US ADR listed on Nasdaq on 2026/07/10, and the stock has since retreated 33% from its late-June high within three weeks (reported 2026/07/13)
 - stockanalysis.com/quote/krx/000660/financials/ (quarterly income statement and free cash flow, through 2026Q1)
-- Share price, 52-week range and market cap: Korea Exchange daily data as of the 27 July 2026 close; market cap based on 711 million shares
+- Share price, 52-week range and market cap: Korea Exchange daily data as of the 27 July 2026 close; market cap on 711 million shares

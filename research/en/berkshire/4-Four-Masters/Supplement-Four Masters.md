@@ -6,15 +6,15 @@
 
 ## Notes
 
-Valuation anchor: B-share equivalent book value per share of USD 357.7, growing 8% to USD 386.3 one year out. Neutral case 626/386.3 = 1.62x; bear 488/386.3 = 1.26x (working paper marks 1.30x, the difference reflecting the book growth assumption, rough calculation); bull 734/386.3 = 1.90x (working paper marks 1.85x). Target price follows the working paper, unchanged. Expected value: 0.3×(-18)+0.5×6+0.2×24 = +2.4%.
+Valuation anchor: B-share equivalent book value per share of USD 357.7, growing 8% to USD 386.3 one year out. Base case 626/386.3 = 1.62x; bear 488/386.3 = 1.26x (the working paper marks 1.30x, the difference reflecting the book growth assumption, rough calculation); bull 734/386.3 = 1.90x (working paper marks 1.85x). Target price follows the working paper, unchanged. Expected value: 0.3×(-18)+0.5×6+0.2×24 = +2.4%.
 
 ## Three-scenario valuation (anchored to book value per share)
 
 | Scenario | Core assumptions | Target price | Relative to current | Rough probability estimate | Expected contribution |
 |---|---|---|---|---|---|
-| Pessimistic | AI trade rebounds as capital rotates back into growth; underwriting profit keeps falling; back to 1.30x one-year book | $488 | -18% | 30% | -5.4% |
+| Pessimistic | AI trade rebounds as capital rotates back into growth; underwriting profit continues to fall; back to 1.30x one-year book | $488 | -18% | 30% | -5.4% |
 | Neutral | Book value up 8% YoY, buybacks maintained, underwriting steady at USD 1.5 billion per quarter, 1.62x one-year-forward book | $626 | +6% | 50% | +3.0% |
-| Optimistic | Risk aversion persists as a USD 50 billion mega-deal closes; premium holds at 1.85x | $734 | +24% | 20% | +4.8% |
+| Optimistic | Risk aversion persists as USD 50 billion mega-deal closes; premium holds at 1.85x | $734 | +24% | 20% | +4.8% |
 
 > The target price is consistent with the underlying model. Probabilities are the analyst's subjective assignments (rough estimates); expected contribution = probability × upside/(downside), totalling +2.4%.
 
@@ -22,15 +22,15 @@ Valuation anchor: B-share equivalent book value per share of USD 357.7, growing 
 
 Duan Yongping asks only three questions when buying a company: is the business good, is the culture right, and is the price reasonable. On the first two, Berkshire scores full marks. Float is the cheapest money in the world — USD 178.5 billion at a combined ratio of 91.4%, with policyholders paying Berkshire to hold their money. On culture, "figure out how much you can lose before you figure out how much you can make" is an institution at Berkshire, not a slogan.
 
-The third test fails. At USD 592.85 and 1.66 times book, the annualized return over the next decade roughly equals book value growth of 8%–10%, less a small negative contribution from valuation reversion. Duan Yongping would say: "This is a business I'd be willing to own, but at this price I'd rather wait." He waited for 12 times PE before buying Apple, and he waited until after the plasticizer scandal before buying Moutai.
+The third test fails. At USD 592.85 and 1.66 times book, the annualized return over the next decade roughly equals book value growth of 8%–10%, less a small negative contribution from valuation reversion. Duan Yongping would say: "This is a business I'd be willing to own, but at this price I'd rather wait." He waited for 12 times P/E before buying Apple, and he waited until after the plasticizer scandal before buying Moutai.
 
 He would add a harsher point: if all you want is a 4.5% return, buy short-term bonds and skip the equity volatility. Berkshire's expected return now is about the same as short-term bonds, but the risk is far greater.
 
 ## Buffett: This is a company you'd want to fall, but right now it's rising
 
-Buffett has a much-quoted line: Berkshire is the kind of stock "you want the price to go down" because the company keeps buying back shares. In Q3 2026 that line acquired an awkward new version — the company repurchased USD 9.647 billion at 1.66x book, the largest single quarter since 2018.
+Buffett's much-quoted line — that Berkshire is the kind of stock "you want the price to go down" because the company keeps buying back shares — acquired an awkward new version in Q3 2026: the company repurchased USD 9.647 billion at 1.66x book, the largest single quarter since 2018.
 
-His own standard is "buy back only below intrinsic value." Either he believes intrinsic value sits far above book — plausible, given that unrealized gains on Apple, Amex and Coca-Cola are carried at cost and never hit book, and that BNSF and BHE also carry well below replacement cost — or the standard has loosened. Either way, investors should downgrade "buyback" from a value signal to capital return.
+His own standard is to "buy back only below intrinsic value." Either he believes intrinsic value sits far above book — plausible, given that unrealized gains on Apple, Amex and Coca-Cola are carried at cost and never hit book, and that BNSF and BHE also carry well below replacement cost — or the standard has loosened. Either way, investors should downgrade "buyback" from a value signal to capital return.
 
 He would stress the other side too: USD 377.4 billion of cash is worth something when others panic. But when everyone knows it is worth something and will pay 1.66x book for it, that option is priced rich. The real opportunity was 2022, when book was 1.2x and nobody wanted it.
 
@@ -38,7 +38,7 @@ He would stress the other side too: USD 377.4 billion of cash is worth something
 
 Munger's approach is to invert the question: don't ask why it will rise, ask what would make it fall 20%. Three paths, ranked by probability.
 
-First, an AI trade rebound. Over the past month Berkshire has outperformed the S&P 500 by 19.2 percentage points, its largest rolling monthly relative gain since 2010 and the biggest in 30 years after 2008. Every such extreme divergence stems from the market repricing "certainty." In mid-November, single-day swings in tech stocks already reached over 5%; once the panic ends, the premium gives way. This is the most realistic path.
+First, an AI trade rebound. Over the past month Berkshire has outperformed the S&P 500 by 19.2 percentage points — its largest rolling monthly relative gain since 2010, and the biggest in 30 years outside 2008. Every such extreme divergence has come from the market repricing "certainty." In mid-November, single-day swings in tech stocks already exceeded 5%; once the panic ends, the premium gives way. This is the most realistic path.
 
 Second, deterioration in the underwriting cycle. A price war in auto insurance plus one major catastrophe could push the combined ratio from 91.4% above 100%. Third, the new management makes a large, expensive acquisition. Abel has yet to do a USD 30 billion deal, and the market will discount his first big M&A.
 
@@ -52,9 +52,9 @@ The stakes in Japan's five major trading houses are the other side of the same l
 
 But he would flag the boundary condition: that scarcity can only be cashed in when "others run into trouble." Absent cheap assets to buy over the next three years, the USD 377.4 billion yields only 4.4%. Buying Berkshire is essentially a bet that "there will be a major fire sale"—and that bet now costs a 66% book premium.
 
-## Odds: positive expected value, but not worth risking 18% downside for 2.4%
+## Positive expected value, but not worth risking 18% downside for 2.4%
 
-Probability-weight the three scenarios: 0.3×(-18%) + 0.5×(+6%) + 0.2×(+24%) = +2.4%. Mathematically the expected value is positive, but the payoff structure is "win 6% or lose 18%" — a 1:3 payoff ratio on a 50% win rate.
+Probability-weighting the three scenarios gives 0.3×(-18%) + 0.5×(+6%) + 0.2×(+24%) = +2.4%. The expected value is positive on paper, but the payoff structure is "win 6% or lose 18%" — a 1:3 payoff ratio on a 50% win rate.
 
 The weakness is the subjectivity of the probability weights. Lift the pessimistic case from 30% to 40% — not an aggressive assumption given AI trades have already rebounded — and the expectation turns negative at -1.2%. In other words, the expected value here hinges on a single variable, market sentiment, rather than on the company's operations.
 
@@ -63,9 +63,9 @@ Hence the same conclusion from all four of us: the company is not the problem; t
 ## Sources
 
 - Berkshire Hathaway Q3 2026 results and 10-Q (released November 7, 2026)
-- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion repurchased in the first three quarters)
+- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion of stock repurchased in the first three quarters)
 - Zhitong Finance, "Outperforming the S&P by 19.2 Percentage Points in One Month" (2026/11/12)
-- Securities Times / East Money: "Record Cash Plus Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
+- Securities Times / East Money: "Record Cash and Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
 - 21st Century Business Herald, "Berkshire's Latest Holdings Revealed" (2026/11/16, Q3 13F)
-- stockanalysis.com/stocks/brk.b/statistics/ (market cap USD 1.23 trillion, P/E 16.11, P/B 1.61, mid-November data)
-- Share price vs 52-week range: batchdata B9.json (close of USD 592.85 on 2026/11/16)
+- Berkshire Hathaway (BRK.B) trades on 16.11x P/E and 1.61x P/B against a USD 1.23 trillion market cap, per stockanalysis.com/stocks/brk.b/statistics/ (mid-November data)
+- Share price vs 52-week range: batchdata B9.json (close USD 592.85, 2026/11/16)

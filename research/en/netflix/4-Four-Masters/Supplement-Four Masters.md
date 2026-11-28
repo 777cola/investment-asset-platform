@@ -8,15 +8,15 @@
 
 The three-scenario EPS figures are model-derived estimates, not company guidance. Base case 2026: revenue USD 51.1 billion, operating margin 31.5%, FCF USD 12 billion, 4.11 billion shares. The 15–26x P/E range sits below Netflix's actual 18–45x trading range since 2023, reflecting deceleration from 20%+ growth to 12%. Expected value 76.1 = 0.55×79 + 0.25×45 + 0.20×107; the probabilities are subjective. The USD 170 billion global TV advertising figure is an industry-published statistic (2025), and Netflix's ad-share estimate is built on that base. All per-share figures are post the 10-for-1 split.
 
-## Three-scenario valuation (2027 EPS × P/E, 12-month target price)
+## Three-scenario valuation: 2027 EPS × P/E, 12-month target price
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
 | Pessimistic | 2027 revenue growth 8%, advertising stuck at USD 2.7 billion, operating margin back down to 30%, EPS USD 3.0, P/E 15x | $45 | −32% |
 | Neutral | Revenue +10%, operating margin 32%, share count down to 3.9 billion, EPS USD 3.6, P/E 22x | $79 | +20% |
-| Optimistic | Advertising tops USD 4 billion in 2027, sports lifts time spent, operating margin 33%, EPS USD 4.1, P/E 26x | $107 | +62% |
+| Optimistic | Advertising exceeds USD 4 billion in 2027, sports drives time spent, operating margin 33%, EPS USD 4.1, P/E 26x | $107 | +62% |
 
-> EPS is our own model estimate — revenue growth × operating margin − interest and tax − share buyback cancellation — not company guidance. The P/E range is derived by marking down Netflix's 18–45x trading band since 2023. All per-share figures are on a post 10-for-1 split basis.
+> EPS is our own model estimate — revenue growth × operating margin − interest and tax − share buyback cancellation — not company guidance. We derive the P/E range by marking down Netflix's 18–45x trading band since 2023. All per-share figures are on a post 10-for-1 split basis.
 
 ## Duan Yongping: the essence of this business is whether people are willing to pay every month
 
@@ -26,7 +26,7 @@ He would immediately press a second question: does this business have to keep sp
 
 His conclusion would be roughly: understandable, a good business, but a good business that "must keep running," not one that "collects money lying down." A company like this cannot command too high a valuation multiple; 18–22x is reasonable, and above 30x is a bet that it never stops.
 
-## Buffett: 4.4% free cash flow yield, plus a share-cancelling machine
+## Buffett: 4.4% free cash flow yield plus a share-cancelling machine
 
 Buffett would run two numbers first. Free cash flow yield: 2026 guidance of USD 12 billion against a market cap of USD 270 billion is 4.4%. Pace of share cancellation: Q3 buybacks of USD 4.8 billion and 63.9 million shares, annualised at roughly USD 19 billion, equal 7% of the USD 270 billion market cap.
 
@@ -34,7 +34,7 @@ Together those two numbers explain his line about "making money even if nothing 
 
 He would hesitate in two places. First, debt: USD 15.3 billion of debt against USD 8.2 billion of cash leaves USD 7.1 billion of net debt — modest, but not net cash like Apple. Second, buybacks exceeding FCF: Q3 buybacks of USD 4.8 billion against quarterly FCF of only USD 2.884 billion, with the gap covered by balance-sheet cash and debt. He likes buybacks, but not buybacks funded with borrowed money. That would push his bid a little lower — he would only feel there is a "genuine margin of safety" around USD 55.
 
-## Munger's inversion: what would have to happen for the stock to fall from 66 to 45?
+## Munger’s inversion: what would have to happen for the stock to fall from 66 to 45?
 
 Munger would not ask "how high can it go"; he would ask "under what circumstances does it halve". Three triggers, ranked by probability:
 
@@ -66,9 +66,9 @@ The bull case requires advertising to break USD 4 billion, sports to lift time s
 
 ## Sources
 
-- Netflix Q3 2026 earnings and shareholder letter (released after the US close on October 20, 2026)
+- Netflix Q3 2026 results and shareholder letter, released after the US close on October 20, 2026
 - Netflix Q3 2026 earnings call transcript (2026/10/20)
-- Zhitong Finance: Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut (2026/10/21)
-- Netflix 10-for-1 stock split: board approval 2025/10/30, record date 2025/11/10, effective 2025/11/17 (TheStreet, Nasdaq)
+- Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut
+- Netflix 10-for-1 stock split: board approval 2025/10/30; record date 2025/11/10; effective 2025/11/17 (TheStreet, Nasdaq)
 - Netflix layoffs and restructuring: co-CEOs' internal memo, 2026/10/13, cutting roughly 6% of staff (nearly 1,000 people), per AP and SETN
-- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all on a post-split basis
+- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all post-split

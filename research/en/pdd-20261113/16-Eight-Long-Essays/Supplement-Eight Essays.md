@@ -10,7 +10,7 @@ Shared source data across eight pieces: 2026Q2 revenue RMB 112.36 billion (+8%),
 
 ## Misreading 1: Treating it as a growth stock
 
-2026Q2 revenue +8%, advertising +3.5%, and the market's verdict is that growth has stalled. True — but the framework is wrong.A company with 57% gross margin, 24% net margin and zero interest-bearing debt: slow growth is not a flaw, it is a phase.
+2026Q2 revenue +8%, advertising +3.5% — and the market has read this as stalled growth. True, but the framework is wrong.A company with 57% gross margin, 24% net margin and zero interest-bearing debt: slow growth is not a flaw, it is a phase.
 
 When Apple's revenue went negative in 2016, the stock traded at 10x earnings and then rose tenfold over the next decade — because it began buying back stock. Pinduoduo sits almost exactly at that stage now; what it lacks is the buyback.
 
@@ -22,7 +22,7 @@ This distribution is no accident. The platform controls two things: demand (800 
 
 ## Layer one, low-price mindset: a real moat, but a "negative brand"
 
-In consumers' minds, the equation "Pinduoduo = cheap" already holds. Taobao and JD.com spent three years and tens of billions in subsidies and still could not change it. This is a genuine moat—sustained not by advertising but by habit.
+In consumers' minds, "Pinduoduo = cheap" is already an equation. Taobao and JD.com spent three years and tens of billions in subsidies and still could not change it. That is a genuine moat—sustained not by advertising but by habit.
 
 That said, it is a "negative brand": users take no pride in buying on Pinduoduo, only satisfaction at saving money. This caps average order value and rules out any move upmarket to attack the branded segment.
 
@@ -32,7 +32,7 @@ That said, it is a "negative brand": users take no pride in buying on Pinduoduo,
 - Economic Observer: "Pinduoduo Q2 2026 revenue RMB 112.36 billion, up 8% YoY" (August 25, 2026)
 - Gelonghui China Concept Research Institute, "PDD Holdings 2Q26 Update Report" (2026/8/25)
 - Shenwan Hongyuan, "PDD 26Q2 profit above expectations" (2026/8/25); Soochow Securities, "Earnings forecast cut to RMB 99.50 billion" (2026/8/29)
-- AMZ123: "US Customs announces tighter rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)
+- AMZ123: "US Customs tightens rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)
 - Yahoo Finance, "Europe Wants €6 Billion From Cheap Parcels" (November 7, 2026; notes the share price at the time of USD 83, 7.2x forward P/E, and Q3 results expected in late November)
-- East Money Pinduoduo stock page: 1.423 billion ADSs (as of 2026/11/24)
+- East Money Pinduoduo stock page: 1.423 billion ADSs as of 2026/11/24
 - Share price vs 52-week range: batchdata daily data (as of the 13 November 2026 close)

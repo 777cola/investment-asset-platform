@@ -2,25 +2,25 @@
 
 - Research date：2026/07/27
 - Price：1816000 KRW
-- Market cap：Approximately KRW 1,291 trillion (approximately USD 920 billion)
+- Market cap：About KRW 1,291trn (about USD 920bn)
 
 ## Notes
 
-Industry-chain structure is based on public materials and industry reports; equipment as a share of capex and HBM as a share of AI server BOM are rough estimates and flagged as such. Price data from TrendForce (2026/03/31, 2026/04/09); supply growth from JPMorgan (2026/04/21); 2027 capacity commissioning timing from company announcements and Korean media reports (Yongin Phase 1 2027/02, M15X end-2026). The 2018 cycle analogy draws on historical share-price and contract-price trends.
+Industry-chain structure is drawn from public materials and industry reports; equipment as a share of capex and HBM as a share of AI server BOM are rough estimates and flagged as such. Price data from TrendForce (2026/03/31, 2026/04/09); supply growth from JPMorgan (2026/04/21); 2027 capacity commissioning timing from company announcements and Korean media reports (Yongin Phase 1 2027/02, M15X end-2026). The 2018 cycle analogy draws on historical share-price and contract-price trends.
 
 ## Value distribution across the memory supply chain (mid-2026)
 
 | Segment | Representative companies | Value/ gross margin | Bargaining power |
 |---|---|---|---|
 | Upstream equipment (lithography/deposition/etching) | ASML, Applied Materials, Tokyo Electron, Lam Research | Accounts for 50%–60% of DRAM capex; gross margin 45%–55% | Strong: sole global EUV supplier, quota allocation system |
-| Upstream materials (wafers/photoresist/substrates) | Shin-Etsu, SUMCO, SK Siltron, Ibiden, Ajinomoto | Materials account for roughly 20% of wafer cost; gross margin 25%–40% | Silicon wafers are concentrated but substitutable; high-end substrates remain tight |
+| Upstream materials (wafers/photoresist/substrates) | Shin-Etsu, SUMCO, SK Siltron, Ibiden, Ajinomoto | Materials account for roughly 20% of wafer cost, with gross margin at 25%–40% | Silicon wafers are concentrated but substitutable; high-end substrates remain tight |
 | Midstream DRAM manufacturing | Samsung, SK hynix, Micron, CXMT | SK hynix 2026Q1 gross margin 79%, operating margin 71.5% | Strong (current): three-player oligopoly + shortage |
-| Midstream HBM stacking and packaging | SK hynix (MR-MUF), Samsung and Micron; on the GPU side, CoWoS is handled by TSMC | Unit price is roughly 3x that of commodity DRAM, with packaging yield the key cost driver | Strong (current): certification barriers + scarce capacity |
+| Midstream HBM stacking and packaging | SK hynix (MR-MUF), Samsung and Micron; on the GPU side, TSMC handles CoWoS | Unit pricing is roughly 3x that of commodity DRAM, with packaging yield the key cost driver | Strong (current): certification barriers + scarce capacity |
 | Midstream NAND | Samsung, Kioxia, SK hynix (including Solidigm), Micron, YMTC | Gross margin 40%–50% (during price hikes) | China: five players competing, a notch lower on concentration |
-| Downstream GPU/ASIC | Nvidia, AMD, Broadcom, Google TPU | NVIDIA gross margin ~70%; HBM makes up 15%–20% of AI server BOM (rough estimate) | Strong: define specs, allocate orders |
+| Downstream GPU/ASIC | Nvidia, AMD, Broadcom, Google TPU | NVIDIA gross margin ~70%; HBM accounts for 15%–20% of AI server BOM (rough estimate) | Strong: define specs, allocate orders |
 | Downstream cloud providers/server | Microsoft, Amazon, Google, Meta; Hon Hai, Wistron, Quanta | Cloud vendors' gross margin 25%–45%; ODM 5%–10% | Strong (buy-side view): capex drives demand |
 
-> Valuation figures and gross margins are drawn from public filings and industry estimates. The equipment share of capex reflects SEMI and broker estimates; SK hynix's 79% gross margin is for Q1 2026; NVIDIA's gross margin is at its FY2026 level; and the HBM share of AI server BOM is a rough calculation. Share and price data are from TrendForce and Counterpoint (mid-2026).
+> Valuation multiples and gross margins are based on public filings and industry estimates. The equipment share of capex draws on SEMI and broker estimates; SK hynix's 79% gross margin is for Q1 2026; NVIDIA's gross margin is at its FY2026 level; and the HBM share of AI server BOM is our rough calculation. Share and price data are from TrendForce and Counterpoint (mid-2026).
 
 ## Upstream: the real bottleneck is ASML's production schedule
 
@@ -32,11 +32,11 @@ That also explains why 2027 supply growth is only 13% (JPMorgan estimate): not t
 
 ## Midstream: HBM turns "standard products" into "custom parts"
 
-Commodity DRAM is a standard part: all three suppliers can make the same part number, and customers buy on price. HBM is not. It has to be designed alongside the GPU's packaging, power and thermal envelope, customers are engaged from the product-definition stage, and qualification cycles run for quarters. That shift turned SK hynix from a "supplier" into a "co-development partner" — and it is why the company can command 3x the price.
+Commodity DRAM is a standard part: all three suppliers can build the same part number and customers buy on price. HBM is not. It must be designed alongside the GPU's packaging, power and thermal envelope, customers are engaged from the product-definition stage, and qualification cycles run for quarters. That shift turned SK hynix from a supplier into a co-development partner — and it is why the company can command 3x the price.
 
-The flip side of custom parts is lock-in. SK hynix's HBM4 capacity is purpose-built for Nvidia's Vera Rubin, so if Nvidia's roadmap changes — say, a shift toward more in-house design or a different packaging approach — that line is hard to repurpose. This is the real cost of customer concentration: not weak bargaining power, but high asset specificity.
+The flip side of custom parts is lock-in. SK hynix's HBM4 capacity is purpose-built for Nvidia's Vera Rubin, so any change in Nvidia's roadmap — a shift toward more in-house design, say, or a different packaging approach — leaves that line hard to repurpose. This is the real cost of customer concentration: not weak bargaining power, but high asset specificity.
 
-NAND is a different story altogether: five competitors, homogeneous products, and YMTC still adding capacity. SK hynix has carved out an enterprise SSD position through Solidigm, but margins in that business will never catch up with DRAM. The 70% NAND price increase in Q1 2026 came from shortage, not from structure.
+NAND is a different story: five competitors, homogeneous products, and YMTC still adding capacity. SK hynix has carved out an enterprise SSD position through Solidigm, but margins there will never catch up with DRAM. The 70% NAND price increase in Q1 2026 came from shortage, not from structure.
 
 ## Downstream: demand hinges on a single variable — AI capex
 
@@ -46,7 +46,7 @@ Pricing power across the entire chain therefore ultimately rests on the capex de
 
 ## Cycle position: stage three, the "capacity expansion race," where stocks typically peak
 
-The cycle has run six quarters: inventory destocking through 2H24, a price surge in 2025, and now a wave of capacity expansion announcements for 2026. The current signature: prices still rising but at a decelerating rate (general-purpose DRAM +100% in Q1, +58%–63% in Q2), and margins at record highs with slower QoQ growth (71.5% → brokers estimate 65%).
+The cycle is six quarters old: inventory destocking through 2H24, a price surge in 2025, and now a wave of capacity expansion announcements for 2026. The current signature is prices still rising but decelerating (general-purpose DRAM +100% in Q1, +58%–63% in Q2), with margins at record highs but slower QoQ growth (71.5% → brokers estimate 65%).
 
 The 2018 cycle is the template. From Q4 2017 to Q1 2018 the pattern was the same — prices rising, margins at record highs, everyone expanding capacity. The stock peaked in May 2018; prices began falling in October 2018, a five-month gap. Equities peak half a year ahead of prices; this is the historical rule for memory stocks. SK hynix's KRW 2.919 million on June 22 is very likely that peak.
 
@@ -64,6 +64,6 @@ This sequence is useful for spotting the inflection point: when commodity DRAM c
 
 - SK hynix Q1 FY2026 results and earnings call (2026/04/22–23): revenue KRW 52.58 trillion, operating profit KRW 37.61 trillion
 - KIS Korea Q2 earnings preview (2026/07/12), via Sina Finance/Gelonghui: revenue KRW 80.9 trillion, operating profit KRW 60.4 trillion, operating margin 65%
-- SK hynix's US ADR listed on Nasdaq on 2026/07/10; the stock has since retreated 33% from its late-June high within three weeks (reported 2026/07/13)
+- SK hynix's US ADR listed on Nasdaq on 2026/07/10, and the stock has since retreated 33% from its late-June high within three weeks (reported 2026/07/13)
 - stockanalysis.com/quote/krx/000660/financials/ (quarterly income statement and free cash flow, through 2026Q1)
-- Share price, 52-week range and market cap: Korea Exchange daily data as of the 27 July 2026 close; market cap based on 711 million shares
+- Share price, 52-week range and market cap: Korea Exchange daily data as of the 27 July 2026 close; market cap on 711 million shares

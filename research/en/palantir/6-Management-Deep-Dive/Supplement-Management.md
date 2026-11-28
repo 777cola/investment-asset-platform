@@ -12,19 +12,19 @@
 
 | Person | Position | Shareholding and voting rights | Compensation | Resume and role |
 |---|---|---|---|---|
-| Alex Karp | CEO, co-founder | Founder-level ownership; Class F shares give him and the other two founders combined nearly half the voting power | The 2024 plan caps at about USD 1.1 billion, vesting over ten years against share-price milestones; cash base salary sits in the low millions of dollars | PhD, Stanford Law School; PhD in Social Theory, Goethe University Frankfurt; joined 2003; leads strategy and external narrative |
-| Stephen Cohen | President, Co-founder | Founder-level shareholding, both under the Class F voting arrangement | Not separately disclosed (on an executive compensation table basis) | Joined in 2003; heads sales, government relations and business development |
-| Shyam Sankar | CTO | Executive-level shareholding, with amounts as disclosed in the annual report | Not separately disclosed | Technology roadmap lead, with responsibility for product architecture across AIP and the government business |
-| Peter Thiel | Chairman and co-founder | Founder-level ownership; long-term selling under 10b5-1 plans | Director compensation (stock-based) | He invested in 2003 and shaped the company's early strategy; external affairs are handled largely in an investor capacity |
-| David Glazer | CFO | Executive-level shareholding | Not separately disclosed | Joined in 2024, overseeing capital markets and investor communications |
+| Alex Karp | CEO, co-founder | Founder-level ownership; Class F shares give him and the other two founders combined nearly half the voting power | The 2024 plan caps at roughly USD 1.1 billion, vesting over ten years against share-price milestones, with cash base salary in the low millions of dollars | PhD, Stanford Law School; PhD in Social Theory, Goethe University Frankfurt; joined 2003; leads strategy and external narrative |
+| Stephen Cohen | President, Co-founder | Founder-level shareholding, both under the Class F voting arrangement | Not disclosed separately (on an executive compensation table basis) | Joined in 2003; heads sales, government relations and business development |
+| Shyam Sankar | CTO | Executive-level shareholding, with amounts as disclosed in the annual report | Not separately disclosed | Technology roadmap lead, responsible for product architecture across AIP and the government business |
+| Peter Thiel | Chairman and co-founder | Founder-level ownership; long-term selling under 10b5-1 plans | Director compensation (stock-based) | He invested in 2003 and helped shape the company's early strategy, while his external affairs are handled largely in an investor capacity |
+| David Glazer | CFO | Executive-level shareholding | Not separately disclosed | Joined in 2024, with responsibility for capital markets and investor communications |
 
-> Shareholding and compensation are presented qualitatively, as publicly disclosed; we have not verified the original proxy statements line by line, so precise share counts are not given. Because of the Class F super-voting rights, outside shareholders cannot vote to change control even if together they hold a majority of the economic interest.
+> Shareholding and compensation are discussed qualitatively, based on public disclosure; we have not reconciled the original proxy statements line by line and therefore do not give precise share counts. Given the Class F super-voting rights, outside shareholders cannot vote to change control even where together they hold a majority of the economic interest.
 
-## Capital allocation: no dividend, no buyback, no M&A — cash is piling up on the balance sheet
+## Capital allocation: no dividend, no buyback, no M&A — cash keeps building on the balance sheet
 
-Palantir's capital allocation over the past five years can be summed up in one line: everything stays inside the company. No dividend, no substantive buyback (a USD 1 billion authorization in 2023, with execution far below the authorized amount), and almost no M&A (only a handful of small technology acquisitions in its history). USD 9.2 billion in cash just sits there.
+Palantir's capital allocation over the past five years comes down to one line: everything stays inside the company. No dividend, no substantive buyback (a USD 1 billion authorization in 2023, with execution far below the authorized amount), and almost no M&A (only a handful of small technology acquisitions in its history). USD 9.2 billion in cash just sits there.
 
-There are two ways to explain this. The charitable one: every dollar went into R&D and sales at a return far above buybacks—evidenced by R&D expense consistently above 15% of revenue and converted into 93% growth. The uncharitable one: management is unwilling to price its own stock in the open market, because any large buyback would be read as "management thinks the stock is cheap."
+Two explanations are possible. The charitable one: every dollar went into R&D and sales at a return far above buybacks—R&D expense has consistently exceeded 15% of revenue and converted into 93% growth. The uncharitable one: management is unwilling to price its own stock in the open market, because any large buyback would be read as "management thinks the stock is cheap."
 
 My judgment leans toward the latter. A company at 74x price-to-sales is right not to buy back, but a company whose cash equals 2% of market cap not even doing a token buyback shows that its view of its own stock price diverges from the sell side's. That says more than any insider-selling filing.
 
@@ -36,7 +36,7 @@ Second, internal tension from deep government ties. Contracts with ICE, the Depa
 
 Third, the selling follows a plan; it is not stealth selling. Karp and Thiel both sell weekly or monthly through 10b5-1 plans, in full compliance. But "compliant" is not "bullish": when a CEO says publicly that "this is our best moment" while selling on a schedule, investors must judge for themselves which statement is closer to his real expectations.
 
-## Succession and key-person risk: there is no number two to Karp
+## Succession and key-person risk: no clear number two to Karp
 
 Palantir runs a "Karp external, Sankar internal, Cohen sales" structure. The division of labour is clear and has held for over a decade. But three things—external narrative, government relations and employee mobilisation—are heavily concentrated in Karp alone.
 
@@ -56,6 +56,6 @@ Now look at equity incentives across the workforce: RMB 265 million in a single 
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR) quote and share data from stockanalysis.com/stocks/pltr/, with market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers, of which 870 were commercial, for 2026Q2 (reported August 31, 2026)
+- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
+- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
 - Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)

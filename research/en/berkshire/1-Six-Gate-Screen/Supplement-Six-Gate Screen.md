@@ -14,10 +14,10 @@ Calculation basis: book value per B-share equivalent = Class A book value per sh
 |---|---|---|---|
 | Gate One: Circle of Competence | Through | 9/10 | "Use float to buy good businesses" — clear in one sentence; segment reporting is transparent |
 | Stage Two: A Good Business | Passed | 8/10 | Float of RMB 178.5 billion is negative-cost capital, while rail and utilities are quasi-monopolies |
-| Stage Three: Moat | Through | 9/10 | GEICO costs, the BNSF network, regulatory licences and the balance sheet — four factors |
-| Gate 4: Management | Passed | 7/10 | Abel's first standalone quarterly report: smooth handover, but capital-allocation track record not yet established |
+| Stage Three: Moat | Through | 9/10 | GEICO's cost advantage, BNSF's network, regulatory licences and the balance sheet — four factors |
+| Gate 4: Management | Passed | 7/10 | Abel's first standalone quarterly report: a smooth handover, but the capital-allocation track record is not yet established |
 | Gate 5: Margin of safety | Does not pass | 3/10 | 1.66x book and about 25x annualised operating profit, both at the top of the historical range |
-| Level Six: Discipline | Through | 7/10 | Berkshire avoids AI, holds 4.5% in short-duration bonds, yet repurchases USD 9.6 billion of stock at highs |
+| Level Six: Discipline | Through | 7/10 | Berkshire sidesteps AI and holds 4.5% in short-duration bonds, yet buys back USD 9.6 billion of stock at market highs |
 | Consensus | Watch | 43/60 | Good company, but the certainty premium is already in the price; waiting for 1.4x book |
 
 > The score is consistent with the working paper: 1.4x book implies about USD 500, based on current book value per share of USD 357.7 (B-share equivalent).
@@ -30,13 +30,13 @@ This test rarely earns a 9 in US equities. Most conglomerates fail on opaque seg
 
 ## Gate two: good business 8/10 — negative-cost funding plus quasi-monopoly assets
 
-The mark of a good business is that it is "hard for others to take away, and able to raise prices without continuous investment." Berkshire is very strong on the first count, average on the second.
+A good business is "hard for others to take away, and able to raise prices without continuous investment." Berkshire is very strong on the first count, average on the second.
 
 In insurance, USD 178.5 billion of float and a 91.4% combined ratio mean policyholders pay Berkshire to hold their money — the cheapest funding in the world, cheaper than debt issuance and cheaper than equity issuance. In the operating businesses, BNSF and BHE are regulated near-monopolies; pre-tax profit was USD 1.729 billion and USD 1.612 billion this quarter, up 19.3% and 8.3% YoY. Manufacturing, services and retail: USD 4.042 billion, up 11.8%.
 
 The deduction is on return on capital: shareholders' equity of USD 761.4 billion against annualised net profit of about USD 77.2 billion gives an ROE of only 10.4% (rough calculation). Not a poor business — equity is simply too thick and leverage barely used.
 
-## Gate 3: Moat 9/10 — four in total, the last one impossible to replicate
+## Gate 3: Moat 9/10 — four in all, the last of which cannot be replicated
 
 GEICO's direct-sales cost advantage: no agent commissions, so the same policy costs 10%–15% less. BNSF's network: the western US has only two transcontinental lines — the other is Union Pacific — and no third can be built. BHE's regulated franchises: returns on regulated utilities are capped, but competitors are locked out.
 
@@ -44,7 +44,7 @@ The fourth is Berkshire itself: USD 377.4 billion in cash plus the "Buffett's co
 
 ## Level four: Management 7/10 — Abel's first report card
 
-The timeline first: Abel becomes CEO on January 1, 2026; Buffett hands over the chairman role to Howard on September 18; and this third-quarter report lands on November 7. It is the new team's first quarterly report with no Buffett signature on it at all — part results, part exam.
+Timeline first: Abel becomes CEO on January 1, 2026; Buffett hands the chairman role to Howard on September 18; and this third-quarter report lands on November 7. It is the new team's first quarterly report with no Buffett signature on it at all — part results, part exam.
 
 The answer is decent. Underwriting profit falls 43%, yet the combined ratio holds at 91.4% — earning less, not losing money. Buybacks rise from RMB 4.527 billion in the second quarter to RMB 9.647 billion, a clear willingness to return capital. Jain continues to run insurance, with no personnel changes.
 
@@ -66,7 +66,7 @@ Buybacks are the soft spot. Berkshire repurchased USD 14.4 billion in the first 
 
 ## Veto items and items to be verified
 
-Price is the only veto. At the company level there is no second reason to reject it: debt is manageable, cash is abundant, the culture is intact and succession is smooth. At 1.66x book, this is the one factor that turns the investment into negative expectancy — USD 626 in the neutral case (+6%), USD 488 in the bear case (-18%).
+Valuation is the only veto. At the company level there is no second reason to reject it: debt is manageable, cash is abundant, the culture is intact and succession is smooth. At 1.66x book, valuation alone turns the investment into negative expectancy — USD 626 in the neutral case (+6%), USD 488 in the bear case (-18%).
 
 Three things to verify: ① where Abel's buyback price ceiling is written, and whether the annual report discloses the range-weighted average price; ② underwriting profit has fallen for two consecutive quarters — will the 2027 combined ratio breach 95%; ③ what the USD 377.4 billion ultimately goes into — continuing to buy short-dated Treasuries is "no ideas", deploying it is "capable".
 
@@ -75,9 +75,9 @@ Until these three questions are answered, any purchase is a bet that "others wil
 ## Sources
 
 - Berkshire Hathaway Q3 2026 results and 10-Q (released November 7, 2026)
-- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion repurchased in the first three quarters)
+- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion of stock repurchased in the first three quarters)
 - Zhitong Finance, "Outperforming the S&P by 19.2 Percentage Points in One Month" (2026/11/12)
-- Securities Times / East Money: "Record Cash Plus Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
+- Securities Times / East Money: "Record Cash and Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
 - 21st Century Business Herald, "Berkshire's Latest Holdings Revealed" (2026/11/16, Q3 13F)
-- stockanalysis.com/stocks/brk.b/statistics/ (market cap USD 1.23 trillion, P/E 16.11, P/B 1.61, mid-November data)
-- Share price vs 52-week range: batchdata B9.json (close of USD 592.85 on 2026/11/16)
+- Berkshire Hathaway (BRK.B) trades on 16.11x P/E and 1.61x P/B against a USD 1.23 trillion market cap, per stockanalysis.com/stocks/brk.b/statistics/ (mid-November data)
+- Share price vs 52-week range: batchdata B9.json (close USD 592.85, 2026/11/16)

@@ -6,21 +6,21 @@
 
 ## Notes
 
-Three-scenario target prices are consistent with the working papers (HKD 60/110/150); probabilities are the analyst's subjective assignments rather than outputs of a quantitative model. The base-case 2027 net profit of RMB 25 billion is derived roughly as core local commerce operating profit of RMB 37.5 billion, plus new initiatives of -RMB 3 billion, plus unallocated of -RMB 5 billion, at an effective tax rate of about 15%; the bear case of RMB 10 billion and bull case of RMB 35 billion are scenario assumptions. Net cash of RMB 120 billion is an estimate. Group operating profit of RMB 45.1 billion in 2024 and -RMB 17 billion in 2025 are taken from the 2025 annual results announcement. Keeta Hong Kong UE turning positive in Q4 2025 and Saudi Arabia reaching profitability in July 2026 are from company disclosures and the earnings call.
+The three-scenario target prices are consistent with the working papers (HKD 60/110/150); the probabilities are the analyst's subjective assignments, not outputs of a quantitative model. The base-case 2027 net profit of RMB 25 billion is built roughly as core local commerce operating profit of RMB 37.5 billion, plus new initiatives of -RMB 3 billion, plus unallocated of -RMB 5 billion, at an effective tax rate of about 15%; the bear case of RMB 10 billion and bull case of RMB 35 billion are scenario assumptions. Net cash of RMB 120 billion is an estimate. Group operating profit of RMB 45.1 billion in 2024 and -RMB 17 billion in 2025 are taken from the 2025 annual results announcement. Keeta Hong Kong UE turning positive in Q4 2025 and Saudi Arabia reaching profitability in July 2026 are from company disclosures and the earnings call.
 
 ## Three-scenario valuation (base year 2027, 6.175 billion shares outstanding, net cash RMB 120 billion)
 
 | Scenario | Core assumptions | Target price | Relative to current |
 |---|---|---|---|
 | Pessimistic | Subsidies persist for another two years, industry margins stay below 10% and 2027 net profit reaches only RMB 10 billion; 22x plus net cash | HK$60 | -23% |
-| Neutral | Subsidies normalise; Core Local Commerce operating margin back to 12%–13%; group net profit RMB 25 billion; over 20x net cash | HK$110 | +42% |
+| Neutral | Subsidies normalise, Core Local Commerce operating margin recovers to 12%–13%, group net profit reaches RMB 25 billion, and net cash covers over 20x | HK$110 | +42% |
 | Optimistic | Share stable above 55%, in-store margin recovering, Keeta Saudi Arabia and Brazil contributing profit, net profit RMB 35 billion; 21x plus net cash | HK$150 | +94% |
 
 > Method: sum-of-the-parts profit plus net cash. Target market cap = 2027 net profit × 20–22x + net cash of RMB 120 billion, divided by 6.175 billion shares, at an exchange rate of HKD 1 = RMB 0.92. The multiple sits at the low end of Meituan's pre-2024 historical range. Net cash is an estimate, not a reported figure.
 
 ## Duan Yongping: Do users still open it?
 
-Duan Yongping does not start with profit when he looks at a company; he starts with "why users still use it." Meituan's answer is clear: delivery within three kilometers in thirty minutes, across 2,800 counties and cities nationwide — today only Meituan does this most reliably. The harder evidence lies in user behavior: in 2026Q2, Shanguong old-user frequency rose, order structure and user structure improved, and delivery service revenue returned to positive growth at +13.1% YoY — the subsidies receded, but users did not leave. Some of the share bought over the past two years has genuinely stayed.
+Duan Yongping does not start with profit when he looks at a company; he starts with "why users still use it." Meituan's answer is clear: delivery within three kilometers in thirty minutes, across 2,800 counties and cities nationwide — today only Meituan does this most reliably. The harder evidence lies in user behaviour: in 2026Q2, Shanguong old-user frequency rose, order and user mix improved, and delivery service revenue returned to positive growth at +13.1% YoY — the subsidies receded, but users did not leave. Some of the share bought over the past two years has genuinely stayed.
 
 He would also credit management's trade-off during the fiercest subsidy period: not fighting an order-volume war, and defending unit economics. This fits "doing the right thing" — doing so while knowing share would be lost requires a bit of integrity. But he would certainly add: a good business also needs a good price. HKD 77.5 does not correspond to a deep discount; it corresponds to "fair."
 
@@ -38,9 +38,9 @@ He would also look at one more thing: whether management is willing to buy its o
 
 ## Munger: What would make it halve again?
 
-Munger's habit was to invert the question: for the stock to fall from HKD 77.5 to HKD 45, what has to happen? Three paths, none of them low-probability.
+Munger's habit was to invert the question: what has to happen for the stock to fall from HKD 77.5 to HKD 45? Three paths, none of them low-probability.
 
-First, Alibaba treats instant retail as a strategic-level investment and fights for another two years, with industry monthly subsidies returning to the 2025 peak. The evidence is already there: Taobao Shangou entered in 2025 and within a year pushed order volume above 40%, relying on main-app traffic plus subsidies — and the math works, because food delivery losses can be covered by e-commerce advertising.
+First, Alibaba treats instant retail as a strategic-level investment and fights for another two years, with industry monthly subsidies returning to the 2025 peak. The evidence is already there: Taobao Shangou entered in 2025 and within a year pushed order volume above 40% on main-app traffic plus subsidies — and the math works, because food delivery losses can be covered by e-commerce advertising.
 
 Second, regulators come down hard on rider costs and algorithmic pricing, permanently lifting per-order costs by more than RMB 1. This path is already underway: from 1 July 2026, the new occupational injury insurance for riders covers the whole country, with premiums fully borne by the platforms; in December 2025 the State Administration for Market Regulation issued the recommended national standard "Basic Requirements for Food Delivery Platform Service Management", listing rider rights protection as a core requirement. At 70 million orders a day and RMB 1 more per order, that is roughly RMB 25 billion a year — more than normalized profit in 2027.
 
@@ -58,7 +58,7 @@ His doubt lies in the endgame: once all three stop subsidizing and return to rat
 
 ## Odds: 1:1.8 — worth buying, not worth a heavy position
 
-Assign probabilities to the three scenarios: bear 30% (HKD 60, -23%), base 50% (HKD 110, +42%), bull 20% (HKD 150, +94%). Expected return = 0.3×(-23%) + 0.5×(+42%) + 0.2×(+94%) = +32.9%; 23% downside against 42% upside in the base case, or odds of roughly 1:1.8.
+Assign probabilities to the three scenarios: bear 30% (HKD 60, -23%), base 50% (HKD 110, +42%), bull 20% (HKD 150, +94%). Expected return = 0.3×(-23%) + 0.5×(+42%) + 0.2×(+94%) = +32.9%. That is 23% downside against 42% upside in the base case, or odds of roughly 1:1.8.
 
 What do those odds imply? That the bet is worth taking, but not worth taking big. At 1:1.8, a 2%–3% position is reasonable; to go above 8%, the odds need to reach 1:3, which implies a share price near HKD 65.
 
@@ -66,9 +66,9 @@ The disagreement comes down to this: one camp values the company on its 2026 los
 
 ## The shared blind spot of the four
 
-All four missed one thing: Meituan's "unallocated items" loss is widening. It came to roughly -RMB 1.24 billion in 2026Q2 and -RMB 3.56 billion in the first half, widening 57.2% YoY, mainly on AI investment. This sits in no segment and in no one's analytical framework.
+All four missed one thing: Meituan's "unallocated items" loss is widening. It reached roughly -RMB 1.24 billion in 2026Q2 and -RMB 3.56 billion in 1H, widening 57.2% YoY, mainly on AI investment. It sits in no segment and in no one's analytical framework.
 
-The implication: Meituan's income statement contains a "black box" that consumes roughly RMB 7 billion a year, with no visible return in the near term. If AI investment keeps escalating (R&D was already +22.5% in 2026Q2), the black box grows. All four modeled "how much the core business can earn"; none modeled "how much headquarters and AI will spend" — the most easily overlooked gap in this consensus.
+The implication: Meituan's income statement contains a "black box" that consumes roughly RMB 7 billion a year with no visible near-term return. If AI investment keeps escalating (R&D was already +22.5% in 2026Q2), the black box grows. All four modeled "how much the core business can earn"; none modeled "how much headquarters and AI will spend" — the most easily overlooked gap in this consensus.
 
 Adding this back, the neutral-case assumption of RMB 25 billion in profit is in fact optimistic: if unallocated items still lose more than RMB 5 billion in 2027, core local commerce must earn an extra RMB 5 billion to offset it, implying a 14% operating margin, not 12.5%.
 
@@ -78,5 +78,5 @@ Adding this back, the neutral-case assumption of RMB 25 billion in profit is in 
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

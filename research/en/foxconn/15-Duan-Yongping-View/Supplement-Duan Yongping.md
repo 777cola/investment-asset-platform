@@ -18,13 +18,13 @@ I don't deny it does well. Among the six, it has the highest gross margin at 6.1
 
 Yes. Contract manufacturing will not disappear; as long as someone designs things, someone has to build them. Hon Hai has global capacity and decades of yield experience, and in ten years it will probably still be the largest player. That I believe.
 
-But "still there" and "making money" are two different things. In ten years it may have revenue of TWD 20 trillion and still a 2.4% net margin. Hold it for ten years and you earn the money of revenue growth, not the money of compounding. That is rather different. When I buy a company, I want its profits to roll the snowball for me, not to watch its revenue get bigger. Bigger revenue is the customer's doing; fatter profit is the company's own skill.
+But "still there" and "making money" are two different things. In ten years it may have revenue of TWD 20 trillion and still a 2.4% net margin. Hold it for ten years and you earn the money of revenue growth, not the money of compounding — a rather different proposition. When I buy a company, I want its profits to roll the snowball for me, not to watch its revenue get bigger. Bigger revenue is the customer's doing; fatter profit is the company's own skill.
 
 ## Q: Can you understand it?
 
-The business itself is easy to understand: buy materials, assemble, deliver — that's it in one sentence. What I can't understand is next year. Its orders come from the capex of a handful of cloud companies, and those companies reset guidance every quarter — how could I possibly calculate how many racks it will take next year?
+The business itself is easy to understand: buy materials, assemble, deliver. What I can't underwrite is next year. Its orders are driven by the capex of a handful of cloud companies, and those companies reset guidance every quarter — how could I possibly calculate how many racks it will take next year?
 
-Not understanding doesn't mean you can't buy; it means you can't take a heavy position. I value the part I understand and don't pay for the part I don't. The logic is simple: if you can't calculate next year's rack volume, don't price it into this year's share price. At 12.6x P/E, the market has already paid for "AI will keep growing" — that part I won't pay for. I only pay for what I can see; what I can't see, I leave for others to earn.
+Not understanding doesn't mean you can't own it; it means you can't take a heavy position. I value the part I understand and don't pay for the part I don't. The logic is simple: if you can't calculate next year's rack volume, don't price it into this year's share price. At 12.6x P/E, the market has already paid for "AI will keep growing" — that part I won't pay for. I only pay for what I can see; what I can't see, I leave for others to earn.
 
 ## Q: At what price would you buy?
 

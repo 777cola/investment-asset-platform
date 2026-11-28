@@ -2,7 +2,7 @@
 
 - Research date：2026/07/27
 - Price：1816000 KRW
-- Market cap：Approximately KRW 1,291 trillion (approximately USD 920 billion)
+- Market cap：About KRW 1,291trn (about USD 920bn)
 
 ## Notes
 
@@ -23,7 +23,7 @@ Comparison sources: SK hynix Q1 2026 results; Samsung's preliminary Q2 results d
 
 ## Coarse screen: four elimination criteria
 
-First, business purity. Samsung Electronics' Q2 operating profit hit a record KRW 89.4 trillion, but that spans phones, displays, home appliances and foundry, with memory just one piece. Buying Samsung is buying a Korean Berkshire Hathaway, and the memory elasticity is diluted — it lags SK hynix on the way up and on the way down.
+First, business purity. Samsung Electronics' Q2 operating profit hit a record KRW 89.4 trillion, but that spans phones, displays, home appliances and foundry, with memory just one piece. Buying Samsung means buying a Korean Berkshire Hathaway, and memory elasticity is diluted — it lags SK hynix on the way up and on the way down.
 
 Second, HBM exposure. Micron holds about 18% of HBM share and is Nvidia's third supplier; Kioxia and YMTC have no HBM exposure at all, only NAND. Excess profit this cycle sits almost entirely in HBM and high-end DRAM; NAND is merely riding along.
 
@@ -33,13 +33,13 @@ Fourth, valuation calculability. Samsung does not disclose memory segment P&L se
 
 ## Final pick: SK hynix vs Micron — why SK hynix
 
-Both are pure-play memory makers, both have passed HBM4 certification and both run gross margins around 80%. The differences come down to three things. First, share: SK hynix at 54% and Micron at 18%, so SK hynix captures three times the upside when HBM prices rise. Second, customers: SK hynix is tied to Nvidia (about 70% of HBM4 orders), while Micron is a second or third supplier with one notch less pricing power. Third, capacity timing: SK hynix's Yongin Phase 1 comes online in February 2027, while Micron's new US fab will not arrive until end-2027.
+Both are pure-play memory makers, both have passed HBM4 certification and both run gross margins around 80%. Three differences matter. First, share: SK hynix at 54% and Micron at 18%, so SK hynix captures three times the upside when HBM prices rise. Second, customers: SK hynix is tied to Nvidia (about 70% of HBM4 orders), while Micron is a second or third supplier with one notch less pricing power. Third, capacity timing: SK hynix's Yongin Phase 1 comes online in February 2027, while Micron's new US fab will not arrive until end-2027.
 
 Micron's strengths run the other way: US domestic capacity (CHIPS Act subsidies) lowers geopolitical risk; a higher NAND mix means it benefits more when NAND prices rise; and its valuation has consistently been one notch cheaper than SK hynix's. If you want the one you can "sleep well" holding in this segment, it is Micron; if you want the one with the most upside elasticity, it is SK hynix.
 
 ## Why it, and why not buy now
 
-Why this one: SK hynix is the purest, largest-share, highest-torque play in this AI memory cycle. For memory sector exposure it is the first choice, not the second.
+Why this one: SK hynix is the purest, largest-share, highest-torque play in this AI memory cycle — the first choice for memory exposure, not the second.
 
 Why not buy now: the market already knows. A KRW 1,291 trillion market cap equates to 7x 2027 neutral profit, against a neutral target price of KRW 1.65 million, 9% below the current price. The HBM premium, the share lead and AI demand are fully priced in; the only thing not priced is the option on tighter supply in 2027 — and that needs evidence.
 
@@ -59,6 +59,6 @@ This ranking answers a different question from "who is the better company." The 
 
 - SK hynix Q1 FY2026 results and earnings call (2026/04/22–23): revenue KRW 52.58 trillion, operating profit KRW 37.61 trillion
 - KIS Korea Q2 earnings preview (2026/07/12), via Sina Finance/Gelonghui: revenue KRW 80.9 trillion, operating profit KRW 60.4 trillion, operating margin 65%
-- SK hynix's US ADR listed on Nasdaq on 2026/07/10; the stock has since retreated 33% from its late-June high within three weeks (reported 2026/07/13)
+- SK hynix's US ADR listed on Nasdaq on 2026/07/10, and the stock has since retreated 33% from its late-June high within three weeks (reported 2026/07/13)
 - stockanalysis.com/quote/krx/000660/financials/ (quarterly income statement and free cash flow, through 2026Q1)
-- Share price, 52-week range and market cap: Korea Exchange daily data as of the 27 July 2026 close; market cap based on 711 million shares
+- Share price, 52-week range and market cap: Korea Exchange daily data as of the 27 July 2026 close; market cap on 711 million shares

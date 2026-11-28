@@ -24,7 +24,7 @@ Calculation notes: ① Annualised ROE = 13.95 × 4 ÷ 2,942 = 1.9%; net assets d
 
 ## Five red lines: not a cycle, but a structural shift
 
-Taken together, the five failing metrics point to one conclusion: revenue is not growing, gross margin is being diluted, profit is shrinking, and capex is consuming cash. Revenue fell 1.1%; the cause is gross margin sliding from around 50% to 35.4% — AI cloud at RMB 8.2 billion, +94%, versus advertising at RMB 11.9 billion, -22%. Low-margin revenue is displacing high-margin revenue: total revenue holds flat, but gross profit is falling.
+Taken together, the five failing metrics point to one conclusion: revenue is not growing, gross margin is being diluted, profit is shrinking, and capex is consuming cash. Revenue fell 1.1%, driven by gross margin sliding from around 50% to 35.4%: AI cloud at RMB 8.2 billion, +94%, versus advertising at RMB 11.9 billion, -22%. Low-margin revenue is displacing high-margin revenue — total revenue holds flat, but gross profit is falling.
 
 ROE of 1.9% is the most telling number. Net assets of about RMB 294.2 billion (backed out from market cap ÷ PB 0.52) against quarterly net profit attributable to shareholders of RMB 1.395 billion, or RMB 5.58 billion annualised, divides to less than 2%. A company carrying over RMB 200 billion of assets on its balance sheet generates only a 2% return — below even government bonds. The assets are not worthless; they are simply not making money.
 
@@ -38,20 +38,20 @@ Their significance: they turn a "bad business" into a convertible bond with a fl
 
 ## But is it fatal: not fatal, but it caps the upside
 
-Failing five of the seven criteria does not on its own disqualify a "first-class company," nor does it rule out "investability." The distinction is one of time: a first-class company's failure is temporary; a declining company's failure is a trend. Baidu's advertising decline is a trend (user behaviour has shifted), and its cloud growth is a trend (AI capex is rising). The two trends offset each other, and no one can say which will reach an inflection point first.
+Failing five of the seven criteria does not by itself disqualify a "first-class company," nor does it rule out "investability." The distinction is one of time: a first-class company's failure is temporary; a declining company's failure is a trend. Baidu's advertising decline is a trend (user behaviour has shifted) and its cloud growth is a trend (AI capex is rising). The two offset each other, and no one can say which will reach an inflection point first.
 
 The right way to use these seven criteria, then, is not to "draw a line and eliminate" but to "set a position cap." A company passing five or more of the seven can be given an 8%–10% position; one passing two can get a watch position of at most 2%, raised to 5% once trigger conditions are met, and never a heavy position. Negative screening filters out the "qualification for a heavy position," not the "qualification to buy."
 
 ## Division of labour with Liuguan: one asks whether it is worth watching, the other whether it deserves a heavy position
 
-The six gates ask "is this worth a closer look"; the seven criteria ask "does it deserve a heavy position." Baidu scores 37/60 on the six gates, passing four, and clears only two of the seven. The two sets of scores do not conflict: the "good business" test within the six gates was already a fail, and the seven criteria merely quantify that judgment. The difference lands on "margin of safety" — the six gates award 8 points, and the corresponding "net cash/market cap 181%" in the seven criteria is the only attractive number. One thing, asked two ways, points to the same conclusion: this is not a first-rate company but a company whose assets are heavily discounted. The former rules out a heavy position; the latter means it is still worth watching.
+The six gates ask "is this worth a closer look"; the seven criteria ask "does it deserve a heavy position." Baidu scores 37/60 on the six gates, passing four, and clears only two of the seven. The two scores do not conflict: the "good business" test within the six gates was already a fail, and the seven criteria merely quantify that judgment. The difference lands on "margin of safety" — the six gates award 8 points, and the corresponding "net cash/market cap 181%" in the seven criteria is the only attractive number. One thing, asked two ways, points to the same conclusion: this is not a first-rate company but a company whose assets are heavily discounted. The former rules out a heavy position; the latter means it is still worth watching.
 
 ## Sources
 
 - Baidu Q3 2026 earnings report (released November 16, 2026)
-- "Robin Li: AI Cloud Investment Payback Period Is Shortening" (2026/11/15, segment revenue and profit breakdown)
+- Robin Li: AI cloud payback period is shortening (2026/11/15, segment revenue and profit breakdown)
 - People's Daily Online: "Baidu Q3 revenue RMB 30.8bn; AI business exceeds half of revenue for a third straight quarter" (2026/11/16)
-- HK Economic Times: "Baidu's adjusted profit falls 36% last quarter; first dividend expected by year-end" (2026/11/15)
+- HK Economic Times: Baidu adjusted profit down 36% last quarter; first dividend expected by year-end (2026/11/15)
 - JPMorgan note (2026/11/18): target price cut to HKD 130; AI cloud clears the return test, advertising does not
-- Baidu (9888.HK) trades on 19.31x P/E and 0.52x P/B, with a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
+- Baidu (9888.HK) trades at 19.31x P/E and 0.52x P/B on a market cap of HKD 164.3 billion, per stockanalysis.com data as of late November.
 - Share price vs 52-week range: batchdata B9.json (HKD 63.55 at the 23 November 2026 close)

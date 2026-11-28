@@ -18,11 +18,11 @@ That something is "peak profit".
 
 ## I. First, a quarter that got averaged out
 
-The interim report gives only half-year figures. Broken down by quarter, the picture changes completely.
+The interim report discloses half-year figures only. On a quarterly breakdown, the picture changes completely.
 
-In Q2 2026, Laopu's revenue was RMB 2.3 billion to RMB 3.95 billion, with net profit of RMB 510 million to RMB 760 million, down more than 80% QoQ and 34% to 56% YoY. This is its first single-quarter profit decline since listing.
+In Q2 2026, Laopu generated revenue of RMB 2.3 billion to RMB 3.95 billion and net profit of RMB 510 million to RMB 760 million, down more than 80% QoQ and 34% to 56% YoY — its first single-quarter profit decline since listing.
 
-The reason is not complicated. At the end of February it raised prices 20% to 30% across all channels, with per-gram prices for some products exceeding RMB 2,500. Once the price-increase announcement landed, existing customers bought ahead of the change, and combined with the gold rush when gold hit an all-time high of USD 5,419/oz in January, these two forces compressed demand from the next two quarters into one—Q1 tax-inclusive sales were about RMB 19 billion, twice the full-year 2024 figure in a single quarter.
+The reason is not complicated. At the end of February the company raised prices 20% to 30% across all channels, with per-gram prices for some products exceeding RMB 2,500. Once the price-increase announcement landed, existing customers bought ahead of the change; combined with the gold rush as gold hit an all-time high of USD 5,419/oz in January, these two forces pulled demand from the next two quarters into one — Q1 tax-inclusive sales were about RMB 19 billion, twice the full-year 2024 figure in a single quarter.
 
 By Q2, gold prices had reversed, falling below USD 4,000 in June, and domestic pure-gold retail prices dropped more than 25%. Once the "buy on the way up, not on the way down" psychology flipped, these buyers stopped buying.
 
@@ -42,7 +42,7 @@ This distinction matters. If 41.3% were a historical peak, the risk would sit on
 
 Inventory on the books is RMB 19.02 billion, equal to 271 days of turnover — 55 days more than at end-2025. In plain terms, what the stores sell today was, on average, gold stock purchased nine months ago.
 
-When gold rises, it amplifies profit; when gold falls, it becomes a source of impairment. The same balance sheet magnifies in both directions.
+When gold rises it amplifies profit; when it falls it becomes a source of impairment. The same balance sheet magnifies moves in both directions.
 
 First-half operating cash flow was +RMB 2.01 billion, positive for the first time in three years — which sounds good. On closer inspection, however, the improvement came not from earning more but from buying less: inventory growth slowed from 290% to 18.5%.
 
@@ -50,11 +50,11 @@ More striking is the dividend: RMB 3.19 billion paid out, RMB 1.18 billion more 
 
 ## IV. Is 7x PE a trap or an opportunity
 
-Current price HKD 337, market cap HKD 59.6 billion. On TTM net profit of RMB 6.9 billion — stitched from full-year 2025 plus first-half 2026 — P/E is 7.9x, below Chow Tai Fook's 14x and Chow Sang Sang's 7x.
+Current price HKD 337, market cap HKD 59.6 billion. On TTM net profit of RMB 6.9 billion — full-year 2025 plus first-half 2026 — P/E is 7.9x, below Chow Tai Fook's 14x and Chow Sang Sang's 7x.
 
-The cheapness comes with a precondition: the denominator is peak profit. Annualising Q2 gives a P/E of 20x to 30x; using the RMB 4.5 billion to 5.7 billion likely in 2027 as the denominator gives 9.5x to 12x.
+The cheapness carries a precondition: the denominator is peak profit. Annualising Q2 gives a P/E of 20x to 30x; using the RMB 4.5 billion to 5.7 billion likely in 2027 as the denominator gives 9.5x to 12x.
 
-For the same company, both "7x" and "12x" are correct — the only difference is which denominator is used.
+For the same company, both "7x" and "12x" are correct — the only difference is the denominator.
 
 I ran three valuation scenarios: bear case HKD 222 (-34%), base case HKD 352 (+4%), bull case HKD 595 (+77%). A 2:1 payoff ratio looks decent, but weighted 40/40/20 the expected price is HKD 348.6, just 3.4% upside to the current price.
 
@@ -76,9 +76,9 @@ So I keep my money in my pocket and the company on my list. Let it prove itself.
 
 ## Sources
 
-- Laopu Gold 2026 interim results announcement (2026/08/24, HKEX disclosure)
-- Laopu Gold 2026 Interim Report: inventory and cash flow data (disclosed 22 September 2026)
+- Laopu Gold 2026 interim results announcement (24 August 2026, HKEX disclosure)
+- Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
-- Zhitong Finance: Gold surges more than 4% in a single session; Laopu rebounds (2026/10/09)
+- Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
 - Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

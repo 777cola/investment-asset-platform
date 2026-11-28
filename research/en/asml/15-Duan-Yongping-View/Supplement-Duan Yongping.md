@@ -6,13 +6,13 @@
 
 ## Notes
 
-This module is written from the perspective of Duan Yongping's publicly stated methodology (circle of competence, differentiation, discounted future cash flow, don't do what you don't understand); these are not the subject's own remarks. Figures tie to the underlying workpapers: 2026Q3 net sales EUR 11.662 billion, gross margin 57.5%, installed-base management EUR 3.289 billion, China at 23%.
+This module applies Duan Yongping's publicly stated methodology — circle of competence, differentiation, discounted future cash flow, don't do what you don't understand. These are not the subject's own remarks. Figures tie to the underlying workpapers: 2026Q3 net sales EUR 11.662 billion, gross margin 57.5%, installed-base management EUR 3.289 billion, China at 23%.
 
 ## Question 1: Is this a good business?
 
 The good news: customers have no bargaining power. A single EUV tool costs over EUR 200 million, customers queue two years in advance and must pay upfront. This kind of business is nearly extinct in manufacturing — most manufacturers beg customers to buy; this one has customers begging it to sell.
 
-And it gets paid twice: once for the tool, and then for the life of the installation in services. In Q3 2026, installed-base management revenue was EUR 3.289 billion, up about +50% YoY. This is an annuity — customers will not stop maintenance just because they are not expanding capacity for a year.One-off revenue plus annuity revenue — one of the best revenue structures there is.
+And it gets paid twice: once for the tool, then for the life of the installation in services. In Q3 2026, installed-base management revenue was EUR 3.289 billion, up about +50% YoY. This is an annuity — customers will not stop maintenance just because they are not expanding capacity for a year.One-off revenue plus annuity revenue — one of the best revenue structures there is.
 
 ## Question 2: Will it still be around in ten years?
 
@@ -28,7 +28,7 @@ Duan Yongping said that "knowing what you don't know" matters more than "knowing
 
 ## Question 4: At what price to buy?
 
-Current price USD 1,641.52, 41x P/E (TTM), 31x 2027 P/E. Our base case (2027 revenue of USD 52 billion, 32% net margin, 32x) yields USD 1,708, just 4% above the current price—in other words, even if the company gets everything right, the one-year return is in the single digits.
+At USD 1,641.52, the stock trades on 41x P/E (TTM) and 31x 2027 P/E. Our base case—2027 revenue of USD 52 billion, a 32% net margin and a 32x multiple—gives USD 1,708, just 4% above the current price. In other words, even if the company gets everything right, the one-year return is in the single digits.
 
 His standard is "discounted future cash flow," not "buy good companies." On that standard, buying a cyclical above 30x means prepaying the seller for the next three years of growth. A reasonable entry point is 25x 2027 P/E, roughly USD 1,300—at that level, even if the bear case plays out, you only return to where you started rather than losing money.
 
@@ -48,7 +48,7 @@ One last note to myself: the gap between a "good company" and a "good investment
 
 ## Connect the six questions
 
-The six questions really split into two halves: the first three (Is the business good? Will it still be here in ten years? Can I understand it?) test asset quality; the last three (What price? What do I fear most? What do I do now?) test the odds on the trade. A perfect asset-quality score does not make the trade worth it.
+The six questions fall into two halves. The first three — is the business good, will it still be here in ten years, can I understand it — test asset quality. The last three — what price, what do I fear most, what do I do now — test the odds on the trade. A perfect asset-quality score does not make the trade worth it.
 
 Many people stumble here because they collapse two steps into one: good company → buy → hold long term. Duan Yongping's method inserts a price step in between. That step is no formality; it determines whether your annualised return over the next five years is 5% or 15%.
 
@@ -56,7 +56,7 @@ ASML today: asset quality 10, trade odds 4. Waiting for price is not a lack of c
 
 ## One question left for next year
 
-If the January 2027 results confirm two things—Q4 gross margin holds at 57% and 2027 guidance comes in above EUR 55 billion—then today's 31x is not expensive and the EUR 46 base-case target needs to move up, with the entry point moving up alongside it.
+If the January 2027 results confirm two things—Q4 gross margin holds at 57% and 2027 guidance comes in above EUR 55 billion—then today's 31x is not expensive, and both the EUR 46 base-case target and the entry point need to move up.
 
 Conversely, if gross margin falls back to 54%, showing that "value-based pricing" is just a story, then 2027 EPS must be cut to below EUR 40, and 25x implies USD 1,160, not 1,300.
 
@@ -64,9 +64,9 @@ The entry point is therefore not a fixed number but a function of gross margin �
 
 ## Sources
 
-- ASML Q3 2026 results and earnings call (released October 13, 2026; net sales, gross margin, guidance)
+- ASML Q3 2026 results and earnings call: net sales, gross margin and guidance (released October 13, 2026)
 - ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue of EUR 3.289 billion; China at 23% of net system sales; one-off equity revaluation gain of about EUR 500 million
-- AWP/Alliance News: ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
+- ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
 - China Electronics News, "ASML: Quarterly Sales Hit Record High" (2026/10/13): China at 20% of guidance; EUV and non-EUV growth rates
 
 Zhitong Finance (2026/10/13): EUV system sales EUR 4.1 billion, up 94% YoY

@@ -6,7 +6,7 @@
 
 ## Notes
 
-This 12-chapter sell-side report draws FY2026Q3 financials from the company's statements (2026/07/30). FY2026E Q1/Q2 are extrapolated from YoY growth rates and Q4 uses the midpoint of guidance rather than company disclosures; FY2027E reflects this report's assumptions. Market cap of USD 4.41 trillion = 303.42 × 14.53 billion shares. TTM EPS of USD 8.9 is back-solved from the current price and a 34x P/E. The sum-of-the-parts valuation is weighted by gross profit (products USD 31.55 billion, services USD 23.24 billion). Figures labelled "rough calculation/extrapolation/back-solve" should not be cited as company-disclosed values.
+This 12-chapter sell-side report draws FY2026Q3 financials from company statements dated 2026/07/30. FY2026E Q1/Q2 are extrapolated from YoY growth rates, and Q4 uses the midpoint of guidance rather than company disclosures; FY2027E reflects this report's assumptions. Market cap of USD 4.41 trillion = 303.42 × 14.53 billion shares. TTM EPS of USD 8.9 is back-solved from the current price and a 34x P/E. The sum-of-the-parts valuation is weighted by gross profit (products USD 31.55 billion, services USD 23.24 billion). Figures labelled "rough calculation/extrapolation/back-solve" should not be cited as company-disclosed values.
 
 ## Earnings forecast (USD billion, except EPS)
 
@@ -19,7 +19,7 @@ This 12-chapter sell-side report draws FY2026Q3 financials from the company's st
 | Diluted EPS (USD) | 7.46 | 9.06 | 10.00 | Share capital 15.0 → 14.7 → 14.4 billion shares |
 | Dividend per share (USD) | 1.04 | 1.08 | 1.12 | 13 consecutive years of growth |
 
-> FY2025 is on an annual-report basis (revenue RMB 416.16 billion, net profit about RMB 112 billion, diluted share count 15 billion). FY2026E is derived from Q3 actuals and Q4 guidance; FY2027E reflects the assumptions in this report. Buybacks shrink the share count by about −1.9% a year: 15 billion in FY2025, 14.7 billion in FY2026E and 14.4 billion in FY2027E. EPS = net profit ÷ the corresponding share count.
+> FY2025 is on an annual-report basis: revenue of RMB 416.16 billion, net profit of about RMB 112 billion and a diluted share count of 15 billion. FY2026E is derived from Q3 actuals and Q4 guidance, while FY2027E reflects the assumptions in this report. Buybacks shrink the share count by about −1.9% a year, from 15 billion in FY2025 to 14.7 billion in FY2026E and 14.4 billion in FY2027E. EPS = net profit ÷ the corresponding share count.
 
 ## Valuation: three scenarios (anchored on FY2027 EPS)
 
@@ -30,7 +30,7 @@ This 12-chapter sell-side report draws FY2026Q3 financials from the company's st
 | Optimistic | 11.3 | 33x | USD 373 | +23% |
 | Major sell-side (Morgan Stanley / Daiwa) | 10.0–10.4 | 33.5–36x | USD 335–360 | +10%–+19% |
 
-> Apple (AAPL) at USD 303.42 (2026/08/03). Multiples in this report are drawn from the stock's 25–35x trading range over the past five years. Key sell-side references are Morgan Stanley (target price USD 360, FY2027 EPS 10.00, implying 36x) and Daiwa (USD 335, implying 33.5x); neither represents full consensus.
+> Apple (AAPL) at USD 303.42 (2026/08/03). Multiples in this report are drawn from the stock's 25–35x trading range over the past five years. Key sell-side references: Morgan Stanley (target price USD 360, FY2027 EPS 10.00, implying 36x) and Daiwa (USD 335, implying 33.5x); neither represents full consensus.
 
 ## Chapter 1 Company Overview: From Hardware Company to Rent-Collecting Platform
 
@@ -48,7 +48,7 @@ Scale: about 160,000 employees worldwide, about 530 directly operated retail sto
 
 Global smartphone shipments will reach about 1.2 billion units in 2026, up slightly YoY. Apple holds 20% share, Samsung about 19%, Xiaomi about 14%, Transsion about 9%, and OPPO/vivo about 16% combined.No single player exceeds 20%; the structure is "tiered competition" rather than "homogeneous competition."
 
-Industry profit is highly concentrated: Apple takes about 70% of operating profit, Samsung about 20%, and the rest less than 10% (rough estimate).Apple occupies both the brand end and the rent-collection end, while Samsung and Xiaomi mainly earn manufacturing and hardware spreads.
+Industry profit is highly concentrated: Apple takes about 70% of operating profit, Samsung about 20%, and the rest less than 10% (rough estimate).Apple sits at both the brand end and the rent-collection end, while Samsung and Xiaomi mainly earn manufacturing and hardware spreads.
 
 The cost side has entered an upcycle: in early 2026 DRAM contract prices rose 60%–70%, NAND doubled, and prices rose another 15%–20% in the third quarter; TSMC raised prices for advanced processes by 5%–10%.Institutions expect the shortage to persist into 2027, with relief only possible after new production lines come on stream in the second half of 2027.
 
@@ -60,7 +60,7 @@ Relative position versus the S&P 500: Apple has the largest weight (about 7%) an
 
 ## Chapter 3 Business Model: Three-Tier Fee Structure
 
-Layer one, selling hardware: iPhone ASP is roughly USD 1,050, USD 200–300 above comparable Android flagships, and the premium reflects switching costs rather than specs. Hardware gross margin is 40.1%, the lowest of the three layers.
+Layer one, selling hardware: iPhone ASP is roughly USD 1,050, USD 200–300 above comparable Android flagships, a premium that reflects switching costs rather than specs. Hardware gross margin is 40.1%, the lowest of the three layers.
 
 Layer two, collecting annual fees: 1.5 billion paid subscriptions at roughly USD 80 per user per year (rough calculation), with services gross margin of 75.6%. iCloud and AppleCare renewal rates exceed 80%, and marginal cost is close to zero.
 
@@ -122,9 +122,9 @@ One more point on memory's competitive structure: Samsung, SK hynix and Micron t
 
 ## Chapter 8 Risk factors
 
-① Memory costs (already materialised): DRAM up 60%–70%, NAND doubled; gross margin guidance cut to 47%–48%. A further round of increases in 2027 could take gross margin to 45%–46% and EPS down 8%–10%.
+① Memory costs (already materialised): DRAM is up 60%–70% and NAND has doubled, cutting gross margin guidance to 47%–48%. A further round of increases in 2027 could take gross margin to 45%–46% and EPS down 8%–10%.
 
-② Services stall (already materialised): 16%→12.1%, with structural decline in take rates and search placements. A break below 10% would warrant a hardware multiple (below 25x).
+② Services stall (already materialised): Growth has slowed from 16% to 12.1%, with structural decline in take rates and search placements. A break below 10% would warrant a hardware multiple (below 25x).
 
 ③ Regulatory breakup (30% probability): The EU DMA and the US Epic case already require opening external payments. A systemic cut in take rate to 15% would trim EPS 6%–8% and the multiple by 5x.
 
@@ -138,19 +138,19 @@ Geopolitics and tariffs: about 80% of Apple's assembly is in China, with India c
 
 FY2026E revenue RMB 469.0 billion (+12.7%): Q1 about RMB 138.0 billion (+11%), Q2 about RMB 108.7 billion (+14%), Q3 actual RMB 109.417 billion (+16.4%), Q4 about RMB 113.0 billion (+10.3%, midpoint of guidance). Q1/Q2 are derived from YoY growth rates, not company-disclosed figures.
 
-FY2026E net profit RMB 133.3 billion, EPS USD 9.06 (147 billion shares); FY2027E revenue RMB 506.0 billion (+7.9%), net profit RMB 144.4 billion, EPS USD 10.00 (144 billion shares, buybacks about −1.9% per year). Gross margin assumed at 49.0% for FY2026 and 48.0% for FY2027.
+FY2026E net profit RMB 133.3 billion and EPS USD 9.06 on 147 billion shares; FY2027E revenue RMB 506.0 billion (+7.9%), net profit RMB 144.4 billion and EPS USD 10.00 on 144 billion shares, with buybacks of about −1.9% per year. Gross margin assumed at 49.0% for FY2026 and 48.0% for FY2027.
 
-Sensitivity: each 1-point deviation in revenue growth moves EPS by about USD 0.09; each 1-point deviation in gross margin moves EPS by USD 0.27. Gross margin is therefore the more important variable — which is why this report lists it as the primary metric to track.
+Sensitivity: each 1-point deviation in revenue growth moves EPS by about USD 0.09, while each 1-point deviation in gross margin moves EPS by USD 0.27. Gross margin is therefore the more important variable, which is why this report lists it as the primary metric to track.
 
-Risks: if memory prices rise another 30% in 2027, gross margin falls to 45%, FY2027 EPS is about USD 8.6, and 25x that is USD 215. Conversely, if AI monetization succeeds and services return to 15%, EPS is USD 11.3 and 33x that is USD 373.
+Risks: a further 30% rise in memory prices in 2027 would cut gross margin to 45%, leaving FY2027 EPS at about USD 8.6 and 25x that at USD 215. Conversely, if AI monetization succeeds and services return to 15%, EPS is USD 11.3 and 33x that is USD 373.
 
-Quarterly split: Q1 (December quarter) is the largest quarter of the year at about 29% of full-year revenue; Q2 (March quarter) 23%; Q3 (June quarter) 23%; Q4 (September quarter) 25%. The Q1/Q2 figures in this report's FY2026E are derived from YoY growth rates, with ±3% error; do not use them as company-disclosed figures.
+Quarterly split: Q1 (December quarter) is the largest quarter of the year at about 29% of full-year revenue, followed by Q2 (March quarter) at 23%, Q3 (June quarter) at 23% and Q4 (September quarter) at 25%. The Q1/Q2 figures in this report's FY2026E are derived from YoY growth rates, with ±3% error; do not use them as company-disclosed figures.
 
 ## Chapter 10 Valuation: a neutral target price of USD 290
 
 Method: anchor on FY2027 EPS of USD 10.0 and apply the midpoint of the company's 25–35x range over the past five years (29x), giving USD 290. That implies FY2026E P/E of 33.5x and FY2027E P/E of 30.3x, 4% downside from the current price of USD 303.42.
 
-Why not the sell side's 33–35x: that multiple requires "services back to 15% + AI starts charging," and both premises need at least two quarters of validation. Pricing on unverified assumptions swaps research for belief.
+Why not the sell side's 33–35x? That multiple requires "services back to 15% + AI starts charging," and both premises need at least two quarters of validation. Pricing on unverified assumptions swaps research for belief.
 
 Sum-of-the-parts cross-check: gross-profit weighted (products 57.6% × 26x + services 42.4% × 44x) gives 33.6x, in line with the current price. The current price therefore already fully reflects the optimistic "44x services" assumption, with no margin of safety.
 
@@ -174,7 +174,7 @@ Time frame: this report's target price corresponds to 12 months. Extending the h
 
 ## Chapter 12 Appendix: Definitions, Sources and Key Dates
 
-Basis: USD, GAAP, Apple fiscal year (ends September). FY2026Q3 = March–June 2026. Market cap = 303.42 × 14.53bn shares = USD 4.41trn (basic share count; diluted count of 14.71bn implies USD 4.35trn). P/E (TTM) of 34x implies TTM EPS of about USD 8.9, backed out from the current price.
+Basis: USD, GAAP, Apple fiscal year (ends September). FY2026Q3 = March–June 2026. Market cap = 303.42 × 14.53bn shares = USD 4.41trn (basic share count; diluted count of 14.71bn implies USD 4.35trn). A P/E (TTM) of 34x implies TTM EPS of about USD 8.9, backed out from the current price.
 
 Sources: Apple FY2026Q3 results and earnings call (2026/07/30); Wallstreetcn, National Business Daily (2026/07/30–31); Morgan Stanley (2026/08/02, target price USD 360, FY2027 EPS 10.00), Daiwa (2026/07/31, USD 335); Nasdaq daily chart (through 2026/08/03); memory prices from the contract price range in public 2026 reports.
 
@@ -184,8 +184,8 @@ Disclaimer: This report is based on public information and does not constitute i
 
 ## Sources
 
-- Apple FY2026Q3 results (released after the close on 2026/07/30): consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
+- Apple FY2026Q3 results (released after the close on 2026/07/30): the consolidated income statement and segment revenue table show revenue of USD 109.417 billion, net income of USD 29.789 billion and gross margin of 50.1%
 - Apple FY2026Q3 earnings call (2026/07/30): Q4 revenue guidance +9%–11%, FX headwind 2.5pct, supply constraints on memory and other components
 - Wall Street CN: "Apple iPhone Revenue Up 22% Last Quarter, Modestly Ahead of Consensus; Services and China Disappoint" (July 30, 2026); National Business Daily (July 31, 2026)
 - Morgan Stanley cut its target price to USD 360 and FY2027 EPS from 10.39 to 10.00 (2026/08/02); Daiwa raised its target price to USD 335 (2026/07/31)
-- Share price, 52-week range and market cap: Nasdaq daily data as of the August 3, 2026 close; market cap based on 14.53 billion shares
+- Share price, 52-week range and market cap: Nasdaq daily data as of the 3 August 2026 close; market cap on 14.53 billion shares

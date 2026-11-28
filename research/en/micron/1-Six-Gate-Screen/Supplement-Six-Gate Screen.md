@@ -2,25 +2,25 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion (on a rough estimate of 1.13 billion shares)
+- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
-The six-gate score follows the AI Berkshire pre-purchase checklist, with 6 the pass line for each gate. Financials are sourced from Micron's FY26Q3 earnings release and conference call (after market close on 2026/06/24). The 2027 consensus EPS of about USD 166 is back-solved from a market cap of USD 1.22 trillion ÷ P/E 6.5x, consistent with sell-side consensus of about USD 166–169. Normalized EPS is a rough calculation: revenue × gross margin − annual expenses of about USD 7 billion → after tax, on 1.13 billion shares. Share price and 52-week range are from batchdata (2026/09/25 close).
+The six-gate score follows the AI Berkshire pre-purchase checklist, with 6 the pass line for each gate. Financials are from Micron's FY26Q3 earnings release and conference call (after market close on 2026/06/24). The 2027 consensus EPS of about USD 166 is back-solved from a market cap of USD 1.22 trillion ÷ P/E 6.5x, consistent with sell-side consensus of about USD 166–169. Normalized EPS is a rough calculation: revenue × gross margin − annual expenses of about USD 7 billion → after tax, on 1.13 billion shares. Share price and 52-week range are from batchdata (2026/09/25 close).
 
 ## Six-gate quick screen (2026/09/25; close USD 1,082.28; market cap c.USD 1.22 trillion)
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
-| Gate one: circle of competence | Through | 9/10 | DRAM 76% / NAND 24%: a memory maker, pure and simple. The hard part is calling 2027 supply and demand, which decides whether the stock is worth 5x or 15x |
-| Stage two: a good business | Narrowly passed | 6/10 | Three oligopolists with sell-side pricing power and 84.9% gross margin. Yet memory has never strung together three consecutive years of high gross margin, and capital intensity is extreme: FY27 capex guidance above USD 40 billion |
-| Stage three: the moat | Passed | 7/10 | Lowest bit cost of the three, HBM4 12-layer mass production and US domestic capacity are unique assets; but the product is a standard part, so customers can switch suppliers at any time |
-| Stage 4: Management | Through | 8/10 | Bet on HBM counter-cyclically at the 2023 cycle bottom and got it right; the five-year SCA long-term contracts with price floors and ceilings launched in 2026 are the industry's closest thing to a business-model change |
-| Gate 5: Margin of safety | Fails to pass | 3/10 | At an 85% gross margin the multiple is 6.5x on profit; normalised to a 45% gross margin, the current price equates to 24–28x, not 6x |
+| Gate one: circle of competence | Through | 9/10 | DRAM 76% / NAND 24%: a pure-play memory maker. The hard part is calling 2027 supply and demand, which decides whether the stock is worth 5x or 15x |
+| Stage two: a good business | Narrowly passed | 6/10 | Three oligopolists with sell-side pricing power and an 84.9% gross margin. Yet memory has never strung together three consecutive years of high gross margin, and capital intensity is extreme: FY27 capex guidance above USD 40 billion |
+| Stage three: the moat | Passed | 7/10 | Lowest bit cost of the three, with HBM4 12-layer mass production and US domestic capacity as unique assets; but as a standard part, customers can switch suppliers at any time |
+| Stage 4: Management | Through | 8/10 | Bet on HBM counter-cyclically at the 2023 cycle bottom and got it right. The five-year SCA long-term contracts with price floors and ceilings launched in 2026 are the closest thing the industry has to a business-model change |
+| Gate 5: Margin of safety | Fails to pass | 3/10 | At an 85% gross margin the stock trades at 6.5x earnings; normalised to a 45% gross margin, the current price equates to 24–28x, not 6x |
 | Level six: discipline | Does not pass | 4/10 | The buy case rests on "this cycle is different," a claim the financials cannot verify. With the September 30 earnings report a hard test just 5 days away, betting on earnings is not investment discipline |
 | Consensus | Does not pass | 37/60 | One of the best companies at one of the best prices, but late-cycle positioning: hold is fine, adding is not |
 
-> Scoring: 10-point subjective scale; 6 is the pass mark per gate; the composite is the sum of the six gates (60 max). Financials from Micron's FY26Q3 report (released after the close on 2026/06/24); share price from batchdata daily bars (close on 2026/09/25).
+> Scoring: 10-point subjective scale, 6 the pass mark per gate; composite is the sum of the six gates (60 max). Financials from Micron's FY26Q3 report (released after the close on 2026/06/24); share price from batchdata daily bars (close on 2026/09/25).
 
 ## Gate one: the business is understandable, the price is not
 
@@ -28,7 +28,7 @@ Score: 9. Micron's business model in three sentences: buy equipment and build fa
 
 The 1 point deducted sits at the second layer of judgment: buying it is essentially a bet on 2027 DRAM contract prices. No one can see that layer clearly, management included — on the call they said they "can't see when supply will catch up with demand," not "we know what the price will be in 2027." Understanding the business is not the same as understanding the price, and on memory stocks the two must be assessed separately.
 
-## Stage two: just two years of evidence that this is a good business
+## Stage two: only two years of evidence that this is a good business
 
 A marginal pass at 6 points. The bull case is real: global DRAM has consolidated to Samsung, SK hynix, Micron and a single CXMT, and in 2026Q2 those three accounted for 88.7% of industry revenue (TrendForce basis). With three oligopolists and one AI customer buying at any cost, pricing power rests entirely with sellers for now, and gross margin climbed from 39% in FY25Q3 to 84.9%.
 
@@ -66,7 +66,7 @@ Meanwhile the other side of the market is active: on September 22 Michael Burry 
 
 ## Veto items and items to be verified
 
-Veto item: margin of safety. On FY26E net profit of about USD 83 billion, the stock trades at 15x; on 2027 consensus, 6.5x. The entire gap between the two multiples hinges on whether 2027 profit can still grow. That is not a valuation question but a cycle call, and a margin of safety offers no protection on a cycle call—you cannot discount an E that is peaking.- FY27Q1 guidance at the September 30 earnings: whether revenue and EPS land above the roughly USD 35–37 consensus, and whether gross margin peaks near 86%
+Veto item: margin of safety. On FY26E net profit of about USD 83 billion the stock trades at 15x; on 2027 consensus, 6.5x. The entire gap between the two multiples hinges on whether 2027 profit can still grow. That is not a valuation question but a cycle call, and a margin of safety offers no protection on a cycle call—you cannot discount an E that is peaking.- FY27Q1 guidance at the September 30 earnings: do revenue and EPS land above the roughly USD 35–37 consensus, and does gross margin peak near 86%
 
 - SCA coverage: management says long-term agreements carry minimum volumes at minimum prices; can actual coverage rise from roughly 20% of DRAM volume today to 50%
 
@@ -78,10 +78,10 @@ Veto item: margin of safety. On FY26E net profit of about USD 83 billion, the st
 
 ## Sources
 
-- Micron FY2026 Q3 results and earnings call (after the close on 2026/06/24)
+- Micron FY2026 Q3 results and earnings call, after the close on 2026/06/24
 - Chip Insight, "Micron gross margin climbs to 85%; USD 100bn of long-term contracts locked in through 2030" (2026/06/25)
 - TrendForce: Micron fiscal Q3 revenue well above consensus (2026/06/25)
 - Jinshi Data, "After Micron Surged 226%, Wall Street Starts Reworking Its Math" (2026/09/16)
-- Counterpoint Research: Q2 2026 global HBM market share (2026/09/02)
+- Counterpoint Research: global HBM market share, Q2 2026 (2026/09/02)
 - Micron to report FY2026 fourth-quarter results on 2026/09/30 (2026/08/25)
 - Share price vs 52-week range: batchdata daily data (as of the September 25, 2026 close)

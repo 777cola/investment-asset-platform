@@ -6,7 +6,7 @@
 
 ## Notes
 
-Executive shareholding and compensation are drawn from Tencent's 2025 annual report (disclosed April 2026): Pony Ma holds 804,859,700 shares, an 8.82% stake, with compensation of about HKD 48.53 million; Prosus/MIH holds 22.8%. Buybacks: HKD 80 billion in 2025; 50.03 million shares for HKD 24.4 billion in 2026H1, at an average price of HKD 487.7 (HKD 24.4 billion ÷ 50.03 million, rough calculation). Employee and attrition data are taken from the 2025 annual report and remarks at the May 13, 2026 results call. Historical distributions (JD.com in 2022, Meituan in 2023) are per public announcements.
+Executive shareholding and compensation are drawn from Tencent's 2025 annual report (disclosed April 2026). Pony Ma holds 804,859,700 shares, an 8.82% stake, with compensation of about HKD 48.53 million; Prosus/MIH holds 22.8%. On buybacks, Tencent repurchased HKD 80 billion of stock in 2025 and 50.03 million shares for HKD 24.4 billion in 2026H1, at an average price of HKD 487.7 (HKD 24.4 billion ÷ 50.03 million, rough calculation). Employee and attrition data are taken from the 2025 annual report and remarks at the May 13, 2026 results call. Historical distributions (JD.com in 2022, Meituan in 2023) are per public announcements.
 
 ## Key people and governance structure (mid-2026)
 
@@ -15,14 +15,14 @@ Executive shareholding and compensation are drawn from Tencent's 2025 annual rep
 | Ma Huateng | Chairman and Chief Executive Officer | 8.82% (805 million shares) | Approximately HKD 48.53 million | Founded in 1998 with a product and technology background, he rarely gives interviews |
 | Martin Lau | President | Personal shareholding not disclosed | Director compensation is set out in the annual report | Joined from Goldman Sachs in 2005; leads investment and capital allocation; primary respondent on earnings calls |
 | Ren Yuxin | Chief Operating Officer | — | — | Interactive Entertainment and Platform Business Group, de facto head of gaming |
-| Xu Chenye | Chief Information Officer | — | — | Founding team member, with responsibility for technology and information architecture |
+| Xu Chenye | Chief Information Officer | — | — | Founding team member responsible for technology and information architecture |
 | Luo Shuohan | Chief Financial Officer | — | — | Financial and investor relations; gatekeeper of disclosure standards at results briefings |
 | Zhang Xiaolong | President of the WeChat Business Group | — | — | Zhang Xiaolong, Foxmail's founder and the product soul behind WeChat, rarely speaks in public |
 | Yao Shunyu | Chief AI Scientist | — | — | A former OpenAI researcher who joined in 2025 led the July 2026 release of Hy3 |
 
-> Shareholding and compensation data are taken from the 2025 annual report: Pony Ma holds 804,859,700 shares, an 8.82% stake, with compensation of approximately HKD 48.53 million. The company does not disclose shareholding and compensation for other executives item by item, marked "—". Major shareholder Prosus/MIH holds a 22.8% stake, down 1.21 percentage points YoY.
+> Shareholding and compensation data are drawn from the 2025 annual report. Pony Ma holds 804,859,700 shares, an 8.82% stake, with compensation of approximately HKD 48.53 million. The company does not disclose shareholding or compensation for other executives item by item, marked "—". Major shareholder Prosus/MIH holds a 22.8% stake, down 1.21 percentage points YoY.
 
-## Capital allocation: buybacks, dividends and capacity expansion advance on three fronts at once
+## Capital allocation: buybacks, dividends and capacity expansion advance on three fronts
 
 2025: HKD 80 billion of buybacks, final dividend of HKD 5.30 per share (RMB 41.6 billion paid in total, settled in the first half of 2026). First half of 2026: 50.03 million shares repurchased for HKD 24.4 billion, average price HKD 487.7; 21 consecutive trading days of buybacks before the results announcement, totalling about HKD 4.1 billion. Buying steadily at HKD 440–490 is the most direct statement this company can make about its own value.
 
@@ -48,7 +48,7 @@ What does warrant recording is the "flexibility of wording." Martin Lau split th
 
 Net headcount rose by 5,672 in 2025 and attrition fell to 15.9%; Martin Lau stated plainly that there is no major layoff plan. In a year when AI replaces white-collar work, "no layoffs" is a cost choice — what is saved is not wages but organizational trust.
 
-R&D spend was RMB 27.28 billion, up 35% YoY; general and administrative expenses were RMB 38.808 billion, up 22%. All of the incremental spending went to AI. Where these two pools of money went shows incentives tilting toward technology: compute, models and AI product teams received more resources than mature businesses. That also explains why revenue growth in mature businesses is slowing — resources were deliberately redirected.
+R&D spend was RMB 27.28 billion, up 35% YoY, and general and administrative expenses were RMB 38.808 billion, up 22%. All of the incremental spending went to AI. Where these two pools of money went shows incentives tilting toward technology: compute, models and AI product teams received more resources than mature businesses. That also explains why revenue growth in mature businesses is slowing — resources were deliberately redirected.
 
 ## Succession: not a problem within three years, but a problem within five
 

@@ -6,13 +6,13 @@
 
 ## Notes
 
-The four perspectives stand as separate pieces with no reconciliation of their conclusions; the TeamLead page sets out the disagreements and the rulings. All figures tie to the underlying work, and the 2027 EPS is a scenario assumption.
+The four perspectives stand as separate pieces, with no reconciliation of their conclusions; the TeamLead page sets out the disagreements and the rulings. All figures tie to the underlying work, and the 2027 EPS is a scenario assumption.
 
 ## Sources
 
-- ASML Q3 2026 results and earnings call (released October 13, 2026; net sales, gross margin, guidance)
+- ASML Q3 2026 results and earnings call: net sales, gross margin and guidance (released October 13, 2026)
 - ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue of EUR 3.289 billion; China at 23% of net system sales; one-off equity revaluation gain of about EUR 500 million
-- AWP/Alliance News: ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
+- ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
 - China Electronics News, "ASML: Quarterly Sales Hit Record High" (2026/10/13): China at 20% of guidance; EUV and non-EUV growth rates
 
 Zhitong Finance (2026/10/13): EUV system sales EUR 4.1 billion, up 94% YoY

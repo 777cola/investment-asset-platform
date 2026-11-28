@@ -19,7 +19,7 @@ Market caps are approximate as of November 2026 (Alibaba, JD.com and Trip.com on
 | Douyin (unlisted) | — | In-store +30% or so | In-store penetration extremely high | — | Eliminated: Not investable |
 | Trip.com 09961 | About HKD 400 billion | Around +15% | About 25% | Approximately 20x | Eliminated: travel and hotel bookings only |
 
-> Market caps are approximate as of November 2026 and based on each company's Hong Kong or US listing; growth and margin figures reflect the latest publicly reported financials. Ranges for Alibaba, JD.com and Trip.com are estimates in this report. Douyin is unlisted, so no market cap or valuation is given.
+> Market caps are approximate as of November 2026, based on each company's Hong Kong or US listing, with growth and margin figures reflecting the latest publicly reported financials. Ranges for Alibaba, JD.com and Trip.com are estimates in this report. Douyin is unlisted, so no market cap or valuation is given.
 
 ## Screening: three filters eliminate four companies
 
@@ -41,7 +41,7 @@ There is also an incomparable factor: the HKD 80 billion Alibaba allocated in 20
 
 First, it is the only company with both in-store (80% gross margin) and fulfilment (number one in density). Douyin has in-store but no fulfilment; JD has fulfilment but no in-store; Alibaba has both but leads in neither. That combination lets it reprice between the two ends and gives it one more life than rivals.
 
-Second, it is the only company to post both revenue acceleration and a swing to profit in 2026Q3. Revenue rose 21.6% (a three-year high) and net profit reached RMB 2.071 billion, against a loss of RMB 18.632 billion a year earlier. Both came as subsidies tapered — order volume held and costs came in, the two hardest things to achieve at once.
+Second, it is the only company to post both revenue acceleration and a swing to profit in 2026Q3. Revenue rose 21.6%, a three-year high, and net profit reached RMB 2.071 billion against a loss of RMB 18.632 billion a year earlier. Both came as subsidies tapered: order volume held and costs came in — the two hardest things to achieve at once.
 
 Third, it is the only company the market has pushed to 11.5x ex-net-cash. The stock is down 36% from its 52-week high, with market cap at HKD 419 billion; after deducting RMB 120 billion of net cash, the core business is valued at RMB 265.5 billion. This price does not price in "winning"; it prices in "surviving." And Q3 proves it is not merely surviving — it is recovering.
 
@@ -55,9 +55,9 @@ So the final pick is Meituan, but the position cannot be heavy — what the funn
 
 ## Sources
 
-- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026, with revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion
+- Meituan (03690) reported Q3 2026 results after the Hong Kong close on 27 November 2026: revenue of RMB 115.56 billion, net profit of RMB 2.07 billion and adjusted net profit of RMB 1.85 billion.
 - Meituan Q3 2026 earnings call, 27 November 2026, 20:00, with Wang Xing and Chen Shaohui attending
-- Meituan 2026 interim results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
+- Meituan 1H26 results (28 August 2026): Q2 revenue RMB 104.64bn, core local commerce operating profit RMB 5.67bn
 - Meituan 2025 annual report: full-year revenue RMB 364.85 billion, net loss RMB 23.355 billion, operating loss RMB 17 billion
-- Share price: HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
+- Share price HKD 67.85 at the 27 November 2026 close (+8.21%); 52-week range HKD 61.45–106.10
 - <p class='txt'>Food-delivery order-volume share: 20.0, per Goldman Sachs research (March 2026, cited by Jiemian News; data as of February 2026), not company-disclosed</p>

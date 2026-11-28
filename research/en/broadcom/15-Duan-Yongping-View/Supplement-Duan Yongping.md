@@ -2,7 +2,7 @@
 
 - Research date：2026/10/02
 - Price：355.14 USD
-- Market cap：About USD 1.69 trillion (rough estimate on 4.77 billion shares)
+- Market cap：Roughly USD 1.69 trillion (based on 4.77 billion shares)
 
 ## Notes
 
@@ -10,9 +10,9 @@ This module re-examines Broadcom against the investment principles Duan Yongping
 
 ## Q: Is this a good business?
 
-Good — and good because customers cannot switch away from what it sells.
+Good — and good precisely because customers cannot switch away from what it sells.
 
-A custom chip takes two years to go from architecture to mass production, and the customer's models, software stack and data-center layout are all designed around that chip. Switching suppliers means redoing two years of engineering. In China this is called "locking in"; in the US it is called "sticky." The essence is the same: customers do not lack the will to switch, they lack the means.
+A custom chip takes two years to move from architecture to mass production, and the customer's models, software stack and data-center layout are all built around that chip. Switching suppliers means redoing two years of engineering. In China this is called "locking in"; in the US it is called "sticky." The essence is the same: customers do not lack the will to switch, they lack the means.
 
 Gross margin 75%, net margin 55% — better than almost any manufacturer I have seen. It does not need to build fabs or buy equipment; the capacity is TSMC's, the depreciation is TSMC's. This is my favorite kind of business: asset-light, high-margin, customers cannot run away.
 
@@ -28,7 +28,7 @@ When I buy a company, I like to ask what it will earn money from in ten years. B
 
 ## Q: Can you understand it?
 
-The business itself is understandable, apart from one piece I cannot figure out.
+The business is understandable, apart from one piece I cannot figure out.
 
 The understandable part: where revenue comes from (design fees plus chip payments), why gross margins are high (it sells IP, not capacity), why customers cannot switch (two years of engineering), and who the competitors are (Marvell, MediaTek, Nvidia).
 
@@ -38,19 +38,19 @@ Fail to understand one piece and you fail to understand the whole company, becau
 
 ## Q: At what price would you buy?
 
-I'd start looking below USD 300 and pull the trigger below 280.
+I would start looking below USD 300 and pull the trigger below 280.
 
 Do the math: on FY27 consensus EPS of USD 19.38, USD 355 is 18.3x, USD 300 is 15.5x and USD 280 is 14.4x. Buying a company with AI revenue doubling and 73% gross margins at 15x — even in the worst case, with AI revenue reaching only USD 85 billion and EPS of USD 15 — still leaves USD 20 of earnings as a floor, so downside from here is limited.
 
-It's not that 18x is uninvestable; it's that I won't buy into a piece of the story I don't understand. A 20% discount is the margin of safety — that's the rule I set for myself.
+It is not that 18x is uninvestable; it is that I will not buy into a piece of the story I do not understand. A 20% discount is the margin of safety — that is the rule I set for myself.
 
-I'd change that rule on one condition only: the company spells out the terms of its financing platform. Once that's clear, I'd buy at 18x too.
+I would change that rule on one condition only: the company spells out the terms of its financing platform. Once that is clear, I would buy at 18x too.
 
 ## Q: What is the biggest fear?
 
 The biggest fear is not customers cutting orders but "guarantees coming back onto the balance sheet."
 
-Order cuts are a business cycle that can reverse next year; guarantees coming back onto the balance sheet are capital losses that cannot. A company that loses USD 50 billion on customer guarantees would need five years of free cash flow to make it whole—five years in which it cannot buy back stock, pay dividends or make acquisitions.For shareholders, this is not "a slightly weaker quarter" but "a smaller principal."
+Order cuts are cyclical and can reverse next year; guarantees coming back onto the balance sheet are capital losses that cannot. A company that loses USD 50 billion on customer guarantees would need five years of free cash flow to make itself whole—five years in which it cannot buy back stock, pay dividends or make acquisitions.For shareholders, this is not "a slightly weaker quarter" but "a smaller principal."
 
 The second fear is gross margin. At 73% now, a fall to 68% in two years would signal that the company no longer has pricing power with its customers—and at that point 18x is expensive.
 
@@ -70,5 +70,5 @@ So my move now is to put it on the watchlist and read the financials once a quar
 - Yicai: Broadcom guides AI revenue to double for a second straight fiscal year, yet the stock closed lower (2026/09/03)
 - Sinolink Securities reiterates Buy on Broadcom (2026/09/04)
 - Understanding the AI Era: "Broadcom's AI Chip Orders Surge, So Why Does the Stock Keep Falling" (2026/09/16)
-- Securities Star, "Revenue Surges 86%, AI Revenue Up 221%, So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
+- Securities Star, "Revenue Surges 86%, AI Revenue Up 221% — So Why Did Broadcom Still Plunge After Hours" (2026/09/02)
 - Share price vs. 52-week range: batchdata daily data (as of the October 2, 2026 close)

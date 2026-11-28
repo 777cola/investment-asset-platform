@@ -6,15 +6,15 @@
 
 ## Notes
 
-This module frames an analysis around the investment principles Duan Yongping has stated publicly; it is not his own view, and the Q&A format is a writing device. Financial figures are from Netflix's 2026Q3 earnings report and full-year guidance; the share price of USD 65.85 and 52-week high of USD 109.35 are on the post-10-for-1-split basis effective 2025/11/17. The US viewing shares of 7.8% (Netflix) and 14% (YouTube) are third-party audience-measurement figures (October 2026).
+This module frames its analysis around the investment principles Duan Yongping has stated publicly; the views expressed are not his, and the Q&A format is a writing device. Financial figures come from Netflix's 2026Q3 earnings report and full-year guidance. The share price of USD 65.85 and 52-week high of USD 109.35 are on the post-10-for-1-split basis effective 2025/11/17. The US viewing shares of 7.8% (Netflix) and 14% (YouTube) are third-party audience-measurement figures (October 2026).
 
 ## Q: Is this a good business?
 
-Good. Good in three ways. First, cash comes in before it goes out—no receivables. Second, content costs are fixed and spread thinner as users grow—that is how Netflix gets to a 31.5% operating margin. Third, it can raise prices. It raised prices once in 2026 and churn fell YoY, which shows users are not comparing prices but comparing "what do I watch at night without it."
+Good. Good in three ways. First, cash comes in before it goes out—no receivables. Second, content costs are fixed and spread thinner as users grow, which is how Netflix gets to a 31.5% operating margin. Third, it can raise prices: it did so once in 2026 and churn fell YoY, which shows users are not comparing prices but comparing "what do I watch at night without it."
 
-But to be clear about what is "not good": content spending cannot stop. Apple can halt R&D for a year and still be Apple; if Netflix halts content spending for a year, subscribers fall the next year. So a large chunk of its free cash flow is maintenance capex and cannot all be counted as shareholder money.
+To be clear about what is "not good": content spending cannot stop. Apple can halt R&D for a year and still be Apple; if Netflix halts content spending for a year, subscribers fall the next year. A large chunk of its free cash flow is therefore maintenance capex and cannot all be counted as shareholder money.
 
-In one sentence: a good business, but a good business that "must keep running," not one that "collects rent lying down." That distinction sets the valuation ceiling—18 to 22 times is reasonable; above 30 times is a bet it can win without running.
+In one sentence: a good business, but one that "must keep running," not one that "collects rent lying down." That distinction sets the valuation ceiling—18 to 22 times is reasonable; above 30 times is a bet it can win without running.
 
 ## Q: Will it still be around in ten years?
 
@@ -26,7 +26,7 @@ I cannot answer that judgment definitively. So my approach is: buy on the assump
 
 ## Q: Can I figure it out?
 
-Easy to understand. This business does not require a view on semiconductors or monetary policy. It requires judging two things: whether people still watch TV, and whether they are willing to pay every month. Both are observable by anyone.
+Easy to understand. This business requires no view on semiconductors or monetary policy. It requires judging two things: whether people still watch TV, and whether they are willing to pay every month. Both are observable by anyone.
 
 What is not understandable is "content" — you cannot predict what the next hit will be. That does not affect the judgment, because Netflix does not survive on a single hit; it runs a probability game of "50 shows a year, two or three will break out." The larger the scale, the more stable the odds.
 
@@ -34,7 +34,7 @@ What is genuinely hard to understand is the "ad tech stack" and "sports rights p
 
 ## Q: At what price to buy?
 
-Buy a little at USD 65.85, add below USD 55 and build to a full position near USD 45. Each of the three levels maps to a different kind of "certainty."
+Buy a little at USD 65.85, add below USD 55 and build to a full position near USD 45. Each level corresponds to a different kind of "certainty."
 
 USD 65.85 equates to 18x 2026E P/E (21x excluding one-off gains) and a 4.4% free cash flow yield.At that price the market already values Netflix as a mature media company and pays nothing for growth.If you believe it can still grow 10%, that is cheap.
 
@@ -54,9 +54,9 @@ The second fear is "spending to buy growth for growth's sake" — sports rights 
 
 ## Sources
 
-- Netflix Q3 2026 earnings and shareholder letter (released after the US close on October 20, 2026)
+- Netflix Q3 2026 results and shareholder letter, released after the US close on October 20, 2026
 - Netflix Q3 2026 earnings call transcript (2026/10/20)
-- Zhitong Finance: Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut (2026/10/21)
-- Netflix 10-for-1 stock split: board approval 2025/10/30, record date 2025/11/10, effective 2025/11/17 (TheStreet, Nasdaq)
+- Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut
+- Netflix 10-for-1 stock split: board approval 2025/10/30; record date 2025/11/10; effective 2025/11/17 (TheStreet, Nasdaq)
 - Netflix layoffs and restructuring: co-CEOs' internal memo, 2026/10/13, cutting roughly 6% of staff (nearly 1,000 people), per AP and SETN
-- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all on a post-split basis
+- Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all post-split

@@ -6,22 +6,22 @@
 
 ## Notes
 
-Share prices and dates are taken from the 2026/08/14 closing market snapshot (62-trading-day series). The single-day moves of +10.5% on 6/2 (436.0 → 481.6), -7.0% on 7/22 (474.0 → 440.6) and -4.46% on 8/13 (461.6 → 441.0) are all calculated from the series and are consistent with public reports. Event sources: buyback (public reports, 10 consecutive days from 5/18, averaging about HKD 500 million per day), Goldman Sachs research report (6/11), Hy3 launch (2026/07/06), mutual fund Q2 report reduction of RMB 18.737 billion (disclosed 7/21), Q2 results (after market close on 2026/08/12). The valuation breakdown is a rough calculation based on P/E (TTM) changes, not a precise attribution.
+Share prices and dates are taken from the 2026/08/14 closing market snapshot (62-trading-day series). The single-day moves — +10.5% on 6/2 (436.0 → 481.6), -7.0% on 7/22 (474.0 → 440.6) and -4.46% on 8/13 (461.6 → 441.0) — are all derived from the series and are consistent with public reports. Event sources: buyback (public reports; 10 consecutive days from 5/18, averaging about HKD 500 million per day), Goldman Sachs research report (6/11), Hy3 launch (2026/07/06), mutual fund Q2 reduction of RMB 18.737 billion (disclosed 7/21), Q2 results (after market close on 2026/08/12). The valuation breakdown is a rough calculation based on P/E (TTM) changes rather than a precise attribution.
 
 ## Key events and share-price reactions over the past three months
 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
 | 5/18–6/1 | 10 consecutive trading days of buybacks, averaging roughly HKD 500 million per day | 2 June: +10.5% (436.0 → 481.6), market cap back above RMB 4trn | Funding signal, amplified by sentiment |
-| 6/11 | Goldman Sachs: down 27% YTD, trading at about 12x 2026E, "valuation bottoming out", target price HKD 700 | The stock has not stopped falling, hitting 411.8 on 6/26 | Sell-side view, not a signal |
+| 6/11 | Goldman Sachs: down 27% YTD and trading at about 12x 2026E; "valuation bottoming out"; target price HKD 700 | The stock has not stopped falling, hitting 411.8 on 6/26 | Sell-side view, not a signal |
 | 6/22–6/26 | Global AI and semiconductor selloff; southbound funds retreat | Fell to 52-week low of 411.8 (-35% from high) | Sector noise |
-| 7/6 | Hunyuan Hy3 official release, open-sourced (295B/21B, 256K) | July 6 up 4.8% (431.2 → 452.0) | Signal: model capability externally validated for the first time |
-| 7/21 | Public fund Q2 reports: Tencent cut by RMB 18.74 billion, the largest in the market | July 22 down 7.0% (474.0 → 440.6) | Signal: domestic funds are losing pricing power |
+| 7/6 | Hunyuan Hy3 official release, open-sourced (295B/21B, 256K) | July 6 up 4.8% (431.2 → 452.0) | Model capability externally validated for the first time |
+| 7/21 | Public fund Q2 reports: Tencent saw the largest market-wide cut, at RMB 18.74 billion | July 22 down 7.0% (474.0 → 440.6) | Signal: domestic funds are losing pricing power |
 | 7/31–8/5 | Up 6 consecutive trading days, cumulative +10.91% | August 5 close 492.2 | Pre-earnings positioning, noise |
 | 8/12 | Q2 results: revenue beats consensus, but FCF -RMB 13.8 billion | August 13 down 4.46% to close at 441.0 | Signal: cash flow is the new pricing anchor |
-| 8/13 | Tencent has lost its status as the highest-market-cap Chinese stock after ChangXin Memory Technologies (about RMB 3.5 trillion) overtook it by market cap | August 14 close 440.0 (-0.23%) | Sentiment, with no fundamental meaning |
+| 8/13 | Tencent is no longer the largest Chinese stock by market cap, with ChangXin Memory Technologies (about RMB 3.5 trillion) overtaking it. | August 14 close 440.0 (-0.23%) | Sentiment, with no fundamental meaning |
 
-> Share prices are actual closing prices from the market snapshot at the close on 2026/08/14. Events and dates are drawn from public reports (buyback, Goldman Sachs research, Hy3 launch, mutual fund reduction, Q2 results). Nature classifications reflect analyst judgment.
+> Share prices are actual closes from the market snapshot at 2026/08/14. Events and dates are drawn from public reports (buyback, Goldman Sachs research, Hy3 launch, mutual fund reduction, Q2 results). Nature classifications reflect analyst judgment.
 
 ## Path: three declines, two failed rebounds
 
@@ -31,7 +31,7 @@ Second decline: mid-June to 6/26, from 481.6 to 411.8, down 14.5%, on a global A
 
 Third decline: public fund reduction disclosures on 7/21, with a 7.0% drop on 7/22 alone, followed by a further 4.46% fall on 8/13 after the 8/12 results. This time it is a fundamental event, not sentiment.
 
-## Real signal one: Hy3 launch, capabilities externally validated
+## Real signal one: the Hy3 launch, with capabilities validated externally
 
 On July 6, Tencent released and open-sourced the official version of its Hunyuan Hy3 model: 295B total parameters, 21B activated, 256K context, API priced at RMB 0.25 per million tokens, with adaptation for a domestic compute card (Moore Threads MTT S5000) completed the same day. This is Yao Shunyu's first deliverable since joining Tencent, and the first time the market can assess Tencent's model capabilities using third-party data.
 
@@ -39,7 +39,7 @@ Why it matters: before this, "Tencent is behind in AI" was a judgment that could
 
 ## Real signal two: public funds cut holdings by RMB 18.7 billion as pricing power shifts
 
-Public mutual funds completed their Q2 disclosures on July 21, and Tencent topped the table for market-value reduction, with RMB 18.737 billion sold. The stock fell 7.0% the next day to close at 440.6. The move reflected not fundamentals but who was pricing the stock.
+Public mutual funds wrapped up their Q2 disclosures on July 21, and Tencent topped the table for market-value reduction, with RMB 18.737 billion sold. The stock fell 7.0% the next day to close at 440.6. The move reflected not fundamentals but who was pricing the stock.
 
 With domestic mutual funds selling, marginal pricing power shifted to foreign investors and southbound retail — and foreign investors were underweight China internet in 2026. That explains the fall despite decent results: no one was bearish; there was simply no buyer. For judging near-term moves, this signal is more useful than any financial statement figure.
 
@@ -47,7 +47,7 @@ With domestic mutual funds selling, marginal pricing power shifted to foreign in
 
 August 12 earnings: revenue RMB 204.785 billion, +11% and above consensus, gross margin 57.8% (+1pct), advertising +22%, domestic games +17% — all good news. But free cash flow came in at -RMB 13.8 billion, Tencent's first negative quarter in years. The stock fell 4.46% the next day.
 
-The market's reaction was blunt: no more talk of growth, only cash flow. That means the valuation anchor has shifted from P/E to FCF. In a quarter of negative FCF, any P/E is illusory — which is why buying at 13x P/E did not produce a rally.
+The market's reaction was blunt: growth is no longer the story — cash flow is. The valuation anchor has shifted from P/E to FCF. In a quarter of negative FCF, any P/E is illusory, which is why buying at 13x P/E did not produce a rally.
 
 The opportunity lies on the other side: once FCF turns positive, the anchor shifts back, and the re-rating will happen quickly.
 
@@ -69,7 +69,7 @@ That is the entire basis for our "Buy": the problem sits on the valuation side, 
 
 All three signals share one trait: they either change cash flow (FCF in the financials) or change pricing power (public fund selling, the capability re-rating driven by Hy3). The five noise items share the opposite: they change neither.
 
-On that standard, the +10.5% move on 6/2, though the largest and most eye-catching, changed neither cash flow nor pricing power, so it was noise. The -4.46% move on 8/13, by contrast, was modest in size but shifted the market's judgment on whether Tencent is still a cash cow, so it was a signal.Magnitude does not equal information content — the most common mistake when reading unusual moves.
+By that standard, the +10.5% move on 6/2 was the largest and most eye-catching, yet it changed neither cash flow nor pricing power, so it was noise. The -4.46% move on 8/13 was modest in size but shifted the market's judgment on whether Tencent is still a cash cow, so it was a signal.Magnitude does not equal information content — the most common mistake when reading unusual moves.
 
 ## Sources
 

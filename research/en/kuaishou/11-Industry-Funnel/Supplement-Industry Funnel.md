@@ -6,7 +6,7 @@
 
 ## Notes
 
-The funnel is a qualitative screen; we do not estimate financials for unlisted companies. Kuaishou figures are drawn from its 2026Q2 results announcement (revenue RMB 35.535 billion, adjusted net profit RMB 3.913 billion, DAU 412 million) and the 2026/10/12 close (HKD 29.26, market cap HKD 126.7 billion, P/E 10.5x). EV of RMB 91.8 billion = market cap of RMB 116 billion (converted to RMB) less net cash of RMB 24.27 billion. Tencent's 30x P/E is an order-of-magnitude reference, not a precise figure.
+The funnel is a qualitative screen; we do not model financials for unlisted companies. Kuaishou figures are taken from its 2026Q2 results announcement (revenue RMB 35.535 billion, adjusted net profit RMB 3.913 billion, DAU 412 million) and the 2026/10/12 close (HKD 29.26, market cap HKD 126.7 billion, P/E 10.5x). EV of RMB 91.8 billion = market cap of RMB 116 billion (converted to RMB) less net cash of RMB 24.27 billion. Tencent's 30x P/E is an order-of-magnitude reference, not a precise figure.
 
 ## Short-video player funnel (October 2026)
 
@@ -19,7 +19,7 @@ The funnel is a qualitative screen; we do not estimate financials for unlisted c
 | Hongguo Short Drama (ByteDance) | Within ByteDance, not separately disclosed | Free short dramas, part one | High growth (qualitative) | Loss-making for share gains | No public market pricing |
 | Bilibili | Dual-listed in the US and Hong Kong | MAU around 300 million, with DAU below Kuaishou's | Advertising grows faster than Kuaishou | Thin profit or break-even | Valuation above Kuaishou |
 
-> Kuaishou figures are drawn from its Q2 2026 results announcement and the 12 October 2026 close. Peer companies are described qualitatively, with no unverified financials cited (unlisted or not separately disclosed). Qualitative views on growth and profitability rest on each company's public disclosures and industry reports from September–October 2026, including 9.0.
+> Kuaishou figures are taken from its Q2 2026 results announcement and the 12 October 2026 close. Peers are described qualitatively, with no unverified financials cited (unlisted or not separately disclosed). Qualitative views on growth and profitability rest on each company's public disclosures and industry reports from September–October 2026, including 9.0.
 
 ## First-round screen: can it be bought
 
@@ -33,7 +33,7 @@ That leaves Kuaishou: the only Hong Kong-listed pure play on short video, livest
 
 Side by side, the three investable names stack up as follows: Kuaishou revenue +1.4%, adjusted net profit -30.3%; Bilibili's advertising grows faster but net margin is near zero; Tencent's Video Accounts grows fast but is diluted by the parent's size.
 
-On "growth + profitability," none of the three passes. On "cash flow + valuation," Tencent ranks first, Kuaishou second, Bilibili worst. On "pure sector beta," Kuaishou ranks first.
+None of the three passes on "growth + profitability." On "cash flow + valuation," Tencent ranks first, Kuaishou second and Bilibili worst; on "pure sector beta," Kuaishou ranks first.
 
 Hence the awkwardness of the funnel: Kuaishou ranks first on no single dimension. It is simply irreplaceable on "purity."
 
@@ -47,7 +47,7 @@ The funnel's conclusion: "No better choice" does not equal "a good choice." If i
 
 ## A note beyond the funnel: why valuation is not the first screen
 
-Many investors screen on valuation first, keeping only the lowest P/E names. That order is wrong: low-valuation companies are often cheap precisely because their business is deteriorating. Kuaishou is a case in point. Its 10.5x TTM P/E looks low among Hong Kong internet stocks, yet its forward 12.9x is higher than Tencent's and higher than Bilibili's.
+Many investors screen on valuation first, keeping only the lowest P/E names. That order is wrong: low-valuation companies are often cheap precisely because their business is deteriorating. Kuaishou is a case in point: its 10.5x TTM P/E looks low among Hong Kong internet stocks, yet its forward 12.9x is higher than Tencent's and higher than Bilibili's.
 
 The correct order is to ask first whether you can buy it (accessibility), then whether the business is improving or deteriorating (trend), and only then about price. Kuaishou's funnel stalls at step two—it is buyable, but should not be bought while the trend is down, no matter how cheap. The same order explains why "low valuation + high dividend yield" screens often conceal a pile of declining companies.
 
@@ -59,7 +59,7 @@ If Kuaishou is the only name you can buy, treat it as an option: size it small, 
 
 ## Sources
 
-- Kuaishou Technology: Q2 and Interim 2026 Results Announcement (2026/08/18, kuaishou.gcs-web.com)
+- Kuaishou Technology: 2026 Q2 and Interim Results Announcement (2026/08/18, kuaishou.gcs-web.com)
 - CMS: Kuaishou-W Q2 2026 review (2026/08/23) — segment revenue and margins
 - Daily Economic News: Kling AI revenue up more than 200% (August 23, 2026; R&D and Kling data)
 - Kuaishou announcement: Beijing Keling capital increase and share expansion at a post-money valuation of about USD 18 billion (2026/07/02)

@@ -6,7 +6,7 @@
 
 ## Notes
 
-Share-price reactions are based on exchange daily quotes (A-share 688981, H-share 00981); Hong Kong markets were closed on 5/25, so the H-share reaction uses the intraday high of HKD 93.00 on 5/26. Event dates: RMB 40.6 billion approval 2026/05/11, Q1 results 2026/05/14, price-hike report 2026/05/20, Huawei speech 2026/05/25, restructuring completion 2026/07/08-09, UBS research note 2026/08/09. Q2 results, disclosed on 2026/08/13, are not cited in this report.
+Share-price reactions use exchange daily quotes (A-share 688981, H-share 00981). Hong Kong markets were closed on 5/25, so the H-share reaction is based on the intraday high of HKD 93.00 on 5/26. Event dates: RMB 40.6 billion approval, 2026/05/11; Q1 results, 2026/05/14; price-hike report, 2026/05/20; Huawei speech, 2026/05/25; restructuring completion, 2026/07/08-09; UBS research note, 2026/08/09. Q2 results, disclosed on 2026/08/13, are not cited in this report.
 
 ## Key events and share-price reactions over the past three months
 
@@ -14,20 +14,20 @@ Share-price reactions are based on exchange daily quotes (A-share 688981, H-shar
 |---|---|---|---|---|
 | 05/11 | SSE review clears SMIC's RMB 40.6 billion purchase of the 49% stake in SMIC North | +1.84% | +4.43% | Signal (capital allocation) |
 | 05/15 | SMIC 1Q results (after the close on 5/14): revenue +11.5%, gross margin 20.1%; 2Q guidance +14%–16% QoQ | +0.95% | -0.49% | Signals, but already priced in |
-| 05/20 | Media reports confirm AI is absorbing mature-node capacity; domestic foundries start raising prices and adding capacity | +12.62% | +9.71% | Signal (price-hike confirmation) |
+| 05/20 | Media reports confirm AI demand is absorbing mature-node capacity, with domestic foundries beginning to raise prices and add capacity | +12.62% | +9.71% | Signal (price-hike confirmation) |
 | 05/25 | Huawei unveils "Tao's Law" at ISCAS 2026, pitching time scaling as a replacement for geometric scaling | +18.78% | 05/26 +5.70%, intraday high of HKD 93.0 | Sentiment (tech narrative) |
-| 07/09 | SMIC completed its RMB 40.6 billion restructuring and has implemented price increases of roughly 10% on selected capacity | +13.74%, closing at RMB 173 (52-week high) | +10.22% | Signal + sentiment |
-| 07/17 | Global AI boom narrative weakens; semiconductor sector sells off across the board | -7.85% | -9.97% | Noise (sector) |
-| 07/30 | Chip stocks sold off across the board, with Hua Hong down over 8% and SMIC off more than 6% | -6.04% | -7.74% | Noise (sector) |
+| 07/09 | SMIC has completed its RMB 40.6 billion restructuring and raised prices by roughly 10% on selected capacity | +13.74%, closing at RMB 173 (52-week high) | +10.22% | Signal + sentiment |
+| 07/17 | Global AI boom narrative weakens as semiconductor sector sells off across the board | -7.85% | -9.97% | Noise (sector) |
+| 07/30 | Chip stocks sold off across the board, with Hua Hong down over 8% and SMIC off more than 6%. | -6.04% | -7.74% | Noise (sector) |
 
-> Share-price reaction is measured close-to-close on the day: A-shares 688981, H-shares 00981. As 25 May was a Hong Kong market holiday (Buddha's Birthday), the H-share reaction is taken from 26 May. Data are sourced from exchange daily quotes.
+> Share-price reaction is measured close-to-close on the day: A-shares 688981, H-shares 00981. With 25 May a Hong Kong market holiday (Buddha's Birthday), the H-share reaction is taken from 26 May. Data are sourced from exchange daily quotes.
 
 ## From 173 to 126: what the 47 yuan drop represents
 
 | Composition | Magnitude | Note |
 |---|---|---|
 | A/H premium narrows | Approximately -RMB 10 | The premium fell from above 160% in early July to 121% |
-| Sector valuation de-rating | Approximately -RMB 25 | The semiconductor index pulled back over the same period, with Hua Hong and Cambricon selling off in tandem |
+| Sector valuation de-rating | Approximately -RMB 25 | The semiconductor index pulled back over the same period, with Hua Hong and Cambricon selling off in tandem. |
 | Earnings expectations unchanged | 0 | Q1 already reported, Q2 guidance unchanged, no new fundamental information |
 | Total | -47 yuan (-27%) | Valuation drove all of it; fundamentals drove none. |
 
@@ -41,9 +41,9 @@ Consolidation is a real signal. The RMB 40.6 billion acquisition of the remainin
 
 The narrative is sentiment. On May 25 Huawei unveiled the "Tao Law," proposing logic folding and time scaling in place of geometric scaling and claiming the equivalent of 1.4nm within five years. SMIC's A-share rose 18.78% that day; its H-share hit HKD 93 intraday the next day. The speech brought SMIC not one new order, but it gave the market a story that SMIC can bypass EUV.
 
-## None of the three selloffs was company-specific, so the moves are noise
+## None of the three selloffs was company-specific; the moves are noise
 
-A-shares fell -7.85% and H-shares -9.97% on 17 July, -6.04% / -7.74% on 30 July and -6.04% on 3 August. All three selloffs had one thing in common: no company-specific bad news. The drivers were cooling in the global AI trade and profit-taking in semiconductors. Hua Hong fell 11.9% and over 8% over the same period, with Cambricon and Montage down in tandem.
+A-shares fell -7.85% and H-shares -9.97% on 17 July, -6.04% / -7.74% on 30 July and -6.04% on 3 August. All three selloffs shared one feature: no company-specific bad news. The drivers were a cooling global AI trade and profit-taking in semiconductors. Hua Hong fell 11.9% and over 8% over the same period, with Cambricon and Montage down in tandem.
 
 On 9 August UBS upgraded the H-shares from Neutral to Buy and raised its target price from HKD 76 to HKD 96.2 — the only positive sell-side report in three months. The market's response: A-shares fell -1.75% and H-shares -1.05% on 10 August, with volume shrinking to 42.8 million shares against a July peak of 250 million. The report generated no buying, which tells us that whoever wanted to buy has already bought.
 
@@ -63,7 +63,7 @@ One more practical observation: volume in this rally clustered in late May and e
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
-- UBS upgrades SMIC H-shares to Buy with a target price of HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK (closed at HKD 66.20 on 2026/08/10)
+- UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
+- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
-- Q2 results announcement date: the company is scheduled to report on 2026/08/13; this report does not cite its data
+- Q2 results due 2026/08/13; this report does not cite the company's data

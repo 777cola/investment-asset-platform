@@ -6,7 +6,7 @@
 
 ## Notes
 
-Metric definitions: ROE = annualised H1 net profit of KRW 237.4 trillion ÷ net assets of approximately KRW 996 trillion (back-solved from 1.8x PB), a rough calculation; gross and net margin from the 2026Q2 consolidated statements; net cash reflects the company's long-standing absence of net interest-bearing debt and H1 2026 net profit of KRW 118.7 trillion; operating cash flow ratio is a rough calculation (net profit + depreciation and amortisation), not separately disclosed in the quarterly flash report; the 2023Q2 semiconductor loss of KRW 4.36 trillion reflects segment disclosure at the time. Threshold values are set by this framework, not by industry standards.
+Metric definitions: ROE = annualised H1 net profit of KRW 237.4 trillion ÷ net assets of approximately KRW 996 trillion (back-solved from 1.8x PB); a rough calculation. Gross and net margin are taken from the 2026Q2 consolidated statements. Net cash reflects the company's long-standing absence of net interest-bearing debt and H1 2026 net profit of KRW 118.7 trillion. The operating cash flow ratio is a rough calculation (net profit + depreciation and amortisation) and is not separately disclosed in the quarterly flash report. The 2023Q2 semiconductor loss of KRW 4.36 trillion reflects segment disclosure at the time. Threshold values are set by this framework, not by industry standards.
 
 ## Seven hard metrics (2026Q2 data; ROE annualised for 1H)
 
@@ -16,11 +16,11 @@ Metric definitions: ROE = annualised H1 net profit of KRW 237.4 trillion ÷ net 
 | Gross margin | 69.6% (34.2% in Q2 2025) | ≥40% | Through |
 | Net margin | 41.8% (net profit RMB 7.162 trillion) | ≥10% | Passed |
 | Net debt/equity | Net cash (no net interest-bearing debt) | ≤0 | Through |
-| Operating cash flow/net profit | Above approximately 1.0 (adding back depreciation and amortisation; rough estimate) | ≥0.8 | Through |
+| Operating cash flow/net profit | Above roughly 1.0x (adding back D&A; rough estimate) | ≥0.8 | Through |
 | Interest coverage | Not applicable: net interest income is positive | ≥8x | Through |
 | Profit stability | 2023Q2 semiconductors -RMB 4.36 trillion → 2026Q2 +RMB 89.2 trillion | Peak-to-valley ratio ≤5x | Fails to pass |
 
-> Basis: ROE uses annualised 1H net profit (118.7×2 = RMB 237.4trn) divided by net assets back-solved from 1.8x P/B; operating cash flow is not separately disclosed in the quarterly flash report and is approximated as net profit plus depreciation and amortisation, marked "rough estimate"; interest coverage is not applicable given the company's net cash position.
+> Basis: ROE uses annualised 1H net profit (118.7×2 = RMB 237.4trn) divided by net assets back-solved from 1.8x P/B. Operating cash flow is not separately disclosed in the quarterly flash report and is approximated as net profit plus depreciation and amortisation, marked "rough estimate". Interest coverage is not applicable given the company's net cash position.
 
 ## What do the six approvals show
 
@@ -32,7 +32,7 @@ The negative screen therefore concludes clearly: this is not a company that need
 
 ## The only one that fails: profit stability
 
-Samsung's semiconductor division posted an operating loss of KRW 4.36 trillion in Q2 2023 — one of the ugliest single-quarter figures in the company's history. Three years later, in Q2 2026, the same division earned KRW 89.2 trillion. The peak-to-trough ratio exceeds 20x, failing any standard of "stability."
+Samsung's semiconductor division posted an operating loss of KRW 4.36 trillion in Q2 2023 — one of the ugliest single-quarter figures in its history. Three years later, in Q2 2026, the same division earned KRW 89.2 trillion. The peak-to-trough ratio exceeds 20x, failing any standard of "stability."
 
 Why this is not fatal: the loss year reflected industry-wide prices falling below cost, not an operating failure. Samsung's DRAM share did not slip, its technology node did not fall behind, its customers did not leave; the price cycle simply hit bottom. Rejecting the stock on "profit stability" is equivalent to rejecting the entire memory industry on the grounds that "no cycles are allowed."
 
@@ -46,15 +46,15 @@ What truly warrants caution is a different combination: all seven criteria passe
 
 ## Actions after weeding out the weak
 
-Six of seven criteria passed, so move to the next layer: is it worth buying, and at what price. Negative screening answers neither question; valuation and cycle position do. The only conclusion negative screening delivers is this: it is worth spending time on.
+Six of seven criteria passed, so move to the next layer: is it worth buying, and at what price? Negative screening answers neither question; valuation and cycle position do. The only conclusion negative screening delivers is this: it is worth spending time on.
 
-Operationally, that means: allow it to take 3%–5% of the portfolio and allow adding on declines (it is not a value trap), but do not take a heavy position just because "the P/E is only 7.5x" (the denominator is unsustainable). That is the difference between "flagging" and "eliminating".
+Operationally, that means sizing it at 3%–5% of the portfolio and adding on declines (it is not a value trap), but not taking a heavy position simply because "the P/E is only 7.5x" (the denominator is unsustainable). That is the difference between "flagging" and "eliminating".
 
 ## Sources
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

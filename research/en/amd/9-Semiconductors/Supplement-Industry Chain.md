@@ -6,17 +6,17 @@
 
 ## Notes
 
-Value distribution is a rough estimate derived from the 2026 mid-year GB300/Helios-class rack bill of materials; it is not an official teardown and is intended only to illustrate magnitude. Gross margin figures are drawn from public disclosures or industry estimates for TSMC 2026Q2, NVIDIA FY2027Q1, AMD 2026Q2 and Hon Hai 2026Q2 (6.12%). The three-year capex figures sum public guidance from the four North American cloud providers (Microsoft, Amazon, Google, Meta), with 2026 on a start-of-year guidance basis.
+Value distribution is a rough estimate derived from the 2026 mid-year GB300/Helios-class rack bill of materials, not an official teardown, and is intended only to illustrate magnitude. Gross margin figures come from public disclosures or industry estimates for TSMC 2026Q2, NVIDIA FY2027Q1, AMD 2026Q2 and Hon Hai 2026Q2 (6.12%). The three-year capex figures sum public guidance from the four North American cloud providers (Microsoft, Amazon, Google, Meta), with 2026 on a start-of-year guidance basis.
 
 ## Value distribution across the semiconductor supply chain (AI compute segment)
 
 | Segment | Representative companies | Gross margin | Bargaining power | Explanation |
 |---|---|---|---|---|
-| EDA and IP | Synopsys, Cadence, Arm | 80%+ | Extremely high | Design is mission-critical, priced per seat, and has no substitute for customers |
+| EDA and IP | Synopsys, Cadence, Arm | 80%+ | Extremely high | Design is mission-critical, priced per seat and has no substitute for customers |
 | Equipment | ASML, Applied Materials, Lam Research, KLA | 45%–50% | High | EUV sole supplier, 18-month lead time |
 | Materials and silicon wafers | Shin-Etsu, SUMCO, Shanghai Silicon | 25%–35% | Mid | Highly cyclical; prices track supply and demand |
 | Wafer foundry | TSMC, Samsung, Intel Foundry | TSMC 58% | High | N2 and CoWoS are hard bottlenecks |
-| HBM | SK hynix, Samsung, Micron | 50%–60% | High | Supply will fall short of demand in 2026, with price increases extending into 2027 |
+| HBM | SK hynix, Samsung, Micron | 50%–60% | High | Supply will fall short of demand in 2026, and price increases will extend into 2027 |
 | Substrates and packaging & testing | Ibiden, Unimicron, ASE, Tongfu | 20%–30% | Mid-to-low | ABF substrate shortage, OSAT competition intense |
 | Chip design (Fabless) | NVIDIA, AMD, Broadcom, Marvell | NVIDIA 75%, AMD 56% | Divergence | Standard-setters earn a premium; followers compete on value for money |
 | Complete vehicles and ODMs | Hon Hai, Quanta, Wistron, Dell | 5%–8% | Low | Assembly: scale and delivery times |
@@ -26,15 +26,15 @@ Value distribution is a rough estimate derived from the 2026 mid-year GB300/Heli
 
 ## Stuck at the 1.8 million mark, with gross margin at just 56%
 
-Value distribution in AI racks is highly concentrated. A rough build based on the mid-2026 bill of materials: 72 GPUs at about USD 1.8 million (USD 25,000 per card), HBM USD 450,000, network switching USD 240,000, CPU USD 150,000, power and cooling USD 120,000, assembly USD 90,000 and the rest USD 150,000, for a total of about USD 3 million. The GPU slot captures 60% of the value, and AMD sits in that slot.
+Value distribution in AI racks is highly concentrated. A rough build off the mid-2026 bill of materials: 72 GPUs at about USD 1.8 million (USD 25,000 per card), HBM USD 450,000, network switching USD 240,000, CPU USD 150,000, power and cooling USD 120,000, assembly USD 90,000 and the rest USD 150,000, for a total of about USD 3 million. The GPU slot captures 60% of the value, and AMD sits in that slot.
 
-Positions within that slot, however, differ. Nvidia sells "GPU + NVLink + Spectrum networking + full rack," with software and services carrying a 15%–20% premium per rack; AMD sells "GPU + in-house rack (Helios)," giving software away and relying on OEMs for services.Within the same 60% of value, Nvidia earns 75% gross margin and AMD 56%; the 19-point gap is the price of "systems."
+Positioning within that slot, however, differs. Nvidia sells "GPU + NVLink + Spectrum networking + full rack," with software and services carrying a 15%–20% premium per rack; AMD sells "GPU + in-house rack (Helios)," giving software away and relying on OEMs for services.Within the same 60% of value, Nvidia earns 75% gross margin and AMD 56%; the 19-point gap is the price of "systems."
 
 Upstream constraints are tougher still. TSMC prioritises N2 capacity for Apple and Nvidia; CoWoS capacity for 2026 is fully booked, with Nvidia taking 60% and AMD 20%; HBM4 capacity at all three suppliers is likewise booked through 2027. Much of AMD's USD 808 million in capex is prepayment for this capacity.It cannot lock down entire production lines the way Nvidia does; it can only queue.
 
 ## Bargaining power: strong at both ends, weak in the middle
 
-AMD is a mid-tier customer to its upstream suppliers. It accounts for 8%–10% of TSMC's revenue, ranking third behind Apple and Nvidia, and ranks second among SK hynix's HBM customers. That position secures capacity but not pricing: TSMC is raising prices 5%–10% in 2026 and AMD has no choice but to accept.
+AMD is a mid-tier customer to its upstream suppliers, accounting for 8%–10% of TSMC's revenue — third behind Apple and Nvidia — and ranking second among SK hynix's HBM customers. That position secures capacity but not pricing: TSMC is raising prices 5%–10% in 2026 and AMD has no choice but to accept.
 
 Downstream, AMD is a backup supplier. Cloud providers' procurement rules require a second source, but how much share to allocate is their call. OpenAI's 6GW agreement looks like a big order but is in fact payment upon delivery progress—if yields fall short, the money does not arrive.
 
@@ -60,4 +60,4 @@ A simple summing of profit along the chain: for a USD 3 million rack, upstream (
 - AMD Q2 2026 earnings call (2026/08/04): Q3 guidance USD 13 billion ±300 million; data centre revenue to double in 2027; EPS target above USD 20
 - Jiwei: AMD Q2 revenue up 50% YoY; Su Zifeng expects data centre business to double by 2027 (2026/08/05); Dongdu AI Shidai (2026/08/05)
 - NVIDIA FY2027Q1 results (2026/05/20): revenue USD 81.615 billion; data center USD 75.2 billion; GAAP gross margin 74.9%
-- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap based on roughly 1.66 billion shares
+- stockanalysis.com/stocks/amd/financials/ (quarterly income statement); share price and 52-week range as of the August 7, 2026 close; market cap on roughly 1.66 billion shares

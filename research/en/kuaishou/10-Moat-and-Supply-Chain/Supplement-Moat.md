@@ -12,25 +12,25 @@ The moat score is an analyst subjective rating, weighted 30% network, 25% conten
 
 | Dimension | Rating | Based on | Trend |
 |---|---|---|---|
-| Network effects | 6/10 | 412 million DAU and 797 million MAU confirm the two-sided network, though DAU grew just 0.8% YoY as expansion stalled | Flat |
-| Content ecosystem | 6/10 | Short-drama supply up 5x in six months, alongside Laotie culture and livestream supply; content, however, is portable, and Hongguo is poaching talent with revenue-sharing | Downward |
+| Network effects | 6/10 | 412 million DAU and 797 million MAU confirm the two-sided network, though DAU grew just 0.8% YoY as user expansion stalled | Flat |
+| Content ecosystem | 6/10 | Short-drama supply has risen 5x in six months, alongside Laotie culture and livestream supply. Content, however, is portable, and Hongguo is poaching talent with revenue-sharing | Downward |
 | Cost advantage | 4/10 | Bandwidth and algorithms have scale effects, but content revenue-sharing is a variable cost that scale does not dilute | Downward |
 | Switching costs | 3/10 | Users can switch at zero cost, and advertisers can reallocate budgets by changing a single backend parameter | Flat (low) |
-| Licensing and compliance | 5/10 | Complete online audio-visual, livestreaming and payment licences raise the entry threshold for new entrants, but present no barrier to existing rivals | Flat |
+| Licensing and compliance | 5/10 | A full set of online audio-visual, livestreaming and payment licences raises the bar for new entrants but poses no barrier to incumbents | Flat |
 
-> The score is an analyst subjective rating based on the 2026Q2 results announcement and publicly available industry information. Weighted 4.9 = 6×0.3 + 6×0.25 + 4×0.2 + 3×0.15 + 5×0.1.
+> The score is an analyst's subjective rating based on the 2026Q2 results announcement and publicly available industry information. Weighted 4.9 = 6×0.3 + 6×0.25 + 4×0.2 + 3×0.15 + 5×0.1.
 
 ## Competitive comparison (October 2026, qualitative)
 
 | Competitor | Main battlefield | Advantages over Kuaishou | The damage to Kuaishou |
 |---|---|---|---|
 | Douyin (ByteDance) | Short video + e-commerce + AI video | User time spent, merchant ecosystem, Seedance model, cash-flow depth | Full-spectrum squeeze: advertising and e-commerce divert traffic on two fronts |
-| WeChat Channels | Social video + livestreaming | Social graph, private-domain conversion and WeChat's 1.3 billion MAU | Capturing brand advertising and older users |
+| WeChat Channels | Social video + livestreaming | Social graph, private-domain conversion and WeChat's 1.3bn MAU | Capturing brand advertising and older users |
 | Hongguo Short Drama (ByteDance) | Free short dramas | Content supply and revenue-share incentives, free-to-read model | Directly capture usage time and short-drama creators |
 | Xiaohongshu | Seeding + search | High-ticket female users, seeding conversion rate | Capturing Kuaishou's brand budgets |
 | Bilibili | Mid-to-long-form video / younger users | Community stickiness, creator ecosystem | Diverting young creators and brand budgets |
 
-> Qualitative comparison only, no financial data. Based on each company's public disclosures and industry reports from September–October 2026. Rating: 9.0.
+> Qualitative comparison only; no financial data. Based on each company's public disclosures and industry reports from September–October 2026. Rating: 9.0
 
 ## Position in the value chain: wholesaling attention, retailing it to advertisers
 
@@ -42,7 +42,7 @@ Its only heavy-asset investment is algorithms and compute. This was once a moat 
 
 ## Moat by item: none of the five is widening
 
-Network effect 6/10. The two-sided creator-consumer network holds, and 412 million DAU is a hard asset. But network effects cut both ways: creators follow the users. Douyin has more of them, so creators go to Douyin; Hongguo pays a higher revenue share, so short-drama teams go to Hongguo. Kuaishou's network is playing defence, not offence.
+Network effect 6/10. The two-sided creator-consumer network holds, and 412 million DAU is a hard asset. But network effects cut both ways: creators follow the users. Douyin has more users, so creators go to Douyin; Hongguo pays a higher revenue share, so short-drama teams go to Hongguo. Kuaishou's network is playing defence, not offence.
 
 Content ecosystem 6/10. The laotie culture, short-drama supply and livestream supply are each distinctive — above all the "authenticity" of lower-tier markets, a tone Douyin cannot replicate. But tone is not a moat: users can watch two apps at once.
 
@@ -70,7 +70,7 @@ Yet this moat monetises least efficiently: the ad revenue a trust relationship c
 
 ## Sources
 
-- Kuaishou Technology: Q2 and Interim 2026 Results Announcement (2026/08/18, kuaishou.gcs-web.com)
+- Kuaishou Technology: 2026 Q2 and Interim Results Announcement (2026/08/18, kuaishou.gcs-web.com)
 - CMS: Kuaishou-W Q2 2026 review (2026/08/23) — segment revenue and margins
 - Daily Economic News: Kling AI revenue up more than 200% (August 23, 2026; R&D and Kling data)
 - Kuaishou announcement: Beijing Keling capital increase and share expansion at a post-money valuation of about USD 18 billion (2026/07/02)

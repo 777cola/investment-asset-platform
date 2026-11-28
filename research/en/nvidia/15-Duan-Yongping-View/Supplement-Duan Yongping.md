@@ -13,13 +13,13 @@ This article follows a Duan Yongping Q&A format; the views expressed are inferen
 | Question | Answer | One-line rationale |
 |---|---|---|
 | Is this a good business? | Very good | 75% gross margin, 8.7% expense ratio, customers queue up and pay upfront |
-| Will it still be around in ten years? | Most likely yes, but the form will change | Compute demand persists, but the model may shift from "selling GPUs" to "selling racks + collecting rent" |
+| Will it still be around in ten years? | Most likely yes, but the form will change | Compute demand remains intact, but the model may shift from "selling GPUs" to "selling racks + collecting rent" |
 | Can you understand it? | The core business is understandable; the off-balance-sheet items are not | RMB 108.5 billion guarantee has only a cap, no structure |
 | At what price to buy | Below USD 180 | At 12x FY2028, no need to believe the guidance |
 | What is there to fear most? | Customers have no money. | 1/4 FY27 revenue hinges on balance-sheet support |
-| How should the position be sized? | 5%, cap 8% | Good company plus unquantifiable off-balance-sheet exposure equals a limited position |
+| How should the position be sized? | 5%, cap 8% | A good company with unquantifiable off-balance-sheet exposure warrants only a limited position |
 
-> This table is compiled by this report in the public Q&A style of Duan Yongping. The views are inferences drawn by this report and do not represent Duan Yongping's own comments on Nvidia.
+> This table is compiled by this report in Duan Yongping's public Q&A style. The views are inferences drawn by this report and do not represent Duan Yongping's own comments on Nvidia.
 
 ## Q: Is this a good business?
 
@@ -39,7 +39,7 @@ Will AI compute demand still exist in ten years? Yes. "Intelligence" is now pric
 
 But Nvidia in ten years may not be the Nvidia of today. Three changes have already begun. First, from selling chips to selling racks (Vera Rubin ships as complete racks; customers buy an "AI factory," not a GPU). Second, from selling hardware to collecting rent (the USD 50 billion financing platform, with guaranteed payments in exchange for a share of revenue). Third, from a GPU company to a CPU + networking + LPU company (Vera CPU, Spectrum-X, Groq LPX).
 
-All three changes are right, but each one makes the company more complex. The companies I like are those still doing the same thing ten years later — Apple is like that, Moutai is like that. What Nvidia does ten years from now will be very different from today.
+All three moves are right, but each one makes the company more complex. The companies I like are those still doing the same thing ten years later — Apple is like that, Moutai is like that. What Nvidia does ten years from now will be very different from today.
 
 ## Q: Can you understand it?
 
@@ -77,7 +77,7 @@ That is why I give 5% and not 10%. It is not distrust of the company, it is dist
 
 Answer: hold — don't add, don't sell.
 
-Hold, because demand, supply and ecosystem are all intact; selling an asset with a 75% gross margin and 106% growth needs a stronger reason than buying it.
+Hold, because demand, supply and the ecosystem are all intact; selling an asset with a 75% gross margin and 106% growth needs a stronger reason than buying it.
 
 Don't add, because USD 220 equates to 15x FY2028 and 19x FY2028 free cash flow; that price already discounts the good news, plus an extra premium for "believing the guidance."
 
@@ -90,6 +90,6 @@ So here it is: hold 5%, add to 8% below USD 180, cut to 3% if receivables days e
 - NVIDIA FY2027 Q2 results and business update (released after the US close on 2026/08/26)
 - Jiemian News, "NVIDIA FY2027 Q2: The AI Capex Cycle Has Not Peaked, but It Has Become More Expensive" (2026/08/27)
 - AAStocks earnings snapshot (2026/08/26): Q2 revenue USD 96.2 billion, adjusted EPS USD 2.22, gross margin 75%
-- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion; data center USD 75.2 billion
+- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion, data center USD 75.2 billion
 - Share price vs 52-week range: daily data as of the August 31, 2026 close (52-week high USD 235.74, low USD 165.17)
 - Total shares 24.15 billion; market cap per financecharts.com and market data terminals (late August 2026)

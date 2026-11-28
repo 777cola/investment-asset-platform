@@ -6,11 +6,11 @@
 
 ## Notes
 
-This module comprises eight in-depth, long-form articles of 900–1,300 words each. Data sources: Samsung Electronics 2026Q2 results and press release (2026/07/30); TrendForce 2Q26 DRAM industry revenue (2026/09/07); Counterpoint 2026Q2 HBM share (2026/09/02); SK hynix 2026Q1 results; Micron FY26Q3; TSMC 2026Q2; batchdata daily (through 2026/09/21).
+This module comprises eight long-form articles of 900–1,300 words each. Sources: Samsung Electronics 2026Q2 results and press release (2026/07/30); TrendForce 2Q26 DRAM industry revenue (2026/09/07); Counterpoint 2026Q2 HBM share (2026/09/02); SK hynix 2026Q1 results; Micron FY26Q3; TSMC 2026Q2; batchdata daily (through 2026/09/21).
 
-Estimation notes: 2026Q1 operating profit of KRW 57.4 trillion (backed out from +756.1% YoY), net profit of KRW 47.1 trillion (first half less Q2), net assets of KRW 996 trillion (backed out from 1.8x PB) and net assets per share of KRW 152,800. Gross margin attribution (price 30pct / mix 5pct / cost 0) is estimated in this report.
+Estimation notes: 2026Q1 operating profit of KRW 57.4 trillion (backed out from +756.1% YoY), net profit of KRW 47.1 trillion (1H less Q2), net assets of KRW 996 trillion (backed out from 1.8x P/B) and net assets per share of KRW 152,800. The gross margin attribution (price 30pct / mix 5pct / cost 0) is our estimate.
 
-Historical data (2017–2018 gross margin peak, 2022 drawdown of 40%, 2023Q2 semiconductor loss of KRW 4.36 trillion) are from public filings and market retrospectives.
+Historical data (2017–2018 gross margin peak, the 2022 drawdown of 40%, the 2023Q2 semiconductor loss of KRW 4.36 trillion) are from public filings and market retrospectives.
 
 ## How to read the eight articles
 
@@ -24,7 +24,7 @@ The writing perspective stops at September 21, 2026 and excludes the Q3 financia
 
 - Samsung Electronics Q2 2026 results and press release (2026/07/30)
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
-- TrendForce: 2Q26 DRAM industry revenue up 59.5% QoQ (2026/09/07)
+- TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
 - Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
 - Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)

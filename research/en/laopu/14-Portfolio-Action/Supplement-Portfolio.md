@@ -6,7 +6,7 @@
 
 ## Notes
 
-Position sizes are a share of the equity portfolio, with a 5% single-name cap. Correlation data for January–July 2026: Laopu −46.2%, Mixue −44.7% (Gold Axe / Securities Times coverage, 2026/07–08); Pop Mart also fell over the period. The correlation between the gold price and peers is a qualitative judgement, not a quantified regression. The three price levels map to the m04 valuation: HKD 222 / 352 / 595.
+Position sizes are a share of the equity portfolio, with a 5% single-name cap. Correlation data for January–July 2026: Laopu −46.2%, Mixue −44.7% (Gold Axe / Securities Times coverage, 2026/07–08); Pop Mart also fell over the period. The correlation between the gold price and peers is a qualitative judgement rather than a quantified regression. The three price levels map to the m04 valuation: HKD 222 / 352 / 595.
 
 ## Positioning recommendations (by scenario)
 
@@ -18,19 +18,19 @@ Position sizes are a share of the equity portfolio, with a 5% single-name cap. C
 | Gold price flat + same-store sales turn positive | Share price HKD 300–350 | 3% | Buy verified certainty, not cheapness |
 | Thesis falsified: two consecutive quarters of negative same-store growth | Any falsification condition triggered | 0%, liquidated | The logic does not hold; no further discussion of price. |
 
-> Position sizing is measured as a share of the equity portfolio, not of total assets. We cap single positions at 5% given the small free float and high volatility. Trigger conditions match the falsification and upgrade conditions in m13.
+> Position sizing is measured as a share of the equity portfolio, not of total assets. Given the small free float and high volatility, we cap single positions at 5%. Trigger conditions match the falsification and upgrade conditions in m13.
 
 ## Why it must be 0 now: three numbers
 
-First number: 4%. That is the upside from the current HKD 337 to HKD 352 in the neutral scenario — the market has already priced in "flat gold prices, slowing growth", so there is no mispricing.
+First number: 4%. That is the upside from the current HKD 337 to HKD 352 in the neutral scenario — the market has already priced in "flat gold prices, slowing growth", leaving no mispricing.
 
-Second number: 34%. That is the downside to HKD 222 in the bear case. The trigger needs only a further 15% fall in the gold price (4,300 → 3,600 USD), and that has already happened once, in the first half of 2026 (5,419 → 4,000).
+Second number: 34%. That is the downside to HKD 222 in the bear case. The trigger requires only a further 15% fall in the gold price (4,300 → 3,600 USD), and that has already happened once, in the first half of 2026 (5,419 → 4,000).
 
 Third number: 3.4%. That is the expected return weighted at 40/40/20 probabilities. Taking on 34% downside risk for a 3.4% expected return — this is not investing, it is gambling.
 
 ## Positioning discipline: adding, trimming, stop-loss
 
-Add to position: on two conditions only. First, price: the stock falls below HKD 250 with no falsification condition triggered. Second, data: same-store sales turn positive and inventory turnover falls back below 250 days, in which case price can be ignored. Do not conflate the two — a cheap price is no substitute for data validation.
+Add to position: on two conditions only. First, price: the stock falls below HKD 250 without any falsification condition triggered. Second, data: same-store sales turn positive and inventory turnover falls back below 250 days — in which case price can be ignored. Do not conflate the two: a cheap price is no substitute for data validation.
 
 Trim position: the stock returns above HKD 500 (corresponding to RMB 5.7 billion in 2027, over 15x), or gross margin falls below 37% and inventory turnover exceeds 320 days — cut to less than half.
 
@@ -50,9 +50,9 @@ One more easily overlooked correlation: correlation with Hong Kong liquidity. La
 
 ## Sources
 
-- Laopu Gold 2026 interim results announcement (2026/08/24, HKEX disclosure)
-- Laopu Gold 2026 Interim Report: inventory and cash flow data (disclosed 22 September 2026)
+- Laopu Gold 2026 interim results announcement (24 August 2026, HKEX disclosure)
+- Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
-- Zhitong Finance: Gold surges more than 4% in a single session; Laopu rebounds (2026/10/09)
+- Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
 - Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

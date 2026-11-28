@@ -6,7 +6,7 @@
 
 ## Notes
 
-Share-price reaction is measured on the close of the event day or the next trading day, using Taiwan Stock Exchange daily data; the calculation is rough and serves only to characterise the event. Interval decline = (309 − 239.5)/309 = 22.5%. Event classification reflects this framework's judgment, the criterion being "whether it changes gross margin or free cash flow expectations." The iPhone 18 launch date and Hon Hai's assembly share are drawn from public reports; the share was not verified item by item, so no specific percentage is cited.
+Share-price reaction is measured on the close of the event day or the next trading day using Taiwan Stock Exchange daily data; the calculation is rough and serves only to characterise the event. Interval decline = (309 − 239.5)/309 = 22.5%. Event classification reflects this framework's judgment, the criterion being "whether it changes gross margin or free cash flow expectations." The iPhone 18 launch date and Hon Hai's assembly share are drawn from public reports; the share was not verified item by item, so no specific percentage is cited.
 
 ## Key events and share price reactions, past three months
 
@@ -14,19 +14,19 @@ Share-price reaction is measured on the close of the event day or the next tradi
 |---|---|---|---|
 | 2026/07/06 | June revenue out; Q2 revenue TWD 2,525.9bn, +41% YoY | -1.5% | Noise: revenue in line, no incremental information |
 | 2026/07/15 | Foreign report cuts gross margin assumption, keeps target price | -2.2% | Sell-side views on gross margin are starting to diverge — a weak signal |
-| 2026/08/12 | Q2 earnings call: gross margin 6.12%, EPS 4.27; Q3 guidance points to double-digit QoQ growth | -4.5% | Gross margin came in below consensus, putting full-year EPS assumptions under pressure |
-| 2026/08/28 | TrendForce lifts 2027 NVL72 rack output value forecast to +214% | +2.8% | Upward revision to industry output does not change Hon Hai's gross margin |
+| 2026/08/12 | Q2 earnings call: gross margin 6.12%, EPS 4.27. Q3 guidance points to double-digit QoQ growth | -4.5% | Gross margin missed consensus, putting full-year EPS assumptions under pressure |
+| 2026/08/28 | TrendForce raises 2027 NVL72 rack output value forecast to +214% | +2.8% | An upward revision to industry output does not change Hon Hai's gross margin |
 | 2026/09/10 | Apple unveils iPhone 18, Foxconn the largest assembler | +0.5% | Noise: smartphone business no longer a share-price driver |
 | 2026/09/22 | Texas AI rack capacity plan announced; capex raised | -2.0% | Signal: the market is repricing the cash cost of expansion |
-| 2026/10/05 | September revenue hit TWD 1 trillion 158.6 billion, surpassing TWD 1 trillion for the first time; Q3 +47.1% | -1.8% | Signal: good news priced in, focus shifts to gross margin |
+| 2026/10/05 | September revenue reached TWD 1 trillion 158.6 billion, topping TWD 1 trillion for the first time; Q3 +47.1% | -1.8% | Signal: good news priced in, focus shifts to gross margin |
 
-> Share-price reaction is measured close-to-close on the event day or the next trading day (TWSE daily data; approximate, intended only to gauge the nature of the reaction, not for precise attribution). The event date is the announcement or report date. Over the period the share price fell from its 52-week high of TWD 309 to TWD 239.5, a drawdown of 22.5%.
+> Share-price reaction is measured close-to-close on the event day or the next trading day, using TWSE daily data; the measure is approximate and intended only to gauge the nature of the reaction, not for precise attribution. The event date is the announcement or report date. Over the period the share price fell from its 52-week high of TWD 309 to TWD 239.5, a drawdown of 22.5%.
 
 ## First, split the seven items into two categories
 
-Only one classification criterion matters: whether an event changes expectations for "gross margin" or "free cash flow." What changes them is signal; what does not is noise. By this standard, only 3 of the 7 items are signal, and all three point in the same direction—margins are deteriorating.
+Only one classification criterion matters: whether an event changes expectations for gross margin or free cash flow. What moves them is signal; what does not is noise. On this standard, only 3 of the 7 items are signal, and all three point the same way—margins are deteriorating.
 
-The four noise items are noise because they change "scale" without changing "unit profit": revenue meeting targets, the upward revision to industry output value, the new Apple model, and minor foreign broker target-price tweaks. Scale contributes almost nothing to Hon Hai's valuation, because its valuation ceiling is set by gross margin (see Part 4). The market responded to the upward revision in industry output value with a 2.8% gain, and to the 0.21 percentage point decline in gross margin with a 4.5% drop—this asymmetry is itself information.
+The other four are noise because they change scale without changing unit profit: revenue hitting targets, the upward revision to industry output value, the new Apple model and minor foreign broker target-price tweaks. Scale contributes almost nothing to Hon Hai's valuation, because gross margin sets the ceiling (see Part 4). The market took the upward revision to industry output value as a 2.8% gain and the 0.21pp decline in gross margin as a 4.5% drop—that asymmetry is itself information.
 
 ## Signal one: that 4.5% drop on the earnings call
 
@@ -36,9 +36,9 @@ Management spoke of "product mix improvement in the second half" but gave no gro
 
 ## Signal two: capex is being recalculated
 
-The US Texas capacity plan, announced on September 22, sent the stock down 2.0%. The logic is straightforward: spreading expansion across four locations lifts depreciation from 2027, with no sign of gross margin improvement. The market is starting to reclassify "expansion" from a growth story to a cost story.
+The US Texas capacity plan announced on September 22 sent the stock down 2.0%. The logic is simple: spreading expansion across four locations lifts depreciation from 2027, with no sign of gross margin improvement. The market is starting to reclassify "expansion" from a growth story to a cost story.
 
-That shift matters. In 2024–2025 every Hon Hai expansion announcement lifted the stock; from the second half of 2026, the same news sends it lower. The dividing line was the Q2 results — once gross margin was shown not to improve with scale, capex turned from "investment" into "burden".
+That shift matters. In 2024–2025 every Hon Hai expansion announcement lifted the stock; from the second half of 2026, the same news sends it lower. The Q2 results marked the dividing line: once gross margin was shown not to improve with scale, capex turned from "investment" into "burden".
 
 ## Signal three: the -1.8% move on the day it broke the trillion mark
 
@@ -48,7 +48,7 @@ The reason is not complicated: the trillion mark was already flagged in the Q3 o
 
 ## Why noise is noise: three counterexamples
 
-TrendForce raised its 2027 rack output value forecast by +214%, and the stock rose 2.8%. For Hon Hai that number cuts both ways: orders are still there, but so is tighter component supply and steeper price increases—negative for gross margin. The market only read the first half of the sentence.
+TrendForce lifted its 2027 rack output value forecast by +214%, and the stock rose 2.8%. For Hon Hai that number cuts both ways: orders are still there, but so is tighter component supply and steeper price increases—negative for gross margin. The market only read the first half of the sentence.
 
 Apple unveiled the iPhone 18, with Hon Hai as the largest assembler, and the stock rose 0.5%. Handsets will account for less than 30% of revenue in 2026 and carry a lower gross margin than cloud networking; the segment is no longer a stock-price driver. This is a classic "news-relevance illusion."
 

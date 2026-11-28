@@ -13,14 +13,14 @@ Seven thresholds define the framework: ROE ≥15%; gross margin ≥20% and not d
 | Indicator | Hon Hai figures | Threshold | Determination |
 |---|---|---|---|
 | ROE (last three years) | ~9% (2025), ~12% (2026E, rough estimate) | ≥15% | However |
-| Gross margin and its trend | 6.12%, down 0.21pct YoY, its second consecutive quarterly decline | ≥20% and no decline | However |
+| Gross margin and its trend | 6.12%, down 0.21pct YoY — a second consecutive quarterly decline | ≥20% and no decline | However |
 | Operating margin | 3.75% | ≥8% | However |
 | Net profit growth vs revenue growth | Net profit +35%, revenue +41% | Net profit growth ≥ revenue growth | However |
 | Free cash flow | H1 2026 negative (working capital tied up) | Positive for three consecutive years | However |
-| Interest coverage and net debt ratio | Interest coverage of about 10x and net debt of roughly 15% (our estimate) | ≥8x, <50% | Through |
-| Shareholder return discipline | Payout ratio of about 55%, with no cash capital increase in the past five years | ≥40%, no frequent capital increases | Through |
+| Interest coverage and net debt ratio | Interest coverage of about 10x, with net debt at roughly 15% (our estimate) | ≥8x, <50% | Through |
+| Shareholder return discipline | A payout ratio of about 55%, with no cash capital increase in the past five years | ≥40%, no frequent capital increases | Through |
 
-> Sources: Q2 2026 financial report; 2025 annual report; foreign brokerage financial model (October 2026). ROE, interest coverage and net debt ratio are our rough calculations from disclosed figures using basic arithmetic; the company does not publish them item by item. FCF is a directional judgment based on net profit less capex and the increase in working capital; the earnings call did not break out the amount separately.
+> Sources: Q2 2026 financial report; 2025 annual report; foreign brokerage financial model (October 2026). ROE, interest coverage and net debt ratio are our rough calculations from disclosed figures using basic arithmetic; the company does not disclose them line by line. FCF is a directional estimate based on net profit less capex and the increase in working capital; management did not break out the figure separately on the earnings call.
 
 ## Only two passed — don't rush to write off the company
 
@@ -30,7 +30,7 @@ The distinction matters. With a fraudulent company, the better the statements lo
 
 ## Three of the five misses are structural, two cyclical
 
-A 6.12% gross margin, a 3.75% operating margin and net profit growing slower than revenue are all structural. In a buy-parts-and-assemble business, the gross margin ceiling is set by how much processing fee customers will pay, not by how hard Foxconn tries. Revenue +41% alongside gross margin -0.21pct in 2026 is the company admitting it cannot pass through costs. Expecting it to hit a 20% gross margin next year is like expecting Nvidia to sell it GPUs at cost.
+A 6.12% gross margin, a 3.75% operating margin and net profit growing slower than revenue are structural, not cyclical. In a buy-parts-and-assemble business, the gross margin ceiling is set by how much processing fee customers will pay, not by how hard Foxconn tries. Revenue +41% alongside gross margin -0.21pct in 2026 is the company admitting it cannot pass through costs. Expecting it to hit a 20% gross margin next year is like expecting Nvidia to sell it GPUs at cost.
 
 Negative free cash flow and an ROE of only 9%–12% reflect the cycle and expansion combined. AI racks carry high unit prices and long component lead times, so doubling revenue inevitably inflates receivables and inventory in tandem, while capacity is being added in four locations, front-loading capex. Both have room to recover once capex slows in 2027, but that recovery hinges on orders holding up — back to that uncontrollable assumption.
 
@@ -42,9 +42,9 @@ TSMC's 30% ROE rests on a 50% gross margin; Hon Hai's 9% rests on 1.4x turnover.
 
 ## But is it fatal? Fatal for "holding", not for "trading"
 
-If the aim is to own a business for ten years without watching it, these five criteria alone are disqualifying: a 2.37% net margin leaves no room to absorb upstream price increases, and with 2026 DRAM contract prices up 60%–70% and NAND more than 100%, every increase passes straight through to the income statement. Shareholders have no buffer — only scale and efficiency.
+For anyone aiming to own a business for ten years without watching it, these five criteria alone are disqualifying: a 2.37% net margin leaves no room to absorb upstream price increases, and with 2026 DRAM contract prices up 60%–70% and NAND more than 100%, every increase passes straight through to the income statement. Shareholders have no buffer — only scale and efficiency.
 
-If the aim is instead to make money from a single cycle, failing them is not disqualifying, because when it is cheap it is genuinely cheap. At the 2019 and 2022 lows Hon Hai traded near 8x P/E, then re-rated to 12–14x over the following two years. The right classification for this kind of asset is "cyclical": the entry point is set by PB and P/E percentiles, not by seven hard metrics. The working paper's "Watch" rating simply acknowledges that it is now neither in the buy zone nor in the elimination zone.
+For anyone instead looking to make money from a single cycle, failing them is not disqualifying, because when it is cheap it is genuinely cheap. At the 2019 and 2022 lows Hon Hai traded near 8x P/E, then re-rated to 12–14x over the following two years. The right classification for this kind of asset is "cyclical": the entry point is set by PB and P/E percentiles, not by seven hard metrics. The working paper's "Watch" rating simply acknowledges that it is now neither in the buy zone nor in the elimination zone.
 
 ## Sources
 

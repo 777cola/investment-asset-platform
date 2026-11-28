@@ -15,7 +15,7 @@ Tesla 2026Q2 earnings release and shareholder letter (published after the close 
 | Total revenue | Company financial reports 28,236 | stockanalysis 28.24B | +0.01% | Adopt 28,236 |
 | Automotive business revenue | Company filings 20,516 | The Paper/East Money RMB 20.516 billion | 0.00% | Adopt 20,516 |
 | Deliveries (vehicles) | Company delivery announcement 480,126 | Financial Street / Guandian 48.01 million | -0.03% | Adopt 480,126 |
-| Total gross margin | Company earnings 16.8% | Working paper 16.9% | 0.6% (relative) | 16.9% is on an automotive basis; on a total basis, use 16.8% |
+| Total gross margin | Company earnings 16.8% | Working paper 16.9% | 0.6% (relative) | 16.9% is on an automotive basis; 16.8% on a total basis |
 | Net profit attributable to shareholders (GAAP) | Company earnings 1,114 | The Paper RMB 1.114 billion | 0.00% | Adopt 1,114 |
 | Non-GAAP net profit | Company earnings 1,153 | Working paper 1,153 | 0.00% | Use 1,153; the -17% YoY requires the 2025Q2 base of 1,393 |
 | Operating cash flow | Company financial reports 4,697 | Working paper RMB 4.69 billion | 0.06% | Using 4,697 (RMB 4.697 billion) |
@@ -25,19 +25,19 @@ Tesla 2026Q2 earnings release and shareholder letter (published after the close 
 
 ## Two deviations need explaining; the other six can be considered fully in line
 
-Item 1: 2025Q2 revenue. The 22,396 in the working paper was back-solved by dividing 2026Q2 revenue by (1+26.1%); the company's original figure is 22,496. The 0.45% difference stems from rounding in the growth rate itself—the company reported +25.5%, while the working paper used the media figure of +26.1%. This item does not affect any conclusion, but it shows that "back-solved values" and "disclosed values" must be labeled separately.
+Item 1: 2025Q2 revenue. The 22,396 in the working paper was back-solved as 2026Q2 revenue divided by (1+26.1%); the company's reported figure is 22,496. The 0.45% gap comes from rounding in the growth rate itself—the company reported +25.5%, while the working paper used the media figure of +26.1%. This item affects no conclusion, but it shows that back-solved values and disclosed values must be labelled separately.
 
-Item 2: gross margin. This is the only item that looks contradictory but is not. Total company gross margin was 16.8% (gross profit RMB 4.751 billion ÷ revenue RMB 28.236 billion = 16.83%), and automotive gross margin was 16.9%. Automotive gross margin exceeds total gross margin because the energy storage segment was dragged down to 20.4% this quarter by a USD 240 million warranty provision, while services gross margin, though improving, remains below automotive.
+Item 2: gross margin. This is the only item that looks contradictory but is not. Total company gross margin was 16.8% (gross profit RMB 4.751 billion ÷ revenue RMB 28.236 billion = 16.83%) and automotive gross margin was 16.9%. Automotive gross margin exceeds total gross margin because a USD 240 million warranty provision dragged the energy storage segment down to 20.4% this quarter, while services gross margin, though improving, remains below automotive.
 
-How to handle it: for any discussion of "overall profitability," use 16.8%; for any discussion of "whether selling cars makes money," use 16.9%. The 16.9% in the working paper falls into the latter category—not wrong, just labeled too broadly.
+How to handle it: use 16.8% for any discussion of overall profitability, and 16.9% for any discussion of whether selling cars makes money. The 16.9% in the working paper falls into the latter category—not wrong, just labelled too broadly.
 
 ## Why gross margin is easy to misread this quarter: three one-offs overlap
 
-The first is regulatory credits. The USD 146 million in credit revenue carries almost zero cost and flows straight into gross profit, equivalent to a 0.5 percentage point contribution to total gross margin. The year-earlier figure was USD 439 million, contributing about 2 percentage points. For the same metric, the 1.5 percentage point gap between the two years stems from policy, not operations.
+The first is regulatory credits. The USD 146 million in credit revenue carries almost zero cost and flows straight into gross profit, equivalent to a 0.5pp contribution to total gross margin. The year-earlier figure was USD 439 million, contributing about 2pp. On the same metric, the 1.5pp gap between the two years stems from policy, not operations.
 
 The second is energy storage warranties. A USD 240 million provision hit the energy segment's cost, compressing segment gross margin from 39.5% to 20.4%. The charge is a legacy liability from supplier cell issues and is one-off in nature, but it genuinely occurred and cannot be excluded.
 
-The third is tariffs. The 21.1% gross margin in 2026Q1 included a favorable reversal of tariff costs from the prior quarter; Q2 had no such benefit, which amplified the sequential decline. Together, the three factors explain most of the 4.3 percentage point drop from 21.1% to 16.8%. To read this company's gross margin, at minimum split it into two lines—excluding credits and excluding one-offs—or every quarter will come as a shock.
+The third is tariffs. The 21.1% gross margin in 2026Q1 included a favorable reversal of tariff costs from the prior quarter; Q2 had no such benefit, which amplified the sequential decline. Together, the three factors explain most of the 4.3pp drop from 21.1% to 16.8%. To read this company's gross margin, at minimum split it into two lines—excluding credits and excluding one-offs—or every quarter will come as a shock.
 
 ## Final adopted basis and calculation rules
 
@@ -50,4 +50,4 @@ All derived figures are labelled with their source method: revenue per vehicle o
 - Tesla 2026Q2 results (released after the close on 2026/07/22)
 - stockanalysis.com/stocks/tsla/financials/
 - Company delivery announcement and earnings call transcript (2026/07/22)
-- Share price vs. 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)
+- Share price vs 52-week range: stockanalysis.com daily data (as of the 2026/07/22 close)

@@ -6,7 +6,7 @@
 
 ## Notes
 
-Gross and net margins at each link in the chain sit within common industry ranges, benchmarked against publicly reported FY2025–2026 levels (Yum China, Haidilao, Mixue Bingcheng, Meituan); these are not precise like-for-like comparisons for the same period. Meituan segment data are drawn from its 2026Q2 results announcement. Overall restaurant-market growth and food-delivery penetration reflect qualitative industry judgment and cite no specific statistical basis. Rider cost accounting for roughly 70% of per-order delivery cost is an industry estimate, not a company disclosure.
+Margins at each link in the chain—gross and net—sit within common industry ranges, benchmarked against publicly reported FY2025–2026 levels (Yum China, Haidilao, Mixue Bingcheng, Meituan); these are not precise like-for-like comparisons for the same period. Meituan segment data are drawn from its 2026Q2 results announcement. Overall restaurant-market growth and food-delivery penetration reflect qualitative industry judgment and cite no specific statistical basis. Rider cost accounting for roughly 70% of per-order delivery cost is an industry estimate, not a company disclosure.
 
 ## Value distribution across the local life and food-service industry chain (2026)
 
@@ -19,15 +19,15 @@ Gross and net margins at each link in the chain sit within common industry range
 | Midstream: merchant digitalization | Meituan POS, Keruyun, Hualala | SaaS gross margin above 50%, but paid conversion is low | EN: High stickiness, small scale |
 | Downstream: consumers | 500 million transaction users | — | Strongest: one-click price comparison, subsidy-sensitive |
 
-> Gross and net margin ranges are typical ranges disclosed in public industry filings (2025–2026) and are intended as order-of-magnitude reference rather than a precise like-for-like comparison. Meituan figures are taken from its 2026Q2 results announcement; restaurant brand ranges reference levels disclosed in the public annual reports of Yum China, Haidilao and Mixue Bingcheng.
+> Gross and net margin ranges are typical ranges disclosed in public industry filings (2025–2026) and serve as order-of-magnitude reference rather than a precise like-for-like comparison. Meituan figures are taken from its 2026Q2 results announcement; restaurant brand ranges reference levels disclosed in the public annual reports of Yum China, Haidilao and Mixue Bingcheng.
 
 ## Who makes money along the chain: three profit pools, each thinner than the last
 
-The first layer is the brand. A hot pot chain runs a 60% gross margin, but after rent, labour and platform commissions, net margin is only 8%–10%. The brand earns the premium consumers pay for recognising the label, and it must pay rent and commissions for that premium.
+The first layer is the brand. A hot pot chain runs a 60% gross margin, but after rent, labour and platform commissions, net margin is only 8%–10%. The brand captures the premium consumers pay for recognising the label, and it must pay rent and commissions for that premium.
 
-The second layer is the platform. Meituan's core local commerce revenue reached RMB 71.53 billion in 2026Q2, with operating profit of RMB 5.67 billion and a margin of 7.9%; in 2024 that figure was 20.9%. The platform earns money from "matching" — distributing demand to the most suitable merchants and collecting commissions and advertising. This is the most profitable link in the chain because it is asset-light, replicable and has near-zero marginal cost.
+The second layer is the platform. Meituan's core local commerce revenue reached RMB 71.53 billion in 2026Q2, with operating profit of RMB 5.67 billion and a margin of 7.9%; in 2024 that figure was 20.9%. The platform earns money from matching — allocating demand to the most suitable merchants and collecting commissions and advertising. This is the most profitable link in the chain because it is asset-light, replicable and has near-zero marginal cost.
 
-The third layer is fulfilment. Rider costs account for more than 70% of per-order delivery cost — a hard cost with no room to fall beyond economies of scale. From July 1, 2026, the new occupational injury insurance covers the whole country with premiums fully borne by platforms, effectively adding another layer to this segment. Meituan must run fulfilment itself because that is its moat; but it therefore can never earn the margins of a pure platform.
+The third layer is fulfilment. Rider costs account for more than 70% of per-order delivery cost — a hard cost with no room to fall beyond economies of scale. From July 1, 2026, the new occupational injury insurance scheme covers the whole country, with premiums fully borne by platforms, effectively adding another layer of cost to this segment. Meituan must run fulfilment itself because that is its moat; but it therefore can never earn the margins of a pure platform.
 
 ## Meituan is the only company to have built out all three segments
 
@@ -63,9 +63,9 @@ Put the two together and the conclusion is clear: Meituan has pricing power over
 
 The local-services chain rests on one premise: high-density cities, low-cost flexible labour and mature payments and maps. All three are readily available in China; elsewhere they must be rebuilt from scratch.
 
-Keeta's experiment yields three data points. Hong Kong turned UE positive in Q4 2025 on high density, high ticket size and short delivery distance. Saudi Arabia reached profitability in July 2026 in just 22 months, helped by high ticket size, weak competition and ample foreign labour. Brazil has launched but disclosed no data, and on the three variables it scores badly: low ticket size, Didi's home turf and a complex tax regime.
+Keeta's experiment yields three data points. Hong Kong turned UE positive in Q4 2025 on high density, high ticket size and short delivery distance. Saudi Arabia reached profitability in July 2026 in just 22 months, helped by high ticket size, weak competition and ample foreign labour. Brazil has launched but disclosed no data, and it scores badly on all three variables: low ticket size, Didi's home turf and a complex tax regime.
 
-Connect the three points and you get a sloped line: the higher the ticket size, the weaker the competition and the cheaper the labour, the faster the replication. By that rule Brazil is the hardest case, holding no advantage on any of the three. My expectation is therefore no profit within three years, with controlled losses counting as success.
+Connect the three points and the line slopes: the higher the ticket size, the weaker the competition and the cheaper the labour, the faster the replication. By that rule Brazil is the hardest case, holding no advantage on any of the three. I therefore expect no profit within three years, with controlled losses counting as success.
 
 If this chain can truly be transplanted to Brazil, Meituan's valuation framework must be rewritten: from "Chinese local-services platform" (15–20x) to "emerging-market instant-delivery platform" (25–30x). That is the source of the HKD 150 bull case and the largest option value in this investment.
 
@@ -75,5 +75,5 @@ If this chain can truly be transplanted to Brazil, Meituan's valuation framework
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
 - Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
-- Share price vs 52-week range: daily data, as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
+- Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
 - Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX

@@ -13,18 +13,18 @@ Events and timing are drawn from company disclosures (the October 13, 2026 earni
 | Time | Event | Share price reaction | Nature |
 |---|---|---|---|
 | 2026-07-15 | Q2 results: revenue c.EUR 9.33bn (derived), gross margin 54.0%, 86 new machines, China 14% | — (no daily data available) | Fundamentals confirmed |
-| 2026-08 | Market chatter points to further tightening of DUV licences for China, though no formal document has been issued | — (no daily data available) | Policy noise |
-| 2026-09 | North American cloud providers lift 2026 capex; HBM shortage extends into 2027 | The sector strengthened broadly (qualitative) | Demand-side signals |
-| 2026-10-13 | Q3 results: revenue RMB 11.662 billion, gross margin 57.5%; full-year guidance raised to RMB 44–45 billion | Fell more than 2% cumulatively over the two sessions following the earnings release | Good news priced in |
+| 2026-08 | Market chatter suggests DUV licences for China could tighten further, though no formal document has been issued | — (no daily data available) | Policy noise |
+| 2026-09 | North American cloud providers raise 2026 capex; HBM shortage persists into 2027 | The sector strengthened broadly (qualitative) | Demand-side signals |
+| 2026-10-13 | Q3 results: revenue RMB 11.662 billion, gross margin 57.5%; full-year guidance raised to RMB 44–45 billion | Fell more than 2% cumulatively across the two sessions after the earnings release | Good news priced in |
 | 2026-10-13 | ASML earnings call: 30% capacity growth in 2027–2028 still falls short; further expansion under review | Same as above (same day as the earnings release) | The real signal |
 | 2026-10-13 | Discloses a c.EUR 500 million gain on revaluation of its Mistral AI stake | Overlooked by the market | Noise (non-cash) |
 | 2026-10-16 | Close USD 1,641.52, -0.96%, -17.5% from the 52-week high | -0.96% on the day | Valuation digestion |
 
 ## The only new information: capacity is insufficient, and further expansion is needed
 
-This is new language. ASML previously said "2026 capacity is fully booked"; it has now escalated to "we cannot meet demand in 2027 and 2028, and we are studying further expansion beyond +30%." The distinction matters: visibility extends from one year to three, and the company is willing to commit capex against demand it cannot yet see.
+This is new language. ASML previously said "2026 capacity is fully booked"; it has now escalated to "we cannot meet demand in 2027 and 2028, and we are studying further expansion beyond +30%." The distinction matters: visibility extends from one year to three, and the company is now willing to commit capex against demand it cannot yet see.
 
-Customers are already discussing orders for 2029–2030. If true, the current equipment cycle runs longer than any in history — and it underpins our base case of EUR 52 billion revenue in 2027.
+Customers are already discussing orders for 2029–2030. If that holds, the current equipment cycle runs longer than any in history — and it underpins our base case of EUR 52 billion revenue in 2027.
 
 ## Why the best earnings report fails to lift the stock
 
@@ -34,7 +34,7 @@ The deeper issue: the share price gains from 2025 through the first half of 2026
 
 ## Which are noise
 
-Three items qualify as noise. First, the DUV licence rumour: no formal document exists, the company's stance is against further restrictions, and it remains a policy under discussion with no impact on current-period revenue. Second, the EUR 500 million Mistral revaluation: a book gain that does not enter cash flow and should be excluded from valuation. Third, the single-quarter China share jumping from 14% to 23%: delivery timing, not a demand shift.
+Three items are noise. First, the DUV licence rumour: no formal document exists, the company opposes further restrictions, and the matter remains a policy under discussion with no impact on current-period revenue. Second, the EUR 500 million Mistral revaluation: a book gain that never enters cash flow and should be excluded from valuation. Third, the China share jumping from 14% to 23% in a single quarter: delivery timing, not a demand shift.
 
 Noise has a signature: a month later no one remembers it, yet on the day it is published it gets written into headlines. Separating noise from signal is simple—ask whether it changes 2027 cash flow.
 
@@ -60,9 +60,9 @@ Filtering the past three months of information through these four criteria leave
 
 ## Sources
 
-- ASML Q3 2026 results and earnings call (released October 13, 2026; net sales, gross margin, guidance)
+- ASML Q3 2026 results and earnings call: net sales, gross margin and guidance (released October 13, 2026)
 - ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue of EUR 3.289 billion; China at 23% of net system sales; one-off equity revaluation gain of about EUR 500 million
-- AWP/Alliance News: ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
+- ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
 - China Electronics News, "ASML: Quarterly Sales Hit Record High" (2026/10/13): China at 20% of guidance; EUV and non-EUV growth rates
 
 Zhitong Finance (2026/10/13): EUV system sales EUR 4.1 billion, up 94% YoY

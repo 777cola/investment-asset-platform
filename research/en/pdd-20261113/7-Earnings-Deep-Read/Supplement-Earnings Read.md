@@ -6,7 +6,7 @@
 
 ## Notes
 
-Segment YoY: advertising 576/556.5−1=3.5%; transaction services 547/484.1−1=13.0%; gross profit 643.4/581.2−1=10.7%; operating profit 278/257.4−1=8.0%; net profit attributable to shareholders 271.8/308.9−1=−12.0%; Non-GAAP 284.9/327.5−1=−13.0%. 2025Q2 segment figures are derived. First half: revenue 1,062+1,123.6=2,185.6 against a company figure of 2,185.87, a RMB 27 million rounding difference; net profit 125+271.8=396.8; Non-GAAP 141+284.9=425.9. FY2025: revenue RMB 431.8 billion (+10%), GAAP net profit RMB 99.4 billion (−12%), Non-GAAP RMB 107.3 billion (−12%) — source: company 2025 annual report (2026/3/25) and Shanghai Securities News report. Float: merchant unsettled payables and deposits sit in current liabilities; the company does not disclose the scale separately, so this report makes no numerical assumption and only flags in valuation that deducting cash at face value is optimistic.
+Segment YoY: advertising 576/556.5−1=3.5%; transaction services 547/484.1−1=13.0%; gross profit 643.4/581.2−1=10.7%; operating profit 278/257.4−1=8.0%; net profit attributable to shareholders 271.8/308.9−1=−12.0%; Non-GAAP 284.9/327.5−1=−13.0%. 2025Q2 segment figures are derived. First half: revenue 1,062+1,123.6=2,185.6 versus the company's 2,185.87, a RMB 27 million rounding difference; net profit 125+271.8=396.8; Non-GAAP 141+284.9=425.9. FY2025: revenue RMB 431.8 billion (+10%), GAAP net profit RMB 99.4 billion (−12%), Non-GAAP RMB 107.3 billion (−12%) — source: company 2025 annual report (2026/3/25) and Shanghai Securities News report. Float: merchant unsettled payables and deposits sit in current liabilities; the company does not disclose the scale separately, so this report makes no numerical assumption and only flags in valuation that deducting cash at face value is optimistic.
 
 ## Income statement (RMB 100 million, except percentages)
 
@@ -20,7 +20,7 @@ Segment YoY: advertising 576/556.5−1=3.5%; transaction services 547/484.1−1=
 | Net profit attributable to shareholders | 271.8 | 24.2% | 308.9 | −12.0% |
 | Non-GAAP net profit | 284.9 | 25.4% | 327.5 | −13.0% |
 
-> Pinduoduo 2026Q2 results (August 24, 2026, pre-market US). 2025Q2 line items are back-calculated from company-disclosed YoY growth rates and are subject to rounding error; the 1,040.6 line-item total differs from the 1,040.4 headline figure due to rounding.
+> Pinduoduo 2026Q2 results, due 24 August 2026 pre-market US. We back-calculate 2025Q2 line items from company-disclosed YoY growth rates; these are subject to rounding error, and the 1,040.6 sum of line items differs from the 1,040.4 headline figure due to rounding.
 
 ## 2026 H1 at a glance (RMB 100 million)
 
@@ -31,7 +31,7 @@ Segment YoY: advertising 576/556.5−1=3.5%; transaction services 547/484.1−1=
 | Non-GAAP net profit | 141.0 | 284.9 | 425.9 | 1,073 |
 | Net margin (GAAP) | 11.8% | 24.2% | 18.2% | 23.0% |
 
-> Sources: 2026Q1 results (2026/5/27), 2026Q2 results (2026/8/24), 2025 annual report (2026/3/25). H1 revenue of 2,185.9 matches the company's reported 2,185.87. The abnormally low Q1 net margin reflects the concentration in the quarter of "RMB 100 billion support" and supply-chain investment.
+> Sources: 2026Q1 results (2026/5/27), 2026Q2 results (2026/8/24), 2025 annual report (2026/3/25). H1 revenue of 2,185.9 matches the company's reported 2,185.87. The abnormally low Q1 net margin reflects the concentration in the quarter of the "RMB 100 billion support" programme and supply-chain investment.
 
 ## Costs and cash flow (RMB 100 million)
 
@@ -45,17 +45,17 @@ Segment YoY: advertising 576/556.5−1=3.5%; transaction services 547/484.1−1=
 | Cash and short-term investments (end of period) | 4,564 | 4,223（2025/12/31） | +8.1% | Net increase of RMB 34.1 billion in the half year |
 | Interest-bearing debt | 0 | 0 | — | No bank loans, no bonds |
 
-> Source: Pinduoduo 2026Q2 results. Sales expense is derived from the 26.4% sales expense ratio (297 ≈ 1,123.6 × 26.4%) and may differ from the company-reported figure by an amount in the hundreds of millions.
+> Pinduoduo 2026Q2 results. Sales expense derived from the 26.4% sales expense ratio (297 ≈ 1,123.6 × 26.4%) and may differ from the company-reported figure by an amount in the hundreds of millions.
 
 ## Revenue structure: two worlds on one table
 
-Total revenue of RMB 112.36 billion, +8% YoY, looks decent on the surface. By segment: advertising RMB 57.6 billion, +3.5%; transaction services RMB 54.7 billion, +13%. Advertising represents the entirety of domestic monetisation on the main app, so +3.5% means it has peaked. Transaction services are mainly Temu commissions — the only segment still growing at a double-digit rate.
+Total revenue of RMB 112.36 billion, +8% YoY, looks decent on the surface. By segment, advertising came in at RMB 57.6 billion, +3.5%, and transaction services at RMB 54.7 billion, +13%. Advertising is the entirety of domestic monetisation on the main app, so +3.5% means it has peaked; transaction services are mainly Temu commissions and the only segment still growing at a double-digit rate.
 
 The two segments are now close to a 50/50 split (51.3% vs. 48.7%); three years ago advertising accounted for over 70%. That structural shift tells us two things: there is no incremental growth left in the domestic business, and the company's future alpha rests entirely on an overseas business that tariffs are chasing down.
 
 ## Second layer gross margin: 57.3%, up 1.4 percentage points
 
-Gross profit of RMB 64.34 billion, with gross margin at 57.3%, up 1.4 percentage points YoY. This is the most important positive signal in the report: monetisation quality has not deteriorated, and the platform's bargaining power over merchants remains intact.
+Gross profit came in at RMB 64.34 billion, with gross margin at 57.3%, up 1.4 percentage points YoY. This is the most important positive signal in the report: monetisation quality has not deteriorated, and the platform's bargaining power over merchants remains intact.
 
 The gross margin gain came not from higher prices but from revenue mix. Temu's transaction services revenue carries a higher gross margin than main-site advertising, since commissions have almost no marginal cost, so its rising share naturally lifts the overall gross margin. The 1.4 percentage points should therefore be read not as "the main site got stronger" but as "overseas now accounts for a larger share."
 
@@ -69,17 +69,17 @@ The drivers are equally steady: merchant fee waivers under the "RMB 100 billion 
 
 R&D of RMB 4.6 billion (+27.8%), G&A of RMB 2.3 billion (+53.3%) and a sales expense ratio of 26.4% that barely moved all point to the same conclusion: the company is paying for "compliance," not for "growth."
 
-G&A up five tenths reflects the legal, tax, customs and staffing costs of Temu's localisation; R&D up nearly three tenths reflects algorithm and risk-control systems. The sales expense ratio has not fallen, showing domestic subsidy intensity has not eased at all—subsidies to defend share on one side, compliance adding cost on the other, squeezing profit from both ends.
+G&A up five tenths reflects the legal, tax, customs and staffing costs of Temu's localisation; R&D up nearly three tenths reflects algorithm and risk-control systems. The sales expense ratio has not fallen, a sign that domestic subsidy intensity has not eased at all—subsidies to defend share on one side, compliance adding cost on the other, squeezing profit from both ends.
 
 ## Where the money sits: the structure of RMB 456.4 billion
 
-The cash sits mainly in time deposits, government bonds and money-market funds, with a small equity allocation. The company carries no bank borrowings and has issued no bonds, so interest income is a net contribution — in 2025, interest and investment income contributed to profit on the scale of RMB 10 billion.
+Cash sits mainly in time deposits, government bonds and money-market funds, with a small equity allocation. The company carries no bank borrowings and has issued no bonds, so interest income is a net contribution — in 2025, interest and investment income contributed to profit on the scale of RMB 10 billion.
 
 The result is counterintuitive: part of Pinduoduo's profit is earned from "deposit interest", not from selling goods. As rates drift lower, that slice of profit thins. It also explains why the net margin looks more fragile than the gross margin — the balance sheet supplies a small part of the 57% gross margin.
 
 ## Tier four, profit: half of the −13% came from one-off items
 
-Net profit attributable to shareholders fell 12% YoY to RMB 27.18 billion, and non-GAAP net profit fell 13% to RMB 28.49 billion — the third consecutive quarter of YoY decline. On the surface this looks like "earning less and less," but the breakdown tells a different story: other income swung from +RMB 120 million a year ago to −RMB 7.4 billion, a RMB 7.5 billion swing that includes the EU's EUR 200 million (about RMB 1.6 billion) fine and FX losses.
+Net profit attributable to shareholders fell 12% YoY to RMB 27.18 billion and non-GAAP net profit fell 13% to RMB 28.49 billion — the third consecutive quarter of YoY decline. On the surface this looks like "earning less and less," but the breakdown tells a different story: other income swung from +RMB 120 million a year ago to −RMB 7.4 billion, a RMB 7.5 billion swing that includes the EU's EUR 200 million (about RMB 1.6 billion) fine and FX losses.
 
 Excluding this item, the profit decline narrows to single digits. But even excluding it, the trend is still downward — Q1 net profit was RMB 12.5 billion, −15%, and Q2 was −12%. This is not a one-off issue; it is an investment-cycle issue.
 
@@ -99,7 +99,7 @@ One detail demands attention, however: part of Pinduoduo's cash is merchant sett
 
 ## Set against peers' results: similar growth, but an order of magnitude apart in quality
 
-JD.com 2026Q2 revenue was RMB 346.4 billion, −2.9% YoY, with net profit attributable to shareholders of RMB 7.1 billion and a net margin of 2.0%. Alibaba's June 2026 quarter revenue was RMB 268.953 billion, +9%, while operating profit fell 57% YoY to RMB 15.161 billion, an operating margin of 5.6%. Pinduoduo, on the same revenue scale, posts an operating margin of 24.7%.
+JD.com reported 2026Q2 revenue of RMB 346.4 billion, down 2.9% YoY, with net profit attributable to shareholders of RMB 7.1 billion and a net margin of 2.0%. Alibaba's June 2026 quarter revenue came in at RMB 268.953 billion, up 9%, but operating profit fell 57% YoY to RMB 15.161 billion, an operating margin of 5.6%. Pinduoduo, on the same revenue scale, posts an operating margin of 24.7%.
 
 Four times Alibaba's operating margin, twelve times JD.com's net margin. The gap reflects business model rather than management efficiency: one collects rent, the other two do the work. Read this far into the filings and it is clear why the stock deserves a look even when cheap.
 
@@ -109,7 +109,7 @@ Four times Alibaba's operating margin, twelve times JD.com's net margin. The gap
 - Economic Observer: "Pinduoduo Q2 2026 revenue RMB 112.36 billion, up 8% YoY" (August 25, 2026)
 - Gelonghui China Concept Research Institute, "PDD Holdings 2Q26 Update Report" (2026/8/25)
 - Shenwan Hongyuan, "PDD 26Q2 profit above expectations" (2026/8/25); Soochow Securities, "Earnings forecast cut to RMB 99.50 billion" (2026/8/29)
-- AMZ123: "US Customs announces tighter rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)
+- AMZ123: "US Customs tightens rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)
 - Yahoo Finance, "Europe Wants €6 Billion From Cheap Parcels" (November 7, 2026; notes the share price at the time of USD 83, 7.2x forward P/E, and Q3 results expected in late November)
-- East Money Pinduoduo stock page: 1.423 billion ADSs (as of 2026/11/24)
+- East Money Pinduoduo stock page: 1.423 billion ADSs as of 2026/11/24
 - Share price vs 52-week range: batchdata daily data (as of the 13 November 2026 close)

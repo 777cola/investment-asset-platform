@@ -6,19 +6,19 @@
 
 ## Notes
 
-Data sources: Microsoft FY2026Q4 earnings report and earnings call (2026/07/29); Microsoft 2025 proxy statement (compensation and shareholding basis); OpenAI restructuring announcement (2025/10/28) and public reports; acquisition amounts for Activision Blizzard, LinkedIn, GitHub and Nuance are publicly disclosed historical transaction consideration; CISPE settlement (2024/07) amount per public reports. Calculations: two-year capex totals USD 115.9 billion + USD 175 billion = USD 290.9 billion; the rough depreciation estimate assumes affected assets account for half of the depreciation base.
+Data sources: Microsoft FY2026Q4 earnings report and earnings call (2026/07/29); Microsoft 2025 proxy statement (basis for compensation and shareholding); OpenAI restructuring announcement (2025/10/28) and public reports; consideration for Activision Blizzard, LinkedIn, GitHub and Nuance as publicly disclosed in the respective historical transactions; CISPE settlement (2024/07) amount per public reports. Calculations: two-year capex of USD 115.9 billion + USD 175 billion = USD 290.9 billion; the rough depreciation estimate assumes the affected assets account for half of the depreciation base.
 
 ## Key people and governance structure (July 2026)
 
 | Figure | Position | Shareholding / compensation | Resume highlights |
 |---|---|---|---|
 | Satya Nadella | Chairman and CEO (appointed February 2014) | Holds less than 0.1%; total annual compensation in the USD 80 million range (2025 proxy statement basis) | Born in Hyderabad, he did graduate work at Wisconsin-Milwaukee and Chicago, joined Microsoft in 1992 after Sun Microsystems, and went on to run Azure and the server division |
-| Amy Hood | Executive Vice President and CFO (appointed May 2013) | Holds approximately 0.01% | Joined Microsoft in 1992; previously finance lead of the Office division; led the financing arrangements for the Activision Blizzard acquisition |
+| Amy Hood | Executive Vice President and CFO (appointed May 2013) | Holds approximately 0.01% | Joined Microsoft in 1992 and previously served as finance lead of the Office division, where he led the financing arrangements for the Activision Blizzard acquisition |
 | Brad Smith | Vice Chairman and President | Holds approximately 0.01% | Legal and government affairs background; leads global regulatory, AI ethics and compliance negotiations |
 | Kevin Scott | CTO and EVP of AI | Holds approximately 0.01% | Former LinkedIn infrastructure lead; joined in 2017 and serves as technical liaison for the Microsoft-OpenAI partnership |
-| Judson Althoff | Chief Business Officer | Holds approximately 0.005% | He is the driving force behind the sales system overhaul and heads Copilot's enterprise deployment |
+| Judson Althoff | Chief Business Officer | Holds approximately 0.005% | He is driving the sales system overhaul and leads Copilot's enterprise deployment |
 
-> Shareholding percentages are approximate and based on public proxy statement disclosures; they have not been verified share by share. Compensation is described at the level of annual totals, with specific components subject to the most recent proxy statement.
+> Shareholding percentages are approximate, based on public proxy statement disclosures and not verified share by share. Compensation is stated on an annual total basis, with individual components as set out in the most recent proxy statement.
 
 ## A decade of capital allocation
 
@@ -28,13 +28,13 @@ Data sources: Microsoft FY2026Q4 earnings report and earnings call (2026/07/29);
 | Acquisition of GitHub | USD 7.5 billion | 2018/10 | 225 million developers, positioning it as the data and distribution gateway for Copilot |
 | Acquisition of Nuance | USD 19.7 billion | 2022/3 | Medical voice: small in scale, but completes the industry solution |
 | Acquisition of Activision Blizzard | USD 68.7 billion | Completed in October 2023 | After 21 months of regulatory wrangling, gaming content moves into the personal computing segment |
-| OpenAI investment and restructuring | Cumulative investment of about USD 13 billion, implying a roughly 27% stake following the October 2025 restructuring | 2019–2025 | Switch to pre-2032 model and IP usage rights |
-| Shareholder returns | FY2026: USD 43 billion in total (dividends about USD 25.8 billion, buybacks about USD 17.2 billion) | FY2026 | Dividends have grown for consecutive years, while buybacks remain small relative to market cap |
+| OpenAI investment and restructuring | Cumulative investment of about USD 13 billion, implying a stake of roughly 27% following the October 2025 restructuring | 2019–2025 | Switch to pre-2032 model and IP usage rights |
+| Shareholder returns | FY2026: USD 43 billion in total, comprising about USD 25.8 billion of dividends and about USD 17.2 billion of buybacks | FY2026 | Dividends have grown for consecutive years, while buybacks remain small relative to market cap |
 | Capital expenditure | FY2026 capex of USD 115.9 billion, with FY2027 planned at about USD 175 billion | FY2026–FY2027 | To be verified: returns after 2028 |
 
-> Figures are drawn from public disclosures and press reports. The dividend/buyback split is a rough estimate derived from the RMB 43 billion full-year total and the quarterly dividend level, as the company did not separately disclose the FY2026 buyback amount.
+> Figures are drawn from public disclosures and press reports. The dividend/buyback split is a rough estimate derived from the RMB 43 billion full-year total and the quarterly dividend level, since the company did not separately disclose the FY2026 buyback amount.
 
-## What Nadella got right was not the technology but the charging model
+## What Nadella got right was not the technology but the charging model.
 
 Microsoft's problem in 2014 was not a lack of technology but a lack of a charging model: Windows and Office were sold as one-off licences, customers upgraded on a five-year cycle, and revenue tracked PC shipments. Nadella's first move was to push Office 365 onto every platform, iPad included; his second was to turn Azure from "virtual machine rental" into "an extension of enterprise IT."
 
@@ -60,8 +60,8 @@ On succession, Microsoft has no public COO or anointed heir. The internal candid
 
 ## Sources
 
-- Microsoft FY2026Q4 and full-year results, released after the market close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
+- Microsoft FY2026Q4 and full-year results, released after the close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
 - Microsoft FY2026Q4 earnings call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
-- Citi lifted its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026); the post-earnings sell-side average target sits at about USD 561
+- Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561
 - stockanalysis.com/stocks/msft/financials/ (quarterly income statement and free cash flow, through FY2026Q4); share price and 52-week range as of the 2026/07/31 close

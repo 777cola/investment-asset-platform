@@ -13,7 +13,7 @@ Key-person timeline: Abel becomes CEO on 2026/01/01; Buffett steps down as chair
 | Name | Position | Shareholding | Compensation (latest disclosure) | Resume highlights |
 |---|---|---|---|---|
 | Greg Abel | CEO (from 2026/01/01) | Directly holds A/B shares; size not separately disclosed | USD 20 million range (salary + bonus) | Joined BHE in 1992, ran the energy business from 2008 and was promoted to vice chairman in 2018 |
-| Ajit Jain | Vice Chairman (Insurance) | Small amount, not separately disclosed | USD 20 million level | Joined in 1986, he single-handedly built Berkshire Reinsurance |
+| Ajit Jain | Vice Chairman (Insurance) | Small amount, not separately disclosed | USD 20 million level | Joined in 1986, he built Berkshire Reinsurance single-handedly |
 | Warren Buffett | Honorary Chairman (from 2026/09/18) | About 14% economic interest, about 30% voting rights | USD 100,000 annual salary (unchanged for 60 years) | Took over in 1965, compounding at roughly 19.9% annually |
 | Howard Buffett | Chairman (from 2026/09/18) | A small amount | Not disclosed | Agricultural and public-interest background; long-serving director; non-executive role |
 | Todd Combs | GEICO CEO (and investment manager) | A small amount | USD 20 million level | Joined in 2010; concurrently oversees GEICO from 2025 |
@@ -24,7 +24,7 @@ Key-person timeline: Abel becomes CEO on 2026/01/01; Buffett steps down as chair
 
 | Time | Action | Amount | Results/assessment |
 |---|---|---|---|
-| 2016 | Acquisition of Precision Castparts | USD 32.1 billion | The largest acquisition; roughly RMB 9.8 billion written down in 2020 — the lesson |
+| 2016 | Acquisition of Precision Castparts | USD 32.1 billion | The largest deal; roughly RMB 9.8 billion written off in 2020 — the lesson |
 | 2020 | Building positions in Japan's five major trading houses | Starting at about USD 6 billion | Its most successful call in recent years: the double kicker of dividends plus appreciation |
 | 2022 | Acquisition of Alleghany Reinsurance | USD 11.6 billion | Reasonably priced, filling the reinsurance capacity gap |
 | 2023–2025 | Persistent net selling of stocks | Cumulative hundreds of billions | On 4.5% short bonds and the like, the opportunity cost is a matter of opinion |
@@ -74,9 +74,9 @@ The drawback is insufficient incentive: Abel's pay is low relative to the CEO of
 ## Sources
 
 - Berkshire Hathaway Q3 2026 results and 10-Q (released November 7, 2026)
-- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion repurchased in the first three quarters)
+- Quartr: Berkshire Hathaway Q3 2026 summary (shareholders' equity USD 76.14 billion; USD 14.4 billion of stock repurchased in the first three quarters)
 - Zhitong Finance, "Outperforming the S&P by 19.2 Percentage Points in One Month" (2026/11/12)
-- Securities Times / East Money: "Record Cash Plus Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
+- Securities Times / East Money: "Record Cash and Large Buybacks — Is Berkshire Also Facing an Asset Shortage?" (2026/11/08)
 - 21st Century Business Herald, "Berkshire's Latest Holdings Revealed" (2026/11/16, Q3 13F)
-- stockanalysis.com/stocks/brk.b/statistics/ (market cap USD 1.23 trillion, P/E 16.11, P/B 1.61, mid-November data)
-- Share price vs 52-week range: batchdata B9.json (close of USD 592.85 on 2026/11/16)
+- Berkshire Hathaway (BRK.B) trades on 16.11x P/E and 1.61x P/B against a USD 1.23 trillion market cap, per stockanalysis.com/stocks/brk.b/statistics/ (mid-November data)
+- Share price vs 52-week range: batchdata B9.json (close USD 592.85, 2026/11/16)

@@ -39,7 +39,7 @@ All figures in this chapter are sourced from Kuaishou's 2026Q2 and interim resul
 
 > Operating data are sourced from the results announcements. Last year's DAU/MAU of 57.2% is back-solved from the +11.5% YoY MAU growth (797/1.115 = 715 million). Revenue per DAU is calculated arithmetically (206/4.12, 87/4.12) and is not company-disclosed.
 
-## Layer one: revenue structure — one subtraction reveals the position
+## Layer one: revenue mix — one subtraction frames the position
 
 355.35 - 350.4 = RMB 495 million — that is the entire increment. Kling rose from about RMB 280 million to RMB 850 million, an increment of RMB 567 million. 4.95 - 5.67 = -RMB 70 million. Strip out Kling and company-wide revenue was down YoY.
 
@@ -53,9 +53,9 @@ The direction of the mix shift is worth noting: advertising 58.0% (56.3% last ye
 
 Gross margin 51.6%, down 4.1pct YoY. On revenue of RMB 35.535 billion, 1pct equals RMB 355 million, so 4.1pct equates to RMB 1.46 billion of margin given up. Management attributes this to "higher revenue-sharing costs," specifically two items: higher revenue-share ratios paid to guilds and streamers on livestreaming (to retain top talent), and higher content-split fees for short dramas (to counter Hongguo).
 
-Both outlays are forced by competition, not proactive investment.The distinction matters: proactive investment can be stopped, but competition-driven spending cannot—stop it and creators leave.
+Both outlays are forced by competition, not proactive investment. The distinction matters: proactive investment can be stopped, but competition-driven spending cannot—stop it and creators leave.
 
-Gross profit offers further confirmation: RMB 18.34 billion, down RMB 1.18 billion from last year, even as revenue rose RMB 495 million. In other words, each additional yuan of revenue brought no gross profit and instead carried a cost subsidy.This is a textbook case of unprofitable growth.
+Gross profit offers further confirmation: RMB 18.34 billion, down RMB 1.18 billion from last year, even as revenue rose RMB 495 million. In other words, each additional yuan of revenue brought no gross profit and instead carried a cost subsidy. This is a textbook case of unprofitable growth.
 
 ## Tier 3: Costs and profit — R&D spend up RMB 1.185 billion
 
@@ -77,19 +77,19 @@ The bad news is that a RMB 1.2 billion buffer absorbs no surprise: one compute b
 
 ## Three details that are easily overlooked
 
-Detail 1: Quarterly gross margin volatility is widening. Gross margin ran at roughly 54%–56% through the four quarters of 2025 before falling to about 53% in 2026Q1 and 51.6% in Q2 — a one-way decline, not seasonality. Detail 2: The capitalisation ratio within R&D expense is low. The RMB 4.6 billion was almost entirely expensed, so the company did not use capitalisation to dress up profit — cleaner on this point than most China concept stocks. Detail 3: Interest income is providing a floor. On RMB 24.27 billion of cash-like assets at a 2% annualised yield, the quarterly contribution is about RMB 120 million, equal to 3% of adjusted net profit.
+Detail 1: Quarterly gross margin volatility is widening. Gross margin held at roughly 54%–56% across the four quarters of 2025, then fell to about 53% in 2026Q1 and 51.6% in Q2 — a one-way decline rather than seasonality. Detail 2: The capitalisation ratio within R&D expense is low. The RMB 4.6 billion was almost entirely expensed, so the company did not use capitalisation to dress up profit — cleaner on this point than most China concept stocks. Detail 3: Interest income is providing a floor. On RMB 24.27 billion of cash-like assets at a 2% annualised yield, the quarterly contribution is about RMB 120 million, equal to 3% of adjusted net profit.
 
 Taken together, the three details point to profit quality that is not bad — only the trend is. That matters for the call: this is "a good company getting worse," not "a bad company that was always bad." The former has a higher valuation floor; the latter, a weaker rebound.
 
 ## Quarterly vs half-year: the trend matters more than any single data point
 
-Kling revenue topped RMB 1.5 billion in 1H, split roughly RMB 650 million in Q1 and RMB 850 million in Q2, up 31% QoQ — the only line in the company that accelerated sequentially. Hold that slope for four quarters and Kling's annualised revenue could exceed RMB 6 billion in 2027; only then does "second growth curve" become the right label.
+Kling revenue topped RMB 1.5 billion in 1H — roughly RMB 650 million in Q1 and RMB 850 million in Q2, up 31% QoQ — the only line in the company to accelerate sequentially. Hold that slope for four quarters and Kling's annualised revenue could exceed RMB 6 billion in 2027; only then does "second growth curve" become the right label.
 
 Advertising, by contrast, was flat QoQ: RMB 20.6 billion in Q2 versus roughly RMB 20 billion in Q1 on a rough seasonal estimate, a slight sequential gain and +4.4% YoY. A curve flat QoQ on 4% YoY growth is what a mature business looks like, not a stalling one — livestreaming is what is stalling.
 
 ## Sources
 
-- Kuaishou Technology: Q2 and Interim 2026 Results Announcement (2026/08/18, kuaishou.gcs-web.com)
+- Kuaishou Technology: 2026 Q2 and Interim Results Announcement (2026/08/18, kuaishou.gcs-web.com)
 - CMS: Kuaishou-W Q2 2026 review (2026/08/23) — segment revenue and margins
 - Daily Economic News: Kling AI revenue up more than 200% (August 23, 2026; R&D and Kling data)
 - Kuaishou announcement: Beijing Keling capital increase and share expansion at a post-money valuation of about USD 18 billion (2026/07/02)
