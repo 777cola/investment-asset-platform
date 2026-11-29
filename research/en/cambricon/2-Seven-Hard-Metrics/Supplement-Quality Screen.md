@@ -59,6 +59,6 @@ Pricing it as a growth stock means valuation rests on expectations, and when exp
 - Cambricon 2026 Interim Report (disclosed August 7, 2026, SSE)
 - Sina Finance/China Securities Network: Cambricon 1H revenue RMB 5.996 billion, net profit RMB 2.311 billion (2026/08/07)
 - Guosheng Securities, "Cambricon: 26H1 results accelerate; supply ramp supports order delivery" (2026/08/11)
-- 21st Century Business Herald: Cambricon sets RMB 100bn three-year revenue target in equity incentive assessment (2026/07/28)
-- East Money: the stock fell 6.33% on the first trading day after the interim results, wiping roughly RMB 48 billion off its market cap (2026/08/10)
+- Cambricon has set a RMB 100bn three-year revenue target as the assessment metric for its equity incentive plan, 21st Century Business Herald reported on 2026/07/28.
+- East Money fell 6.33% on the first trading day after the interim results, wiping roughly RMB 48 billion off its market cap (2026/08/10)
 - Share price, 52-week range and market cap: batchdata quote snapshot (2026/08/17 close); total share capital 629 million shares

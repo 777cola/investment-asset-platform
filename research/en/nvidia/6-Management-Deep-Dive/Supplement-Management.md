@@ -67,6 +67,6 @@ My approach: price this risk into position sizing, not valuation. The 8% positio
 - NVIDIA FY2027 Q2 results and business update (released after the US close on 2026/08/26)
 - Jiemian News, "NVIDIA FY2027 Q2: The AI Capex Cycle Has Not Peaked, but It Has Become More Expensive" (2026/08/27)
 - AAStocks earnings snapshot (2026/08/26): Q2 revenue USD 96.2 billion, adjusted EPS USD 2.22, gross margin 75%
-- NVIDIA FY2027 Q1 results (2026/05/20): revenue USD 81.62 billion, data center USD 75.2 billion
+- NVIDIA FY2027 Q1 (2026/05/20): revenue USD 81.62 billion; data center USD 75.2 billion
 - Share price vs 52-week range: daily data as of the August 31, 2026 close (52-week high USD 235.74, low USD 165.17)
 - Total shares 24.15 billion; market cap per financecharts.com and market data terminals (late August 2026)

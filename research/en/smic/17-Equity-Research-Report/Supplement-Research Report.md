@@ -20,7 +20,7 @@ Data sources: SMIC 2025 annual report (2026/03/25), Q1 2026 results announcement
 | Capital expenditure | — | — | 8,100 | 1,563 |
 | EBITDA | — | 4,380 | 5,256 | — |
 
-> 2023–2025 figures are on an annual report basis; 2026Q1 is on a Q1 report basis. The YoY decline in 2024 net profit reflects a sharp rise in depreciation and falling prices. Items marked "—" are single-year data that were unavailable.
+> 2023–2025 figures are on an annual report basis; 2026Q1 is on a Q1 report basis. The 2024 net profit YoY decline reflects a sharp rise in depreciation and falling prices. Items marked "—" are single-year data that were unavailable.
 
 ## Earnings forecasts and valuation (estimates in this report)
 
@@ -37,15 +37,15 @@ Data sources: SMIC 2025 annual report (2026/03/25), Q1 2026 results announcement
 
 ## Chapter 1 Company Overview
 
-SMIC was founded in 2000, listed on the Hong Kong Stock Exchange in 2004 and on the STAR Market in 2020 (688981); its H shares trade as 00981. Total share capital is 8.561 billion shares, comprising about 5.94 billion H shares and about 2.62 billion A shares. The top three shareholders are HKSCC (H-share custodian) at 56.29%, Datang Holdings (Hong Kong) at 14.06% and Xinxin (Hong Kong) at 4.50%.
+SMIC was founded in 2000, listed on the Hong Kong Stock Exchange in 2004 and on the STAR Market in 2020 (688981); its H shares trade as 00981. Total share capital is 8.561 billion shares: about 5.94 billion H shares and about 2.62 billion A shares. The top three shareholders are HKSCC (H-share custodian) at 56.29%, Datang Holdings (Hong Kong) at 14.06% and Xinxin (Hong Kong) at 4.50%.
 
-Capacity: 2026Q1 monthly capacity of 1.078 million wafers in 8-inch equivalent, ranking third globally with about 5% of the pure-play foundry market; 12-inch accounts for 76.4% of revenue and 8-inch 23.6%, with China at 88.9% of revenue. Production bases span Shanghai, Beijing, Tianjin and Shenzhen, plus four new 12-inch lines (SMIC Beijing, SMIC Orient, SMIC Shenzhen, SMIC Xiqing), each designed for about 100,000 wafers per month and ramping.
+Capacity: 2026Q1 monthly capacity of 1.078 million wafers in 8-inch equivalent, ranking third globally with about 5% of the pure-play foundry market. 12-inch accounts for 76.4% of revenue and 8-inch 23.6%, with China at 88.9% of revenue. Production bases span Shanghai, Beijing, Tianjin and Shenzhen, plus four new 12-inch lines (SMIC Beijing, SMIC Orient, SMIC Shenzhen, SMIC Xiqing), each designed for about 100,000 wafers per month and ramping.
 
 Process nodes: mature nodes span 0.35 micron to 28nm; advanced N+2 (7nm-class) is in mass production and N+3 (5nm-class) is in progress, both based on DUV multi-patterning with no EUV.
 
-History: founded in Shanghai in 2000, listed on the Hong Kong Stock Exchange in 2004, achieved 14nm mass production in 2019, raised RMB 53.2 billion in its July 2020 STAR Market IPO and was added to the US Entity List in December 2020; after 2022 it shifted to a dual strategy of "expanding mature-node capacity + securing supply of advanced nodes", and in 2024–2026 is concentrated on building four new 12-inch lines.
+History: founded in Shanghai in 2000, listed on the Hong Kong Stock Exchange in 2004, achieved 14nm mass production in 2019, raised RMB 53.2 billion in its July 2020 STAR Market IPO and was added to the US Entity List in December 2020. After 2022 it shifted to a dual strategy of "expanding mature-node capacity + securing supply of advanced nodes"; in 2024–2026 it is concentrated on building four new 12-inch lines.
 
-On share structure, H shares total about 5.94 billion and A shares about 2.62 billion; A shares are only 30% of total share capital yet have long traded higher volume than H shares, a technical reason the premium can persist.
+On share structure, H shares total about 5.94 billion and A shares about 2.62 billion. A shares are only 30% of total share capital yet have long traded higher volume than H shares, a technical reason the premium can persist.
 
 ## Chapter 2 Industry Analysis
 
@@ -55,25 +55,25 @@ Demand: AI servers are absorbing advanced-node and memory capacity, pushing orde
 
 Cycle position: this upcycle began in the second half of 2023, and 2026 is its third year. Of the three top-of-cycle markers, record capex and recovering gross margins have appeared, while customer order cuts have not, pointing to a "late-stage upcycle".
 
-On industry size, global semiconductors are worth about USD 700–800 billion, with pure-play foundry at about USD 200 billion, or a quarter of that. China imports more than USD 300 billion of chips a year and its local manufacturing self-sufficiency remains low, which underpins SMIC's long-term demand.
+Global semiconductors are worth about USD 700–800 billion, with pure-play foundry at about USD 200 billion, or a quarter of that. China imports more than USD 300 billion of chips a year and its local manufacturing self-sufficiency remains low, which underpins SMIC's long-term demand.
 
 Foundry is a classic "capacity determines share" industry: whoever has capacity wins the orders. China is expanding capacity faster than anywhere else, which directly explains its share rising from 4% to 5%.
 
 ## Chapter 3 Business model
 
-Revenue = capacity × utilisation × ASP. In 2026Q1 the three inputs were 1.078 million wafers/month, 93.1% and ASP up 2.5% QoQ. Revenue by application: smartphones 18.9%, PCs and tablets 13.6%, consumer electronics 46.2%, connectivity and wearables 7.3%, industrial and automotive 14.0%.
+Revenue = capacity × utilisation × ASP. In 2026Q1 the inputs were 1.078 million wafers/month, 93.1% and ASP up 2.5% QoQ. Revenue by application: smartphones 18.9%, PCs and tablets 13.6%, consumer electronics 46.2%, connectivity and wearables 7.3%, industrial and automotive 14.0%.
 
-Pricing power stems from shortage rather than technology: 8-inch BCD prices rose about 10%, with some orders up 20%, while smartphone and panel driver prices were flat. The company negotiates with each customer individually rather than applying uniform increases.
+Pricing power stems from shortage, not technology: 8-inch BCD prices rose about 10%, with some orders up 20%, while smartphone and panel driver prices were flat. Increases are negotiated customer by customer, not applied uniformly.
 
-On costs, depreciation is 43.4% of revenue (2026Q1) and materials about 20%, with the balance labour, energy and R&D (R&D at 8.3% of revenue). Gross margin sensitivity to depreciation is close to 1:1.
+Depreciation is 43.4% of revenue (2026Q1) and materials about 20%; the balance is labour, energy and R&D (8.3% of revenue). Gross margin sensitivity to depreciation is close to 1:1.
 
-By customer mix, advanced-node customers are mainly HiSilicon and Cambricon, while mature-node customers include Will Semiconductor, GigaDevice, SG Micro, Silan and BYD Semiconductor. Order visibility is about one quarter and the company gives no long-term order commitments, so revenue forecasts can only roll forward quarter by quarter.
+Advanced-node customers are mainly HiSilicon and Cambricon; mature-node customers include Will Semiconductor, GigaDevice, SG Micro, Silan and BYD Semiconductor. Order visibility is about one quarter with no long-term commitments, so revenue forecasts can only roll forward quarter by quarter.
 
-An easily overlooked detail: price increases are negotiated customer by customer rather than set uniformly, so bargaining power varies widely across the customer base and the average ASP metric masks the structural divergence.
+Price increases are negotiated customer by customer, so bargaining power varies widely across the customer base and the average ASP masks the structural divergence.
 
 ## Chapter 4 Financial Analysis
 
-Revenue: RMB 6.322 billion in 2023, RMB 8.030 billion in 2024 and RMB 9.327 billion in 2025, a three-year CAGR of 21%; RMB 2.506 billion in Q1 2026, +11.5% YoY. Growth comes from capacity expansion and domestic substitution rather than price increases.
+Revenue: RMB 6.322 billion in 2023, RMB 8.030 billion in 2024 and RMB 9.327 billion in 2025, a three-year CAGR of 21%; RMB 2.506 billion in Q1 2026, +11.5% YoY. Growth comes from capacity expansion and domestic substitution, not price increases.
 
 Profit: net profit of USD 685 million in 2025, +39% YoY, though off a 2024 base of USD 493 million (-45% YoY), leaving profit at a low level on a two-year view. Q1 2026 net profit USD 197 million, +5% YoY; under A-share accounting, RMB 1.361 billion, +0.36% YoY.
 
@@ -81,15 +81,15 @@ Cash flow: 2025 EBITDA USD 5.256 billion, capex USD 8.1 billion, free cash flow 
 
 Balance sheet: total assets USD 52.271 billion, total liabilities USD 17.250 billion, debt ratio 33%, net debt USD 660 million, net debt-to-equity 1.9%. ROE about 2.7%, ROA about 1.3%.
 
-The relationship between depreciation and EBITDA merits separate mention: 2025 EBITDA of USD 5.256 billion less depreciation of USD 3.81 billion leaves about USD 1.45 billion; deduct interest and tax and net profit comes to USD 685 million. So "EBITDA looks good" and "net profit looks bad" can both be true at once; the key is how heavy the depreciation cut is.
+Depreciation versus EBITDA merits separate mention: 2025 EBITDA of USD 5.256 billion less depreciation of USD 3.81 billion leaves about USD 1.45 billion; deduct interest and tax and net profit comes to USD 685 million. "EBITDA looks good" and "net profit looks bad" can both be true at once; the key is how heavy the depreciation cut is.
 
 R&D spending USD 774 million in 2025, 8.3% of revenue, down 1.2 points YoY. Trimming R&D during a capacity build-out is common practice, but for a company that must catch up via N+3, this is a signal to track.
 
 ## Chapter 5 Management
 
-Liu Xunfeng is chairman (age 61), with Zhao Haijun and Liang Mong Song as co-CEOs. Zhao oversees operations and customers; Liang oversees advanced-process technology (age 74, 2025 compensation RMB 28.81 million). Wu Junfeng is finance head.
+Liu Xunfeng is chairman (age 61); Zhao Haijun and Liang Mong Song are co-CEOs. Zhao oversees operations and customers; Liang oversees advanced-process technology (age 74, 2025 compensation RMB 28.81 million). Wu Junfeng is finance head.
 
-Guidance delivery is strong: Q4 2025 and Q1 2026 guidance both landed within range or above the upper bound, and Q2 guidance was raised by 2 points. Disclosure is candid: the company proactively explains depreciation pressure without spin.
+Guidance delivery is strong: Q4 2025 and Q1 2026 guidance both landed within range or above the upper bound; Q2 guidance was raised by 2 points. Disclosure is candid: the company proactively explains depreciation pressure without spin.
 
 Capital allocation: RMB 53.2 billion STAR Market IPO in 2020, USD 8.1 billion capex in 2025, RMB 40.6 billion acquisition of 49% of SMIC North in 2026 (share issuance, 7% dilution), no dividend for fiscal 2025, no buyback.
 
@@ -101,15 +101,15 @@ On related-party transactions, the counterparties in the RMB 40.6 billion acquis
 
 Four drivers: capacity (four new 12-inch lines at 100,000 wafers/month each, ramping through 2026–2027), price hikes (8-inch BCD +10%; TSMC plans to raise mature-node quotes in early 2027), domestic substitution (China revenue at 88.9%, share rising to 5%) and advanced nodes (Huawei takes about 43% of N+2 capacity, Cambricon about 11%).
 
-Capacity and substitution are certain medium-term trends; price hikes are cyclical and advanced nodes remain constrained by equipment controls. 2026 revenue growth rests mainly on the first two, while 2027 profit elasticity depends on price hikes and advanced nodes.
+Capacity and substitution are certain medium-term trends; price hikes are cyclical and advanced nodes remain constrained by equipment controls. 2026 revenue growth rests mainly on the first two; 2027 profit elasticity depends on price hikes and advanced nodes.
 
-On structural opportunities, the 8-inch/12-inch divergence merits attention. Globally there is almost no new 8-inch capacity and this round of price hikes is steepest there, whereas new 12-inch lines release capacity in clusters, with potential oversupply in 2027. With revenue split 23.6% 8-inch and 76.4% 12-inch, the company benefits near term from 8-inch and comes under pressure medium term from 12-inch.
+Watch the 8-inch/12-inch divergence. Globally there is almost no new 8-inch capacity and this round of price hikes is steepest there, whereas new 12-inch lines release capacity in clusters, with potential oversupply in 2027. With revenue split 23.6% 8-inch and 76.4% 12-inch, the company benefits near term from 8-inch and comes under pressure medium term from 12-inch.
 
-The barrier in automotive-grade business deserves separate mention: AEC-Q100 certification, zero-defect requirements and 18–24 month qualification; once in the supply chain, replacement is very difficult. Industrial and automotive revenue is 14.0% of the total, +62.6% YoY — the business at SMIC that most resembles a moat.
+The automotive-grade barrier deserves separate mention: AEC-Q100 certification, zero-defect requirements and 18–24 month qualification; once in the supply chain, replacement is very difficult. Industrial and automotive revenue is 14.0% of the total, +62.6% YoY — the business at SMIC that most resembles a moat.
 
 ## Chapter 7 Competitive Landscape
 
-TSMC's 2nm mass production and 67.7% gross margin are the technology anchor. Samsung Foundry holds 6.4% share with yields under pressure, while UMC and GlobalFoundries stay on mature nodes at 32.5% and 28.3% gross margins respectively; Hua Hong chases specialty processes at a 13.0% gross margin, trading capacity expansion for share.
+TSMC's 2nm mass production and 67.7% gross margin anchor the technology end. Samsung Foundry holds 6.4% share with yields under pressure. UMC and GlobalFoundries stay on mature nodes at 32.5% and 28.3% gross margins respectively; Hua Hong chases specialty processes at a 13.0% gross margin, trading capacity expansion for share.
 
 SMIC ranks third by scale, with mid-range growth and a lower-middle 20.1% gross margin. Its edge is being "the only mainland player"; its handicap is "highest cost, two generations behind". Its real competitors are domestic peers (Hua Hong, Nexchip), not TSMC.
 
@@ -119,9 +119,9 @@ Samsung Foundry is the only player capable of challenging TSMC over the medium t
 
 ## Chapter 8 Risk factors
 
-① Depreciation risk: 2026 depreciation of about USD 5 billion, +30% YoY and still rising in 2027, pressuring gross margin; ② Overcapacity: mainland China's mature-node capacity reaches 33% of global in 2027, potentially triggering a price war; ③ Equipment controls: in April 2026 the US plans to add DUV to China bans; ④ Valuation risk: 205x P/E, 6.3x P/B, A/H premium of 121%; ⑤ Governance risk: no dividend, no buyback, state-led; ⑥ Technology risk: without EUV, node progression faces a physical ceiling.
+① Depreciation: 2026 depreciation of about USD 5 billion, +30% YoY and still rising in 2027, pressuring gross margin; ② Overcapacity: mainland China's mature-node capacity reaches 33% of global in 2027, potentially triggering a price war; ③ Equipment controls: in April 2026 the US plans to add DUV to China bans; ④ Valuation: 205x P/E, 6.3x P/B, A/H premium of 121%; ⑤ Governance: no dividend, no buyback, state-led; ⑥ Technology: without EUV, node progression faces a physical ceiling.
 
-Ranking the six risks by probability: depreciation (certain), cutthroat competition (high probability in 2027), premium compression (high probability, timing uncertain), controls (medium probability), governance (certain but low impact) and technology roadmap (low probability, long cycle). The first two determine 2027 profit; the last four determine valuation.
+Ranked by probability: depreciation (certain), cutthroat competition (high probability in 2027), premium compression (high probability, timing uncertain), controls (medium probability), governance (certain but low impact) and technology roadmap (low probability, long cycle). The first two determine 2027 profit; the last four determine valuation.
 
 The risks are not independent: depreciation and cutthroat competition amplify each other. A price war caps ASP while depreciation is still booked, squeezing gross margin from both sides — the combination to guard against most in 2027.
 
@@ -135,9 +135,9 @@ Three key assumptions underpin the forecast: 1) Q2 guidance is met; 2) depreciat
 
 Sensitivity: each 1 percentage point change in gross margin, on 2026E revenue of USD 11.4 billion, moves gross profit by about USD 114 million and net profit by about RMB 800 million, equal to 13% of 2026E net profit. Gross margin is therefore the most sensitive variable in this forecast, more so than revenue growth.
 
-Downside risk to the forecast comes mainly from ASP: if Q3 prices rise only 2% and Q4 stays flat, 2026 net profit could be just RMB 5 billion, 20% below consensus. Upside comes from depreciation running below expectations.
+Downside risk comes mainly from ASP: if Q3 prices rise only 2% and Q4 stays flat, 2026 net profit could be just RMB 5 billion, 20% below consensus. Upside comes from depreciation running below expectations.
 
-The forecast's credibility rests on how stable the three assumptions are. The first (Q2 guidance is met) has the backing of a high hit rate in Q1 and is the most credible; the second (no further depreciation revisions) awaits company confirmation and is currently an open exposure; the third (price increases extending into H1 2027) depends on TSMC's mature-node pricing and the pace of domestic capacity release, and is the least certain. Credibility declines across the three, so this report sets a wide 2027 forecast range rather than a precise number — the honesty research demands.
+The forecast's credibility rests on how stable the three assumptions are. The first (Q2 guidance is met) has the backing of a high hit rate in Q1 and is the most credible; the second (no further depreciation revisions) awaits company confirmation and is an open exposure; the third (price increases extending into H1 2027) depends on TSMC's mature-node pricing and the pace of domestic capacity release, and is the least certain. Credibility declines across the three, so this report sets a wide 2027 forecast range rather than a precise number — the honesty research demands.
 
 ## Chapter 10 Valuation
 
@@ -161,25 +161,25 @@ Existing holders: hold, as selling carries an opportunity cost, but trim in tran
 
 Advice by investor type: long-term capital (three years or more) can wait to build in tranches below RMB 100 and accept two years of low returns; short-term capital should stay out, as daily swings often run 6%–19%; existing holders should not add and should trim in tranches above RMB 155.
 
-A final note on timing: all judgments in this report rest on information available before 2026/08/10. Q2 results are due on August 13; if the figures deviate materially from guidance, the forecasts in this report will need to be recalculated in full.
+Timing: all judgments rest on information available before 2026/08/10. Q2 results are due August 13; if the figures deviate materially from guidance, the forecasts will need to be recalculated in full.
 
 ## Chapter 12 Appendix: Definitions and Sources
 
-Currency: the company reports in USD and our analysis is in USD. A-share valuation is translated into RMB at the 2026/08/10 midpoint rate of 6.7367; HKD is converted to USD at 7.80, implying HKD 1 ≈ RMB 0.865.
+The company reports in USD; our analysis is in USD. A-share valuation is translated into RMB at the 2026/08/10 midpoint rate of 6.7367; HKD is converted to USD at 7.80, implying HKD 1 ≈ RMB 0.865.
 
 Market cap: A-share price of 126.25 × 8.561 billion total shares = RMB 1.08 trillion; pricing A and H shares separately gives roughly RMB 690 billion (approximate). The 205x P/E is on the quote-software basis; on TTM net profit attributable to shareholders of RMB 4.94 billion it recalculates to 219x.
 
-Note: the RMB 40.6 billion share-issue acquisition completed in July 2026 raised total shares from about 7.96 billion to 8.561 billion, so per-share data spanning July are not directly comparable. The Q2 report is scheduled for disclosure on 2026/08/13 and this report does not cite its data.
+The RMB 40.6 billion share-issue acquisition completed in July 2026 raised total shares from about 7.96 billion to 8.561 billion, so per-share data spanning July are not directly comparable. The Q2 report is scheduled for disclosure on 2026/08/13; this report does not cite its data.
 
-One correction on data checking: the working papers used HKD 1 = RMB 0.92, producing an A/H premium of 107%; recalculated at the 2026/08/10 midpoint of 6.7367 (HKD 1 ≈ RMB 0.865), it is 121%. The difference stems entirely from the FX assumption and does not change the conclusion that A-shares cost twice as much as H-shares.
+Data check: the working papers used HKD 1 = RMB 0.92, producing an A/H premium of 107%; recalculated at the 2026/08/10 midpoint of 6.7367 (HKD 1 ≈ RMB 0.865), it is 121%. The difference stems entirely from the FX assumption and does not change the conclusion that A-shares cost twice as much as H-shares.
 
-One further technical point: the company's fiscal year is the calendar year, with Q1 covering January–March, consistent with A-shares; but Hong Kong filings are in USD while A-share filings are in RMB, so cross-market comparisons require unifying the currency and FX date first.
+The company's fiscal year is the calendar year, with Q1 covering January–March, consistent with A-shares; but Hong Kong filings are in USD while A-share filings are in RMB, so cross-market comparisons require unifying the currency and FX date first.
 
 ## Sources
 
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
 - UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
+- Yahoo Finance historical prices for 0981.HK: close HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
 - Q2 results due 2026/08/13; this report does not cite the company's data

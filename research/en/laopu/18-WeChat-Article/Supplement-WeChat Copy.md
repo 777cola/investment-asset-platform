@@ -10,7 +10,7 @@ Copy ready to publish as-is (plain text, no tables, no tags). About 1,400 Chines
 
 ## Net profit +88%, stock -60%: the market does the math better than the company
 
-Start with an uncomfortable fact. Laopu Gold's 2026 interim report showed revenue of RMB 19.81 billion, up 60.3% YoY, and net profit of RMB 4.27 billion, up 88.2%, with net margin at a record-high 21.5%. Over the same period the stock fell from HKD 1,065 to HKD 337, a 68% drawdown.
+Laopu Gold's 2026 interim report showed revenue of RMB 19.81 billion, up 60.3% YoY, and net profit of RMB 4.27 billion, up 88.2%, with net margin at a record-high 21.5%. Over the same period the stock fell from HKD 1,065 to HKD 337, a 68% drawdown.
 
 The best-looking interim report in history on one side; the worst share-price performance in history on the other. Both are true at once, which means the market is pricing something that does not show up in the financials.
 
@@ -20,7 +20,7 @@ That something is "peak profit".
 
 The interim report discloses half-year figures only. On a quarterly breakdown, the picture changes completely.
 
-In Q2 2026, Laopu generated revenue of RMB 2.3 billion to RMB 3.95 billion and net profit of RMB 510 million to RMB 760 million, down more than 80% QoQ and 34% to 56% YoY — its first single-quarter profit decline since listing.
+Q2 2026 revenue was RMB 2.3 billion to RMB 3.95 billion, net profit RMB 510 million to RMB 760 million, down more than 80% QoQ and 34% to 56% YoY — the first single-quarter profit decline since listing.
 
 The reason is not complicated. At the end of February the company raised prices 20% to 30% across all channels, with per-gram prices for some products exceeding RMB 2,500. Once the price-increase announcement landed, existing customers bought ahead of the change; combined with the gold rush as gold hit an all-time high of USD 5,419/oz in January, these two forces pulled demand from the next two quarters into one — Q1 tax-inclusive sales were about RMB 19 billion, twice the full-year 2024 figure in a single quarter.
 
@@ -30,23 +30,23 @@ So "H1 +60.3%" is the average of Q1's +200% and Q2's -40%. This is not growth; i
 
 ## II. The 41% gross margin has been misread
 
-Many argue Laopu's 41.3% gross margin is "a record high and unsustainable." That is only half right.
+Laopu's 41.3% gross margin is not "a record high and unsustainable." That is only half right.
 
-The history: 41.2% in 2021, 41.9% in 2022, 41.9% in 2023, 41.2% in 2024, 37.6% in 2025. 41% is this company's norm; the 37.6% of 2025 is the anomaly.
+The history: 41.2% in 2021, 41.9% in 2022, 41.9% in 2023, 41.2% in 2024, 37.6% in 2025. 41% is this company's norm; 37.6% in 2025 is the anomaly.
 
-Why was 2025 anomalous? Gold prices rose too fast, and its two price hikes in August and October both failed to keep pace with costs, compressing the gross margin by 3.6pp. The return to 41.3% in the first half of 2026 rests on RMB 16 billion of cheap gold stockpiled at the end of 2025, plus the price increase in late February.
+2025 was anomalous because gold prices rose too fast: its two price hikes in August and October both failed to keep pace with costs, compressing the gross margin by 3.6pp. The return to 41.3% in the first half of 2026 rests on RMB 16 billion of cheap gold stockpiled at the end of 2025, plus the price increase in late February.
 
-This distinction matters. If 41.3% were a historical peak, the risk would sit on the gross margin side; if it is a return to normal, the risk sits on the revenue side. I lean toward the latter—what truly cannot hold up is not the gross margin but that RMB 19 billion quarterly sales figure.
+The distinction matters. If 41.3% were a historical peak, the risk would sit on the gross margin side; if it is a return to normal, the risk sits on the revenue side. I lean toward the latter—what truly cannot hold up is not the gross margin but that RMB 19 billion quarterly sales figure.
 
 ## III. The RMB 19 billion inventory is the real story here
 
-Inventory on the books is RMB 19.02 billion, equal to 271 days of turnover — 55 days more than at end-2025. In plain terms, what the stores sell today was, on average, gold stock purchased nine months ago.
+Inventory on the books is RMB 19.02 billion, equal to 271 days of turnover — 55 days more than at end-2025. What the stores sell today was, on average, gold stock purchased nine months ago.
 
-When gold rises it amplifies profit; when it falls it becomes a source of impairment. The same balance sheet magnifies moves in both directions.
+When gold rises this amplifies profit; when it falls it becomes a source of impairment. The same balance sheet magnifies moves in both directions.
 
-First-half operating cash flow was +RMB 2.01 billion, positive for the first time in three years — which sounds good. On closer inspection, however, the improvement came not from earning more but from buying less: inventory growth slowed from 290% to 18.5%.
+First-half operating cash flow was +RMB 2.01 billion, positive for the first time in three years. The improvement came not from earning more but from buying less: inventory growth slowed from 290% to 18.5%.
 
-More striking is the dividend: RMB 3.19 billion paid out, RMB 1.18 billion more than operating cash flow, with the gap covered from cash on the books. A company paying out more in dividends than the cash it generates can only be explained by "there is still money on the books," not by "cash flow is strong."
+More striking is the dividend: RMB 3.19 billion paid out, RMB 1.18 billion more than operating cash flow, with the gap covered from cash on the books. Paying out more in dividends than the cash it generates is explained by "there is still money on the books," not by "cash flow is strong."
 
 ## IV. Is 7x PE a trap or an opportunity
 
@@ -56,21 +56,21 @@ The cheapness carries a precondition: the denominator is peak profit. Annualisin
 
 For the same company, both "7x" and "12x" are correct — the only difference is the denominator.
 
-I ran three valuation scenarios: bear case HKD 222 (-34%), base case HKD 352 (+4%), bull case HKD 595 (+77%). A 2:1 payoff ratio looks decent, but weighted 40/40/20 the expected price is HKD 348.6, just 3.4% upside to the current price.
+Three valuation scenarios: bear case HKD 222 (-34%), base case HKD 352 (+4%), bull case HKD 595 (+77%). A 2:1 payoff ratio looks decent, but weighted 40/40/20 the expected price is HKD 348.6, just 3.4% upside to the current price.
 
 Taking on 34% downside for 3.4% expected return is not an opportunity — it is zero room for error.
 
 ## V. My conclusion: wait for a quarter of falling gold prices
 
-Laopu is not a company that will die. All 45 stores sit in top-tier malls, all are directly operated, there is no net-debt crisis, and the brand remains. The 2026 National Day period brought "price cuts without volume," but the stores are still there and so is the customer base.
+Laopu will not die. All 45 stores sit in top-tier malls, all are directly operated, there is no net-debt crisis, and the brand remains. The 2026 National Day period brought "price cuts without volume," but the stores are still there and so is the customer base.
 
-Its problem is not "whether it is good" but "when it will get good."
+The problem is not "whether it is good" but "when it will get good."
 
-My rating is therefore "Watch, wait for gold prices to stabilize." Two trigger conditions are fixed: gold holds in a USD 4,000 to 4,300 range for a quarter with same-store sales turning positive; or the share price falls below HKD 250.
+Rating: "Watch, wait for gold prices to stabilize." Two trigger conditions are fixed: gold holds in a USD 4,000 to 4,300 range for a quarter with same-store sales turning positive; or the share price falls below HKD 250.
 
 One honest point to close. A company that can push gross margin to 41% and single-store sales to RMB 1 billion while gold prices rise has real skill. But the hard part of investing is never recognizing skill — it is judging what that skill is worth.
 
-The price the market is offering now says this skill is worth 10x P/E. At that price you do not lose, but you do not gain either.
+The market now prices this skill at 10x P/E. At that price you do not lose, but you do not gain either.
 
 So I keep my money in my pocket and the company on my list. Let it prove itself.
 
@@ -80,5 +80,5 @@ So I keep my money in my pocket and the company on my list. Let it prove itself.
 - Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
 - Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
-- Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
+- Valuation on stockanalysis.com/quote/hkg/6181 uses share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

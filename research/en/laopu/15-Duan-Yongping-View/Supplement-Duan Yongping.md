@@ -80,5 +80,5 @@ As for me, what would I do at HKD 337? Nothing. Add it to the watchlist and wait
 - Laopu Gold 2026 Interim Report: inventory and cash flow disclosures (22 September 2026)
 - Guosheng Securities, China Merchants Securities and Everbright Securities: interim results review, August–September 2026
 - Zhitong Finance: Gold jumps more than 4% in a single session; Laopu rebounds (2026/10/09)
-- Valuation on stockanalysis.com/quote/hkg/6181 is based on share count and TTM net profit
+- Valuation on stockanalysis.com/quote/hkg/6181 uses share count and TTM net profit
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/09)

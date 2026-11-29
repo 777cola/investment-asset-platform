@@ -73,6 +73,6 @@ Price watching needs no calendar, only a condition: revalue when P/S (TTM) ≤30
 
 - Palantir 2026Q2 earnings press release (3 August 2026, investors.palantir.com)
 - Palantir 2026Q1 earnings press release (2026/05/03): Q1 revenue USD 1.633 billion, +85% YoY
-- Palantir (PLTR): quote and share data sourced from stockanalysis.com/stocks/pltr/; market cap calculated on a base of 2.41 billion shares
-- Yahoo Finance: Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
-- Share price vs. 52-week range: batchdata closing data (as of 2026/10/05)
+- Palantir (PLTR): quote and share data from stockanalysis.com/stocks/pltr/; market cap calculated on 2.41 billion shares
+- Palantir reported 1,049 customers for 2026Q2 (reported August 31, 2026), of which 870 were commercial
+- Share price vs 52-week range: batchdata closing data (as of 2026/10/05)

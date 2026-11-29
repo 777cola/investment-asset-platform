@@ -10,19 +10,19 @@ Sources: Amazon 2026Q3 results (net sales 201,944, operating income 28,076, othe
 
 ## USD 77.2 billion in a single quarter
 
-On October 29, Amazon reported its strongest income statement in thirty years. Operating profit reached USD 28.08 billion, up 61% YoY, and operating margin hit 13.9%, the highest in company history. AWS grew 39.3%, its sixth consecutive quarter of acceleration, while backlog stood at USD 578 billion, up triple digits YoY, with compute capacity for 2027 through 2028 already fully booked by customers.
+October 29 brought Amazon's strongest income statement in thirty years. Operating profit reached USD 28.08 billion, up 61% YoY, and operating margin hit 13.9%, the highest in company history. AWS grew 39.3%, its sixth consecutive quarter of acceleration; backlog stood at USD 578 billion, up triple digits YoY, with compute capacity for 2027 through 2028 already fully booked.
 
-The same earnings report contains another number: USD 77.26 billion went to buying land, building facilities and purchasing chips in a single quarter, up 120% YoY. Free cash flow over the past twelve months was negative USD 42.4 billion.
+The same report contains another number: USD 77.26 billion went to buying land, building facilities and purchasing chips in a single quarter, up 120% YoY. Free cash flow over the past twelve months was negative USD 42.4 billion.
 
-Put these two numbers together and you have the whole Amazon story today.
+Together these two numbers are the whole Amazon story today.
 
-## First, the good news: this is not financial engineering but real capability
+## This is real capability, not financial engineering.
 
 Split the group into its three segments and the picture is clear.
 
-AWS generated USD 45.98 billion of quarterly revenue and USD 17.78 billion of operating income at a 38.7% margin—on its own, more than 60% of group profit. North America retail revenue grew just 6%, yet operating income jumped from USD 4.79 billion to USD 8.72 billion, lifting the margin from 4.3% to 7.7%. The international segment came in at 3.7%.
+AWS generated USD 45.98 billion of quarterly revenue and USD 17.78 billion of operating income at a 38.7% margin—on its own, more than 60% of group profit. North America retail revenue grew just 6%, yet operating income jumped from USD 4.79 billion to USD 8.72 billion, lifting the margin from 4.3% to 7.7%. International came in at 3.7%.
 
-The most valuable line sits in the detail: global unit volume rose 12% while shipping costs rose only 11%; excluding fuel prices and line-haul rate increases, shipping costs rose just 8%, 400 basis points below volume growth. In plain terms, inventory sits closer to customers, more packages are consolidated, and the same spend moves more orders.
+The most valuable line sits in the detail: global unit volume rose 12% while shipping costs rose only 11%; excluding fuel prices and line-haul rate increases, shipping costs rose just 8%, 400 basis points below volume growth. Inventory sits closer to customers, more packages are consolidated, and the same spend moves more orders.
 
 Fulfillment cost per unit fell for a fourth consecutive year—the hardest metric to move in the gruelling retail business, and the real driver of the North America margin recovery from 4.3% to 7.7%. Not pricing, but efficiency.
 
@@ -30,21 +30,21 @@ Fulfillment cost per unit fell for a fourth consecutive year—the hardest metri
 
 Capex of RMB 77.26 billion consumed all operating cash flow and still fell short. Full-year 2026 guidance is RMB 220 billion, with management flagging a further "significant increase" in 2027. Ahead of the earnings release, UBS lifted its 2027 estimate from RMB 250 billion to over RMB 300 billion; Deutsche Bank sits at RMB 330 billion.
 
-Where does the money come from? Borrowing. Long-term debt rose from RMB 65.6 billion to RMB 173.1 billion within a year, and quarterly interest expense climbed from RMB 538 million to RMB 1.691 billion, up 214% YoY.
+Borrowing funds the gap. Long-term debt rose from RMB 65.6 billion to RMB 173.1 billion within a year, and quarterly interest expense climbed from RMB 538 million to RMB 1.691 billion, up 214% YoY.
 
-One point needs to be clear: negative free cash flow does not mean the business is deteriorating. Operating cash flow over the trailing twelve months was RMB 168.3 billion, up 28.7% YoY — the business is generating cash. Capex is what consumes it. And that spending is almost entirely expansionary — data centers, chips, power — not patchwork maintenance, with capacity already booked by customers two years out.
+Negative free cash flow does not mean the business is deteriorating. Operating cash flow over the trailing twelve months was RMB 168.3 billion, up 28.7% YoY — the business is generating cash. Capex is what consumes it. That spending is almost entirely expansionary — data centers, chips, power — not patchwork maintenance, with capacity already booked by customers two years out.
 
 Spending that can be stopped is not rigid spending. That is the most fundamental difference between this and "burning cash for growth."
 
 ## Why the stock has lagged despite earnings growth
 
-Closed at USD 259.30 on November 6, market cap USD 2.80 trillion, P/E 20.8x — just 8.7% off the 52-week high of USD 284.02 and still 30% above the low of USD 198.79.
+Closed at USD 259.30 on November 6; market cap USD 2.80 trillion; P/E 20.8x — 8.7% off the 52-week high of USD 284.02 and still 30% above the low of USD 198.79.
 
 The read-across: the market is neither panicking nor offering a discount. Operating profit rose 61% and the P/E is still 20x — not because the market missed it, but because it dares not award a higher multiple while cash flow is negative.
 
-The 20.8x figure carries a trap, however. In the first three quarters of 2026, Amazon's "other income" was USD 68.359 billion, 46% of pre-tax profit, mainly appreciation on its Anthropic stake. Strip that out and the net margin falls from 19.4% to 10.4%, and the P/E goes from 20.8x to 34x.
+The 20.8x carries a trap. In the first three quarters of 2026, Amazon's "other income" was USD 68.359 billion, 46% of pre-tax profit, mainly appreciation on its Anthropic stake. Strip that out and the net margin falls from 19.4% to 10.4%, and the P/E goes from 20.8x to 34x.
 
-So "Amazon is only 20x, what a bargain" folds Anthropic's valuation into Amazon's profit. In reality, at 34x, buying a company with AWS growing 40% is expensive for good reason — but there is no bargain to be had.
+So "Amazon is only 20x, what a bargain" folds Anthropic's valuation into Amazon's profit. At 34x, buying a company with AWS growing 40% is expensive for good reason — but there is no bargain to be had.
 
 ## The real knife: depreciation, landing in 2027
 
@@ -52,13 +52,13 @@ Not all of the USD 220 billion capex flows through the current-period P&L. It ca
 
 "Technology and infrastructure" costs already rose 20.2% this quarter, the fastest-growing line in the expense table — and this is only the beginning.
 
-In 2027, if capex really reaches USD 300 billion to 330 billion, depreciation takes another big step up. Whether the 13.9% operating margin holds then depends on whether AWS revenue growth outruns depreciation growth.
+In 2027, if capex reaches USD 300 billion to 330 billion, depreciation takes another big step up. Whether the 13.9% operating margin holds then depends on whether AWS revenue growth outruns depreciation growth.
 
 Jassy said on the call that AWS growth will exceed 40% in both 2027 and 2028. If that lands, today's capex is the best money spent; if it does not, the USD 220 billion becomes a rock on the income statement. Depreciation does not wait; revenue does.
 
 ## One more uncomfortable fact: AWS is no longer the fastest-growing cloud.
 
-All three major clouds reported in the same month: Google Cloud revenue came in at RMB 30.7 billion, up 103% YoY, Microsoft Azure grew 48% and AWS 39.3%.
+All three major clouds reported in the same month: Google Cloud revenue RMB 30.7 billion, up 103% YoY; Microsoft Azure up 48%; AWS up 39.3%.
 
 AWS remains the largest at RMB 46 billion a quarter, or RMB 184 billion annualised, but it is no longer the fastest. Six consecutive quarters of acceleration marks its best run in five years; within the industry, it is losing share.
 
@@ -68,11 +68,11 @@ The strategy is right, but it means part of AWS's growth depends on other compan
 
 ## So how to buy: one-third, wait for three numbers
 
-My answer: buy in tranches, starting with one third.
+Buy in tranches, starting with one third.
 
 Three valuation scenarios. Bear case USD 216: AWS growth falls to 25%, depreciation squeezes profit, 2027 EPS of USD 12 at 18x. Base case USD 330: AWS holds 40%, retail margin 7%, EPS of USD 15 at 22x. Bull case USD 438: AWS above 45%, advertising back to high-teens growth, EPS of USD 17.5 at 25x. Reward-to-risk 1.6 to 1.
 
-For a USD 2.8 trillion company that payoff is not spectacular, but it is enough. So build one third of the position first and hold the rest back for three numbers: Q1 2027 capex guidance, depreciation data, AWS growth.
+For a USD 2.8 trillion company that payoff is not spectacular, but it is enough. Build one third of the position first and hold the rest back for three numbers: Q1 2027 capex guidance, depreciation data, AWS growth.
 
 If all three hold, fill the position. If AWS growth drops below 30%, or backlog falls sequentially for two consecutive quarters, exit — watch the facts, not the price.
 
@@ -80,9 +80,9 @@ If all three hold, fill the position. If AWS growth drops below 30%, or backlog 
 
 Amazon is committing USD 77.2 billion of today's cash to buy 2028's compute.
 
-If it is right, earnings will catch up to the 20x P/E; if it is wrong, the USD 220 billion becomes depreciation weighing on the income statement.
+If it is right, earnings will catch up to the 20x P/E. If it is wrong, the USD 220 billion becomes depreciation weighing on the income statement.
 
-You do not need to judge whether it is right. You only need to judge which outcome you can bear—and then decide how much to buy.
+You do not need to judge whether it is right. You need to judge which outcome you can bear—then decide how much to buy.
 
 ## Sources
 

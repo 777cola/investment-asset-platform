@@ -6,7 +6,7 @@
 
 ## Notes
 
-All financial data are sourced from JD.com's Q2 and interim 2026 results announcement (2026/08/13) and its Q1 2026 announcement (2026/05/11). Share price, 52-week range and market cap reflect the HKEX close on 2026/10/26: HKD 99.40, -0.6%, range HKD 96–131.8, with 2.818 billion shares outstanding. Industry share is drawn from iResearch 2026Q2 on a blended basis (Meituan 43%, Taobao Shangou 42%, JD 15%) and from UBS 2026/03 on an order-volume basis (Meituan 51%, Taobao Shangou 42%, JD 7%). Broker views: BofA 2026/10/13 (HKD 145, 11x), JPMorgan 2026/10/04 (HKD 148), Morgan Stanley 2026/10/12 (underweight). The 2026 revenue figure of RMB 1.35 trillion is a rough estimate (Q2 RMB 346.4 billion × 4 quarters), not company guidance.
+Financial data are sourced from JD.com's Q2 and interim 2026 results announcement (2026/08/13) and Q1 2026 announcement (2026/05/11). Share price, 52-week range and market cap reflect the HKEX close on 2026/10/26: HKD 99.40, -0.6%, range HKD 96–131.8, 2.818 billion shares outstanding. Industry share comes from iResearch 2026Q2 on a blended basis (Meituan 43%, Taobao Shangou 42%, JD 15%) and UBS 2026/03 on an order-volume basis (Meituan 51%, Taobao Shangou 42%, JD 7%). Broker views: BofA 2026/10/13 (HKD 145, 11x), JPMorgan 2026/10/04 (HKD 148), Morgan Stanley 2026/10/12 (underweight). The 2026 revenue figure of RMB 1.35 trillion is a rough estimate (Q2 RMB 346.4 billion × 4 quarters), not company guidance.
 
 ## Financial summary (RMB billion)
 
@@ -21,7 +21,7 @@ All financial data are sourced from JD.com's Q2 and interim 2026 results announc
 | Non-GAAP net profit attributable to shareholders | 89 | 74 | +20.3% | — |
 | New business operating loss | -98.5 | -147.8 | Narrowed 33% | -103.5 |
 
-> Source: JD.com 2026Q2 results announcement (2026/08/13). 2025Q2 figures in each row are back-solved from the YoY growth rates disclosed in the announcement (3,100 = 2,954÷(1-4.7%); 516 = 641÷(1+24.3%); 138.5 = 72.6÷(1-47.6%)) and are therefore derived. 2026Q1 figures other than the new-business loss were not disclosed in the working papers and are left blank rather than estimated.
+> Source: JD.com 2026Q2 results announcement (2026/08/13). 2025Q2 figures in each row are derived, back-solved from the YoY growth rates disclosed in the announcement (3,100 = 2,954÷(1-4.7%); 516 = 641÷(1+24.3%); 138.5 = 72.6÷(1-47.6%)). 2026Q1 figures other than the new-business loss were not disclosed in the working papers and are left blank rather than estimated.
 
 ## Three-scenario valuation
 
@@ -31,109 +31,109 @@ All financial data are sourced from JD.com's Q2 and interim 2026 results announc
 | Neutral | RMB 36 billion | 9x | HK$125 | +26% |
 | Optimistic | RMB 42 billion | 11x | HK$175 | +76% |
 
-> Share capital 2.818 billion shares; RMB converted to HKD at 1.09. Adjusted net profit is our own model estimate, not company guidance. P/E references: BofA 11x, JPMorgan 10x, Morgan Stanley 8x.
+> Share capital 2.818 billion shares; RMB converted to HKD at 1.09. Adjusted net profit is our model estimate, not company guidance. P/E references: BofA 11x, JPMorgan 10x, Morgan Stanley 8x.
 
 ## Chapter 1 Company Overview
 
-JD.com (9618.HK) is China's largest self-operated retailer. Founded as a counter in Zhongguancun in 1998, it moved online in 2004 and built its own logistics in 2007 — a step that shaped the business for the next two decades. It operates in three segments: JD Retail (self-operated procurement and sales plus platform commission and advertising), JD Logistics (warehousing and fulfilment, including external customers) and new businesses (food delivery, Jingxi, JD Property, Europe's Joybuy).
+JD.com (9618.HK) is China's largest self-operated retailer. Founded as a Zhongguancun counter in 1998, it moved online in 2004 and built its own logistics in 2007 — a step that shaped the business for two decades. Three segments: JD Retail (self-operated procurement and sales plus platform commission and advertising), JD Logistics (warehousing and fulfilment, including external customers) and new businesses (food delivery, Jingxi, JD Property, Europe's Joybuy).
 
-2026Q2 mix: retail RMB 295.4 billion (85%), logistics RMB 64.1 billion (18%), new businesses RMB 7.26 billion (2%), segment total RMB 366.8 billion, consolidated elimination RMB 20.4 billion (logistics fulfilment for retail). Total shares 2.818 billion, of which Class B shares carry 20 votes each, giving the founder over 70% of voting power.
+2026Q2 mix: retail RMB 295.4 billion (85%), logistics RMB 64.1 billion (18%), new businesses RMB 7.26 billion (2%), segment total RMB 366.8 billion, consolidated elimination RMB 20.4 billion (logistics fulfilment for retail). Total shares 2.818 billion; Class B shares carry 20 votes each, giving the founder over 70% of voting power.
 
 ## Chapter 2 Industry Analysis
 
-Chinese e-commerce has become a zero-sum game. Social retail growth is stuck in the low single digits, online penetration has peaked, and the four major players — Alibaba, Pinduoduo, JD.com and Douyin — are invading each other's turf. Competition ultimately comes down to "density": Pinduoduo's lies in supply (white-label factories), Meituan's in riders (3 km in 30 minutes), Douyin's in traffic (content conversion) and JD.com's in its warehouse network (nationwide next-day delivery).
+Chinese e-commerce is now zero-sum. Social retail growth is stuck in low single digits, online penetration has peaked, and the four major players — Alibaba, Pinduoduo, JD.com and Douyin — are invading each other's turf. Competition comes down to density: Pinduoduo's lies in supply (white-label factories), Meituan's in riders (3 km in 30 minutes), Douyin's in traffic (content conversion) and JD.com's in its warehouse network (nationwide next-day delivery).
 
-The industry is shifting from far-field to instant delivery. With 30-minute delivery becoming the default expectation, next-day delivery has gone from "fast" to merely "passing grade." That is structural pressure for JD.com: its infrastructure is built around "national warehouses, next-day delivery," which is incompatible with the "3 km, 30 minutes" model of instant retail, and users will not migrate across systems. Its loss in the food delivery battle (share 31%→7%–10%) is fundamentally a matter of density math, not execution.
+The industry is shifting from far-field to instant delivery. With 30-minute delivery the default expectation, next-day delivery has gone from "fast" to merely "passing grade." That is structural pressure for JD.com: its infrastructure is built around "national warehouses, next-day delivery," incompatible with the "3 km, 30 minutes" model of instant retail, and users will not migrate across systems. Its loss in food delivery (share 31%→7%–10%) is a matter of density math, not execution.
 
 ## Chapter 3 Business model
 
-JD.com has three revenue streams: direct sales margin (product revenue RMB 267.1 billion), platform commission and advertising (RMB 30.9 billion, +8.3%), and logistics fulfilment (RMB 48.4 billion, +5.9%). Gross margin rises across the three, but scale falls in the same order—direct sales dominate volume, while advertising carries the fattest profit. This structure caps its margin: low-margin business accounts for 77%, high-margin business only 23%.
+JD.com has three revenue streams: direct sales (product revenue RMB 267.1 billion), platform commission and advertising (RMB 30.9 billion, +8.3%), and logistics fulfilment (RMB 48.4 billion, +5.9%). Gross margin rises across the three, but scale falls in the same order—direct sales dominate volume, advertising carries the fattest profit. That structure caps the margin: low-margin business is 77% of revenue, high-margin business 23%.
 
-Profitability rests on three levers: turnover (inventory of around 30 days), payment terms (operating cash flow is 5.3x net profit), and expenses (marketing expense ratio 5.9%). All three are near their limits, leaving the profit curve flat. The essence of the business is efficiency, not pricing power.
+Profitability rests on three levers: turnover (inventory of around 30 days), payment terms (operating cash flow 5.3x net profit), and expenses (marketing expense ratio 5.9%). All three are near their limits, so the profit curve stays flat. The essence of the business is efficiency, not pricing power.
 
 ## Chapter 4 Financial Analysis
 
-Revenue: RMB 346.4 billion, -2.9%. Electronics and home appliances RMB 157.9 billion, -11.8% on a high base from trade-in subsidies; general merchandise RMB 109.2 billion, +5.6%; services RMB 79.3 billion, +6.8%. Goods -5.4% versus services +6.8%: mix is improving, but the total is shrinking.
+Revenue RMB 346.4 billion, -2.9%. Electronics and home appliances RMB 157.9 billion, -11.8% against a high base from trade-in subsidies; general merchandise RMB 109.2 billion, +5.6%; services RMB 79.3 billion, +6.8%. Goods -5.4% versus services +6.8%: mix is improving, but the total is shrinking.
 
-Profit: operating profit RMB 4.5 billion versus -RMB 0.9 billion last year. The swing reflects RMB 5.9 billion of marketing expense savings and a RMB 4.9 billion smaller food-delivery loss, partly offset by a RMB 5.4 billion hit from lower revenue. Retail operating margin 4.6% (+0.1pct), the best ever for a major promotion quarter, but low quality — driven by expense cuts rather than competitive strength.
+Operating profit RMB 4.5 billion versus -RMB 0.9 billion last year. The swing reflects RMB 5.9 billion of marketing expense savings and a RMB 4.9 billion smaller food-delivery loss, partly offset by a RMB 5.4 billion hit from lower revenue. Retail operating margin 4.6% (+0.1pct), the best ever for a major promotion quarter, but low quality — driven by expense cuts rather than competitive strength.
 
-Cash: operating cash flow RMB 37.8 billion (+54.5%), free cash flow RMB 31.8 billion (+44.6%), trailing 12 months RMB 31.4 billion (RMB 10.1 billion last year). Cash and short-term investments RMB 235.1 billion, up RMB 9.7 billion from the start of the year. This is the healthiest part of the report, and the floor for valuation.
+Operating cash flow RMB 37.8 billion (+54.5%), free cash flow RMB 31.8 billion (+44.6%), trailing 12 months RMB 31.4 billion (RMB 10.1 billion last year). Cash and short-term investments RMB 235.1 billion, up RMB 9.7 billion from the start of the year. Cash is the healthiest part of the report and the floor for valuation.
 
 ## Chapter 5 Management
 
-Richard Liu (founder, executive chairman) controls over 70% of voting rights and sets strategy, while Xu Ran (CEO since May 2023) handles execution, drawing on a finance background and prior experience as a PwC audit partner. The division of labour is clear, but the results diverge: Grade A on execution (marketing spend -24.8%, free cash flow +44.6%), Grade D on strategy (RMB 40 billion into food delivery, 7%–10% share).
+Richard Liu (founder, executive chairman) controls over 70% of voting rights and sets strategy; Xu Ran (CEO since May 2023) handles execution, drawing on a finance background and prior experience as a PwC audit partner. The division of labour is clear, but results diverge: Grade A on execution (marketing spend -24.8%, free cash flow +44.6%), Grade D on strategy (RMB 40 billion into food delivery, 7%–10% share).
 
-Governance underpins a long-term discount: dual-class shares leave outside shareholders unable to veto major capital allocation, and the 2018 Minnesota incident, though no charges were filed, has left lasting reputational damage. Succession is not a near-term concern (Xu Ran), but there is no medium-term solution (no public arrangement at the strategy level).
+Governance underpins a long-term discount. Dual-class shares leave outside shareholders unable to veto major capital allocation, and the 2018 Minnesota incident, though no charges were filed, has left lasting reputational damage. Succession is not a near-term concern (Xu Ran), but there is no medium-term solution (no public arrangement at the strategy level).
 
 ## Chapter 6 Growth Drivers
 
-Three potential growth drivers, ranked by certainty. First, external logistics: JD Logistics Q2 revenue was RMB 64.1 billion, +24.3%, with external customers now more than half; this is the only business with certain double-digit growth, but its margin is only 3.5%. Second, service revenue and advertising: +6.8%, 22.9% of the total; each point gained improves the gross-margin mix. Third, Joybuy Europe: it ran a "summer Black Friday" in Q2, revenue +35% QoQ; still small, it is the only growth line that does not depend on China's existing market.
+Three growth drivers, ranked by certainty. First, external logistics: JD Logistics Q2 revenue RMB 64.1 billion, +24.3%, external customers now more than half; the only business with certain double-digit growth, but margin only 3.5%. Second, service revenue and advertising: +6.8%, 22.9% of the total; each point gained improves the gross-margin mix. Third, Joybuy Europe: a Q2 "summer Black Friday" lifted revenue +35% QoQ; still small, it is the only growth line that does not depend on China's existing market.
 
-Drags in the other direction: electronics and appliances (-11.8%, absorbed in the first half of 2027), food delivery (revenue -47.6%, deliberate contraction), and general merchandise (+5.6%, eroded by instant retail). Overall, 2027 revenue growth will be low single digit, not double digit.
+Drags: electronics and appliances (-11.8%, absorbed in the first half of 2027), food delivery (revenue -47.6%, deliberate contraction), general merchandise (+5.6%, eroded by instant retail). Overall, 2027 revenue growth will be low single digit, not double digit.
 
 ## Chapter 7 Competitive Landscape
 
 The four players divide labour clearly. Pinduoduo captures price-sensitive demand through white-label supply and an asset-light model at a 55%–60% gross margin; Meituan captures immediacy with a 51% order share and leading density; Alibaba captures the merchant ecosystem with a 42% blended share of flash sales; Douyin captures content traffic through a short conversion path but weak fulfilment. JD.com's position is authenticity plus speed, spanning 3C appliances and supermarket staples.
 
-Threat ranking: Meituan > Pinduoduo > Douyin > Alibaba. Meituan poses the most fundamental threat: it redefines "fast," and once user expectations shift, JD.com's core experience depreciates. Pinduoduo's threat is the slowest-building but most fundamental—it makes "cheap" the default option.
+Threat ranking: Meituan > Pinduoduo > Douyin > Alibaba. Meituan poses the most fundamental threat: it redefines "fast," and once user expectations shift, JD.com's core experience depreciates. Pinduoduo's threat builds slowest but cuts deepest—it makes "cheap" the default option.
 
 ## Chapter 8 Risk factors
 
-1. Cash burn persists. Food delivery is burning c.RMB 40 billion annualised; sustained over two years, that cuts cash coverage from 91.5% to 58% and shifts the valuation debate from "cash floor" to "cash drain." 2. Revenue still contracting. If Q3 retail remains negative, our base-case target price falls from 125 to 105. 3. Mindshare displacement. Instant retail is rewriting high-frequency categories and JD.com's share is eroding slowly — the most lethal threat over a ten-year horizon. 4. Governance risk. Dual-class shares leave shareholders unable to constrain capital allocation, with another large-scale investment cycle possible. 5. Policy and macro. Pace of national subsidy rollback, strength of the consumption recovery, Hong Kong market liquidity.
+1. Cash burn persists. Food delivery burns c.RMB 40 billion annualised; sustained over two years, that cuts cash coverage from 91.5% to 58% and shifts the valuation debate from "cash floor" to "cash drain." 2. Revenue still contracting. If Q3 retail remains negative, our base-case target price falls from 125 to 105. 3. Mindshare displacement. Instant retail is rewriting high-frequency categories and JD.com's share is eroding slowly — the most lethal threat over a ten-year horizon. 4. Governance risk. Dual-class shares leave shareholders unable to constrain capital allocation, with another large-scale investment cycle possible. 5. Policy and macro. Pace of national subsidy rollback, strength of the consumption recovery, Hong Kong market liquidity.
 
 ## Chapter 9 Earnings Forecast
 
-2026: revenue of about RMB 1.35 trillion (our rough calculation, based on Q2 RMB 346.4 billion and a single-digit decline in each of the following two quarters) and adjusted net profit of about RMB 34 billion (our model, back-solved from BofA's 11x corresponding to HKD 145). 2027: our base case assumes retail returns to low single-digit growth and food delivery losses narrow to within RMB 8 billion, giving adjusted net profit of RMB 36 billion; bear case RMB 28 billion (delivery losses stop narrowing and revenue continues to decline); bull case RMB 42 billion (delivery near break-even plus Joybuy scaling up).
+2026: revenue about RMB 1.35 trillion (our rough calculation, based on Q2 RMB 346.4 billion and a single-digit decline in each of the following two quarters); adjusted net profit about RMB 34 billion (our model, back-solved from BofA's 11x corresponding to HKD 145). 2027 base case: retail returns to low single-digit growth and food delivery losses narrow to within RMB 8 billion, giving adjusted net profit of RMB 36 billion. Bear case RMB 28 billion (delivery losses stop narrowing, revenue continues to decline); bull case RMB 42 billion (delivery near break-even plus Joybuy scaling up).
 
-Sensitivity of key assumptions: every additional RMB 5 billion of delivery losses cuts net profit by about RMB 5 billion; every 1 point of retail revenue growth shifts revenue by about RMB 11 billion and net profit by about RMB 400–500 million.The former is decisive, the latter gradual.
+Key assumptions: every additional RMB 5 billion of delivery losses cuts net profit by about RMB 5 billion; every 1 point of retail revenue growth shifts revenue by about RMB 11 billion and net profit by about RMB 400–500 million. Delivery losses are decisive; retail growth is gradual.
 
 ## Chapter 10 Valuation
 
-We cross-check on two bases. Market cap: HKD 280 billion / 2026 adjusted net profit of RMB 34 billion ≈ 7.5x. Enterprise value: market cap RMB 256.9 billion − cash RMB 235.1 billion = RMB 21.8 billion, or 0.6x RMB 34 billion of net profit—the market is ascribing almost no value to the retail, logistics and food-delivery businesses.
+We cross-check on two bases. Market cap: HKD 280 billion / 2026 adjusted net profit of RMB 34 billion ≈ 7.5x. Enterprise value: market cap RMB 256.9 billion − cash RMB 235.1 billion = RMB 21.8 billion, or 0.6x RMB 34 billion of net profit—the market ascribes almost no value to retail, logistics and food delivery.
 
-Three scenarios: bear case HKD 80 (7x, 0.85x PB), base case HKD 125 (9x), bull case HKD 175 (11x). At 30%/50%/20% probability weights, expected value is HKD 121.5, implying +22%.Sixty percent of that expected return rests on a single assumption—that management stops burning cash—rather than on business growth.
+Three scenarios: bear case HKD 80 (7x, 0.85x PB), base case HKD 125 (9x), bull case HKD 175 (11x). At 30%/50%/20% probability weights, expected value is HKD 121.5, implying +22%. Sixty percent of that expected return rests on one assumption—that management stops burning cash—not on business growth.
 
 ## Chapter 11 Investment Recommendations
 
 Rating: Watch. 12-month target price HKD 125 (Neutral), implying +26% upside. No position at the current price of HKD 99.40.
 
-Rationale: the valuation already discounts "no growth" (7.5x), but not "stop burning cash." Two buy triggers: 1) share price ≤HKD 90, at which net cash per share covers 101% of the market cap; 2) Q3 results show retail revenue turning positive and food delivery losses at ≤RMB 8 billion in the same quarter. Whichever comes first triggers a 2%–5% position, with total China e-commerce exposure capped at 8%.
+Rationale: the valuation discounts "no growth" (7.5x) but not "stop burning cash." Two buy triggers: 1) share price ≤HKD 90, at which net cash per share covers 101% of the market cap; 2) Q3 results show retail revenue turning positive and food delivery losses at ≤RMB 8 billion in the same quarter. Whichever comes first triggers a 2%–5% position, with total China e-commerce exposure capped at 8%.
 
-Three logical stop-losses: announcement of new large-scale investment, free cash flow turning negative, or a single-quarter cash decline exceeding RMB 20 billion. No price stop-loss—for a company underpinned by cash, the lower the price, the better the odds.
+Three logical stop-losses: announcement of new large-scale investment, free cash flow turning negative, or a single-quarter cash decline exceeding RMB 20 billion. No price stop-loss—for a cash-backed company, the lower the price, the better the odds.
 
 ## Chapter 12 Appendix: Data Definitions and Sources
 
 Basis of reporting: RMB, consolidated statements, fiscal 2026 second quarter (2026/04–06), released 2026/08/13. Segment margins are segment operating profit divided by segment revenue, with no elimination adjustments. Adjusted (non-GAAP) figures exclude share-based compensation and amortisation of intangible assets, but not gains or losses on asset disposals.
 
-Estimated figures: the 2025Q2 base (3,567/2,823/1,790/1,034/742/138.5) is back-calculated from YoY growth rates; 2026 adjusted net profit of RMB 34 billion is from our own model; net cash per share of RMB 83.5 = 2,351 ÷ 2.818 billion shares; market cap of HKD 280.1 billion = 99.40 × 2.818 billion shares.All estimated figures are flagged in the text and are not presented as company-disclosed figures.
+Estimated figures: the 2025Q2 base (3,567/2,823/1,790/1,034/742/138.5) is back-calculated from YoY growth rates; 2026 adjusted net profit of RMB 34 billion is from our own model; net cash per share of RMB 83.5 = 2,351 ÷ 2.818 billion shares; market cap of HKD 280.1 billion = 99.40 × 2.818 billion shares. All estimated figures are flagged in the text and are not presented as company-disclosed figures.
 
 ## Chapter 13: Divergence from Market Consensus
 
-Sell-side views on JD.com diverged publicly in October: JPMorgan at HKD 148, BofA at HKD 145 (11x 2026 adjusted P/E), Morgan Stanley cut to underweight (about 8x). The three differ little on revenue and profit assumptions; the entire gap comes down to what RMB 235.1 billion of cash is worth.
+Sell-side views on JD.com diverged publicly in October: JPMorgan at HKD 148, BofA at HKD 145 (11x 2026 adjusted P/E), Morgan Stanley cut to underweight (about 8x). Revenue and profit assumptions differ little across the three; the entire gap comes down to what RMB 235.1 billion of cash is worth.
 
 We part company with the bulls on two points. First, we count the cash at gross but do not give it full marks: it includes restricted funds, is not net of interest-bearing debt, and has historically been invested away. Second, we ascribe no value to a "food delivery reversal": with 7%–10% share and a 135.7% loss ratio, there is no reversal path.
 
-We part company with the bears on one: 7.5x already fully reflects pessimistic expectations, and further downside requires new facts (cash outflow), not new opinions. Our target price of 125 therefore sits above Morgan Stanley's implied level but below JPMorgan and BofA — in essence, "agree it is cheap, disagree on the speed of recovery."
+We part company with the bears on one: 7.5x already fully reflects pessimistic expectations, and further downside requires new facts (cash outflow), not new opinions. Our target price of 125 sits above Morgan Stanley's implied level but below JPMorgan and BofA — in essence, "agree it is cheap, disagree on the speed of recovery."
 
 ## Chapter 14 Quarterly Tracking Checklist
 
-Six questions every quarterly report must answer, ranked by importance. 1) JD Retail revenue YoY: a return to positive growth and the base case holds; still negative and the target price drops to 105. 2) New business operating loss: a QoQ narrowing of ≥ RMB 1 billion means the contraction is real; ≤ RMB 0.5 billion and it is merely seasonal. 3) Marketing expense ratio: a rebound above 6.5% means traffic is being bought again and the profit recovery has stalled. 4) Free cash flow: below RMB 5.4 billion (25÷4 plus a safety buffer) requires an explanation. 5) Cash and short-term investments: a single-quarter decline of more than RMB 20 billion is a veto signal. 6) Management's language on investment: "optimizing efficiency" means contraction; "seizing opportunities" means the fight continues.
+Six questions every quarterly report must answer, ranked by importance. 1) JD Retail revenue YoY: positive growth means the base case holds; still negative and the target price drops to 105. 2) New business operating loss: a QoQ narrowing of ≥ RMB 1 billion means the contraction is real; ≤ RMB 0.5 billion and it is merely seasonal. 3) Marketing expense ratio: above 6.5% means traffic is being bought again and the profit recovery has stalled. 4) Free cash flow: below RMB 5.4 billion (25÷4 plus a safety buffer) requires an explanation. 5) Cash and short-term investments: a single-quarter decline of more than RMB 20 billion is a veto signal. 6) Management's language on investment: "optimizing efficiency" means contraction; "seizing opportunities" means the fight continues.
 
-Of the six, the first two determine the target price and the last four determine whether the stock stays on the list. Recommendation: turn them into a table, fill it in once a quarter, no commentary, numbers only. If the numbers turn for two consecutive quarters, the conclusion changes on its own; no debate needed.
+The first two determine the target price; the last four determine whether the stock stays on the list. Recommendation: turn them into a table, fill it in once a quarter, no commentary, numbers only. If the numbers turn for two consecutive quarters, the conclusion changes on its own; no debate needed.
 
 ## Chapter 15 Segment Forecasts and Key Assumptions
 
-Retail: Q2 2026 revenue of roughly RMB 295.4 billion, followed by a single-digit decline in H2, puts full-year 2026 revenue at about RMB 1.13 trillion; 2027 assumes a neutral recovery to 0%–2% growth. We treat the 4.6% retail operating margin as the ceiling and assume 4.5% for 2027 — there is no room left to compress expenses, and a higher advertising mix only partially offsets.
+Retail: Q2 2026 revenue of roughly RMB 295.4 billion, followed by a single-digit decline in H2, puts full-year 2026 revenue at about RMB 1.13 trillion; 2027 assumes a neutral recovery to 0%–2% growth. The 4.6% retail operating margin is the ceiling; we assume 4.5% for 2027. There is no room left to compress expenses, and a higher advertising mix only partially offsets.
 
-Logistics: Q2 RMB 64.1 billion, +24.3%, the only confirmed double-digit growth; 2027 assumes +15% with margin held at 3.5% — a higher share of external customers dilutes margin while scale effects lift it, roughly offsetting each other.
+Logistics: Q2 RMB 64.1 billion, +24.3%, the only confirmed double-digit growth; 2027 assumes +15% with margin held at 3.5%. A higher share of external customers dilutes margin while scale effects lift it, roughly offsetting each other.
 
 New initiatives: 2026 revenue of about RMB 30 billion (Q2 RMB 7.26 billion, with further contraction thereafter), and losses of about RMB 38 billion in 2026, a neutral RMB 28 billion in 2027 and RMB 15 billion in 2028. This line is the biggest swing factor in valuation: every additional RMB 5 billion of loss cuts 2027 net profit by RMB 5 billion and the target price by about HKD 15.
 
 ## Chapter 16 Valuation Sensitivity
 
-We cross two variables: annual food-delivery loss (RMB 28/33/38 billion) against retail revenue growth (-2%/0%/+2%). The best combination (food-delivery loss of RMB 28 billion, retail +2%) maps to 2027 adjusted net profit of about RMB 42 billion and 11x P/E, implying HKD 175; the worst (food-delivery loss of RMB 38 billion, retail -2%) maps to RMB 28 billion and 7x, implying HKD 80.
+We cross two variables: annual food-delivery loss (RMB 28/33/38 billion) against retail revenue growth (-2%/0%/+2%). The best combination (food-delivery loss RMB 28 billion, retail +2%) maps to 2027 adjusted net profit of about RMB 42 billion and 11x P/E, implying HKD 175; the worst (RMB 38 billion, retail -2%) maps to RMB 28 billion and 7x, implying HKD 80.
 
-The four intermediate cells fall between HKD 95 and HKD 140, with a median of about HKD 118. Downside protection at the current price of HKD 99.4 therefore rests on "the worst case is only -20%", not on "the best case offers +76%".
+The four intermediate cells fall between HKD 95 and HKD 140, median about HKD 118. Downside protection at the current HKD 99.4 rests on "the worst case is only -20%", not on "the best case offers +76%".
 
 For position sizing, this is a trade with symmetric odds and a below-even win rate. Symmetric odds are worth waiting for; a below-even win rate does not justify a heavy position—hence the 5% cap and 3% initial position.
 
@@ -143,21 +143,21 @@ For position sizing, this is a trade with symmetric odds and a below-even win ra
 
 Key catalysts ahead: Q3 results in mid-November 2026 (watch retail revenue and new business losses); Double 11 close on 2026/11/14 (watch investment intensity); the annual report in March 2027 (watch full-year free cash flow and dividend policy); Q1 results in May 2027 (watch whether food delivery losses narrow to within RMB 7 billion).
 
-Of the four catalysts, the first two determine whether the rating is upgraded; the latter two determine whether the thesis holds. Re-read Chapter 6 (Management) and Chapter 13 (Differences from Consensus) after each catalyst.
+The first two catalysts determine whether the rating is upgraded; the latter two determine whether the thesis holds. Re-read Chapter 6 (Management) and Chapter 13 (Differences from Consensus) after each catalyst.
 
 ## Chapter 18 Report Usage Instructions and Disclaimer
 
-Prepared on 2026/10/26, this report reflects only public information available on or before that date. Our adjusted net profit forecasts (RMB 34 billion for 2026; RMB 28/36/42 billion for 2027) are model-derived, not company guidance. The probability weights on the three-scenario target prices (30%/50%/20%) are subjective judgments, not statistically expected values.
+Prepared 2026/10/26; reflects public information available on or before that date. Adjusted net profit forecasts (RMB 34 billion for 2026; RMB 28/36/42 billion for 2027) are model-derived, not company guidance. Probability weights on the three-scenario target prices (30%/50%/20%) are subjective judgments, not statistically expected values.
 
-Data conventions are set out in each chapter: segment revenue follows the announced basis; industry share is shown on a dual basis (iResearch blended 15% / UBS order volume 7%); all derived figures are labelled "rough calculation/back-solved." Where any figure differs from the original announcement, the original announcement prevails.
+Data conventions are set out in each chapter: segment revenue follows the announced basis; industry share is shown on a dual basis (iResearch blended 15% / UBS order volume 7%); derived figures are labelled "rough calculation/back-solved." Where any figure differs from the original announcement, the original announcement prevails.
 
-This report does not constitute investment advice. Our stance on JD is "watch and wait for food delivery losses to stop"; we would not build a position at the current price. Readers who already hold the stock should focus on the three logical stop-loss conditions (new large-scale investment, free cash flow turning negative, cash declining more than RMB 20 billion in a single quarter); these matter more than any target price.
+This report does not constitute investment advice. Our stance on JD is "watch and wait for food delivery losses to stop"; we would not build a position at the current price. Holders should focus on the three logical stop-loss conditions (new large-scale investment, free cash flow turning negative, cash declining more than RMB 20 billion in a single quarter); these matter more than any target price.
 
 ## Sources
 
 - JD.com Q2 and Interim 2026 Results Announcement (2026/08/13)
 - JD.com Q1 2026 Results Announcement (2026/05/11)
-- Wall Street CN: "JD.com Q2 Revenue Down Nearly 3% YoY, Still Beats Consensus" (2026/08/12)
+- JD.com Q2 revenue fell nearly 3% YoY but still beat consensus, Wall Street CN reported on 2026/08/12.
 - iResearch 2026Q2 food-delivery market blended share (published 2026/08/11, cited via Sina Finance); UBS instant-retail monthly tracker (2026/03)
 - BofA Securities on JD.com (2026/10/13): target price HKD 145, 11x 2026 adjusted P/E. JPMorgan (2026/10/04): HKD 148. Morgan Stanley (2026/10/12): underweight
 - 2026 Double 11: JD.com opens in-stock sales at 20:00 on October 12, running through November 14 (100EC.CN, 2026/10/11)

@@ -6,31 +6,31 @@
 
 ## Notes
 
-Alibaba: WeChat teaser copy and a clickbait headline that still holds up; every figure ties to the body text and can be lifted straight into the note
+Alibaba: WeChat teaser copy and a clickbait headline that still holds up. Every figure ties to the body text and can be lifted straight into the note
 
 ## Main text (ready to copy and publish)
 
 Alibaba's Earnings: Half Miracle, Half Bill
 
-The conclusion first: Alibaba closed at HKD 112.5 on August 24, 2026, down 8.54% in a single day. What fell was not the results but an HKD 80 billion placement. And the brightest part of the results — Cloud, with revenue up 45%, a 22-quarter high. One earnings report, two extremes.
+Alibaba closed at HKD 112.5 on August 24, 2026, down 8.54% in a single day. What fell was not the results but an HKD 80 billion placement. The brightest part of the results: Cloud, with revenue up 45%, a 22-quarter high. One earnings report, two extremes.
 
 1. Cloud: the best scorecard in five years
 
 In the first quarter of fiscal 2027 (April to June), Alibaba Cloud was renamed "AI Cloud and Computing Power Services," with revenue of RMB 48.44 billion, up 45% YoY — the fastest growth in 22 quarters. AI-related products within it came to RMB 12.376 billion, growing triple digits for 12 consecutive quarters.
 
-Profit matters more. Adjusted EBITA for this business was RMB 5.63 billion, up 133% YoY, with margin rising from 7.2% to 11.6%. Anyone in cloud knows what that means: asset-heavy businesses usually force a choice — sacrifice profit for growth, or growth for profit. Alibaba got both this time.
+Profit matters more. Adjusted EBITA for this business was RMB 5.63 billion, up 133% YoY, with margin rising from 7.2% to 11.6%. Asset-heavy businesses usually force a choice — sacrifice profit for growth, or growth for profit. Alibaba got both this time.
 
-Why? Three reasons. First, depreciation on the previous round of chip purchases has not fully run its course, so the cost side has not started paying the bill. Second, the whole industry is scrambling for computing power, and pricing is firm. Third, in-house chips are cutting costs — T-Head's Zhenwu M890 already serves more than 650 external customers across over 20 industries through Alibaba Cloud.
+Three reasons. First, depreciation on the previous round of chip purchases has not fully run its course, so the cost side has not started paying the bill. Second, the whole industry is scrambling for computing power, and pricing is firm. Third, in-house chips are cutting costs — T-Head's Zhenwu M890 already serves more than 650 external customers across over 20 industries through Alibaba Cloud.
 
 One detail nobody mentions: AliExpress recorded operating profit this quarter. International e-commerce went from burning cash to making money, something that has not happened in the past five years.
 
 2. Net profit -76%: where the money went
 
-Net profit attributable to shareholders fell to just RMB 10.54 billion, down 76% YoY, the lowest in nine quarters. It looks like a collapse. But broken down, only one piece reflects genuine operating deterioration: AI Labs and Applications lost roughly RMB 10.6 billion more.
+Net profit attributable to shareholders fell to just RMB 10.54 billion, down 76% YoY, the lowest in nine quarters. It looks like a collapse. Broken down, only one piece reflects genuine operating deterioration: AI Labs and Applications lost roughly RMB 10.6 billion more.
 
 The rest is one-off or accounting-related: goodwill impairment of RMB 4.46 billion; an EU fine provision of about RMB 4.3 billion; an effective tax rate jumping from 17.6% to 57.4%, adding roughly RMB 6 billion in tax; and interest and investment income falling from RMB 17.38 billion to RMB 9 billion, a drop of RMB 8.38 billion. The four items total about RMB 23 billion.
 
-So adjusted net profit is closer to the truth: RMB 20.72 billion, down only 38% YoY. That 38% roughly equals the incremental AI investment. In other words, without AI spending, net profit this quarter would have been about RMB 31 billion, down only 7% YoY.
+Adjusted net profit is closer to the truth: RMB 20.72 billion, down only 38% YoY. That 38% roughly equals the incremental AI investment. Without AI spending, net profit this quarter would have been about RMB 31 billion, down only 7% YoY.
 
 The business is not broken; the company deliberately changed lanes.
 
@@ -54,7 +54,7 @@ The placement was executed well: oversubscribed nearly 3x in under an hour, tota
 
 On August 24, the stock fell below the placement price of 112.70 and closed at 112.5. Even the placees were underwater.
 
-The same day, Joe Tsai bought 720,000 shares and Eddie Wu bought 350,000 shares, HKD 120 million combined. That sounds like a lot, but it is 0.15% of the HKD 80 billion placement. It is a gesture, not a hedge.
+The same day, Joe Tsai bought 720,000 shares and Eddie Wu bought 350,000 shares, HKD 120 million combined. That is 0.15% of the HKD 80 billion placement. A gesture, not a hedge.
 
 V. What it is worth: HKD 129 neutral, and 1-to-1.5 odds
 
@@ -64,7 +64,7 @@ At the current HKD 112.5, that is a 13% discount. Upside of 15%, downside of HKD
 
 To make money at these odds, the win rate has to exceed 60%. Of the two conditions required, "cloud sustains above 40% growth" has one quarter of data, and "AI applications narrow losses within two years" has not a single data point.
 
-So the conclusion is watch, not avoid. Good assets, neutral price, insufficient evidence.
+The conclusion is watch, not avoid. Good assets, neutral price, insufficient evidence.
 
 VI. At what price to buy, stated clearly
 

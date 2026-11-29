@@ -6,7 +6,7 @@
 
 ## Notes
 
-All data in this report are sourced from Oracle's FY2027Q1 earnings release and earnings call (September 10, 2026), the FY2026 annual report, S&P's rating announcement (July 2026) and batchdata market data (closing price of USD 144.79 on September 14, 2026). The statement that "market estimates attribute more than half to OpenAI" is an analyst calculation, not company disclosure; retain the wording "market estimates" at publication.
+All data in this report come from Oracle's FY2027Q1 earnings release and call (September 10, 2026), the FY2026 annual report, S&P's rating announcement (July 2026) and batchdata market data (closing price USD 144.79 on September 14, 2026). The statement that "market estimates attribute more than half to OpenAI" is an analyst calculation, not company disclosure; retain the wording "market estimates" at publication.
 
 ## Title options
 
@@ -16,7 +16,7 @@ All data in this report are sourced from Oracle's FY2027Q1 earnings release and 
 
 ## Body
 
-Let me start with the conclusion: Oracle's earnings report is the most fractured one I have seen this year.
+Oracle's earnings report is the most fractured one this year.
 
 The top half looks impossibly good. FY27Q1 revenue was USD 19.345 billion, up 30% YoY; cloud infrastructure OCI USD 7.388 billion, up 121% YoY; remaining performance obligations (RPO) USD 664 billion, up 46% YoY; net income USD 4.76 billion, EPS USD 1.56. All four beat consensus.
 
@@ -26,35 +26,35 @@ The bottom half is too ugly to look at closely.
 
 In the same quarter, capex was USD 28.499 billion, up 235% YoY, or 1.47x revenue. Free cash flow was negative USD 5.396 billion, versus negative USD 23.7 billion for the whole prior fiscal year. Total debt is about USD 129.5 billion, debt/EBITDA 4.3x. In July, S&P cut its rating to BBB-, one notch above junk. In August, it completed a USD 20 billion equity offering, equal to 4.5% of market cap.
 
-Read those lines together and something awkward emerges: a company with USD 4.76 billion of quarterly net income is selling stock and borrowing money to build the data centers that will fulfill its orders.
+Read those lines together: a company with USD 4.76 billion of quarterly net income is selling stock and borrowing money to build the data centers that will fulfill its orders.
 
-Why? Because its business has changed.
+Because its business has changed.
 
-A decade ago, Oracle sold database licenses and collected annual maintenance fees. Customers could not switch—replacing a bank's core system costs USD 200-500 million, takes 3-5 years and fails often. So gross margin was 90%, capex was barely needed, and cash flow was like an annuity.
+A decade ago, Oracle sold database licenses and collected annual maintenance fees. Customers could not switch—replacing a bank's core system costs USD 200-500 million, takes 3-5 years and fails often. Gross margin was 90%, capex was barely needed, and cash flow was like an annuity.
 
 Today, 60% of Oracle's revenue comes from cloud services. OCI sells racks, GPUs and power. Customers comparison-shop, go with whoever is cheaper, and can migrate in weeks. Gross margin is around 30%, and every USD 1 of revenue requires USD 1.5 of assets built first.
 
-So the story is not "a software company growing again"; it is "a software company turning into an IDC."
+The story is not "a software company growing again"; it is "a software company turning into an IDC."
 
 The transformation itself is no disgrace. The disgrace is buying IDC assets at a software company's valuation.
 
-At USD 144.79, the stock trades at 17.9x FY27 non-GAAP P/E, which looks inexpensive. But the denominator of that P/E does not account for enough depreciation. This quarter's capex of USD 28.5 billion, amortized over six years, adds USD 1.2 billion of quarterly depreciation going forward, versus only USD 1.9 billion now. Once all the new assets are in service, quarterly depreciation doubles—the income statement will be caught by its own capex.
+At USD 144.79, the stock trades at 17.9x FY27 non-GAAP P/E, which looks inexpensive. But the denominator does not account for enough depreciation. This quarter's capex of USD 28.5 billion, amortized over six years, adds USD 1.2 billion of quarterly depreciation going forward, versus only USD 1.9 billion now. Once all the new assets are in service, quarterly depreciation doubles—the income statement will be caught by its own capex.
 
 Another way to calculate: market cap USD 440 billion plus net debt USD 100 billion gives enterprise value of USD 540 billion; on a rough FY27 EBITDA of USD 40 billion, EV/EBITDA is about 13.5x. For a negative-free-cash-flow, BBB- heavy-asset company, 13.5x is not cheap.
 
 Now the USD 664 billion order book.
 
-It is real and legally binding. But it is a futures contract, not cash. Management says 12% converts within 12 months, or USD 76.6 billion. And the market estimates that more than half of that backlog is tied to OpenAI—a company that is still loss-making and surviving on round after round of financing.
+It is real and legally binding. But it is a futures contract, not cash. Management says 12% converts within 12 months, or USD 76.6 billion. The market estimates more than half of that backlog is tied to OpenAI—a company still loss-making and surviving on round after round of financing.
 
-What does that amount to? Oracle is using its investment-grade balance sheet to underwrite a startup's credit.
+Oracle is using its investment-grade balance sheet to underwrite a startup's credit.
 
 This has happened before, in telecom equipment. Lucent and Nortel extended vendor financing to upstart carriers, booked the revenue, never collected the cash, and both eventually disappeared.
 
-Of course, I may be overthinking it. If AI compute demand does not become oversupplied before 2028, Oracle will complete the transformation smoothly, become a stable-cash-flow compute operator by 2030, and anyone buying now triples their money.
+I may be overthinking it. If AI compute demand does not become oversupplied before 2028, Oracle will complete the transformation smoothly, become a stable-cash-flow compute operator by 2030, and anyone buying now triples their money.
 
 But look closely at how many conditions that "if" contains: OpenAI pays on time, financing costs do not rise, GPUs do not depreciate quickly, and the three big cloud providers do not start a price war. Four conditions, none of them in Oracle's own hands.
 
-So my answer is: avoid.
+My answer is: avoid.
 
 No buy price, just two things to watch. First, free cash flow turns positive for a single quarter and stays positive for two consecutive quarters—that would signal expansion has entered the harvest phase. Second, the stock falls below USD 100, implying EV/EBITDA of about 9.5x—only then do the odds flip.
 
@@ -70,7 +70,7 @@ Demand is real. But shareholders are not the highest-priority party in this trad
 
 ## Publishing note
 
-Suggested visuals: (1) a chart comparing the four FY27Q1 line items that beat consensus against the three cash-flow items that deteriorated; (2) a pie chart of the revenue mix shift (software 29% / OCI 38%); (3) a drawdown curve of the share price from 248.15 to 144.79. Risk note: this article is a personal research record and does not constitute investment advice.
+Suggested visuals: (1) chart comparing the four FY27Q1 line items that beat consensus against the three cash-flow items that deteriorated; (2) pie chart of the revenue mix shift (software 29% / OCI 38%); (3) drawdown curve of the share price from 248.15 to 144.79. Risk note: personal research record, not investment advice.
 
 ## Sources
 

@@ -6,7 +6,7 @@
 
 ## Notes
 
-The report comprises 12 chapters: overview, industry, business model, financials, management, growth drivers, competition, risks, earnings forecast, valuation, investment recommendation and appendix. 2025A figures are annual estimates derived from 2025Q3 and public guidance; 2026E/2027E are our own model outputs. Segment valuation multiples (search 15x, cloud 25x) are set by this report. All rough calculations are marked "approx."
+The report has 12 chapters: overview, industry, business model, financials, management, growth drivers, competition, risks, earnings forecast, valuation, investment recommendation and appendix. 2025A figures are annual estimates derived from 2025Q3 and public guidance; 2026E/2027E are our own model outputs. Segment valuation multiples (search 15x, cloud 25x) are set by this report. All rough calculations are marked "approx."
 
 ## Earnings forecast (USD million, except per-share data)
 
@@ -33,43 +33,43 @@ The report comprises 12 chapters: overview, industry, business model, financials
 | Net cash | RMB 265.1 billion cash − RMB 125.1 billion debt | +0.14 | Accounting basis |
 | Total | — | 3.34 | Against a current market cap of RMB 3.42 trillion, a 2% discount |
 
-> Segment valuation is indicative only: we annualise EBIT from segment operating profit. For search advertising, EBIT is approximated as Google Services operating profit less Cloud and Other. The 15x/25x multiples are set for this report, benchmarked against peers and historical ranges.
+> Segment valuation is indicative only: EBIT is annualised from segment operating profit. For search advertising, EBIT approximates Google Services operating profit less Cloud and Other. The 15x/25x multiples are set for this report, benchmarked against peers and historical ranges.
 
 ## Chapter 1 Company Overview
 
-Alphabet is Google's parent company. Its 2015 reorganisation created a three-tier structure: Google Services, Google Cloud and Other Bets. Q3 2026 revenue was USD 127.58 billion, of which Search and other was USD 63.35 billion, YouTube ads USD 11.21 billion, Google Network USD 7.46 billion, Google Cloud USD 30.71 billion, and Other Bets USD 372 million. The company is headquartered in Mountain View, California, with roughly 200,000 employees worldwide; under the dual-class share structure the founders hold about 51% of voting power.
+Alphabet is Google's parent company. Its 2015 reorganisation created a three-tier structure: Google Services, Google Cloud and Other Bets. Q3 2026 revenue was USD 127.58 billion: Search and other USD 63.35 billion, YouTube ads USD 11.21 billion, Google Network USD 7.46 billion, Google Cloud USD 30.71 billion, and Other Bets USD 372 million. The company is headquartered in Mountain View, California, with roughly 200,000 employees worldwide; under the dual-class share structure the founders hold about 51% of voting power.
 
 Share price USD 279.84 (close of October 30, 2026, -1.4%), market cap USD 3.42 trillion, total shares 12.22 billion (A+B+C). 52-week range 273.5–402.62, -30.5% from the high, +2.3% from the low.
 
-The main line of business evolution is clear: the 2015 reorganisation was meant to let Google focus on advertising and let Other Bets raise capital independently. A decade later, it is instead Cloud that has grown from within Google into a second curve, while Other Bets is still burning cash. Alphabet in 2026 is no longer the structure it was at the reorganisation—Cloud accounts for 24.1% of revenue and 27.4% of operating profit, and Other Bets' losses are less than 5%.
+Business evolution has diverged from the 2015 design. The reorganisation was meant to let Google focus on advertising and let Other Bets raise capital independently. A decade later, Cloud has grown from within Google into a second curve, while Other Bets is still burning cash. Alphabet in 2026 is no longer the structure it was at the reorganisation: Cloud accounts for 24.1% of revenue and 27.4% of operating profit, and Other Bets' losses are less than 5%.
 
 ## Chapter 2 Industry Analysis
 
 The internet industry is midway through its third structural shift: from "users seeking information" to "information seeking users." Profit pools sit at both ends of the value chain—upstream compute chips (NVIDIA gross margin above 70%) and downstream monetisation (advertising operating margin around 40%)—while the model layer in between runs losses across almost the entire industry.
 
-Where we are in the cycle: year three of AI capex investment, year one of depreciation recognition. The four major North American cloud providers will spend several hundred billion USD in combined capex in 2026, rising further in 2027, with depreciation charges concentrated in 2027–2028. Divergence has already begun: CoreWeave has retreated more than 70% from its high, and Oracle's free cash flow will not turn positive until the second half of fiscal 2028. The market is drawing a line between "compute backed by cash flow" and "compute backed by financing"—Alphabet sits in the former camp.
+The cycle is in year three of AI capex investment and year one of depreciation recognition. The four major North American cloud providers will spend several hundred billion USD in combined capex in 2026, rising further in 2027, with depreciation charges concentrated in 2027–2028. Divergence has already begun: CoreWeave has retreated more than 70% from its high, and Oracle's free cash flow will not turn positive until the second half of fiscal 2028. The market is drawing a line between "compute backed by cash flow" and "compute backed by financing"—Alphabet sits in the former camp.
 
-The advertising market's own growth rate is a constraint. Global digital advertising growth has slowed from double digits to high single digits, yet Alphabet's search advertising still manages +12%, driven by share gains and higher unit prices rather than industry tailwinds. Two implications follow: first, growth will increasingly depend on taking budget from others; second, in a macro downturn its advertising revenue will fall faster than the industry.
+The advertising market's own growth rate is a constraint. Global digital advertising growth has slowed from double digits to high single digits, yet Alphabet's search advertising still manages +12%, driven by share gains and higher unit prices rather than industry tailwinds. Two implications follow: growth will increasingly depend on taking budget from others, and in a macro downturn its advertising revenue will fall faster than the industry.
 
-One further industry observation: in 2026, incremental cloud market growth comes almost entirely from AI training and inference, while traditional IT migration to the cloud has slowed to single-digit growth. That is both an opportunity (a large increment) and a risk (a single source of increment)—if AI demand slows in 2027, the cloud market loses its only growth engine.
+In 2026, incremental cloud market growth comes almost entirely from AI training and inference, while traditional IT migration to the cloud has slowed to single-digit growth. That is both an opportunity (a large increment) and a risk (a single source of increment)—if AI demand slows in 2027, the cloud market loses its only growth engine.
 
 ## Chapter 3 Business model
 
-Alphabet sells three kinds of "inventory": intent (search keywords, near-zero marginal cost), attention (YouTube video, with content costs externalised) and compute (cloud, high fixed costs, where utilisation determines profit). Each carries a completely different cost structure, mapping to three margins: Google Services at a 40.7% operating margin, Google Cloud at 36.2%, and Other Bets deeply loss-making.
+Alphabet sells three kinds of inventory: intent (search keywords, near-zero marginal cost), attention (YouTube video, content costs externalised) and compute (cloud, high fixed costs, profit determined by utilisation). Each carries a different cost structure and maps to a different margin: Google Services at 40.7% operating margin, Google Cloud at 36.2%, Other Bets deeply loss-making.
 
-Vertical integration is the core feature: in-house TPU (chips) → self-built data centres (infrastructure) → Gemini (models) → Search/YouTube/Workspace (applications) → advertising and subscriptions (monetisation). No second company globally owns all five links. That is a huge advantage when capacity is tight (free from Nvidia allocation constraints) and a huge burden when demand is insufficient (fixed costs cannot be exited).
+Vertical integration is the core feature: in-house TPU chips → self-built data centres → Gemini models → Search/YouTube/Workspace applications → advertising and subscriptions. No second company globally owns all five links. That is a huge advantage when capacity is tight, free from Nvidia allocation constraints, and a huge burden when demand is insufficient, because fixed costs cannot be exited.
 
-Both ends of unit economics deserve clarity. On the search side, revenue per query less traffic acquisition cost leaves gross profit, and this portion carries almost no variable cost. On the cloud side, revenue per GPU/TPU hour less power, depreciation and O&M leaves gross profit, and this portion swings sharply with utilisation. One company, two completely different cost curves — this is the hardest part of analysing it.
+Both ends of unit economics deserve clarity. On search, revenue per query less traffic acquisition cost leaves gross profit, and that portion carries almost no variable cost. On cloud, revenue per GPU/TPU hour less power, depreciation and O&M leaves gross profit, and that portion swings sharply with utilisation. One company, two different cost curves — the hardest part of analysing it.
 
-One revenue item is easily overlooked: external sales of TPU systems are booked into cloud, not into hardware. Cloud revenue gross margin therefore blends in some "equipment sales" revenue, whose sustainability is weaker than "selling compute." The company does not break it out, leaving a gray area in valuation.
+One revenue item is easily overlooked: external sales of TPU systems are booked into cloud, not hardware. Cloud gross margin therefore blends in equipment-sales revenue whose sustainability is weaker than selling compute. The company does not break it out, leaving a gray area in valuation.
 
 ## Chapter 4 Financial Analysis
 
-Income statement: revenue RMB 127.58 billion (+25%), operating profit RMB 40.58 billion (+30%), operating margin 31.8% (+1.3pct). The RMB 26.17 billion net profit (-25%) is pure accounting noise—fair value on equity securities swung from +RMB 8.6 billion to -RMB 8.7 billion, a RMB 17.3 billion round trip. Excluding it, EPS was USD 2.67, up YoY.
+Income statement: revenue RMB 127.58 billion (+25%), operating profit RMB 40.58 billion (+30%), operating margin 31.8% (+1.3pct). Net profit of RMB 26.17 billion (-25%) is accounting noise: fair value on equity securities swung from +RMB 8.6 billion to -RMB 8.7 billion, a RMB 17.3 billion round trip. Excluding it, EPS was USD 2.67, up YoY.
 
-Cash flow statement: operating cash flow RMB 42.29 billion (-12.6%), capex RMB 51.36 billion (+114%), free cash flow -RMB 9.07 billion (versus +RMB 24.46 billion last year). FCF over the past 12 months is down to RMB 19.7 billion, a 0.6% yield on the RMB 3.42 trillion market cap. Balance sheet: cash and securities RMB 265.1 billion, long-term debt RMB 125.1 billion, net cash RMB 140 billion—no near-term risk, but the direction is weakening.
+Cash flow: operating cash flow RMB 42.29 billion (-12.6%), capex RMB 51.36 billion (+114%), free cash flow -RMB 9.07 billion (versus +RMB 24.46 billion last year). FCF over the past 12 months is down to RMB 19.7 billion, a 0.6% yield on the RMB 3.42 trillion market cap. Balance sheet: cash and securities RMB 265.1 billion, long-term debt RMB 125.1 billion, net cash RMB 140 billion—no near-term risk, but the direction is weakening.
 
-A rough return-on-capital calculation: annualised operating profit of about RMB 160 billion, roughly RMB 125 billion after tax, on invested capital of RMB 600–700 billion, puts ROIC at 18%–20%, well above the 8%–9% weighted cost of capital. Capital allocation over the past decade has therefore been effective. The risk is at the margin: if the incremental RMB 200 billion earns only a 15% pre-tax return, it will dilute overall ROIC.
+Return on capital is strong. Annualised operating profit of about RMB 160 billion, roughly RMB 125 billion after tax, on invested capital of RMB 600–700 billion, puts ROIC at 18%–20%, well above the 8%–9% weighted cost of capital. Capital allocation over the past decade has been effective. The risk is at the margin: if the incremental RMB 200 billion earns only a 15% pre-tax return, it will dilute overall ROIC.
 
 ## Chapter 5 Management
 
@@ -79,29 +79,29 @@ Capital allocation is where the markdown comes in: 2026 capex of USD 195–205 b
 
 Organization adds another variable: the efficiency of 200,000 employees. AI's first value to Alphabet is not selling to others but transforming itself—customer service, moderation and sales operations, the repetitive roles, are the first replaced by internal models. These cost savings do not show up in the financials, but they surface in revenue-per-employee gains of "revenue up 20%, headcount flat."
 
-Succession is not a near-term problem but a latent one. Pichai is around 58, and the No. 2s (President Porat, CFO Ashkenazi) each have less than five years of tenure. If the central figure leaves, the board must either hire externally or hand over to someone unfamiliar with the AI capex cycle—a real governance risk at the 2027 depreciation peak.
+Succession is a latent risk, not a near-term one. Pichai is around 58, and the No. 2s (President Porat, CFO Ashkenazi) each have less than five years of tenure. If the central figure leaves, the board must either hire externally or hand over to someone unfamiliar with the AI capex cycle—a real governance risk at the 2027 depreciation peak.
 
 ## Chapter 6 Growth Drivers
 
 Four drivers, ranked by certainty. ① Cloud: revenue +103%, margin 36.2%, backlog 56.1 billion — the most certain, since demand is backed by contracts and capacity. ② AI lifts ad efficiency: AI Overviews and Gemini raise conversion rates, supporting search pricing — already happening, but the direction is uncertain (it could also cut click volume). ③ TPU external sales: from cost centre to revenue line — scale undisclosed, high optionality. ④ Waymo and Gemini subscriptions: options — not in the valuation.
 
-The first driver matters most. If Cloud sustains 55% growth in 2027, Cloud revenue reaches 195 billion and operating profit about 49 billion — enough to offset the 25 billion rise in depreciation. If growth falls to 30%, Cloud revenue is only 160 billion and operating profit about 32 billion, which is not enough to offset it — operating margin would then fall to 26%.
+Cloud matters most. If Cloud sustains 55% growth in 2027, Cloud revenue reaches 195 billion and operating profit about 49 billion — enough to offset the 25 billion rise in depreciation. If growth falls to 30%, Cloud revenue is only 160 billion and operating profit about 32 billion, not enough to offset it — operating margin would then fall to 26%.
 
 The fourth driver is underappreciated: subscriptions and hardware. Subscription revenue from Google One, YouTube Premium and Workspace sits inside "Google Services" and is not disclosed separately, but it is one of the highest-gross-margin segments. A premium Gemini tier bundled into a subscription (similar to ChatGPT Plus) would be a growth source that consumes no capex — precisely the hedge against depreciation pressure.
 
 ## Chapter 7 Competitive Landscape
 
-The Big Four landscape: Alphabet (search + cloud + models + chips), Microsoft (software + cloud + OpenAI tie-up), Amazon (e-commerce + cloud + Trainium), Meta (social advertising + in-house AI). Alphabet differentiates itself by "winning across all four links" and by its in-house TPU; Microsoft and Amazon both depend on Nvidia, while Meta has no external cloud business.
+The Big Four: Alphabet (search + cloud + models + chips), Microsoft (software + cloud + OpenAI tie-up), Amazon (e-commerce + cloud + Trainium), Meta (social advertising + in-house AI). Alphabet differentiates on "winning across all four links" and its in-house TPU; Microsoft and Amazon both depend on Nvidia, while Meta has no external cloud business.
 
-Among the challengers, the most dangerous is not a big tech company but OpenAI, which has captured the mindshare of "conversational search." It has no proprietary compute and no distribution gateway, but its brand and developer ecosystem are strong. Alphabet's response is to embed Gemini into existing gateways (Chrome, Android, Search, Workspace), using distribution to counter brand. 1 billion app users show this approach is working for now.
+The most dangerous challenger is not a big tech company but OpenAI, which has captured the mindshare of "conversational search." It has no proprietary compute and no distribution gateway, but its brand and developer ecosystem are strong. Alphabet's response: embed Gemini into existing gateways (Chrome, Android, Search, Workspace), using distribution to counter brand. 1 billion app users show the approach is working for now.
 
-One easily overlooked player in the competitive landscape: Apple. Google pays Apple tens of billions of dollars a year for the default search slot — a cost that is also part of its moat. If renewal terms deteriorate in 2027 (a price hike or opening the slot to multi-party bidding), Alphabet's traffic cost and gateway stability would both suffer. This is the line to watch most closely in the "competition" chapter.
+One easily overlooked player: Apple. Google pays Apple tens of billions of dollars a year for the default search slot — a cost that is also part of its moat. If renewal terms deteriorate in 2027 (a price hike or opening the slot to multi-party bidding), Alphabet's traffic cost and gateway stability would both suffer. This is the line to watch most closely in the "competition" chapter.
 
-Meta offers another contrast: all of its AI investment is for internal use; Q3 capex was RMB 33.94 billion and free cash flow was -RMB 2.12 billion, with no external cloud business. So for the same money, Meta can only monetize through advertising ROI, while Alphabet can charge directly through cloud. That is the difference between having a second growth curve and not.
+Meta offers the contrast: all of its AI investment is for internal use; Q3 capex was RMB 33.94 billion and free cash flow was -RMB 2.12 billion, with no external cloud business. For the same money, Meta can only monetize through advertising ROI, while Alphabet can charge directly through cloud. That is the difference between having a second growth curve and not.
 
 ## Chapter 8 Risk factors
 
-- Depreciation risk (high probability): Depreciation doubles to over RMB 50 billion in 2027, with operating margin falling from 32% to 30% (bear case 26%).
+- Depreciation risk (high probability): Depreciation doubles to over RMB 50 billion in 2027; operating margin falls from 32% to 30% (bear case 26%).
 
 - Cloud growth risk (low probability, high impact): Cloud growth drops below 30% while capex stays flat, leaving purchased compute unsold.
 
@@ -109,9 +109,9 @@ Meta offers another contrast: all of its AI investment is for internal use; Q3 c
 
 - Regulatory risk (low impact): Cumulative EU fines under EUR 8.5 billion; an ad-tech breakup affects about 3% of market cap.
 
-- Governance risk: Founder holds 51% of voting power, leaving outside shareholders with no means of correction.
+- Governance risk: Founder holds 51% of voting power, leaving outside shareholders no means of correction.
 
-The five risks rank by probability × impact. The first two genuinely warrant monitoring; the other three are already priced in.
+The five risks rank by probability × impact. The first two warrant monitoring; the other three are priced in.
 
 The risks amplify one another. Worst chain: AI demand disappoints → cloud growth drops to 30% → compute utilization falls → depreciation continues and margin drops to 26% → the company keeps investing to sustain growth → FCF negative for three consecutive years → rating downgrade and higher financing costs → forced to cut spending and take impairments. Five leading indicators: cloud growth, backlog, depreciation as a share of revenue, FCF, credit spreads.
 
@@ -127,11 +127,11 @@ Capex is the most critical assumption for 2027: I assume RMB 230 billion (+15% Y
 
 ## Chapter 10 Valuation
 
-The two methods validate each other. ① Sum-of-the-parts: search advertising RMB 2.2 trillion (15x EBIT) + cloud RMB 1.0 trillion (25x 2027 EBIT) + net cash RMB 0.14 trillion = RMB 3.34 trillion, a 2% discount to the current market cap of RMB 3.42 trillion.② Multiple valuation: 2026E adjusted EPS of USD 11.0, current price implies 25.4x P/E; 21x EV/EBIT.Both point to "fair, not cheap."
+The two methods validate each other. ① Sum-of-the-parts: search advertising RMB 2.2 trillion (15x EBIT) + cloud RMB 1.0 trillion (25x 2027 EBIT) + net cash RMB 0.14 trillion = RMB 3.34 trillion, a 2% discount to the current market cap of RMB 3.42 trillion. ② Multiple valuation: 2026E adjusted EPS of USD 11.0, current price implies 25.4x P/E; 21x EV/EBIT. Both point to "fair, not cheap."
 
-Target price USD 350 = 2027E EPS 14.0 × 25x.Why 25x rather than 20x? Because cloud's share is rising and margins are climbing, so the growth premium is not yet exhausted; why not 30x? Because after the shift to heavy assets, the market will no longer award light-asset multiples.25x is the balance point between these two forces.
+Target price USD 350 = 2027E EPS 14.0 × 25x. Why 25x rather than 20x? Cloud's share is rising and margins are climbing, so the growth premium is not yet exhausted. Why not 30x? After the shift to heavy assets, the market will no longer award light-asset multiples. 25x is the balance point between these two forces.
 
-Historical range for reference: over the past five years Alphabet's EV/EBIT has fluctuated between 20–30x, with a median of about 24x.At 21x now, it sits at the low end of the range — this is "cheap from the selloff," not "cheap from fundamentals."After the shift to heavy assets, the fair range may shift down as a whole to 15–22x, in which case 21x becomes the high end. The difference between these two perspectives is the difference between "buy in full" and "buy half."
+Historical range for reference: over the past five years Alphabet's EV/EBIT has fluctuated between 20–30x, with a median of about 24x. At 21x now, it sits at the low end of the range — this is "cheap from the selloff," not "cheap from fundamentals." After the shift to heavy assets, the fair range may shift down as a whole to 15–22x, in which case 21x becomes the high end. The difference between these two perspectives is the difference between "buy in full" and "buy half."
 
 ## Chapter 11 Investment Recommendations
 
@@ -139,7 +139,7 @@ Rating: Buy (scale in). Target price USD 350, upside +25.1%. Bear case USD 200 (
 
 Action: build half the target position at the current price (4% of portfolio), add to a full 8% below USD 240, cap at 10% below USD 200, and stop adding above USD 350 while assessing trims. No price stop; thesis stops instead: cloud growth below 30% for two consecutive quarters with capex not falling, operating margin below 26% for two consecutive quarters, or search growth below 8% for two consecutive quarters — any one triggers a halving; two triggers mean exit and re-underwrite.
 
-The single number to track: 2027 capex guidance in the February 2027 Q4 report. It decides whether the shift to heavy assets is a transition or the new normal — a 30% valuation gap between the two answers.
+Track one number: 2027 capex guidance in the February 2027 Q4 report. It decides whether the shift to heavy assets is a transition or the new normal — a 30% valuation gap between the two answers.
 
 ## Chapter 12 Appendix: Key Data and Definitions
 
@@ -147,7 +147,7 @@ Data sources: Alphabet 2026Q3 earnings release and 10-Q (released after market c
 
 Definitions: ① Free cash flow = operating cash flow − capital expenditure (cash basis); ② Adjusted EPS excludes fair value gains and losses on equity securities; ③ Net cash excludes short-term debt and operating leases; ④ 2025Q3 segment data back-derived from announced YoY growth rates; ⑤ Enterprise value = market capitalization − net cash; ⑥ Segment valuation is a rough calculation, not company-disclosed.
 
-One number frames everything: full-year 2026 capex guidance of USD 195–205 billion, four times 2024. No large-cap technology company has ever scaled capex at this slope, and it underpins every cautious judgment in this report.
+Full-year 2026 capex guidance of USD 195–205 billion frames everything: four times 2024. No large-cap technology company has ever scaled capex at this slope, and it underpins every cautious judgment in this report.
 
 Disclaimer: This report is a research record and does not constitute investment advice. All forecasts are our own models; figures marked "approximately" are rough estimates.
 
@@ -155,8 +155,8 @@ Disclaimer: This report is a research record and does not constitute investment 
 
 - Alphabet Q3 2026 results and 10-Q, published after the US close on October 28, 2026
 - Alphabet 2026Q3 earnings call transcript (2026/10/28)
-- Zhitong Finance: "Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter" (2026/10/29)
+- Zhitong Finance: Alphabet Q3 net profit down 25%; free cash flow negative for a second straight quarter (2026/10/29)
 - Sina Finance, "Earnings Miss: Revenue and Profit Fall Short of Expectations; Google Falls as Much as 10% After Hours" (2026/10/28)
-- US DOJ search antitrust case: liability finding August 2024; remedies ruling December 2025 (no Chrome/Android divestiture required); Google appeal January 2026; choice-screen obligation effective April 2026
+- The DOJ search antitrust case has a liability finding from August 2024 and a remedies ruling from December 2025 that requires no Chrome/Android divestiture. Google appealed in January 2026; the choice-screen obligation takes effect in April 2026.
 - EU: EUR 2.95 billion antitrust fine over ad tech in September 2025; EUR 890 million DMA fine in July 2026; Court of Justice of the European Union dismissed the appeal against the EUR 4.1 billion Android fine in July 2026
 - Share price, 52-week range and market cap: NASDAQ daily chart (as of the October 30, 2026 close); total share capital 12.22 billion shares (A+B+C)

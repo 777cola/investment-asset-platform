@@ -32,6 +32,6 @@ First, the revenue mix shift is structural, not a cyclical rebound: the downstre
 - SMIC Q1 2026 Results Announcement (2026/05/14, smics.com)
 - SMIC 2026Q1 Earnings Call and Media Coverage (2026/05/14; Securities Times, East Money, TMTPost)
 - UBS upgrades SMIC H-shares to Buy, target price HKD 96.2 (2026/08/10, per Zhitong Finance)
-- Yahoo Finance historical prices for 0981.HK, which closed at HKD 66.20 on 2026/08/10
+- Yahoo Finance historical prices for 0981.HK: close HKD 66.20 on 2026/08/10
 - Share price, 52-week range and market cap: batchdata market snapshot (2026/08/10 close); total shares 8.561 billion (exchange basis, 2026/08/01)
 - Q2 results due 2026/08/13; this report does not cite the company's data

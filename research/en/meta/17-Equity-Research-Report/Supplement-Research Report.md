@@ -6,7 +6,7 @@
 
 ## Notes
 
-This report is point-in-time research as of November 2, 2026; all data reflect information publicly available on or before that date. Financial data sources: Meta 2026Q3 results (2026/10/21), 2026Q2 results (2026/07/29) and 2025Q4 results (2026/01/28); financing details from the company announcement of October 26 and Wallstreetcn; industry data from Everbright Securities (2026/10/30); share price from batchdata daily bars. The 2027–2028 forecasts are assumptions of this report, not company guidance.
+Point-in-time research as of November 2, 2026; all data reflect information publicly available on or before that date. Sources: Meta 2026Q3 results (2026/10/21), 2026Q2 results (2026/07/29) and 2025Q4 results (2026/01/28); financing details from the company announcement of October 26 and Wallstreetcn; industry data from Everbright Securities (2026/10/30); share price from batchdata daily bars. The 2027–2028 forecasts are assumptions of this report, not company guidance.
 
 ## Financial summary (USD million, except per-share data)
 
@@ -20,7 +20,7 @@ This report is point-in-time research as of November 2, 2026; all data reflect i
 | Capital expenditure | 34,910 | +85.6% | 140,000 | 160,000 |
 | Free cash flow | -2,120 | Turns negative | Approximately -5,000 | Approximately 5,000 |
 
-> 2026E revenue comprises 181,708 for the first three quarters plus a Q4 guidance midpoint of 74,500. 2027E is our own assumption in this report (revenue +15%, capex RMB 160 billion). Adjusted EPS is an estimate, not company guidance.
+> 2026E revenue is 181,708 for the first three quarters plus a Q4 guidance midpoint of 74,500. 2027E is our own assumption (revenue +15%, capex RMB 160 billion). Adjusted EPS is an estimate, not company guidance.
 
 ## Earnings Forecasts and Valuation (Report Assumptions)
 
@@ -30,7 +30,7 @@ This report is point-in-time research as of November 2, 2026; all data reflect i
 | 2027E | 2,946 | +15.0% | 28 | 22x |
 | 2028E | 3,358 | +14.0% | 32 | 19x |
 
-> 2027 EPS is slightly below 2026, as depreciation begins to be recognised alongside 6% equity dilution — a core assumption of this report. 2028 assumes capex peaks and revenue absorbs depreciation.
+> 2027 EPS is slightly below 2026: depreciation begins to be recognised alongside 6% equity dilution, a core assumption of this report. 2028 assumes capex peaks and revenue absorbs depreciation.
 
 ## Three-scenario valuation
 
@@ -41,7 +41,7 @@ This report is point-in-time research as of November 2, 2026; all data reflect i
 | Optimistic | USD 33 | 26x | USD 860 | +42% |
 | Neutral (fully diluted) | USD 26.3 | 22x | USD 580 | -4% |
 
-> Target price is on a 12-month basis. The fourth row, added by this report, incorporates 6% dilution from the full USD 95 billion financing and does not change the neutral target price in the underlying model.
+> Target price is on a 12-month basis. The fourth row, added by this report, incorporates 6% dilution from the full USD 95 billion financing and leaves the neutral target price in the underlying model unchanged.
 
 ## Chapter 1 Company Overview
 
@@ -49,25 +49,25 @@ Meta Platforms (NASDAQ: META) was founded in 2004, listed in 2012 and renamed fr
 
 History: founded in a Harvard dorm room in 2004; listed in May 2012 at USD 38 per share; acquired Instagram for USD 1 billion the same year, WhatsApp for USD 19 billion and Oculus for USD 2 billion in 2014; renamed Meta in October 2021 alongside the launch of its metaverse strategy; cut more than 20,000 jobs in 2023, lifting operating margin from 25% to above 40%; launched the personal agent Muse in September 2026.
 
-Revenue is highly concentrated: advertising 97.6%, other 1.7%, Reality Labs 0.7%. By geography, North America and Europe contribute about half of revenue; Asia-Pacific has the most users but the lowest ARPU.
+Revenue is highly concentrated: advertising 97.6%, other 1.7%, Reality Labs 0.7%. North America and Europe contribute about half of revenue; Asia-Pacific has the most users but the lowest ARPU.
 
-Users and monetisation: 3.64 billion daily active users and global ARPU of about USD 70 per year; North American ARPU is roughly three times the global average and the main source of profit. Asia-Pacific has the highest user share but the lowest ARPU — long-term growth headroom, near-term drag.
+Users and monetisation: 3.64 billion daily active users and global ARPU of about USD 70 per year. North American ARPU is roughly three times the global average and the main source of profit. Asia-Pacific has the highest user share but the lowest ARPU — long-term growth headroom, near-term drag.
 
 ## Chapter 2 Industry Analysis
 
-Global digital advertising has entered a share-competition phase. In Q3 2026, Meta advertising revenue was USD 63.06 billion, Google USD 82.01 billion and Amazon USD 19.64 billion — roughly USD 658.8 billion annualized across the three. Growth rates diverge sharply: Meta +25.9%, Google +10.6%, Amazon +10.9%. The divergence stems from AI acting in opposite directions on ad formats — search is being eroded by summaries, while feeds are being strengthened by recommendations.
+Global digital advertising has entered a share-competition phase. Q3 2026 ad revenue: Meta USD 63.06 billion, Google USD 82.01 billion, Amazon USD 19.64 billion — roughly USD 658.8 billion annualized across the three. Growth diverges sharply: Meta +25.9%, Google +10.6%, Amazon +10.9%. AI is acting in opposite directions on ad formats: summaries erode search, recommendations strengthen feeds.
 
-The capital side of the industry is overheating: the four major cloud players spent a combined USD 207.8 billion in capex in Q3 2026, up +115.5% YoY, with combined free cash flow of -USD 27.31 billion.
+Industry capital is overheating: the four major cloud players spent a combined USD 207.8 billion in capex in Q3 2026, up +115.5% YoY, with combined free cash flow of -USD 27.31 billion.
 
-On share, measured by third-quarter ad revenue, Google accounts for about 50% of the three-way total, Meta about 38% and Amazon about 12%. Incremental share runs the other way: Meta's single-quarter ad increment was about USD 13 billion, exceeding the combined USD 7.9 billion of Google and USD 1.9 billion of Amazon. Look to Google for the stock, Meta for the increment.
+On share of third-quarter ad revenue, Google holds about 50% of the three-way total, Meta about 38% and Amazon about 12%. Incremental share runs the other way: Meta's single-quarter ad increment was about USD 13 billion, exceeding Google's USD 7.9 billion and Amazon's USD 1.9 billion combined. Look to Google for the stock, Meta for the increment.
 
-The industry faces two common variables: first, AI recommendations have raised the efficiency of performance advertising; second, privacy regulation has weakened cross-site tracking. The former favors walled gardens, the latter favors platforms with first-party data — Meta has both.
+Two common variables shape the industry: AI recommendations have raised the efficiency of performance advertising, and privacy regulation has weakened cross-site tracking. The former favors walled gardens, the latter favors platforms with first-party data — Meta has both.
 
-Scale forecast: the three combined are at USD 658.8 billion annualized; at an 8% industry growth rate, that reaches about USD 770 billion by 2028. If Meta sustains share gains, its ad revenue could reach the USD 340 billion level — the revenue base for the optimistic scenario.
+Scale forecast: the three combined are at USD 658.8 billion annualized; at 8% industry growth, that reaches about USD 770 billion by 2028. If Meta sustains share gains, its ad revenue could reach the USD 340 billion level — the revenue base for the optimistic scenario.
 
 ## Chapter 3 Business model
 
-Wholesale attention: users consume it free, and the platform auctions impressions to advertisers. In 2026Q3 impressions rose 10% and unit price rose 14%, marking two consecutive quarters of gains in both volume and price. Gross margin was 79.3%, with marginal cost near zero.
+Wholesale attention: users consume it free, and the platform auctions impressions to advertisers. In 2026Q3 impressions rose 10% and unit price rose 14%, two consecutive quarters of gains in both volume and price. Gross margin was 79.3%, with marginal cost near zero.
 
 Muse is the second monetisation leg: the free tier grants roughly 100 million tokens per week, while paid tiers cost USD 20/100 per month plus a transaction commission. It reached 10 million accounts within 40 days of launch, with daily actives at 25%, but cost per user runs at about USD 37 per month, so unit economics remain negative.
 
@@ -75,13 +75,13 @@ Revenue decomposes into a product: daily actives × impressions per user × pric
 
 Costs follow a different curve: compute, depreciation, content moderation. That curve steepened in 2026, pushing gross margin directly from 82.0% to 79.3%. The fragile point of the business model is not revenue but the slope of the cost curve.
 
-The advertiser base is long-tail: many small and mid-sized merchants, with the top 100 advertisers accounting for a very low share. Revenue is therefore diversified and resilient to the loss of any single customer, but also highly sensitive to the health of small and mid-sized businesses.
+The advertiser base is long-tail: many small and mid-sized merchants, with the top 100 advertisers accounting for a very low share. Revenue is diversified and resilient to the loss of any single customer, but highly sensitive to the health of small and mid-sized businesses.
 
-Inventory merits separate mention. Reels monetisation long lagged the feed, and from 2024 the recommendation model narrowed the gap; by 2026 Reels unit price has approached feed levels, one of the structural reasons unit price could rise 14%. In other words, the price increase reflects not just "selling at a higher price" but "upgrading cheap inventory into expensive inventory."
+Inventory merits separate mention. Reels monetisation long lagged the feed, and from 2024 the recommendation model narrowed the gap; by 2026 Reels unit price has approached feed levels, one of the structural reasons unit price could rise 14%. The price increase reflects not just "selling at a higher price" but "upgrading cheap inventory into expensive inventory."
 
 ## Chapter 4 Financial Analysis
 
-Revenue was near-flawless at RMB 64.60 billion, +26.1%, with advertising at RMB 63.06 billion, +26.0%. Costs came under pressure: cost of revenue +45.2%, gross margin down from 82.0% to 79.3%, and R&D +32.4%. Profit was distorted by one-offs: a RMB 9.89 billion settlement cut operating profit to RMB 12.99 billion (-37%); excluding it, operating profit was RMB 22.88 billion (+11%).
+Revenue was near-flawless at RMB 64.60 billion, +26.1%, with advertising at RMB 63.06 billion, +26.0%. Costs came under pressure: cost of revenue +45.2%, gross margin down from 82.0% to 79.3%, R&D +32.4%. One-offs distorted profit: a RMB 9.89 billion settlement cut operating profit to RMB 12.99 billion (-37%); excluding it, operating profit was RMB 22.88 billion (+11%).
 
 Cash flow is the sole red flag: operating cash flow RMB 32.79 billion, capex RMB 34.91 billion, free cash flow -RMB 2.12 billion. First three quarters capex RMB 83.06 billion, full-year guidance RMB 135–145 billion.
 
@@ -89,21 +89,21 @@ Earnings quality: adjusted operating margin 35%, flat YoY; GAAP 20%, depressed b
 
 Debt and liquidity: cash and marketable securities USD 82 billion, interest-bearing debt below cash, plus USD 825 billion of lease and purchase commitments off balance sheet. CDS spreads rose to elevated levels after the results.
 
-By segment: Family of Apps revenue RMB 64.16 billion, contributing almost all profit; Reality Labs revenue RMB 443 million, loss RMB 4.13 billion. In other words, for every 100 of profit earned, 18 is eaten by the hardware division.
+By segment: Family of Apps revenue RMB 64.16 billion, contributing almost all profit; Reality Labs revenue RMB 443 million, loss RMB 4.13 billion. For every 100 of profit earned, 18 is eaten by the hardware division.
 
-Breaking down the negative free cash flow: operating cash flow of RMB 32.79 billion is itself still growing; the problem sits entirely on the spending side. Of the RMB 33.94 billion in purchases of property and equipment, about RMB 20 billion is maintenance spend (server replacement, data center upkeep) and about RMB 14 billion is expansion spend (new clusters, new data centers). The maintenance portion cannot stop; the expansion portion can stop—but stopping means exiting the race. That is the real trade-off management faces, and the bill shareholders pay.
+The negative free cash flow sits entirely on the spending side: operating cash flow of RMB 32.79 billion is itself still growing. Of the RMB 33.94 billion in purchases of property and equipment, about RMB 20 billion is maintenance spend (server replacement, data center upkeep) and about RMB 14 billion is expansion spend (new clusters, new data centers). The maintenance portion cannot stop; the expansion portion can stop—but stopping means exiting the race. That is the real trade-off management faces, and the bill shareholders pay.
 
 ## Chapter 5 Management
 
-Zuckerberg holds 13.4% of the shares and 60.6% of voting power (as of October 1). On October 21, Meta created a non-voting Class C share, effective January 19, 2027 and distributed 1:1. On October 26, it launched a USD 37.5 billion equity raise — USD 25 billion of common stock priced at USD 625 plus USD 12.5 billion of 6.5% coupon mandatory convertible preferred stock — alongside an additional USD 60 billion ATM. Repurchases were zero in the first nine months of 2026.
+Zuckerberg holds 13.4% of the shares and 60.6% of voting power (as of October 1). On October 21, Meta created a non-voting Class C share, effective January 19, 2027, distributed 1:1. On October 26, it launched a USD 37.5 billion equity raise — USD 25 billion of common stock at USD 625 plus USD 12.5 billion of 6.5% coupon mandatory convertible preferred stock — alongside an additional USD 60 billion ATM. Repurchases were zero in the first nine months of 2026.
 
 Track record: the mobile transition (2012) succeeded, the short-video defence (2020–2022) succeeded, the metaverse (2021–2026) failed and the efficiency drive (2023) succeeded — three wins and one loss across four major decisions, with strong course-correction.
 
 Governance: Class B shares carry ten votes each, giving Zuckerberg 60.6% of voting power on 13.4% economic interest; after the Class C distribution, voting power falls to about 56%, still absolute control. The board has no independent chair and cannot veto strategic investment. No succession plan has been disclosed.
 
-Incentives: Zuckerberg's base salary is USD 1 and his wealth is almost entirely Meta stock, which he has never sold down materially. That aligns him with the long-term share price, but not with shareholders' holding horizons.
+Incentives: Zuckerberg's base salary is USD 1 and his wealth is almost entirely Meta stock, which he has never sold down materially. That aligns him with the long-term share price, not with shareholders' holding horizons.
 
-Two criteria are worth watching: first, whether he is willing to admit error in numbers (he did in 2023, setting explicit margin targets after layoffs); second, whether he ties his own economic interests to shareholders (almost his entire net worth is in stock — he does). He passes both, but neither resolves the structural problem that shareholders cannot veto investment.
+Two criteria are worth watching: whether he admits error in numbers (he did in 2023, setting explicit margin targets after layoffs), and whether he ties his own economic interests to shareholders (almost his entire net worth is in stock — he does). He passes both, but neither resolves the structural problem: shareholders cannot veto investment.
 
 ## Chapter 6 Growth Drivers
 
@@ -113,41 +113,41 @@ Q4 revenue guidance of USD 73–76 billion, up about +24% YoY at the midpoint, c
 
 First curve, advertising: the +14% unit price is the main driver; if it holds above 10% in 2027, ad revenue can grow around 15%. Second curve, e-commerce and business messaging: WhatsApp business accounts and in-app checkout remain early-stage, with revenue contribution not broken out. Third curve, Muse: subscriptions plus transaction take rates, contributing at most on the order of USD 10 billion in 2027, still a small fraction of USD 290 billion in revenue.
 
-Quantitative clues on Muse: 730,000 downloads in the first 5 days, over 10 million in 40 days, daily actives at 25%; shopping is the most frequent use case, used by over 25% of users, with average order value above USD 200.
+Muse quantitative clues: 730,000 downloads in the first 5 days, over 10 million in 40 days, daily actives at 25%; shopping is the most frequent use case, used by over 25% of users, with average order value above USD 200.
 
-The only real variable in 2027 is expenses. On revenue, the market has already priced in ample expectations (Q4 guidance of 73–76 billion); on expenses, there is a blank. If 2027 total expenses stay within 210 billion and capital expenditure peaks at 160 billion, free cash flow turns positive in the second half and the valuation framework shifts immediately; if expenses exceed 230 billion, all the preceding assumptions are void.
+Expenses are the only real variable in 2027. On revenue, the market has already priced in ample expectations (Q4 guidance of 73–76 billion); on expenses, there is a blank. If 2027 total expenses stay within 210 billion and capital expenditure peaks at 160 billion, free cash flow turns positive in the second half and the valuation framework shifts immediately; if expenses exceed 230 billion, all the preceding assumptions are void.
 
 ## Chapter 7 Competitive Landscape
 
 Google, not TikTok, is the most dangerous competitor. It combines frontier models (Gemini), in-house chips (TPU), cloud (Q3 revenue RMB 30.71 billion, +102.6%) and distribution (Android, Chrome, search). On the same capex, Google has cloud to recoup returns; Meta has only advertising. The second-layer threat is migration of the agent entry point.
 
-ByteDance (TikTok): captures time spent and has high penetration among 18 to 34 year olds, but its US position is subject to policy and it will not further squeeze Meta's daily active users in 2026. Amazon: advertising growth slowed from 26.2% to 10.9%, and it has begun blocking Muse from executing operations on its websites — a downstream counter-move against the entry point. OpenAI: Dots competes head-on with Muse and has no social graph, but leads on model capability.
+ByteDance (TikTok) captures time spent and has high penetration among 18 to 34 year olds, but its US position is subject to policy and it will not further squeeze Meta's daily active users in 2026. Amazon's advertising growth slowed from 26.2% to 10.9%, and it has begun blocking Muse from executing operations on its websites — a downstream counter-move against the entry point. OpenAI's Dots competes head-on with Muse and has no social graph, but leads on model capability.
 
 On the time dimension, the short term (1 year) hinges on pressure from TikTok and Amazon, the medium term (2–3 years) on Google's models and cloud, and the long term (5 years) on who owns the agent entry point. Competitors differ across the three time scales, and so do the risk weights.
 
 ## Chapter 8 Risk factors
 
-First, unclear return on capex: 2027 costs are guided only as "significantly increase," with no figure. Second, equity dilution: full issuance of the USD 95 billion financing dilutes about 6%. Third, depreciation squeezes profit: from 2027, annual depreciation rises by USD 23 to 28 billion. Fourth, advertising cyclicality: 97.6% of revenue depends on advertising. Fifth, regulation: changes to teen rules and EU fines. Sixth, gateway substitution: agents become the primary gateway.
+Capex return is unclear: 2027 costs are guided only as "significantly increase," with no figure. Equity dilution: full issuance of the USD 95 billion financing dilutes about 6%. Depreciation squeezes profit: from 2027, annual depreciation rises by USD 23 to 28 billion. Advertising cyclicality: 97.6% of revenue depends on advertising. Regulation: changes to teen rules and EU fines. Gateway substitution: agents become the primary gateway.
 
 Sensitivity: every 5 percentage point decline in ad growth cuts 2027 EPS by about USD 2.5 (about 9%); every USD 20 billion increase in capex adds about USD 4 billion to annual depreciation and cuts EPS by about USD 1.2 (about 4%). If both variables turn adverse at once, EPS could fall to USD 22, implying 28x the current price.
 
 Regulatory detail: the USD 18.59 billion settlement is paid over ten years, averaging USD 1.86 billion a year; teen accounts default to time limits and privacy protection, changeable only with parental authorization, which will shift how the next generation of users behaves.
 
-One more rarely mentioned risk: accounting policy changes. If auditors require AI server depreciation lives to shorten from six years to four, 2027 depreciation could rise by a further USD 10 to 15 billion, directly cutting EPS by 5% to 7%. Such risks are not announced in advance; they surface only in the annual report. If Microsoft and Google adjust first, Meta will struggle not to follow.
+Accounting policy changes are a rarely mentioned risk. If auditors require AI server depreciation lives to shorten from six years to four, 2027 depreciation could rise by a further USD 10 to 15 billion, directly cutting EPS by 5% to 7%. Such risks are not announced in advance; they surface only in the annual report. If Microsoft and Google adjust first, Meta will struggle not to follow.
 
 ## Chapter 9 Earnings Forecast
 
-2026E revenue USD 256.2 billion (+27.5%), 2027E USD 294.6 billion (+15%), 2028E USD 335.8 billion (+14%). Adjusted EPS of USD 29, 28 and 32 respectively. EPS falling rather than rising in 2027 is the biggest divergence between this report and the sell side—the sell side broadly assumes above USD 30 and does not fully factor in depreciation and dilution.
+2026E revenue USD 256.2 billion (+27.5%), 2027E USD 294.6 billion (+15%), 2028E USD 335.8 billion (+14%). Adjusted EPS of USD 29, 28 and 32 respectively. EPS falling rather than rising in 2027 is the biggest divergence between this report and the sell side: the sell side broadly assumes above USD 30 and does not fully factor in depreciation and dilution.
 
 Key assumptions: 2027 advertising growth of 15%, non-advertising revenue of USD 15 billion, total expense growth of 18%, capex of USD 160 billion, a four-to-six-year depreciation life, and diluted share count of about 2.70 billion shares. If expense growth slows to 12%, EPS could reach USD 31; if it rises to 25%, EPS falls to USD 24.
 
 Quarterly cadence: Q4 revenue of USD 73–76 billion; the four quarters of 2027 are forecast at USD 68, 70, 76 and 80.6 billion, rising sequentially and consistent with advertising seasonality.
 
-Against the sell-side consensus, this report's 2027 EPS of USD 28 is low, with the gap driven by two items: first, depreciation, where the sell side largely extrapolates using the 2026 depreciation rate; second, dilution, where most models have yet to update the share count. Together these two items account for about USD 4, exactly the gap between 28 and 32. If the sell side is right, the current price implies 19x; if I am right, it implies 22x. That difference determines whether the stock is "cheap" or "fairly valued".
+This report's 2027 EPS of USD 28 is low against sell-side consensus, with the gap driven by two items: depreciation, where the sell side largely extrapolates using the 2026 depreciation rate, and dilution, where most models have yet to update the share count. Together these two items account for about USD 4, exactly the gap between 28 and 32. If the sell side is right, the current price implies 19x; if I am right, it implies 22x. That difference determines whether the stock is "cheap" or "fairly valued".
 
 ## Chapter 10 Valuation
 
-Method: 2027 EPS × 17–26x P/E. Base case USD 28 × 22x = USD 620; bear case 24 × 17 = 410; bull case 33 × 26 = 860. After 6% dilution, the base case is about USD 580.
+Method: 2027 EPS × 17–26x P/E. Base case USD 28 × 22x = USD 620; bear case 24 × 17 = 410; bull case 33 × 26 = 860. After 6% dilution, base case is about USD 580.
 
 No DCF: free cash flow is negative and any DCF rests on post-2029 assumptions. P/S has limited reference value given how much capital structures differ.
 
@@ -155,31 +155,31 @@ Comparables: Google about 14.8x, Amazon about 20.4x, Microsoft about 25.9x. Meta
 
 Historical range: Meta's P/E (TTM) fluctuated between 18x and 30x in 2023–2025; 21x sits in the lower half of that range, but free cash flow was positive then.
 
-Valuation anchor: on 2027 adjusted EPS of USD 28, 22x corresponds to USD 620. If the market is willing to pay an "AI platform" premium, 26x gives USD 730; if valued as an "asset-heavy advertising company" at 17x, USD 476.
+Valuation anchor: on 2027 adjusted EPS of USD 28, 22x corresponds to USD 620. An "AI platform" premium at 26x gives USD 730; an "asset-heavy advertising company" at 17x gives USD 476.
 
-Why not EV/EBITDA: depreciation "artificially" inflates Meta's EBITDA, and depreciation is precisely the largest cost variable today; using EBITDA would systematically overstate its profitability. P/S does not apply either — its capital structure is shifting from "zero debt" to "equity + debt + preferred stock," and revenue multiples cannot capture these differences. During an asset-heavy transition, only P/E and free cash flow are viable, and the latter is now negative.
+Why not EV/EBITDA: depreciation "artificially" inflates Meta's EBITDA, and depreciation is precisely the largest cost variable today; EBITDA would systematically overstate profitability. P/S does not apply either — the capital structure is shifting from "zero debt" to "equity + debt + preferred stock," and revenue multiples cannot capture these differences. During an asset-heavy transition, only P/E and free cash flow are viable, and the latter is now negative.
 
 ## Chapter 11 Investment Recommendations
 
-Rating: Watch; wait for a pullback. 12-month target price USD 620 (current price USD 606.73, +2%). Buy trigger: share price ≤USD 500, or 2027 expense growth guidance below revenue growth. Abandon conditions: advertising growth below 10% for two consecutive quarters, or 2027 capex guidance above USD 170 billion.
+Rating: Watch; wait for a pullback. 12-month target USD 620 (current USD 606.73, +2%). Buy trigger: price ≤USD 500, or 2027 expense growth guidance below revenue growth. Abandon: advertising growth below 10% for two consecutive quarters, or 2027 capex guidance above USD 170 billion.
 
-Timeline: Class C shares take effect on January 19, 2027; Q4 results in late January provide 2027 expense guidance; the ATM may launch in Q1; Q1 results in April show the depreciation slope. Of the four milestones, the second is the decision point.
+Timeline: Class C shares take effect January 19, 2027; Q4 results in late January give 2027 expense guidance; the ATM may launch in Q1; Q1 results in April show the depreciation slope. The second milestone is the decision point.
 
-Position sizing: 0% at the current price; 3% below USD 500; 5% below USD 450 (cap); a fundamental trigger can be acted on without waiting for price.
+Position sizing: 0% at the current price; 3% below USD 500; 5% below USD 450 (cap). A fundamental trigger can be acted on without waiting for price.
 
-Sell discipline: halve the position at USD 750 (27x), exit fully at USD 860 (optimistic upper bound); sell unconditionally when fundamentals trigger the abandon conditions, regardless of price.
+Sell discipline: halve at USD 750 (27x), exit fully at USD 860 (optimistic upper bound); sell unconditionally when fundamentals hit the abandon conditions, regardless of price.
 
-Advice for long-term capital: if the holding period is over five years, start building a small position below USD 550 and treat this transition period as part of the cost basis.
+Long-term capital: with a holding period over five years, start a small position below USD 550 and treat this transition period as part of the cost basis.
 
 ## Chapter 12 Appendix
 
-Basis of presentation: market cap of USD 1.575 trillion = USD 606.73 × 2.596 billion shares (excluding additional issuance); P/E 21x (TTM); free cash flow = operating cash flow − purchases of property and equipment − finance lease principal; adjusted EPS excludes the USD 9.89 billion litigation settlement and related tax effects. Data as of the close on November 2, 2026.
+Basis of presentation: market cap USD 1.575 trillion = USD 606.73 × 2.596 billion shares (excluding additional issuance); P/E 21x (TTM); free cash flow = operating cash flow − purchases of property and equipment − finance lease principal; adjusted EPS excludes the USD 9.89 billion litigation settlement and related tax effects. Data as of the close on November 2, 2026.
 
 Key dates: August 26, 2026 settlement agreement; September 8, 2026 Muse launch; October 21, 2026 Q3 results and Class C share announcement; October 26, 2026 USD 95 billion financing framework and EU fine; November 2, 2026 report date close of USD 606.73.
 
 Terminology: DAP is daily active users across the family of apps; adjusted EPS excludes the litigation settlement; free cash flow follows the company definition and includes finance lease principal.
 
-Data verification: this report reconciles to the m03 dual-source reconciliation table; six deviations are below 1%, and the 2.9% difference in capex definition is noted. All forecast values are assumptions of this report.
+Data verification: this report reconciles to the m03 dual-source reconciliation table; six deviations are below 1%, and the 2.9% capex definition difference is noted. All forecast values are assumptions of this report.
 
 ## Sources
 
@@ -188,4 +188,4 @@ Data verification: this report reconciles to the m03 dual-source reconciliation 
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
 - Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
-- Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)
+- Share price vs 52-week range: batchdata daily data (2026/11/02 close)

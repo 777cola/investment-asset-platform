@@ -51,7 +51,7 @@ So when would I look at it? Not when it's down 30%, but when nobody is talking a
 ## Sources
 
 - Zhongji Innolight 2026 Interim Report (released August 21, 2026)
-- Shanghai Securities News: "Zhongji Innolight 2025 Net Profit Up 108.78% YoY" (2026/03/30)
+- Zhongji Innolight 2025 net profit up 108.78% YoY — Shanghai Securities News (2026/03/30)
 - BT Finance, "Zhongji Innolight net profit RMB 13.65 billion, cash flow RMB 1.8 billion: where is the optical-module money tied up?" (2026/09/07)
 - 21st Century Business Herald: "First-half net profit exceeds full-year total; leading optical module maker's market cap barely holds the trillion mark" (2026/08/24)
 - Sina Finance broker commentary: "Zhongji Innolight: high earnings growth sustained; global optical interconnect leadership intact" (2026/09/08)

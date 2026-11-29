@@ -68,7 +68,7 @@ The bull case requires advertising to break USD 4 billion, sports to lift time s
 
 - Netflix Q3 2026 results and shareholder letter, released after the US close on October 20, 2026
 - Netflix Q3 2026 earnings call transcript (2026/10/20)
-- Netflix Q3 revenue up 12% YoY; full-year advertising revenue outlook cut
+- Netflix Q3 revenue rose 12% YoY. The company cut its full-year advertising revenue outlook.
 - Netflix 10-for-1 stock split: board approval 2025/10/30; record date 2025/11/10; effective 2025/11/17 (TheStreet, Nasdaq)
-- Netflix layoffs and restructuring: co-CEOs' internal memo, 2026/10/13, cutting roughly 6% of staff (nearly 1,000 people), per AP and SETN
+- Netflix is cutting roughly 6% of staff (nearly 1,000 people), per an internal memo from its co-CEOs reported by AP and SETN, 2026/10/13.
 - Share price, 52-week high/low and market cap: NASDAQ daily chart (as of 2026/10/23 close); 4.11 billion shares outstanding, all post-split

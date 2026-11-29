@@ -14,53 +14,47 @@ Title: Meituan earned RMB 2.69 billion — but this is not money won back
 
 Subtitle: Q2 beat the RMB 3.5 billion consensus — why I only dare buy 2%
 
-Meituan reported Q2 2026 results on the evening of August 28. Revenue came in at RMB 104.64 billion, +14.4% YoY, and operating profit of RMB 2.69 billion marked a swing back into the black; consensus had looked for a RMB 850 million loss.
+Meituan reported Q2 2026 results on the evening of August 28. Revenue was RMB 104.64 billion, +14.4% YoY. Operating profit of RMB 2.69 billion marked a swing back into the black; consensus had looked for a RMB 850 million loss.
 
 It is the best report since the food-delivery war began in 2025.
 
-Yet my first move after reading it was not to add to my position but to cut my buy plan from 5% back to 2%. The reason is below.
+Yet my first move after reading it was to cut my buy plan from 5% back to 2%, not to add to my position. The reason is below.
 
 ## I. First, the good news: three areas improved at once
 
-First, revenue is back. RMB 104.64 billion, +14.4%, with delivery services contributing RMB 26.78 billion, +13.1% and returning to positive growth. The announcement cites "prudent investment in incentives" — in plain terms, fewer subsidies, with order volume and ticket size holding up.
+Revenue is back: RMB 104.64 billion, +14.4%, with delivery services contributing RMB 26.78 billion, +13.1% and returning to positive growth. The announcement cites "prudent investment in incentives" — in plain terms, fewer subsidies, with order volume and ticket size holding up.
 
-Second, the core business is profitable. Core local commerce revenue was RMB 71.53 billion, +10.1%, operating profit RMB 5.67 billion, +52.3% YoY, and margin 7.9%, up 2.2 percentage points YoY. This segment is Meituan's entire source of profit.
+The core business is profitable. Core local commerce revenue was RMB 71.53 billion, +10.1%, operating profit RMB 5.67 billion, +52.3% YoY, and margin 7.9%, up 2.2 percentage points YoY. This segment is Meituan's entire source of profit.
 
-Third, new initiatives lost less. Losses were RMB 1.74 billion, with the loss ratio narrowing from 7.1% to 5.3%. Xiaoxiang Supermarket covers 68 cities (39 cities at end-2025), Kuailehou has 40 stores, and Keeta is already profitable in Hong Kong and Saudi Arabia.
+New initiatives lost less: losses of RMB 1.74 billion, with the loss ratio narrowing from 7.1% to 5.3%. Xiaoxiang Supermarket covers 68 cities (39 cities at end-2025), Kuailehou has 40 stores, and Keeta is already profitable in Hong Kong and Saudi Arabia.
 
 One easily overlooked figure: net operating cash inflow in the second quarter was RMB 9.7 billion, 4.5x net profit. For full-year 2025 this figure was -RMB 13.8 billion.
 
 A swing to positive cash flow is harder to fake than a swing to positive profit.
 
-## Less charitably, the RMB 2.69 billion came from cost savings
+## The RMB 2.69 billion came from cost savings
 
-Profit margin 2.6%, versus 13.4% for full-year 2024.
+Profit margin 2.6%, versus 13.4% for full-year 2024—recovered to only one-fifth of the level of two years ago.
 
-In other words, it has recovered to only one-fifth of the level of two years ago.
+Savings came from cost of sales ratio down 0.6pp (about RMB 630 million) and marketing expense ratio down 0.6pp (about RMB 630 million). No price increases, no commission hikes—just spending less.
 
-Where did the savings come from? Cost of sales ratio down 0.6pp (about RMB 630 million) and marketing expense ratio down 0.6pp (about RMB 630 million). No price increases, no commission hikes—just spending less.
+There are limits to spending less. Management was explicit on three points at the earnings call: per-order delivery costs in Q3 will be higher than in Q2 (summer marketing, high-temperature rider subsidies, and nationwide coverage of the "new occupational injury" insurance for riders from July 1, with the platform bearing the full premium); investment in the in-store business will increase in Q3 and Q4, with the operating margin lower than in Q2; industry subsidy levels remain higher than in 2024 and will take several quarters to normalize.
 
-And there are limits to spending less.
-
-Management was explicit on three points at the earnings call: per-order delivery costs in Q3 will be higher than in Q2 (summer marketing, high-temperature rider subsidies, and nationwide coverage of the "new occupational injury" insurance for riders from July 1, with the platform bearing the full premium); investment in the in-store business will increase in Q3 and Q4, with the operating margin lower than in Q2; industry subsidy levels remain higher than in 2024 and will take several quarters to normalize.
-
-In other words, RMB 2.69 billion is very likely one of the peaks for the next four quarters.
-
-This isn't me talking it down—the company said so itself.
+RMB 2.69 billion is very likely one of the peaks for the next four quarters. This isn't me talking it down—the company said so itself.
 
 ## III. The single most critical data point: 4.0%
 
-One line in the revenue breakdown stands out: merchant services revenue of RMB 39.60 billion, up just 4.0% YoY.
+Merchant services revenue of RMB 39.60 billion, up just 4.0% YoY, is the line that stands out in the revenue breakdown.
 
-Commissions plus advertising, this segment is the thermometer of the platform's bargaining power over merchants.
+Commissions plus advertising make this segment the thermometer of the platform's bargaining power over merchants.
 
-What does 4.0% mean? That eight million merchants did not get bigger — they were merely retained. Two reasons: Douyin is using low commissions to poach chain brands and influencer shops, and merchants themselves are cutting costs, trimming ad budgets harder than commissions.
+4.0% means eight million merchants did not get bigger — they were merely retained. Two reasons: Douyin is using low commissions to poach chain brands and influencer shops, and merchants themselves are cutting costs, trimming ad budgets harder than commissions.
 
 Food delivery's moat is fulfilment density; in-store services' moat is merchant relationships. The first still holds; the second is loosening.
 
-And in-store services is Meituan's fattest profit pool.
+In-store services is also Meituan's fattest profit pool.
 
-That is more worrying than delivery share falling from 65% to 51% — what is being lost is unprofitable orders, while what is loosening is the most profitable relationship.
+That is more worrying than delivery share falling from 65% to 51%: what is being lost is unprofitable orders, while what is loosening is the most profitable relationship.
 
 ## IV. So what is it worth
 
@@ -80,13 +74,13 @@ Odds 1:1.8. Enough to buy, not enough to size up.
 
 ## Seven: Finally, this money could have bought something else
 
-On my own sizing: this capital was originally earmarked for Tencent. I switched to Meituan because the same money offers 1:1.8 upside/(downside) on Meituan versus 1:2 on Tencent, albeit with far greater certainty on Tencent. I bought both, but sized the Meituan position at just one quarter of the Tencent position. That reflects no lack of conviction in Meituan, only a lack of conviction that "competitors will behave rationally."
+I originally earmarked this capital for Tencent. I switched to Meituan because the same money offers 1:1.8 upside/downside on Meituan versus 1:2 on Tencent, albeit with far greater certainty on Tencent. I bought both, but sized the Meituan position at just one quarter of the Tencent position. That reflects no lack of conviction in Meituan, only a lack of conviction that "competitors will behave rationally."
 
 ## V. My approach
 
 Buy 2% at HKD 77.5.
 
-Add to 5% at HKD 65, a level underpinned by the company's own June buyback (HKD 66.5–69) and the 52-week low of HKD 64.25, taking the payoff ratio to 1:3.
+Add to 5% at HKD 65, a level underpinned by the company's own June buyback (HKD 66.5–69) and the 52-week low of HKD 64.25. Payoff ratio 1:3.
 
 Cut half at HKD 110. Exit fully at HKD 150.
 
@@ -98,17 +92,17 @@ This is not a "long-term bullish" story but an investment validated by quarterly
 
 ## Six, a comparison: how it differs from JD
 
-Both fought in food delivery. JD.com lost about RMB 40 billion over two years, with share falling from 31% to 7%. Meituan fought for a year, lost RMB 17 billion and saw share fall from 65% to 51%, then earned it all back in the second quarter.
+Both fought in food delivery. JD.com lost about RMB 40 billion over two years, share falling from 31% to 7%. Meituan fought for a year, lost RMB 17 billion, saw share fall from 65% to 51%, then earned it all back in the second quarter.
 
-The difference is not how much money was spent, but whether there are merchants. Meituan has 8 million merchants; JD.com had to negotiate from zero. Without merchants, users acquired through subsidies open the app and find "nothing I want to eat," so they don't come back.
+The difference is not how much money was spent but whether there are merchants. Meituan has 8 million merchants; JD.com had to negotiate from zero. Without merchants, users acquired through subsidies open the app and find "nothing I want to eat," so they don't come back.
 
-That is why I say food delivery is a "merchant density business," not a "logistics business." Whoever gets this wrong will burn money where there is no compounding.
+Food delivery is therefore a "merchant density business," not a "logistics business." Whoever gets this wrong burns money where there is no compounding.
 
 ## Sources
 
 - Meituan 2026 interim results: announcement published on the evening of 2026/08/28
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
-- Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
+- Guandian Net, "Guandian Live: Meituan Revenue Grows 10.1% but Still Posts a Loss as 'Subsidy War' Persists" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
 - Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
-- Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX
+- Total share capital is 6.175 billion shares, based on issued share capital as disclosed by HKEX

@@ -71,10 +71,13 @@ One final counter-boundary: if by 2027 the company really does expand capacity b
 ## Sources
 
 - ASML Q3 2026 results and earnings call: net sales, gross margin and guidance (released October 13, 2026)
-- ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue of EUR 3.289 billion; China at 23% of net system sales; one-off equity revaluation gain of about EUR 500 million
+- ASML Q3 2026 earnings call and financial statement notes (2026/10/13): installed base management revenue EUR 3.289 billion; China 23% of net system sales; one-off equity revaluation gain about EUR 500 million
 - ASML Q3 profit surges; raises FY26 outlook (2026/10/14)
-- China Electronics News, "ASML: Quarterly Sales Hit Record High" (2026/10/13): China at 20% of guidance; EUV and non-EUV growth rates
+- ASML: quarterly sales hit record high
+China Electronics News, 2026/10/13
 
-Zhitong Finance (2026/10/13): EUV system sales EUR 4.1 billion, up 94% YoY
+China accounted for 20% of guidance. EUV and non-EUV growth rates diverged.
+
+Zhitong Finance, 2026/10/13: EUV system sales EUR 4.1 billion, up 94% YoY
 - Share capital and TTM net profit basis at stockanalysis.com/stocks/asml/
 - Share price vs 52-week range: batchdata closing data (as of 2026/10/16)

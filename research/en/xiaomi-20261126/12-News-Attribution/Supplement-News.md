@@ -68,4 +68,4 @@ One countervailing observation: in three months there has not been a single nega
 - Jiemian News, "Lu Weibing: This Is the Toughest Quarter of My Career" (2026/11/25)
 - Xiaomi Q2 2026 results (18 August 2026): revenue RMB 108.92bn, adjusted net profit RMB 6.22bn, 104,199 vehicles delivered
 - Share price, 52-week high/low (HKD 42.96 / 21.42): batchdata market snapshot; closed at HKD 26.60 on 2026/11/26
-- Total share capital of 25.741bn shares, based on the share count disclosed in the company's Q3 2026 announcement
+- Total share capital: 25.741bn shares, per the share count disclosed in the company's Q3 2026 announcement

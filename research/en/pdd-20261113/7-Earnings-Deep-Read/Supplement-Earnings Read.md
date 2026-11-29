@@ -106,7 +106,7 @@ Four times Alibaba's operating margin, twelve times JD.com's net margin. The gap
 ## Sources
 
 - Pinduoduo Q2 2026 results (released pre-market in the US on 2026/8/24)
-- Economic Observer: "Pinduoduo Q2 2026 revenue RMB 112.36 billion, up 8% YoY" (August 25, 2026)
+- Economic Observer: Pinduoduo Q2 2026 revenue RMB 112.36 billion, up 8% YoY (August 25, 2026)
 - Gelonghui China Concept Research Institute, "PDD Holdings 2Q26 Update Report" (2026/8/25)
 - Shenwan Hongyuan, "PDD 26Q2 profit above expectations" (2026/8/25); Soochow Securities, "Earnings forecast cut to RMB 99.50 billion" (2026/8/29)
 - AMZ123: "US Customs tightens rules for all de minimis parcels under USD 2,500" (October 8, 2026; CBP proposed rule, comment period runs through December 7, 2026)

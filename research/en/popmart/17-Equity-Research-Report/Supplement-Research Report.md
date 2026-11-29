@@ -6,7 +6,7 @@
 
 ## Notes
 
-This report is the full 12-chapter sell-side version, with data fully consistent with m01–m16. 2024/2025 financial data are taken from the company's annual reports: 2024 revenue of RMB 13.04 billion and net profit of RMB 3.13 billion; 2025 revenue of RMB 37.12 billion, net profit of RMB 12.776 billion and adjusted net profit of RMB 13.08 billion. 2026H1 is taken from the interim results announcement (2026/08/20). Earnings forecasts are assumptions, not company guidance; the company's 2026 guidance is revenue growth of no less than 20%, while this report forecasts -5.2%, with the difference stemming from the analyst's view of a second-half overseas decline and representing an analyst forecast rather than the company's own framing. Valuation FX rate: HKD 1 = RMB 0.914.
+This is the full 12-chapter sell-side report; data are fully consistent with m01–m16. 2024/2025 financials come from the company's annual reports: 2024 revenue RMB 13.04 billion and net profit RMB 3.13 billion; 2025 revenue RMB 37.12 billion, net profit RMB 12.776 billion and adjusted net profit RMB 13.08 billion. 2026H1 comes from the interim results announcement (2026/08/20). Earnings forecasts are assumptions, not company guidance: the company guides 2026 revenue growth of no less than 20%, while this report forecasts -5.2%, the gap reflecting the analyst's view of a second-half overseas decline and representing an analyst forecast rather than the company's own framing. Valuation FX rate: HKD 1 = RMB 0.914.
 
 ## Financial summary (RMB billion)
 
@@ -19,7 +19,7 @@ This report is the full 12-chapter sell-side version, with data fully consistent
 | Net margin | 24.0% | 34.4% | 29.3% | 31.3% |
 | Operating cash flow | — | — | Approximately 35 (rough estimate) | — |
 
-> 2024A and 2025A figures are taken from the company's annual reports (2024 revenue RMB 13.04bn, net profit RMB 3.13bn; 2025 revenue RMB 37.12bn, net profit RMB 12.776bn). 2026H1 is from the interim results announcement and 2026E is our forecast. The 2025 gross margin is approximate (2025H1: 70.3%).
+> 2024A and 2025A figures come from the company's annual reports (2024 revenue RMB 13.04bn, net profit RMB 3.13bn; 2025 revenue RMB 37.12bn, net profit RMB 12.776bn). 2026H1 is from the interim results announcement; 2026E is our forecast. The 2025 gross margin is approximate (2025H1: 70.3%).
 
 ## Earnings forecast (RMB billion)
 
@@ -28,7 +28,7 @@ This report is the full 12-chapter sell-side version, with data fully consistent
 | Operating revenue | 352 | 382 | H2 2026 -22%; 2027 overseas stops declining, domestic +15% |
 | Gross margin | 69.5% | 69.0% | Plush share rises to 60%, overseas share stops declining |
 | Net profit | 110 | 120 | Net margin 31.3% / 31.4% (seasonally higher in H2) |
-| EPS (RMB) | 8.20 | 8.94 | Total share capital of 1.342 billion shares (post buyback and cancellation) |
+| EPS (RMB) | 8.20 | 8.94 | Total share capital: 1.342 billion shares (post buyback and cancellation) |
 | EPS (HKD) | 8.97 | 9.78 | Converted at HKD 1 = RMB 0.914 |
 
 > Forecasts reflect this report's subjective assumptions and are not a profit commitment. Our 2H26 assumptions reference JPMorgan's industry view of -35% in 2026Q3 and -20% in 2026Q4, but assume the company keeps expenses in check and margins recover in the 2H peak season.
@@ -41,37 +41,37 @@ This report is the full 12-chapter sell-side version, with data fully consistent
 | Neutral | RMB 12 billion | 15x | HK$150 | -4% |
 | Optimistic | RMB 14 billion | 20x | HK$225 | +44% |
 
-> Target price is derived as net profit × P/E ÷ 0.914 ÷ 1.342bn shares, on a 12-month view. Probability weighting: bear 30%, base 45%, bull 25%; expected value HKD 148.75.
+> Target price is net profit × P/E ÷ 0.914 ÷ 1.342bn shares, on a 12-month view. Probability weighting: bear 30%, base 45%, bull 25%; expected value HKD 148.75.
 
 ## I. Company Overview: From Grocery Distributor to IP Operator
 
 Pop Mart was founded in 2010 and listed on the Hong Kong Stock Exchange in December 2020. Its model is "IP operation + direct retail": it signs artists, develops characters, turns them into blind boxes, figures and plush toys, and sells through directly operated stores, Roboshops and online blind-box machines. As of June 2026, it operated 676 stores globally (221 overseas) and 2,827 Roboshops across more than 20 countries and regions.
 
-2025 revenue was RMB 37.12 billion (+184.7%) and net profit RMB 12.776 billion (+308.8%), a peak year driven by Labubu's global breakout. First-half 2026 revenue was RMB 17.173 billion and net profit RMB 5.038 billion, with growth slowing to 23.8% and 10.1%. Founder Wang Ning holds 49.14%.
+2025 revenue was RMB 37.12 billion (+184.7%) and net profit RMB 12.776 billion (+308.8%), a peak year driven by Labubu's global breakout. First-half 2026 revenue was RMB 17.173 billion and net profit RMB 5.038 billion, with growth slowing to 23.8% and 10.1%.
 
-On ownership, Wang Ning holds 49.14% in aggregate through trusts and holding platforms, Duan Yongping's H&H International 7.65% and southbound capital 24.46%, with the remainder held by institutions and retail investors. This structure shapes two features of corporate governance: fast decision-making and weak external checks. Good for long-term shareholders, a risk for minority shareholders.
+Wang Ning holds 49.14% in aggregate through trusts and holding platforms, Duan Yongping's H&H International 7.65% and southbound capital 24.46%, with the remainder held by institutions and retail investors. This structure shapes two features of corporate governance: fast decision-making and weak external checks. Good for long-term shareholders, a risk for minority shareholders.
 
-By product mix, plush already accounts for 57.2% and figures 30.2%, with the rest MEGA, derivatives and licensing. This shift in mix is the single most important thing in 2026—it means Pop Mart has moved from "desktop ornaments" into the "cushion doll" market, and its rival has changed from 52TOYS to Jellycat.
+By product mix, plush already accounts for 57.2% and figures 30.2%, with the rest MEGA, derivatives and licensing. This shift is the single most important thing in 2026—it means Pop Mart has moved from "desktop ornaments" into the "cushion doll" market, and its rival has changed from 52TOYS to Jellycat.
 
 ## II. Industry analysis: a RMB 110.1 billion pool as growth shifts gears
 
-China's designer toy retail sales are forecast to reach RMB 110.1 billion in 2026, implying a 2024–2030 CAGR of 20.9% (Frost & Sullivan), while the global art toy market reaches USD 6.94 billion in 2026, an 11.6% CAGR (CMI). The industry is still growing, but the driver has shifted from penetration gains to IP rotation.
+China's designer toy retail sales are forecast to reach RMB 110.1 billion in 2026, a 2024–2030 CAGR of 20.9% (Frost & Sullivan); the global art toy market reaches USD 6.94 billion in 2026, an 11.6% CAGR (CMI). The industry is still growing, but the driver has shifted from penetration gains to IP rotation.
 
-The landscape is one dominant player and several strong challengers: Pop Mart at RMB 17.173 billion in the first half, Bloks at roughly RMB 2.4 billion annualized, TOP TOY at RMB 985 million, 52TOYS at about RMB 600 million, and Kayou monopolizing cards at 71.1%.In 2026 everyone decelerates: Pop Mart +23.8%, Bloks +2.7%, TOP TOY +32.7% but loss-making. Competition shifts from who opens stores fastest to whose IP has more staying power.
+The landscape is one dominant player and several strong challengers: Pop Mart at RMB 17.173 billion in the first half, Bloks at roughly RMB 2.4 billion annualized, TOP TOY at RMB 985 million, 52TOYS at about RMB 600 million, and Kayou monopolizing cards at 71.1%. In 2026 everyone decelerates: Pop Mart +23.8%, Bloks +2.7%, TOP TOY +32.7% but loss-making. Competition shifts from who opens stores fastest to whose IP has more staying power.
 
-Splitting the industry into three segments clarifies the picture. Upstream is IP and design, where global supply is increasing as independent artists, licensing companies and film and television IP all pile in; midstream is manufacturing, and China has the world's most complete toy OEM system, so capacity is not scarce; downstream is channels, where online traffic has peaked and offline store rents are rising.Of the three, only upstream top-tier IP is scarce; everything else is in oversupply. Profit will therefore keep concentrating upstream, while downstream retailers survive on scale and efficiency.
+Three segments clarify the picture. Upstream is IP and design, where global supply is increasing as independent artists, licensing companies and film and television IP all pile in; midstream is manufacturing, and China has the world's most complete toy OEM system, so capacity is not scarce; downstream is channels, where online traffic has peaked and offline store rents are rising. Only upstream top-tier IP is scarce; everything else is in oversupply. Profit will therefore keep concentrating upstream, while downstream retailers survive on scale and efficiency.
 
-Slower industry growth does not mean demand is disappearing—it reflects a high base. The whole industry surged in 2025 on Labubu, so 2026 is up against the same month that sold explosively last year.On a two-year CAGR basis the industry still grows around 20%, and that is the true demand growth rate. The call on the industry is therefore a gear shift, not a peak.
+Slower industry growth does not mean demand is disappearing—it reflects a high base. The whole industry surged in 2025 on Labubu, so 2026 is up against the same month that sold explosively last year. On a two-year CAGR basis the industry still grows around 20%, the true demand growth rate. The call on the industry is a gear shift, not a peak.
 
 ## III. Business model: what is inside a RMB 59 box
 
-Unit economics: a retail price of RMB 59–69 against a cost below RMB 20 (contract manufacturing 12–15, design 2–3, packaging and logistics 4) — a 70% gross margin. The premium consumers pay rests on three things: the uncertainty of opening the box, the urge to complete the set, and the social currency of a WeChat Moments post.
+Unit economics: retail price RMB 59–69 against a cost below RMB 20 (contract manufacturing 12–15, design 2–3, packaging and logistics 4) — a 70% gross margin. The premium rests on three things: the uncertainty of opening the box, the urge to complete the set, and the social currency of a WeChat Moments post.
 
 The key to this business is not "making good-looking figures" but "controlling the rhythm of scarcity." Hidden-figure probability is 1/144, and secondary-market premiums support primary demand; release volume and the premium disappears, taking demand with it. In 2025 the company released volume to capture global virality, at the cost of 201 days of inventory turnover in 2026.
 
 Channels are self-operated, so retail price equals ex-factory price with no distributor margin. 82.44 million members, contributing 92.9% of mainland China revenue at a 51.6% repurchase rate, form a closed loop of "store acquisition → App retention → box-draw machine repurchase."
 
-The fragility of this model lies in "probability." A series has 12 figures, and the company does not know which one will take off; of several hundred SKUs a year, only 3 to 5 become hits. Revenue from hits must cover the cost of all failed SKUs and still leave a 70% gross margin — which means a hit must be a "super hit." Labubu sold more than RMB 10 billion in 2025, a sample of exactly this "super hit." The problem is that super hits cannot be replicated, only waited for.
+The fragility of this model lies in "probability." A series has 12 figures, and the company does not know which one will take off; of several hundred SKUs a year, only 3 to 5 become hits. Revenue from hits must cover the cost of all failed SKUs and still leave a 70% gross margin — a hit must be a "super hit." Labubu sold more than RMB 10 billion in 2025, a sample of exactly this "super hit." Super hits cannot be replicated, only waited for.
 
 One layer further: plush RMB 9.825 billion (+60%), figures RMB 5.192 billion (+0.3%). Figures have stalled, showing that the "classic blind box" format is saturated; plush has exploded, showing that consumers want something "huggable, postable, giftable." The company's ability to shift capacity and shelf space within six months reflects organizational capability.
 
@@ -81,11 +81,13 @@ Revenue: domestic RMB 12.201 billion (+47.3%) held up; overseas RMB 4.972 billio
 
 Profit: gross margin 69.7% (-0.6pct), net margin 29.3% (-3.7pct). An FX loss of RMB 720 million (prior year +RMB 120 million) was the largest single item; lease costs +43.3% and compensation +45.7% reflected deliberate investment. Excluding FX, profit grew about 28%.
 
-Cash: cash fell from RMB 13.78 billion to RMB 12.44 billion, after RMB 3.15 billion of dividends and about RMB 1.55 billion of buybacks; net cash ratio about 0.7x. Inventory turnover lengthened from 123 to 201 days, tying up roughly RMB 1.1 billion on a rough estimate.Across all three statements: the company is not about to die and remains a good business, but its cash flow deserves a discount.
+Cash: cash fell from RMB 13.78 billion to RMB 12.44 billion, after RMB 3.15 billion of dividends and about RMB 1.55 billion of buybacks; net cash ratio about 0.7x. Inventory turnover lengthened from 123 to 201 days, tying up roughly RMB 1.1 billion on a rough estimate. Across all three statements: the company is not about to die and remains a good business, but its cash flow deserves a discount.
 
-One more angle: combining 2025 and the first half of 2026 gives two-year compound revenue growth of 62%. That is a fairer figure than the 23.8% standalone number — it strips out the base effect and shows the company is still expanding fast, just no longer doubling every year.On valuation, 62% two-year compound growth against 17x P/E implies a PEG of about 0.3, which looks cheap; but growth in the second half of 2026 could turn negative, and the PEG denominator would instantly fail.That is the difficulty of valuing cyclical stocks: which growth rate you use as the denominator changes the conclusion entirely.
+Combining 2025 and the first half of 2026 gives two-year compound revenue growth of 62%. That is a fairer figure than the 23.8% standalone number — it strips out the base effect and shows the company is still expanding fast, just no longer doubling every year.
 
-A note on the cash flow basis: this report does not break out the change in contract liabilities, because the interim summary does not disclose the detail.But contract liabilities are key to understanding this company's cash flow — blind-box machines collect payment before shipping, so a rise in advance receipts lifts operating cash flow. If advance receipts recover in the second half, the net cash ratio will repair itself; if they fall, it means even the willingness to pay upfront is weakening.
+On valuation, 62% two-year compound growth against 17x P/E implies a PEG of about 0.3, which looks cheap; but growth in the second half of 2026 could turn negative, and the PEG denominator would instantly fail. That is the difficulty of valuing cyclical stocks: which growth rate you use as the denominator changes the conclusion entirely.
+
+A note on the cash flow basis: this report does not break out the change in contract liabilities, because the interim summary does not disclose the detail. But contract liabilities are key to understanding this company's cash flow — blind-box machines collect payment before shipping, so a rise in advance receipts lifts operating cash flow. If advance receipts recover in the second half, the net cash ratio will repair itself; if they fall, it means even the willingness to pay upfront is weakening.
 
 ## V. Management: Wang Ning's "Benfen" and one-share dominance
 
@@ -97,7 +99,7 @@ Governance: a 49.14% stake, no AB shares and no counterbalancing force. The upsi
 
 Scoring management on a "capital allocation" framework: dividends (24.6% payout) 8 points, buyback (first large-scale programme, imprecise on price) 7 points, M&A (zero) 9 points, new-business investment (restrained) 7 points, organisational adjustment (proactive) 8 points. Composite 7.8, upper tier among Hong Kong-listed new consumer names. The main deduction is buyback timing — the portion bought at HKD 190 is now 20% underwater, showing management's read on "expensive or not" is no better than the market's.
 
-One more governance detail: the company has no AB shares and no concert-party agreement, so Wang Ning's control rests entirely on his shareholding. If he trims below 30% in future, control becomes a variable. There is no selldown on record — he is buying back instead — so this risk need not be priced for now.
+One more governance detail: no AB shares and no concert-party agreement, so Wang Ning's control rests entirely on his shareholding. If he trims below 30% in future, control becomes a variable. There is no selldown on record — he is buying back instead — so this risk need not be priced for now.
 
 ## Six, growth drivers: four legs, three running
 
@@ -109,13 +111,13 @@ Returns on capital differ sharply across the four legs. Domestic stores: RMB 3�
 
 ## VII. Competitive landscape: the moat lies in channels, not IP
 
-Moat score 37/60: channel 9, membership 8, IP 7, scale 7, brand 6, supply chain 6. Channel and membership are genuine barriers (676 stores, 100 million members); IP and brand are merely operational advantages. The distinction: channel takes a decade and billions to replicate, whereas a single hit product can leapfrog IP.
+Moat score 37/60: channel 9, membership 8, IP 7, scale 7, brand 6, supply chain 6. Channel and membership are genuine barriers (676 stores, 100 million members); IP and brand are operational advantages only. The distinction: channel takes a decade and billions to replicate; a single hit product can leapfrog IP.
 
-Competitors: Bloks (building sets, licensed IP, 55% gross margin), TOP TOY (multi-brand stores, 40% gross margin, loss-making), 52TOYS (hardcore, 4.7% net margin), Kayou (cards 71.1%), Jellycat (top of mind in plush). Domestic rivals are chasing price-sensitive customers; the real threat is Jellycat and "the next Labubu."
+Competitors: Bloks (building sets, licensed IP, 55% gross margin), TOP TOY (multi-brand stores, 40% gross margin, loss-making), 52TOYS (hardcore, 4.7% net margin), Kayou (cards 71.1%), Jellycat (top of mind in plush). Domestic rivals chase price-sensitive customers; the real threat is Jellycat and "the next Labubu."
 
-View the moat on a timeline: within three years, channel and membership can hold off all Chinese competitors; within five years, Jellycat and Lego will erode its brand premium in Europe and the US; within ten years, its fate hinges on one question — "can it keep an IP alive for ten years?" MOLLY has lived 20 years, the only good evidence; Labubu has lived 18 months, the only bad evidence. Too few samples to conclude — hence the score of 6, not 8.
+View the moat on a timeline. Within three years, channel and membership hold off all Chinese competitors. Within five years, Jellycat and Lego erode its brand premium in Europe and the US. Within ten years, its fate hinges on one question: "can it keep an IP alive for ten years?" MOLLY has lived 20 years, the only good evidence; Labubu has lived 18 months, the only bad evidence. Too few samples to conclude — hence the score of 6, not 8.
 
-One further cross-reference: Pop Mart's gross margin is 69.7%, above Hasbro (about 48%), Mattel (about 47%), Bloks (about 55%) and MINISO (about 40%), and below Moutai (91%). That positioning places its pricing power "above toys, below luxury." The corresponding fair P/E should likewise sit "between toys (12x) and luxury (25x)."
+One further cross-reference: Pop Mart's gross margin is 69.7%, above Hasbro (about 48%), Mattel (about 47%), Bloks (about 55%) and MINISO (about 40%), and below Moutai (91%). That positions its pricing power "above toys, below luxury." The corresponding fair P/E should likewise sit "between toys (12x) and luxury (25x)."
 
 ## 8. Risk warning: two already materialized, four on the way
 
@@ -123,29 +125,29 @@ Already visible: ① IP lifecycle — THE MONSTERS -7.5%, MOLLY -33.6%; ② over
 
 Under way: ③ inventory impairment (201 days, RMB 5.7 billion of inventory value); ④ FX (first half -RMB 720 million); ⑤ regulation (US blind-box legislation advancing); ⑥ valuation (2026E 17x vs 10% growth).
 
-Three data points would prove us wrong: domestic same-store sales turn negative, gross margin falls below 66%, or overseas declines exceed 20% for two consecutive quarters. Trigger any one, and we exit unconditionally.
+Three data points would prove us wrong: domestic same-store sales turn negative, gross margin falls below 66%, or overseas declines exceed 20% for two consecutive quarters. Any one triggers an unconditional exit.
 
-One more risk that rarely gets mentioned: blockbuster self-cannibalisation. When a company launches hundreds of SKUs a year, new IPs siphon sales from old ones. In the first half, THE MONSTERS fell 7.5% and MOLLY 33.6% — part natural fade, part shelf space and budget ceded to Hirono and CRYBABY. That cannibalisation stays invisible while total revenue grows; once total revenue stalls, it becomes a stampede.
+Blockbuster self-cannibalisation rarely gets mentioned. With hundreds of SKUs launched a year, new IPs siphon sales from old ones. In the first half, THE MONSTERS fell 7.5% and MOLLY 33.6% — part natural fade, part shelf space and budget ceded to Hirono and CRYBABY. That cannibalisation stays invisible while total revenue grows; once total revenue stalls, it becomes a stampede.
 
 ## Nine, earnings forecast: net profit of RMB 11bn in 2026
 
 Assumptions: H2 2026 revenue -22% (Q3 -35%, Q4 -20%, referencing JPMorgan's view but assuming the company controls costs); full-year revenue RMB 35.2 billion (-5.2%); gross margin 69.5%; net margin 31.3% (recovering in the H2 peak season); net profit RMB 11.0 billion (-13.9%).
 
-2027 assumes overseas stops declining and domestic +15%, revenue RMB 38.2 billion (+8.5%), net margin 31.4%, net profit RMB 12.0 billion (+9.1%). The key variable in this forecast is overseas, not domestic — domestic growth of 47.3%, even if it falls to 15%, can still hold up revenue; if overseas continues to decline by double digits, RMB 11.0 billion cannot be defended.
+2027 assumes overseas stops declining and domestic +15%, revenue RMB 38.2 billion (+8.5%), net margin 31.4%, net profit RMB 12.0 billion (+9.1%). Overseas, not domestic, is the key variable: domestic growth of 47.3%, even if it falls to 15%, can still hold up revenue; if overseas continues to decline by double digits, RMB 11.0 billion cannot be defended.
 
-Sensitivity: every 5% change in revenue moves net profit by about 8% (operating leverage of about 1.6x); every 1 percentage point change in gross margin moves net profit by about 6%. In other words, if H2 2026 revenue is another 10% worse, net profit would fall 16%, turning RMB 11.0 billion into RMB 9.2 billion and P/E from 17.4x to 20.7x. This is why "growth" matters more than "margin" — it is the fulcrum of the leverage.
+Sensitivity: every 5% change in revenue moves net profit by about 8% (operating leverage of about 1.6x); every 1 percentage point change in gross margin moves net profit by about 6%. If H2 2026 revenue is another 10% worse, net profit falls 16%, turning RMB 11.0 billion into RMB 9.2 billion and P/E from 17.4x to 20.7x. Growth matters more than margin — it is the fulcrum of the leverage.
 
-One more probability judgment: the probability that 2026 net profit lands in the RMB 9.5–11.0 billion range is about 60%, the probability of below RMB 9.5 billion is 25%, and the probability of above RMB 11.0 billion is 15%. This distribution is "right-skewed" — downside risk exceeds upside potential, because the overseas decline is certain while a new IP breakout is uncertain. The point of forecasting is not precision, but turning "possible" into "probability."
+Probability judgment: 2026 net profit lands in the RMB 9.5–11.0 billion range with about 60% probability, below RMB 9.5 billion with 25%, and above RMB 11.0 billion with 15%. The distribution is right-skewed — downside risk exceeds upside potential, because the overseas decline is certain while a new IP breakout is uncertain. Forecasting is not about precision but about turning "possible" into "probability."
 
 ## 10. Valuation: 14x is an illusion, 17x is the reality
 
-Market cap HKD 209bn (HKD 156.2 × 1.342bn shares), TTM net profit RMB 13.474bn, P/E 14.2x. Note the TTM base includes the 2025 H2 profit peak of RMB 8.436bn; on 2026E net profit of RMB 11bn, P/E is 17.4x.
+Market cap HKD 209bn (HKD 156.2 × 1.342bn shares), TTM net profit RMB 13.474bn, P/E 14.2x. The TTM base includes the 2025 H2 profit peak of RMB 8.436bn; on 2026E net profit of RMB 11bn, P/E is 17.4x.
 
 Comparables: Miniso c.9x, Bloks c.21x, Hong Kong-listed consumer leaders 15–20x. At 17x Pop Mart sits mid-range among consumer leaders — neither cheap nor expensive. With growth of only 10%, PEG is 1.7, on the high side.
 
 Three scenarios: bear case HKD 100 (2027 RMB 10bn × 12x), base case HKD 150 (RMB 12bn × 15x), bull case HKD 225 (RMB 14bn × 20x). Expected value HKD 148.75, 4.8% below the current price.
 
-Cross-check on EV/EBITDA: market cap HKD 209bn plus zero net debt = HKD 209bn, or RMB 191bn; 2026E net profit of RMB 11bn, adding back D&A and taxes, gives EBITDA of roughly RMB 15bn, so EV/EBITDA is about 12.7x. The global consumer-leader EV/EBITDA centre is 10–14x, and Pop Mart sits mid-range. Both methods point the same way: not cheap, not expensive.
+EV/EBITDA cross-check: market cap HKD 209bn plus zero net debt = HKD 209bn, or RMB 191bn; 2026E net profit of RMB 11bn, adding back D&A and taxes, gives EBITDA of roughly RMB 15bn, so EV/EBITDA is about 12.7x. The global consumer-leader EV/EBITDA centre is 10–14x, and Pop Mart sits mid-range. Both methods point the same way: not cheap, not expensive.
 
 ## 11. Investment recommendation: Watch, wait for a pullback
 
@@ -163,13 +165,15 @@ Price basis: HKD 156.2 at the 7 September 2026 close; 52-week high HKD 288.2 (Fe
 
 Key calculations: revenue per store = revenue ÷ store count at period end (new-store ramp not excluded); cash flow to net income ratio = (change in cash + dividends + buybacks) ÷ net profit, excluding FX and wealth management products; 2027 net profit is an assumption. Data sources: company 2026 interim results announcement, 2025 annual report, Q1 2026 business update; JPMorgan/HSBC/BofA/CMBI reports dated 20–21 August 2026; Frost & Sullivan and CMI industry data; batchdata market quotes.
 
-Disclaimer: This report draws on public information and hypothetical projections and does not constitute investment advice. All forecasts are analyst assumptions. The company has given no 2026 profit guidance, only a qualitative target of "revenue growth of no less than 20%"; we forecast revenue of -5.2%, and the gap versus company guidance reflects our view that overseas channels are fading. Readers should assess the reasonableness of the assumptions themselves.
+Disclaimer: This report draws on public information and hypothetical projections and does not constitute investment advice. All forecasts are analyst assumptions. The company has given no 2026 profit guidance, only a qualitative target of "revenue growth of no less than 20%"; we forecast revenue of -5.2%, the gap versus company guidance reflecting our view that overseas channels are fading. Readers should assess the reasonableness of the assumptions themselves.
 
 ## Sources
 
 - Pop Mart 2026 Interim Results (released post-close, 2026/08/20)
 - CSI Taurus: Pop Mart 1H revenue RMB 17.17bn, +23.8% YoY (2026/08/20)
 - GPLP: "Pop Mart 1H results miss consensus as overseas revenue declines" (2026/08/20)
-- Caihua News, "Pop Mart Falls Over 6%: Slowing Earnings Growth to Blame?" (2026/08/21)
+- Pop Mart fell more than 6%. Slowing earnings growth is the likely cause.
+
+Caihua News, 2026/08/21
 - Pop Mart 2025 Annual Results Announcement (2026/03/24)
 - Share price vs 52-week range: batchdata market data, as of the September 7, 2026 close

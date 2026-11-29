@@ -6,7 +6,7 @@
 
 ## Notes
 
-Views are as of 21 August 2026, as is all data. Financials are sourced from Xiaomi's 2026Q2 results announcement (18 August 2026) and 2026Q1 results announcement (26 May 2026); share price and market cap are from the batchdata snapshot. Earnings forecasts are rough calculations based on scenario assumptions rather than a full three-statement model, and the sum-of-the-parts valuation serves only as cross-validation rather than the basis for a target price.
+Views and all data are as of 21 August 2026. Financials come from Xiaomi's 2026Q2 results announcement (18 August 2026) and 2026Q1 results announcement (26 May 2026); share price and market cap from the batchdata snapshot. Earnings forecasts are rough calculations on scenario assumptions, not a full three-statement model; the sum-of-the-parts valuation serves only as cross-validation, not as the basis for a target price.
 
 ## Earnings forecast (rough estimate, not company guidance)
 
@@ -19,7 +19,7 @@ Views are as of 21 August 2026, as is all data. Financials are sourced from Xiao
 | Earnings per share (RMB) | 0.96 | 1.17 | 0.78 |
 | Corresponding PE (current price) | 28x | 23x | 34x |
 
-> 2026E net profit = RMB 12.3bn for 1H × 2. 2026E revenue is a rough estimate, annualising Q2; 2027E figures are rough estimates under scenario assumptions, without a full three-statement model. EPS = net profit ÷ 25.741bn shares. P/E is converted at HKD 29.02 and an exchange rate of 0.92.
+> 2026E net profit = RMB 12.3bn for 1H × 2. 2026E revenue annualises Q2; 2027E figures are scenario estimates, not a full three-statement model. EPS = net profit ÷ 25.741bn shares. P/E converts at HKD 29.02 and an exchange rate of 0.92.
 
 ## Three-scenario valuation
 
@@ -27,9 +27,9 @@ Views are as of 21 August 2026, as is all data. Financials are sourced from Xiao
 |---|---|---|---|
 | Pessimistic | Memory upcycle extends; autos cut prices again. 2027 net profit RMB 20bn, 15x | HK$12.7 | -56% |
 | Neutral | Xiaomi: handset gross margin back to 10%, auto held at 19%, RMB 30 billion, 20x | HK$25.3 | -13% |
-| Optimistic | Memory correction, Pengcheng volume ramp and auto turnaround, RMB 38 billion, 25x | HK$40.1 | +38% |
+| Optimistic | Memory price correction, Pengcheng volume ramp and auto turnaround, RMB 38 billion, 25x | HK$40.1 | +38% |
 
-> Target price = net profit × multiple ÷ 0.92 ÷ 25.741 billion shares. Multiples are anchored to Xiaomi's historical range: 15–20x for manufacturing, 25–30x for ecosystem growth.
+> Target price = net profit × multiple ÷ 0.92 ÷ 25.741 billion shares. Multiples anchor to Xiaomi's historical range: 15–20x for manufacturing, 25–30x for ecosystem growth.
 
 ## I. Company Overview
 
@@ -39,27 +39,27 @@ Xiaomi announced its car-making push in March 2021, launched its first model, th
 
 EV capacity: Phase 1 in Beijing runs at 150,000 units/year (15.0); with Phase 2 in production, combined capacity is roughly 300,000 units/year (30.0) (rough estimate). Pengcheng starts deliveries in 2026 and is key to whether capacity utilisation can step up to a higher level. R&D intensity: RMB 9.2 billion in 2026Q2 alone, 8.4% of revenue, or RMB 36.8 billion annualised. R&D staff account for more than half of employees (not disclosed quarterly; figure based on historical methodology).
 
-Shareholder structure: Lei Jun holds about 23% (including Class A shares, with majority voting power); institutional investors are mainly mutual funds and foreign institutions, and southbound holdings fell in the first half of 2026.Under the dual-class share structure, minority shareholders have no veto over major decisions, and this is the part that warrants a valuation discount.
+Shareholder structure: Lei Jun holds about 23% (including Class A shares, with majority voting power); institutional investors are mainly mutual funds and foreign institutions, and southbound holdings fell in the first half of 2026. The dual-class share structure leaves minority shareholders no veto over major decisions, and this is the part that warrants a valuation discount.
 
 ## II. Industry analysis
 
-Smartphones are a stock market: global annual shipments of about 1.2 billion units, no growth for five years, CR5 at about 70% but no single player above 20%. The 2026 variable is the memory super-cycle — DRAM contract prices up 60%–70%, NAND up more than 100%, device BOM costs up 9%–15%, and gross margins compressed across the industry. Thin-margin players are hit hardest; Xiaomi's 8.5% gross margin is already close to contract-manufacturing levels.
+Smartphones are a stock market: global annual shipments of about 1.2 billion units, no growth for five years, CR5 at about 70% but no single player above 20%. The 2026 variable is the memory super-cycle — DRAM contract prices up 60%–70%, NAND up more than 100%, device BOM costs up 9%–15%, gross margins compressed across the industry. Thin-margin players are hit hardest; Xiaomi's 8.5% gross margin is already close to contract-manufacturing levels.
 
-Autos are a market shifting from growth to stock: China's NEV penetration exceeds 55%, growth has slowed to single digits, and the RMB 200,000–300,000 price band is the most fiercely contested, with BYD, Tesla, Huawei AITO, Li Auto, XPeng and Zeekr all present. The industry break-even point is 300,000–500,000 units a year; Xiaomi's annualized 41.7 million units has only just cleared it.
+Autos are shifting from growth to stock: China's NEV penetration exceeds 55%, growth has slowed to single digits, and the RMB 200,000–300,000 price band is the most fiercely contested, with BYD, Tesla, Huawei AITO, Li Auto, XPeng and Zeekr all present. Industry break-even is 300,000–500,000 units a year; Xiaomi's annualized 41.7 million units has only just cleared it.
 
-Historical reference for memory cycles: the 2017–2019 upcycle lasted about 7 quarters, the 2021–2023 cycle about 5 quarters. The current cycle began rising in early 2026; on a 4–6 quarter estimate, the peak window falls between Q4 2026 and Q1 2027. But HBM crowding out standard DRAM capacity is the new variable this time and may lengthen the cycle.
+Memory cycles have run about 7 quarters in the 2017–2019 upcycle and about 5 quarters in 2021–2023. The current cycle began rising in early 2026; on a 4–6 quarter estimate, the peak window falls between Q4 2026 and Q1 2027. HBM crowding out standard DRAM capacity is the new variable and may lengthen the cycle.
 
-Pace of auto consolidation: China has more than 50 NEV brands, and institutions generally expect consolidation to fewer than 20 by 2027–2028. Until consolidation completes, the price war will not stop. Xiaomi's opportunity is not "winning the price war" but "surviving until it ends."
+Auto consolidation: China has more than 50 NEV brands, and institutions generally expect fewer than 20 by 2027–2028. Until consolidation completes, the price war will not stop. Xiaomi's opportunity is not "winning the price war" but "surviving until it ends."
 
 ## III. Business model
 
-Xiaomi's model — acquire customers through hardware, monetise through internet services, retain through the ecosystem — pairs thin hardware margins with fat services margins. In 2026 that model is under strain. Smartphone gross margin stands at 8.5% and the auto business lost RMB 2.6 billion, while services revenue tracks the smartphone shipment decline (shipments -26.5%) and cannot offset it.
+Xiaomi's model — acquire through hardware, monetise through internet services, retain through the ecosystem — pairs thin hardware margins with fat services margins. In 2026 that model is under strain. Smartphone gross margin is 8.5% and the auto business lost RMB 2.6 billion, while services revenue tracks the smartphone shipment decline (shipments -26.5%) and cannot offset it.
 
-The new auto business changes the asset profile of the model: from asset-light (contract manufacturing plus channel) to asset-heavy (self-built plants plus direct delivery). Upside: control over manufacturing and quality. Downside: fixed costs and capacity utilisation become new profit variables.
+Auto changes the asset profile: from asset-light (contract manufacturing plus channel) to asset-heavy (self-built plants plus direct delivery). Upside: control over manufacturing and quality. Downside: fixed costs and capacity utilisation become new profit variables.
 
-The unit economics comparison is telling: gross profit of RMB 112 per phone and RMB 44,000 per car (against a net loss of RMB 25,000), versus annual ARPU per internet service user in the low hundreds of RMB at a gross margin above 70%. The "margin rates" of the three businesses differ 10-fold, yet their revenue shares are 39% / 22% / under 10%.
+Unit economics tell the story: gross profit of RMB 112 per phone and RMB 44,000 per car (against a net loss of RMB 25,000), versus annual ARPU per internet service user in the low hundreds of RMB at a gross margin above 70%. Gross margins across the three businesses differ 10-fold; revenue shares are 39% / 22% / under 10%.
 
-This structure dictates that the larger the hardware scale, the more overall gross margin is dragged down; only a higher services mix can lift blended gross margin. And services track the installed base of phones — with smartphone shipments down -26.5%, services cannot grow against the tide. This is the model's inherent contradiction.
+The structure dictates that larger hardware scale drags down overall gross margin; only a higher services mix lifts blended gross margin. Services track the installed base of phones — with smartphone shipments down -26.5%, services cannot grow against the tide. That is the model's inherent contradiction.
 
 ## IV. Financial analysis
 
@@ -75,13 +75,11 @@ Financial comparison with peers: Xiaomi's blended gross margin of 19.8% is below
 
 ## V. Management
 
-Chairman and CEO Lei Jun holds roughly 23% and controls more than half the voting rights, and directly oversees autos and chips. President Lu Weibing, who also heads the phone division, is the executor of the premiumisation push. Capital allocation record: a HKD 42.5 billion share placement at a high in March 2025 and a HKD 20 billion buyback at a low in Q1 2026 — selling high and buying low worked once; but eight years without a dividend, and the buyback amounts to only 2.7% of market cap.
+Lei Jun, chairman and CEO, holds roughly 23% and controls more than half the voting rights, and directly oversees autos and chips. President Lu Weibing, who also heads the phone division, executes the premiumisation push. Capital allocation: a HKD 42.5 billion share placement at a high in March 2025 (800 million shares @53.25) and a HKD 20 billion buyback at a low in Q1 2026 — selling high and buying low worked once; but eight years without a dividend, and the buyback amounts to only 2.7% of market cap. Capital allocation scores 7: right direction, insufficient scale.
 
-Governance risk centres on "one-man decision-making": four business lines advance simultaneously, there is no credible second-in-command to provide checks and balances, and succession planning is blank (Lu Weibing is the same age as Lei Jun). Execution scores 9, governance scores 5.
+Governance risk centres on "one-man decision-making": four business lines advance simultaneously, no credible second-in-command provides checks and balances, and succession planning is blank (Lu Weibing is the same age as Lei Jun). Execution scores 9, governance scores 5.
 
 Core team: Lei Jun (founder, chairman and CEO, born 1969), Lu Weibing (president and president of the phone division, born 1969, former president of Gionee), Lin Bin (co-founder and vice chairman, former engineering director at Google), Alain Lam (CFO, former head of Asia-Pacific investment banking at Credit Suisse, joined 2020), Yu Liguo (vice president of the auto division, former head of BAIC Arcfox).
-
-Capital allocation assessment: a HKD 42.5 billion placement in March 2025 (800 million shares @53.25) and a HKD 20 billion buyback in Q1 2026 — selling high and buying low; but no dividend in eight years since listing, and the buyback amounts to only 2.7% of market cap. Capital allocation scores 7: right direction, insufficient scale.
 
 ## VI. Growth drivers
 
@@ -93,45 +91,45 @@ Three drivers, ranked by certainty:
 
 - Ecosystem monetisation (lowest certainty): Human-car-home synergy lifts internet services ARPU but does not hit the financials near term.
 
-None of the three drivers solves the core problem of gross margin being squeezed from both ends—that is set by cycle and competition.
+None of the three solves the core problem: gross margin is squeezed from both ends, set by cycle and competition.
 
-Pengcheng is the most important variable for 2026. Its positioning, pricing and delivery cadence determine whether vehicles can reach 500,000 units in 2027. Judging by the SU7 ramp curve (over 80,000 locked orders within 24 hours of launch), orders are not the issue for Pengcheng—capacity and gross margin are: the ramp speed of the Phase 2 plant determines how fast fixed costs are absorbed.
+Pengcheng is the most important variable for 2026. Its positioning, pricing and delivery cadence determine whether vehicles reach 500,000 units in 2027. The SU7 ramp curve (over 80,000 locked orders within 24 hours of launch) shows orders are not the issue for Pengcheng—capacity and gross margin are: the ramp speed of the Phase 2 plant determines how fast fixed costs are absorbed.
 
-Overseas markets are the second front: Xiaomi phones rank among the leaders in Europe, Southeast Asia and Latin America, with vehicle exports (Europe) planned after 2027. Premiumisation overseas is easier than at home because competitive intensity is a notch lower, but compliance and channel costs are higher.
+Overseas is the second front: Xiaomi phones rank among the leaders in Europe, Southeast Asia and Latin America, with vehicle exports (Europe) planned after 2027. Premiumisation overseas is easier than at home—competitive intensity is a notch lower—but compliance and channel costs are higher.
 
 ## VII. Competitive landscape
 
-Smartphones: Samsung, Apple, Xiaomi, Transsion and OPPO/vivo carve the market five ways. Xiaomi holds a top-three share but has no pricing power, and Apple and Huawei keep it suppressed in the high end. Autos: BYD presses costs through vertical integration (18% gross margin), while Huawei commands a premium on brand and ADAS — leaving Xiaomi squeezed in between, able to respond only with "3–5 million cheaper for the same spec."
+Smartphones: Samsung, Apple, Xiaomi, Transsion and OPPO/vivo carve the market five ways. Xiaomi holds a top-three share but has no pricing power; Apple and Huawei keep it suppressed in the high end. Autos: BYD presses costs through vertical integration (18% gross margin), while Huawei commands a premium on brand and ADAS — leaving Xiaomi squeezed in between, able to respond only with "3–5 million cheaper for the same spec."
 
-The truly most dangerous competitor is the upstream memory makers: Samsung, SK hynix and Micron set prices, and a single quarter can strip 3 points of gross margin from Xiaomi — more damaging than any automaker grabbing share.
+The most dangerous competitor is upstream memory: Samsung, SK hynix and Micron set prices, and a single quarter can strip 3 points of gross margin from Xiaomi — more damaging than any automaker grabbing share.
 
-Share: Xiaomi ranks a steady top three globally in phones (contesting second with Transsion and OPPO) and top five in China; in autos it entered the top three among new-energy vehicle makers by deliveries in the first half of 2026. Share is not the problem — share does not convert into gross margin.
+Share: Xiaomi ranks a steady top three globally in phones (contesting second with Transsion and OPPO) and top five in China; in autos it entered the top three among new-energy vehicle makers by deliveries in the first half of 2026. Share is not the problem — it does not convert into gross margin.
 
-High-end competition: in the above-RMB 4,000 market, Apple and Huawei together take most of it; Xiaomi's 32.1% high-end mix sits mainly in the RMB 3,000–4,000 band. True "high end" means above RMB 6,000, and Xiaomi's presence there remains weak.
+High-end competition: in the above-RMB 4,000 market, Apple and Huawei together take most of it; Xiaomi's 32.1% high-end mix sits mainly in the RMB 3,000–4,000 band. True high end means above RMB 6,000, and Xiaomi's presence there remains weak.
 
 ## VIII. Risk factors
 
 ① Memory price increases extend into 2027, pushing handset gross margin below 7%; ② EV price war escalates, gross margin falls below 15% and the quarterly loss widens to RMB 4 billion; ③ Pengcheng deliveries miss expectations, breaking the scale story; ④ Organisation and succession risk (one person across four lines); ⑤ Geopolitics and compliance (India fund freeze, overseas market policy); ⑥ Valuation risk (28x 2026E on a 43% profit decline).
 
-Of these, ① and ③ are high-probability risks; ② is medium-probability but highest-impact; ④ and ⑤ are low-frequency, high-impact.
+① and ③ are high-probability risks; ② is medium-probability but highest-impact; ④ and ⑤ are low-frequency, high-impact.
 
 Sensitivity analysis: each 1-point change in handset gross margin, on handset annual revenue of RMB 170 billion (rough estimate), moves gross profit by RMB 1.7 billion and net profit by about RMB 1.3 billion (after tax), equal to ±5% of 2026 net profit. Each 1-point change in EV gross margin, on annual revenue of RMB 95 billion, moves RMB 950 million. Two 1-point moves together affect net profit by about 9%.
 
-The implication: gross margin is the company's only high-leverage variable; volume and revenue are secondary. Read gross margin first in the financials; everything else is explanation.
+Gross margin is the company's only high-leverage variable; volume and revenue are secondary. Read gross margin first in the financials; everything else is explanation.
 
 ## Nine, Earnings Forecast
 
-2026E: revenue of about RMB 430 billion, adjusted net profit of RMB 24.6 billion (H1 RMB 12.3 billion annualised), net margin 5.7%, EPS RMB 0.96. Assumes handset gross margin holds at 8.5%–9%, auto gross margin 19%, and a narrower decline in IoT.
+2026E: revenue about RMB 430 billion, adjusted net profit RMB 24.6 billion (H1 RMB 12.3 billion annualised), net margin 5.7%, EPS RMB 0.96. Assumes handset gross margin holds at 8.5%–9%, auto gross margin 19%, and a narrower decline in IoT.
 
-2027E base case: revenue RMB 470 billion, net profit RMB 30 billion, assuming handset gross margin recovers to 10%, auto gross margin holds at 19%, and deliveries reach 50.0 thousand units. Bear case: net profit RMB 20 billion, assuming another round of memory price increases and further auto price cuts.The biggest uncertainty in our forecast is not revenue but gross margin—two percentage points swing net profit by RMB 6 billion.
+2027E base case: revenue RMB 470 billion, net profit RMB 30 billion, assuming handset gross margin recovers to 10%, auto gross margin holds at 19%, and deliveries reach 50.0 thousand units. Bear case: net profit RMB 20 billion, assuming another round of memory price increases and further auto price cuts. The biggest uncertainty in our forecast is gross margin, not revenue—two percentage points swing net profit by RMB 6 billion.
 
-Key assumptions in detail: 2026E handset revenue of about RMB 170 billion (-8% YoY), gross margin 8.8%; IoT about RMB 125 billion (-12% YoY); auto about RMB 100 billion (+25% YoY), gross margin 19%; internet services about RMB 35 billion, gross margin 72%. Total revenue of about RMB 430 billion, blended gross margin 19.5%.
+Key assumptions in detail: 2026E handset revenue about RMB 170 billion (-8% YoY), gross margin 8.8%; IoT about RMB 125 billion (-12% YoY); auto about RMB 100 billion (+25% YoY), gross margin 19%; internet services about RMB 35 billion, gross margin 72%. Total revenue about RMB 430 billion, blended gross margin 19.5%.
 
-2027E base case: handset gross margin back to 10%, auto deliveries of 50.0 thousand units (revenue RMB 115 billion), IoT stops declining, revenue RMB 470 billion and net profit RMB 30 billion.The core of this forecast is not revenue but the two gross margin assumptions—they are the only variables that can materially change the outcome.
+2027E base case: handset gross margin back to 10%, auto deliveries of 50.0 thousand units (revenue RMB 115 billion), IoT stops declining, revenue RMB 470 billion and net profit RMB 30 billion. The core of this forecast is the two gross margin assumptions, not revenue—they are the only variables that can materially change the outcome.
 
 ## X. Valuation
 
-Cross-check on a sum-of-the-parts basis: phones + IoT + services at 15x 2027 net profit of RMB 20 billion = RMB 300 billion; autos at 30x 2027 net profit of RMB 2.5 billion, based on 500,000 deliveries and net profit per vehicle of RMB 50,000 (turnaround assumption) = RMB 75 billion; total RMB 375 billion ≈ HKD 407.6 billion ≈ HKD 15.8 per share.
+Sum-of-the-parts cross-check: phones + IoT + services at 15x 2027 net profit of RMB 20 billion = RMB 300 billion; autos at 30x 2027 net profit of RMB 2.5 billion, based on 500,000 deliveries and net profit per vehicle of RMB 50,000 (turnaround assumption) = RMB 75 billion; total RMB 375 billion ≈ HKD 407.6 billion ≈ HKD 15.8 per share.
 
 Blended P/E: 2027 neutral case of RMB 30 billion × 20x ÷ 0.92 ÷ 257.41 = HKD 25.3. The two methods differ by 60%, underscoring that "what the auto business is worth" is the core valuation disagreement. We adopt the blended P/E method as it captures group-level expenses more conservatively.
 
@@ -141,15 +139,15 @@ Peer comparison: Apple 30x (5% growth), BYD 20x (15% growth), Li Auto 18x (negat
 
 ## XI. Investment recommendation
 
-Neutral rating, target price HKD 25.3. Execution and ecosystem scarcity justify long-term coverage, but at 28x 2026E the optimistic scenario is already in the price and earnings remain in a downgrade cycle. Odds 1:0.68 (bull case +38%, bear case -56%), expected value HKD 22.6, below the current price.
+Neutral rating, target price HKD 25.3. Execution and ecosystem scarcity justify long-term coverage, but at 28x 2026E the optimistic scenario is priced in and earnings remain in a downgrade cycle. Odds 1:0.68 (bull case +38%, bear case -56%), expected value HKD 22.6, below the current price.
 
-Action: do not build a position at the current price. Open a 3% initial position below HKD 24 and add to 6% below HKD 19; add to 8% if handset gross margin holds at ≥10% for two consecutive quarters.Red line: exit fully if handset gross margin 
+Action: do not build a position at the current price. Open a 3% initial position below HKD 24 and add to 6% below HKD 19; add to 8% if handset gross margin holds at ≥10% for two consecutive quarters. Red line: exit fully if handset gross margin 
 
-Timeline: the Q3 report in November 2026 is the first checkpoint (handset gross margin, auto gross margin, auto losses); the full-year report in March 2027 is the second (2027 guidance, timeline for auto breakeven).Rating unchanged until both checkpoints.
+Timeline: the Q3 report in November 2026 is the first checkpoint (handset gross margin, auto gross margin, auto losses); the full-year report in March 2027 is the second (2027 guidance, timeline for auto breakeven). Rating unchanged until both checkpoints.
 
-By investor type: absolute-return investors should wait for below HKD 24; relative-return investors should wait for the handset gross margin inflection (potential outperformance versus the index); long-term allocators should start research now but not build a position.Three investor types, three approaches; the common thread is "do not chase the current price".
+By investor type: absolute-return investors should wait for below HKD 24; relative-return investors should wait for the handset gross margin inflection (potential outperformance versus the index); long-term allocators should start research now but not build a position. Three investor types, three approaches; the common thread is do not chase the current price.
 
-Divergence from the market: sell-side consensus forecasts 2027 net profit of RMB 32.0–36.0 billion; we use RMB 30.0 billion for our neutral scenario. The gap comes from two places — we cut our handset gross margin assumption from 11% to 10% and lower auto ASP by a further 3%.The divergence is small but the direction is the same: both see 2027 better than 2026; the only question is how much better.
+Divergence from the market: sell-side consensus forecasts 2027 net profit of RMB 32.0–36.0 billion; we use RMB 30.0 billion for our neutral scenario. The gap comes from two places — we cut our handset gross margin assumption from 11% to 10% and lower auto ASP by a further 3%. The divergence is small but the direction is the same: both see 2027 better than 2026; the only question is how much better.
 
 ## XII. Appendix: Key Data and Definitions
 

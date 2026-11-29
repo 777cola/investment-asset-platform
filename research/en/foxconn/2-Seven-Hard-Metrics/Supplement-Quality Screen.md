@@ -51,6 +51,6 @@ For anyone instead looking to make money from a single cycle, failing them is no
 - Hon Hai Precision Industry: Q2 and 1H26 results and earnings call (12 August 2026)
 - Hon Hai Precision Industry September 2026 revenue announcement (2026/10/05), per Economic Daily News and Commercial Times
 - Digitimes, "How Much Profit Do AI Server Orders Leave Behind? Profit Structures Diverge Across the Six Electronics Giants" (2026/08/16)
-- TrendForce AI server industry research, August 28, 2026 (cited by BT Finance, September 6, 2026)
+- TrendForce AI server research, August 28, 2026 (cited by BT Finance, September 6, 2026)
 - Goldman Sachs Hon Hai equity research (2026/06/02); UBS research (2026/07/20). Target price and EPS are sell-side estimates
-- Share price vs. 52-week range: Taiwan Stock Exchange daily data, as of the 2026/10/19 close
+- Share price vs 52-week range: Taiwan Stock Exchange daily data, as of the 2026/10/19 close

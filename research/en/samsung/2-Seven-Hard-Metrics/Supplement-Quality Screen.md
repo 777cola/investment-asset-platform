@@ -56,5 +56,5 @@ Operationally, that means sizing it at 3%–5% of the portfolio and adding on de
 - East Money, citing Southern Metropolis Daily: "Profit Surges 1814% YoY: Samsung Electronics Posts Strongest Q2 in Its History" (2026/07/30)
 - TrendForce: 2Q26 DRAM industry revenue +59.5% QoQ (2026/09/07)
 - Counterpoint Research: global HBM market share, 2026Q2 (2026/09/02)
-- Yonhap: Samsung Electronics final Q1 operating profit +756.1% YoY (2026/04/30)
-- Share price vs. 52-week range: batchdata daily data (as of the September 21, 2026 close)
+- Samsung Electronics final Q1 operating profit +756.1% YoY (Yonhap, 2026/04/30)
+- Share price vs 52-week range: batchdata daily data (as of the September 21, 2026 close)

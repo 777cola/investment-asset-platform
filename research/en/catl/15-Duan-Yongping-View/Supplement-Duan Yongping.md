@@ -61,9 +61,9 @@ But "the only one to buy" does not mean "buy the full position now." My approach
 ## Sources
 
 - CATL 2026 Interim Report (2026/07/24)
-- CATL H1 net profit rises 41.98% YoY to RMB 43.28 billion — China Financial Information Network, 2026/07/24
+- CATL H1 net profit RMB 43.28 billion, up 41.98% YoY — China Financial Information Network, 2026/07/24
 - International Financial News, "Automakers Accelerate 'De-CATL' Shift as CATL Suffers Valuation Selloff" (2026/09/18)
 - East Money: "CATL Hits New Low for the Year as Investors 'Flee'" (2026/09/15)
 - CATL Q1 2026 Report (2026/04/15)
-- Hua Chuang Securities interim review: 2026–2028 net profit of RMB 95.2/116.5/143.2bn; target price RMB 514.46 (2026/07)
-- Share price vs. 52-week range: batchdata daily data (as of the September 28, 2026 close)
+- Hua Chuang Securities interim review: 2026–2028 net profit RMB 95.2/116.5/143.2bn; target price RMB 514.46 (2026/07)
+- Share price vs 52-week range: batchdata daily data (September 28, 2026 close)

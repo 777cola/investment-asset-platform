@@ -60,5 +60,5 @@ The reverse confirmation conditions are equally clear: disclosure that SCA cover
 - TrendForce: Micron fiscal Q3 revenue well above consensus (2026/06/25)
 - Jinshi Data, "After Micron Surged 226%, Wall Street Starts Reworking Its Math" (2026/09/16)
 - Counterpoint Research: global HBM market share, Q2 2026 (2026/09/02)
-- Micron to report FY2026 fourth-quarter results on 2026/09/30 (2026/08/25)
+- Micron reports FY2026 fourth-quarter results on 2026/09/30 (2026/08/25)
 - Share price vs 52-week range: batchdata daily data (as of the September 25, 2026 close)

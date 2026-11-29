@@ -64,4 +64,4 @@ Buy Google? At 14.8x it looks cheap, but ad growth is only 10.6%, AI summaries a
 - Huaxin Securities "Meta Platforms: Revenue Growth, Advertising AI Optimisation and Agent Build-Out Advance Together" (2026/11/24; data cited from the 2026/10/21 earnings report)
 - Cailianshe key takeaways from Meta's earnings call, 21 October 2026
 - East Money Meta stock profile page: total share capital 2.596 billion shares; P/E (TTM) as of 2026/11/24
-- Share price vs. 52-week range: batchdata daily data (as of the 2026/11/02 close)
+- Share price vs 52-week range: batchdata daily data (2026/11/02 close)

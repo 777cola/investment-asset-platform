@@ -18,33 +18,31 @@ Subtitle: Azure accelerated from 40% to 43%, and AI has finally proved it can ma
 
 Microsoft reported FY2026Q4 results after the close on July 29. Three numbers matter most:
 
-Revenue USD 90.01 billion, up 17.8% YoY. Net income USD 35.77 billion, up 31.3% YoY. Azure growth accelerated from 40% to 43%, with guidance of 45% for the next quarter.
+Revenue USD 90.01 billion, up 17.8% YoY. Net income USD 35.77 billion, up 31.3% YoY. Azure growth accelerated from 40% to 43%, guided to 45% next quarter.
 
-The stock gapped up 16% the next day and gained 19.5% over two sessions. The market put its money where its mouth is: Microsoft can actually monetize AI.
+The stock gapped up 16% the next day and gained 19.5% over two sessions. The market put its money where its mouth is: Microsoft can monetize AI.
 
 ## Flame: the order book says more than revenue
 
-Beyond revenue, another metric is underappreciated: commercial remaining performance obligations (RPO) of USD 678 billion, up 84% YoY — a USD 51 billion increase in a single quarter.
+Commercial RPO is the underappreciated metric: USD 678 billion, up 84% YoY — a USD 51 billion increase in a single quarter.
 
-That is contracted but not yet recognised revenue. More critically, nearly all of the incremental growth came from customers other than OpenAI.
+That is contracted but not yet recognised revenue. Nearly all of the incremental growth came from customers other than OpenAI.
 
-Why does this matter? For the past two years, the market's biggest question has been whether Microsoft's AI revenue is simply OpenAI's money passed through. With orders from non-OpenAI customers now underpinning the book, that concern can largely be set aside: excluding OpenAI, RPO still grew 25% YoY.
+This matters because for two years the market's biggest question has been whether Microsoft's AI revenue is simply OpenAI's money passed through. With non-OpenAI orders now underpinning the book, that concern can largely be set aside: excluding OpenAI, RPO still grew 25% YoY.
 
 ## Seawater: the RMB 41 billion bill
 
-Capex in the quarter was USD 41 billion, up 70% YoY, roughly two-thirds of it CPUs and GPUs — kit that becomes obsolete within six years.
+Capex was USD 41 billion in the quarter, up 70% YoY, roughly two-thirds of it CPUs and GPUs — kit that becomes obsolete within six years.
 
 Free cash flow tells the story: USD 19.6 billion, down 23% YoY. Against a USD 3.45 trillion market cap, the full-year USD 67 billion implies a yield of 1.94% — below the ten-year US Treasury.
 
 Management has guided to a further USD 175 billion of investment in FY2027, equal to 53% of FY2026 full-year revenue.
 
-The real takeaway from this quarter is therefore not that "Microsoft is raking it in" but that "every dollar Microsoft earns goes straight into the ground and comes back as server racks." This is not a financial risk; Microsoft can afford it. It is a valuation constraint: until capex peaks, its cash flow cannot support a P/E above 30x.
+The real takeaway is not that "Microsoft is raking it in" but that "every dollar Microsoft earns goes straight into the ground and comes back as server racks." This is not a financial risk; Microsoft can afford it. It is a valuation constraint: until capex peaks, its cash flow cannot support a P/E above 30x.
 
 ## A quick note: don't take that +31% net profit at face value
 
-Net profit rose 31.3% YoY, far outpacing 17.8% revenue growth. Impressive at face value, but it includes a USD 3.2 billion one-off investment gain on appreciation of the company's Anthropic stake.
-
-Strip that out and net profit grows about 21% YoY — the true growth rate of the core business, still strong but less spectacular.
+Net profit rose 31.3% YoY, far outpacing 17.8% revenue growth. That is impressive at face value, but it includes a USD 3.2 billion one-off investment gain on appreciation of the company's Anthropic stake. Strip that out and net profit grows about 21% YoY — the true growth rate of the core business, still strong but less spectacular.
 
 The report also contains a quiet adjustment: the depreciation period was extended from 15 years to 25 years. The company did not disclose the financial impact; by conventional estimates, this cuts annual depreciation by RMB 4–5 billion and adds about USD 0.5 to EPS. No extra cash was generated — the books simply look a little better.
 
@@ -64,27 +62,27 @@ USD 464.72, 25.8x P/E, 23x FY2027E. For a company still able to grow EPS by 20%,
 
 Three scenarios: bear case 400 (-14%), base case 564 (+21%), bull case 700 (+51%). Reward-to-risk 1.5 to 1.
 
-Sell-side targets rose across the board post-earnings (Citi 600, Goldman Sachs 640), averaging 561 — roughly in line with the base case. That makes 564 a consensus number, not an aggressive target. The upside of consensus is you won't be embarrassed; the downside is excess returns can only come from beating expectations.
+Sell-side targets rose across the board post-earnings (Citi 600, Goldman Sachs 640), averaging 561 — roughly in line with the base case. That makes 564 a consensus number, not an aggressive target. Consensus limits embarrassment but caps excess returns: they can only come from beating expectations.
 
 ## Someone asked: with such a good earnings report, why did it rise only 16%
 
-Because the market is doing the math too. A revenue beat earns credit; capex and cash flow burn it. Net the two out and you get 16%.
+The market is doing the math too. A revenue beat earns credit; capex and cash flow burn it. Net the two out and you get 16%.
 
-Contrast 2023–2024, when a single Nvidia earnings report could move the stock 25%: Nvidia was a pure beneficiary, and the shovel seller doesn't care who strikes gold. Microsoft is different—it sells shovels (Azure), digs for gold (Copilot) and buys shovels (RMB 175 billion in capex). With three identities stacked together, the market will not value it on one-sided optimism.
+Contrast 2023–2024, when a single Nvidia earnings report could move the stock 25%. Nvidia was a pure beneficiary: the shovel seller doesn't care who strikes gold. Microsoft is different—it sells shovels (Azure), digs for gold (Copilot) and buys shovels (RMB 175 billion in capex). With three identities stacked together, the market will not value it on one-sided optimism.
 
 That is no bad thing. The price still embeds rationality, which means there is no bubble.
 
 ## Finally, three definitions
 
-First, the RMB 41.0 billion capex figure includes finance leases; cash capex is RMB 35.76 billion, a RMB 5.2 billion gap. Second, the RMB 35.77 billion net profit I cited includes RMB 3.2 billion of one-off investment gains; strip those out and it is RMB 33.1 billion. Third, the 25.8x P/E is on GAAP net profit; ex one-offs it is about 27x.
+The RMB 41.0 billion capex figure includes finance leases; cash capex is RMB 35.76 billion, a RMB 5.2 billion gap. The RMB 35.77 billion net profit I cited includes RMB 3.2 billion of one-off investment gains; strip those out and it is RMB 33.1 billion. The 25.8x P/E is on GAAP net profit; ex one-offs it is about 27x.
 
-The basis itself does not matter; mixing bases does. The same set of financial statements can tell two different stories depending on the basis — which is why, when reading financials, the first question to ask is "how was this number calculated?"
+The basis itself does not matter; mixing bases does. The same set of financial statements can tell two different stories depending on the basis. When reading financials, the first question to ask is therefore "how was this number calculated?"
 
 ## One-line conclusion
 
 Buy, but don't buy it all at once.
 
-Open one-third of the position at the current price, double it if the stock falls back below 430, and stop chasing once it rises above 560. The logic is simple: the certainty of this business justifies paying 25x, but the RMB 175 billion bill has not been settled yet, and the price embeds no discount.
+Open one-third of the position at the current price, double it if the stock falls back below 430, and stop chasing once it rises above 560. The certainty of this business justifies paying 25x, but the RMB 175 billion bill has not been settled yet, and the price embeds no discount.
 
 Buy it because in ten years enterprises will still need Office and will still rent compute; buy in tranches because neither you nor I know whether AI demand in 2028 will be as large as everyone assumes today.
 
@@ -93,7 +91,7 @@ Earn money from certainty, not from imagination. That is the only thing I am sur
 ## Sources
 
 - Microsoft FY2026Q4 and full-year results, released after the close on 2026/07/29: revenue USD 90.01 billion, operating profit USD 40.6 billion, net profit USD 35.8 billion, Azure +43%
-- Microsoft FY2026Q4 earnings call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
+- Microsoft FY2026Q4 call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
-- Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561
-- stockanalysis.com/stocks/msft/financials/ (quarterly income statement and free cash flow, through FY2026Q4); share price and 52-week range as of the 2026/07/31 close
+- Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561.
+- Microsoft’s quarterly income statement and free cash flow, through FY2026Q4, are on stockanalysis.com/stocks/msft/financials/. Share price and 52-week range are as of the 2026/07/31 close.
