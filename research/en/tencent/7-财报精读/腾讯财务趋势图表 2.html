@@ -173,16 +173,16 @@ body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f7
 <script>
 // Color palette
 const colors = {
-  primary: '#1A4B8C',
-  primaryLight: '#2A6BBF',
-  primaryLighter: '#6B9FD2',
-  accent: '#E8A838',
-  accentLight: '#F5D68A',
-  green: '#10B981',
-  greenLight: '#6EE7B7',
-  red: '#EF4444',
-  purple: '#8B5CF6',
-  gray: '#94A3B8',
+ primary: '#1A4B8C',
+ primaryLight: '#2A6BBF',
+ primaryLighter: '#6B9FD2',
+ accent: '#E8A838',
+ accentLight: '#F5D68A',
+ green: '#10B981',
+ greenLight: '#6EE7B7',
+ red: '#EF4444',
+ purple: '#8B5CF6',
+ gray: '#94A3B8',
 };
 
 // === DATA ===
@@ -210,101 +210,101 @@ const roic = [18.5, 12.0, 9.5, 15.0, 17.57];
 
 // Segment data (estimated)
 const segmentData = [
-  [3080, 2950, 3100, 3300, 3600],   // VAS
-  [840, 860, 1015, 1188, 1430],       // Ad
-  [1400, 1420, 1500, 1550, 1650],     // FinTech
-  [281, 316, 475, 565, 838]           // Enterprise
+ [3080, 2950, 3100, 3300, 3600],  // VAS
+ [840, 860, 1015, 1188, 1430],    // Ad
+ [1400, 1420, 1500, 1550, 1650],   // FinTech
+ [281, 316, 475, 565, 838]      // Enterprise
 ];
 
 // === CHART CONFIG ===
 function createConfig(type, labels, datasets, options = {}) {
-  return {
-    type: type,
-    data: { labels: labels, datasets: datasets },
-    options: Object.assign({
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: {
-        legend: { position: 'bottom', labels: { usePointStyle: true, padding: 16, font: { size: 11 } } },
-        tooltip: { backgroundColor: '#1A1A2E', titleFont: { size: 12 }, bodyFont: { size: 12 }, padding: 10, cornerRadius: 8 }
-      },
-      scales: {
-        y: { beginAtZero: true, ticks: { font: { size: 11 } }, grid: { color: '#F1F5F9' } },
-        x: { ticks: { font: { size: 11 } }, grid: { display: false } }
-      }
-    }, options)
-  };
+ return {
+  type: type,
+  data: { labels: labels, datasets: datasets },
+  options: Object.assign({
+   responsive: true,
+   maintainAspectRatio: false,
+   plugins: {
+    legend: { position: 'bottom', labels: { usePointStyle: true, padding: 16, font: { size: 11 } } },
+    tooltip: { backgroundColor: '#1A1A2E', titleFont: { size: 12 }, bodyFont: { size: 12 }, padding: 10, cornerRadius: 8 }
+   },
+   scales: {
+    y: { beginAtZero: true, ticks: { font: { size: 11 } }, grid: { color: '#F1F5F9' } },
+    x: { ticks: { font: { size: 11 } }, grid: { display: false } }
+   }
+  }, options)
+ };
 }
 
 // 1. Revenue
 new Chart(document.getElementById('chartRevenue'), createConfig('bar', years, [{
-  label: '总收入（亿元）',
-  data: revenue,
-  backgroundColor: colors.primary,
-  borderRadius: 4,
+ label: '总收入 (亿元) ',
+ data: revenue,
+ backgroundColor: colors.primary,
+ borderRadius: 4,
 }], {
-  scales: { y: { beginAtZero: false, min: 5000 } }
+ scales: { y: { beginAtZero: false, min: 5000 } }
 }));
 
 // 2. Gross Profit vs Net Profit
 new Chart(document.getElementById('chartProfit'), createConfig('line', years, [
-  { label: '毛利润', data: grossProfit, borderColor: colors.green, backgroundColor: colors.greenLight, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.green },
-  { label: '净利润（归母）', data: netProfit, borderColor: colors.primary, backgroundColor: colors.primaryLighter, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.primary },
+ { label: '毛利润', data: grossProfit, borderColor: colors.green, backgroundColor: colors.greenLight, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.green },
+ { label: '净利润 (归母) ', data: netProfit, borderColor: colors.primary, backgroundColor: colors.primaryLighter, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.primary },
 ], { scales: { y: { beginAtZero: false, min: 1000 } } }));
 
 // 3. Margins
 new Chart(document.getElementById('chartMargin'), createConfig('line', years, [
-  { label: '毛利率', data: grossMargin, borderColor: colors.primary, backgroundColor: colors.primary, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.primary },
-  { label: '净利率', data: netMargin, borderColor: colors.accent, backgroundColor: colors.accent, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.accent },
+ { label: '毛利率', data: grossMargin, borderColor: colors.primary, backgroundColor: colors.primary, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.primary },
+ { label: '净利率', data: netMargin, borderColor: colors.accent, backgroundColor: colors.accent, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.accent },
 ], { scales: { y: { min: 20, max: 60, ticks: { callback: v => v + '%' } } } }));
 
 // 4. Operating Margin
 new Chart(document.getElementById('chartOpMargin'), createConfig('line', years, [
-  { label: '营业利润率', data: opMargin, borderColor: colors.green, backgroundColor: colors.green, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.green },
-  { label: 'EBITDA利润率', data: ebitdaMargin, borderColor: colors.purple, backgroundColor: colors.purple, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.purple, borderDash: [5, 3] },
+ { label: '营业利润率', data: opMargin, borderColor: colors.green, backgroundColor: colors.green, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.green },
+ { label: 'EBITDA利润率', data: ebitdaMargin, borderColor: colors.purple, backgroundColor: colors.purple, fill: false, tension: 0.3, pointRadius: 5, pointBackgroundColor: colors.purple, borderDash: [5, 3] },
 ], { scales: { y: { min: 20, max: 40, ticks: { callback: v => v + '%' } } } }));
 
 // 5. FCF
 new Chart(document.getElementById('chartFCF'), createConfig('bar', years, [{
-  label: '自由现金流（亿元）',
-  data: fcf,
-  backgroundColor: fcf.map(v => v >= 1800 ? colors.green : colors.primaryLighter),
-  borderRadius: 4,
+ label: '自由现金流 (亿元) ',
+ data: fcf,
+ backgroundColor: fcf.map(v => v >= 1800 ? colors.green : colors.primaryLighter),
+ borderRadius: 4,
 }], { scales: { y: { beginAtZero: false, min: 1000 } } }));
 
 // 6. FCF Ratio
 new Chart(document.getElementById('chartFCFRatio'), createConfig('line', years, [{
-  label: 'FCF/净利润',
-  data: fcfRatio,
-  borderColor: colors.accent,
-  backgroundColor: colors.accentLight,
-  fill: true,
-  tension: 0.3,
-  pointRadius: 6,
-  pointBackgroundColor: fcfRatio.map(v => v >= 95 ? colors.green : colors.red),
+ label: 'FCF/净利润',
+ data: fcfRatio,
+ borderColor: colors.accent,
+ backgroundColor: colors.accentLight,
+ fill: true,
+ tension: 0.3,
+ pointRadius: 6,
+ pointBackgroundColor: fcfRatio.map(v => v >= 95 ? colors.green : colors.red),
 }], {
-  scales: { y: { min: 50, max: 120, ticks: { callback: v => v + '%' } } }
+ scales: { y: { min: 50, max: 120, ticks: { callback: v => v + '%' } } }
 }));
 
 // 7. ROE/ROIC
 new Chart(document.getElementById('chartROE'), createConfig('bar', years, [
-  { label: 'ROE', data: roe, backgroundColor: colors.primary, borderRadius: 4 },
-  { label: 'ROIC', data: roic, backgroundColor: colors.green, borderRadius: 4 },
+ { label: 'ROE', data: roe, backgroundColor: colors.primary, borderRadius: 4 },
+ { label: 'ROIC', data: roic, backgroundColor: colors.green, borderRadius: 4 },
 ], {
-  scales: { y: { min: 0, max: 28, ticks: { callback: v => v + '%' } } }
+ scales: { y: { min: 0, max: 28, ticks: { callback: v => v + '%' } } }
 }));
 
 // 8. Segment stacked bar
 new Chart(document.getElementById('chartSegment'), createConfig('bar', years, [
-  { label: '增值服务', data: segmentData[0], backgroundColor: colors.primary },
-  { label: '网络广告', data: segmentData[1], backgroundColor: colors.accent },
-  { label: '金融科技', data: segmentData[2], backgroundColor: colors.green },
-  { label: '企业服务', data: segmentData[3], backgroundColor: colors.purple },
+ { label: '增值服务', data: segmentData[0], backgroundColor: colors.primary },
+ { label: '网络广告', data: segmentData[1], backgroundColor: colors.accent },
+ { label: '金融科技', data: segmentData[2], backgroundColor: colors.green },
+ { label: '企业服务', data: segmentData[3], backgroundColor: colors.purple },
 ], {
-  scales: {
-    x: { stacked: true },
-    y: { stacked: true, beginAtZero: false, min: 5000 }
-  }
+ scales: {
+  x: { stacked: true },
+  y: { stacked: true, beginAtZero: false, min: 5000 }
+ }
 }));
 </script>
 
