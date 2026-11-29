@@ -144,10 +144,10 @@ body {
 .search-bar > svg { flex: none; color: var(--text-tertiary); }
 .search-bar input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--text-primary); font-family: inherit; font-size: 0.95rem; line-height: 1.5; }
 .search-bar input::placeholder { color: var(--text-dim); }
-.search-bar input::-webkit-search-cancel-button { -webkit-appearance: none; }
 .search-bar kbd { flex: none; font: 0.72rem/1 ui-monospace, SFMono-Regular, monospace; color: var(--text-dim); border: 1px solid var(--card-border); border-radius: 5px; padding: 0.15rem 0.35rem; }
 .search-empty { display: none; padding: 2.4rem 0; text-align: center; color: var(--text-tertiary); font-size: 0.9rem; font-weight: 300; }
 .search-empty.show { display: block; }
+@media (hover: none) { .search-bar kbd { display: none; } }
 
 .company-card {
   display: flex; text-decoration: none; color: inherit;
@@ -302,6 +302,16 @@ body {
 .lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
 .lang-switch a.active .full>span { opacity:1 }
 @media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
+
+.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
+.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
+.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
+.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
+.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
+.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
+.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
+.lang-switch a.active .full>span { opacity:1 }
+@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
 </style>
 </head>
 <body>
@@ -318,6 +328,7 @@ body {
 <a class="lang hant" data-lang="hant" href="/research/hant/index.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a>
 <a class="lang en active" data-lang="en" href="/research/en/index.html"><span>EN</span><span class="full"><span>English</span></span></a>
 </div>
+
 
 
 
@@ -363,7 +374,7 @@ body {
   <div class="company-grid">
 <!-- NEW-CARDS-START -->
     <!-- Meituan 2026-11-28 -->
-    <a href="/research/en/meituan-20261128/00-Meituan-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/meituan-20261128/00-Meituan-Research-Hub.html" class="company-card" data-alias="Meituan">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Meituan logo" loading="lazy">
       </div>
@@ -382,7 +393,7 @@ body {
       </div>
     </a>
     <!-- Xiaomi Corporation 2026-11-26 -->
-    <a href="/research/en/xiaomi-20261126/00-Xiaomi Corporation-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/xiaomi-20261126/00-Xiaomi Corporation-Research-Hub.html" class="company-card" data-alias="Xiaomi Corporation">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Xiaomi Corporation logo" loading="lazy">
       </div>
@@ -401,7 +412,7 @@ body {
       </div>
     </a>
     <!-- Baidu 2026-11-23 -->
-    <a href="/research/en/baidu/00-Baidu-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/baidu/00-Baidu-Research-Hub.html" class="company-card" data-alias="Baidu">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Baidu logo" loading="lazy">
       </div>
@@ -420,7 +431,7 @@ body {
       </div>
     </a>
     <!-- CoreWeave 2026-11-20 -->
-    <a href="/research/en/coreweave/00-CoreWeave-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/coreweave/00-CoreWeave-Research-Hub.html" class="company-card" data-alias="CoreWeave">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="CoreWeave logo" loading="lazy">
       </div>
@@ -439,7 +450,7 @@ body {
       </div>
     </a>
     <!-- Berkshire 2026-11-16 -->
-    <a href="/research/en/berkshire/00-Berkshire-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/berkshire/00-Berkshire-Research-Hub.html" class="company-card" data-alias="Berkshire">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Berkshire logo" loading="lazy">
       </div>
@@ -458,7 +469,7 @@ body {
       </div>
     </a>
     <!-- Pinduoduo 2026-11-13 -->
-    <a href="/research/en/pdd-20261113/00-Pinduoduo-Research-Hub.html" class="company-card" data-alias="PDD">
+    <a href="/research/en/pdd-20261113/00-Pinduoduo-Research-Hub.html" class="company-card" data-alias="Pinduoduo">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Pinduoduo logo" loading="lazy">
       </div>
@@ -477,7 +488,7 @@ body {
       </div>
     </a>
     <!-- Eli Lilly 2026-11-09 -->
-    <a href="/research/en/lilly/00-Eli Lilly-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/lilly/00-Eli Lilly-Research-Hub.html" class="company-card" data-alias="Eli Lilly">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Eli Lilly logo" loading="lazy">
       </div>
@@ -496,7 +507,7 @@ body {
       </div>
     </a>
     <!-- Amazon 2026-11-06 -->
-    <a href="/research/en/amazon/00-Amazon-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/amazon/00-Amazon-Research-Hub.html" class="company-card" data-alias="Amazon">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Amazon logo" loading="lazy">
       </div>
@@ -515,7 +526,7 @@ body {
       </div>
     </a>
     <!-- Meta 2026-11-02 -->
-    <a href="/research/en/meta/00-Meta-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/meta/00-Meta-Research-Hub.html" class="company-card" data-alias="Meta">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Meta logo" loading="lazy">
       </div>
@@ -534,7 +545,7 @@ body {
       </div>
     </a>
     <!-- Alphabet 2026-10-30 -->
-    <a href="/research/en/alphabet/00-Alphabet-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/alphabet/00-Alphabet-Research-Hub.html" class="company-card" data-alias="Alphabet">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Alphabet logo" loading="lazy">
       </div>
@@ -553,7 +564,7 @@ body {
       </div>
     </a>
     <!-- JD.com 2026-10-26 -->
-    <a href="/research/en/jd/00-JD.com-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/jd/00-JD.com-Research-Hub.html" class="company-card" data-alias="JD.com">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="JD.com logo" loading="lazy">
       </div>
@@ -572,7 +583,7 @@ body {
       </div>
     </a>
     <!-- Netflix 2026-10-23 -->
-    <a href="/research/en/netflix/00-Netflix-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/netflix/00-Netflix-Research-Hub.html" class="company-card" data-alias="Netflix">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Netflix logo" loading="lazy">
       </div>
@@ -591,7 +602,7 @@ body {
       </div>
     </a>
     <!-- Hon Hai Precision 2026-10-19 -->
-    <a href="/research/en/foxconn/00-Hon Hai Precision-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/foxconn/00-Hon Hai Precision-Research-Hub.html" class="company-card" data-alias="Hon Hai Precision">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Hon Hai Precision logo" loading="lazy">
       </div>
@@ -610,7 +621,7 @@ body {
       </div>
     </a>
     <!-- ASML 2026-10-16 -->
-    <a href="/research/en/asml/00-ASML-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/asml/00-ASML-Research-Hub.html" class="company-card" data-alias="ASML">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="ASML logo" loading="lazy">
       </div>
@@ -629,7 +640,7 @@ body {
       </div>
     </a>
     <!-- Kuaishou 2026-10-12 -->
-    <a href="/research/en/kuaishou/00-Kuaishou-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/kuaishou/00-Kuaishou-Research-Hub.html" class="company-card" data-alias="Kuaishou">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Kuaishou logo" loading="lazy">
       </div>
@@ -648,7 +659,7 @@ body {
       </div>
     </a>
     <!-- Laopu Gold 2026-10-09 -->
-    <a href="/research/en/laopu/00-Laopu Gold-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/laopu/00-Laopu Gold-Research-Hub.html" class="company-card" data-alias="Laopu Gold">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Laopu Gold logo" loading="lazy">
       </div>
@@ -667,7 +678,7 @@ body {
       </div>
     </a>
     <!-- Palantir 2026-10-05 -->
-    <a href="/research/en/palantir/00-Palantir-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/palantir/00-Palantir-Research-Hub.html" class="company-card" data-alias="Palantir">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Palantir logo" loading="lazy">
       </div>
@@ -686,7 +697,7 @@ body {
       </div>
     </a>
     <!-- Broadcom 2026-10-02 -->
-    <a href="/research/en/broadcom/00-Broadcom-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/broadcom/00-Broadcom-Research-Hub.html" class="company-card" data-alias="Broadcom">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Broadcom logo" loading="lazy">
       </div>
@@ -705,7 +716,7 @@ body {
       </div>
     </a>
     <!-- CATL 2026-09-28 -->
-    <a href="/research/en/catl/00-CATL-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/catl/00-CATL-Research-Hub.html" class="company-card" data-alias="CATL">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="CATL logo" loading="lazy">
       </div>
@@ -724,7 +735,7 @@ body {
       </div>
     </a>
     <!-- Micron Technology 2026-09-25 -->
-    <a href="/research/en/micron/00-Micron Technology-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/micron/00-Micron Technology-Research-Hub.html" class="company-card" data-alias="Micron Technology">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Micron Technology logo" loading="lazy">
       </div>
@@ -743,7 +754,7 @@ body {
       </div>
     </a>
     <!-- Samsung Electronics 2026-09-21 -->
-    <a href="/research/en/samsung/00-Samsung Electronics-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/samsung/00-Samsung Electronics-Research-Hub.html" class="company-card" data-alias="Samsung Electronics">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Samsung Electronics logo" loading="lazy">
       </div>
@@ -762,7 +773,7 @@ body {
       </div>
     </a>
     <!-- Zhongji Innolight 2026-09-18 -->
-    <a href="/research/en/innolight/00-Zhongji Innolight-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/innolight/00-Zhongji Innolight-Research-Hub.html" class="company-card" data-alias="Zhongji Innolight">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Zhongji Innolight logo" loading="lazy">
       </div>
@@ -781,7 +792,7 @@ body {
       </div>
     </a>
     <!-- Oracle 2026-09-14 -->
-    <a href="/research/en/oracle/00-Oracle-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/oracle/00-Oracle-Research-Hub.html" class="company-card" data-alias="Oracle">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Oracle logo" loading="lazy">
       </div>
@@ -800,7 +811,7 @@ body {
       </div>
     </a>
     <!-- TSMC 2026-09-11 -->
-    <a href="/research/en/tsmc/00-TSMC-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/tsmc/00-TSMC-Research-Hub.html" class="company-card" data-alias="TSMC">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="TSMC logo" loading="lazy">
       </div>
@@ -819,7 +830,7 @@ body {
       </div>
     </a>
     <!-- Pop Mart 2026-09-07 -->
-    <a href="/research/en/popmart/00-Pop Mart-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/popmart/00-Pop Mart-Research-Hub.html" class="company-card" data-alias="Pop Mart">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Pop Mart logo" loading="lazy">
       </div>
@@ -838,7 +849,7 @@ body {
       </div>
     </a>
     <!-- BYD 2026-09-04 -->
-    <a href="/research/en/byd/00-BYD-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/byd/00-BYD-Research-Hub.html" class="company-card" data-alias="BYD">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="BYD logo" loading="lazy">
       </div>
@@ -857,7 +868,7 @@ body {
       </div>
     </a>
     <!-- NVIDIA 2026-08-31 -->
-    <a href="/research/en/nvidia/00-NVIDIA-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/nvidia/00-NVIDIA-Research-Hub.html" class="company-card" data-alias="NVIDIA">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="NVIDIA logo" loading="lazy">
       </div>
@@ -876,7 +887,7 @@ body {
       </div>
     </a>
     <!-- Meituan 2026-08-28 -->
-    <a href="/research/en/meituan-20260828/00-Meituan-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/meituan-20260828/00-Meituan-Research-Hub.html" class="company-card" data-alias="Meituan">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Meituan logo" loading="lazy">
       </div>
@@ -895,7 +906,7 @@ body {
       </div>
     </a>
     <!-- Alibaba 2026-08-24 -->
-    <a href="/research/en/alibaba-20260824/00-Alibaba-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/alibaba-20260824/00-Alibaba-Research-Hub.html" class="company-card" data-alias="Alibaba">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Alibaba logo" loading="lazy">
       </div>
@@ -914,7 +925,7 @@ body {
       </div>
     </a>
     <!-- Xiaomi Corporation 2026-08-21 -->
-    <a href="/research/en/xiaomi/00-Xiaomi Corporation-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/xiaomi/00-Xiaomi Corporation-Research-Hub.html" class="company-card" data-alias="Xiaomi Corporation">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Xiaomi Corporation logo" loading="lazy">
       </div>
@@ -933,7 +944,7 @@ body {
       </div>
     </a>
     <!-- Cambricon 2026-08-17 -->
-    <a href="/research/en/cambricon/00-Cambricon-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/cambricon/00-Cambricon-Research-Hub.html" class="company-card" data-alias="Cambricon">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Cambricon logo" loading="lazy">
       </div>
@@ -952,7 +963,7 @@ body {
       </div>
     </a>
     <!-- Tencent Holdings 2026-08-14 -->
-    <a href="/research/en/tencent-20260814/00-Tencent Holdings-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/tencent-20260814/00-Tencent Holdings-Research-Hub.html" class="company-card" data-alias="Tencent Holdings">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Tencent Holdings logo" loading="lazy">
       </div>
@@ -971,7 +982,7 @@ body {
       </div>
     </a>
     <!-- SMIC 2026-08-10 -->
-    <a href="/research/en/smic/00-SMIC-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/smic/00-SMIC-Research-Hub.html" class="company-card" data-alias="SMIC">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="SMIC logo" loading="lazy">
       </div>
@@ -990,7 +1001,7 @@ body {
       </div>
     </a>
     <!-- AMD 2026-08-07 -->
-    <a href="/research/en/amd/00-AMD-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/amd/00-AMD-Research-Hub.html" class="company-card" data-alias="AMD">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="AMD logo" loading="lazy">
       </div>
@@ -1009,7 +1020,7 @@ body {
       </div>
     </a>
     <!-- Apple 2026-08-03 -->
-    <a href="/research/en/apple/00-Apple-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/apple/00-Apple-Research-Hub.html" class="company-card" data-alias="Apple">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Apple logo" loading="lazy">
       </div>
@@ -1028,7 +1039,7 @@ body {
       </div>
     </a>
     <!-- Microsoft 2026-07-31 -->
-    <a href="/research/en/microsoft/00-Microsoft-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/microsoft/00-Microsoft-Research-Hub.html" class="company-card" data-alias="Microsoft">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Microsoft logo" loading="lazy">
       </div>
@@ -1047,7 +1058,7 @@ body {
       </div>
     </a>
     <!-- SK hynix 2026-07-27 -->
-    <a href="/research/en/skhynix/00-SK hynix-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/skhynix/00-SK hynix-Research-Hub.html" class="company-card" data-alias="SK hynix">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="SK hynix logo" loading="lazy">
       </div>
@@ -1066,7 +1077,7 @@ body {
       </div>
     </a>
     <!-- Tesla 2026-07-22 -->
-    <a href="/research/en/tesla/00-Tesla-Research-Hub.html" class="company-card" data-alias="">
+    <a href="/research/en/tesla/00-Tesla-Research-Hub.html" class="company-card" data-alias="Tesla">
       <div class="card-logo">
         <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Tesla logo" loading="lazy">
       </div>
@@ -1153,179 +1164,17 @@ body {
     </a>
 
     <!-- CXMT (newest) -->
-    <a data-alias="CXMT" href="cxmt/00-长鑫科技Research总目录.html" class="company-card">
-      <div class="card-logo">
-        <img src="https://www.cxmt.com/statics/shuwon//assets/img/svg/logo.svg" alt="CXMT logo" loading="lazy">
-      </div>
-      <div class="card-body">
-        <div class="card-top">
-          <span class="card-ticker">CXMT</span>
-          <span class="card-company">长鑫科技</span>
-          <span class="card-date">2026/07/19</span>
-        </div>
-        <div class="card-tags">
-          <span class="tag tag-yellow">科创板IPO中</span>
-          <span class="tag tag-blue">国产替代核心</span>
-          <span class="tag tag-yellow">周期高点</span>
-        </div>
-        <div class="card-metrics">
-          <div class="metric"><div class="mlabel">发行价</div><div class="mvalue">8.66元</div></div>
-          <div class="metric"><div class="mlabel">Market cap</div><div class="mvalue">~5,792亿</div></div>
-          <div class="metric"><div class="mlabel">发行PE</div><div class="mvalue">308x</div></div>
-          <div class="metric"><div class="mlabel">DRAM份额</div><div class="mvalue">7.67%</div></div>
-        </div>
-        <div class="card-summary">中国唯一DRAM制造商，全球第四。2026H1净利预告500-570亿，但EUV被禁+1-2代技术差距+周期风险并存。建议观望等回调。</div>
-      </div>
-      <div class="card-arrow">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-      </div>
-    </a>
-
+    
     <!-- 德明利 -->
-    <a data-alias="Demingli" href="demingli/00-德明利Research总目录.html" class="company-card">
-      <div class="card-logo">
-        <img src="https://www.twsc.com.cn/vancheercmsresource/image/20240807/1005873114589954048.png" alt="德明利 logo" loading="lazy">
-      </div>
-      <div class="card-body">
-        <div class="card-top">
-          <span class="card-ticker">001309</span>
-          <span class="card-company">德明利</span>
-          <span class="card-date">2026/07/19</span>
-        </div>
-        <div class="card-tags">
-          <span class="tag tag-green">Q1净利+4,943%</span>
-          <span class="tag tag-red">存货122亿/66%</span>
-          <span class="tag tag-red">现金流为负</span>
-        </div>
-        <div class="card-metrics">
-          <div class="metric"><div class="mlabel">Price</div><div class="mvalue">536.54元</div></div>
-          <div class="metric"><div class="mlabel">PE(TTM)</div><div class="mvalue">29.66x</div></div>
-          <div class="metric"><div class="mlabel">毛利率</div><div class="mvalue">57.4%</div></div>
-          <div class="metric"><div class="mlabel">PB</div><div class="mvalue">18.37x</div></div>
-        </div>
-        <div class="card-summary">2026Q1营收75亿净利33亿同比+4,943%，表面爆炸。但经营现金流-2.4亿、存货122亿占资产66%、PB 18倍。建议不参与，观望中报验证。</div>
-      </div>
-      <div class="card-arrow">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-      </div>
-    </a>
-
+    
     <!-- Alibaba -->
-    <a data-alias="Alibaba" href="alibaba/00-阿里巴巴Research总目录.html" class="company-card">
-      <div class="card-logo">
-        <img src="https://companieslogo.com/img/orig/BABA-2884ac04.png?t=1720244490" alt="Alibaba logo" loading="lazy">
-      </div>
-      <div class="card-body">
-        <div class="card-top">
-          <span class="card-ticker">BABA</span>
-          <span class="card-company">阿里巴巴</span>
-          <span class="card-date">2026/07/07</span>
-        </div>
-        <div class="card-tags">
-          <span class="tag tag-blue">估值合理偏低</span>
-          <span class="tag tag-yellow">竞争加剧</span>
-          <span class="tag tag-blue">云业务反弹</span>
-        </div>
-        <div class="card-metrics">
-          <div class="metric"><div class="mlabel">Price</div><div class="mvalue">$81.00</div></div>
-          <div class="metric"><div class="mlabel">PE</div><div class="mvalue">~12x</div></div>
-          <div class="metric"><div class="mlabel">FCF Yield</div><div class="mvalue">~10%</div></div>
-          <div class="metric"><div class="mlabel">净现金</div><div class="mvalue">~$650亿</div></div>
-        </div>
-        <div class="card-summary">电商+云计算双引擎，云业务重回增长。核心电商面临拼多多和抖音竞争，但AliExpress+Temu差异化出海。</div>
-      </div>
-      <div class="card-arrow">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-      </div>
-    </a>
-
+    
     <!-- Tencent -->
-    <a data-alias="Tencent" href="tencent/00-腾讯Research总目录.html" class="company-card">
-      <div class="card-logo">
-        <img src="https://companieslogo.com/img/orig/TCEHY-8aa1e38d.png?t=1720244494" alt="Tencent logo" loading="lazy">
-      </div>
-      <div class="card-body">
-        <div class="card-top">
-          <span class="card-ticker">00700</span>
-          <span class="card-company">腾讯</span>
-          <span class="card-date">2026/07/07</span>
-        </div>
-        <div class="card-tags">
-          <span class="tag tag-green">护城河极深</span>
-          <span class="tag tag-yellow">游戏周期</span>
-          <span class="tag tag-blue">视频号增长</span>
-        </div>
-        <div class="card-metrics">
-          <div class="metric"><div class="mlabel">Price</div><div class="mvalue">HKD 418</div></div>
-          <div class="metric"><div class="mlabel">PE</div><div class="mvalue">~18x</div></div>
-          <div class="metric"><div class="mlabel">投资组合</div><div class="mvalue">~$1,500亿</div></div>
-          <div class="metric"><div class="mlabel">回购</div><div class="mvalue">持续</div></div>
-        </div>
-        <div class="card-summary">微信生态护城河极深，视频号广告+小游戏贡献增量。游戏业务周期性波动，全球布局稳固。投资组合隐含巨大折价。</div>
-      </div>
-      <div class="card-arrow">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-      </div>
-    </a>
-
+    
     <!-- Meituan -->
-    <a data-alias="Meituan" href="meituan/00-美团Research总目录.html" class="company-card">
-      <div class="card-logo">
-        <img src="https://companieslogo.com/img/orig/3690.HK-a1f4c236.png?t=1720244490" alt="Meituan logo" loading="lazy">
-      </div>
-      <div class="card-body">
-        <div class="card-top">
-          <span class="card-ticker">03690</span>
-          <span class="card-company">美团</span>
-          <span class="card-date">2026/07/07</span>
-        </div>
-        <div class="card-tags">
-          <span class="tag tag-blue">壁垒深厚</span>
-          <span class="tag tag-yellow">到店竞争</span>
-          <span class="tag tag-green">新业务减亏</span>
-        </div>
-        <div class="card-metrics">
-          <div class="metric"><div class="mlabel">Price</div><div class="mvalue">HKD 125</div></div>
-          <div class="metric"><div class="mlabel">PE</div><div class="mvalue">~22x</div></div>
-          <div class="metric"><div class="mlabel">营收增长</div><div class="mvalue">~20%</div></div>
-          <div class="metric"><div class="mlabel">到店竞争</div><div class="mvalue">抖音</div></div>
-        </div>
-        <div class="card-summary">本地生活绝对龙头，外卖+到店双轮驱动。面临抖音到店业务冲击，但配送网络壁垒难以复制。新业务减亏见效。</div>
-      </div>
-      <div class="card-arrow">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-      </div>
-    </a>
-
+    
     <!-- PDD (oldest) -->
-    <a data-alias="PDD" href="pdd/00-拼多多Research总目录.html" class="company-card">
-      <div class="card-logo">
-        <img src="https://companieslogo.com/img/orig/PDD-8d01fe07.png?t=1720244493" alt="PDD Holdings logo" loading="lazy">
-      </div>
-      <div class="card-body">
-        <div class="card-top">
-          <span class="card-ticker">PDD</span>
-          <span class="card-company">拼多多</span>
-          <span class="card-date">2026/07/05</span>
-        </div>
-        <div class="card-tags">
-          <span class="tag tag-green">极度低估</span>
-          <span class="tag tag-yellow">Temu期权</span>
-          <span class="tag tag-green">安全边际充裕</span>
-        </div>
-        <div class="card-metrics">
-          <div class="metric"><div class="mlabel">Price</div><div class="mvalue">$82.39</div></div>
-          <div class="metric"><div class="mlabel">PE</div><div class="mvalue">8.98x <span class="green">低估</span></div></div>
-          <div class="metric"><div class="mlabel">FCF Yield</div><div class="mvalue">17.8%</div></div>
-          <div class="metric"><div class="mlabel">净现金/Market cap</div><div class="mvalue">~50%</div></div>
-        </div>
-        <div class="card-summary">净现金占总Market cap一半，FCF年超千亿。三情景估值$84.9–$209.2，下行有限上行可期。</div>
-      </div>
-      <div class="card-arrow">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-      </div>
-    </a>
-
+    
   </div>
 </div>
 
