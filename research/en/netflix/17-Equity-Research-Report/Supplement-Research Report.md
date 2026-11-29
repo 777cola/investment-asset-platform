@@ -10,7 +10,7 @@ Sources: (1) Netflix 2026Q3 results and shareholder letter (post-close 2026/10/2
 
 ## Earnings forecast (USD mn, per-share figures post-split)
 
-| Project | 2025A | 2026E | 2027E neutral |
+| Metric | 2025A | 2026E | 2027E neutral |
 |---|---|---|---|
 | Operating revenue | Approximately 45,200 (derived) | 51,100 (guidance) | 56,200 |
 | Revenue growth | — | +13% | +10% |
@@ -33,7 +33,7 @@ Sources: (1) Netflix 2026Q3 results and shareholder letter (post-close 2026/10/2
 
 ## Segment revenue and 2026 guidance (USD million)
 
-| Project | 2026Q3 / Guidance | YoY | Note |
+| Metric | 2026Q3 / Guidance | YoY | Note |
 |---|---|---|---|
 | United States and Canada | 5,628 | +11% | 43.7% of revenue |
 | Europe, Middle East and Africa | 4,107 | +11% (currency-neutral +9%) | Accounts for 31.9% |

@@ -10,7 +10,7 @@ Research record as of 25 September 2026; all data reflect information publicly a
 
 ## Earnings forecasts and key assumptions (USD mn, FY ending August)
 
-| Project | FY2023 | FY2024 | FY2025 | FY2026E | FY2027E |
+| Metric | FY2023 | FY2024 | FY2025 | FY2026E | FY2027E |
 |---|---|---|---|---|---|
 | Operating revenue | 15,540 | 25,110 | 37,400 | 129,000 | 249,000 |
 | Year-on-year | -49% | +62% | +49% | +245% | +93% |

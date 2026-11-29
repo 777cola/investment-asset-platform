@@ -10,7 +10,7 @@ Basis notes: (1) The sum of segment operating profit (RMB 39.157 billion + RMB 1
 
 ## Key consolidated income statement items (USD million)
 
-| Project | 2026Q3 | 2025Q3 | Year-on-year | Explanation |
+| Metric | 2026Q3 | 2025Q3 | Year-on-year | Explanation |
 |---|---|---|---|---|
 | Total revenue | 127,577 | 102,346 | +25% | 13 consecutive quarters of double-digit growth, on an annualised run rate of roughly RMB 510 billion |
 | Operating profit | 40,576 | 31,212 | +30% | Growth outpaced revenue, with positive operating leverage |
@@ -40,7 +40,7 @@ Basis notes: (1) The sum of segment operating profit (RMB 39.157 billion + RMB 1
 
 ## Key cash flow and balance sheet items (USD million)
 
-| Project | 2026Q3 | 2025Q3 | Note |
+| Metric | 2026Q3 | 2025Q3 | Note |
 |---|---|---|---|
 | Operating cash flow | 42,290 | 48,410 | Including the EUR 5.2 billion EU fine payment and TPU inventory build |
 | Capital expenditure | 51,355 | 23,953 | 65% server and networking, 35% data center |

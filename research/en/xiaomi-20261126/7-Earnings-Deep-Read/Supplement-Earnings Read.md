@@ -10,7 +10,7 @@ Data source: Xiaomi 2026Q3 results announcement (2026/11/24) and earnings call; 
 
 ## Key income statement items (RMB 100 million)
 
-| Project | 2026Q3 | 2026Q2 | 2025Q3 | YoY | QoQ |
+| Metric | 2026Q3 | 2026Q2 | 2025Q3 | YoY | QoQ |
 |---|---|---|---|---|---|
 | Total revenue | 1,072.39 | 1,089.22 | 1,131.2 | -5.2% | -1.5% |
 | Gross profit | 216.6 | 215.7 | 259.0 | -16.4% | +0.4% |
@@ -25,7 +25,7 @@ Data source: Xiaomi 2026Q3 results announcement (2026/11/24) and earnings call; 
 
 ## Segment (RMB 100 million / vehicles / RMB 10,000)
 
-| Project | 2026Q3 | 2026Q2 | 2025Q3 | Change |
+| Metric | 2026Q3 | 2026Q2 | 2025Q3 | Change |
 |---|---|---|---|---|
 | Vehicle deliveries | 108,800 | 104,199 | Approximately 108,800 | Broadly flat year on year, up 4.4% quarter on quarter |
 | Automotive segment revenue | Approximately 229 | Approximately 249 | Approximately 283 | Down 19% YoY |

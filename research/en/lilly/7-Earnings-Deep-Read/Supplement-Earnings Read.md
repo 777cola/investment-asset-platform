@@ -10,7 +10,7 @@ Use USD 17.601 billion as the 2025Q3 revenue base, the figure disclosed by the c
 
 ## Key income statement items (USD million)
 
-| Project | 2026Q3 | 2025Q3 | Year-on-year |
+| Metric | 2026Q3 | 2025Q3 | Year-on-year |
 |---|---|---|---|
 | Total revenue | 24,397 | 17,601 | +38.6% |
 | Mounjaro (diabetes) | 10,723 | 6,499 | +65.0% |
@@ -26,7 +26,7 @@ Use USD 17.601 billion as the 2025Q3 revenue base, the figure disclosed by the c
 
 ## Regional and price-volume (USD million)
 
-| Project | 2026Q3 | Year-on-year | Note |
+| Metric | 2026Q3 | Year-on-year | Note |
 |---|---|---|---|
 | US revenue | 15,100 | +34.0% | Volume +41%, realized ASP -7% |
 | Non-US revenue | 9,300 | +47.0% | Volume +76%, realized ASP -29% |
@@ -39,7 +39,7 @@ Use USD 17.601 billion as the 2025Q3 revenue base, the figure disclosed by the c
 
 ## Cash flow and balance sheet (qualitative + rough estimate)
 
-| Project | Status | Explanation |
+| Metric | Status | Explanation |
 |---|---|---|
 | Operating cash flow | On par with net profit | Cash flow for the first three quarters broadly matches net profit on a rough calculation, with no anomaly in profit quality |
 | Capital expenditure | More than 20% of revenue | USD 27bn four-site plan (2025–2030); Concord single plant USD 1.7bn, completion 2027 |

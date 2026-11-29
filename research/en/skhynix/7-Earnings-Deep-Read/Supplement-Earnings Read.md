@@ -10,7 +10,7 @@ Financial data sources: company 2026Q1 report (2026/04/22: revenue KRW 52.5763tr
 
 ## Key P&L items (KRW tn, K-IFRS consolidated)
 
-| Project | 2026Q1 | 2025Q4 | 2025Q1 | Year-on-year |
+| Metric | 2026Q1 | 2025Q4 | 2025Q1 | Year-on-year |
 |---|---|---|---|---|
 | Revenue | 52.58 | 32.83 | 17.64 | +198% |
 | Operating profit | 37.61 | 19.17 | 7.44 | +405% |
@@ -24,7 +24,7 @@ Financial data sources: company 2026Q1 report (2026/04/22: revenue KRW 52.5763tr
 
 ## Volume and price: where did the incremental money come from this quarter
 
-| Project | 2026Q1 | 2026Q2 guidance/expectations | Note |
+| Metric | 2026Q1 | 2026Q2 guidance/expectations | Note |
 |---|---|---|---|
 | DRAM shipments | Flat month on month | High single-digit growth quarter over quarter | Company guidance: capacity prioritised for HBM and server modules of 128GB and above |
 | DRAM average selling price | Up more than 60% QoQ (mid-60% range) | Blended ASP up about 30% (brokers) | General-purpose DRAM contract prices rose 58%–63% in Q2, according to TrendForce |
@@ -36,7 +36,7 @@ Financial data sources: company 2026Q1 report (2026/04/22: revenue KRW 52.5763tr
 
 ## Cash flow and balance sheet (KRW trillion)
 
-| Project | 2026Q1 | 2025Q4 | Interpretation |
+| Metric | 2026Q1 | 2025Q4 | Interpretation |
 |---|---|---|---|
 | Operating cash flow (rough estimate) | About 28 | Approximately 16 | Net profit + D&A − working capital absorbed, rough calculation |
 | Capital expenditure (rough estimate) | About 10 | Approximately 7 | Spreading the full-year RMB 38–40 trillion evenly across four quarters |

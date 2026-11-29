@@ -23,7 +23,7 @@ Shareholding percentages are approximate, derived from the 2025 annual report an
 
 ## Capital allocation record (2019–2026)
 
-| Project | Amount/scale | Rating |
+| Metric | Amount/scale | Rating |
 |---|---|---|
 | Annual capital expenditure | About USD 15 billion in 2019 → USD 60–64 billion in 2026 | TSMC has quadrupled in four years, staying ahead of demand through every cycle |
 | Cash dividend | RMB 10 per share in 2019 → RMB 24 in 2026 | Rising every year, with the payout ratio held at 20%–25% |

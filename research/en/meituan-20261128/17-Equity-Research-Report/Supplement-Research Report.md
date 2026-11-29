@@ -10,7 +10,7 @@ This is a sell-side research report; all forecasts are assumptions of this repor
 
 ## Earnings forecast (RMB 100 million)
 
-| Project | 2024A | 2025A | 2026E | 2027E |
+| Metric | 2024A | 2025A | 2026E | 2027E |
 |---|---|---|---|---|
 | Operating revenue | 3,375.9 | 3,648.5 | 4,292 | 4,900 |
 | YoY | +22.0% | +8.1% | +17.6% | +14.2% |
@@ -26,7 +26,7 @@ This is a sell-side research report; all forecasts are assumptions of this repor
 
 ## Three-scenario valuation (2027E as base)
 
-| Scenario | 2027E net profit | Target P/E | Net cash | Target price | Space |
+| Scenario | 2027E net profit | Target P/E | Net cash | Target price | Upside/(Downside) |
 |---|---|---|---|---|---|
 | Pessimistic | RMB 11 billion | 16x | RMB 120 billion | HKD 52 | -23% |
 | Neutral | RMB 23 billion | 19x | RMB 120 billion | HKD 98 | +44% |

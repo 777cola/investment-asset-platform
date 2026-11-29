@@ -10,7 +10,7 @@ Reporting period: Q3 FY2026 (July–September 2026), released after market close
 
 ## Income statement and unit economics (USD million)
 
-| Project | 2026Q1 | 2026Q2 | 2026Q3 | Q3 YoY |
+| Metric | 2026Q1 | 2026Q2 | 2026Q3 | Q3 YoY |
 |---|---|---|---|---|
 | Revenue | Approximately 1,820 (back-calculated) | Approximately 2,580 (back-solved) | 3,661 | +168% |
 | Adjusted EBITDA | — | — | 2,256 | Profit margin 62% |

@@ -10,7 +10,7 @@ Financials: 2026Q2 revenue RMB 112.36 billion, advertising RMB 57.6 billion, tra
 
 ## Financial summary and forecasts (RMB 100 million)
 
-| Project | 2024A | 2025A | 2026E | 2027E |
+| Metric | 2024A | 2025A | 2026E | 2027E |
 |---|---|---|---|---|
 | Operating revenue | 3,925 | 4,318 | 4,600 | 4,900 |
 | YoY | — | +10.0% | +6.5% | +6.5% |
@@ -24,7 +24,7 @@ Financials: 2026Q2 revenue RMB 112.36 billion, advertising RMB 57.6 billion, tra
 
 ## Revenue breakdown and assumptions (RMB 100 million)
 
-| Project | 2025A | 2026E | 2027E | Assumptions |
+| Metric | 2025A | 2026E | 2027E | Assumptions |
 |---|---|---|---|---|
 | Online marketing services | Approximately 2,290 | 2,330 | 2,377 | 2026 +1.7%, 2027 +2.0%, domestic market tops out |
 | Transaction services | Approximately 2,028 | 2,270 | 2,523 | 2026 +12%, 2027 +11%; Temu localization offsets tariffs |

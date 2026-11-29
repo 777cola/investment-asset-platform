@@ -10,7 +10,7 @@ This is the full 12-chapter AI Berkshire broker-grade report. Financial forecast
 
 ## Financial summary and forecasts (RMB 100 million)
 
-| Project | 2025A | 2026E | 2027E |
+| Metric | 2025A | 2026E | 2027E |
 |---|---|---|---|
 | Operating revenue | 7,518 | 8,270 | 8,950 |
 | Year-on-year | — | +10% | +8% |

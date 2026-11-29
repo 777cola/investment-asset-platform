@@ -10,7 +10,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 
 ## Financial summary (USD million, except per-share data)
 
-| Project | FY2024 | FY2025 | FY2026 | FY2026 YoY |
+| Metric | FY2024 | FY2025 | FY2026 | FY2026 YoY |
 |---|---|---|---|---|
 | Operating revenue | 245,122 | 281,724 | 331,000 | +17.5% |
 | Operating profit | 109,433 | 128,528 | Approximately 149,000 | +15.9% |
@@ -24,7 +24,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 
 ## Earnings forecast (report assumptions, USD million)
 
-| Project | FY2026A | FY2027E | FY2028E | Basis of assumptions |
+| Metric | FY2026A | FY2027E | FY2028E | Basis of assumptions |
 |---|---|---|---|---|
 | Operating revenue | 331,000 | 381,000 | 438,000 | Up 15% year over year, Azure holds above 35% |
 | Operating profit | 149,000 | 170,000 | 197,000 | Operating margin 44.6%→45.0% |

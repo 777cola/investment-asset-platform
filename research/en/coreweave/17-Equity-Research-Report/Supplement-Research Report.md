@@ -10,7 +10,7 @@ This chapter has 12 sections in the standard sell-side report structure. Earning
 
 ## Financial summary (USD million)
 
-| Project | 2025Q3 | 2026Q3 | Year-on-year |
+| Metric | 2025Q3 | 2026Q3 | Year-on-year |
 |---|---|---|---|
 | Revenue | Approximately 1,366 (derived) | 3,661 | +168% |
 | Adjusted EBITDA | — | 2,256（62%） | — |
@@ -25,7 +25,7 @@ This chapter has 12 sections in the standard sell-side report structure. Earning
 
 ## Earnings forecast (USD billion, base case)
 
-| Project | 2026E | 2027E | Assumptions |
+| Metric | 2026E | 2027E | Assumptions |
 |---|---|---|---|
 | Revenue | 131.5 | 250 | 2026 guidance midpoint of RMB 13.0–13.3 billion; 2027 to double as orders convert |
 | Adjusted EBITDA | 81.5 | 130 | 62% → 52% (lower rents, higher power tariffs) |

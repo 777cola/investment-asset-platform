@@ -10,7 +10,7 @@ This report is independent research and does not constitute investment advice. F
 
 ## Key financials and forecasts (USD bn unless stated; deliveries and per-share data)
 
-| Project | 2024A | 2025A | 2026E | 2027E |
+| Metric | 2024A | 2025A | 2026E | 2027E |
 |---|---|---|---|---|
 | Revenue | 977 | 948 | 1,100 | 1,220 |
 | Year-on-year | +1% | -3% | +16% | +11% |

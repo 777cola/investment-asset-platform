@@ -10,7 +10,7 @@ Data source: CATL 2026 interim report (2026/07/24) and 2026 Q1 report (2026/04/1
 
 ## Key income statement items (RMB billion)
 
-| Project | 2026H1 | 2025H1 | Year-on-year | Note |
+| Metric | 2026H1 | 2025H1 | Year-on-year | Note |
 |---|---|---|---|---|
 | Operating revenue | 2,769.17 | 1,788.6 | +54.8% | Q2 single-quarter 1,477.86, +56.9% |
 | Power battery system | 1,921.25 | 1,315.8 | +46.0% | Gross margin 20.63%, -1.78pct |
@@ -25,7 +25,7 @@ Data source: CATL 2026 interim report (2026/07/24) and 2026 Q1 report (2026/04/1
 
 ## Quarterly and operating metrics
 
-| Project | 2026Q2 | 2026Q1 | QoQ | Explanation |
+| Metric | 2026Q2 | 2026Q1 | QoQ | Explanation |
 |---|---|---|---|---|
 | Operating revenue (RMB billion) | 1,477.86 | 1,291.31 | +14.4% | Q2 YoY +56.9% (derived) |
 | Net profit attributable to shareholders (RMB billion) | 225.46 | 207.38 | +8.7% | Q2 up 36.5% YoY, Q1 up 48.5% |

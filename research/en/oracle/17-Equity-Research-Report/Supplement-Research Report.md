@@ -10,7 +10,7 @@ Oracle’s fiscal year ends 31 May; FY2027 runs June 2026 to May 2027. FY2026A r
 
 ## Earnings forecast (fiscal year ending May, USD billion)
 
-| Project | FY2026A | FY2027E | FY2028E |
+| Metric | FY2026A | FY2027E | FY2028E |
 |---|---|---|---|
 | Operating revenue | Approximately 700 | Approximately 900 | Approximately 1,100 |
 | Year-on-year | +22% (rough estimate) | +29% | +22% |
@@ -24,7 +24,7 @@ Oracle’s fiscal year ends 31 May; FY2027 runs June 2026 to May 2027. FY2026A r
 
 ## Three-scenario valuation
 
-| Scenario | FY28 EPS | Target P/E | Target price | Space |
+| Scenario | FY28 EPS | Target P/E | Target price | Upside/(Downside) |
 |---|---|---|---|---|
 | Bearish | USD 7.5 | 13x | USD 98 | -32% |
 | Neutral | USD 9.5 | 17x | USD 162 | +12% |

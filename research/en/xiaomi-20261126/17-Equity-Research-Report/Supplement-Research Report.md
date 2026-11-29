@@ -10,7 +10,7 @@ Data sources: Xiaomi 2026Q3 results announcement (2026/11/24), 2026Q2 results an
 
 ## Earnings forecast (RMB billion)
 
-| Project | 2025A | 2026E | 2027E (neutral) | 2027E (bear case) |
+| Metric | 2025A | 2026E | 2027E (neutral) | 2027E (bear case) |
 |---|---|---|---|---|
 | Operating revenue | Approximately 4,600 (estimated) | Approximately 4,310 | Approximately 4,750 | Approximately 4,300 |
 | Year-on-year growth rate | Approximately +22% | Approximately -6% | Approximately +10% | Approximately 0% |

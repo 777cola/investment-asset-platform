@@ -10,7 +10,7 @@ Sources: Baidu 2026Q3 results (2026/11/16); The Paper, "Li Yanhong: AI cloud inv
 
 ## Income statement (2026Q3, RMB 100 million)
 
-| Project | 2026Q3 | As a share of revenue | YoY |
+| Metric | 2026Q3 | As a share of revenue | YoY |
 |---|---|---|---|
 | Total revenue | 308.07 | 100% | -1.1% |
 | Cost of sales | 199 | 64.6% | +9% |
@@ -39,7 +39,7 @@ Sources: Baidu 2026Q3 results (2026/11/16); The Paper, "Li Yanhong: AI cloud inv
 
 ## Cash flow and assets (2026Q3)
 
-| Project | Numeric value | Explanation |
+| Metric | Numeric value | Explanation |
 |---|---|---|
 | Operating cash flow | RMB 2.8 billion | Stay positive |
 | Capital expenditure | RMB 7.3 billion | Q2 revenue of RMB11.4bn, narrowing QoQ |
@@ -53,7 +53,7 @@ Sources: Baidu 2026Q3 results (2026/11/16); The Paper, "Li Yanhong: AI cloud inv
 
 ## Profit bridge: gross profit to operating profit (2026Q3, RMB billion)
 
-| Project | Amount | Explanation |
+| Metric | Amount | Explanation |
 |---|---|---|
 | Gross profit | 109.07 | Revenue 308.07 − cost of sales 199 |
 | Less: selling and administrative expenses | -55 | Down 17% YoY |

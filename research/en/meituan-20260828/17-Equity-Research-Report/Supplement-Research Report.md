@@ -10,7 +10,7 @@ Data sources: Meituan 2025 annual results announcement (2026/03/26), 2026Q1 resu
 
 ## Financial summary (RMB billion)
 
-| Project | 2024A | 2025A | 2026H1 | 2026Q2 |
+| Metric | 2024A | 2025A | 2026H1 | 2026Q2 |
 |---|---|---|---|---|
 | Operating revenue | 3,375 | 3,648.5 | 1,956.8 | 1,046.4 |
 | Year-on-year | — | +8.1% | +10.1% | +14.4% |

@@ -10,7 +10,7 @@ Full 12-chapter report; data as of 2026/07/27. 2026E/2027E earnings forecasts ar
 
 ## Earnings forecast (KRW trillion, K-IFRS consolidated basis)
 
-| Project | 2024A | 2025A | 2026E | 2027E |
+| Metric | 2024A | 2025A | 2026E | 2027E |
 |---|---|---|---|---|
 | Operating revenue | 66.19 | 97.15 | Approximately 300 | Approximately 320 |
 | Operating profit | 23.47 | 47.21 | Approximately 230 | Approximately 180 |
@@ -23,7 +23,7 @@ Full 12-chapter report; data as of 2026/07/27. 2026E/2027E earnings forecasts ar
 
 ## Valuation: three scenarios (12 months)
 
-| Scenario | 2027 operating profit | Multiple | Net cash | Target price | Space |
+| Scenario | 2027 operating profit | Multiple | Net cash | Target price | Upside/(Downside) |
 |---|---|---|---|---|---|
 | Pessimistic | RMB 110 trillion | 4.6x | RMB 120 trillion | KRW 880,000 | -52% |
 | Neutral | RMB 180 trillion | 6.0x | RMB 9.5 trillion | KRW 1.65 million | -9% |

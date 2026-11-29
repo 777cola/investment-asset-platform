@@ -14,7 +14,7 @@ All derived figures can be recomputed from the announced numbers and are not pre
 
 ## Consolidated income statement (RMB 100mn, quarterly)
 
-| Project | 2026Q3 | 2025Q3 | 2026Q2 | Q3 YoY |
+| Metric | 2026Q3 | 2025Q3 | 2026Q2 | Q3 YoY |
 |---|---|---|---|---|
 | Operating revenue | 1,155.56 | 950.3 | 1,046.4 | +21.6% |
 | Cost of sales | 755.0 | 636.7 | 695.9 | +18.6% |
@@ -44,7 +44,7 @@ All derived figures can be recomputed from the announced numbers and are not pre
 
 ## Cash flow and balance sheet (RMB 100 million)
 
-| Project | 2026Q3 | 2026Q2 | Explanation |
+| Metric | 2026Q3 | 2026Q2 | Explanation |
 |---|---|---|---|
 | Operating cash flow | Approximately 85 | 97 | Peak-season advance receipts rise, cash conversion above 4x |
 | Capital expenditure | About 25 | Approximately 22 | Mainly cold chain, warehousing and unmanned delivery |

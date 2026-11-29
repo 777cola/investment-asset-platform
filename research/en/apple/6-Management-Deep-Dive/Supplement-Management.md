@@ -23,7 +23,7 @@ Shareholding and compensation are approximate magnitudes taken from the proxy st
 
 ## Capital allocation record (2019–2026)
 
-| Project | Amount | Nature | Comment |
+| Metric | Amount | Nature | Comment |
 |---|---|---|---|
 | Cumulative buyback | About USD 500 billion (seven years) | Ordinary shareholder returns | Roughly RMB 70 billion a year on average; the 2026 annualised run rate has reached RMB 100 billion, achieved by buying at highs |
 | Dividend | Roughly USD 15.6 billion a year, rising for 13 consecutive years | Regular dividend | Dividend yield of about 0.35%, below government bonds; returns come from buybacks, not dividends |

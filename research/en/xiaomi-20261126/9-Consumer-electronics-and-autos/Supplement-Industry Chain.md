@@ -24,7 +24,7 @@ Gross margin ranges and BOM shares are approximations drawn from publicly availa
 
 ## Xiaomi's exposure by stage of the chain (rough estimate)
 
-| Project | Share/Amount | Note |
+| Metric | Share/Amount | Note |
 |---|---|---|
 | Memory's share of handset BOM | 15%—25% | Industry-standard range; a 60–70% price increase implies a 10–17% rise in BOM |
 | Battery share of automotive BOM | 30%—40% | Industry-standard range; lithium carbonate prices are the key variable |

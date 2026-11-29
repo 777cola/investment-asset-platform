@@ -10,7 +10,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 
 ## Key income statement items (USD million, GAAP)
 
-| Project | FY26Q4 | FY25Q4 | Year-on-year | Note |
+| Metric | FY26Q4 | FY25Q4 | Year-on-year | Note |
 |---|---|---|---|---|
 | Revenue | 90,010 | 76,441 | +17.8% | About 2.6% above the consensus |
 | Gross profit | 60,487 | 52,424 | +15.4% | Gross margin 67.2%, -1.4pct |
@@ -25,7 +25,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 
 ## Cash flow and investment (USD million)
 
-| Project | FY26Q4 | Year-on-year | FY2026 full year | Explanation |
+| Metric | FY26Q4 | Year-on-year | FY2026 full year | Explanation |
 |---|---|---|---|---|
 | Operating cash flow | 55,400 | +30% | 182,900 | Derived from full-year free cash flow of RMB 67 billion plus cash capex of RMB 115.9 billion |
 | Cash capital expenditure | 35,761 | — | 115,900 | Derived from operating cash flow minus free cash flow |
@@ -37,7 +37,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 
 ## Segment and operating metrics (company-disclosed only)
 
-| Project | FY26Q4 | Year-on-year | Explanation |
+| Metric | FY26Q4 | Year-on-year | Explanation |
 |---|---|---|---|
 | Smart cloud revenue | USD 39.3 billion | +32% | Azure is the main engine |
 | Microsoft cloud revenue | USD 59.3 billion | +27% | Full-year RMB 214.0 billion |

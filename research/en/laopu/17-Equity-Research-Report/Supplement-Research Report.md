@@ -10,7 +10,7 @@ This report is "as-of" research: information is cut off at 2026/10/09 and subseq
 
 ## Key financial data (RMB billion, unless otherwise stated)
 
-| Project | 2023 | 2024 | 2025 | 2026H1 |
+| Metric | 2023 | 2024 | 2025 | 2026H1 |
 |---|---|---|---|---|
 | Operating revenue | 31.80 | 85.06 | 273.03 | 198.08 |
 | YoY | +145.7% | +167.5% | +221.0% | +60.3% |

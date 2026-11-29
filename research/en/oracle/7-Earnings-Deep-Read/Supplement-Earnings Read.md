@@ -10,7 +10,7 @@ FY27Q1 is fiscal 2026's first quarter (June–August 2026), reported after the U
 
 ## Income statement (USD billion, FY27Q1 vs FY26Q1)
 
-| Project | FY27Q1 | FY26Q1 (estimated) | Year-on-year | As a share of revenue |
+| Metric | FY27Q1 | FY26Q1 (estimated) | Year-on-year | As a share of revenue |
 |---|---|---|---|---|
 | Operating revenue | 193.45 | 148.81 | +30% | 100% |
 | Cost of revenue | Approximately 67.4 | Approximately 52.1 | +29% | 34.8% |
@@ -25,7 +25,7 @@ FY27Q1 is fiscal 2026's first quarter (June–August 2026), reported after the U
 
 ## Cash flow and balance sheet (USD billion)
 
-| Project | FY27Q1 | FY2026 full year | Explanation |
+| Metric | FY27Q1 | FY2026 full year | Explanation |
 |---|---|---|---|
 | Operating cash flow | Approximately 231 (estimated) | 320 | Derived from free cash flow + capital expenditure |
 | Capital expenditure | 284.99 | 556.6 | FY27 guidance 900–950, net cap 700 |

@@ -10,7 +10,7 @@ All USD figures are sourced from SMIC's 2026Q1 results announcement (2026/05/14,
 
 ## Key income statement items (USD million, IFRS)
 
-| Project | 2026Q1 | 2025Q1 | YoY |
+| Metric | 2026Q1 | 2025Q1 | YoY |
 |---|---|---|---|
 | Sales revenue | 2,505.5 | 2,247.2 | +11.5% |
 | Gross profit | 503.6 | 505.9 | -0.5% |
@@ -39,7 +39,7 @@ All USD figures are sourced from SMIC's 2026Q1 results announcement (2026/05/14,
 
 ## Cash flow and balance sheet (end-2026Q1 / end-2025)
 
-| Project | Numerical values | Explanation |
+| Metric | Numerical values | Explanation |
 |---|---|---|
 | Net cash flow from operating activities | RMB 5.13 billion (prior-year period: -RMB 1.17 billion) | A-share reporting basis; adding back depreciation points to improvement |
 | Capital expenditure | USD 1.563 billion (approx. RMB 10.871 billion) | Single-quarter operating cash flow is insufficient to cover |

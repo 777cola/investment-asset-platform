@@ -10,7 +10,7 @@ Segment YoY: advertising 576/556.5−1=3.5%; transaction services 547/484.1−1=
 
 ## Income statement (RMB 100 million, except percentages)
 
-| Project | 2026Q2 | As a share of revenue | 2025Q2 | Year-on-year |
+| Metric | 2026Q2 | As a share of revenue | 2025Q2 | Year-on-year |
 |---|---|---|---|---|
 | Total revenue | 1,123.6 | 100.0% | 1,040.4 | +8.0% |
 | Online marketing services revenue | 576.0 | 51.3% | 556.5 | +3.5% |
@@ -24,7 +24,7 @@ Segment YoY: advertising 576/556.5−1=3.5%; transaction services 547/484.1−1=
 
 ## 2026 H1 at a glance (RMB 100 million)
 
-| Project | 2026Q1 | 2026Q2 | 2026H1 | Full year 2025 |
+| Metric | 2026Q1 | 2026Q2 | 2026H1 | Full year 2025 |
 |---|---|---|---|---|
 | Revenue | 1,062.0 | 1,123.6 | 2,185.9 | 4,318 |
 | Net profit attributable to shareholders (GAAP) | 125.0 | 271.8 | 396.8 | 994 |
@@ -35,7 +35,7 @@ Segment YoY: advertising 576/556.5−1=3.5%; transaction services 547/484.1−1=
 
 ## Costs and cash flow (RMB 100 million)
 
-| Project | 2026Q2 | 2025Q2 | YoY | Note |
+| Metric | 2026Q2 | 2025Q2 | YoY | Note |
 |---|---|---|---|---|
 | Cash flow from operating activities | 257 | 216 | +19.0% | Generated RMB 25.7 billion in cash in a single quarter |
 | R&D expenses | 46 | 36 | +27.8% | Expense ratio 4.1%, with spend directed mainly at algorithms and compliance systems |

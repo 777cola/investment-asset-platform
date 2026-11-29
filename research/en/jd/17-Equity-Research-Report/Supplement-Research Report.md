@@ -10,7 +10,7 @@ Financial data are sourced from JD.com's Q2 and interim 2026 results announcemen
 
 ## Financial summary (RMB billion)
 
-| Project | 2026Q2 | 2025Q2 | Year-on-year | 2026Q1 |
+| Metric | 2026Q2 | 2025Q2 | Year-on-year | 2026Q1 |
 |---|---|---|---|---|
 | Total revenue | 3,464 | 3,567 | -2.9% | — |
 | JD Retail revenue | 2,954 | 3,100 | -4.7% | — |
@@ -25,7 +25,7 @@ Financial data are sourced from JD.com's Q2 and interim 2026 results announcemen
 
 ## Three-scenario valuation
 
-| Scenario | 2027 adjusted net profit | PE | Target price | Space |
+| Scenario | 2027 adjusted net profit | PE | Target price | Upside/(Downside) |
 |---|---|---|---|---|
 | Pessimistic | RMB 28 billion | 7x | HK$80 | -20% |
 | Neutral | RMB 36 billion | 9x | HK$125 | +26% |

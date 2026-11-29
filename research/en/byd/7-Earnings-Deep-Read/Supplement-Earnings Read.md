@@ -10,7 +10,7 @@ All financial data is sourced from BYD's 2026 interim report (2026/08/28). 2025H
 
 ## Income statement breakdown (RMB 100 million)
 
-| Project | 2026H1 | 2025H1 | Year-on-year | Note |
+| Metric | 2026H1 | 2025H1 | Year-on-year | Note |
 |---|---|---|---|---|
 | Operating revenue | 3,448.2 | 3,712.6 | -7.1% | First decline in recent years |
 | Automobiles and related products | 2,753 | 3,025 | -9.0% | 79.8% of total revenue |
@@ -27,7 +27,7 @@ All financial data is sourced from BYD's 2026 interim report (2026/08/28). 2025H
 
 ## Q2 QoQ: the shape of the inflection (RMB bn / m vehicles)
 
-| Project | 2026Q2 | 2026Q1 | Month-on-month | Year-on-year |
+| Metric | 2026Q2 | 2026Q1 | Month-on-month | Year-on-year |
 |---|---|---|---|---|
 | Operating revenue | 1,945.9 | 1,502.3 | +29.5% | — |
 | Net profit attributable to shareholders | 82.4 | 40.9 | +102% | +29.6% |
@@ -41,7 +41,7 @@ All financial data is sourced from BYD's 2026 interim report (2026/08/28). 2025H
 
 ## Cash flow and balance sheet (RMB billion; some items qualitative)
 
-| Project | 2026H1 | Change | Interpretation |
+| Metric | 2026H1 | Change | Interpretation |
 |---|---|---|---|
 | Cash flow from operating activities | 373 | +55 | BYD attributed the decline to lower cash paid for goods purchased |
 | Operating cash flow/net profit | 3.0x | Rise | Including the contribution from lengthening accounts payable |

@@ -10,7 +10,7 @@ All data are from Xiaomi's 2026Q2 results announcement (2026/08/18). Unit econom
 
 ## Key income statement items (RMB 100 million)
 
-| Project | 2026Q2 | 2025Q2 | YoY |
+| Metric | 2026Q2 | 2025Q2 | YoY |
 |---|---|---|---|
 | Total revenue | 1,089.22 | 1,159.56 | -6.1% |
 | Gross profit | 215.7 | 260.9 | -17.3% |
@@ -25,7 +25,7 @@ All data are from Xiaomi's 2026Q2 results announcement (2026/08/18). Unit econom
 
 ## Segment operations (RMB 100mn / vehicles / RMB 10,000)
 
-| Project | 2026Q2 | 2025Q2 | Change |
+| Metric | 2026Q2 | 2025Q2 | Change |
 |---|---|---|---|
 | Vehicle deliveries | 104,199 | 81,287 | +28.2% |
 | Automotive revenue | 239 | 206 | +15.9% |

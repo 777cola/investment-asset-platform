@@ -10,7 +10,7 @@ FY2026Q3 financials in this 12-chapter report come from company statements dated
 
 ## Earnings forecast (USD billion, except EPS)
 
-| Project | FY2025A | FY2026E | FY2027E | Key assumptions |
+| Metric | FY2025A | FY2026E | FY2027E | Key assumptions |
 |---|---|---|---|---|
 | Operating revenue | 416.2 | 469.0 | 506.0 | Q3 actual 109.4; Q4 +10.3% per guidance; FY27 +7.9% |
 | Gross margin | 46.8% | 48.9% | 48.0% | Q4 guidance 47%–48%; memory costs stay high in 2027 |

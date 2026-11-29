@@ -10,7 +10,7 @@ Fiscal year: Broadcom's FY ends in early November. FY26Q3 spans May 2026 to 2 Au
 
 ## Earnings forecast (fiscal year ends early November)
 
-| Project | FY25A | FY26E | FY27E | FY28E |
+| Metric | FY25A | FY26E | FY27E | FY28E |
 |---|---|---|---|---|
 | Revenue (USD billion) | 633 (rough estimate) | 1,145 | 1,735 | 1,960 |
 | Year-on-year | — | +81% | +52% | +13% |

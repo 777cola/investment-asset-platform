@@ -10,7 +10,7 @@
 
 ## Financial summary (USD million, non-GAAP)
 
-| Project | 2024A | 2026E | 2027E | 2028E |
+| Metric | 2024A | 2026E | 2027E | 2028E |
 |---|---|---|---|---|
 | Operating revenue | 45,043 | 91,500 | 108,000 | 121,000 |
 | Year-on-year growth rate | +32% | +40% | +18% | +12% |

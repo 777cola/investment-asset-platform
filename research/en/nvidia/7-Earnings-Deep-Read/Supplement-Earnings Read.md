@@ -10,7 +10,7 @@ All figures are from NVIDIA's FY2027Q2 financial report and 10-Q (2026/08/26). H
 
 ## Income statement (USD million)
 
-| Project | FY2027Q2 | FY2027Q1 | FY2026Q2 | Year-on-year |
+| Metric | FY2027Q2 | FY2027Q1 | FY2026Q2 | Year-on-year |
 |---|---|---|---|---|
 | Operating revenue | 96,221 | 81,615 | 46,743 | +106% |
 | Cost of revenue | 24,079 | 20,458 | 12,890 | +87% |
@@ -28,7 +28,7 @@ All figures are from NVIDIA's FY2027Q2 financial report and 10-Q (2026/08/26). H
 
 ## Cash flow statement and balance sheet (USD million)
 
-| Project | FY2027Q2 | FY2026Q2 | Meaning |
+| Metric | FY2027Q2 | FY2026Q2 | Meaning |
 |---|---|---|---|
 | Operating cash flow | 24,077 | 15,365 | 40.3% of net profit, versus 58.1% last year |
 | Capital expenditure | 2,677 | 1,894 | 2.8% of revenue, asset-light |
@@ -43,7 +43,7 @@ All figures are from NVIDIA's FY2027Q2 financial report and 10-Q (2026/08/26). H
 
 ## Three lines hidden off the balance sheet (USD billion)
 
-| Project | This quarter | Last quarter | Trigger method |
+| Metric | This quarter | Last quarter | Trigger method |
 |---|---|---|---|
 | Supply and capacity commitments | 279 | 119 | Payment is made per contract, so weaker demand turns into inventory impairment |
 | Of which, the remaining payable for FY2027 | 92 | — | Cash paid over the next two quarters |

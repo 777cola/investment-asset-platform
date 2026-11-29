@@ -10,7 +10,7 @@ The report has 12 chapters: overview, industry, business model, financials, mana
 
 ## Earnings forecast (USD million, except per-share data)
 
-| Project | 2025A | 2026E | 2027E | Key assumptions |
+| Metric | 2025A | 2026E | 2027E | Key assumptions |
 |---|---|---|---|---|
 | Total revenue | Approximately 410,000 | 495,000 | 605,000 | 2026 up 24%, 2027 up 22% |
 | Operating profit | Approximately 125,000 | 158,000 | 181,000 | Operating margin 31.9% → 29.9% |

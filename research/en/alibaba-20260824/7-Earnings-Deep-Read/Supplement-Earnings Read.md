@@ -10,7 +10,7 @@ Income statement and segment data are sourced from Alibaba's FY2027 Q1 results a
 
 ## Income statement (RMB 100 million, FY2027 Q1 vs FY2026 Q1)
 
-| Project | 2027Q1 | 2026Q1 | Year-on-year |
+| Metric | 2027Q1 | 2026Q1 | Year-on-year |
 |---|---|---|---|
 | Operating revenue | 2,689.5 | 2,467.5 | +9% |
 | Operating profit | 151.6 | 352.6 | -57% |

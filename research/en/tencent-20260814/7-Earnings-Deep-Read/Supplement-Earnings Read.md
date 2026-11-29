@@ -10,7 +10,7 @@ Sources: Tencent 2026Q2 results announcement and interim results (2026/08/12, HK
 
 ## Income statement line items (RMB 100 million)
 
-| Project | 2026Q2 | 2025Q2 | Year-on-year | Note |
+| Metric | 2026Q2 | 2025Q2 | Year-on-year | Note |
 |---|---|---|---|---|
 | Revenue | 2,047.85 | 1,845 | +11% | Bloomberg consensus RMB 202.8 billion |
 | Gross profit | 1,184.33 | 1,048 | +13% | Faster than revenue |
@@ -40,7 +40,7 @@ Sources: Tencent 2026Q2 results announcement and interim results (2026/08/12, HK
 
 ## Cash flow and balance sheet (RMB 100 million)
 
-| Project | 2026Q2 | 2025Q2 | 2026Q1 | How to read the table |
+| Metric | 2026Q2 | 2025Q2 | 2026Q1 | How to read the table |
 |---|---|---|---|---|
 | Net cash flow from operating activities | 527.10 | 743.76 | 1,013.51 | Down 29% — more alarming than capex |
 | Capital expenditure (accrued) | 527.84 | 191.07 | 319.36 | Up 176% year on year and 65% quarter on quarter |

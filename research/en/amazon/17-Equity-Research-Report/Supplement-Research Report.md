@@ -10,7 +10,7 @@ This 12-chapter sell-side report draws on Amazon's 2026Q3 earnings (2026/10/29) 
 
 ## Financial summary (USD million)
 
-| Project | 2024A | 2025A | 2026E | 2027E |
+| Metric | 2024A | 2025A | 2026E | 2027E |
 |---|---|---|---|---|
 | Net sales | — | — | Approximately 828,000 | Approximately 927,000 |
 | Operating profit | — | — | Approximately 110,400 | Approximately 125,100 |

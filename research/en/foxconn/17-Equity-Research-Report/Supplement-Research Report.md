@@ -10,7 +10,7 @@ This is a full brokerage-format research report built on a 12-chapter structure.
 
 ## Financial summary (TWD billion)
 
-| Project | 2025A | 2026E | 2027E |
+| Metric | 2025A | 2026E | 2027E |
 |---|---|---|---|
 | Revenue | Approximately 7,600 (back-solved) | 10,800 (rough estimate) | 13,000 (rough estimate) |
 | Gross margin | About 6.2% | 6.1% | 6.2% |

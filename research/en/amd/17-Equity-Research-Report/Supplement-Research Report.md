@@ -10,7 +10,7 @@ Data as of 2026/08/07; the report runs to 12 chapters. 2026E revenue is built fr
 
 ## Financial summary (USD billion)
 
-| Project | 2024A | 2025E | 2026E | 2027E (neutral) |
+| Metric | 2024A | 2025E | 2026E | 2027E (neutral) |
 |---|---|---|---|---|
 | Operating revenue | 257.9 | About 360 | Around 490 | Approximately 1,300 |
 | Data center revenue | 125.8 | Approximately 190 | Approximately 300 | Approximately 1,000 |

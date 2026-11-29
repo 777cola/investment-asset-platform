@@ -10,7 +10,7 @@ This is the full 12-chapter broker-grade report. The rating is consistent with t
 
 ## Earnings Forecasts and Key Assumptions (RMB billion)
 
-| Project | 2025A | 2026E | 2027E | 2028E |
+| Metric | 2025A | 2026E | 2027E | 2028E |
 |---|---|---|---|---|
 | Operating revenue | 64.97 | 130 | 175 | 220 |
 | Year-on-year | +453.21% | +100.1% | +34.6% | +25.7% |

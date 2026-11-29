@@ -10,7 +10,7 @@ This report reflects research as of 24 August 2026 and uses no later information
 
 ## Financial summary (RMB 100 million)
 
-| Project | FY2026 | FY2027Q1 | YoY |
+| Metric | FY2026 | FY2027Q1 | YoY |
 |---|---|---|---|
 | Operating revenue | 10,236.7 | 2,689.5 | +9% |
 | Gross margin | 39.8% | — | — |

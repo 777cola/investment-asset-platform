@@ -10,7 +10,7 @@ Data sources: the company's 2026 interim report (disclosed 2026/08/21), 2025 ann
 
 ## Key income statement items (RMB billion)
 
-| Project | 2026H1 | 2025H1 | YoY |
+| Metric | 2026H1 | 2025H1 | YoY |
 |---|---|---|---|
 | Operating revenue | 417.78 | 147.89 | +182.5% |
 | Optical communication transceiver module revenue | 413.55 | 144.32 | +186.6% |
@@ -25,7 +25,7 @@ Data sources: the company's 2026 interim report (disclosed 2026/08/21), 2025 ann
 
 ## Cash flow and balance sheet (RMB billion)
 
-| Project | 2026/06/30 | 2025/12/31 | Change |
+| Metric | 2026/06/30 | 2025/12/31 | Change |
 |---|---|---|---|
 | Cash flow from operating activities | 18.00 | 108.96 (full year) | −44.08% (YoY) |
 | Cash and cash equivalents | 63.97 | 109.87 | −45.92 |

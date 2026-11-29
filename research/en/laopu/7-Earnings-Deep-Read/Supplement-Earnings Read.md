@@ -10,7 +10,7 @@ Data sources: 2026 interim results announcement (2026/08/24), 2026 interim repor
 
 ## Five-year income statement series (RMB 100 million)
 
-| Project | 2022 | 2023 | 2024 | 2025 | 2026H1 |
+| Metric | 2022 | 2023 | 2024 | 2025 | 2026H1 |
 |---|---|---|---|---|---|
 | Revenue | 12.94 | 31.80 | 85.06 | 273.03 | 198.08 |
 | Revenue YoY | — | +145.7% | +167.5% | +221.0% | +60.3% |
@@ -24,7 +24,7 @@ Data sources: 2026 interim results announcement (2026/08/24), 2026 interim repor
 
 ## Cash flow, inventory and shareholder returns (RMB 100mn)
 
-| Project | 2024 | 2025 | 2026H1 | Explanation |
+| Metric | 2024 | 2025 | 2026H1 | Explanation |
 |---|---|---|---|---|
 | Operating cash flow | Negative | -68.48 | +20.08 | First positive growth in three years |
 | Inventory | 40.88 | 160.44 | 190.18 | Up 18.5% since the start of the year |
@@ -36,7 +36,7 @@ Data sources: 2026 interim results announcement (2026/08/24), 2026 interim repor
 
 ## 2026 quarterly breakdown (RMB 100mn, broker back-solved)
 
-| Project | 2026Q1 | 2026Q2 | QoQ |
+| Metric | 2026Q1 | 2026Q2 | QoQ |
 |---|---|---|---|
 | Revenue | 158.6–175.1 | 23–39.5 | -76%~-87% |
 | Net profit | 35.0–37.6 | 5.1–7.6 | -Over 80% |

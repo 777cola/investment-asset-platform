@@ -10,7 +10,7 @@ All figures are from Tesla's 2026Q2 financial report (released after market clos
 
 ## Key income statement items (USD million, five quarters)
 
-| Project | 2025Q2 | 2025Q3 | 2025Q4 | 2026Q1 | 2026Q2 | Year-on-year |
+| Metric | 2025Q2 | 2025Q3 | 2025Q4 | 2026Q1 | 2026Q2 | Year-on-year |
 |---|---|---|---|---|---|---|
 | Total revenue | 22,496 | 28,095 | 24,901 | 22,387 | 28,236 | +25.5% |
 | Automotive business | 16,661 | 21,205 | 17,693 | 16,234 | 20,516 | +23.1% |
@@ -29,7 +29,7 @@ All figures are from Tesla's 2026Q2 financial report (released after market clos
 
 ## Cash flow and assets (USD million)
 
-| Project | 2025Q2 | 2025Q3 | 2025Q4 | 2026Q1 | 2026Q2 | Note |
+| Metric | 2025Q2 | 2025Q3 | 2025Q4 | 2026Q1 | 2026Q2 | Note |
 |---|---|---|---|---|---|---|
 | Operating cash flow | 2,540 | 6,238 | 3,813 | 3,937 | 4,697 | +85% this quarter |
 | Capital expenditure | 2,394 | 2,248 | 2,393 | 2,493 | 5,789 | This quarter +142% |

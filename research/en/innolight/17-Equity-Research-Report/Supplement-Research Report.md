@@ -10,7 +10,7 @@ This report reflects research as of 2026/09/18; all data are based on informatio
 
 ## Financial summary (RMB billion)
 
-| Project | 2024A | 2025A | 2026H1 | 2026E | 2027E |
+| Metric | 2024A | 2025A | 2026H1 | 2026E | 2027E |
 |---|---|---|---|---|---|
 | Operating revenue | 238.6 | 382.40 | 417.78 | 940 | 1,150 |
 | Year-on-year | +122% | +60.25% | +182.5% | +146% | +22% |

@@ -10,7 +10,7 @@ Data cut-off 2026/09/11; information after the report date is excluded. 2024A/20
 
 ## Financial summary and forecasts (TWD bn, except per-share data)
 
-| Project | 2024A | 2025A | 2026E | 2027E |
+| Metric | 2024A | 2025A | 2026E | 2027E |
 |---|---|---|---|---|
 | Consolidated revenue | Approximately 89,000 | Approximately 105,000 | Approximately 145,000 | Approximately 171,000 |
 | Gross margin | 56.1% | 58.6% | 65%–66% | 60% |

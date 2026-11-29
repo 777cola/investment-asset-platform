@@ -10,7 +10,7 @@
 
 ## Key income statement items (USD million)
 
-| Project | 2026Q2 | 2025Q2 | YoY | As a share of revenue |
+| Metric | 2026Q2 | 2025Q2 | YoY | As a share of revenue |
 |---|---|---|---|---|
 | Total revenue | 1,935.5 | 1,003.7 | +93% | 100% |
 | Gross profit (about 80%) | Approximately 1,548 | Approximately 800 | +94% | 80% |
@@ -35,7 +35,7 @@
 
 ## Cash flow and balance sheet (USD million)
 
-| Project | 2026Q2 | Note |
+| Metric | 2026Q2 | Note |
 |---|---|---|
 | Adjusted free cash flow | 1,220.4 | On a company basis, the margin was 63.1% |
 | Estimated capex | About 20 | Estimated at 1% of revenue (rough calculation) |

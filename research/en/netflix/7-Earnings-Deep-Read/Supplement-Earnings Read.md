@@ -10,7 +10,7 @@ All three tables in this module are drawn from Netflix's Q3 2026 financial state
 
 ## Key P&L items (USD m, per-share figures post-split)
 
-| Project | 2026Q3 | 2025Q3 | Year-on-year |
+| Metric | 2026Q3 | 2025Q3 | Year-on-year |
 |---|---|---|---|
 | Revenue | 12,874 | 11,510 | +11.8% |
 | Operating profit | 4,459 | 3,248 | +37.3% |
@@ -24,7 +24,7 @@ All three tables in this module are drawn from Netflix's Q3 2026 financial state
 
 ## Segment revenue and full-year guidance (USD million)
 
-| Project | 2026Q3/guidance | YoY | Note |
+| Metric | 2026Q3/guidance | YoY | Note |
 |---|---|---|---|
 | United States and Canada | 5,628 | +11% | 43.7% of revenue |
 | Europe, Middle East and Africa | 4,107 | +11% (constant currency +9%) | Accounts for 31.9% |
@@ -39,7 +39,7 @@ All three tables in this module are drawn from Netflix's Q3 2026 financial state
 
 ## Balance sheet and shareholder returns (2026Q3)
 
-| Project | Amount | Interpretation |
+| Metric | Amount | Interpretation |
 |---|---|---|
 | Debt | USD 15.3 billion | Primarily long-term fixed rates, locking in interest costs |
 | Cash | USD 8.2 billion | Down from the net cash period; buybacks drew it down |

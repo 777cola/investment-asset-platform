@@ -10,7 +10,7 @@ Basis: 2026Q2 revenue TWD 2,525.9 billion, gross margin 6.12%, operating margin 
 
 ## Key income statement items (NTD billion)
 
-| Project | 2025Q2 (back-calculated) | 2026Q1 | 2026Q2 | 2026Q2 YoY |
+| Metric | 2025Q2 (back-calculated) | 2026Q1 | 2026Q2 | 2026Q2 YoY |
 |---|---|---|---|---|
 | Revenue | 1,791 | 2,119.5 | 2,525.9 | +41% |
 | Gross profit | 113 | 131.0 | 154.5 | +36% |
@@ -38,7 +38,7 @@ Basis: 2026Q2 revenue TWD 2,525.9 billion, gross margin 6.12%, operating margin 
 
 ## Cash flow and working capital (directional view)
 
-| Project | First half of 2026 | Drivers |
+| Metric | First half of 2026 | Drivers |
 |---|---|---|
 | Cash flow from operating activities | turned positive, but growth was far below net profit | Net profit growth offset by receivables and inventory build |
 | Capital expenditure | Significantly above the same period last year | US, Mexico, Vietnam and India expand AI rack production |

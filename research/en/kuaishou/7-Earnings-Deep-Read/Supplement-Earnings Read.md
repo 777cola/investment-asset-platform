@@ -10,7 +10,7 @@ All figures in this chapter are sourced from Kuaishou's 2026Q2 and interim resul
 
 ## Income statement breakdown (RMB 100 million, 2026Q2)
 
-| Project | 2026Q2 | 2025Q2 | YoY | Explanation |
+| Metric | 2026Q2 | 2025Q2 | YoY | Explanation |
 |---|---|---|---|---|
 | Online marketing services | 206 | 197.3 (back-solved) | +4.4% | 58.0% of revenue, below the consensus of 6.3% |
 | Livestreaming | 87 | 100.6 (back-solved) | -13.5% | Contracted for two consecutive years |
@@ -27,7 +27,7 @@ All figures in this chapter are sourced from Kuaishou's 2026Q2 and interim resul
 
 ## Operations and capex (million people / RMB 100 million)
 
-| Project | 2026Q2 | Year-on-year | How to read |
+| Metric | 2026Q2 | Year-on-year | How to read |
 |---|---|---|---|
 | DAU | 412 million | +0.8% | Core users are not churning |
 | MAU | RMB 797 million | +11.5% | The incremental growth bought is low-frequency |

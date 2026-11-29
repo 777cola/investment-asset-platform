@@ -10,7 +10,7 @@ This is the full 12-chapter sell-side report; data are fully consistent with m01
 
 ## Financial summary (RMB billion)
 
-| Project | 2024A | 2025A | 2026H1 | 2026E |
+| Metric | 2024A | 2025A | 2026H1 | 2026E |
 |---|---|---|---|---|
 | Operating revenue | 130.4 | 371.2 | 171.73 | 352 |
 | Year-on-year | +106.9% | +184.7% | +23.8% | -5.2% |
@@ -23,7 +23,7 @@ This is the full 12-chapter sell-side report; data are fully consistent with m01
 
 ## Earnings forecast (RMB billion)
 
-| Project | 2026E | 2027E | Key assumptions |
+| Metric | 2026E | 2027E | Key assumptions |
 |---|---|---|---|
 | Operating revenue | 352 | 382 | H2 2026 -22%; 2027 overseas stops declining, domestic +15% |
 | Gross margin | 69.5% | 69.0% | Plush share rises to 60%, overseas share stops declining |

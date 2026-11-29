@@ -10,7 +10,7 @@ This report follows the 12-chapter sell-side format, with data definitions consi
 
 ## Financial summary and forecasts (RMB 100 million)
 
-| Project | 2025A (rough estimate) | 2026E | 2027E | 2027E YoY |
+| Metric | 2025A (rough estimate) | 2026E | 2027E | 2027E YoY |
 |---|---|---|---|---|
 | Total revenue | Approximately 1,230 | 1,236 | 1,350 | +9.2% |
 | Online marketing | Approximately 610 | 476 | 405 | -15.0% |

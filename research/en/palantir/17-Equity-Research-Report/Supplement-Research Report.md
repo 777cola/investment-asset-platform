@@ -10,7 +10,7 @@ This report is an investment research exercise, not investment advice. 2026Q2 fi
 
 ## Earnings forecast (USD million)
 
-| Project | 2025A | 2026E | 2027E | 2028E |
+| Metric | 2025A | 2026E | 2027E | 2028E |
 |---|---|---|---|---|
 | Operating revenue | 4,480 | 8,155 | 11,800 | 15,500 |
 | Year-on-year growth rate | Approximately +56% | +82% | +45% | +31% |

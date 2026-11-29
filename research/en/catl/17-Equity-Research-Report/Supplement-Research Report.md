@@ -10,7 +10,7 @@ Core data: revenue RMB 276.917 billion (+54.8%), net profit attributable to shar
 
 ## Key financials and valuation (RMB)
 
-| Project | 2026H1 | 2025H1 | Change |
+| Metric | 2026H1 | 2025H1 | Change |
 |---|---|---|---|
 | Operating revenue | RMB 276.92 billion | RMB 178.86 billion | +54.8% |
 | Net profit attributable to shareholders | RMB 43.28 billion | RMB 30.49 billion | +42.0% |

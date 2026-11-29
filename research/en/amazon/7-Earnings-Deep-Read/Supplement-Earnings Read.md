@@ -10,7 +10,7 @@ All figures are from Amazon's published 2026Q3 consolidated income statement and
 
 ## Consolidated income statement (USD million)
 
-| Project | 2026Q3 | 2025Q3 | YoY | First three quarters of 2026 | Year-on-year |
+| Metric | 2026Q3 | 2025Q3 | YoY | First three quarters of 2026 | Year-on-year |
 |---|---|---|---|---|---|
 | Net sales | 201,944 | 180,169 | +12.1% | 584,069 | +16.0% |
 | Of which: merchandise sales | 75,296 | 74,058 | +1.7% | 224,202 | +8.7% |

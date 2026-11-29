@@ -10,7 +10,7 @@ Reporting period: Q3 FY2026 (July–September 2026), released after market close
 
 ## Key income statement items (USD million)
 
-| Project | 2026Q3 | 2025Q3 | Year-on-year |
+| Metric | 2026Q3 | 2025Q3 | Year-on-year |
 |---|---|---|---|
 | Total revenue | 64,601 | 51,230 | +26.1% |
 | Advertising revenue | 63,060 | 50,047 | +26.0% |
@@ -26,7 +26,7 @@ Reporting period: Q3 FY2026 (July–September 2026), released after market close
 
 ## Segment and cash flow (USD million)
 
-| Project | 2026Q3 | 2025Q3 | Year-on-year |
+| Metric | 2026Q3 | 2025Q3 | Year-on-year |
 |---|---|---|---|
 | App family revenue | 64,158 | 50,770 | +26.9% |
 | Reality Labs revenue | 443 | 471 | -6.0% |

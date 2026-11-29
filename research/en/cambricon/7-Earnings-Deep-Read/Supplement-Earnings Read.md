@@ -10,7 +10,7 @@ Sources: Cambricon 2026 interim report and summary (2026/08/07), 2026 Q1 report 
 
 ## Key income statement items (RMB billion)
 
-| Project | 2026H1 | 2025H1 | Year-on-year |
+| Metric | 2026H1 | 2025H1 | Year-on-year |
 |---|---|---|---|
 | Operating revenue | 59.96 | 28.81 | +108.13% |
 | Gross profit | 33.13 | 16.11 | +105.62% |

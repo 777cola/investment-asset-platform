@@ -10,7 +10,7 @@ Basis: full 12-chapter sell-side report. Financials from the 2026 interim report
 
 ## Financial summary (RMB billion)
 
-| Project | 2026H1 | 2025H1 | Year-on-year |
+| Metric | 2026H1 | 2025H1 | Year-on-year |
 |---|---|---|---|
 | Operating revenue | 3,448.2 | 3,712.6 | -7.1% |
 | Revenue from automobiles and related products | 2,753 | 3,025 | -9.0% |
@@ -27,7 +27,7 @@ Basis: full 12-chapter sell-side report. Financials from the 2026 interim report
 
 ## Earnings forecast (RMB bn; 2026E–2027E are our estimates)
 
-| Project | 2025A | 2026E | 2027E |
+| Metric | 2025A | 2026E | 2027E |
 |---|---|---|---|
 | Operating revenue | — | Approximately 7,150 | Approximately 7,800 |
 | Net profit attributable to shareholders | 326.19 | Approximately 275 | Approximately 340 |

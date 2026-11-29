@@ -10,7 +10,7 @@ ASML 2026Q3 results and earnings call (2026/10/13). Gross profit of 6,706 = 11,6
 
 ## Income statement (EUR million)
 
-| Project | 2026Q3 | 2025Q3 | YoY | Note |
+| Metric | 2026Q3 | 2025Q3 | YoY | Note |
 |---|---|---|---|---|
 | Net sales | 11,662 | 7,516 | +55.2% | Guidance at the high end of RMB 11–12 billion |
 | Gross profit | 6,706 | — | Gross margin 57.5% | Calculated value, guidance upper limit 57% |
@@ -21,7 +21,7 @@ ASML 2026Q3 results and earnings call (2026/10/13). Gross profit of 6,706 = 11,6
 
 ## Cash and shareholder returns (EUR million)
 
-| Project | 2026Q3 | End of Q2 2026 | Change |
+| Metric | 2026Q3 | End of Q2 2026 | Change |
 |---|---|---|---|
 | Cash and short-term investments | 12,735 | 7,582 | +5,153 |
 | Single-quarter buyback | Approximately 4,100 | — | Share capital falls to about 384 million shares |

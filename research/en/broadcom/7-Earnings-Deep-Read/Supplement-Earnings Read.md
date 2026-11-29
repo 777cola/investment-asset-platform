@@ -10,7 +10,7 @@ Broadcom FY26Q3 results and earnings call (2026/09/02), quarter ended 2026/08/02
 
 ## Income statement (USD million)
 
-| Project | FY26Q3 | FY25Q3 | YoY |
+| Metric | FY26Q3 | FY25Q3 | YoY |
 |---|---|---|---|
 | Total revenue | 29,591 | 15,909 | +86% |
 | Semiconductor solutions | 20,840 | 9,181 | +127% |
@@ -28,7 +28,7 @@ Broadcom FY26Q3 results and earnings call (2026/09/02), quarter ended 2026/08/02
 
 ## Cash flow and balance sheet (USD million)
 
-| Project | Numeric value | Basis of presentation |
+| Metric | Numeric value | Basis of presentation |
 |---|---|---|
 | Operating cash flow | Approximately 14,270 | Rough calculation: free cash flow + capital expenditure |
 | Capital expenditure | Approximately 600 | Rough estimate, design houses are fabless |

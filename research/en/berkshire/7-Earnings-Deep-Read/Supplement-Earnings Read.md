@@ -10,7 +10,7 @@ Segment share = each segment's pre-tax profit ÷ total segment pre-tax profit of
 
 ## Income statement: segment breakdown (USD million, pre-tax)
 
-| Project | 2026Q3 | 2025Q3 | Year-on-year | Share |
+| Metric | 2026Q3 | 2025Q3 | Year-on-year | Share |
 |---|---|---|---|---|
 | Insurance — underwriting | 1,352 | 2,369 | -42.9% | 11.8% |
 | Insurance — Investment income | 2,734 | 3,181 | -14.1% | 23.8% |
@@ -25,7 +25,7 @@ Segment share = each segment's pre-tax profit ÷ total segment pre-tax profit of
 
 ## Insurance segment breakdown (USD million)
 
-| Project | 2026Q3 | 2025Q3 | YoY / level | Interpretation |
+| Metric | 2026Q3 | 2025Q3 | YoY / level | Interpretation |
 |---|---|---|---|---|
 | GEICO underwriting profit | 982 | — | -45% | Auto insurance claims costs rebound |
 | Other direct insurance and reinsurance (derived) | 370 | — | — | Large liability insurance and reinsurance remain relatively stable |
@@ -38,7 +38,7 @@ Segment share = each segment's pre-tax profit ÷ total segment pre-tax profit of
 
 ## Balance sheet and capital deployment (USD billion)
 
-| Project | 2026/09/30 | Change | Explanation |
+| Metric | 2026/09/30 | Change | Explanation |
 |---|---|---|---|
 | Cash and cash equivalents | 40.70 | — | Parent company + subsidiaries |
 | Short-term US Treasury bonds | 336.74 | — | Very short duration; can be liquidated on a T+1 basis |

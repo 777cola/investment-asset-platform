@@ -10,7 +10,7 @@ Views and all data are as of 21 August 2026. Financials come from Xiaomi's 2026Q
 
 ## Earnings forecast (rough estimate, not company guidance)
 
-| Project | 2026E | 2027E neutral | 2027E bear case |
+| Metric | 2026E | 2027E neutral | 2027E bear case |
 |---|---|---|---|
 | Operating revenue (RMB billion) | Approximately 4,300 | Approximately 4,700 | Approximately 4,300 |
 | Consolidated gross margin | 19.5% | 21.0% | 18.5% |

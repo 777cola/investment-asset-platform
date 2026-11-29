@@ -10,7 +10,7 @@ Of the three tables in this module, revenue, net profit, gross margin, EPS, cape
 
 ## Consolidated income statement (TWD billion)
 
-| Project | 2026Q2 | 2026Q1 | 2025Q2 | YoY |
+| Metric | 2026Q2 | 2026Q1 | 2025Q2 | YoY |
 |---|---|---|---|---|
 | Consolidated revenue | 12,703.8 | 11,341.0 | 9,341 | +36.0% |
 | Gross profit | 8,600 (rough estimate, 67.7%) | 7,507 (rough estimate, 66.2%) | 5,474 (rough estimate) | +57.1% |
@@ -23,7 +23,7 @@ Of the three tables in this module, revenue, net profit, gross margin, EPS, cape
 
 ## Cash flow and balance sheet (TWD billion, rough estimate)
 
-| Project | 2026Q2 | Explanation |
+| Metric | 2026Q2 | Explanation |
 |---|---|---|
 | Cash flow from operating activities | Approximately 9,500 | Net profit 7,065.6 + depreciation approx. 2,000 + changes in working capital |
 | Capital expenditure | Approximately 4,950 | USD 15.7 billion converted at an exchange rate of 31.5 |

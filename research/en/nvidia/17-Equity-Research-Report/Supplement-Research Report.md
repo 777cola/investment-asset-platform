@@ -10,7 +10,7 @@ This report has 12 chapters. Financial data come from NVIDIA's FY2027Q2 earnings
 
 ## Earnings forecast (fiscal year ending end-January, USD bn)
 
-| Project | FY2026A | FY2027E | FY2028E (neutral) | FY2028E (bear case) |
+| Metric | FY2026A | FY2027E | FY2028E (neutral) | FY2028E (bear case) |
 |---|---|---|---|---|
 | Operating revenue | Approximately 203 (estimated) | 400.8 | 641.3 | 521.1 |
 | Year-on-year growth rate | — | Approximately +97% | +60% | +30% |

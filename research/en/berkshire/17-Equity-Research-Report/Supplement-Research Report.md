@@ -10,7 +10,7 @@ This report follows the full 12-chapter broker format. Financial data sources: 2
 
 ## Financial summary (USD million, except per-share data)
 
-| Project | 2026Q3 | 2025Q3 | Year-on-year | First three quarters of 2026 |
+| Metric | 2026Q3 | 2025Q3 | Year-on-year | First three quarters of 2026 |
 |---|---|---|---|---|
 | Operating profit | 12,705 | 13,485 | -5.8% | — |
 | GAAP net profit | 22,112 | 30,796 | -28.2% | 57,890 |

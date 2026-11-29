@@ -10,7 +10,7 @@ Data source: AMD 2026Q2 earnings release (after market close on 2026/08/04) and 
 
 ## Key income statement items (USD million, GAAP)
 
-| Project | 2026Q2 | 2025Q2 | YoY |
+| Metric | 2026Q2 | 2025Q2 | YoY |
 |---|---|---|---|
 | Revenue | 11,536 | 7,685 | +50.1% |
 | Gross profit | 6,463 | 3,319 | +94.7% |
@@ -37,7 +37,7 @@ Data source: AMD 2026Q2 earnings release (after market close on 2026/08/04) and 
 
 ## Cash flow and balance sheet (USD million, rough estimate)
 
-| Project | 2026Q2 | Basis of presentation |
+| Metric | 2026Q2 | Basis of presentation |
 |---|---|---|
 | Operating cash flow | Approximately 3,000 | Net profit of 2,297 plus depreciation and amortisation of roughly RMB 0.8bn, on a rough estimate |
 | Capital expenditure | 808 | The company disclosed, with the market expecting 299 |

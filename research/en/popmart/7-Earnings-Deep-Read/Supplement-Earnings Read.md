@@ -10,7 +10,7 @@ Data sources: Pop Mart 2026 interim results announcement (2026/08/20); BT Financ
 
 ## Key income statement lines (RMB 100 million)
 
-| Project | 2026H1 | 2025H1 | YoY/Change |
+| Metric | 2026H1 | 2025H1 | YoY/Change |
 |---|---|---|---|
 | Operating revenue | 171.73 | 138.72 | +23.8% |
 | Gross profit (calculated) | 119.70 | 97.52 | +22.7% |
@@ -39,7 +39,7 @@ Data sources: Pop Mart 2026 interim results announcement (2026/08/20); BT Financ
 
 ## Cash and balance sheet (RMB billion)
 
-| Project | 2026/06/30 | 2025/12/31 | Explanation |
+| Metric | 2026/06/30 | 2025/12/31 | Explanation |
 |---|---|---|---|
 | Cash and cash equivalents | 124.4 | 137.8 | Reduced by RMB 1.34 billion |
 | Bank borrowings | 0 | 0 | Zero interest-bearing debt |

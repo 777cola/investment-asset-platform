@@ -39,7 +39,7 @@ All figures are sourced from Meituan's 2026Q2 and interim results announcement (
 
 ## Cash flow and balance sheet (RMB 100 million)
 
-| Project | 2026/06/30 | 31 December 2025 or full-year 2025 | How to read |
+| Metric | 2026/06/30 | 31 December 2025 or full-year 2025 | How to read |
 |---|---|---|---|
 | Net cash flow from operating activities | +97 (Q2 single quarter) | -138.15 (full-year 2025) | Converted to formal status; collect first, pay later |
 | Net cash flows from financing activities | — | +212.43 (full-year 2025) | Covering the cash flow gap through financing |
@@ -102,7 +102,7 @@ Third, merchant services revenue growth. Q2 was only +4.0%; a turn negative woul
 
 - Meituan 2026 interim results: announcement published on the evening of 2026/08/28
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
-- Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
+- Guandian Net, "Guandian Live: Meituan Revenue Grows 10.1% but Still Posts a Loss as 'Subsidy War' Persists" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
 - Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
-- Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX
+- Total share capital is 6.175 billion shares, based on issued share capital as disclosed by HKEX

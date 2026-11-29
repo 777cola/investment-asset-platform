@@ -10,7 +10,7 @@ Financial data is sourced from Micron's FY26Q3 earnings release and conference c
 
 ## Quarterly income statement progression (USD million, FY26)
 
-| Project | FY26Q1 | FY26Q2 | FY26Q3 | FY26Q4 guidance |
+| Metric | FY26Q1 | FY26Q2 | FY26Q3 | FY26Q4 guidance |
 |---|---|---|---|---|
 | Revenue | 13,640 | 23,860 | 41,456 | 49,000—51,000 |
 | QoQ | +21% | +75% | +73.8% | +18%—+23% |
@@ -35,7 +35,7 @@ Financial data is sourced from Micron's FY26Q3 earnings release and conference c
 
 ## Cash flow and balance sheet (USD million)
 
-| Project | FY26Q3 | FY26Q2 | Note |
+| Metric | FY26Q3 | FY26Q2 | Note |
 |---|---|---|---|
 | Operating cash flow | 25,388 | 11,900 | Same period last year 4,610 |
 | Net capital expenditure | 7,084 | — | Accounts for 17% of revenue |

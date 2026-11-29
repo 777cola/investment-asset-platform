@@ -10,7 +10,7 @@ All financial data is sourced from JD.com's Q2 and interim 2026 results announce
 
 ## Key income statement items (RMB billion)
 
-| Project | 2026Q2 | 2025Q2 | Year-on-year |
+| Metric | 2026Q2 | 2025Q2 | Year-on-year |
 |---|---|---|---|
 | Total revenue | 3,464 | 3,567 | -2.9% |
 | Merchandise revenue | 2,671 | 2,823 | -5.4% |
@@ -27,7 +27,7 @@ All financial data is sourced from JD.com's Q2 and interim 2026 results announce
 
 ## Segment and expenses (RMB 100 million)
 
-| Project | 2026Q2 | Year-on-year | Note |
+| Metric | 2026Q2 | Year-on-year | Note |
 |---|---|---|---|
 | JD Retail revenue | 2,954 | -4.7% | Operating profit RMB 13.5 billion, margin 4.6% (+0.1pct) |
 | JD Logistics revenue | 641 | +24.3% | Operating profit RMB 226 million, margin 3.5% |

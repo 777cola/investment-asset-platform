@@ -18,7 +18,7 @@ This report does not constitute investment advice.
 
 ## Earnings forecast (KRW trillion, EPS in KRW)
 
-| Project | 2025A | 2026E | 2027E | 2026E YoY |
+| Metric | 2025A | 2026E | 2027E | 2026E YoY |
 |---|---|---|---|---|
 | Operating revenue | Approximately 310 | 685 | 720 | +121% |
 | Operating profit | Approximately 33 | 345 | 425 | +945% |

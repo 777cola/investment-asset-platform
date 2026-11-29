@@ -10,7 +10,7 @@ Point-in-time research as of November 2, 2026; all data reflect information publ
 
 ## Financial summary (USD million, except per-share data)
 
-| Project | 2026Q3 | Year-on-year | 2026E | 2027E |
+| Metric | 2026Q3 | Year-on-year | 2026E | 2027E |
 |---|---|---|---|---|
 | Operating revenue | 64,601 | +26.1% | 256,200 | 294,600 |
 | Advertising revenue | 63,060 | +26.0% | 249,800 | 287,300 |
