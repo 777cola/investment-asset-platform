@@ -2,7 +2,7 @@
 
 - Research date：2026/08/31
 - Price：220.78 USD
-- Market cap：Approximately USD 5.33 trillion (24.15 billion shares)
+- Market cap：approx. USD 5.33 trillion (24.15 billion shares)
 
 ## Notes
 

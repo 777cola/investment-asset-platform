@@ -2,7 +2,7 @@
 
 - Research date：2026/08/14
 - Price：440.0 HKD
-- Market cap：Approximately HKD 4.01 trillion
+- Market cap：approx. HKD 4.01 trillion
 
 ## Notes
 

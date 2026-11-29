@@ -2,7 +2,7 @@
 
 - Research date：2026/08/28
 - Price：77.5 HKD
-- Market cap：Approximately HKD 478.6 billion (6.175 billion shares)
+- Market cap：approx. HKD 478.6 billion (6.175 billion shares)
 
 ## Notes
 
@@ -66,7 +66,7 @@ Conflating the two leads to the conclusion "Meituan is inferior to Moutai"—cor
 
 - Meituan 2026 interim results: announcement published on the evening of 2026/08/28
 - Sohu Finance/Daju Finance, "Food-delivery War Fizzles Out as Meituan Returns to Quarterly Profit" (2026/08/28)
-- Guandian Net, "Guandian Live: 'Subsidy War' Persists as Meituan Revenue Grows 10.1% but Still Posts a Loss" (2026/08/29)
+- Guandian Net, "Guandian Live: Meituan Revenue Grows 10.1% but Still Posts a Loss as 'Subsidy War' Persists" (2026/08/29)
 - Jiemian News, "The Food-Delivery War: What Has Meituan Lost?" (June 2026, incorporating Goldman Sachs' March 2026 share estimates)
 - Share price vs 52-week range: daily data as of the August 28, 2026 close (52-week high HKD 106.3, low HKD 64.25)
-- Total share capital of 6.175 billion shares, based on issued share capital as disclosed by HKEX
+- Total share capital is 6.175 billion shares, based on issued share capital as disclosed by HKEX

@@ -2,7 +2,7 @@
 
 - Research date：2026/11/28
 - Price：67.85 HKD
-- Market cap：Approximately HKD 419 billion (6.175 billion shares)
+- Market cap：approx. HKD 419 billion (6.175 billion shares)
 
 ## Notes
 

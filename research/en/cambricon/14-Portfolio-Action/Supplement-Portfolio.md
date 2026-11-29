@@ -2,7 +2,7 @@
 
 - Research date：2026/08/17
 - Price：1156.0 CNY
-- Market cap：Approximately RMB 727.1 billion
+- Market cap：approx. RMB 727.1 billion
 
 ## Notes
 
