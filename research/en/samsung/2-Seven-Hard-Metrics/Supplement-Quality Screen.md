@@ -2,7 +2,7 @@
 
 - Research date：2026/09/21
 - Price：275000.0 KRW
-- Market cap：About KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
+- Market cap：approx. KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
 
 ## Notes
 
@@ -12,7 +12,7 @@ Metric definitions: ROE = annualised H1 net profit of KRW 237.4 trillion ÷ net 
 
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
-| ROE | About 24% (annualised net profit of 237.4 trillion ÷ net assets of roughly 996 trillion) | ≥15% | Through |
+| ROE | approx. 24% (annualised net profit of 237.4 trillion ÷ net assets of roughly 996 trillion) | ≥15% | Through |
 | Gross margin | 69.6% (34.2% in Q2 2025) | ≥40% | Through |
 | Net margin | 41.8% (net profit RMB 7.162 trillion) | ≥10% | Passed |
 | Net debt/equity | Net cash (no net interest-bearing debt) | ≤0 | Through |

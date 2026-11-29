@@ -2,7 +2,7 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
+- Market cap：approx. USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
@@ -17,7 +17,7 @@ Research record as of 25 September 2026; all data reflect information publicly a
 | Gross margin | −9% (including inventory impairment) | 22.4% | 40.4% | 80% | 88% |
 | Net profit | -5,830 | 778 | 8,500 | 83,000 | 188,000 |
 | EPS (USD) | -5.34 | 0.70 | 7.60 | 73 | 166 |
-| Capital expenditure | 7,700 | 8,100 | Approximately 13,000 | 27,000 | >40,000 |
+| Capital expenditure | 7,700 | 8,100 | approx. 13,000 | 27,000 | >40,000 |
 
 > FY23–FY25 are company-reported. FY26E is our rough calculation: Q1 RMB 13.64 billion + Q2 RMB 23.86 billion + Q3 RMB 41.46 billion + the RMB 50 billion midpoint of Q4 guidance. FY27E EPS of USD 166 is late-September consensus, derived from a market cap of RMB 1.22 trillion ÷ 6.5x and in line with sell-side estimates of USD 166–169. Revenue of RMB 249 billion and net profit of RMB 188 billion are our rough calculations, derived from an 88% gross margin and 75% net margin, not company guidance.
 
@@ -28,10 +28,10 @@ Research record as of 25 September 2026; all data reflect information publicly a
 | Bear case (supply catches up, EPS 80) | USD 400 | 5.0x FY27E | -63% |
 | Neutral (still out of stock, EPS 166) | USD 1,120 | 6.7x FY27E | +3% |
 | Base case: over half of 2026 output is locked in under long-term agreements, supporting EPS of 180 | USD 1,620 | 9.0x FY27E | +50% |
-| Citi（9/22） | USD 1,300 | — | +20% |
+| Citi (9/22)  | USD 1,300 | — | +20% |
 | Wells Fargo (September 22, downgrade) | USD 1,400 | — | +29% |
-| BofA（9/25） | USD 1,550 | — | +43% |
-| UBS（9/24，2029E 8x） | USD 1,625 | — | +50% |
+| BofA (9/25)  | USD 1,550 | — | +43% |
+| UBS (9/24, 2029E 8x)  | USD 1,625 | — | +50% |
 
 > Current price USD 1,082.28 (close on 2026/09/25). Sell-side targets are drawn from public reports published in late September; all sit under Buy/Overweight ratings and do not represent my own view.
 

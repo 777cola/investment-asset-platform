@@ -2,7 +2,7 @@
 
 - Research date：2026/11/13
 - Price：78.97 USD
-- Market cap：About USD 112.4 billion
+- Market cap：approx. USD 112.4 billion
 
 ## Notes
 
@@ -28,10 +28,10 @@ The moat score is a subjective rating under this framework, consistent with "Sta
 | Company | Market cap (early November 2026) | Latest quarterly revenue growth | Operating margin | Core advantages | Threat level |
 |---|---|---|---|---|---|
 | Pinduoduo | USD 112.4 billion | +8% (advertising +3.5%) | 24.7% | White-label supply chain, rock-bottom pricing | — |
-| Alibaba | About USD 235 billion | +9% (June 2026 quarter) | 5.6% | Brand merchants, payments, AI cloud | Mid |
-| JD.com | About USD 37.5 billion | −2.9%（2026Q2） | Approximately 2.5% | In-house operations and fulfillment speed | Low |
+| Alibaba | approx. USD 235 billion | +9% (June 2026 quarter) | 5.6% | Brand merchants, payments, AI cloud | Mid |
+| JD.com | approx. USD 37.5 billion | −2.9% (2026Q2)  | approx. 2.5% | In-house operations and fulfillment speed | Low |
 | Douyin e-commerce | Not listed | Not disclosed (GMV share about 10%) | Not disclosed | Content and traffic, interest-based recommendations | High |
-| Amazon | About USD 2.88 trillion | Not checked one by one | Not disclosed | Global logistics network, Prime | Low (indirect overseas) |
+| Amazon | approx. USD 2.88 trillion | Not checked one by one | Not disclosed | Global logistics network, Prime | Low (indirect overseas) |
 
 > Market cap basis: PDD 78.97 × 1.423 billion ADS; Alibaba 249 million shares × USD 94.38; JD.com 134.5 million shares × USD 27.91; Amazon 1.081 billion shares × about USD 266. All converted at the November 13, 2026 closing price. Operating margin = operating profit ÷ revenue.
 

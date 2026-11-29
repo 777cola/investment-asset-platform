@@ -39,9 +39,9 @@ Moat score is on a subjective 10-point scale. Reported 2026Q2 figures: WeChat MA
 |---|---|---|---|---|
 | Tencent | Social + gaming + advertising + payments | +11% | 57.8% | 12.3x forward, historically low |
 | ByteDance (unlisted) | Short video + advertising + e-commerce + Doubao | Double-digit (undisclosed) | Not disclosed | Primary-market pricing, opaque valuation |
-| Alibaba | E-commerce + cloud | Single-digit to low-double-digit | About 40% | 12.5x forward, cloud re-rating in progress |
-| NetEase | Gaming + Music | Single digits | Approximately 60% | 12x forward, high dividend payout |
-| Meituan | Local life services | Under pressure | About 30% | PS 0.8x, earnings unpredictable |
+| Alibaba | E-commerce + cloud | Single-digit to low-double-digit | approx. 40% | 12.5x forward, cloud re-rating in progress |
+| NetEase | Gaming + Music | Single digits | approx. 60% | 12x forward, high dividend payout |
+| Meituan | Local life services | Under pressure | approx. 30% | PS 0.8x, earnings unpredictable |
 | Kuaishou | Short video + livestreaming + Kling | +1.4% | 51.6% | 10–13x, slowest growth |
 
 > Tencent is on a 2026Q2 reported basis. Kuaishou's 2026Q2 revenue of RMB 35.535 billion, +1.4%, and gross margin of 51.6% are taken from its results announcement; all other figures are range estimates drawn from public reports and Citi's 6/28 forward P/E basis.

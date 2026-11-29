@@ -14,7 +14,7 @@ Core data: revenue RMB 276.917 billion (+54.8%), net profit attributable to shar
 |---|---|---|---|
 | Operating revenue | RMB 276.92 billion | RMB 178.86 billion | +54.8% |
 | Net profit attributable to shareholders | RMB 43.28 billion | RMB 30.49 billion | +42.0% |
-| Consolidated gross margin | 23.93% | Approximately 25.0% | -1.07pct |
+| Consolidated gross margin | 23.93% | approx. 25.0% | -1.07pct |
 | Net margin | 15.6% | 17.0% | -1.4pct |
 | Power battery revenue | RMB 192.13 billion | RMB 131.58 billion | +46.0% |
 | Energy storage battery revenue | RMB 53.26 billion | RMB 28.4 billion | +87.5% |

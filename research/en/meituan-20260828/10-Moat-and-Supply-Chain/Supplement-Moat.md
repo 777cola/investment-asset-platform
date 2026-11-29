@@ -14,7 +14,7 @@ The moat score is a subjective rating in this report. It rests on working-paper 
 |---|---|---|---|
 | Network density (fulfillment) | 9/10 | Roughly 6 million riders across 2,800 counties and urban districts, minute-level dispatch and the lowest per-order cost in the industry | Strong: physical assets require a decade to build |
 | Cost advantage | 8/10 | Delivery services revenue reached RMB 26.78 billion, up 13.1%, driven by density rather than pricing, while the new initiatives loss ratio narrowed to 5.3% | Moderately strong: vulnerable to subsidy erosion |
-| Merchant ecosystem | 7/10 | About 8 million active merchants, though dine-in-focused small and mid-sized restaurants are losing traffic to Douyin | Merchant services revenue grew just 4.0% |
+| Merchant ecosystem | 7/10 | approx. 8 million active merchants, though dine-in-focused small and mid-sized restaurants are losing traffic to Douyin | Merchant services revenue grew just 4.0% |
 | Brand | 6/10 | "Order takeout on Meituan" still holds, but the sub-RMB 30 price band has been trained to "use whoever is cheaper" | Moderately weak: a price war would dilute |
 | Switching costs | 5/10 | Switching platforms requires users to download only one app, and merchants routinely list on multiple platforms | Weak: almost none |
 | Licensing and compliance | 4/10 | Food delivery needs no licence, which is both a strength and a weakness: no entry barrier protects it | Weak: regulation adds cost but not barriers |
@@ -25,9 +25,9 @@ The moat score is a subjective rating in this report. It rests on working-paper 
 
 | Players | Order volume share | Core strengths | Core weakness | Latest quarter |
 |---|---|---|---|---|
-| Meituan | Approximately 51% | Fulfilment density, merchant supply, high-ticket full-service dining | Margins compressed by subsidies; overseas expansion burns cash | Core local commerce operating profit RMB 5.67 billion |
-| Taobao Shangou | About 42% | Meituan’s 800 million main-site traffic, Ele.me’s delivery capacity and e-commerce profit available for subsidies | Cost per order exceeds Meituan's, with massive losses | Instant retail revenue RMB 53.3 billion, +45% |
-| JD.com | Approximately 7% | Quality mindshare, Dada capacity, full-time rider compliance leadership | Few merchants, low order volume, heavy losses | New business segment posts quarterly loss of about RMB 9.85 billion |
+| Meituan | approx. 51% | Fulfilment density, merchant supply, high-ticket full-service dining | Margins compressed by subsidies; overseas expansion burns cash | Core local commerce operating profit RMB 5.67 billion |
+| Taobao Shangou | approx. 42% | Meituan's 800 million main-site traffic, Ele.me's delivery capacity and e-commerce profit available for subsidies | Cost per order exceeds Meituan's, with massive losses | Instant retail revenue RMB 53.3 billion, +45% |
+| JD.com | approx. 7% | Quality mindshare, Dada capacity, full-time rider compliance leadership | Few merchants, low order volume, heavy losses | New business segment posts quarterly loss of about RMB 9.85 billion |
 | Douyin (in-store) | In-store GTV above RMB 800 billion | Content seeding, low commissions, low traffic costs | No delivery capability, no food delivery business | — |
 
 > The share figures are Goldman Sachs estimates based on order volume as of March 2026, alongside media estimates based on revenue as of August 2026; the two are not directly comparable. Douyin's in-store GTV is drawn from media reports in May 2026, and JD.com's new-business loss is on the basis of its Q2 2026 financial report.

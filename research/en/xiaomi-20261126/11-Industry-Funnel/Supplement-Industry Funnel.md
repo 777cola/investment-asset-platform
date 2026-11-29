@@ -12,12 +12,12 @@ Market caps are approximate as of late November 2026; P/E and ROE are indicative
 
 | The company | Market cap | Latest quarterly revenue growth | Gross margin | PE | ROE | Determination |
 |---|---|---|---|---|---|---|
-| Xiaomi Corporation | About HKD 685 billion | -5.2% | 20.2% | Approximately 32x (annualized) | Approximately 7.5% | Final selection (watchlist) |
-| Apple | About USD 4 trillion | +6% | Approximately 46% | Approximately 33x | Approximately 140% | Eliminated: same valuation, gross margin twice as high |
-| Samsung Electronics | Approximately KRW 500 trillion | +8% | About 32% | Approximately 12x | Approximately 9% | Memory-cycle beneficiary, not a competitor to Xiaomi |
-| BYD | Around RMB 800 billion | +5% | Approximately 18% | Approximately 22x | Approximately 18% | Eliminate: pure automakers, no ecosystem premium |
-| Li Auto | About HKD 180 billion | -10% | Approximately 19% | Approximately 15x | Approximately 8% | Single-category players have been eliminated, and the EREV segment faces direct pressure from Pengcheng |
-| Transsion Holdings | Approximately RMB 80 billion | -8% | Approximately 21% | Around 14x | Approximately 15% | Eliminated: no high-end, no automotive, no ecosystem |
+| Xiaomi Corporation | approx. HKD 685 billion | -5.2% | 20.2% | approx. 32x (annualized) | approx. 7.5% | Final selection (watchlist) |
+| Apple | approx. USD 4 trillion | +6% | approx. 46% | approx. 33x | approx. 140% | Eliminated: same valuation, gross margin twice as high |
+| Samsung Electronics | approx. KRW 500 trillion | +8% | approx. 32% | approx. 12x | approx. 9% | Memory-cycle beneficiary, not a competitor to Xiaomi |
+| BYD | Around RMB 800 billion | +5% | approx. 18% | approx. 22x | approx. 18% | Eliminate: pure automakers, no ecosystem premium |
+| Li Auto | approx. HKD 180 billion | -10% | approx. 19% | approx. 15x | approx. 8% | Single-category players have been eliminated, and the EREV segment faces direct pressure from Pengcheng |
+| Transsion Holdings | approx. RMB 80 billion | -8% | approx. 21% | Around 14x | approx. 15% | Eliminated: no high-end, no automotive, no ecosystem |
 
 > Market caps are approximate as of late November 2026 and serve only to rank the companies, not as precise citations. Growth and gross margin are for each company's latest reported quarter. P/E is trailing 12-month or annualised, with Samsung and BYD calculated on local-currency market caps; ROE is approximate and annualised. Xiaomi's P/E is based on annualised Q3 adjusted net profit.
 

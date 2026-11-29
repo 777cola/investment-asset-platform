@@ -16,9 +16,9 @@ Value distribution ratios are industry-level estimates, not company disclosures:
 | HBM and memory | SK hynix, Samsung, Micron | 2026 contract pricing surges; HBM supply stays tight through 2027 | Strong (three-player oligopoly) |
 | Networking and optical modules | Broadcom, Zhongji Innolight | 800G/1.6T optical module gross margin 30%–40% | Moderately strong (fast technology iteration) |
 | Power equipment and liquid cooling | Vertiv, Delta, gas turbine manufacturers | Transformer and grid-connection equipment lead times: 2–3 years | Strong (supply bottleneck) |
-| Data center construction and operations (neocloud) | CoreWeave、Nebius、Crusoe、IREN | Adjusted EBITDA 62%, GAAP operating margin 5.7% | Weak (product homogeneity) |
+| Data center construction and operations (neocloud) | CoreWeave, Nebius, Crusoe, IREN | Adjusted EBITDA 62%, GAAP operating margin 5.7% | Weak (product homogeneity) |
 | Hyperscaler self-build | Microsoft, Amazon, Google, Oracle | Cost of capital 4%–5%, captive customers and grid | Strong (buy-side + in-house capability) |
-| AI models and applications | OpenAI、Anthropic、Meta、xAI | Paying cash for compute, revenue model still unproven | Medium (multiple suppliers available) |
+| AI models and applications | OpenAI, Anthropic, Meta, xAI | Paying cash for compute, revenue model still unproven | Medium (multiple suppliers available) |
 
 > Gross margin and valuation figures are public-report magnitudes rather than precise financial-statement numbers. NVIDIA reported FY2027Q3 revenue of USD 115.8 billion, up 103% YoY, on 2026/11/17.
 

@@ -2,7 +2,7 @@
 
 - Research date：2026/10/05
 - Price：189.4 USD
-- Market cap：About USD 456 billion
+- Market cap：approx. USD 456 billion
 
 ## Notes
 
@@ -12,11 +12,11 @@
 
 | Segment | Representative companies | Gross margin | Bargaining power | Share of value |
 |---|---|---|---|---|
-| Compute and cloud | AWS、Azure、GCP | 35%–65% | Strong (but weak with large customers) | About 30% |
-| Data infrastructure | Databricks、Snowflake | 65%–75% | Strong (card data entry point) | Approximately 20% |
-| Ontology and decision layer | Palantir、C3.ai | 60%–80% | Strong (card business semantics) | Approximately 25% |
-| Application and consulting delivery | Booz Allen, Accenture, Deloitte | 15%–25% | Weak (quoted per person-day) | Approximately 20% |
-| End user | Government, manufacturing, healthcare, energy | — | Diversification | Approximately 5% |
+| Compute and cloud | AWS, Azure, GCP | 35%–65% | Strong (but weak with large customers) | approx. 30% |
+| Data infrastructure | Databricks, Snowflake | 65%–75% | Strong (card data entry point) | approx. 20% |
+| Ontology and decision layer | Palantir, C3.ai | 60%–80% | Strong (card business semantics) | approx. 25% |
+| Application and consulting delivery | Booz Allen, Accenture, Deloitte | 15%–25% | Weak (quoted per person-day) | approx. 20% |
+| End user | Government, manufacturing, healthcare, energy | — | Diversification | approx. 5% |
 
 > Gross margin ranges by segment are indicative, drawn from public filings and industry reports (September–October 2026). "Share of value" is this report's rough estimate of each segment's relative share of global revenue scale, not a precise statistic.
 

@@ -2,7 +2,7 @@
 
 - Research date：2026/10/05
 - Price：189.4 USD
-- Market cap：About USD 456 billion
+- Market cap：approx. USD 456 billion
 
 ## Notes
 
@@ -12,7 +12,7 @@ Calculation: (1) the ~80% gross margin is the range disclosed on the company's b
 
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
-| Gross margin | Approximately 80% (Q2 basis) | ≥60% | Through |
+| Gross margin | approx. 80% (Q2 basis) | ≥60% | Through |
 | Operating margin | 47.1% (GAAP, USD 91.2 million ÷ USD 193.5 million) | ≥15% | Through |
 | Net margin | 54.9% (RMB 1.062 billion ÷ RMB 1.935 billion, including interest income) | ≥10% | Through |
 | Revenue growth | +93% (YoY, Q2) | ≥10% | Through |

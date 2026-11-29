@@ -12,9 +12,9 @@ Reporting period: Q3 FY2026 (July–September 2026), released after market close
 
 | Metric | 2026Q1 | 2026Q2 | 2026Q3 | Q3 YoY |
 |---|---|---|---|---|
-| Revenue | Approximately 1,820 (back-calculated) | Approximately 2,580 (back-solved) | 3,661 | +168% |
+| Revenue | approx. 1,820 (back-calculated) | approx. 2,580 (back-solved) | 3,661 | +168% |
 | Adjusted EBITDA | — | — | 2,256 | Profit margin 62% |
-| Adjusted operating profit | — | Approximately 129 (back-solved from a 5.0% margin) | 379 | +75% |
+| Adjusted operating profit | — | approx. 129 (back-solved from a 5.0% margin) | 379 | +75% |
 | Adjusted operating margin | — | 5.0% | 10.4% | -5.5pct |
 | GAAP operating profit | Negative value | Negative value | 207 | Turned positive for the first time |
 | Net interest expense | — | — | 846 | Close to 3x |
@@ -27,9 +27,9 @@ Reporting period: Q3 FY2026 (July–September 2026), released after market close
 
 | Indicator | End of Q2 2026 | End of Q3 2026 | Change |
 |---|---|---|---|
-| Contracted power capacity | Approximately 3.7GW (estimated) | 4.6GW | +900MW in a single quarter |
-| Capacity in operation | Approximately 1.5GW (estimated) | 1.7GW | +200MW in a single quarter |
-| In operation / contracted | Approximately 41% | 37% | Decline (signings faster than commissioning) |
+| Contracted power capacity | approx. 3.7GW (estimated) | 4.6GW | +900MW in a single quarter |
+| Capacity in operation | approx. 1.5GW (estimated) | 1.7GW | +200MW in a single quarter |
+| In operation / contracted | approx. 41% | 37% | Decline (signings faster than commissioning) |
 | Contract order backlog | USD 104 billion | USD 132.5 billion | +28.5 billion |
 | Revenue share of the top two customers | — | 54% | Highly concentrated |
 | Customer prepayments (increase this quarter) | — | USD 2.127 billion | Exceeds total operating cash flow |

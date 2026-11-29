@@ -2,7 +2,7 @@
 
 - Research date：2026/11/13
 - Price：78.97 USD
-- Market cap：About USD 112.4 billion
+- Market cap：approx. USD 112.4 billion
 
 ## Notes
 
@@ -12,8 +12,8 @@ Shareholding: Huang Zheng ~26% (43.3% before his 2020 share donation and transfe
 
 | Name | Position | Shareholding | Compensation | CV |
 |---|---|---|---|---|
-| Huang Zheng | Founder; former CEO (stepped down July 2020); former chairman (stepped down March 2021) | Approximately 26%, including super-voting rights | Token cash compensation, primarily equity-based | A Zhejiang University computer science degree, an MS in CS from Wisconsin-Madison and a spell at Google from 2004 to 2007 preceded the founding of Ouku, Leqi and Xunmeng; in 2015 he merged Pinhaohuo with Pinduoduo |
-| Chen Lei | Chairman and CEO | Approximately 3% | Not disclosed on an individual basis | Tsinghua computer science; PhD in CS from UW-Madison; Google/Yahoo background; joined in 2016 as CTO, became CEO in July 2020 |
+| Huang Zheng | Founder; former CEO (stepped down July 2020); former chairman (stepped down March 2021) | approx. 26%, including super-voting rights | Token cash compensation, primarily equity-based | A Zhejiang University computer science degree, an MS in CS from Wisconsin-Madison and a spell at Google from 2004 to 2007 preceded the founding of Ouku, Leqi and Xunmeng; in 2015 he merged Pinhaohuo with Pinduoduo |
+| Chen Lei | Chairman and CEO | approx. 3% | Not disclosed on an individual basis | Tsinghua computer science; PhD in CS from UW-Madison; Google/Yahoo background; joined in 2016 as CTO, became CEO in July 2020 |
 | Zhao Jiazhen | Co-CEO (since April 2023) | Less than 1% | Not disclosed on an individual basis | A Pinduoduo veteran of the agriculture and supply chain function since the early days, and a manager developed internally |
 | Liu Jun | Vice President of Finance | Less than 1% | Not disclosed on an individual basis | He has overseen finance since 2018, though the company has never disclosed a CFO role externally |
 
@@ -23,7 +23,7 @@ Shareholding: Huang Zheng ~26% (43.3% before his 2020 share donation and transfe
 
 | Time | Action | Scale | Valuation |
 |---|---|---|---|
-| 2018/7 | Nasdaq IPO priced at USD 19/ADS | About USD 1.6 billion | Good timing, restrained financing |
+| 2018/7 | Nasdaq IPO priced at USD 19/ADS | approx. USD 1.6 billion | Good timing, restrained financing |
 | 2020 | Investment in Duoduo Maicai and the community group-buying war | Cumulative RMB tens of billions | Held the line, but no second growth engine |
 | 2022/9 | Temu launches in North America | Cumulative investment of several billion US dollars | The strategy is right: it is the only business still growing at a double-digit rate today |
 | 2025 | "RMB 100bn Support": merchant relief and supply-side subsidies | Full-year net profit down 12% YoY | Spend on the ecosystem, sacrificing near-term profit |

@@ -2,7 +2,7 @@
 
 - Research date：2026/09/18
 - Price：925.236 CNY
-- Market cap：About RMB 1.09 trillion
+- Market cap：approx. RMB 1.09 trillion
 
 ## Notes
 
@@ -14,7 +14,7 @@ Data sources: the company's 2026 interim report (disclosed 2026/08/21), 2025 ann
 |---|---|---|---|
 | Operating revenue | 417.78 | 147.89 | +182.5% |
 | Optical communication transceiver module revenue | 413.55 | 144.32 | +186.6% |
-| Gross profit (rough estimate) | Approximately 193.8 | Approximately 59.3 | Approximately +227% |
+| Gross profit (rough estimate) | approx. 193.8 | approx. 59.3 | approx. +227% |
 | R&D expenses | 11.53 | 5.86 | +96.9% |
 | G&A expenses | 7.67 | 2.91 | +164% |
 | Net profit attributable to shareholders | 136.51 | 39.95 | +241.7% |
@@ -29,10 +29,10 @@ Data sources: the company's 2026 interim report (disclosed 2026/08/21), 2025 ann
 |---|---|---|---|
 | Cash flow from operating activities | 18.00 | 108.96 (full year) | −44.08% (YoY) |
 | Cash and cash equivalents | 63.97 | 109.87 | −45.92 |
-| Accounts receivable | 150.01 | 62.77 | +87.24（+138.98%） |
-| Inventory | 198.26 | 126.81 | +71.45（+56.34%） |
-| Construction in progress | 37.07 | 14.22 | +22.85（+160.7%） |
-| Long-term payables | Approximately 50.6 | ~9.0 (backed out from end-Q1) | +41.6 (vs. end-Q1) |
+| Accounts receivable | 150.01 | 62.77 | +87.24 (+138.98%)  |
+| Inventory | 198.26 | 126.81 | +71.45 (+56.34%)  |
+| Construction in progress | 37.07 | 14.22 | +22.85 (+160.7%)  |
+| Long-term payables | approx. 50.6 | ~9.0 (backed out from end-Q1) | +41.6 (vs. end-Q1) |
 | Total assets | 689.42 | 452.89 | +52.23% |
 | Net assets attributable to shareholders of the parent company | 398.59 | 297.65 | +33.91% |
 | Goodwill | 19.39 | 19.39 | Unchanged |

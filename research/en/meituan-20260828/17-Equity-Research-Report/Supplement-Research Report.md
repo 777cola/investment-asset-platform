@@ -16,7 +16,7 @@ Data sources: Meituan 2025 annual results announcement (2026/03/26), 2026Q1 resu
 | Year-on-year | — | +8.1% | +10.1% | +14.4% |
 | Operating profit | 451 | -170 | -37.8 | 26.9 |
 | Net profit | 358 | -233.55 | -46.7 | 21.55 |
-| Adjusted net profit | — | — | Approximately -24.4 | 25.24 |
+| Adjusted net profit | — | — | approx. -24.4 | 25.24 |
 | Operating cash flow | 571.47 | -138.15 | — | +97 |
 | Core local commerce operating profit | — | -69 | 36.4 | 56.7 |
 | New business operating profit | — | — | -38.6 | -17.4 |

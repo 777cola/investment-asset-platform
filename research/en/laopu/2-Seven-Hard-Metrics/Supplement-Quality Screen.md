@@ -2,7 +2,7 @@
 
 - Research date：2026/10/09
 - Price：337.0 HKD
-- Market cap：About HKD 59.6 billion
+- Market cap：approx. HKD 59.6 billion
 
 ## Notes
 
@@ -12,12 +12,12 @@ Data sources: 2026 interim results announcement and interim report (inventory RM
 
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
-| ROE (2025) | Approximately 55%–65% (rough estimate) | >15% | Above |
+| ROE (2025) | approx. 55%–65% (rough estimate) | >15% | Above |
 | Gross margin (2026H1) | 41.3% | >35% | Past |
 | Net margin (2026H1) | 21.5% | >10% | Over |
-| Operating cash flow / net profit | 47%（20.08 / 42.67） | >80% | However |
-| Free cash flow covers dividend payments | Approximately 0.6x (rough calculation: 18 / 31.85) | >1.0x | However |
-| Debt-to-asset ratio (2026/06) | About 51% (rough estimate, including contract liabilities) | <60% | Pass (edge) |
+| Operating cash flow / net profit | 47% (20.08 / 42.67)  | >80% | However |
+| Free cash flow covers dividend payments | approx. 0.6x (rough calculation: 18 / 31.85) | >1.0x | However |
+| Debt-to-asset ratio (2026/06) | approx. 51% (rough estimate, including contract liabilities) | <60% | Pass (edge) |
 | Revenue growth (2026H1) | +60.3% (already turned negative in Q2 alone) | >10% | Passed (superficial) |
 
 > Basis: ROE = 2025 net profit of RMB 4.90 billion / estimated average equity (rough calculation). Free cash flow = operating cash flow of RMB 2.008 billion − capex; the company does not disclose capex separately, so we assume roughly RMB 200 million for store renovations and workshop investment. The debt-to-asset ratio is a rough estimate based on inventory and interest-bearing debt; the interim report summary does not include a full balance sheet, so we treat this as a range-based judgment.

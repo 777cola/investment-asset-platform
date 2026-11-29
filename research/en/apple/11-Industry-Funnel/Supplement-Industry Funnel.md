@@ -2,7 +2,7 @@
 
 - Research date：2026/08/03
 - Price：303.42 USD
-- Market cap：About USD 4.41 trillion
+- Market cap：approx. USD 4.41 trillion
 
 ## Notes
 
@@ -12,12 +12,12 @@ Peer market caps and P/E are approximate public quotes as of end-July 2026. Fisc
 
 | The company | Market cap | Revenue growth | Gross margin | PE | ROE |
 |---|---|---|---|---|---|
-| Apple | USD 4.41 trillion | +16.4% | 50.1% | 34x（TTM） | Above 200% (distorted by buybacks) |
-| Samsung Electronics | About USD 1.1 trillion | +12% | Approximately 35% | Approximately 7.5x | Approximately 12% |
-| Xiaomi | About HKD 800 billion | +18% | 19.8% | Around 20x (28x for 2026E) | Approximately 13% |
-| Sony | About USD 160 billion | +5% | About 30% | Approximately 18x | Approximately 14% |
-| Google | About USD 3.4 trillion | +13% | About 58% | Approximately 21x | About 30% |
-| Hon Hai | About TWD 3.4 trillion | +20% | 6.1% | Approximately 12.6x | Approximately 11% |
+| Apple | USD 4.41 trillion | +16.4% | 50.1% | 34x (TTM)  | Above 200% (distorted by buybacks) |
+| Samsung Electronics | approx. USD 1.1 trillion | +12% | approx. 35% | approx. 7.5x | approx. 12% |
+| Xiaomi | approx. HKD 800 billion | +18% | 19.8% | Around 20x (28x for 2026E) | approx. 13% |
+| Sony | approx. USD 160 billion | +5% | approx. 30% | approx. 18x | approx. 14% |
+| Google | approx. USD 3.4 trillion | +13% | approx. 58% | approx. 21x | approx. 30% |
+| Hon Hai | approx. TWD 3.4 trillion | +20% | 6.1% | approx. 12.6x | approx. 11% |
 
 > Fiscal year-ends and reporting currencies vary across the peer group. Market caps are converted from approximate public quotes at end-July 2026 and were not marked daily; growth rates are YoY for the latest quarter. Samsung's P/E is a rough estimate annualising 1H net profit; Xiaomi's 2026E is consensus-based.
 

@@ -2,7 +2,7 @@
 
 - Research date：2026/11/06
 - Price：259.3 USD
-- Market cap：About USD 2.80 trillion
+- Market cap：approx. USD 2.80 trillion
 
 ## Notes
 
@@ -24,7 +24,7 @@ Shareholding: Bezos 884 million shares / 8.2%, Jassy 2.3 million shares / 0.02%,
 
 | Time | Action | Amount | Assessment |
 |---|---|---|---|
-| Full year 2026 | Cash capex (guidance) | About USD 220 billion | Record high, nearly double YoY; further "significant increase" planned for 2027 |
+| Full year 2026 | Cash capex (guidance) | approx. USD 220 billion | Record high, nearly double YoY; further "significant increase" planned for 2027 |
 | Q3 2026 single quarter | Purchase of property and equipment | USD 77.26 billion (+120%) | It came in 30% above consensus, pushing TTM free cash flow to negative RMB 42.4 billion |
 | Within 2026 | Long-term debt | RMB 65.6 billion → RMB 173.1 billion (+RMB 107.5 billion) | From "cash-rich" to "debt-financed expansion," with quarterly interest expense of RMB 1.69 billion |
 | 2026/10 | Amazon Leo acquires Globalstar spectrum | USD 11.5 billion (FCC approval on 10/27) | The second big opportunity in satellite internet: commercialisation pushed to end-2026 |

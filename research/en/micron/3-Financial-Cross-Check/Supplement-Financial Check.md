@@ -2,7 +2,7 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
+- Market cap：approx. USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
@@ -19,7 +19,7 @@ Dual-source principle: every key figure requires at least two independent source
 | DRAM revenue | USD 31,300 million (company filings) | USD 31.3 billion, 76% of revenue, +67% QoQ (CLSA) | 0 | Adopt 31,300 |
 | FY26Q4 revenue guidance | USD 49–51 billion (company guidance) | USD 43.1 billion (pre-earnings consensus) | +16% | Different scopes, not combined; consensus of RMB 50.8–51.4 billion shown separately |
 | Market cap | USD 1.22 trillion (1,082.28 × 1.13 billion shares) | 1.24 trillion (derived from 1.149 billion diluted shares) | 1.7% | Use 1.22 trillion, noting basic share capital |
-| HBM / DRAM share | HBM 18%（Counterpoint 2026Q2） | DRAM 23.3% (TrendForce 2026Q2 revenue ranking) | Valuation not comparable across institutions given differing methodologies | Report separately; do not combine the figures |
+| HBM / DRAM share | HBM 18% (Counterpoint 2026Q2)  | DRAM 23.3% (TrendForce 2026Q2 revenue ranking) | Valuation not comparable across institutions given differing methodologies | Report separately; do not combine the figures |
 
 > Deviation = (Source A − Source B) / Source A. Sources: Micron FY26Q3 financial report (2026/06/24); Huachuang Securities, "Micron FY26Q3 revenue hits a record high of USD 41.456 billion" (2026/06/29); CLSA research report (2026/06/26); 21st Century Business Herald (2026/06/25); Counterpoint Research (2026/09/02); TrendForce (2026/09/07); batchdata daily line (2026/09/25).
 

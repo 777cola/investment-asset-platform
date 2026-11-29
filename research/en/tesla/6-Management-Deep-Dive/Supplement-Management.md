@@ -17,7 +17,7 @@ Compensation plan: approved at the November 6, 2025 shareholder meeting with ove
 | Vaibhav Taneja | Chief Financial Officer | Undisclosed stake; cash plus stock | Vaibhav Taneja, who became CFO in 2023 after serving as Chief Accounting Officer, has long overseen cost control; he is of Indian descent |
 | Zhu Xiaotong | Senior Vice President of Automotive Business | Specific shareholding not disclosed | Built the Shanghai Gigafactory and has overseen North America sales, service and delivery since 2023; widely regarded as the No. 2 operations executive |
 | Ashok Elluswamy | Head of AI and Autonomous Driving Software | Not disclosed | Core executor of the end-to-end FSD and Robotaxi technology roadmap |
-| JB Straubel | Director | Co-founder, holding roughly 1% | JB Straubel, Tesla’s former CTO and now CEO of Redwood Materials, is an independent force in battery recycling |
+| JB Straubel | Director | Co-founder, holding roughly 1% | JB Straubel, Tesla's former CTO and now CEO of Redwood Materials, is an independent force in battery recycling |
 
 > Shareholding percentages are approximate, based on public disclosure, and move with option exercises and share sales. Compensation is weighted toward equity incentives, with specific amounts set out in the company's proxy statement.
 

@@ -13,7 +13,7 @@ Comparison table basis: Broadcom figures are FY26Q3 reported (revenue USD 29,591
 | The company | Route | Revenue scale | Gross margin | PE | ROE | Funnel conclusion |
 |---|---|---|---|---|---|---|
 | NVIDIA | General-purpose GPU + ecosystem | USD 100 billion-plus per quarter | Around 70% | Around 30x | Very high | Remains in the final selection: strongest ecosystem, but the most expensive valuation |
-| Broadcom | XPU + networking + software | USD 29.591 billion/quarter | 75%（Non-GAAP） | 18x（FY27） | Approximately 60% | Final selection |
+| Broadcom | XPU + networking + software | USD 29.591 billion/quarter | 75% (Non-GAAP)  | 18x (FY27)  | approx. 60% | Final selection |
 | AMD | GPU + CPU | USD 10 billion-plus per quarter | Around 50% | Around 25x | Mid | Broadcom: limited AI accelerator share and a weak software ecosystem |
 | Marvell | Custom ASIC + optical interconnect | USD 2–2.5 billion per quarter | Around 60% | Around 25x | Mid | Eliminated: one tier behind on scale and IP depth |
 | MediaTek | Smartphone SoC + TPU second supplier | NTD hundred-billion level/quarter | Around 45% | Around 15x | Mid-to-high | Eliminated: small AI exposure, second-supplier status |

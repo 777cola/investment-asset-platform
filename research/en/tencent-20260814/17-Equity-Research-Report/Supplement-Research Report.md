@@ -14,12 +14,12 @@ This is the full 12-chapter AI Berkshire broker-grade report. Financial forecast
 |---|---|---|---|
 | Operating revenue | 7,518 | 8,270 | 8,950 |
 | Year-on-year | — | +10% | +8% |
-| Gross margin | Approximately 56% | 57.5% | 57.0% |
-| Non-IFRS net profit attributable to shareholders | Approximately 2,590 | 2,800 | 3,200 |
+| Gross margin | approx. 56% | 57.5% | 57.0% |
+| Non-IFRS net profit attributable to shareholders | approx. 2,590 | 2,800 | 3,200 |
 | YoY | — | +8% | +14% |
-| Non-IFRS per share (RMB) | Approximately 28.4 | 30.8 | 35.2 |
-| P/E (at HKD 440) | 15.0x（TTM） | 13.2x | 11.5x |
-| Dividend + buyback yield | About 2.3% | About 2.3% | Approximately 2.3% |
+| Non-IFRS per share (RMB) | approx. 28.4 | 30.8 | 35.2 |
+| P/E (at HKD 440) | 15.0x (TTM)  | 13.2x | 11.5x |
+| Dividend + buyback yield | approx. 2.3% | approx. 2.3% | approx. 2.3% |
 
 > 2025A revenue of RMB 751.8 billion and net profit attributable to shareholders of RMB 224.842 billion are from the company's annual report. Non-IFRS and per-share figures are rough estimates; 2026E/2027E are analyst forecasts, not company guidance. FX: HKD 1 = RMB 0.92; share count 9.103 billion.
 
@@ -67,7 +67,7 @@ Liquidity is the other variable. The Hang Seng Tech Index has fallen more than 2
 
 ## III. Business model
 
-Tencent’s model is one gateway and three monetisation layers: WeChat supplies the attention and social graph of 1.439 billion people; gaming sells content, advertising sells traffic, payments and cloud sell infrastructure.
+Tencent's model is one gateway and three monetisation layers: WeChat supplies the attention and social graph of 1.439 billion people; gaming sells content, advertising sells traffic, payments and cloud sell infrastructure.
 
 Each business has a different economic character. Advertising carries near-zero marginal cost (57% gross margin), gaming is cost-front-loaded (gross margin above 60%), payments is a toll booth on consumption, cloud is a landlord — asset-heavy, a utilisation game. Advertising growth is therefore worth more than gaming growth; cloud growth alone cannot drive a re-rating.
 

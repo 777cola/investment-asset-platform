@@ -2,7 +2,7 @@
 
 - Research date：2026/09/18
 - Price：925.236 CNY
-- Market cap：About RMB 1.09 trillion
+- Market cap：approx. RMB 1.09 trillion
 
 ## Notes
 
@@ -28,7 +28,7 @@ Key-person data: Liu Sheng's compensation of RMB 4.1834 million, 3.652 million s
 | 2025/09 | Interim dividend | Pay RMB 4 per 10 shares | First interim dividend, starting twice-yearly payouts |
 | 2026/04 | 2025 dividend | RMB 10 per 10 shares, totaling RMB 1.11 billion | Payout ratio about 10%, low but trending upward |
 | 2026/07 | H-share listing (03308.HK) | Issued 54.50 million shares at HKD 980, raising about HKD 53.4 billion including the over-allotment option | Broke issue price on debut and closed near HKD 950; dilution of about 5.6% funds overseas capacity expansion and inventory build |
-| 2026/08–09 | A-share buybacks | About RMB 5 billion | The scale is modest — just 0.5% of the RMB 1.09 trillion market cap — so its signal value outweighs its financial impact |
+| 2026/08–09 | A-share buybacks | approx. RMB 5 billion | The scale is modest — just 0.5% of the RMB 1.09 trillion market cap — so its signal value outweighs its financial impact |
 | 2026/08 | Interim dividend | A dividend of RMB 12 per 10 shares (roughly RMB 1.4 billion) | Triple the 2025 level over the same period, with a stronger shareholder-return bias |
 | 2026H1 | Capacity expansion | Construction in progress: RMB 3.707bn (+160.7% YTD) | Five sites: Suzhou, Tongling, Chengdu, Taiwan and Thailand. The bulk of capacity lands in 2027 |
 

@@ -12,11 +12,11 @@ Market cap and valuation basis are set out in the table notes. P/E and ROE figur
 
 | The company | Market cap | Latest quarterly revenue growth | Operating margin | P/E (TTM) | ROE | Funnel conclusion |
 |---|---|---|---|---|---|---|
-| Alibaba | HKD 2.30 trillion | +9% | 5.6% | Approximately 29–31x (distorted profit) | 9.7% (FY2026 rough estimate) | Final pick: the only full-stack AI play |
-| Tencent Holdings | Approximately RMB 3.49 trillion | — | — | — | 18.9% (rough estimate) | Final pick: steadiest cash flow |
-| Pinduoduo | Approximately RMB 839.9 billion | — | — | — | 21.3% (rough estimate) | Final pick: cheapest and most efficient |
-| Meituan | Approximately RMB 497.4 billion | — | Loss for the period | — (loss) | -10.7% (rough calculation) | Eliminate: loss-making + single battleground |
-| JD.com | — | — | 1.3%（2026Q2） | — | 7.0% (rough estimate) | Eliminate: razor-thin margins, no AI positioning |
+| Alibaba | HKD 2.30 trillion | +9% | 5.6% | approx. 29–31x (distorted profit) | 9.7% (FY2026 rough estimate) | Final pick: the only full-stack AI play |
+| Tencent Holdings | approx. RMB 3.49 trillion | — | — | — | 18.9% (rough estimate) | Final pick: steadiest cash flow |
+| Pinduoduo | approx. RMB 839.9 billion | — | — | — | 21.3% (rough estimate) | Final pick: cheapest and most efficient |
+| Meituan | approx. RMB 497.4 billion | — | Loss for the period | — (loss) | -10.7% (rough calculation) | Eliminate: loss-making + single battleground |
+| JD.com | — | — | 1.3% (2026Q2)  | — | 7.0% (rough estimate) | Eliminate: razor-thin margins, no AI positioning |
 | ByteDance | Not listed | — | — | — | — | Eliminated: cannot be bought |
 
 > Market cap: Alibaba at HKD 112.5 close on 2026/08/24 × 20.46 billion shares after placement; Tencent and PDD are total market caps disclosed in the CSI Global China Internet Index constituent list on 2026/08/18; Meituan from the same source on 2026/08/05. P/E and ROE can be recomputed for Alibaba only (ROE approximated as FY2026 net profit attributable to shareholders ÷ shareholders' equity); for the other companies no August data on a comparable basis was obtained, so the fields are left blank rather than estimated — backfilling with November TTM data would introduce information from after the report date, so it is not done.

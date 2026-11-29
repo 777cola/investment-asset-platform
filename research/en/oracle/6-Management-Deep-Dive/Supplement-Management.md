@@ -2,7 +2,7 @@
 
 - Research date：2026/09/14
 - Price：144.79 USD
-- Market cap：About USD 440 billion
+- Market cap：approx. USD 440 billion
 
 ## Notes
 
@@ -12,7 +12,7 @@ Shareholdings and compensation are approximate, based on public disclosures. His
 
 | Name | Position | Shareholding | Compensation | Resume highlights |
 |---|---|---|---|---|
-| Larry Ellison | Co-founder, Executive Chairman and CTO | About 40% (including family trusts) | Long-term USD 1 annual salary + options | Founded in 1977, he drove the database and OCI strategy and was the direct architect of the OpenAI partnership |
+| Larry Ellison | Co-founder, Executive Chairman and CTO | approx. 40% (including family trusts) | Long-term USD 1 annual salary + options | Founded in 1977, he drove the database and OCI strategy and was the direct architect of the OpenAI partnership |
 | Clay Magouyrk | Co-CEO (since September 2025) | <1% | Not separately disclosed | Joined from AWS in 2014 and has since held a series of roles, including OCI engineering lead and architect of the data centre delivery system |
 | Mike Sicilia | Co-CEO (since September 2025) | <1% | Not separately disclosed | Joined in 2008 via the Primavera acquisition; leads industry clouds across healthcare, financial services and government |
 | Safra Catz | Vice Chairman (former CEO, 2014–2025) | <1% | Cash + restricted stock | Long record of disciplined capital deployment and expense control; completed two major acquisitions, NetSuite and Cerner, during his tenure |

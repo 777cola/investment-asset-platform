@@ -12,11 +12,11 @@ Market caps are order-of-magnitude estimates (rough calculations) used solely fo
 
 | Company | Market-cap magnitude | Latest quarter revenue growth | Gross profit / margin profile | PE magnitude | Funnel determination |
 |---|---|---|---|---|---|
-| Pinduoduo | About HKD 1.3 trillion equivalent | Positive growth (around double digits) | Gross margin 55%–60%, asset-light | 8–10x | Final selection: superior in both quality and price |
-| Meituan | About HKD 500 billion | Single-digit growth | Gross margin of around 30%, with food-delivery competition weighing on profit | Above 20x (depressed earnings) | Retain: No. 1 in instant retail, but valuation is expensive |
-| Alibaba | About HKD 2.4 trillion | Low single-digit growth | Gross margin 35%–40%, flash-sale investment period | 15–18x | Most complete ecosystem, transformation incomplete |
+| Pinduoduo | approx. HKD 1.3 trillion equivalent | Positive growth (around double digits) | Gross margin 55%–60%, asset-light | 8–10x | Final selection: superior in both quality and price |
+| Meituan | approx. HKD 500 billion | Single-digit growth | Gross margin of around 30%, with food-delivery competition weighing on profit | Above 20x (depressed earnings) | Retain: No. 1 in instant retail, but valuation is expensive |
+| Alibaba | approx. HKD 2.4 trillion | Low single-digit growth | Gross margin 35%–40%, flash-sale investment period | 15–18x | Most complete ecosystem, transformation incomplete |
 | JD.com | HKD 280 billion | -2.9% | Retail operating margin 4.6%, net margin 2.1% | 7.5x (adjusted) | Observation: cheap assets, worst business |
-| Vipshop | About HKD 50 billion | Negative growth | Gross margin above 20%, but the market is shrinking | 6–8x | Eliminated: vertical ceiling already in sight |
+| Vipshop | approx. HKD 50 billion | Negative growth | Gross margin above 20%, but the market is shrinking | 6–8x | Eliminated: vertical ceiling already in sight |
 | Douyin e-commerce (unlisted) | — | GMV growth slows | Low traffic costs, weak fulfillment | — | Not investable: no public vehicle |
 
 > Market cap is an order-of-magnitude estimate derived from overall valuation levels for China concept and Hong Kong stocks in October 2026, used solely for horizontal ranking rather than as a valuation basis. JD.com data is taken from its 2026Q2 earnings announcement and the October 26, 2026 close; all other figures are common ranges from public financial reports.

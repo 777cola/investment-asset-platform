@@ -2,7 +2,7 @@
 
 - Research date：2026/10/16
 - Price：1641.52 USD
-- Market cap：About USD 624 billion (about EUR 538 billion)
+- Market cap：approx. USD 624 billion (about EUR 538 billion)
 
 ## Notes
 
@@ -21,11 +21,11 @@ Correlations are rough estimates based on two years of weekly returns, not stric
 
 | Underlying | Correlation with ASML | Explanation |
 |---|---|---|
-| Philadelphia Semiconductor Index SOX | Approximately 0.85 | Almost the same beta |
-| TSMC TSM | Approximately 0.75 | Customer relationships, aligned |
-| Applied Materials (AMAT) | Approximately 0.80 | As fellow equipment makers, customer overlap |
-| NVIDIA NVDA | Approximately 0.60 | Demand stems from the same source, but Nvidia offers greater elasticity |
-| Nasdaq 100 | Approximately 0.55 | Market beta |
+| Philadelphia Semiconductor Index SOX | approx. 0.85 | Almost the same beta |
+| TSMC TSM | approx. 0.75 | Customer relationships, aligned |
+| Applied Materials (AMAT) | approx. 0.80 | As fellow equipment makers, customer overlap |
+| NVIDIA NVDA | approx. 0.60 | Demand stems from the same source, but Nvidia offers greater elasticity |
+| Nasdaq 100 | approx. 0.55 | Market beta |
 
 ## What it is in the portfolio: not defense, but offense
 

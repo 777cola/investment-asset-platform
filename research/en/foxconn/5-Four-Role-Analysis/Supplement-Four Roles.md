@@ -2,7 +2,7 @@
 
 - Research date：2026/10/19
 - Price：239.5 TWD
-- Market cap：About TWD 3.37 trillion
+- Market cap：approx. TWD 3.37 trillion
 
 ## Notes
 

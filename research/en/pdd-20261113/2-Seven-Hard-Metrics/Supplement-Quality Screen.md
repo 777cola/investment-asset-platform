@@ -2,7 +2,7 @@
 
 - Research date：2026/11/13
 - Price：78.97 USD
-- Market cap：About USD 112.4 billion
+- Market cap：approx. USD 112.4 billion
 
 ## Notes
 
@@ -12,10 +12,10 @@ ROE is a rough estimate. TTM net profit attributable to shareholders of RMB 93.4
 
 | Indicator | Company data | Threshold | Determination |
 |---|---|---|---|
-| ROE（TTM） | About 18% (RMB 93.5 billion ÷ net assets of roughly RMB 520 billion) | ≥15% | Through |
+| ROE (TTM)  | approx. 18% (RMB 93.5 billion ÷ net assets of roughly RMB 520 billion) | ≥15% | Through |
 | Gross margin | 57.3% (+1.4pct YoY) | ≥30% and stable | Through |
-| Net margin | 24.2%（GAAP） | ≥10% | Through |
-| Operating cash flow / net profit | 0.95（Q2：257 ÷ 271.8） | ≥1.0 | However |
+| Net margin | 24.2% (GAAP)  | ≥10% | Through |
+| Operating cash flow / net profit | 0.95 (Q2: 257 ÷ 271.8)  | ≥1.0 | However |
 | Interest-bearing debt / net assets | 0 (no interest-bearing debt, net cash of RMB 456.4 billion) | ≤30% | Through |
 | Revenue growth | +8.0% (including advertising +3.5%) | ≥5% | Narrowly passed |
 | Shareholder returns / Net profit | 0% (no dividend, no buyback) | ≥20% | However |

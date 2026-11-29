@@ -2,7 +2,7 @@
 
 - Research date：2026/10/30
 - Price：279.84 USD
-- Market cap：About USD 3.42 trillion
+- Market cap：approx. USD 3.42 trillion
 
 ## Notes
 
@@ -18,7 +18,7 @@ The industry gross margin range is an industry estimate drawn from public source
 | Power and data centers | Power companies, transformer manufacturers and cooling equipment suppliers | Gross margin 15%–35% | Medium- and long-term contracts lock in prices | Self-build plus long-term PPAs, 35% of capex |
 | Cloud infrastructure | AWS, Azure, Google Cloud, OCI | Operating margin 25%–36% | Strong; scale determines unit cost | Google Cloud 36.2%, top tier |
 | Model layer | OpenAI, Anthropic, Gemini, open-source models | From loss to marginal profit | Weak, homogeneous competition | Gemini 4 series + 1 billion app users |
-| Distribution channel | Chrome, Android, iOS, WeChat | No separate charge | Extremely strong—determines who gets seen | About two-thirds for Chrome and about 70% for Android |
+| Distribution channel | Chrome, Android, iOS, WeChat | No separate charge | Extremely strong—determines who gets seen | approx. two-thirds for Chrome and about 70% for Android |
 | Advertising and subscription monetization | Google, Meta, Amazon, Netflix | Operating margin 30%–45% | Strong, data and scale | Google services 40.7% |
 
 > Gross and net margins are industry-range estimates, not company-disclosed figures; Alphabet's segment data are taken from its Q3 2026 financial report. The capex split (servers and networking c.65%, data centres c.35%) follows the basis disclosed on the earnings call.
@@ -27,8 +27,8 @@ The industry gross margin range is an industry estimate drawn from public source
 
 | Where it goes | Share | Corresponding segment | Who took the profits |
 |---|---|---|---|
-| Servers and network equipment | About 65% (about RMB 130 billion) | Chip design, foundry, memory, optical modules | NVIDIA (partial), Broadcom, TSMC, SK hynix, optical module makers |
-| Data centers and land | About 35% (about RMB 70 billion) | Power, construction, cooling, transformers | Power utilities, engineering contractors and cooling equipment suppliers |
+| Servers and network equipment | approx. 65% (about RMB 130 billion) | Chip design, foundry, memory, optical modules | NVIDIA (partial), Broadcom, TSMC, SK hynix, optical module makers |
+| Data centers and land | approx. 35% (about RMB 70 billion) | Power, construction, cooling, transformers | Power utilities, engineering contractors and cooling equipment suppliers |
 | The portion self-supplied by TPU | Not disclosed | Chip design (internalized) | Self (what you save is what you earn) |
 
 > The proportions reflect the Q3 capex structure as described by management on the earnings call. Absolute amounts are rough estimates derived from full-year guidance of RMB 200 billion, not a precise allocation. The company did not disclose the share of TPU self-supply.

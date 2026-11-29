@@ -12,13 +12,13 @@ Basis note: The seven metrics follow the AI Berkshire negative-screen criteria (
 
 | Indicator | Company data | Threshold | Determination |
 |---|---|---|---|
-| ROE (return on equity) | About 60% (rough estimate) | ≥15% | Exceeded |
-| ROIC (return on invested capital) | About 42% (rough estimate) | ≥12% | Passed |
-| Gross margin | 75.0%（Non-GAAP）／69%（GAAP） | ≥40% | rose, but fell for two consecutive quarters |
-| Net margin | 55.3%（Non-GAAP） | ≥10% | Passed |
+| ROE (return on equity) | approx. 60% (rough estimate) | ≥15% | Exceeded |
+| ROIC (return on invested capital) | approx. 42% (rough estimate) | ≥12% | Passed |
+| Gross margin | 75.0% (Non-GAAP) ／69% (GAAP)  | ≥40% | rose, but fell for two consecutive quarters |
+| Net margin | 55.3% (Non-GAAP)  | ≥10% | Passed |
 | Free cash flow / net profit | 0.83x (136.7/163.72) | ≥1.0 | However |
-| Interest coverage (net profit / interest expense) | Approximately 25x (rough estimate) | ≥8x | Past |
-| Free cash flow yield | Approximately 3.1% (rough estimate) | ≥3% | Barely passed |
+| Interest coverage (net profit / interest expense) | approx. 25x (rough estimate) | ≥8x | Past |
+| Free cash flow yield | approx. 3.1% (rough estimate) | ≥3% | Barely passed |
 
 > Data source: Broadcom FY26Q3 results (2026/09/02). ROE, ROIC, interest coverage and free cash flow yield are rough calculations. ROE = FY26E net income of USD 62.5 billion / shareholders' equity of about USD 105 billion. The ROIC denominator uses equity + USD 59.6 billion of fixed-rate debt − cash. Interest expense estimated at USD 2.5 billion, based on USD 59.6 billion × 4.2%. FCF yield = annualised free cash flow of about USD 52 billion / market cap of USD 1.69 trillion.
 

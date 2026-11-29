@@ -2,7 +2,7 @@
 
 - Research date：2026/11/06
 - Price：259.3 USD
-- Market cap：About USD 2.80 trillion
+- Market cap：approx. USD 2.80 trillion
 
 ## Notes
 
@@ -12,11 +12,11 @@ This 12-chapter sell-side report draws on Amazon's 2026Q3 earnings (2026/10/29) 
 
 | Metric | 2024A | 2025A | 2026E | 2027E |
 |---|---|---|---|---|
-| Net sales | — | — | Approximately 828,000 | Approximately 927,000 |
-| Operating profit | — | — | Approximately 110,400 | Approximately 125,100 |
+| Net sales | — | — | approx. 828,000 | approx. 927,000 |
+| Operating profit | — | — | approx. 110,400 | approx. 125,100 |
 | Operating margin | — | — | 13.3% | 13.5% |
-| Capital expenditure | — | — | Approximately 220,000 | Above 300,000 |
-| Operating cash flow (TTM) | — | 130,700 | Approximately 190,000 | To be watched |
+| Capital expenditure | — | — | approx. 220,000 | Above 300,000 |
+| Operating cash flow (TTM) | — | 130,700 | approx. 190,000 | To be watched |
 | Free cash flow (TTM) | — | +14,800 | -42,400 (actual) | Close to zero or negative |
 
 > 2026E revenue: 584,069 for the first three quarters plus 243,500, the midpoint of Q4 guidance (rough calculation). 2026E operating profit: 793.89 plus 310 (midpoint of Q4 guidance). 2027E is this report's assumption (revenue +12%, operating margin 13.5%), not company guidance. Capex reflects company guidance of approximately RMB 220 billion for 2026 and the sell-side range for 2027 (Deutsche Bank RMB 330 billion, UBS above RMB 300 billion). Full-scope figures for 2024A/2025A were unavailable and are left blank rather than fabricated.

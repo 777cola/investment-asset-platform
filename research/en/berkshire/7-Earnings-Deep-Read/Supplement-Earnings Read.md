@@ -2,7 +2,7 @@
 
 - Research date：2026/11/16
 - Price：592.85 USD
-- Market cap：About USD 1.26 trillion
+- Market cap：approx. USD 1.26 trillion
 
 ## Notes
 
@@ -32,7 +32,7 @@ Segment share = each segment's pre-tax profit ÷ total segment pre-tax profit of
 | Total underwriting profit | 1,352 | 2,369 | -42.9% | Combined ratio 91.4% |
 | Insurance investment income | 2,734 | 3,181 | -14.1% | Falling reinvestment yields on short-term debt |
 | Insurance float | 178,500 | 176,400 (start of year, estimated) | +1.2% | Negative cost |
-| Implied premium scale (back-solved) | Approximately 15,720 | — | — | Back-solved from a 91.4% combined ratio |
+| Implied premium scale (back-solved) | approx. 15,720 | — | — | Back-solved from a 91.4% combined ratio |
 
 > GEICO and other items are derived as a residual (total 1,352 less GEICO 982); implied premiums = 1,352 ÷ (1-91.4%). Opening float is derived from the disclosed "up 2.1 billion from the start of the year."
 

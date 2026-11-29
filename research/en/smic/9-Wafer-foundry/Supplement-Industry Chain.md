@@ -2,7 +2,7 @@
 
 - Research date：2026/08/10
 - Price：126.25 CNY
-- Market cap：About RMB 1.08 trillion
+- Market cap：approx. RMB 1.08 trillion
 
 ## Notes
 
@@ -27,7 +27,7 @@ Share data from Counterpoint global pure-play foundry data for Q1 2026. Gross ma
 
 | Indicator | Numerical values | Meaning |
 |---|---|---|
-| Global pure-play foundry share | About 5% (third) | It ranks second tier by scale and first in mainland China |
+| Global pure-play foundry share | approx. 5% (third) | It ranks second tier by scale and first in mainland China |
 | China revenue share | 88.9% | The customer base is fully localized. |
 | Equipment localization rate | Etching and deposition are partly localised, though lithography remains import-dependent | Upstream dependence sets the ceiling on capacity expansion |
 

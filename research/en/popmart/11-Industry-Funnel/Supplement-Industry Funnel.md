@@ -2,7 +2,7 @@
 
 - Research date：2026/09/07
 - Price：156.2 HKD
-- Market cap：About HKD 209 billion
+- Market cap：approx. HKD 209 billion
 
 ## Notes
 
@@ -12,9 +12,9 @@ Data sources: Pop Mart 2026 interim report and 2026/09/07 close; MINISO 2026 int
 
 | Company | Market cap | 2026H1 revenue growth | Gross margin | P/E (TTM) | ROE | Conclusion |
 |---|---|---|---|---|---|---|
-| Pop Mart (09992) | About HKD 209 billion | +23.8% | 69.7% | 14.2x | About 35% (rough estimate) | Final selection |
-| MINISO (09896) | Approximately HKD 22.5 billion | Approximately +20% (H1 revenue tops RMB 10 billion) | About 40% | Approximately 9x (rough estimate) | Approximately 15% | Core business is retail; trendy toys are only a small slice |
-| Bloks (00325) | About HKD 17 billion | 2026Q1 +2.7% | Approximately 55% | Approximately 21x | — | Eliminated: growth stalls, PE more expensive |
+| Pop Mart (09992) | approx. HKD 209 billion | +23.8% | 69.7% | 14.2x | approx. 35% (rough estimate) | Final selection |
+| MINISO (09896) | approx. HKD 22.5 billion | approx. +20% (H1 revenue tops RMB 10 billion) | approx. 40% | approx. 9x (rough estimate) | approx. 15% | Core business is retail; trendy toys are only a small slice |
+| Bloks (00325) | approx. HKD 17 billion | 2026Q1 +2.7% | approx. 55% | approx. 21x | — | Eliminated: growth stalls, PE more expensive |
 | 52TOYS | Not listed | Annual revenue of about RMB 600 million | — | — | Net margin 4.7% | Eliminated: an order of magnitude smaller, weak proprietary IP |
 | Kayou | Not listed (71.1% share) | — | — | — | — | Eliminated: different category, regulatory sensitivity |
 | Jellycat | Not listed | — | — | — | — | Cannot buy it, but it is the strongest mind-share rival |

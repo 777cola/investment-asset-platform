@@ -2,7 +2,7 @@
 
 - Research date：2026/10/05
 - Price：189.4 USD
-- Market cap：About USD 456 billion
+- Market cap：approx. USD 456 billion
 
 ## Notes
 
@@ -26,7 +26,7 @@
 |---|---|---|---|---|
 | Microsoft | Fabric + Azure AI: enterprise software's largest distribution channel | Market cap of about USD 3.5 trillion, growth of about 15% | High: Make data governance and AI part of the cloud's default package | Around 30x PE |
 | Databricks | Data lakehouse + AI platform | Unlisted, with a primary-market valuation in the USD 100 billion range | High: upstream, positioned at the data entry point | Primary market premium |
-| Snowflake | Data cloud | Market cap of about USD 70 billion, growth of about 25% | Analysis layer strong, decision layer weak | Approximately 13x price-to-sales ratio |
+| Snowflake | Data cloud | Market cap of about USD 70 billion, growth of about 25% | Analysis layer strong, decision layer weak | approx. 13x price-to-sales ratio |
 | Booz Allen / Leidos | Government IT and consulting | Market cap in the RMB 10 billion range, growth around 8% | China: competing on budget; per-seat-day pricing is cheaper | 15–20x PE |
 | C3.ai | Enterprise AI application platform | Market cap in the billions of dollars, growth around 20% | Low: same customer cohort but an order of magnitude smaller | Single-digit price-to-sales ratio |
 | Anduril | Defense software + hardware | Unlisted, valuation rising rapidly | China: Hardware Tied to Software, MoD Gains Greater Say | Not listed |

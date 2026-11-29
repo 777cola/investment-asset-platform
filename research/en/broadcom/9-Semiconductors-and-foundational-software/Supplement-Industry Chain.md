@@ -12,7 +12,7 @@ Sources: Broadcom FY26Q3 results and earnings call (2026/09/02); peer gross marg
 
 | Segment | Representative companies | Value / gross margin | Bargaining power |
 |---|---|---|---|
-| EDA and IP | Synopsys、Cadence、Arm | Gross margin around 80% | Very strong (design entry point, seat-based pricing) |
+| EDA and IP | Synopsys, Cadence, Arm | Gross margin around 80% | Very strong (design entry point, seat-based pricing) |
 | Semiconductor equipment | ASML, Applied Materials, Lam Research | Gross margin 45%–50% | Strong (sole EUV supplier) |
 | Wafer foundry | TSMC, Samsung, SMIC | TSMC's gross margin is about 58% | Strong (only two players at 3nm) |
 | HBM memory | SK hynix, Samsung, Micron | Gross margin around 50%, price increase in 2026 | Very strong (demand exceeds supply) |

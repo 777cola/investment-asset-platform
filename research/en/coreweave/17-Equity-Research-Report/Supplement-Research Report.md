@@ -12,11 +12,11 @@ This chapter has 12 sections in the standard sell-side report structure. Earning
 
 | Metric | 2025Q3 | 2026Q3 | Year-on-year |
 |---|---|---|---|
-| Revenue | Approximately 1,366 (derived) | 3,661 | +168% |
-| Adjusted EBITDA | — | 2,256（62%） | — |
-| Adjusted operating profit | Approximately 217 (back-solved) | 379（10.4%） | +75% |
-| GAAP operating profit | Negative value | 207（5.7%） | Turning profitable |
-| Net interest expense | Approximately 300 (back-calculated) | 846 | Close to 3x |
+| Revenue | approx. 1,366 (derived) | 3,661 | +168% |
+| Adjusted EBITDA | — | 2,256 (62%)  | — |
+| Adjusted operating profit | approx. 217 (back-solved) | 379 (10.4%)  | +75% |
+| GAAP operating profit | Negative value | 207 (5.7%)  | Turning profitable |
+| Net interest expense | approx. 300 (back-calculated) | 846 | Close to 3x |
 | Net loss | -110 | -709 | Expanded 6.4x |
 | Free cash flow | — | -7,466 | Expand quarter by quarter |
 | Total debt | — | 46,873 | Average cost 7.9% |

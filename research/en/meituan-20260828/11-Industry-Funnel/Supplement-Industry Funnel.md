@@ -12,10 +12,10 @@ Market caps: Meituan HKD 77.50 × 6.175 billion shares = HKD 478.56 billion; Ali
 
 | The company | Market cap | Latest quarterly revenue growth | Gross margin | PE | ROE |
 |---|---|---|---|---|---|
-| Meituan | HKD 478.6 billion | +14.4%（2026Q2） | 33.5% | — (loss-making, PE distorted) | Negative |
-| Alibaba | HKD 2.30 trillion | +9%（2027Q1） | E-commerce roughly 40% | ~31x (distorted by AI investment) | Single digits |
-| JD.com | Approximately HKD 300 billion (rough estimate) | -2.9%（2026Q2） | Retail around 10% | Single digits (adjusted) | Single digits |
-| Pinduoduo | About USD 115 billion | +8%（2026Q2） | 57.3% | Approximately 9x | Around 30% |
+| Meituan | HKD 478.6 billion | +14.4% (2026Q2)  | 33.5% | — (loss-making, PE distorted) | Negative |
+| Alibaba | HKD 2.30 trillion | +9% (2027Q1)  | E-commerce roughly 40% | ~31x (distorted by AI investment) | Single digits |
+| JD.com | approx. HKD 300 billion (rough estimate) | -2.9% (2026Q2)  | Retail around 10% | Single digits (adjusted) | Single digits |
+| Pinduoduo | approx. USD 115 billion | +8% (2026Q2)  | 57.3% | approx. 9x | Around 30% |
 | Douyin (unlisted) | — | — | — | — | — |
 
 > Meituan market cap: HKD 77.50 × 6.175 billion shares. Alibaba market cap: HKD 112.50 (24 August 2026 close) × about 20.46 billion shares. Pinduoduo market cap is a rough estimate from its late-August 2026 share price; JD.com's is a rough estimate from 2.818 billion shares and its late-August share price. All figures are estimates. Gross margin and P/E are order-of-magnitude references drawn from public filings and market conventions; business structures differ widely, so they are not directly comparable across companies.

@@ -2,7 +2,7 @@
 
 - Research date：2026/08/10
 - Price：126.25 CNY
-- Market cap：About RMB 1.08 trillion
+- Market cap：approx. RMB 1.08 trillion
 
 ## Notes
 
@@ -26,10 +26,10 @@ Competitor data: TSMC 2026Q2 earnings call (revenue USD 40.2 billion, gross marg
 
 | Company | Positioning | Revenue | Gross margin | Process node | Valuation characteristics |
 |---|---|---|---|---|---|
-| TSMC | Global leader, monopoly in advanced process nodes | USD 40.2 billion (Q2) | 67.7% | 2nm mass production | About 28x PE, the global pricing anchor |
+| TSMC | Global leader, monopoly in advanced process nodes | USD 40.2 billion (Q2) | 67.7% | 2nm mass production | approx. 28x PE, the global pricing anchor |
 | Samsung Foundry | Second in advanced process, yield under pressure | Share 6.4% | Not separately disclosed at group level | 2nm ramp | Group overall trades at about 10x PE |
-| SMIC | The only scaled | USD 2.506 billion (Q1) | 20.1% | Mainly N+2, ramping up N+3 | 205x PE、6.3x PB |
-| United Microelectronics | Mature-node pricing follower | USD 2.18 billion (Q2) | 32.5% | 28/22 nm | About 12x PE, high dividend payout |
+| SMIC | The only scaled | USD 2.506 billion (Q1) | 20.1% | Mainly N+2, ramping up N+3 | 205x PE, 6.3x PB |
+| United Microelectronics | Mature-node pricing follower | USD 2.18 billion (Q2) | 32.5% | 28/22 nm | approx. 12x PE, high dividend payout |
 | GlobalFoundries | Specialty processes (RF, power) | USD 1.786 billion (Q2) | 28.3% | 12/22 nm | Around 20x PE |
 | Hua Hong | Specialty processes (power, analog) | USD 661 million (Q1) | 13.0% | 55/40 nm | A/H dual listing, PB around 3x |
 

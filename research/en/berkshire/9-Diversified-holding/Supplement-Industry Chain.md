@@ -2,7 +2,7 @@
 
 - Research date：2026/11/16
 - Price：592.85 USD
-- Market cap：About USD 1.26 trillion
+- Market cap：approx. USD 1.26 trillion
 
 ## Notes
 
@@ -17,7 +17,7 @@ Value-chain margins at each link are industry-level estimates (rough calculation
 | Midstream: capital allocation (M&A, controlling stakes, buybacks) | Berkshire, Loews, Exor, 3G Capital | Returns depend on the purchase price, 10%–20% | Strong (cash buyers have pricing power in a crisis) | Core: RMB 377.4 billion in cash ready to deploy |
 | Downstream: rail freight | BNSF, Union Pacific, CSX, Norfolk Southern | Operating margin 30%–38% | China (constrained by cargo owners and regulators) | BNSF: 1.729 billion/quarter, +19.3% |
 | Downstream: regulated power and utilities | BHE, NextEra, Duke, Southern Company | Regulated ROE 9%–11% | Weak (rates set by state commission) | BHE: RMB 1.612 billion/quarter, +8.3% |
-| Downstream: manufacturing, services and retail | Precision Castparts、Lubrizol、Clayton、McLane | Operating margin 10%–18% | Moderate (dispersed, by industry) | RMB 4.04 billion/quarter, +11.8% |
+| Downstream: manufacturing, services and retail | Precision Castparts, Lubrizol, Clayton, McLane | Operating margin 10%–18% | Moderate (dispersed, by industry) | RMB 4.04 billion/quarter, +11.8% |
 
 > Margin ranges are order-of-magnitude estimates based on public industry data (rough calculations), not precise figures for any single company; Berkshire segment data is sourced from the 2026Q3 financial report.
 

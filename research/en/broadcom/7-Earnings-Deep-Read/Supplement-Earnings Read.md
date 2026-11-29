@@ -30,12 +30,12 @@ Broadcom FY26Q3 results and earnings call (2026/09/02), quarter ended 2026/08/02
 
 | Metric | Numeric value | Basis of presentation |
 |---|---|---|
-| Operating cash flow | Approximately 14,270 | Rough calculation: free cash flow + capital expenditure |
-| Capital expenditure | Approximately 600 | Rough estimate, design houses are fabless |
+| Operating cash flow | approx. 14,270 | Rough calculation: free cash flow + capital expenditure |
+| Capital expenditure | approx. 600 | Rough estimate, design houses are fabless |
 | Free cash flow | 13,670 | Earnings disclosure hits a record high for a single quarter |
 | Free cash flow / Non-GAAP net profit | 0.83x | 13,670／16,372 |
-| Dividend payout | Approximately 2,815 | USD 0.59 × 4.77 billion shares (rough calculation) |
-| Dividend payout ratio (as % of free cash flow) | Approximately 21% | 2,815／13,670 |
+| Dividend payout | approx. 2,815 | USD 0.59 × 4.77 billion shares (rough calculation) |
+| Dividend payout ratio (as % of free cash flow) | approx. 21% | 2,815／13,670 |
 | Fixed-rate debt | 59,600 | Notes to financial statements, long-term |
 | Interest coverage | Around 25x | Rough estimate, see m02 |
 
@@ -46,7 +46,7 @@ Broadcom FY26Q3 results and earnings call (2026/09/02), quarter ended 2026/08/02
 | Segment | Revenue (USD million) | As a share of total revenue | Customer count | Representative products |
 |---|---|---|---|---|
 | AI semiconductors · XPU | 12,191 | 73% | Six companies | Google TPU v7/v8i, Meta MTIA, OpenAI Jalapeno, Anthropic |
-| AI semiconductors · Networking | 4,509 | 27% | Several companies | Tomahawk 6／7、Jericho、Thor |
+| AI semiconductors · Networking | 4,509 | 27% | Several companies | Tomahawk 6／7, Jericho, Thor |
 | Non-AI semiconductors | 4,140 | 14% | Thousands of companies | Broadband, storage, wireless, industrial |
 | Infrastructure software | 8,751 | 30% | Hundreds of thousands | VMware, CA, Symantec |
 

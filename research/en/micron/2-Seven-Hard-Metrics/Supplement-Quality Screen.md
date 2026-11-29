@@ -2,7 +2,7 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
+- Market cap：approx. USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
@@ -12,7 +12,7 @@ The seven metrics apply the AI Berkshire negative screen at the framework's defa
 
 | Indicator | Micron figures | Threshold | Determination |
 |---|---|---|---|
-| ROE (10-year average) | About 9% (FY18 44%, FY23 -13%) | ≥15% and no sharp swings | However |
+| ROE (10-year average) | approx. 9% (FY18 44%, FY23 -13%) | ≥15% and no sharp swings | However |
 | Gross margin (10-year range) | 9%–85%, average about 30% | ≥35% with volatility <10pct | However |
 | Operating cash flow / net profit | FY26Q3 253.9 / 282.4 = 0.90x, above 1 in most years over the past decade | ≥1.0x | Narrowly passed |
 | Net debt / EBITDA | Net cash of USD 30.2 billion (cash and investments) and liquidity of USD 32.2 billion | <2.0x | Passed |

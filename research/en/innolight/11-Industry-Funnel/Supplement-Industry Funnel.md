@@ -2,7 +2,7 @@
 
 - Research date：2026/09/18
 - Price：925.236 CNY
-- Market cap：About RMB 1.09 trillion
+- Market cap：approx. RMB 1.09 trillion
 
 ## Notes
 
@@ -12,10 +12,10 @@ Market caps are based on mid-September 2026 quotes. Zhongji closed at RMB 925.23
 
 | The company | Market cap | 2026H1 revenue | Growth rate | Gross margin | Net margin | PE (H1 annualized) | ROE |
 |---|---|---|---|---|---|---|---|
-| Zhongji Innolight | RMB 1,089.9 billion | RMB 41.78 billion | +182.5% | 46.4% | 32.7% | 39.9x（TTM 53.3x） | 37.62% |
+| Zhongji Innolight | RMB 1,089.9 billion | RMB 41.78 billion | +182.5% | 46.4% | 32.7% | 39.9x (TTM 53.3x)  | 37.62% |
 | Eoptolink | RMB 607.2 billion | RMB 20.91 billion | +100.3% | 48.44% | 36.0% | 40.3x | 30.99% |
 | T&S Communications | RMB 303.7 billion | RMB 2.828 billion | +15.2% | 60.87% | 42.6% | 126x | — |
-| Accelink Technologies | Approximately RMB 146.3 billion (rough estimate) | RMB 6.61 billion | +26.1% | 25.53% | 8.67% | Approximately 126x | — |
+| Accelink Technologies | approx. RMB 146.3 billion (rough estimate) | RMB 6.61 billion | +26.1% | 25.53% | 8.67% | approx. 126x | — |
 | Coherent | — (US stocks) | — | — | — | — | — | — |
 | Lumentum | — (US stocks) | — | — | — | — | — | — |
 

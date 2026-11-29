@@ -2,7 +2,7 @@
 
 - Research date：2026/10/16
 - Price：1641.52 USD
-- Market cap：About USD 624 billion (about EUR 538 billion)
+- Market cap：approx. USD 624 billion (about EUR 538 billion)
 
 ## Notes
 
@@ -13,9 +13,9 @@ Initiation of coverage, 16 October 2026; data as of that date. Earnings forecast
 | Annual | Net sales | Gross margin | Net profit | EPS (EUR) |
 |---|---|---|---|---|
 | 2024A | 28.3 | 51.3% | 7.6 | 19.3 |
-| 2025E | 32.7 | About 53% | 9.5 | 24.7 |
-| 2026E | 44.5 | Approximately 56% | 14.8 | 38.5 |
-| 2027E | 52.0 | About 57% | 17.7 | 46.0 |
+| 2025E | 32.7 | approx. 53% | 9.5 | 24.7 |
+| 2026E | 44.5 | approx. 56% | 14.8 | 38.5 |
+| 2027E | 52.0 | approx. 57% | 17.7 | 46.0 |
 
 ## Three-scenario valuation
 

@@ -2,7 +2,7 @@
 
 - Research date：2026/10/12
 - Price：29.26 HKD
-- Market cap：About HKD 126.7 billion
+- Market cap：approx. HKD 126.7 billion
 
 ## Notes
 
@@ -15,7 +15,7 @@ All figures in this chapter are sourced from Kuaishou's 2026Q2 and interim resul
 | Online marketing services | 206 | 197.3 (back-solved) | +4.4% | 58.0% of revenue, below the consensus of 6.3% |
 | Livestreaming | 87 | 100.6 (back-solved) | -13.5% | Contracted for two consecutive years |
 | Other services | 62 | 52.3 (back-solved) | +18.5% | E-commerce commission + Kling |
-| Among them: Kling | 8.5 | Approximately 2.8 (back-solved) | +200% | 2.4% of revenue |
+| Among them: Kling | 8.5 | approx. 2.8 (back-solved) | +200% | 2.4% of revenue |
 | Total revenue | 355.35 | 350.4 (back-solved) | +1.4% | Incremental RMB 495 million |
 | Gross profit | 183.4 (calculated) | 195.2 (back-solved) | -6.0% | Gross margin 51.6% vs 55.7% |
 | R&D expenses | 46 | 34.15 (back-solved) | +34.7% | Expense ratio 12.9%, +3.2pct |
@@ -32,7 +32,7 @@ All figures in this chapter are sourced from Kuaishou's 2026Q2 and interim resul
 | DAU | 412 million | +0.8% | Core users are not churning |
 | MAU | RMB 797 million | +11.5% | The incremental growth bought is low-frequency |
 | DAU/MAU | 51.7% | -5.5pct | Last year 57.2% (back-calculated) |
-| Advertising revenue per DAU per quarter | 50.0 | Approximately +3% | Monetization efficiency edges up |
+| Advertising revenue per DAU per quarter | 50.0 | approx. +3% | Monetization efficiency edges up |
 | Live-streaming revenue per DAU per quarter | 21.1 RMB | -14% | Last year RMB 24.6 (back-calculated) |
 | Capital expenditure | 59 | Sharp decline month on month | Slower pace of compute investment |
 | Cash assets | 242.7 | — | 20.9% of market cap |

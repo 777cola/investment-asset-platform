@@ -13,7 +13,7 @@ Position recommendations reflect judgment as of the report date and are not inve
 | Scenario | Position | Action | Rationale |
 |---|---|---|---|
 | At current (USD 355) | 0% | Watch | 18.3x is not expensive, but it offers no positive expectancy, and off-balance-sheet exposure is undisclosed |
-| Falling to USD 320–300 | 3% | Initial position | About 15.5–16.5x FY27, pricing in unpredictable risk |
+| Falling to USD 320–300 | 3% | Initial position | approx. 15.5–16.5x FY27, pricing in unpredictable risk |
 | Falls below USD 280 | 5% | Fill up | At about 14x, that accounts for close to half the downside in the USD 225 bear case |
 | 12/9 limited-recourse disclosure in financial reports | 3% | Event-driven position building | Uncertainty removed; price on the neutral scenario |
 | Gross margin falls below 70% with no disclosure | 0% | Removed from watchlist | Deteriorating structure; no longer tracking valuation |

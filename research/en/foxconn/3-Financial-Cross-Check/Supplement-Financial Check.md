@@ -2,7 +2,7 @@
 
 - Research date：2026/10/19
 - Price：239.5 TWD
-- Market cap：About TWD 3.37 trillion
+- Market cap：approx. TWD 3.37 trillion
 
 ## Notes
 
@@ -18,7 +18,7 @@ Deviation = |A−B|/A. Q3 revenue of 946.5 + 921.8 + 1,158.6 = TWD 3,026.9bn, in
 | 2026Q2 gross margin 6.12% | Earnings call 6.12% | Back-solve 1,545/25,259 = 6.12% | 0.0% | Adopt earnings call |
 | 2026E EPS RMB 19.06 | Yuanta-compiled foreign brokerage models 19.06 | Goldman Sachs 19.04 | 0.1% | Adopt 19.06 |
 | 2027E EPS RMB 22.5 | Foreign model 22.52 | Goldman Sachs 22.49 | 0.1% | Adopt 22.5 |
-| 2026 full-year AI server revenue | Company: multiple growth, above the trillion mark | Sell-side models put it at about USD 1.4 trillion | Approximately -30% | Use direction only, not absolute values |
+| 2026 full-year AI server revenue | Company: multiple growth, above the trillion mark | Sell-side models put it at about USD 1.4 trillion | approx. -30% | Use direction only, not absolute values |
 | 2026E EPS vs annualized Q2 | Foreign capital 19.06 | 4.27×4 = 17.08 | 10.4% | Retain sell-side valuation and explain seasonality |
 
 > Sources: Hon Hai 2026Q2 financial report and earnings call (2026/08/12), September 2026 revenue announcement (2026/10/05), Goldman Sachs (2026/06/02) and another foreign brokerage's stock reports (2026/07/20), Economic Daily News and Commercial Times coverage. Deviation = |A−B|/A.

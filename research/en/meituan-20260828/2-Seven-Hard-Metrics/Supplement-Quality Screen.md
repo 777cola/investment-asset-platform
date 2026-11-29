@@ -15,7 +15,7 @@ Metric definitions: gross margin = (revenue − cost of sales)/revenue; 2026Q2 =
 | ROE | Negative (2025 net loss of RMB 23.36 billion vs +RMB 35.8 billion in 2024) | ≥15% | However |
 | Gross margin | Gross margin was 33.5% in 2026Q2 (cost of sales ratio 66.5%), versus 32.9% derived for 2025Q2 | ≥30% and stable | Narrowly passed |
 | Net margin | -2.4% (2026H1); 2026Q2 alone +2.1% | ≥8% | However |
-| Revenue growth | +10.1%（2026H1）；Q2 +14.4% | ≥10% | Through |
+| Revenue growth | +10.1% (2026H1) ; Q2 +14.4% | ≥10% | Through |
 | Operating cash flow/net profit | 2025 operating cash flow was -RMB 13.82 billion. In 2026Q2 it turned positive at +RMB 9.7 billion, against net profit of RMB 2.16 billion — a 4.5x multiple | ≥1.0 | However (annual basis) |
 | Interest-bearing debt/equity | Net cash: cash and equivalents of RMB 104.7 billion plus short-term wealth management products of RMB 63.6 billion, totalling RMB 168.3 billion | ≤50% | Through |
 | Free cash flow | Operating cash flow turned negative in 2025 at -RMB 13.815 billion, leaving capex uncovered | Positive for 3 consecutive years | However |

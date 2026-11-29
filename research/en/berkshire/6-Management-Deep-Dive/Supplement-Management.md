@@ -2,7 +2,7 @@
 
 - Research date：2026/11/16
 - Price：592.85 USD
-- Market cap：About USD 1.26 trillion
+- Market cap：approx. USD 1.26 trillion
 
 ## Notes
 
@@ -14,7 +14,7 @@ Key-person timeline: Abel becomes CEO on 2026/01/01; Buffett steps down as chair
 |---|---|---|---|---|
 | Greg Abel | CEO (from 2026/01/01) | Directly holds A/B shares; size not separately disclosed | USD 20 million range (salary + bonus) | Joined BHE in 1992, ran the energy business from 2008 and was promoted to vice chairman in 2018 |
 | Ajit Jain | Vice Chairman (Insurance) | Small amount, not separately disclosed | USD 20 million level | Joined in 1986, he built Berkshire Reinsurance single-handedly |
-| Warren Buffett | Honorary Chairman (from 2026/09/18) | About 14% economic interest, about 30% voting rights | USD 100,000 annual salary (unchanged for 60 years) | Took over in 1965, compounding at roughly 19.9% annually |
+| Warren Buffett | Honorary Chairman (from 2026/09/18) | approx. 14% economic interest, about 30% voting rights | USD 100,000 annual salary (unchanged for 60 years) | Took over in 1965, compounding at roughly 19.9% annually |
 | Howard Buffett | Chairman (from 2026/09/18) | A small amount | Not disclosed | Agricultural and public-interest background; long-serving director; non-executive role |
 | Todd Combs | GEICO CEO (and investment manager) | A small amount | USD 20 million level | Joined in 2010; concurrently oversees GEICO from 2025 |
 

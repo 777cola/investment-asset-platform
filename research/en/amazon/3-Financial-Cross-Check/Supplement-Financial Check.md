@@ -2,7 +2,7 @@
 
 - Research date：2026/11/06
 - Price：259.3 USD
-- Market cap：About USD 2.80 trillion
+- Market cap：approx. USD 2.80 trillion
 
 ## Notes
 
@@ -19,7 +19,7 @@ Verification method: benchmark against the consolidated income statement and cas
 | Advertising revenue / growth rate | 19,637 / +12% (earnings call) | RMB 19.64 billion / +11% (East Money article body) | 1 percentage point | Adopt +12%; the text indicates 11%–12% |
 | Capital expenditure | 77,260 (purchase of property and equipment) | 75,900 (cash capex, earnings call) | 1.8% | Write both figures, with RMB 77.26 billion as the primary |
 | TTM free cash flow | -42,400 (company basis) | -46,900 (StoneX levered free cash flow) | 10.6% | Use -42,400, and state the leverage basis |
-| P/E ratio | 20.8x（259.30 / EPS 12.46） | 19.4x (StoneX, October 29 close) | 7.2% | Using 20.8x, with a ~34x ex-floating-gain basis attached |
+| P/E ratio | 20.8x (259.30 / EPS 12.46)  | 19.4x (StoneX, October 29 close) | 7.2% | Using 20.8x, with a ~34x ex-floating-gain basis attached |
 | Market cap | 2.80 trillion (259.30 × 10.81 billion shares) | RMB 2.63 trillion (October 29 close: 243.79) | 6.5% | Using RMB 2.80 trillion (report date) |
 
 > Deviation = (A-B)/B. Source A is the company's original consolidated income statement from its financial report (published 2026/10/29; full text republished by Eastmoney). Source B comprises Chinese media and sell-side summaries: Tonghuashun (2026/10/30), the GuruFocus earnings call summary (2026/10/30), the AMZ123 earnings summary (2026/10/30), the StoneX rating report (2026/10/29; republished by Investing) and Eastmoney (2026/10/30).

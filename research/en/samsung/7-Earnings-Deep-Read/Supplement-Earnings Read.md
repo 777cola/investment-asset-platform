@@ -2,7 +2,7 @@
 
 - Research date：2026/09/21
 - Price：275000.0 KRW
-- Market cap：About KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
+- Market cap：approx. KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
 
 ## Notes
 
@@ -17,12 +17,12 @@ Historical comparison: Samsung's gross margin peaked at roughly 55% during the 2
 | Metric | 2026Q2 | 2026Q1 (estimated) | QoQ | 2025Q2 | YoY |
 |---|---|---|---|---|---|
 | Revenue | 171.5 | 140.0 | +22.5% | 74.6 | +130% |
-| Gross profit | 119.4 | Approximately 91.3 | +30.8% | 25.5 | +368% |
+| Gross profit | 119.4 | approx. 91.3 | +30.8% | 25.5 | +368% |
 | Gross margin | 69.6% | 65.2% | +4.4pct | 34.2% | +35.4pct |
 | Operating profit | 89.49 | 57.4 | +55.9% | 4.68 | +1814% |
 | Operating margin | 52.2% | 41.0% | +11.2pct | 6.3% | +45.9pct |
-| Net profit | 71.62 | 47.1 | +52.0% | 5.12 | Approximately +1300% |
-| Earnings per share (KRW) | 10,849 | Approximately 7,137 | +52% | — | — |
+| Net profit | 71.62 | 47.1 | +52.0% | 5.12 | approx. +1300% |
+| Earnings per share (KRW) | 10,849 | approx. 7,137 | +52% | — | — |
 
 > Q2 and 2025Q2 are as disclosed by the company. 2026Q1 revenue of 140.0 trillion and gross profit of 91.3 trillion are back-solved in this report from the QoQ growth rate (marked "estimated"); Q1 operating profit of 57.4 trillion is back-solved from the company's "up 756.1% YoY" and the 2025Q1 base; and Q1 net profit of 47.1 trillion = first-half 118.7 − Q2 71.62. EPS up 52% QoQ is on the company's disclosed basis.
 

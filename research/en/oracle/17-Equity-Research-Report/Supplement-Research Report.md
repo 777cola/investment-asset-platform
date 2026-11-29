@@ -2,23 +2,23 @@
 
 - Research date：2026/09/14
 - Price：144.79 USD
-- Market cap：About USD 440 billion
+- Market cap：approx. USD 440 billion
 
 ## Notes
 
-Oracle’s fiscal year ends 31 May; FY2027 runs June 2026 to May 2027. FY2026A revenue of approximately RMB 70 billion and net profit of approximately RMB 18.7 billion are our rough estimates, derived from TTM and YoY growth rates rather than company-disclosed figures. FY2027E non-GAAP EPS of USD 8.10 is company guidance; FY2028E is an assumption of this report. All three valuation methods are complete, weighted P/E 50%, EV/EBITDA 30%, sum-of-the-parts 20%.
+Oracle's fiscal year ends 31 May; FY2027 runs June 2026 to May 2027. FY2026A revenue of approximately RMB 70 billion and net profit of approximately RMB 18.7 billion are our rough estimates, derived from TTM and YoY growth rates rather than company-disclosed figures. FY2027E non-GAAP EPS of USD 8.10 is company guidance; FY2028E is an assumption of this report. All three valuation methods are complete, weighted P/E 50%, EV/EBITDA 30%, sum-of-the-parts 20%.
 
 ## Earnings forecast (fiscal year ending May, USD billion)
 
 | Metric | FY2026A | FY2027E | FY2028E |
 |---|---|---|---|
-| Operating revenue | Approximately 700 | Approximately 900 | Approximately 1,100 |
+| Operating revenue | approx. 700 | approx. 900 | approx. 1,100 |
 | Year-on-year | +22% (rough estimate) | +29% | +22% |
-| Operating margin | About 40% | Approximately 42% | About 40% |
-| GAAP net profit | Approximately 187 | Approximately 235 | Approximately 265 |
-| Non-GAAP EPS (USD) | Approximately 7.20 | 8.10 (guidance) | 9.50 |
-| Capital expenditure | 556.6 | 900–950 | Approximately 950 |
-| Free cash flow | -237 | Approximately -150 | Approximately -30 |
+| Operating margin | approx. 40% | approx. 42% | approx. 40% |
+| GAAP net profit | approx. 187 | approx. 235 | approx. 265 |
+| Non-GAAP EPS (USD) | approx. 7.20 | 8.10 (guidance) | 9.50 |
+| Capital expenditure | 556.6 | 900–950 | approx. 950 |
+| Free cash flow | -237 | approx. -150 | approx. -30 |
 
 > FY2027E revenue and EPS follow company guidance (EPS USD 8.10). FY2026A revenue and net profit are our rough estimates, derived from TTM and YoY growth. FY2028E reflects our assumptions. Capex and free cash flow for FY2026A are company-disclosed.
 

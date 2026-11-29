@@ -2,7 +2,7 @@
 
 - Research date：2026/10/05
 - Price：189.4 USD
-- Market cap：About USD 456 billion
+- Market cap：approx. USD 456 billion
 
 ## Notes
 
@@ -14,9 +14,9 @@
 |---|---|---|---|
 | Current (PS 74x) | USD 189 | 0% | Neutral scenario −37%, risk-reward inverted |
 | Already held (low cost) | — | ≤2% | Trim the position to a size that no longer affects the portfolio, retaining a tracking position |
-| PS 40x | About USD 102 | 0–1% | Still above neutral valuation; tracking position only |
+| PS 40x | approx. USD 102 | 0–1% | Still above neutral valuation; tracking position only |
 | PS 30x | Around USD 80 | 3% (initial position) | Near the neutral scenario, the risk-reward turns positive |
-| PS 20x | About USD 55 | 5% (cap) | Near the pessimistic scenario, margin of safety emerges |
+| PS 20x | approx. USD 55 | 5% (cap) | Near the pessimistic scenario, margin of safety emerges |
 
 > PS-implied share price = TTM revenue of USD 6.162 billion × target multiple ÷ 2.41 billion shares (rough calculation; TTM revenue does not depend on the share price). Position size is shown as a percentage of the equity portfolio, excluding cash.
 

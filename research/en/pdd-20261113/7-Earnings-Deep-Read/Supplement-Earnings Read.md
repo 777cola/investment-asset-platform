@@ -2,7 +2,7 @@
 
 - Research date：2026/11/13
 - Price：78.97 USD
-- Market cap：About USD 112.4 billion
+- Market cap：approx. USD 112.4 billion
 
 ## Notes
 
@@ -42,7 +42,7 @@ Segment YoY: advertising 576/556.5−1=3.5%; transaction services 547/484.1−1=
 | General and administrative expenses | 23 | 15 | +53.3% | Expense ratio 2.1%, rising compliance and governance costs |
 | Selling expenses | 297 | 273 | +8.8% | Expense ratio 26.4%; subsidy intensity unchanged |
 | Other income | −74 | +1.2 | Turns negative | Including the EU's EUR 200 million fine and FX losses |
-| Cash and short-term investments (end of period) | 4,564 | 4,223（2025/12/31） | +8.1% | Net increase of RMB 34.1 billion in the half year |
+| Cash and short-term investments (end of period) | 4,564 | 4,223 (2025/12/31)  | +8.1% | Net increase of RMB 34.1 billion in the half year |
 | Interest-bearing debt | 0 | 0 | — | No bank loans, no bonds |
 
 > Pinduoduo 2026Q2 results. Sales expense derived from the 26.4% sales expense ratio (297 ≈ 1,123.6 × 26.4%) and may differ from the company-reported figure by an amount in the hundreds of millions.

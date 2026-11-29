@@ -17,7 +17,7 @@ Source A: original figures from JD.com's Q2 and interim 2026 results announcemen
 | Net profit attributable to shareholders RMB 7.1 billion | Earnings announcement 71 (+14.5%) | Media 71 | 0% | Adopt |
 | Non-GAAP net profit RMB 8.9 billion | Results announcement 89 (+20.3%) | Broker quick take 89 | 0% | Adopt |
 | New business operating loss of RMB 9.85 billion | Earnings announcement 98.5 | Media reports: 98–99 (rounded) | ≤0.5% | Using reported figures |
-| Cash and short-term investments: RMB 235.1 billion | Results announcement 2,351 (including restricted cash) | Media cited "cash of about RMB 230 billion" | Approximately 2% | Use reported figures; restricted shares are included |
+| Cash and short-term investments: RMB 235.1 billion | Results announcement 2,351 (including restricted cash) | Media cited "cash of about RMB 230 billion" | approx. 2% | Use reported figures; restricted shares are included |
 | Total market cap HKD 280.1 billion | HKEX 99.40 × 2.818 billion shares | Media cited about RMB 280 billion | 0.04% | Using calculated values |
 | Food-delivery share | UBS March 2026 order-volume basis 7% | iResearch 2026Q2 blended basis 15% | >100% | Change the range statement to 7%–15% |
 

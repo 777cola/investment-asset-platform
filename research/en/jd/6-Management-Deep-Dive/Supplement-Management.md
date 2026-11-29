@@ -23,7 +23,7 @@ Shareholding and voting rights are estimated on the public structure of 20 votes
 
 | Action | Amount/scale | Rating | Results |
 |---|---|---|---|
-| Delivery strategic investment | About RMB 40 billion over two years | Taking the fight to the rival's home turf, with no structural advantage | Share 31%→7%–10%, still a quarterly loss of RMB 9.85 billion |
+| Delivery strategic investment | approx. RMB 40 billion over two years | Taking the fight to the rival's home turf, with no structural advantage | Share 31%→7%–10%, still a quarterly loss of RMB 9.85 billion |
 | Logistics infrastructure | More than 1,500 warehouses, 1,000 autonomous vehicles and 900,000 ecosystem employees | A: Two decades of accumulated core assets | Logistics Q2 revenue RMB 64.1 billion, +24.3%, margin 3.5% |
 | R&D investment | Q2 RMB 7.3 billion, +37.7% (2.1% of revenue) | B+: Counter-cyclical AI investment — right direction, unproven returns | No revenue contribution in sight in the near term |
 | Shareholder returns | Annual dividend from 2024; USD 3 billion buyback announced March 2024, running to March 2027 | C: Some action, but at a low proportion, with no institutionalised commitment | Dividend yield below 2%, with buybacks providing limited support to the share price |

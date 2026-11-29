@@ -2,7 +2,7 @@
 
 - Research date：2026/09/21
 - Price：275000.0 KRW
-- Market cap：About KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
+- Market cap：approx. KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
 
 ## Notes
 

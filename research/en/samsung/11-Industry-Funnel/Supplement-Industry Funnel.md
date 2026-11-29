@@ -2,7 +2,7 @@
 
 - Research date：2026/09/21
 - Price：275000.0 KRW
-- Market cap：About KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
+- Market cap：approx. KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
 
 ## Notes
 
@@ -16,10 +16,10 @@ Kioxia (285A.T) listed in Tokyo in December 2024; this report did not obtain rel
 
 | The company | Market cap | Latest quarterly revenue growth rate | Operating margin | PE | ROE (rough estimate) | Position |
 |---|---|---|---|---|---|---|
-| Samsung Electronics | KRW 1,793 trillion (about USD 1.20 trillion) | +130% | 52.2% | 7.5x (H1 annualized) | Approximately 24% | All-rounder: storage first, HBM second, foundry third |
-| SK hynix | KRW 1,291 trillion (about USD 0.92 trillion) | +198%（2026Q1） | 71.5%（2026Q1） | 17.2x（TTM） | Very high (>50%) | HBM leader with high purity and maximum elasticity |
-| Micron | About USD 1.22 trillion | +346%（FY26Q3） | Gross margin 84.9% | 6.5x（2027E） | Very high (>50%) | Pure storage play + long-term contracts locking in prices |
-| TSMC | About TWD 6.25 trillion (about USD 1.95 trillion) | +36.0% | Gross margin 67.7% | 27.9x（TTM） | About 50% (rough estimate) | Foundry monopoly: the inevitable path for AI chips |
+| Samsung Electronics | KRW 1,793 trillion (about USD 1.20 trillion) | +130% | 52.2% | 7.5x (H1 annualized) | approx. 24% | All-rounder: storage first, HBM second, foundry third |
+| SK hynix | KRW 1,291 trillion (about USD 0.92 trillion) | +198% (2026Q1)  | 71.5% (2026Q1)  | 17.2x (TTM)  | Very high (>50%) | HBM leader with high purity and maximum elasticity |
+| Micron | approx. USD 1.22 trillion | +346% (FY26Q3)  | Gross margin 84.9% | 6.5x (2027E)  | Very high (>50%) | Pure storage play + long-term contracts locking in prices |
+| TSMC | approx. TWD 6.25 trillion (about USD 1.95 trillion) | +36.0% | Gross margin 67.7% | 27.9x (TTM)  | approx. 50% (rough estimate) | Foundry monopoly: the inevitable path for AI chips |
 | Kioxia | — (Tokyo-listed, data not obtained) | — | — | — | — | NAND pure-play, no DRAM |
 | ChangXin Memory Technologies | Not listed | — | — | — | — | DDR5 ramps up, hitting consumer-grade prices |
 

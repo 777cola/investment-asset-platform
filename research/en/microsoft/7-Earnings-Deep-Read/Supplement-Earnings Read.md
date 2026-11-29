@@ -2,7 +2,7 @@
 
 - Research date：2026/07/31
 - Price：464.72 USD
-- Market cap：About USD 3.45 trillion
+- Market cap：approx. USD 3.45 trillion
 
 ## Notes
 
@@ -12,7 +12,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 
 | Metric | FY26Q4 | FY25Q4 | Year-on-year | Note |
 |---|---|---|---|---|
-| Revenue | 90,010 | 76,441 | +17.8% | About 2.6% above the consensus |
+| Revenue | 90,010 | 76,441 | +17.8% | approx. 2.6% above the consensus |
 | Gross profit | 60,487 | 52,424 | +15.4% | Gross margin 67.2%, -1.4pct |
 | Selling, R&D and administrative expenses | 19,884 | 18,101 | +9.9% | Expense ratio 22.1%, down 1.6 pct |
 | Operating profit | 40,603 | 34,323 | +18.3% | Margin 45.1%, +0.2pct |
@@ -42,10 +42,10 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 | Smart cloud revenue | USD 39.3 billion | +32% | Azure is the main engine |
 | Microsoft cloud revenue | USD 59.3 billion | +27% | Full-year RMB 214.0 billion |
 | Azure and other cloud services | +43% | Up 40% last quarter | Next-quarter guidance of about +45% (constant currency) |
-| The two non-intelligent cloud segments combined | About USD 50.7 billion | — | 900.1 − 393 rough calculation, covering Office, LinkedIn, Windows, gaming and search |
+| The two non-intelligent cloud segments combined | approx. USD 50.7 billion | — | 900.1 − 393 rough calculation, covering Office, LinkedIn, Windows, gaming and search |
 | Commercial remaining performance obligations | USD 678 billion | +84% | Excluding OpenAI, +25%, weighted tenor 2.3 years |
 | Microsoft 365 Copilot | 30 million paid seats | 20 million last quarter | Net new additions doubled QoQ; ARPU not disclosed |
-| Capital expenditure (including finance leases) | USD 41 billion | +70% | About two-thirds are short-lived assets such as CPUs and GPUs |
+| Capital expenditure (including finance leases) | USD 41 billion | +70% | approx. two-thirds are short-lived assets such as CPUs and GPUs |
 
 > Data source: Microsoft FY2026Q4 earnings release and earnings call (2026/07/29). This quarter's summary did not break out the Productivity and Business Processes and More Personal Computing segments separately; totals in the table are derived as revenue less Intelligent Cloud.
 
@@ -91,4 +91,4 @@ The balance sheet still has room: cash and short-term investments of about RMB 9
 - Microsoft FY2026Q4 call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
 - Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561.
-- Microsoft’s quarterly income statement and free cash flow, through FY2026Q4, are on stockanalysis.com/stocks/msft/financials/. Share price and 52-week range are as of the 2026/07/31 close.
+- Microsoft's quarterly income statement and free cash flow, through FY2026Q4, are on stockanalysis.com/stocks/msft/financials/. Share price and 52-week range are as of the 2026/07/31 close.

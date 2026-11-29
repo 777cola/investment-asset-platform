@@ -2,7 +2,7 @@
 
 - Research date：2026/08/07
 - Price：483.36 USD
-- Market cap：About USD 802 billion
+- Market cap：approx. USD 802 billion
 
 ## Notes
 
@@ -15,7 +15,7 @@ Seven metric definitions: revenue growth is latest-quarter YoY; gross and net ma
 | Revenue growth | USD 11.536 billion, +50.1% YoY | ≥15% | Through |
 | Gross margin | 56.0% (+12.8pct YoY) | ≥40% and trending upward | Through |
 | Net margin | GAAP 19.9% (net profit RMB 2.297 billion) | ≥10% | Through |
-| ROE | About 10% (TTM net profit RMB 6.4 billion / net assets of approximately RMB 63 billion) | ≥15% | Does not pass |
+| ROE | approx. 10% (TTM net profit RMB 6.4 billion / net assets of approximately RMB 63 billion) | ≥15% | Does not pass |
 | Operating cash flow / net profit | ~1.0x (OCF c.RMB 0.3bn, rough estimate) | ≥0.8 | Through |
 | Interest-bearing debt / EBITDA | Net cash (long-term debt in the region of USD 3 billion) | ≤2x | Through |
 | Valuation | PE (TTM) 125x; PEG about 2.5 | PE ≤ 30 or PEG ≤ 1.5 | Fails to pass |

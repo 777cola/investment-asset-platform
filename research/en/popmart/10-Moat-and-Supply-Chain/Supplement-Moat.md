@@ -2,7 +2,7 @@
 
 - Research date：2026/09/07
 - Price：156.2 HKD
-- Market cap：About HKD 209 billion
+- Market cap：approx. HKD 209 billion
 
 ## Notes
 
@@ -26,8 +26,8 @@ Data sources: 2026 interim results announcement (stores, members, IP structure, 
 | The company | Positioning | Revenue scale | Gross margin | Differences from Pop Mart |
 |---|---|---|---|---|
 | Pop Mart | Proprietary IP + self-operated stores + globalization | 2026H1 RMB 17.17 billion | 69.7% | The only Chinese designer-toy brand to make overseas self-operated stores work |
-| Bloks | Building-block character toys (mainly licensed IP) | 2026Q1: RMB 595 million (+2.7%), or roughly RMB 2.4 billion annualised | Approximately 55% | Low ticket prices and channel expansion into lower-tier markets, with volumes driven by licensed IP |
-| TOP TOY (MINISO) | Trendy toy collectible stores | 2026H1: RMB 985 million (+32.7%), operating loss RMB 72 million | About 40% | Strong channels, weak proprietary IP; reliant on co-branding and value for money |
+| Bloks | Building-block character toys (mainly licensed IP) | 2026Q1: RMB 595 million (+2.7%), or roughly RMB 2.4 billion annualised | approx. 55% | Low ticket prices and channel expansion into lower-tier markets, with volumes driven by licensed IP |
+| TOP TOY (MINISO) | Trendy toy collectible stores | 2026H1: RMB 985 million (+32.7%), operating loss RMB 72 million | approx. 40% | Strong channels, weak proprietary IP; reliant on co-branding and value for money |
 | 52TOYS | Hardcore collectible toys | Annual revenue of about RMB 600 million | — | Own IP 24.5%, licensed 64.5%, net margin 4.7% |
 | Jellycat (UK) | Plush gifts | Not listed | — | Europe and the US hold stronger plush-toy mindshare and compete head-on in the core plush arena |
 | Kayou | Trading card games | Not listed (71.1% share) | — | Different categories, but competing for the same collector base |

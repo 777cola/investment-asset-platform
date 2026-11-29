@@ -2,7 +2,7 @@
 
 - Research date：2026/10/16
 - Price：1641.52 USD
-- Market cap：About USD 624 billion (about EUR 538 billion)
+- Market cap：approx. USD 624 billion (about EUR 538 billion)
 
 ## Notes
 
@@ -12,12 +12,12 @@ Market cap, growth, P/E and ROE are approximate as of mid-October 2026 (share pr
 
 | The company | Market cap | Revenue growth | Gross margin | PE | ROE |
 |---|---|---|---|---|---|
-| ASML | USD 624 billion | +36%（FY26E） | 56% | 41x | 50%+ |
-| KLA | About USD 170 billion | +20% | 60% | 30x | 60% |
-| Applied Materials (AMAT) | About USD 230 billion | +15% | 47% | 22x | 35% |
-| Lam Research LRCX | About USD 180 billion | +25% | 48% | 25x | 45% |
-| Tokyo Electron (TEL) | About USD 90 billion | +20% | 45% | 22x | 30% |
-| NAURA Technology | About USD 42 billion | +30% | 42% | 35x | 20% |
+| ASML | USD 624 billion | +36% (FY26E)  | 56% | 41x | 50%+ |
+| KLA | approx. USD 170 billion | +20% | 60% | 30x | 60% |
+| Applied Materials (AMAT) | approx. USD 230 billion | +15% | 47% | 22x | 35% |
+| Lam Research LRCX | approx. USD 180 billion | +25% | 48% | 25x | 45% |
+| Tokyo Electron (TEL) | approx. USD 90 billion | +20% | 45% | 22x | 30% |
+| NAURA Technology | approx. USD 42 billion | +30% | 42% | 35x | 20% |
 
 ## Initial screen: eliminate names with too large a technology gap
 

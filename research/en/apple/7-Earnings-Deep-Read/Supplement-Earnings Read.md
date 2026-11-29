@@ -2,7 +2,7 @@
 
 - Research date：2026/08/03
 - Price：303.42 USD
-- Market cap：About USD 4.41 trillion
+- Market cap：approx. USD 4.41 trillion
 
 ## Notes
 
@@ -42,12 +42,12 @@ Income statement and segment tables are based on Apple's FY2026Q3 results, relea
 
 | Metric | Amount | Explanation |
 |---|---|---|
-| Operating cash flow (TTM) | About 115 | Derived from the quarterly operating cash flow ratio; single-quarter disclosures were not used |
-| Capital expenditure (TTM) | About 12 | Stores, data centers, manufacturing equipment |
-| Free cash flow (TTM) | Approximately 103 | Operating cash flow less capital expenditure |
-| Share buybacks and dividends (TTM) | Approximately 115 | Buybacks of about 100 and dividends of about 15.6 exceed free cash flow |
-| Cash and securities | Approximately 130 | Including long-term marketable securities |
-| Long-term debt | About 98 | Replace overseas cash with low-interest debt, non-operating risk |
+| Operating cash flow (TTM) | approx. 115 | Derived from the quarterly operating cash flow ratio; single-quarter disclosures were not used |
+| Capital expenditure (TTM) | approx. 12 | Stores, data centers, manufacturing equipment |
+| Free cash flow (TTM) | approx. 103 | Operating cash flow less capital expenditure |
+| Share buybacks and dividends (TTM) | approx. 115 | Buybacks of about 100 and dividends of about 15.6 exceed free cash flow |
+| Cash and securities | approx. 130 | Including long-term marketable securities |
+| Long-term debt | approx. 98 | Replace overseas cash with low-interest debt, non-operating risk |
 | Net cash | Around 30 | Cash minus debt; declining for three consecutive years |
 
 > Cash flow is a rough estimate derived from last year's cash flow rate and this quarter's profit level; the company does not disclose single-quarter operating cash flow separately in its quarterly report. Cash and debt are approximate balance-sheet figures. No figure marked "approximately" should be cited as a company-disclosed value.

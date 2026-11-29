@@ -2,7 +2,7 @@
 
 - Research date：2026/10/12
 - Price：29.26 HKD
-- Market cap：About HKD 126.7 billion
+- Market cap：approx. HKD 126.7 billion
 
 ## Notes
 
@@ -12,7 +12,7 @@ Basis: Kuaishou Q2 2026 results (August 18, 2026); share price at October 12, 20
 
 | Metric | 2026E | 2027E neutral | 2027E bear case | 2027E optimistic |
 |---|---|---|---|---|
-| Operating revenue | 1,450 (+2%, rough estimate) | 1,480（+2%） | 1,390（-4%） | 1,560（+8%） |
+| Operating revenue | 1,450 (+2%, rough estimate) | 1,480 (+2%)  | 1,390 (-4%)  | 1,560 (+8%)  |
 | Gross margin | 51.5% | 52.0% | 50.0% | 54.0% |
 | Adjusted net profit | 89.9 (consensus) | 90 | 55 | 110 |
 | Adjusted net margin | 6.2% | 6.1% | 4.0% | 7.1% |

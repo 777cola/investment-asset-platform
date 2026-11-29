@@ -12,7 +12,7 @@ Executive shareholding and compensation are drawn from Tencent's 2025 annual rep
 
 | Name | Position | Shareholding | Compensation (annual report basis) | Resume highlights |
 |---|---|---|---|---|
-| Ma Huateng | Chairman and Chief Executive Officer | 8.82% (805 million shares) | Approximately HKD 48.53 million | Founded in 1998 with a product and technology background, he rarely gives interviews |
+| Ma Huateng | Chairman and Chief Executive Officer | 8.82% (805 million shares) | approx. HKD 48.53 million | Founded in 1998 with a product and technology background, he rarely gives interviews |
 | Martin Lau | President | Personal shareholding not disclosed | Director compensation is set out in the annual report | Joined from Goldman Sachs in 2005; leads investment and capital allocation; primary respondent on earnings calls |
 | Ren Yuxin | Chief Operating Officer | — | — | Interactive Entertainment and Platform Business Group, de facto head of gaming |
 | Xu Chenye | Chief Information Officer | — | — | Founding team member responsible for technology and information architecture |

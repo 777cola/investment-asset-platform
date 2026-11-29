@@ -25,12 +25,12 @@ Correlation coefficients are subjective estimates; no regression was run. Positi
 
 | Underlying | Correlation coefficient | Overlap risk |
 |---|---|---|
-| NVIDIA | Approximately 0.8–0.9 | Same driver (AI capex), moving in lockstep |
-| ASML | Approximately 0.7–0.8 | Upstream and downstream tied: TSMC capex = ASML orders |
-| Philadelphia Semiconductor Index | Approximately 0.9 | Broadly in line |
-| TAIEX | Approximately 0.85 | TSMC accounts for about 30% of the index weight |
-| Apple | Approximately 0.5 | Customer relationships, but different drivers |
-| US long-term Treasuries | Approximately -0.3 | Interest-rate sensitivity runs in opposite directions |
+| NVIDIA | approx. 0.8–0.9 | Same driver (AI capex), moving in lockstep |
+| ASML | approx. 0.7–0.8 | Upstream and downstream tied: TSMC capex = ASML orders |
+| Philadelphia Semiconductor Index | approx. 0.9 | Broadly in line |
+| TAIEX | approx. 0.85 | TSMC accounts for about 30% of the index weight |
+| Apple | approx. 0.5 | Customer relationships, but different drivers |
+| US long-term Treasuries | approx. -0.3 | Interest-rate sensitivity runs in opposite directions |
 
 > The correlation coefficients are subjective estimates based on weekly returns over 2025–2026 rather than precise regression output, and serve only to gauge diversification effects.
 

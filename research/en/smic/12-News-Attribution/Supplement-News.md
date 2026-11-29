@@ -2,7 +2,7 @@
 
 - Research date：2026/08/10
 - Price：126.25 CNY
-- Market cap：About RMB 1.08 trillion
+- Market cap：approx. RMB 1.08 trillion
 
 ## Notes
 
@@ -26,8 +26,8 @@ Share-price reactions use exchange daily quotes (A-share 688981, H-share 00981).
 
 | Composition | Magnitude | Note |
 |---|---|---|
-| A/H premium narrows | Approximately -RMB 10 | The premium fell from above 160% in early July to 121% |
-| Sector valuation de-rating | Approximately -RMB 25 | The semiconductor index pulled back over the same period, with Hua Hong and Cambricon selling off in tandem. |
+| A/H premium narrows | approx. -RMB 10 | The premium fell from above 160% in early July to 121% |
+| Sector valuation de-rating | approx. -RMB 25 | The semiconductor index pulled back over the same period, with Hua Hong and Cambricon selling off in tandem. |
 | Earnings expectations unchanged | 0 | Q1 already reported, Q2 guidance unchanged, no new fundamental information |
 | Total | -47 yuan (-27%) | Valuation drove all of it; fundamentals drove none. |
 

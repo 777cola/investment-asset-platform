@@ -2,7 +2,7 @@
 
 - Research date：2026/08/07
 - Price：483.36 USD
-- Market cap：About USD 802 billion
+- Market cap：approx. USD 802 billion
 
 ## Notes
 
@@ -27,8 +27,8 @@ The moat score is a proprietary standard for this report, covering six items: li
 |---|---|---|---|---|
 | NVIDIA | USD 75.2 billion (FY27Q1, including networking) | 74.9% | Standard setter, CUDA + full rack | Very high: pricing and capacity under dual pressure |
 | AMD | USD 6.7 billion (2026Q2) | 56.0% | Second supplier + value for money | — |
-| Broadcom | AI semiconductors USD 16.7 billion (FY26Q3) | Approximately 75% | Cloud providers' custom ASIC partners | Mid-to-high end: capture inference growth directly |
-| Intel | Server CPU share eroding | Approximately 35% | Traditional CPU leader | Low: CPU side has little room to counterattack |
+| Broadcom | AI semiconductors USD 16.7 billion (FY26Q3) | approx. 75% | Cloud providers' custom ASIC partners | Mid-to-high end: capture inference growth directly |
+| Intel | Server CPU share eroding | approx. 35% | Traditional CPU leader | Low: CPU side has little room to counterattack |
 | Google | TPU for internal use | Not applicable | In-house development replaces procurement | Reduce purchased GPUs |
 
 > NVIDIA figures cover FY2027Q1 (quarter ending April 2026) and include networking; AMD covers 2026Q2; Broadcom covers FY26Q3 (to be reported in September 2026, after the date of this report, and included only as an industry-structure reference, not as a basis for this report's conclusions), with its AI semiconductor figures including XPU. Intel and Google figures are estimates based on publicly reported figures.

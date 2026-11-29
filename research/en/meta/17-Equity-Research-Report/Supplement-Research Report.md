@@ -2,7 +2,7 @@
 
 - Research date：2026/11/02
 - Price：606.73 USD
-- Market cap：About USD 1.58 trillion
+- Market cap：approx. USD 1.58 trillion
 
 ## Notes
 
@@ -16,9 +16,9 @@ Point-in-time research as of November 2, 2026; all data reflect information publ
 | Advertising revenue | 63,060 | +26.0% | 249,800 | 287,300 |
 | Operating profit | 12,988 | -37.0% | 88,000 | 97,000 |
 | Net profit | 9,860 | +264% | 73,000 | 75,600 |
-| Adjusted EPS (USD) | 7.40 | — | Approximately 29 | About 28 |
+| Adjusted EPS (USD) | 7.40 | — | approx. 29 | approx. 28 |
 | Capital expenditure | 34,910 | +85.6% | 140,000 | 160,000 |
-| Free cash flow | -2,120 | Turns negative | Approximately -5,000 | Approximately 5,000 |
+| Free cash flow | -2,120 | Turns negative | approx. -5,000 | approx. 5,000 |
 
 > 2026E revenue is 181,708 for the first three quarters plus a Q4 guidance midpoint of 74,500. 2027E is our own assumption (revenue +15%, capex RMB 160 billion). Adjusted EPS is an estimate, not company guidance.
 

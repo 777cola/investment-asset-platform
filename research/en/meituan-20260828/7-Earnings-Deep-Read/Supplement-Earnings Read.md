@@ -30,9 +30,9 @@ All figures are sourced from Meituan's 2026Q2 and interim results announcement (
 | Core local commerce | 715.3 | +10.1% | 56.7 | 36.4 |
 | Among these, delivery services | 267.8 | +13.1% | — | — |
 | Merchant services | 396.0 | +4.0% | — | — |
-| Product sales | Approximately 51.5 | +78.9% | — | — |
+| Product sales | approx. 51.5 | +78.9% | — | — |
 | New business | 331.1 | +25.0% | -17.4 | -38.6 |
-| Unallocated items | — | — | Approximately -12.4 | -35.6 |
+| Unallocated items | — | — | approx. -12.4 | -35.6 |
 | Group total | 1,046.4 | +14.4% | 26.9 | -37.8 |
 
 > Merchandise sales is a derived figure, with Q2 unallocated items as the balancing item (26.9 - 56.7 + 17.4). Core local commerce operating margin reached 7.9%, up 2.2pp YoY, while the new initiatives operating loss margin narrowed from 7.1% to 5.3%. Unallocated items loss widened 57.2% YoY, mainly on AI investment.
@@ -46,7 +46,7 @@ All figures are sourced from Meituan's 2026Q2 and interim results announcement (
 | Cash and cash equivalents | 1,047 | — | — |
 | Short-term wealth management investments | 636 | — | — |
 | Cash and short-term investments combined | 1,683 | — | Roughly 38% of market cap (gross) |
-| Net cash (estimated) | Approximately 1,200 | — | Deduct interest-bearing debt and restricted funds |
+| Net cash (estimated) | approx. 1,200 | — | Deduct interest-bearing debt and restricted funds |
 
 > Operating and financing cash flow for 2025 are taken from the 2025 annual results announcement (2026/03/26). Net cash is a working-file media estimate rather than an announced figure; the roughly RMB 48.3 billion gap between the gross and net amounts mainly reflects interest-bearing debt and restricted funds.
 

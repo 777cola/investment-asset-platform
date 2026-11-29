@@ -2,7 +2,7 @@
 
 - Research date：2026/10/23
 - Price：65.85 USD
-- Market cap：About USD 270 billion
+- Market cap：approx. USD 270 billion
 
 ## Notes
 
@@ -34,7 +34,7 @@ Together those two numbers explain his line about "making money even if nothing 
 
 He would hesitate in two places. First, debt: USD 15.3 billion of debt against USD 8.2 billion of cash leaves USD 7.1 billion of net debt — modest, but not net cash like Apple. Second, buybacks exceeding FCF: Q3 buybacks of USD 4.8 billion against quarterly FCF of only USD 2.884 billion, with the gap covered by balance-sheet cash and debt. He likes buybacks, but not buybacks funded with borrowed money. That would push his bid a little lower — he would only feel there is a "genuine margin of safety" around USD 55.
 
-## Munger’s inversion: what would have to happen for the stock to fall from 66 to 45?
+## Munger's inversion: what would have to happen for the stock to fall from 66 to 45?
 
 Munger would not ask "how high can it go"; he would ask "under what circumstances does it halve". Three triggers, ranked by probability:
 

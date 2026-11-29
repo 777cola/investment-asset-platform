@@ -2,7 +2,7 @@
 
 - Research date：2026/11/02
 - Price：606.73 USD
-- Market cap：About USD 1.58 trillion
+- Market cap：approx. USD 1.58 trillion
 
 ## Notes
 
@@ -13,13 +13,13 @@ Comparable company data: Meta figures are from its Q3 2026 earnings report; Goog
 | The company | Market cap (approx.) | Revenue growth | Advertising/core growth | P/E (TTM) | Free cash flow | Funnel determination |
 |---|---|---|---|---|---|---|
 | Meta | USD 1.58 trillion | +26.1% | Advertising +25.9% | 21x | -USD 2.12 billion | Final selection (watch) |
-| Google | USD 3.47 trillion | +24.7% | Advertising +10.6% | Approximately 14.8x | Negative | Final selection (comparison) |
-| Amazon | USD 2.70 trillion | +12.1% | Advertising +10.9% | Approximately 20.4x | Negative | Second-round elimination |
-| Microsoft | USD 3.70 trillion | +18.8% | Cloud +48.2% | Approximately 25.9x | +USD 18.63 billion | Second-round elimination |
+| Google | USD 3.47 trillion | +24.7% | Advertising +10.6% | approx. 14.8x | Negative | Final selection (comparison) |
+| Amazon | USD 2.70 trillion | +12.1% | Advertising +10.9% | approx. 20.4x | Negative | Second-round elimination |
+| Microsoft | USD 3.70 trillion | +18.8% | Cloud +48.2% | approx. 25.9x | +USD 18.63 billion | Second-round elimination |
 | Pinterest | — | +11.9% | Advertising +11.9% | — | — | First-round elimination |
 | Reddit | — | +53% | Advertising +53% | — | — | First-round elimination |
 
-> Meta’s market cap is based on USD 606.73 × 2.596 billion shares. Google, Amazon and Microsoft market caps and P/E ratios use public quotes as of end-October 2026 (East Money/Yahoo basis) and are approximate only. Revenue and advertising growth figures are cited from an Everbright Securities compilation dated 2026/10/30. Of the four major cloud players, only Microsoft generates positive free cash flow (USD 18.63 billion); the rest are negative, totaling -USD 27.31 billion. Pinterest and Reddit market caps and P/E ratios are unverified and left blank.
+> Meta's market cap is based on USD 606.73 × 2.596 billion shares. Google, Amazon and Microsoft market caps and P/E ratios use public quotes as of end-October 2026 (East Money/Yahoo basis) and are approximate only. Revenue and advertising growth figures are cited from an Everbright Securities compilation dated 2026/10/30. Of the four major cloud players, only Microsoft generates positive free cash flow (USD 18.63 billion); the rest are negative, totaling -USD 27.31 billion. Pinterest and Reddit market caps and P/E ratios are unverified and left blank.
 
 ## Four funnel criteria: define first, then screen
 

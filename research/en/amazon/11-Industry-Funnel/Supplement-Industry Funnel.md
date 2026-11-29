@@ -2,7 +2,7 @@
 
 - Research date：2026/11/06
 - Price：259.3 USD
-- Market cap：About USD 2.80 trillion
+- Market cap：approx. USD 2.80 trillion
 
 ## Notes
 
@@ -12,7 +12,7 @@ Screening criteria for the candidate pool: first, an independently reconcilable 
 
 | The company | Market cap | Cloud/core growth | PE | 2026 capital expenditure | Funnel conclusion |
 |---|---|---|---|---|---|
-| Amazon | USD 2.80 trillion (11/06) | AWS +39.3% (RMB 46 billion) | 20.8x TTM (about 34x excluding unrealized gains) | About RMB 220 billion, rising further in 2027 | Final pick: the only name generating cash flow across all three legs |
+| Amazon | USD 2.80 trillion (11/06) | AWS +39.3% (RMB 46 billion) | 20.8x TTM (about 34x excluding unrealized gains) | approx. RMB 220 billion, rising further in 2027 | Final pick: the only name generating cash flow across all three legs |
 | Microsoft | USD 3.45 trillion (07/31) | Azure +48% | 25.8x TTM | RMB 170 billion (after downward revision) | Final pick: better company, pricier valuation |
 | Alphabet | USD 3.42 trillion (10/30) | Google Cloud +103% (RMB 30.7 billion) | EV/EBIT approximately 21x | RMB 195–205 billion | Screened in but not top picks: subscale cloud, advertising reliant on search |
 | Meta | USD 1.58 trillion (11/02) | No external cloud business | 21x TTM | AI only serves advertising | AI capex with returns that cannot be independently verified has been eliminated |

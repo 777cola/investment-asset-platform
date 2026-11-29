@@ -2,7 +2,7 @@
 
 - Research date：2026/08/10
 - Price：126.25 CNY
-- Market cap：About RMB 1.08 trillion
+- Market cap：approx. RMB 1.08 trillion
 
 ## Notes
 
@@ -13,7 +13,7 @@ Executive ages, shareholdings and pay are drawn from the "Directors, Supervisors
 | Name | Position | Age | Shareholding | 2025 compensation | Resume highlights |
 |---|---|---|---|---|---|
 | Liu Xunfeng | Chairman, Executive Director | 61 | 10.63 million shares (2024 incentive basis) | Not separately disclosed | A veteran executive of large industrial conglomerates and a member of the 14th National Committee of the CPPCC, he has served as chairman since 2023 |
-| Zhao Haijun | Co-CEO | About 62 | Not disclosed | Not separately disclosed | Joined in 2010; previously head of operations and chief operating officer. Co-CEO since 2017, overseeing mature-node processes and operations |
+| Zhao Haijun | Co-CEO | approx. 62 | Not disclosed | Not separately disclosed | Joined in 2010; previously head of operations and chief operating officer. Co-CEO since 2017, overseeing mature-node processes and operations |
 | Liang Mong-song | Co-CEO | 74 | Incentive shares not separately disclosed | RMB 28.81 million | Over 40 years of semiconductor experience, including prior roles at TSMC and Samsung; joined in 2017 and now heads advanced-process R&D |
 | Wu Junfeng | Head of Finance | — | — | Not separately disclosed | Earlier earnings calls were used to explain the depreciation and capex methodology |
 
@@ -25,7 +25,7 @@ Executive ages, shareholdings and pay are drawn from the "Directors, Supervisors
 |---|---|---|---|---|
 | STAR Market IPO | RMB 53.2 billion | 2020/07 | Equity financing | Monetising the A-share valuation premium in a single transaction was the most important financing move of the past five years |
 | Annual capital expenditure | USD 8.1 billion | Full year 2025 | Capacity expansion | Made up 87% of revenue, ahead of guidance at the start of the year |
-| 2026 capital expenditure | About USD 8.1 billion | 2026 guidance | Capacity expansion | Flat versus 2025, depreciation +30% YoY |
+| 2026 capital expenditure | approx. USD 8.1 billion | 2026 guidance | Capacity expansion | Flat versus 2025, depreciation +30% YoY |
 | Acquisition of 49% equity stake in SMIC North | RMB 40.60 billion | 2026/05 approved at the review meeting, 07 completed | Issuing shares to purchase assets | Largest restructuring in STAR Market history; accretive to parent-attributable profit, with existing shareholders diluted about 7% |
 | Cash dividend | 0 | 2025 fiscal year | Profit distribution | Capex will remain at a relatively large scale in 2026, according to the company |
 | Share repurchase | 0 | Over the past five years | — | Never bought back stock; share-price declines lack company-level buying support |

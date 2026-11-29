@@ -12,12 +12,12 @@ Our funnel has three layers. The first applies three hard thresholds: FCF turnin
 
 | The company | Market cap (magnitude) | Revenue growth | Gross margin | PE | ROE | Determination |
 |---|---|---|---|---|---|---|
-| CoreWeave | About USD 22 billion | +168%（Q3） | Approximately 70% (rough estimate) | — (GAAP loss) | Negative | Eliminated: leverage + negative FCF |
+| CoreWeave | approx. USD 22 billion | +168% (Q3)  | approx. 70% (rough estimate) | — (GAAP loss) | Negative | Eliminated: leverage + negative FCF |
 | Nebius | USD 10 billion scale (rough estimate) | Triple-digit growth | — (unverified) | — (loss) | Negative | Eliminated: no pricing power, likewise negative FCF |
 | IREN | USD 10 billion scale (rough estimate) | High growth (mining to AI) | — (unverified) | — (thin profit) | Low | Eliminated: transformation unproven |
-| Microsoft | USD 3–5 trillion | Approximately 15%–20% (higher for Azure) | Approximately 68% | Approximately 26x | About 30% | Selected: cost of capital 4.85% |
-| Oracle | USD 500–800 billion range (rough estimate) | OCI growing rapidly | About 70% | — (Rising leverage, PE distortion) | Negative (recent years) | Selected (watch): order-driven, rising leverage |
-| NVIDIA | USD 4–5 trillion | +103%（FY27Q3） | 70%+ | — (cyclical peak) | Extremely high | Selected: standard setter |
+| Microsoft | USD 3–5 trillion | approx. 15%–20% (higher for Azure) | approx. 68% | approx. 26x | approx. 30% | Selected: cost of capital 4.85% |
+| Oracle | USD 500–800 billion range (rough estimate) | OCI growing rapidly | approx. 70% | — (Rising leverage, PE distortion) | Negative (recent years) | Selected (watch): order-driven, rising leverage |
+| NVIDIA | USD 4–5 trillion | +103% (FY27Q3)  | 70%+ | — (cyclical peak) | Extremely high | Selected: standard setter |
 
 > Market caps and P/Es are approximate as of mid-November 2026 and have not been precisely verified. CoreWeave figures are taken from its Q3 2026 financial report and stockanalysis (P/E not applicable given GAAP losses). Microsoft's P/E of about 26x is sourced from the working papers.
 

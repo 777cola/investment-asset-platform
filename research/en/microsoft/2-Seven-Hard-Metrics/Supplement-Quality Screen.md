@@ -2,7 +2,7 @@
 
 - Research date：2026/07/31
 - Price：464.72 USD
-- Market cap：About USD 3.45 trillion
+- Market cap：approx. USD 3.45 trillion
 
 ## Notes
 
@@ -12,7 +12,7 @@ Data sources: Microsoft FY2026Q4 earnings report and earnings call (2026/07/29);
 
 | Indicator | Company data | Threshold | Determination |
 |---|---|---|---|
-| ROE | About 39% (rough estimate) | ≥15% | Through |
+| ROE | approx. 39% (rough estimate) | ≥15% | Through |
 | Gross margin | 67.2% (Q4), down 1.4pct YoY | ≥40% | Passed |
 | Net margin | 39.7% in Q4, or approximately 36.8% excluding the RMB 320 million gain from Anthropic | ≥10% | Through |
 | Net cash | Cash and short-term investments of about USD 90 billion against long-term debt of about USD 60 billion leave net cash of about USD 30 billion (rough estimate) | Net cash positive | Through |
@@ -48,4 +48,4 @@ The correct reading of this miss, then: it downgrades Microsoft from "a stable c
 - Microsoft FY2026Q4 call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
 - Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561.
-- Microsoft’s quarterly income statement and free cash flow, through FY2026Q4, are on stockanalysis.com/stocks/msft/financials/. Share price and 52-week range are as of the 2026/07/31 close.
+- Microsoft's quarterly income statement and free cash flow, through FY2026Q4, are on stockanalysis.com/stocks/msft/financials/. Share price and 52-week range are as of the 2026/07/31 close.

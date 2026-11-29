@@ -2,7 +2,7 @@
 
 - Research date：2026/10/19
 - Price：239.5 TWD
-- Market cap：About TWD 3.37 trillion
+- Market cap：approx. TWD 3.37 trillion
 
 ## Notes
 
@@ -13,9 +13,9 @@ The BOM breakdown is a rough estimate anchored to the public estimate of roughly
 | Segment | Representative companies | Value / gross margin | Bargaining power |
 |---|---|---|---|
 | Upstream: GPUs and accelerator chips | NVIDIA, AMD, Broadcom (ASIC) | Accounts for about 60% of cabinet BOM, with gross margin above 70% | Very strong, the pricing party |
-| Upstream: HBM and memory | SK hynix, Samsung, Micron | About 20% of BOM; gross margin 40%–50% | Very strong; 2026 DRAM contract prices +60%–70% |
+| Upstream: HBM and memory | SK hynix, Samsung, Micron | approx. 20% of BOM; gross margin 40%–50% | Very strong; 2026 DRAM contract prices +60%–70% |
 | Upstream: Advanced packaging and substrates | TSMC CoWoS, Unimicron, Ibiden | Gross margin 30%–50% | Strong; the capacity bottleneck side |
-| Upstream: Power supplies and thermal management | Delta Electronics, Lite-On, Auras, AVC | About 10% of BOM; gross margin 25%–30% | Relatively strong; liquid-cooling spec setter |
+| Upstream: Power supplies and thermal management | Delta Electronics, Lite-On, Auras, AVC | approx. 10% of BOM; gross margin 25%–30% | Relatively strong; liquid-cooling spec setter |
 | Midstream: rack-level assembly and system integration | Hon Hai, Quanta, Wistron, Wiwynn, Celestica | Processing fees run at roughly USD 20,000–30,000 per container, at a gross margin of 4%–6% | Weak; tender by cabinet |
 | Midstream: In-house production of key components | Hon Hai (connectors/mechanical parts/PCB), Zhen Ding, Taiwan Union Technology | Gross margin 15%–25% | Moderate; terms negotiable |
 | Downstream · branded servers | Dell, HP, Supermicro | Gross margin 10%–15% | Moderate, pressured by CSP price cuts |

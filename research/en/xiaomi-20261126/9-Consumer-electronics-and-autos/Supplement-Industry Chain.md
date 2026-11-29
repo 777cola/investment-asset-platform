@@ -28,8 +28,8 @@ Gross margin ranges and BOM shares are approximations drawn from publicly availa
 |---|---|---|
 | Memory's share of handset BOM | 15%—25% | Industry-standard range; a 60–70% price increase implies a 10–17% rise in BOM |
 | Battery share of automotive BOM | 30%—40% | Industry-standard range; lithium carbonate prices are the key variable |
-| Automotive segment revenue share | Approximately 21% (229/1,072) | In Q3 2025 it was 25%, a declining share |
-| Internet services revenue share | About 10% (historical basis) | Gross margin above 70%: a profit pool, but not large enough |
+| Automotive segment revenue share | approx. 21% (229/1,072) | In Q3 2025 it was 25%, a declining share |
+| Internet services revenue share | approx. 10% (historical basis) | Gross margin above 70%: a profit pool, but not large enough |
 | R&D expense ratio | 8.4% | RMB 9 billion ÷ RMB 107.239 billion |
 
 > The share is a rough estimate based on the industry-standard range and announced data; the company has not disclosed BOM details.

@@ -2,7 +2,7 @@
 
 - Research date：2026/10/09
 - Price：337.0 HKD
-- Market cap：About HKD 59.6 billion
+- Market cap：approx. HKD 59.6 billion
 
 ## Notes
 
@@ -13,10 +13,10 @@ Data source: 2025 annual reports or 2026 interim results for each company; Chow 
 | Company | Revenue | Year-on-year | Gross margin | Net margin | Market cap (approx.) | Determination |
 |---|---|---|---|---|---|---|
 | Laopu Gold | RMB 27.30 billion | +221.0% | 41.3%* | 21.5%* | HKD 59.6 billion | Final selection |
-| Chow Tai Fook | HKD 94.40 billion | +5.3% | 32.3% | 9.5% | About HKD 130 billion (rough estimate) | Eliminated: growth driven by store closures and price hikes |
-| Lao Feng Xiang | RMB 52.82 billion | -7.0% | About 9% | 3.3% | Approximately RMB 16 billion | Eliminated: per-gram model, no brand premium |
-| Chow Sang Sang | HKD 22.45 billion | +6.0% | 32.62% | 7.6% | About HKD 12 billion (rough estimate) | Eliminated: design overlaps with Laopu; weak store efficiency |
-| Chao Hong Ji | RMB 9.32 billion | +43.0% | About 25% | 5.3% | Approximately RMB 15 billion (rough estimate) | Eliminated: lower price band, non-overlapping customer base |
+| Chow Tai Fook | HKD 94.40 billion | +5.3% | 32.3% | 9.5% | approx. HKD 130 billion (rough estimate) | Eliminated: growth driven by store closures and price hikes |
+| Lao Feng Xiang | RMB 52.82 billion | -7.0% | approx. 9% | 3.3% | approx. RMB 16 billion | Eliminated: per-gram model, no brand premium |
+| Chow Sang Sang | HKD 22.45 billion | +6.0% | 32.62% | 7.6% | approx. HKD 12 billion (rough estimate) | Eliminated: design overlaps with Laopu; weak store efficiency |
+| Chao Hong Ji | RMB 9.32 billion | +43.0% | approx. 25% | 5.3% | approx. RMB 15 billion (rough estimate) | Eliminated: lower price band, non-overlapping customer base |
 
 > *Laopu figures are on a 2026H1 basis (gross margin 41.3%, net margin 21.5%); all others are full-year 2025. Market caps are rough estimates as of early October 2026; Chow Tai Fook, Chow Sang Sang and Chao Hong Ji are approximated using 2025 net profit and the industry P/E range, for ranking reference only and not as a valuation basis.
 

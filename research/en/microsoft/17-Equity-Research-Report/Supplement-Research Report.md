@@ -2,7 +2,7 @@
 
 - Research date：2026/07/31
 - Price：464.72 USD
-- Market cap：About USD 3.45 trillion
+- Market cap：approx. USD 3.45 trillion
 
 ## Notes
 
@@ -13,9 +13,9 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 | Metric | FY2024 | FY2025 | FY2026 | FY2026 YoY |
 |---|---|---|---|---|
 | Operating revenue | 245,122 | 281,724 | 331,000 | +17.5% |
-| Operating profit | 109,433 | 128,528 | Approximately 149,000 | +15.9% |
-| Net profit | 88,136 | 101,832 | Approximately 133,700 | +31.3% |
-| Diluted EPS (USD) | 11.80 | 13.64 | Approximately 18.0 | +31.8% |
+| Operating profit | 109,433 | 128,528 | approx. 149,000 | +15.9% |
+| Net profit | 88,136 | 101,832 | approx. 133,700 | +31.3% |
+| Diluted EPS (USD) | 11.80 | 13.64 | approx. 18.0 | +31.8% |
 | Operating cash flow | 118,548 | 136,162 | 182,900 | +34.3% |
 | Capital expenditure (cash) | 44,477 | 64,551 | 115,900 | +79.6% |
 | Free cash flow | 74,071 | 71,611 | 67,000 | -6.4% |
@@ -193,4 +193,4 @@ Note: 52-week range USD 388.9–492.02; the current price is -5.6% from the high
 - Microsoft FY2026Q4 call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
 - Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561.
-- Microsoft’s quarterly income statement and free cash flow, through FY2026Q4, are on stockanalysis.com/stocks/msft/financials/. Share price and 52-week range are as of the 2026/07/31 close.
+- Microsoft's quarterly income statement and free cash flow, through FY2026Q4, are on stockanalysis.com/stocks/msft/financials/. Share price and 52-week range are as of the 2026/07/31 close.

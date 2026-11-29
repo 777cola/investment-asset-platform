@@ -2,7 +2,7 @@
 
 - Research date：2026/08/03
 - Price：303.42 USD
-- Market cap：About USD 4.41 trillion
+- Market cap：approx. USD 4.41 trillion
 
 ## Notes
 
@@ -13,11 +13,11 @@ Revenue: FY2023 USD 383.287 billion, FY2024 USD 391.035 billion and FY2025 USD 4
 | Indicator | Apple figures | Threshold | Determination |
 |---|---|---|---|
 | ① ROE | Above 200%, with buybacks having compressed equity to about USD 57 billion | ≥15% | Pass (metric distortion) |
-| ② Gross margin | 50.1%（FY26Q3） | ≥40% | Passed |
-| ③ Net margin | 27.2%（29,789/109,417） | ≥10% | Passed |
+| ② Gross margin | 50.1% (FY26Q3)  | ≥40% | Passed |
+| ③ Net margin | 27.2% (29,789/109,417)  | ≥10% | Passed |
 | 4) Three-year revenue CAGR | 4.2% (FY23 RMB 383.3 billion → FY25 RMB 416.2 billion) | ≥5% | However |
-| ⑤ Interest-bearing debt/net profit | About 0.7x (debt of about RMB 98.0 billion / FY26E net profit of RMB 133.3 billion) | <2x | Through |
-| ⑥ Operating cash flow/net profit | Approximately 1.0x (rough TTM calculation) | ≥0.8x | Through |
+| ⑤ Interest-bearing debt/net profit | approx. 0.7x (debt of about RMB 98.0 billion / FY26E net profit of RMB 133.3 billion) | <2x | Through |
+| ⑥ Operating cash flow/net profit | approx. 1.0x (rough TTM calculation) | ≥0.8x | Through |
 | ⑦ Shareholder returns | TTM buybacks of roughly USD 100 billion, plus dividends of about USD 15.6 billion | Sustained dividends or buybacks | Through |
 
 > These thresholds are set by our framework. ROE, debt and cash flow are approximations: Apple's heavy buybacks leave it with very thin net assets, making ROE non-comparable, so we exclude it from the peer ranking. Revenue is taken from company annual reports (FY2023 USD 383.29 billion, FY2025 USD 416.16 billion).

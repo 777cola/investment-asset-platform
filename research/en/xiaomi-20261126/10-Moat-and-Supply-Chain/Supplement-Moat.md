@@ -26,10 +26,10 @@ Ratings and trend scores are proprietary to this report and total 37/60. Peer gr
 | Company | Main battlefield | Latest quarterly performance | Gross margin | The threat to Xiaomi |
 |---|---|---|---|---|
 | Huawei | Premium smartphones + HIMA | Phone share recovers; Luxeed and AITO extend their reach in the RMB 200,000–300,000 band | Not disclosed (unlisted) | Brand premium and the smart-driving label collide head-on in the same price band |
-| BYD | New energy across all price bands | Volume leader, main initiator of the price war | Approximately 18% | Vertical integration is the strongest pillar: costs sit below Xiaomi's, and pricing power rests with the company. |
-| Apple | Premium smartphones + services | Single-digit growth, services revenue hits record high | Approximately 46% | Indirectly, Xiaomi captures only the mid-range, ceding the high-end profit |
-| Li Auto | Extended-range SUV | Leader in the extended-range market, L series stable | Approximately 19% | Li Auto's L series is Pengcheng's first direct competitor |
-| Transsion Holdings | Emerging-market handsets | Shipment growth, gross margin squeezed by memory | Approximately 21% | Indirect: price competitors in lower-tier overseas markets |
+| BYD | New energy across all price bands | Volume leader, main initiator of the price war | approx. 18% | Vertical integration is the strongest pillar: costs sit below Xiaomi's, and pricing power rests with the company. |
+| Apple | Premium smartphones + services | Single-digit growth, services revenue hits record high | approx. 46% | Indirectly, Xiaomi captures only the mid-range, ceding the high-end profit |
+| Li Auto | Extended-range SUV | Leader in the extended-range market, L series stable | approx. 19% | Li Auto's L series is Pengcheng's first direct competitor |
+| Transsion Holdings | Emerging-market handsets | Shipment growth, gross margin squeezed by memory | approx. 21% | Indirect: price competitors in lower-tier overseas markets |
 
 > Gross margins are approximate overall gross margins for each company's latest disclosed quarter; Huawei is unlisted and has no public gross margin. Data as of the second half of 2026.
 

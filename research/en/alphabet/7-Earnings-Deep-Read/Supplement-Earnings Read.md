@@ -2,7 +2,7 @@
 
 - Research date：2026/10/30
 - Price：279.84 USD
-- Market cap：About USD 3.42 trillion
+- Market cap：approx. USD 3.42 trillion
 
 ## Notes
 
@@ -49,7 +49,7 @@ Basis notes: (1) The sum of segment operating profit (RMB 39.157 billion + RMB 1
 | Cash and marketable securities | 265,100 | — | End of Q3 |
 | Long-term debt | 125,100 | — | Q3 new issuance RMB 28.7 billion |
 | Quarterly buyback | 0 | 11,500 | Paused |
-| Quarterly dividend | Approximately 2,600 | Approximately 2,500 | USD 0.21 per share (rough total) |
+| Quarterly dividend | approx. 2,600 | approx. 2,500 | USD 0.21 per share (rough total) |
 
 > Alphabet 2026Q3 earnings: cash flow statement and balance sheet. Total dividends are our rough estimate, based on USD 0.21 per share × approximately 12.2 billion shares. Trailing 12-month FCF follows the basis disclosed on the earnings call (USD 19.7 billion).
 

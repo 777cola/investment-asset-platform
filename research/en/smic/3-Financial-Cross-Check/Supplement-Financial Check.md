@@ -2,7 +2,7 @@
 
 - Research date：2026/08/10
 - Price：126.25 CNY
-- Market cap：About RMB 1.08 trillion
+- Market cap：approx. RMB 1.08 trillion
 
 ## Notes
 
@@ -16,10 +16,10 @@ FX: RMB/USD central parity 6.7367 as of 2026/08/10 (China Foreign Exchange Trade
 | 2026Q1 gross margin | 20.1% (company announcement, guidance 18%–20%) | 20.1%, up 0.9pct QoQ (CICC) | 0.0% | Adopt 20.1% |
 | 2026Q1 net profit attributable to shareholders | USD 197 million (IFRS) | RMB 1.361 billion, up 0.36% YoY (A-share Q1 report) | 2.5% | In USD terms, assuming a conversion rate of approximately 6.91 |
 | Full-year 2025 net profit | USD 685 million, +39.0% YoY (Hong Kong annual report) | RMB 5.041 billion, +36.29% YoY (A-share annual report) | 3.0% | Valuation: USD 685 million; A-share basis used for differences |
-| P/E (TTM) | Approximately 205x (market software) | 219x (market cap RMB 1.08 trillion ÷ TTM net profit RMB 4.94 billion) | 6.8% | Maintain ~205x, recalculated on disclosed basis |
+| P/E (TTM) | approx. 205x (market software) | 219x (market cap RMB 1.08 trillion ÷ TTM net profit RMB 4.94 billion) | 6.8% | Maintain ~205x, recalculated on disclosed basis |
 | A/H premium | 107% (working paper, at HKD 1 = RMB 0.92) | 121.8% (etnet 2026/08/10, H shares HKD 66.05) | 14.0pct | Adopted approximately 121%; exchange-rate basis below |
 | 2025Q4 monthly production capacity | 1.059 million wafers (annual report / Sinolink Securities) | 1.02275 million wafers (as relayed by some media) | 3.4% | Adopted 1.059 million wafers; the figure cited in the media was a typo |
-| 2026 depreciation | Approximately USD 5 billion, +30% YoY (company guidance) | USD 4.95 billion (rough calculation: 38.1 × 1.3) | 1.0% | Adopt USD 5 billion |
+| 2026 depreciation | approx. USD 5 billion, +30% YoY (company guidance) | USD 4.95 billion (rough calculation: 38.1 × 1.3) | 1.0% | Adopt USD 5 billion |
 
 > Deviation = |A − B| / A. FX: the RMB central parity rate against the USD stood at 6.7367 on 2026/08/10; the HKD peg of 7.75–7.85 implies HKD 1 ≈ RMB 0.8637 at 7.80.
 

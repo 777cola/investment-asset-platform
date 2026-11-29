@@ -12,7 +12,7 @@ The thresholds come from a seven-metric hard screen designed to weed out weak co
 
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
-| ROE（TTM） | ~5.2% (net profit of RMB 3.80 billion ÷ equity of ~RMB 73 billion, rough calculation) | ≥15%, five consecutive years | However |
+| ROE (TTM)  | ~5.2% (net profit of RMB 3.80 billion ÷ equity of ~RMB 73 billion, rough calculation) | ≥15%, five consecutive years | However |
 | Gross margin | 16.8% (automotive business 16.9%) | ≥30% | However |
 | Net margin | 3.9% (operating margin 1.4%) | ≥10% | However |
 | Debt-to-asset ratio | Net cash of about 40% of the total (no interest-bearing debt pressure) | ≤50% | Through |

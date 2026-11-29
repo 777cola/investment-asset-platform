@@ -2,7 +2,7 @@
 
 - Research date：2026/10/12
 - Price：29.26 HKD
-- Market cap：About HKD 126.7 billion
+- Market cap：approx. HKD 126.7 billion
 
 ## Notes
 
@@ -26,7 +26,7 @@ His second question cuts deeper: "What will it make money from in ten years?" Th
 
 He would not buy. His reason is "I cannot understand the competitive landscape five years out," not "the valuation is expensive." The distinction matters: if it were merely expensive, you could buy after it falls; if you cannot understand it, you cannot buy no matter how far it falls. The short case for Kuaishou belongs to the latter.
 
-## Buffett’s newspaper lesson: what ad platforms fear most is giving advertisers a choice
+## Buffett's newspaper lesson: what ad platforms fear most is giving advertisers a choice
 
 Buffett explained why newspapers were a good business: with no second local paper, advertisers had nowhere else to go, so pricing power sat with the paper, gross margins ran 40%–50%, and cash flow was extremely stable. Then the internet arrived, classified ads moved to Craigslist overnight, and the moat was not breached—it was bypassed.
 

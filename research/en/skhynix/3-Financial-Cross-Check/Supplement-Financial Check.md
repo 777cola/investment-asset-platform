@@ -2,7 +2,7 @@
 
 - Research date：2026/07/27
 - Price：1816000 KRW
-- Market cap：About KRW 1,291trn (about USD 920bn)
+- Market cap：approx. KRW 1,291trn (about USD 920bn)
 
 ## Notes
 

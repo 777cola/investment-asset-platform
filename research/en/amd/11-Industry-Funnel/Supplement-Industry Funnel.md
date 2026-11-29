@@ -2,7 +2,7 @@
 
 - Research date：2026/08/07
 - Price：483.36 USD
-- Market cap：About USD 802 billion
+- Market cap：approx. USD 802 billion
 
 ## Notes
 
@@ -14,10 +14,10 @@ Screening thresholds: revenue growth ≥30%, gross margin ≥45%, ROE ≥15%. Th
 |---|---|---|---|---|---|---|
 | NVIDIA | USD 4.9 trillion | +106% | 74.9% | 28x(TTM) | 80%+ | Through |
 | TSMC | USD 1.8 trillion | +35% | 58% | 28x(TTM) | 35% | Through |
-| Broadcom | USD 1.5 trillion | Approximately +70% | Approximately 75% | Approximately 40x (TTM) | 25% | Passed |
+| Broadcom | USD 1.5 trillion | approx. +70% | approx. 75% | approx. 40x (TTM) | 25% | Passed |
 | AMD | USD 802 billion | +50% | 56.0% | 125x(TTM) | 10% | ROE is merely |
-| Marvell | About USD 100 billion | Approximately +40% | Approximately 60% | Approximately 35x (TTM) | 10% | ROE is merely |
-| Intel | About USD 200 billion | Low single digits | Approximately 35% | — (profit too low) | Negative | Fails all three |
+| Marvell | approx. USD 100 billion | approx. +40% | approx. 60% | approx. 35x (TTM) | 10% | ROE is merely |
+| Intel | approx. USD 200 billion | Low single digits | approx. 35% | — (profit too low) | Negative | Fails all three |
 
 > Market caps and multiples are approximate as of early August 2026, intended for cross-sectional comparison only rather than precise citation; the exception is AMD (USD 483.36 at the 2026/08/07 close, 1.66 billion shares). Gross margins and growth rates for Broadcom, Marvell and Intel are approximations based on publicly reported quarterly figures. ROE is on a TTM basis.
 

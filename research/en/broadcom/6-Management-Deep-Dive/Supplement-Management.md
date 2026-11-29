@@ -12,7 +12,7 @@ Key-person holdings and compensation rely on public disclosure (FY25) and have n
 
 | Name | Position | Shareholding | Compensation | Resume |
 |---|---|---|---|---|
-| Hock Tan | Chairman and CEO (since 2006) | Less than 1% (on a publicly disclosed basis) | About USD 160 million (including equity, FY25) | Born in Penang, Malaysia, he holds a mechanical engineering degree from MIT and an MBA from Harvard. He was previously President and CEO of Integrated Device Technology, and earlier held roles at Commodore and PepsiCo. |
+| Hock Tan | Chairman and CEO (since 2006) | Less than 1% (on a publicly disclosed basis) | approx. USD 160 million (including equity, FY25) | Born in Penang, Malaysia, he holds a mechanical engineering degree from MIT and an MBA from Harvard. He was previously President and CEO of Integrated Device Technology, and earlier held roles at Commodore and PepsiCo. |
 | Charlie Kawwas | President of Semiconductor Solutions | Below 0.1% | Millions of US dollars (not disclosed item by item) | An engineer by training, he has long overseen Broadcom's ASIC and networking product lines and is the public face of the XPU and Tomahawk programmes. |
 | Kirsten Spears | CFO | Below 0.1% | Millions of US dollars (not disclosed item by item) | Over more than a decade at Broadcom, he led the financial integration of four major acquisitions: Brocade, CA, Symantec and VMware |
 
@@ -22,12 +22,12 @@ Key-person holdings and compensation rely on public disclosure (FY25) and have n
 
 | Year | Trading | Amount | Logic |
 |---|---|---|---|
-| 2014 | LSI | About USD 6.6 billion | Buy the storage and network controllers — and with them the entry point into enterprise customers |
-| 2016 | Broadcom (formerly Broadcom Corp) | About USD 37 billion | Acquire WiFi/RF and switch chips, rename to Broadcom |
-| 2017 | Brocade | About USD 5.5 billion | Buy Fibre Channel switches to strengthen data centre networking |
-| 2018 | CA Technologies | About USD 18.9 billion | First large-scale software acquisition marks shift from chips to "chips + software" |
-| 2019 | Symantec's enterprise security business | About USD 10.7 billion | Acquire enterprise security customers to grow the software subscription base |
-| 2023 | VMware | Approximately USD 61 billion (equity consideration) | The acquisition of the virtualization standard doubled software revenue and pushed debt into the RMB 60 billion range |
+| 2014 | LSI | approx. USD 6.6 billion | Buy the storage and network controllers — and with them the entry point into enterprise customers |
+| 2016 | Broadcom (formerly Broadcom Corp) | approx. USD 37 billion | Acquire WiFi/RF and switch chips, rename to Broadcom |
+| 2017 | Brocade | approx. USD 5.5 billion | Buy Fibre Channel switches to strengthen data centre networking |
+| 2018 | CA Technologies | approx. USD 18.9 billion | First large-scale software acquisition marks shift from chips to "chips + software" |
+| 2019 | Symantec's enterprise security business | approx. USD 10.7 billion | Acquire enterprise security customers to grow the software subscription base |
+| 2023 | VMware | approx. USD 61 billion (equity consideration) | The acquisition of the virtualization standard doubled software revenue and pushed debt into the RMB 60 billion range |
 | 2026 | AI customer financing platform | Scale not disclosed | Instead of buying the company outright, it structures financing for clients — the "quasi-capital-allocation" move this report views with the most concern |
 
 > The figure shown is the announced equity consideration; including assumed debt, the VMware deal is worth roughly USD 69 billion. The 2026 row reflects a financing arrangement rather than an M&A transaction, and the company did not disclose its size.

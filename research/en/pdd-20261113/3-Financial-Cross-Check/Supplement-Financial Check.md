@@ -2,7 +2,7 @@
 
 - Research date：2026/11/13
 - Price：78.97 USD
-- Market cap：About USD 112.4 billion
+- Market cap：approx. USD 112.4 billion
 
 ## Notes
 
@@ -13,12 +13,12 @@ Deviation calculation: net profit (285−271.8)/271.8=4.86%; cash (4,564−4,169
 | Metric | Source A | Source B | Deviation | Processing |
 |---|---|---|---|---|
 | 2026Q2 total revenue | RMB 112.36 billion (company financial report) | RMB 112.36 billion (Economic Observer, August 25) | 0.0% | Use it directly |
-| 2026Q2 net profit attributable to shareholders | RMB 27.18 billion (GAAP, company filings) | Approximately RMB 28.5 billion (some broker summaries) | −4.9% | Basis confusion: 285 is Non-GAAP (284.9); both figures are listed |
+| 2026Q2 net profit attributable to shareholders | RMB 27.18 billion (GAAP, company filings) | approx. RMB 28.5 billion (some broker summaries) | −4.9% | Basis confusion: 285 is Non-GAAP (284.9); both figures are listed |
 | 2026Q2 gross margin | 57.3% (company disclosure) | 57.26% (recalculated as 643.4 ÷ 1,123.6) | 0.1% | Adoption rate 57.3%, recalculated value confirms |
 | Cash and short-term investments | RMB 456.4 billion (2026/6/30) | RMB 416.9 billion (a brokerage's July 2026 research report) | +9.5% | Timing and scope differences: the latter is a reading around end-2025, using 4,564 with the timing noted |
-| Market cap | USD 112.4 billion (78.97 × 1.423 billion ADS) | About USD 115 billion (some quote pages) | −2.3% | ADS count and FX basis differ; USD 112.4 billion is used |
+| Market cap | USD 112.4 billion (78.97 × 1.423 billion ADS) | approx. USD 115 billion (some quote pages) | −2.3% | ADS count and FX basis differ; USD 112.4 billion is used |
 | TTM earnings per share | USD 9.25 (back-calculated from reported net profit) | USD 9.63 (backed out from 8.2x PE) | −4.1% | Valuation: P/E (TTM) of about 8.2x on the reported USD 9.25, against a Target P/E of 10.0x |
-| Temu's Europe GMV share | About 33% (estimated by an international investment bank) | Above 40% (third-party and seller surveys) | Approximately 20% | Without giving an exact figure, the text says "around 40%" |
+| Temu's Europe GMV share | approx. 33% (estimated by an international investment bank) | Above 40% (third-party and seller surveys) | approx. 20% | Without giving an exact figure, the text says "around 40%" |
 | 2027 net profit assumption | RMB 90 billion (my neutral scenario) | RMB 99.5 billion (Soochow Securities, August 29, 2026) | Different years | Present by year; do not mix |
 
 > Source A is always company filings, or values derived directly from them; Source B is broker research, financial media or quote pages. Deviation = (B−A)/A.

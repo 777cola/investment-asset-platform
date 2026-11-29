@@ -17,7 +17,7 @@ Verification method: anchor on company announcements, cross-check against media 
 | Net profit (IFRS) | RMB 3.876 billion | Media alert RMB 3.88 billion | 0.1% | For reference only, not included in valuation |
 | Blended gross margin | 20.2% | Gross profit 216.6 ÷ revenue 1,072.39 = 20.20% | 0.0% | Both algorithms agree, at 20.2% |
 | Vehicle deliveries | 108,800 vehicles | Monthly deliveries came in at 10.88 thousand vehicles | 0.0% | Adopt the announcement |
-| Automotive segment revenue | Approximately RMB 22.9 billion | Back out RMB 22.92 billion from the -19% YoY change | 0.1% | Adopt the announced figures; use back-solved values for verification only |
+| Automotive segment revenue | approx. RMB 22.9 billion | Back out RMB 22.92 billion from the -19% YoY change | 0.1% | Adopt the announced figures; use back-solved values for verification only |
 | Operating profit of the automotive segment | Turned positive (absolute value not disclosed) | Sell-side back-solves about RMB 1.2 billion; this report back-solves RMB 500 million | >100% | Profit turned positive; do not cite amounts |
 | Total share capital | 25.741 billion shares | HKEXnews 25.736 billion shares | 0.02% | Using 25.741 billion shares (as disclosed) |
 

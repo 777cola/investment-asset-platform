@@ -2,7 +2,7 @@
 
 - Research date：2026/11/13
 - Price：78.97 USD
-- Market cap：About USD 112.4 billion
+- Market cap：approx. USD 112.4 billion
 
 ## Notes
 
@@ -25,11 +25,11 @@ Rough Kelly check: f=(p×b−(1−p))/b, with p=0.62 (upside probability estimat
 
 | Assets | Correlation coefficient | Meaning |
 |---|---|---|
-| Alibaba (BABA) | Approximately 0.70 | Both are China e-commerce names that trade in lockstep |
-| JD.com (JD) | Approximately 0.60 | Same track, slightly lower correlation |
-| Hang Seng TECH Index | Approximately 0.75 | The dominant factor in China ADR beta |
-| Nasdaq 100 | Approximately 0.35 | Only part of the US equity risk appetite transmits |
-| AI hardware chain (Nvidia and others) | Approximately 0.20 | Largely uncorrelated, save for the joint decline in November |
+| Alibaba (BABA) | approx. 0.70 | Both are China e-commerce names that trade in lockstep |
+| JD.com (JD) | approx. 0.60 | Same track, slightly lower correlation |
+| Hang Seng TECH Index | approx. 0.75 | The dominant factor in China ADR beta |
+| Nasdaq 100 | approx. 0.35 | Only part of the US equity risk appetite transmits |
+| AI hardware chain (Nvidia and others) | approx. 0.20 | Largely uncorrelated, save for the joint decline in November |
 | Cash / short-term debt | 0 | The only real hedge |
 
 > Correlation coefficients are rough estimates derived from 2026 daily data rather than strict regression output. Synchronicity rose markedly during the global tech selloff in mid-November, confirming that diversification breaks down in extreme markets.

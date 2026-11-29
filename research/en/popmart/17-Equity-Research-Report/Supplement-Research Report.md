@@ -2,7 +2,7 @@
 
 - Research date：2026/09/07
 - Price：156.2 HKD
-- Market cap：About HKD 209 billion
+- Market cap：approx. HKD 209 billion
 
 ## Notes
 
@@ -14,10 +14,10 @@ This is the full 12-chapter sell-side report; data are fully consistent with m01
 |---|---|---|---|---|
 | Operating revenue | 130.4 | 371.2 | 171.73 | 352 |
 | Year-on-year | +106.9% | +184.7% | +23.8% | -5.2% |
-| Gross margin | 66.8% | Approximately 72% | 69.7% | 69.5% |
+| Gross margin | 66.8% | approx. 72% | 69.7% | 69.5% |
 | Net profit attributable to shareholders | 31.3 | 127.76 | 50.38 | 110 |
 | Net margin | 24.0% | 34.4% | 29.3% | 31.3% |
-| Operating cash flow | — | — | Approximately 35 (rough estimate) | — |
+| Operating cash flow | — | — | approx. 35 (rough estimate) | — |
 
 > 2024A and 2025A figures come from the company's annual reports (2024 revenue RMB 13.04bn, net profit RMB 3.13bn; 2025 revenue RMB 37.12bn, net profit RMB 12.776bn). 2026H1 is from the interim results announcement; 2026E is our forecast. The 2025 gross margin is approximate (2025H1: 70.3%).
 

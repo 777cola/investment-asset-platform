@@ -48,7 +48,7 @@ Sources: Tencent 2026Q2 results announcement and interim results (2026/08/12, HK
 | Dividend payout | 416 | — | — | 2025 final dividend, timing concentrated |
 | Free cash flow | -138 | +430 | +567 | First negative single quarter |
 | Net cash (end of period) | 581.91 | — | 1,468.60 | RMB 88.7 billion less in Q1 |
-| Buyback (HKD billion) | Approximately 120 | — | Approximately 124 | First half total RMB 24.4 billion, 50.03 million shares |
+| Buyback (HKD billion) | approx. 120 | — | approx. 124 | First half total RMB 24.4 billion, 50.03 million shares |
 
 > Operating cash flow, capex and net cash are taken from the announcement. The RMB 59.3 billion capex payment and RMB 41.6 billion of dividends follow figures cited at the company's results briefing/media. The roughly HKD 12 billion of Q2 buybacks is our estimate, derived as H1 HKD 24.4 billion less Q1 (about HKD 12.4 billion), and is not company-disclosed.
 

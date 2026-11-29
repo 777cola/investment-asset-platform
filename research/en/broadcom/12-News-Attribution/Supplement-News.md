@@ -12,13 +12,13 @@ Stock price data: batchdata daily bars, 2026/07/06–2026/10/02, 64 trading days
 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
-| 07/08 | No company announcements; the AI sector rebounded broadly | +4.8%（370.78→388.69） | Noise: tracking the sector |
-| 07/16 | No company announcements; semiconductor sector pulls back | −5.0%（394.28→374.45） | Noise: tracking the sector |
-| 08/04 | No company announcements; AI capex expectations revised upward | +6.6%（392.23→418.16） | Weak signal: industry expectations |
-| 08/14 | No company announcements; AI trade cools | −5.9%（417.82→392.99） | Noise: tracking the sector |
-| 09/02—09/03 | FY26Q3 results: revenue +86%, AI +221%; Q4 guidance 1% below consensus | −2.7%（367.24→357.16） | Signal: guidance below consensus |
+| 07/08 | No company announcements; the AI sector rebounded broadly | +4.8% (370.78→388.69)  | Noise: tracking the sector |
+| 07/16 | No company announcements; semiconductor sector pulls back | −5.0% (394.28→374.45)  | Noise: tracking the sector |
+| 08/04 | No company announcements; AI capex expectations revised upward | +6.6% (392.23→418.16)  | Weak signal: industry expectations |
+| 08/14 | No company announcements; AI trade cools | −5.9% (417.82→392.99)  | Noise: tracking the sector |
+| 09/02—09/03 | FY26Q3 results: revenue +86%, AI +221%; Q4 guidance 1% below consensus | −2.7% (367.24→357.16)  | Signal: guidance below consensus |
 | 09/14—09/15 | Media are questioning why AI chip orders and the share price have diverged, and flagging the opacity of the financing arrangements | After a −4.8% move, the stock fell to 339.27, the low end of its 52-week range | Signal: financing exposure is priced in |
-| 10/01—10/02 | No company announcements; AI sector rebounds | +3.35%（343.64→355.14） | Noise: tracking the sector |
+| 10/01—10/02 | No company announcements; AI sector rebounds | +3.35% (343.64→355.14)  | Noise: tracking the sector |
 
 > Share price data from batchdata daily bars through the 2026/10/02 close. 52-week range USD 293.41–481.57, 26.3% below the high. Event descriptions follow company announcements and public reports; days without announcements are marked "no company announcement".
 

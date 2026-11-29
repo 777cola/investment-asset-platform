@@ -23,7 +23,7 @@ Shareholding and voting rights: the 2025 annual report discloses that Wang Xing 
 
 | Time | Key event | Amount | Assessment |
 |---|---|---|---|
-| 2018/09 | HKEX IPO, offer price HKD 69 | About USD 4.2 billion | Restrained pricing, with the main re-rating coming in the three years after listing |
+| 2018/09 | HKEX IPO, offer price HKD 69 | approx. USD 4.2 billion | Restrained pricing, with the main re-rating coming in the three years after listing |
 | 2021/10 | Antitrust penalty ("exclusive dealing") | Fine of RMB 3.442 billion plus RMB 1.289 billion deposit refund | One-off, already priced in |
 | 2023/06 | Acquire 100% equity of Guangnian Zhiwai | RMB 2.065 billion | Buying talent and teams on the cheap; where the LongCat model began |
 | 2024/06 | Approves USD 2 billion Class B share repurchase program | Cap of USD 2 billion | The buyback is sizeable on paper, but execution has lagged: cumulative repurchases reached only about USD 600 million by November 2024 |

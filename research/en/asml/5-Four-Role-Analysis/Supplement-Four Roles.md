@@ -2,7 +2,7 @@
 
 - Research date：2026/10/16
 - Price：1641.52 USD
-- Market cap：About USD 624 billion (about EUR 538 billion)
+- Market cap：approx. USD 624 billion (about EUR 538 billion)
 
 ## Notes
 

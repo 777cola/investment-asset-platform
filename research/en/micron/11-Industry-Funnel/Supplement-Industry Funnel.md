@@ -2,7 +2,7 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
+- Market cap：approx. USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
@@ -12,11 +12,11 @@ The comparison table groups companies by how purely each expresses the memory cy
 
 | Company | Market cap | Latest quarterly revenue growth rate | Gross margin | Valuation | Conclusion |
 |---|---|---|---|---|---|
-| Micron (MU) | About USD 1.22 trillion | FY26Q3 +346% | 84.9% | 6.5x FY27E | Final selection |
-| Samsung Electronics (005930.KS) | Approximately KRW 1,517 trillion (≈USD 1.08 trillion) | DRAM revenue +63.4% QoQ | About 40% (group level) | — (memory segment not separately disclosed) | Eliminated: mixed businesses |
-| SK hynix (000660.KS) | Approximately KRW 1,302 trillion (≈USD 930 billion) | DRAM revenue +37.9% QoQ | About 70% (HBM-driven) | 4.8x 2026E / 3.6x 2027E | Eliminated: valuation already reflects HBM premium |
+| Micron (MU) | approx. USD 1.22 trillion | FY26Q3 +346% | 84.9% | 6.5x FY27E | Final selection |
+| Samsung Electronics (005930.KS) | approx. KRW 1,517 trillion (≈USD 1.08 trillion) | DRAM revenue +63.4% QoQ | approx. 40% (group level) | — (memory segment not separately disclosed) | Eliminated: mixed businesses |
+| SK hynix (000660.KS) | approx. KRW 1,302 trillion (≈USD 930 billion) | DRAM revenue +37.9% QoQ | approx. 70% (HBM-driven) | 4.8x 2026E / 3.6x 2027E | Eliminated: valuation already reflects HBM premium |
 | ChangXin Memory Technologies (unlisted) | — (STAR Market IPO approved at the 5/27 review meeting) | DRAM revenue +99.3% QoQ | — | — | Eliminated: unlisted + policy pricing |
-| Nanya Technology (2408.TW) | — (not obtained) | 2026Q1 revenue +583% YoY | 67.9%（2026Q1） | — (2026E EPS TWD 74.7, broker estimate) | Eliminated: niche DRAM, no HBM |
+| Nanya Technology (2408.TW) | — (not obtained) | 2026Q1 revenue +583% YoY | 67.9% (2026Q1)  | — (2026E EPS TWD 74.7, broker estimate) | Eliminated: niche DRAM, no HBM |
 | Winbond Electronics (2344.TW) | — (not obtained) | May 2026 revenue +182% YoY | 2026E approximately 70% (broker estimate) | — | Eliminated: small scale, no HBM |
 
 > Market cap: Micron at USD 1,082.28 × 1.13 billion shares; Samsung/SK hynix converted from the Korean market close in mid-September 2026 and the FX rate (KRW 1,400/USD, rough calculation). Revenue growth: Micron from company filings; Samsung/SK hynix/CXMT from TrendForce 2026Q2 DRAM revenue QoQ. SK hynix 2026E net profit of KRW 252 trillion and P/E of 4.8x are Bloomberg consensus analyst forecasts (cited as of 2026/09/06). "—" indicates no reliable public data available on that basis; no estimate is made.

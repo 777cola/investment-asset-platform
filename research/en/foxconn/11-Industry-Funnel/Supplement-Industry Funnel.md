@@ -2,7 +2,7 @@
 
 - Research date：2026/10/19
 - Price：239.5 TWD
-- Market cap：About TWD 3.37 trillion
+- Market cap：approx. TWD 3.37 trillion
 
 ## Notes
 
@@ -10,15 +10,15 @@ Market caps are approximate at 2026/10/19 closing prices and serve only for rela
 
 ## Taiwan-based EMS/ODM peer comparison (2026/10/19)
 
-| Company | Market cap (approx.) | 2026 revenue growth | 2026Q2 gross margin | PE（2026E） | ROE | Determination |
+| Company | Market cap (approx.) | 2026 revenue growth | 2026Q2 gross margin | PE (2026E)  | ROE | Determination |
 |---|---|---|---|---|---|---|
-| Hon Hai 2317 | 3.37 trillion | +40% | 6.12% | 12.6x | Approximately 12% | Final selection |
-| Quanta 2382 | 1.3 trillion | +55% | 5.02% | 18x | Approximately 25% | Final selection (second-best) |
-| Wiwynn 6669 | 0.55 trillion | +90% | 9.3% | 20x | Approximately 45% | Final selection (different models) |
-| Wistron 3231 | 0.9 trillion | +70% | 5.66% | 15x | About 20% | Keep under review |
-| Inventec 2356 | 0.3 trillion | +45% | 4.23% | 14x | Approximately 18% | Coarse screening elimination |
-| Compal 2324 | 0.25 trillion | +25% | 4.60% | 10x | Approximately 10% | Coarse screening elimination |
-| Pegatron 4938 | 0.3 trillion | +10% | 4.43% | 11x | About 9% | Initial screening elimination |
+| Hon Hai 2317 | 3.37 trillion | +40% | 6.12% | 12.6x | approx. 12% | Final selection |
+| Quanta 2382 | 1.3 trillion | +55% | 5.02% | 18x | approx. 25% | Final selection (second-best) |
+| Wiwynn 6669 | 0.55 trillion | +90% | 9.3% | 20x | approx. 45% | Final selection (different models) |
+| Wistron 3231 | 0.9 trillion | +70% | 5.66% | 15x | approx. 20% | Keep under review |
+| Inventec 2356 | 0.3 trillion | +45% | 4.23% | 14x | approx. 18% | Coarse screening elimination |
+| Compal 2324 | 0.25 trillion | +25% | 4.60% | 10x | approx. 10% | Coarse screening elimination |
+| Pegatron 4938 | 0.3 trillion | +10% | 4.43% | 11x | approx. 9% | Initial screening elimination |
 
 > Market caps are approximate, based on 2026/10/19 closing prices, and are intended for cross-sectional comparison only, not as precise values. P/E is based on 2026E EPS; ROE is a rough calculation using the latest four quarters of net profit and period-end equity. Gross margins are taken from each company's 2026Q2 results (Digitimes summary, 2026/08/16). Revenue growth for Pegatron, Compal and Inventec is approximate, derived from monthly revenue and earnings-call disclosures.
 

@@ -13,11 +13,11 @@ Screening criteria: (1) gross margin ≥15%; (2) overseas capacity or overseas r
 | Company | Global share | Main battlefield | Gross margin | Growth | Determination |
 |---|---|---|---|---|---|
 | CATL | 40.2% | Global automakers + energy storage | 23.93% | +54.8% | Final selection |
-| BYD | Approximately 16% | In-house complete vehicles | The battery segment is not reported separately | Vehicle sales up about 20% | Eliminated (cannot be a pure battery play) |
-| LG Energy Solution | Approximately 10% | North America/Europe | 10%—15% | Single-digit to low-double-digit | Eliminated (gross margin too thin) |
-| CALB | Approximately 5% | China's mid-range vehicle segment | Around 15% | High growth | Eliminated (no overseas premium) |
-| EVE Energy | Approximately 4% | Energy storage + consumer | 15%—18% | Energy storage surges | Watch (pure-play energy storage names) |
-| Gotion High-tech | Approximately 3% | A-segment cars + Huawei chain | 14%—16% | Medium speed | Eliminated (subscale) |
+| BYD | approx. 16% | In-house complete vehicles | The battery segment is not reported separately | Vehicle sales up about 20% | Eliminated (cannot be a pure battery play) |
+| LG Energy Solution | approx. 10% | North America/Europe | 10%—15% | Single-digit to low-double-digit | Eliminated (gross margin too thin) |
+| CALB | approx. 5% | China's mid-range vehicle segment | Around 15% | High growth | Eliminated (no overseas premium) |
+| EVE Energy | approx. 4% | Energy storage + consumer | 15%—18% | Energy storage surges | Watch (pure-play energy storage names) |
+| Gotion High-tech | approx. 3% | A-segment cars + Huawei chain | 14%—16% | Medium speed | Eliminated (subscale) |
 
 > Share figures are approximate and based on SNE global installation data (CATL at 40.2% for January–May 2026). Gross margins and growth rates are approximate ranges drawn from public disclosures and sell-side estimates, not reconciled line by line to the original 2026 interim reports, and are intended only to rank relative performance on a 1.0 basis.
 

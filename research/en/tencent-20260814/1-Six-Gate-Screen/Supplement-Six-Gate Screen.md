@@ -14,7 +14,7 @@ The six-gate score applies the AI Berkshire framework, 10 points per gate. Data 
 |---|---|---|---|
 | Gate one: circle of competence | Through | 9/10 | Revenue and gross margin are disclosed quarterly for the four segments—social, gaming, advertising and payments—and can be calculated |
 | Stage two: a good business | Through | 9/10 | Gross margin of 57.8%, near-zero marginal cost of advertising and high return on capital |
-| Stage three: the moat | Passed | 9/10 | WeChat’s 1.439 billion MAU and social graph are not replicable, and switching costs are extremely high |
+| Stage three: the moat | Passed | 9/10 | WeChat's 1.439 billion MAU and social graph are not replicable, and switching costs are extremely high |
 | Level four: management | Through | 8/10 | Buybacks and dividend discipline remain steady and AI investment disclosure is transparent, but the pace amounts to one big bet |
 | Gate 5: Margin of safety | Narrowly passed | 6/10 | 13.2x 2026E Non-IFRS, yet free cash flow of -RMB 13.8 billion, sustained only by the absence of earnings downgrades |
 | Level six: discipline | Through | 7/10 | Three metrics to track each quarter: ad growth, capex peak, cloud growth |

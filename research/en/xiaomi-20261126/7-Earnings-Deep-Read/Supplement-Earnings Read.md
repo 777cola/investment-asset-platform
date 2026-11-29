@@ -19,7 +19,7 @@ Data source: Xiaomi 2026Q3 results announcement (2026/11/24) and earnings call; 
 | Adjusted net profit | 48.84 | 62.19 | 113.1 | -56.8% | -21.5% |
 | Net margin | 3.6% | 8.7% | 10.8% | -7.2pct | -5.1pct |
 | Adjusted net margin | 4.6% | 5.7% | 10.0% | -5.4pct | -1.1pct |
-| R&D investment (approx.) | Above 90 | 92 | Approximately 77 | +17% or more | Broadly flat |
+| R&D investment (approx.) | Above 90 | 92 | approx. 77 | +17% or more | Broadly flat |
 
 > For each company in 2025Q3, figures are back-solved from the announced YoY growth rates: revenue ÷0.948, net profit ÷0.316, adjusted net profit ÷0.432, and gross profit = 1,131.2×22.9%. R&D is given only as "above RMB 9 billion" (Q2: RMB 9.2 billion, +18.9% YoY); the company disclosed no precise Q3 figure in the summary.
 
@@ -27,12 +27,12 @@ Data source: Xiaomi 2026Q3 results announcement (2026/11/24) and earnings call; 
 
 | Metric | 2026Q3 | 2026Q2 | 2025Q3 | Change |
 |---|---|---|---|---|
-| Vehicle deliveries | 108,800 | 104,199 | Approximately 108,800 | Broadly flat year on year, up 4.4% quarter on quarter |
-| Automotive segment revenue | Approximately 229 | Approximately 249 | Approximately 283 | Down 19% YoY |
-| Average selling price per vehicle | Approximately 21.1 | Approximately 23.9 | Approximately 26.0 | Down 19% YoY |
-| Operating profit of the automotive segment | Turned positive (absolute value not disclosed) | -26 | About +7 | First single-quarter profit (within 2026) |
-| Smartphone × AIoT revenue | Approximately 836 | 840.26 | Approximately 841 | Year-on-year -0.6%, month-on-month -0.5% |
-| Other income | Around 7 | Around 7 | Approximately 7 | Broadly flat |
+| Vehicle deliveries | 108,800 | 104,199 | approx. 108,800 | Broadly flat year on year, up 4.4% quarter on quarter |
+| Automotive segment revenue | approx. 229 | approx. 249 | approx. 283 | Down 19% YoY |
+| Average selling price per vehicle | approx. 21.1 | approx. 23.9 | approx. 26.0 | Down 19% YoY |
+| Operating profit of the automotive segment | Turned positive (absolute value not disclosed) | -26 | approx. +7 | First single-quarter profit (within 2026) |
+| Smartphone × AIoT revenue | approx. 836 | 840.26 | approx. 841 | Year-on-year -0.6%, month-on-month -0.5% |
+| Other income | Around 7 | Around 7 | approx. 7 | Broadly flat |
 
 > Derive automotive revenue of RMB 22.9 billion from "-19% YoY" on a 2025Q3 base of approximately RMB 28.3 billion (public figure). Phone × AIoT revenue = total revenue − automotive − others (derived, not the original segment table figure). Average selling price per vehicle = segment revenue ÷ deliveries. 2025Q3 automotive deliveries taken at approximately 108,800 units, broadly flat with 2026Q3.
 
@@ -40,10 +40,10 @@ Data source: Xiaomi 2026Q3 results announcement (2026/11/24) and earnings call; 
 
 | Indicator | 2026Q3 | Algorithm |
 |---|---|---|
-| Average revenue per vehicle | Approximately RMB 211,000 (RMB 21.1 million) | RMB 22.9 billion ÷ 10.88 million vehicles |
-| Gross profit per bike | About RMB 4.6 million | Back-solve from the segment gross margin of 21.5%–22% |
-| Operating profit per bike | Approximately RMB 5,000 | Segment operating profit of approximately RMB 500mn ÷ 10.88 |
-| Operating cost per bike | Approximately RMB 41,000 (RMB 41,000) | Gross profit per bike − operating profit per bike |
+| Average revenue per vehicle | approx. RMB 211,000 (RMB 21.1 million) | RMB 22.9 billion ÷ 10.88 million vehicles |
+| Gross profit per bike | approx. RMB 4.6 million | Back-solve from the segment gross margin of 21.5%–22% |
+| Operating profit per bike | approx. RMB 5,000 | Segment operating profit of approximately RMB 500mn ÷ 10.88 |
+| Operating cost per bike | approx. RMB 41,000 (RMB 41,000) | Gross profit per bike − operating profit per bike |
 | R&D expense ratio | 8.4% | RMB 9 billion ÷ RMB 107.239 billion |
 | Net profit per RMB 100 of revenue | RMB 3.6 | 38.76 ÷ 1,072.39 |
 

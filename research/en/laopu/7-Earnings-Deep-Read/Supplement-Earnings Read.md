@@ -2,7 +2,7 @@
 
 - Research date：2026/10/09
 - Price：337.0 HKD
-- Market cap：About HKD 59.6 billion
+- Market cap：approx. HKD 59.6 billion
 
 ## Notes
 
@@ -28,7 +28,7 @@ Data sources: 2026 interim results announcement (2026/08/24), 2026 interim repor
 |---|---|---|---|---|
 | Operating cash flow | Negative | -68.48 | +20.08 | First positive growth in three years |
 | Inventory | 40.88 | 160.44 | 190.18 | Up 18.5% since the start of the year |
-| Inventory turnover days | — | Approximately 216 | 271 | Up 55 days from the start of the year |
+| Inventory turnover days | — | approx. 216 | 271 | Up 55 days from the start of the year |
 | Interim dividend | — | — | 31.85 | RMB 18.02 per share, payout ratio 74.6% |
 | Store count | 36 (approx.) | 45 | 45 | Plan to optimize 10–12 in 2026 |
 
@@ -41,7 +41,7 @@ Data sources: 2026 interim results announcement (2026/08/24), 2026 interim repor
 | Revenue | 158.6–175.1 | 23–39.5 | -76%~-87% |
 | Net profit | 35.0–37.6 | 5.1–7.6 | -Over 80% |
 | Net profit YoY | — | -34%~-56% | — |
-| Gross merchandise sales including tax | About 190 | Approximately 26–45 | — |
+| Gross merchandise sales including tax | approx. 190 | approx. 26–45 | — |
 
 > Derived by back-solving from the growth range in the 27 July 2026 positive profit alert and the first-half total; not a company-disclosed point estimate. Q2 tax-inclusive sales are grossed up as revenue × 1.13.
 

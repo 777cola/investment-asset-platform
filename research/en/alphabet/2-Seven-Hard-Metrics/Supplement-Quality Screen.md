@@ -2,7 +2,7 @@
 
 - Research date：2026/10/30
 - Price：279.84 USD
-- Market cap：About USD 3.42 trillion
+- Market cap：approx. USD 3.42 trillion
 
 ## Notes
 
@@ -13,7 +13,7 @@ Metric definitions: revenue growth is GAAP YoY; gross margin is approximate, cal
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
 | Revenue growth | USD 127.58 billion, +25% YoY, the 13th consecutive quarter of double-digit growth | ≥10% | Through |
-| Gross margin | About 57% (our estimate, based on the 2025 cost structure, with traffic acquisition costs included in operating costs) | ≥40% | Passed |
+| Gross margin | approx. 57% (our estimate, based on the 2025 cost structure, with traffic acquisition costs included in operating costs) | ≥40% | Passed |
 | Net margin | GAAP 20.5%; 25.5% excluding gains and losses on equity securities | ≥15% | Through |
 | ROE | ~30% (trailing four quarters' net profit / shareholders' equity at end-Q3, rough calculation) | ≥15% | Passed |
 | Operating cash flow / net profit | Q3 42.29 billion / 26.17 billion = 1.62x | ≥1.0x | Passed |

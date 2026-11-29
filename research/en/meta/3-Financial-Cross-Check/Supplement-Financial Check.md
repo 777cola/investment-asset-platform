@@ -2,7 +2,7 @@
 
 - Research date：2026/11/02
 - Price：606.73 USD
-- Market cap：About USD 1.58 trillion
+- Market cap：approx. USD 1.58 trillion
 
 ## Notes
 
@@ -18,7 +18,7 @@ Verification method: company filings and press releases are Source A; two or mor
 | Operating profit | RMB 12.99 billion (GAAP) | RMB 12.99 billion (multiple media outlets) | 0.02% | Adopt RMB 12.99 billion |
 | Capital expenditure | RMB 34.91 billion (including finance lease principal) | RMB 33.94 billion (purchase of property and equipment) | 2.9% | Present both metrics side by side, labelled with/without finance leases |
 | Free cash flow | -2.12 billion (company basis) | -2.12 billion (media recalculation) | 0% | Adopted; recalculation shown below |
-| Net profit YoY | +264%（98.6 / 27.1） | +264% (media) | 0% | Adopted; note the low-base effect |
+| Net profit YoY | +264% (98.6 / 27.1)  | +264% (media) | 0% | Adopted; note the low-base effect |
 | Market cap | 1.575 trillion (606.73 × 2.596 billion shares) | RMB 1.78 trillion (October 21 close: 697.52) | 11.6% | Different timing points, not a deviation |
 
 > Source A: Meta 2026Q3 earnings release and press release (2026/10/21); Source B: 21st Century Business Herald (2026/10/22), Jiemian News AIX Finance (2026/10/23), Everbright Securities overseas tech commentary (2026/10/30), Hong Kong Economic Times (2026/10/21). Deviation = |A−B|/A.

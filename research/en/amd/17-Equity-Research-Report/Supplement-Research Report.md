@@ -2,7 +2,7 @@
 
 - Research date：2026/08/07
 - Price：483.36 USD
-- Market cap：About USD 802 billion
+- Market cap：approx. USD 802 billion
 
 ## Notes
 
@@ -12,11 +12,11 @@ Data as of 2026/08/07; the report runs to 12 chapters. 2026E revenue is built fr
 
 | Metric | 2024A | 2025E | 2026E | 2027E (neutral) |
 |---|---|---|---|---|
-| Operating revenue | 257.9 | About 360 | Around 490 | Approximately 1,300 |
-| Data center revenue | 125.8 | Approximately 190 | Approximately 300 | Approximately 1,000 |
-| Gross margin | 49.4% | Approximately 52% | Approximately 55% | 57% |
-| Net profit (GAAP) | 16.4 | About 40 | Approximately 100 | Approximately 315 |
-| EPS (USD) | Approximately 1.0 | About 2.4 | Approximately 6.2 | 19 |
+| Operating revenue | 257.9 | approx. 360 | Around 490 | approx. 1,300 |
+| Data center revenue | 125.8 | approx. 190 | approx. 300 | approx. 1,000 |
+| Gross margin | 49.4% | approx. 52% | approx. 55% | 57% |
+| Net profit (GAAP) | 16.4 | approx. 40 | approx. 100 | approx. 315 |
+| EPS (USD) | approx. 1.0 | approx. 2.4 | approx. 6.2 | 19 |
 | P/E (corresponding to USD 483.36) | — | — | 78x | 25x |
 
 > 2024A comes from the company's annual report; 2025E, 2026E and 2027E are our estimates (2026E = approximately 103 in Q1 + 115.36 in Q2 + 130 guided for Q3 + approximately 140 in Q4; 2027E is the base case). EPS assumes 1.66 billion shares. All estimates are approximate and do not constitute company guidance.
@@ -59,15 +59,15 @@ On demand, the gauge is token consumption. Global inference token consumption gr
 
 ## Chapter 3 Business model
 
-AMD’s model: leverage TSMC capacity to sell compute cheaper than Nvidia. Revenue splits across three customer types—hyperscalers (~45%), model companies (~25%), and OEM and sovereign customers (~30%).
+AMD's model: leverage TSMC capacity to sell compute cheaper than Nvidia. Revenue splits across three customer types—hyperscalers (~45%), model companies (~25%), and OEM and sovereign customers (~30%).
 
-Cost structure: materials 44% of revenue (HBM and GPU dies the largest components), R&D 21%, sales and administrative 9%, operating margin 17.3%. Data Center carries a 31.3% operating margin, the company’s most profitable segment.
+Cost structure: materials 44% of revenue (HBM and GPU dies the largest components), R&D 21%, sales and administrative 9%, operating margin 17.3%. Data Center carries a 31.3% operating margin, the company's most profitable segment.
 
-The difference versus Nvidia is what gets sold: Nvidia sells complete racks (GPU + networking + software + services); AMD sells GPUs and reference designs, leaving OEMs to assemble the racks. AMD’s pricing is therefore 20%–30% lower and its gross margin 19 percentage points lower.
+The difference versus Nvidia is what gets sold: Nvidia sells complete racks (GPU + networking + software + services); AMD sells GPUs and reference designs, leaving OEMs to assemble the racks. AMD's pricing is therefore 20%–30% lower and its gross margin 19 percentage points lower.
 
 Unit economics: the MI450 sells for around USD 30,000 per card against material cost of RMB 1.6–1.8 million, a 40%–45% gross margin; a single EPYC chip sells for USD 8,000–15,000 at a 60%–70% gross margin. The company-wide 56% is the weighted blend. Revenue recognition runs through delivery, racking and acceptance—a 3–6 month cycle.
 
-Customer mix: AMD’s top five customers contribute about half of revenue, versus about one-third for Nvidia. Higher concentration means greater elasticity—AMD rises faster when demand climbs and falls harder when it turns. This, not the trading structure, is the fundamental reason its beta exceeds 1.
+Customer mix: AMD's top five customers contribute about half of revenue, versus about one-third for Nvidia. Higher concentration means greater elasticity—AMD rises faster when demand climbs and falls harder when it turns. This, not the trading structure, is the fundamental reason its beta exceeds 1.
 
 ## Chapter 4 Financial Analysis
 

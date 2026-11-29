@@ -2,7 +2,7 @@
 
 - Research date：2026/07/27
 - Price：1816000 KRW
-- Market cap：About KRW 1,291trn (about USD 920bn)
+- Market cap：approx. KRW 1,291trn (about USD 920bn)
 
 ## Notes
 
@@ -12,9 +12,9 @@ The seven thresholds follow the unified methodology applied across our report se
 
 | Indicator | SK hynix figures | Threshold | Determination |
 |---|---|---|---|
-| ROE (10-year average) | About 12% (-13% in 2023, about 33% in 2025) | ≥15% and without sharp swings | However |
+| ROE (10-year average) | approx. 12% (-13% in 2023, about 33% in 2025) | ≥15% and without sharp swings | However |
 | Gross margin (10-year range) | -1% to 79%, averaging about 36% | ≥35% with volatility <10pct | However |
-| Operating cash flow / net profit | About 1.2x in 2025; operating cash flow stayed positive in 2023 despite a net loss of RMB 9.1 trillion | ≥1.0x | Through |
+| Operating cash flow / net profit | approx. 1.2x in 2025; operating cash flow stayed positive in 2023 despite a net loss of RMB 9.1 trillion | ≥1.0x | Through |
 | Net debt / EBITDA | Net cash turned positive in 2025 and was further boosted by the USD 26.5 billion ADR raise in July | <2.0x | Through |
 | Five-year revenue CAGR | 2021: RMB 42.99 trillion → 2026E: about RMB 300 trillion, ~47% CAGR | ≥10% | Passed |
 | Free cash flow (10-year cumulative) | Positive but thin: negative in 2018, 2022 and 2023, cumulative about RMB 2 trillion, less than two quarters of 2026 | Consistently positive and cumulatively substantial | However |

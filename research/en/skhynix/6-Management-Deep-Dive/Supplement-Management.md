@@ -2,7 +2,7 @@
 
 - Research date：2026/07/27
 - Price：1816000 KRW
-- Market cap：About KRW 1,291trn (about USD 920bn)
+- Market cap：approx. KRW 1,291trn (about USD 920bn)
 
 ## Notes
 
@@ -16,7 +16,7 @@ Biographical detail is sourced from company IR, the 2026Q1 earnings call minutes
 | Guo Luzheng | Representative Director and President (CEO) | Aggregate executive ownership below 0.1%; compensation not separately disclosed | Appointed in 2022 after years overseeing DRAM technology and production lines. Three decisions define his tenure: countercyclical HBM investment in 2023, pulling forward the Yongin construction timeline in 2026, and pushing ADR in 2026. Said publicly on 10 July that "2027 will be the tightest supply year in history" |
 | Kim Ki-tae | HBM Sales and Marketing Lead | Not disclosed | The primary HBM customer contact, responsible for qualification and long-term agreement negotiations with Nvidia, AMD and Broadcom, explained at the Q1 2026 briefing that "capacity is prioritized for HBM and server modules of 128GB and above" |
 | SK Square | Largest shareholder (non-individual) | 1.461 billion shares, 20.5% | SK Square is SK Group's intermediate holding platform and its control channel over SK hynix, and the stock has long traded at a discount to the value of that stake |
-| National Pension Service | Second-largest shareholder | Approximately 8.1% | Korea's pension fund, a long-term passive holder, carries real weight on dividend and governance resolutions |
+| National Pension Service | Second-largest shareholder | approx. 8.1% | Korea's pension fund, a long-term passive holder, carries real weight on dividend and governance resolutions |
 
 > Shareholding percentages are taken from the company's IR ownership-structure page (record date 2026/05/06). Public disclosures do not itemise individual executive holdings or compensation, so these are marked "not disclosed" rather than estimated. Progress in the Chey Tae-won divorce case follows public reporting on the Korean courts; this report does not cite specific judgment amounts.
 

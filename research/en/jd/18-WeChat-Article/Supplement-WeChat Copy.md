@@ -6,7 +6,7 @@
 
 ## Notes
 
-Approximately 1,500 words, plain text, ready to copy. Sources: JD.com 2026Q2 results announcement (2026/08/13); HKEX close on 2026/10/26 (HKD 99.40, 2.818 billion shares outstanding, 52-week range 96–131.8); iResearch 2026Q2 overall share (JD.com 15%) and UBS 2026/03 order-volume share (JD.com 7%); BofA 2026/10/13 (HKD 145); JPMorgan 2026/10/04 (HKD 148); Morgan Stanley 2026/10/12 (underweight); 100EC.cn 2026/10/11 (Double 11 timetable).
+approx. 1,500 words, plain text, ready to copy. Sources: JD.com 2026Q2 results announcement (2026/08/13); HKEX close on 2026/10/26 (HKD 99.40, 2.818 billion shares outstanding, 52-week range 96–131.8); iResearch 2026Q2 overall share (JD.com 15%) and UBS 2026/03 order-volume share (JD.com 7%); BofA 2026/10/13 (HKD 145); JPMorgan 2026/10/04 (HKD 148); Morgan Stanley 2026/10/12 (underweight); 100EC.cn 2026/10/11 (Double 11 timetable).
 
 ## Title and lead-in
 

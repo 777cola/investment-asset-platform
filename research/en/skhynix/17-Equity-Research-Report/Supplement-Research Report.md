@@ -2,7 +2,7 @@
 
 - Research date：2026/07/27
 - Price：1816000 KRW
-- Market cap：About KRW 1,291trn (about USD 920bn)
+- Market cap：approx. KRW 1,291trn (about USD 920bn)
 
 ## Notes
 
@@ -12,12 +12,12 @@ Full 12-chapter report; data as of 2026/07/27. 2026E/2027E earnings forecasts ar
 
 | Metric | 2024A | 2025A | 2026E | 2027E |
 |---|---|---|---|---|
-| Operating revenue | 66.19 | 97.15 | Approximately 300 | Approximately 320 |
-| Operating profit | 23.47 | 47.21 | Approximately 230 | Approximately 180 |
-| Operating margin | 35.5% | 48.6% | Approximately 77% | Approximately 56% |
-| Net profit | 19.79 | 42.95 | Approximately 240 | Approximately 170 |
-| Earnings per share (KRW million, rough estimate) | 27.8 | 60.4 | Approximately 33.8 | Approximately 23.9 |
-| Free cash flow | — | — | Approximately 120 | About 90 |
+| Operating revenue | 66.19 | 97.15 | approx. 300 | approx. 320 |
+| Operating profit | 23.47 | 47.21 | approx. 230 | approx. 180 |
+| Operating margin | 35.5% | 48.6% | approx. 77% | approx. 56% |
+| Net profit | 19.79 | 42.95 | approx. 240 | approx. 170 |
+| Earnings per share (KRW million, rough estimate) | 27.8 | 60.4 | approx. 33.8 | approx. 23.9 |
+| Free cash flow | — | — | approx. 120 | approx. 90 |
 
 > 2024A/2025A are company filings (2025 revenue KRW 97.1467 trillion, operating profit KRW 47.2063 trillion, net profit KRW 42.9479 trillion). 2026E combines Q1 actuals of 52.58/37.61, the KIS Q2 forecast of 80.9/60.4, and Q3/Q4 estimates predicated on narrowing contract price increases (rough calculation). 2027E assumes a neutral case of a 22% operating profit decline. EPS uses a rough 711 million shares and does not reflect the 729 million shares after the ADR offering.
 

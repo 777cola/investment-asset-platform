@@ -2,7 +2,7 @@
 
 - Research date：2026/08/07
 - Price：483.36 USD
-- Market cap：About USD 802 billion
+- Market cap：approx. USD 802 billion
 
 ## Notes
 
@@ -12,13 +12,13 @@ Stock price data is drawn from batchdata daily bars (2026/05/11–2026/08/07, cl
 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
-| 5/20 | NVIDIA FY2027Q1: revenue USD 81.6 billion, data center USD 75.2 billion; AI sector estimates revised up across the board | +8.1%（414.05→447.58） | Sector co-movement |
-| 5/26 | No company announcements; broad-based rally in AI computing power, with AMD following | +7.7%（467.51→503.89） | Sentiment/noise |
-| 6/30 | Hit a 52-week high of 580.91 as institutions rebalanced at quarter-end | +7.7%（539.49→580.91） | Fund flows |
-| 7/28–29 | Fell 13.2% over two sessions on no company announcement, part of a sector-wide pullback | -8.2%、-5.5%（494.95→429.56） | Valuation pullback |
-| 7/30 | Oversold rebound | +13.0%（429.56→485.39） | Sentiment recovery |
+| 5/20 | NVIDIA FY2027Q1: revenue USD 81.6 billion, data center USD 75.2 billion; AI sector estimates revised up across the board | +8.1% (414.05→447.58)  | Sector co-movement |
+| 5/26 | No company announcements; broad-based rally in AI computing power, with AMD following | +7.7% (467.51→503.89)  | Sentiment/noise |
+| 6/30 | Hit a 52-week high of 580.91 as institutions rebalanced at quarter-end | +7.7% (539.49→580.91)  | Fund flows |
+| 7/28–29 | Fell 13.2% over two sessions on no company announcement, part of a sector-wide pullback | -8.2%, -5.5% (494.95→429.56)  | Valuation pullback |
+| 7/30 | Oversold rebound | +13.0% (429.56→485.39)  | Sentiment recovery |
 | 8/4 | AMD reports 2026Q2 results after hours: revenue RMB 11.536 billion, data centre RMB 6.718 billion, Q3 guidance RMB 13 billion | Up 7.0% on the day (484.64→518.58) | Expectations lead |
-| 8/5 | Earnings read-through: beat, but 2027 targets already priced in | -7.0%（518.58→482.05） | Signal: good news fails to lift the stock |
+| 8/5 | Earnings read-through: beat, but 2027 targets already priced in | -7.0% (518.58→482.05)  | Signal: good news fails to lift the stock |
 
 > Share prices and changes are sourced from batchdata daily bars (2026/05/11–2026/08/07). Of the event descriptions, 5/20 and 8/4 can be verified against public filings; 5/26, 6/30, 7/28–29 and 7/30 have no accompanying company announcements and are attributed to sector and liquidity factors, which is inference.
 

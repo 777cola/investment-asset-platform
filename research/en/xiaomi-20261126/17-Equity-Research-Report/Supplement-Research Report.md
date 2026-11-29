@@ -12,12 +12,12 @@ Data sources: Xiaomi 2026Q3 results announcement (2026/11/24), 2026Q2 results an
 
 | Metric | 2025A | 2026E | 2027E (neutral) | 2027E (bear case) |
 |---|---|---|---|---|
-| Operating revenue | Approximately 4,600 (estimated) | Approximately 4,310 | Approximately 4,750 | Approximately 4,300 |
-| Year-on-year growth rate | Approximately +22% | Approximately -6% | Approximately +10% | Approximately 0% |
-| Consolidated gross margin | About 22.5% | Approximately 20.4% | 21.5% | 19.5% |
-| Adjusted net profit | Approximately 420 (estimated) | Approximately 210 | 250 | 180 |
-| Adjusted net margin | About 9.1% | Approximately 4.9% | 5.3% | 4.2% |
-| EPS (RMB, 25.741 billion shares) | Approximately 1.63 | Approximately 0.82 | 0.97 | 0.70 |
+| Operating revenue | approx. 4,600 (estimated) | approx. 4,310 | approx. 4,750 | approx. 4,300 |
+| Year-on-year growth rate | approx. +22% | approx. -6% | approx. +10% | approx. 0% |
+| Consolidated gross margin | approx. 22.5% | approx. 20.4% | 21.5% | 19.5% |
+| Adjusted net profit | approx. 420 (estimated) | approx. 210 | 250 | 180 |
+| Adjusted net margin | approx. 9.1% | approx. 4.9% | 5.3% | 4.2% |
+| EPS (RMB, 25.741 billion shares) | approx. 1.63 | approx. 0.82 | 0.97 | 0.70 |
 | Dividend per share (HKD) | 0 | 0 | 0 | 0 |
 
 > 2025A is derived from quarterly public data (Q1 approx. 1,113; Q2 1,159.56; Q3 1,131.2; Q4 approx. 1,200). 2026E = Q1 approx. 1,050 (derived) + Q2 1,089.22 + Q3 1,072.39 + Q4E 1,100. 2027E assumes memory prices decline in 2H 2027 and full-year vehicle deliveries of 480,000 units (base case) / 400,000 units (bear case). EPS excludes the slight share count reduction from buybacks, a conservative assumption.
@@ -26,10 +26,10 @@ Data sources: Xiaomi 2026Q3 results announcement (2026/11/24), 2026Q2 results an
 
 | Segment | 2025A | 2026E | 2027E | Key assumptions |
 |---|---|---|---|---|
-| Smartphone × AIoT | Approximately 3,400 | Approximately 3,320 | Approximately 3,450 | Smartphone shipments flat in 2027E; gross margin back to 9%–10% |
-| Automotive and AI innovation | Approximately 1,130 | Approximately 920 | Approximately 1,200 | 2026: 420,000 vehicles; 2027: 480,000 vehicles, at an ASP of RMB 210,000 |
-| Other | Around 28 | About 28 | About 30 | Ecosystem and financial services |
-| Total | Approximately 4,600 | Approximately 4,310 | Approximately 4,750 | — |
+| Smartphone × AIoT | approx. 3,400 | approx. 3,320 | approx. 3,450 | Smartphone shipments flat in 2027E; gross margin back to 9%–10% |
+| Automotive and AI innovation | approx. 1,130 | approx. 920 | approx. 1,200 | 2026: 420,000 vehicles; 2027: 480,000 vehicles, at an ASP of RMB 210,000 |
+| Other | Around 28 | approx. 28 | approx. 30 | Ecosystem and financial services |
+| Total | approx. 4,600 | approx. 4,310 | approx. 4,750 | — |
 
 > 2025A automotive revenue is summed from public quarterly data (Q3 about RMB 28.3 billion). 2026E is based on Q2 about 24.9 + Q3 about 22.9 + Q1/Q4 extrapolated. 2027E is based on annual deliveries of 48 (480,000 units) × ASP 21 (RMB 210,000) = RMB 100.8 billion plus AI innovation business of about RMB 19 billion. Segment figures are estimates; the company has not provided guidance.
 

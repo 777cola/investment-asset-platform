@@ -26,7 +26,7 @@ Cloud is the entire investment case this round (48% of the neutral valuation), a
 
 Verification is simple: FY2027Q2 (released in November) — watch two numbers: is growth ≥40%, and is EBITA margin ≥12%? If both are met, the assumption holds, the cloud multiple rises from 6x PS to 8x and the target price goes from HKD 129 to above HKD 150; if either misses, the assumption is void, the multiple reverts to 4x and the target price falls below HKD 95.
 
-Falsification line: quarterly growth  Once either number appears, cloud reverts from a "growth asset" to a "heavy asset" and the entire SOTP must be recalculated.
+Falsification line: quarterly growth Once either number appears, cloud reverts from a "growth asset" to a "heavy asset" and the entire SOTP must be recalculated.
 
 ## Assumption 3: AI applications will narrow losses — currently zero evidence
 

@@ -2,7 +2,7 @@
 
 - Research date：2026/08/10
 - Price：126.25 CNY
-- Market cap：About RMB 1.08 trillion
+- Market cap：approx. RMB 1.08 trillion
 
 ## Notes
 
@@ -46,7 +46,7 @@ All USD figures are sourced from SMIC's 2026Q1 results announcement (2026/05/14,
 | Net cash flow from financing activities | +RMB 16.04 billion | Cover the capex gap |
 | Cash and cash equivalents | USD 7.279 billion | Up USD 5.873 billion from the prior quarter |
 | Total assets / Total liabilities | RMB 52.271 billion / USD 17.250 billion (end-2025) | Debt-to-asset ratio 33.0% |
-| Equity attributable to shareholders of the parent | Approximately USD 25 billion (RMB 20.19 per share) | Including minority interests before the July acquisition |
+| Equity attributable to shareholders of the parent | approx. USD 25 billion (RMB 20.19 per share) | Including minority interests before the July acquisition |
 
 > Balance sheet as of 31 December 2025; cash flow for Q1 2026 (A-share statements); cash and equivalents per the Hong Kong Q1 report.
 

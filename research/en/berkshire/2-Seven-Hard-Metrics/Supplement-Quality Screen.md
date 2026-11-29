@@ -2,7 +2,7 @@
 
 - Research date：2026/11/16
 - Price：592.85 USD
-- Market cap：About USD 1.26 trillion
+- Market cap：approx. USD 1.26 trillion
 
 ## Notes
 
@@ -15,7 +15,7 @@ ROE: annualised net profit of RMB 77.19 billion ÷ average equity of RMB 73.95 b
 | ROE (five-year average) | ~10.4% (rough 2026 annualised estimate), within a 9%–12% five-year range | ≥15% | However |
 | Operating cash flow / net profit | Long-term >100% (premiums collected before claims paid) | ≥100% | Passed |
 | Interest coverage ratio | Interest expense below 10% of operating profit (rough estimate) implies over 10x coverage | ≥8x | Exceeded |
-| Interest-bearing debt / shareholders' equity | About 17% (including BNSF and BHE debt, rough estimate) | <50% | Passed |
+| Interest-bearing debt / shareholders' equity | approx. 17% (including BNSF and BHE debt, rough estimate) | <50% | Passed |
 | Gross margin trend | Underwriting margin 8.6% (roughly 15% last year on a comparable basis) | Stable or improving | However |
 | Changes in share capital | Sustained net buybacks: USD 9.647 billion in Q3 and USD 14.4 billion over the first three quarters | Non-dilutive | Above |
 | Free cash flow | turns positive; capex borne by BNSF/BHE themselves | Positive and growing | Past |

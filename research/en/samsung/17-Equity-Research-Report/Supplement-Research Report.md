@@ -2,7 +2,7 @@
 
 - Research date：2026/09/21
 - Price：275000.0 KRW
-- Market cap：About KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
+- Market cap：approx. KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
 
 ## Notes
 
@@ -20,11 +20,11 @@ This report does not constitute investment advice.
 
 | Metric | 2025A | 2026E | 2027E | 2026E YoY |
 |---|---|---|---|---|
-| Operating revenue | Approximately 310 | 685 | 720 | +121% |
-| Operating profit | Approximately 33 | 345 | 425 | +945% |
+| Operating revenue | approx. 310 | 685 | 720 | +121% |
+| Operating profit | approx. 33 | 345 | 425 | +945% |
 | Operating margin | 10.6% | 50.4% | 59.0% | +39.8pct |
 | Net profit | Around 30 | 275 | 365 | +817% |
-| Earnings per share (KRW) | Approximately 4,600 | 42,178 | 55,982 | +817% |
+| Earnings per share (KRW) | approx. 4,600 | 42,178 | 55,982 | +817% |
 | Dividend per share (KRW) | 1,503 | 1,503 | 1,700 | Flat |
 
 > 2025A is our estimate, back-calculated from 2026Q1 +756.1% YoY, Q2 +1814% YoY and public quarterly data (marked "approx."). 2026E/2027E are our forecasts, not company guidance. EPS is based on 6.52 billion shares. The 2025 dividend is back-calculated as the KRW 9.8 trillion policy floor ÷ 6.52 billion shares.

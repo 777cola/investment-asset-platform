@@ -2,7 +2,7 @@
 
 - Research date：2026/11/02
 - Price：606.73 USD
-- Market cap：About USD 1.58 trillion
+- Market cap：approx. USD 1.58 trillion
 
 ## Notes
 
@@ -18,7 +18,7 @@ Supply-chain gross margins fall within the industry's common range and were not 
 | Optical modules/networking | Zhongji Innolight, Broadcom | Gross margin 30%–35% | Mid | 800G/1.6T volume ramp |
 | Data centers and power | Equinix, regional utilities | Gross margin 25%–35% | Moderately strong | Long-term contracts lock in volumes, with pricing escalating in line with electricity tariffs |
 | Platform (where Meta operates) | Meta, Google, ByteDance, Snap | Meta gross margin 79.3% | Strong (versus downstream) | Auction-based pricing, 97.6% of revenue from advertising |
-| Ad tech and attribution | The Trade Desk、AppsFlyer | Gross margin above 70% | Weak | Relies on platform open data |
+| Ad tech and attribution | The Trade Desk, AppsFlyer | Gross margin above 70% | Weak | Relies on platform open data |
 | Advertisers and agencies | Procter & Gamble, Unilever, WPP | — | Weak | Budget reallocation remains possible, though the cost of doing so is rising |
 
 > Gross margins are shown as the ranges each company commonly reports in its recent filings, not as precise figures for the single quarter of 2026Q3. Memory price increases are cited from public industry reports in 2026 (DRAM contract prices up 60%–70%). Meta's 79.3% gross margin is on the 2026Q3 reporting basis.

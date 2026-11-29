@@ -2,7 +2,7 @@
 
 - Research date：2026/10/23
 - Price：65.85 USD
-- Market cap：About USD 270 billion
+- Market cap：approx. USD 270 billion
 
 ## Notes
 
@@ -12,12 +12,12 @@ Sources: (1) Netflix 2026Q3 results and shareholder letter (post-close 2026/10/2
 
 | Metric | 2025A | 2026E | 2027E neutral |
 |---|---|---|---|
-| Operating revenue | Approximately 45,200 (derived) | 51,100 (guidance) | 56,200 |
+| Operating revenue | approx. 45,200 (derived) | 51,100 (guidance) | 56,200 |
 | Revenue growth | — | +13% | +10% |
 | Operating margin | 29.5% | 31.5% (guidance) | 32.0% |
-| Operating profit | Approximately 13,340 (rough estimate) | Approximately 16,097 (rough estimate) | Approximately 17,984 (rough estimate) |
+| Operating profit | approx. 13,340 (rough estimate) | approx. 16,097 (rough estimate) | approx. 17,984 (rough estimate) |
 | Diluted EPS (USD) | — | 3.66 (including one-off items) / 3.14 (normalized) | 3.60 |
-| Free cash flow | — | 12,000 (guidance) | Approximately 13,000 (rough estimate) |
+| Free cash flow | — | 12,000 (guidance) | approx. 13,000 (rough estimate) |
 
 > 2025 revenue derives as 51,100 ÷ 1.13; 2025 operating profit = 45,200 × 29.5% (approximate); 2026 operating profit = 51,100 × 31.5% (approximate); 2027 is our base-case model, not company guidance. EPS of 3.66 derives from 65.85 ÷ 18x; 3.14 from 65.85 ÷ 21x.
 

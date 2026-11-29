@@ -2,7 +2,7 @@
 
 - Research date：2026/09/14
 - Price：144.79 USD
-- Market cap：About USD 440 billion
+- Market cap：approx. USD 440 billion
 
 ## Notes
 
@@ -12,9 +12,9 @@ The three-scenario EPS figures are analyst assumptions, not company guidance. FY
 
 | Scenario | Core assumptions | Target price | Relative to current | Corresponding EV/EBITDA |
 |---|---|---|---|---|
-| Pessimistic | OpenAI has cut orders, RPO conversion is running below 8% and financing costs are rising; FY28E EPS USD 7.5, 13x | USD 98 | -32% | About 9x |
-| Neutral | RPO conversion at 12%, capex peaking; FY28E EPS USD 9.5 at 17x | USD 162 | +12% | Approximately 13x |
-| Optimistic | AI order acceleration and a higher customer prepayment ratio; FY28E EPS USD 11, 20x | USD 220 | +52% | Approximately 17x |
+| Pessimistic | OpenAI has cut orders, RPO conversion is running below 8% and financing costs are rising; FY28E EPS USD 7.5, 13x | USD 98 | -32% | approx. 9x |
+| Neutral | RPO conversion at 12%, capex peaking; FY28E EPS USD 9.5 at 17x | USD 162 | +12% | approx. 13x |
+| Optimistic | AI order acceleration and a higher customer prepayment ratio; FY28E EPS USD 11, 20x | USD 220 | +52% | approx. 17x |
 
 > Current price USD 144.79 (September 14, 2026), equivalent to 23.5x GAAP P/E (TTM) and 17.9x FY27 non-GAAP P/E (guidance USD 8.10). EV/EBITDA is our rough estimate: enterprise value = market cap + net debt of approximately USD 100 billion, with EBITDA derived from revenue and margin under each scenario rather than from company guidance.
 

@@ -12,11 +12,11 @@ Data cut-off 2026/09/11; information after the report date is excluded. 2024A/20
 
 | Metric | 2024A | 2025A | 2026E | 2027E |
 |---|---|---|---|---|
-| Consolidated revenue | Approximately 89,000 | Approximately 105,000 | Approximately 145,000 | Approximately 171,000 |
+| Consolidated revenue | approx. 89,000 | approx. 105,000 | approx. 145,000 | approx. 171,000 |
 | Gross margin | 56.1% | 58.6% | 65%–66% | 60% |
-| Net profit after tax | Approximately 36,500 | Approximately 43,000 | Approximately 27,500 | Approximately 32,400 |
-| Earnings per share (RMB) | 45.25 | 66.25 | Approximately 106 | Approximately 125 |
-| ROE | About 30% | About 30% | About 33% | About 30% |
+| Net profit after tax | approx. 36,500 | approx. 43,000 | approx. 27,500 | approx. 32,400 |
+| Earnings per share (RMB) | 45.25 | 66.25 | approx. 106 | approx. 125 |
+| ROE | approx. 30% | approx. 30% | approx. 33% | approx. 30% |
 | Dividend per share (RMB) | 18 | 18 | 24 | 28 (estimated) |
 
 > 2024A/2025A use the company's annual report basis (disclosed 2025 EPS of RMB 66.25; other figures are rough calculations from disclosed ratios). 2026E/2027E are our estimates, not company guidance. 2026E net profit assumes EPS of RMB 106 × 25.93 billion shares = RMB 2.75 trillion; 2027E uses the scenario midpoint of RMB 125.

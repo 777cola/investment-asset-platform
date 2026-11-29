@@ -2,7 +2,7 @@
 
 - Research date：2026/09/07
 - Price：156.2 HKD
-- Market cap：About HKD 209 billion
+- Market cap：approx. HKD 209 billion
 
 ## Notes
 
@@ -12,7 +12,7 @@ Basis notes: ROE is a rough calculation using 2025 net profit of RMB 12.776 bill
 
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
-| ROE (2025) | About 35% (rough estimate) | ≥20% | Through |
+| ROE (2025) | approx. 35% (rough estimate) | ≥20% | Through |
 | Gross margin | 69.7% (-0.6pct YoY) | ≥40% | Through |
 | Net margin | 29.3% (down 3.7 pct YoY) | ≥15% | Through |
 | Debt-to-asset ratio / Interest-bearing debt | 24.9% / zero bank borrowings | ≤50% and no interest-bearing debt | Through |

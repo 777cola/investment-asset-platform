@@ -2,7 +2,7 @@
 
 - Research date：2026/09/18
 - Price：925.236 CNY
-- Market cap：About RMB 1.09 trillion
+- Market cap：approx. RMB 1.09 trillion
 
 ## Notes
 
@@ -15,7 +15,7 @@
 | ① 10-year average ROE | ~14% (our rough calculation; annual average since Suzhou InnoLight was consolidated in 2017) | ≥8% | Passed |
 | ② 5-year cumulative free cash flow | 2024–2025 two-year FCF +RMB 8.43 billion (operating cash flow RMB 14.06 billion less capex RMB 5.63 billion) | Not negative | Through |
 | ③ Interest coverage (EBIT/interest) | Net interest income is positive and interest-bearing debt is minimal, with a debt-to-asset ratio of 30.18% at end-2025 | ≥2x | Passed |
-| ④ Long-term gross margin | 46.4%（2026H1）、42.04%（2025）、33.80%（2024）、32.99%（2023） | ≥15% | Passed |
+| ④ Long-term gross margin | 46.4% (2026H1) , 42.04% (2025) , 33.80% (2024) , 32.99% (2023)  | ≥15% | Passed |
 | ⑤ Operating cash flow/net profit (5-year average) | Mean about 0.85; 1.01 in 2025, 0.61 in 2024, 0.13 in 2026H1 | ≥0.7 | Boundary (single-period breach) |
 | ⑥ Long-term net margin | 32.7% (2026H1), 30.28% (2025, including minority interests), 22.51% (2024) | ≥5% | Through |
 | ⑦ 5-year total share count dilution | 8.00bn shares (2021) → 11.78bn shares (2026/09), +47% | ≤20% | Did not pass |

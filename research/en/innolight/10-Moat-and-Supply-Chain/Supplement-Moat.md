@@ -2,7 +2,7 @@
 
 - Research date：2026/09/18
 - Price：925.236 CNY
-- Market cap：About RMB 1.09 trillion
+- Market cap：approx. RMB 1.09 trillion
 
 ## Notes
 
@@ -25,10 +25,10 @@ Moat scores are subjective; weights are set out in the table notes. Competitor d
 
 | The company | Revenue (RMB billion) | Gross margin | 1.6T progress | Net cash-to-profit ratio | Threat level |
 |---|---|---|---|---|---|
-| Zhongji Innolight | 417.78（+182.5%） | 46.4% | Scale ramp, silicon photonics solution | 13% | — |
-| Eoptolink | 209.10（+100.3%） | 48.44% | Ramp-up | 21% | ★★★★★ |
-| Tianfu Communication | 28.28（+15.2%） | 60.87% | Supporting optical engines/components | — | ★★ (upstream, indirect) |
-| Accelink Technologies | 66.10（+26.1%） | 25.53% | Has products, but small scale | — | ★★ |
+| Zhongji Innolight | 417.78 (+182.5%)  | 46.4% | Scale ramp, silicon photonics solution | 13% | — |
+| Eoptolink | 209.10 (+100.3%)  | 48.44% | Ramp-up | 21% | ★★★★★ |
+| Tianfu Communication | 28.28 (+15.2%)  | 60.87% | Supporting optical engines/components | — | ★★ (upstream, indirect) |
+| Accelink Technologies | 66.10 (+26.1%)  | 25.53% | Has products, but small scale | — | ★★ |
 | Coherent | — (US fiscal-year basis) | — | Vertical integration, in-house EML | — | ★★★★ (upstream and module double hit) |
 | Lumentum | — (US fiscal-year basis) | — | Supplying EML optical chips | — | ★★★ (bottleneck at the upstream) |
 

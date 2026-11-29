@@ -2,7 +2,7 @@
 
 - Research date：2026/10/09
 - Price：337.0 HKD
-- Market cap：About HKD 59.6 billion
+- Market cap：approx. HKD 59.6 billion
 
 ## Notes
 
@@ -26,9 +26,9 @@ Scoring and peer data: Laopu's 2026 interim report and 2025 annual report; Chow 
 |---|---|---|---|---|---|
 | Laopu Gold | RMB 27.30 billion | 41.3% | 21.5% | 45 stores, all directly operated | Highest store efficiency, highest gross margin, fewest stores |
 | Chow Tai Fook | HKD 94.398 billion (FY2026) | 32.3% | 9.5% | 5,305 in mainland China, predominantly franchised | Scale dominance: Heritage series goes head-to-head with traditional gold |
-| Lao Feng Xiang | RMB 52.82 billion | About 9% | 3.3% | Thousands of stores, franchised + distributor-operated | Primarily priced by gram, strong in lower-tier markets, weak on brand rejuvenation |
+| Lao Feng Xiang | RMB 52.82 billion | approx. 9% | 3.3% | Thousands of stores, franchised + distributor-operated | Primarily priced by gram, strong in lower-tier markets, weak on brand rejuvenation |
 | Chow Sang Sang | HKD 22.45 billion | 32.62% | 7.6% | Thousands of stores, direct-operated plus franchised | Similar design appeal, wide gap in store efficiency |
-| Chao Hong Ji | RMB 9.32 billion | About 25% | 5.3% | Thousands of stores, franchise-led | Fashion jewelry + traditional gold, lower price band |
+| Chao Hong Ji | RMB 9.32 billion | approx. 25% | 5.3% | Thousands of stores, franchise-led | Fashion jewelry + traditional gold, lower price band |
 
 > Laopu's gross and net margins are on a 2026H1 basis; all other figures are full-year 2025, except Chow Tai Fook, which is FY2026 (ended 2026/03/31). Gross margins for Lao Feng Xiang and Chow Tai Seng are industry-level estimates. Store counts are order-of-magnitude figures compiled on differing bases (including franchised stores) and are intended for qualitative comparison only.
 

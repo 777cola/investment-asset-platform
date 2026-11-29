@@ -2,7 +2,7 @@
 
 - Research date：2026/10/30
 - Price：279.84 USD
-- Market cap：About USD 3.42 trillion
+- Market cap：approx. USD 3.42 trillion
 
 ## Notes
 
@@ -24,7 +24,7 @@ Compensation data is drawn from the company's proxy statement for the most recen
 
 | Time | Action | Amount | Nature |
 |---|---|---|---|
-| 2024/06 | First quarterly dividend of USD 0.20 per share | About USD 10 billion annualized | Shareholder returns begin |
+| 2024/06 | First quarterly dividend of USD 0.20 per share | approx. USD 10 billion annualized | Shareholder returns begin |
 | 2025/03 | Announces acquisition of cloud security company Wiz | USD 3.2 billion (all cash) | Largest acquisition ever, shoring up the cloud security gap |
 | 2025/12 | DOJ seeks antitrust remedies ruling | — | No requirement to divest Chrome/Android; legal risk cleared |
 | First half of 2026 | Buyback pace slows | Not disclosed | Freeing up cash for capital expenditure |

@@ -2,7 +2,7 @@
 
 - Research date：2026/07/27
 - Price：1816000 KRW
-- Market cap：About KRW 1,291trn (about USD 920bn)
+- Market cap：approx. KRW 1,291trn (about USD 920bn)
 
 ## Notes
 
@@ -28,7 +28,7 @@ Financial data sources: company 2026Q1 report (2026/04/22: revenue KRW 52.5763tr
 |---|---|---|---|
 | DRAM shipments | Flat month on month | High single-digit growth quarter over quarter | Company guidance: capacity prioritised for HBM and server modules of 128GB and above |
 | DRAM average selling price | Up more than 60% QoQ (mid-60% range) | Blended ASP up about 30% (brokers) | General-purpose DRAM contract prices rose 58%–63% in Q2, according to TrendForce |
-| NAND shipments | QoQ -10% | About +15% QoQ | Volume down, price up, confirming extremely tight supply |
+| NAND shipments | QoQ -10% | approx. +15% QoQ | Volume down, price up, confirming extremely tight supply |
 | NAND average selling price | QoQ +70% or more (mid-70% range) | +70%–75% (industry contract price) | The 321-layer product became the largest contributor to output. |
 | Sequential revenue increase | +19.75 trillion | — | Almost entirely contributed by ASP (rough estimate) |
 
@@ -38,10 +38,10 @@ Financial data sources: company 2026Q1 report (2026/04/22: revenue KRW 52.5763tr
 
 | Metric | 2026Q1 | 2025Q4 | Interpretation |
 |---|---|---|---|
-| Operating cash flow (rough estimate) | About 28 | Approximately 16 | Net profit + D&A − working capital absorbed, rough calculation |
-| Capital expenditure (rough estimate) | About 10 | Approximately 7 | Spreading the full-year RMB 38–40 trillion evenly across four quarters |
+| Operating cash flow (rough estimate) | approx. 28 | approx. 16 | Net profit + D&A − working capital absorbed, rough calculation |
+| Capital expenditure (rough estimate) | approx. 10 | approx. 7 | Spreading the full-year RMB 38–40 trillion evenly across four quarters |
 | Free cash flow | 18.67 | 9.00 | Expanding capacity while still generating substantial cash |
-| Net cash (rough estimate) | Approximately 58 | Approximately 40 | Turned net cash positive in 2025, rising to about 95 after the July ADR |
+| Net cash (rough estimate) | approx. 58 | approx. 40 | Turned net cash positive in 2025, rising to about 95 after the July ADR |
 | Inventory (trend) | Rising | Rising | In price upcycles inventory is carried at cost, so book value appreciation lags market price |
 | Accounts receivable (trend) | Rising | Rising | Revenue +60%, receivables days not materially extended |
 

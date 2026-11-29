@@ -2,7 +2,7 @@
 
 - Research date：2026/10/30
 - Price：279.84 USD
-- Market cap：About USD 3.42 trillion
+- Market cap：approx. USD 3.42 trillion
 
 ## Notes
 
@@ -12,13 +12,13 @@ The report has 12 chapters: overview, industry, business model, financials, mana
 
 | Metric | 2025A | 2026E | 2027E | Key assumptions |
 |---|---|---|---|---|
-| Total revenue | Approximately 410,000 | 495,000 | 605,000 | 2026 up 24%, 2027 up 22% |
-| Operating profit | Approximately 125,000 | 158,000 | 181,000 | Operating margin 31.9% → 29.9% |
-| Adjusted net profit | Approximately 118,000 | 133,000 | 170,000 | Excluding fair value gains and losses on equity securities |
-| Adjusted EPS (USD) | Approximately 9.6 | 11.0 | 14.0 | Diluted shares of approximately 12.2 billion |
-| Capital expenditure | Approximately 91,000 | 200,000 | 230,000 | 2026 guidance midpoint; 2027 "significant increase" |
-| Free cash flow | Approximately 70,000 | -5,000 | 10,000 | Operating cash flow − capital expenditure |
-| Cloud revenue | Approximately 62,000 | 125,000 | 195,000 | 2027 up 55% |
+| Total revenue | approx. 410,000 | 495,000 | 605,000 | 2026 up 24%, 2027 up 22% |
+| Operating profit | approx. 125,000 | 158,000 | 181,000 | Operating margin 31.9% → 29.9% |
+| Adjusted net profit | approx. 118,000 | 133,000 | 170,000 | Excluding fair value gains and losses on equity securities |
+| Adjusted EPS (USD) | approx. 9.6 | 11.0 | 14.0 | Diluted shares of approximately 12.2 billion |
+| Capital expenditure | approx. 91,000 | 200,000 | 230,000 | 2026 guidance midpoint; 2027 "significant increase" |
+| Free cash flow | approx. 70,000 | -5,000 | 10,000 | Operating cash flow − capital expenditure |
+| Cloud revenue | approx. 62,000 | 125,000 | 195,000 | 2027 up 55% |
 
 > 2025A is an annual estimate derived from 2025Q3 data and public guidance, not an exact disclosed figure. 2026E/2027E are our own model forecasts, not company guidance or sell-side consensus. All forecast figures are marked "approx."
 

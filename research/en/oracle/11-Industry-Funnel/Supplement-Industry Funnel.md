@@ -2,7 +2,7 @@
 
 - Research date：2026/09/14
 - Price：144.79 USD
-- Market cap：About USD 440 billion
+- Market cap：approx. USD 440 billion
 
 ## Notes
 
@@ -12,13 +12,13 @@ Market caps are approximate as of early September 2026; P/E is GAAP TTM; ROE is 
 
 | The company | Market cap (approx.) | Revenue growth | Gross margin | PE | ROE | Free cash flow |
 |---|---|---|---|---|---|---|
-| Microsoft MSFT | USD 4.0 trillion | +18% | Approximately 69% | Approximately 33x | Approximately 35% | Strong positive |
-| Amazon AMZN | USD 2.6 trillion | +13% | About 49% | Approximately 35x | Approximately 24% | Positive, squeezed by capex |
-| Google GOOGL | USD 3.0 trillion | +14% | Approximately 58% | Approximately 26x | Approximately 32% | Strong positive |
-| Oracle ORCL | USD 440 billion | +30% | About 65% | 23.5x（GAAP） | 80%+ (distorted) | Negative RMB 5.4 billion per quarter |
-| Salesforce CRM | USD 250 billion | +9% | Approximately 77% | Approximately 22x | Approximately 12% | Positive |
-| SAP | USD 300 billion | +10% | Approximately 73% | Approximately 35x | Approximately 15% | Positive |
-| CoreWeave | About USD 30 billion | +168% | Approximately 74% (adjusted) | — (net profit negative) | Negative | Negative RMB 7.5 billion per quarter |
+| Microsoft MSFT | USD 4.0 trillion | +18% | approx. 69% | approx. 33x | approx. 35% | Strong positive |
+| Amazon AMZN | USD 2.6 trillion | +13% | approx. 49% | approx. 35x | approx. 24% | Positive, squeezed by capex |
+| Google GOOGL | USD 3.0 trillion | +14% | approx. 58% | approx. 26x | approx. 32% | Strong positive |
+| Oracle ORCL | USD 440 billion | +30% | approx. 65% | 23.5x (GAAP)  | 80%+ (distorted) | Negative RMB 5.4 billion per quarter |
+| Salesforce CRM | USD 250 billion | +9% | approx. 77% | approx. 22x | approx. 12% | Positive |
+| SAP | USD 300 billion | +10% | approx. 73% | approx. 35x | approx. 15% | Positive |
+| CoreWeave | approx. USD 30 billion | +168% | approx. 74% (adjusted) | — (net profit negative) | Negative | Negative RMB 7.5 billion per quarter |
 
 > Market caps are approximate as of early September 2026 and intended for relative comparison only. Growth and gross margin are approximate, based on the latest reported fiscal quarter's public disclosures. Oracle's ROE is distorted because years of buybacks have thinned shareholders' equity, and CoreWeave is not assigned a P/E because its net profit is negative. Data were cross-checked against public reports and not verified line by line against original fiscal-year statements.
 

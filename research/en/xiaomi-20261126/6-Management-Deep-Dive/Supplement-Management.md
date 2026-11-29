@@ -12,8 +12,8 @@ Shareholding percentages and titles are drawn from the 2026 interim report and p
 
 | Name | Position | Shareholding | Compensation | Resume highlights |
 |---|---|---|---|---|
-| Lei Jun | Founder, Chairman and CEO | Approximately 24% (majority voting power) | Token salary plus pre-IPO equity incentives | Born 1969. Kingsoft 1992–2007, angel investing 2007–2010, then founded Xiaomi in 2010 |
-| Lin Bin | Co-founder and Vice Chairman | About 8% | Director compensation (disclosed on a consolidated basis in the annual report) | Former Google VP of Engineering and head of the Microsoft Asia Engineering Academy; co-founded the company in 2010 and oversaw mobile R&D for years |
+| Lei Jun | Founder, Chairman and CEO | approx. 24% (majority voting power) | Token salary plus pre-IPO equity incentives | Born 1969. Kingsoft 1992–2007, angel investing 2007–2010, then founded Xiaomi in 2010 |
+| Lin Bin | Co-founder and Vice Chairman | approx. 8% | Director compensation (disclosed on a consolidated basis in the annual report) | Former Google VP of Engineering and head of the Microsoft Asia Engineering Academy; co-founded the company in 2010 and oversaw mobile R&D for years |
 | Lu Weibing | President, also overseeing the automotive business | Less than 1% | Top executive pay in annual reports | Former Gionee president and founder of Chengyi Technology; joined in 2019 to lead Redmi, was promoted to president in 2022 and took charge of the automotive division in 2024 |
 | Lin Shiwei | CFO | — | Executive compensation in annual reports | Joined in 2021 from UBS Investment Bank, where he was a Managing Director; led the 2025 rights offering and the 2026 buyback |
 | Zeng Xuezhong | Senior Vice President and President of the Mobile Phone Division | Less than 1% | Executive compensation in annual reports | Former ZTE executive vice president and UNISOC CEO; joined 2020 |
@@ -24,11 +24,11 @@ Shareholding percentages and titles are drawn from the 2026 interim report and p
 
 | Year | Action | Amount | Valuation |
 |---|---|---|---|
-| 2018 | IPO (HKEX) | Approximately HKD 24 billion | Valuation looks stretched, and the stock fell below its IPO price two years after listing |
-| 2020 | Rights issue + convertible bonds | Approximately HKD 23.7 billion | To shore up cash flow and fund 5G R&D; timing is acceptable |
+| 2018 | IPO (HKEX) | approx. HKD 24 billion | Valuation looks stretched, and the stock fell below its IPO price two years after listing |
+| 2020 | Rights issue + convertible bonds | approx. HKD 23.7 billion | To shore up cash flow and fund 5G R&D; timing is acceptable |
 | 2021 | Announces car manufacturing (10-year plan) | Initial registered capital of RMB 10 billion, with USD 10 billion committed over 10 years | The largest strategic bet, first profitable quarter in 2026 |
 | 2025/03 | Rights issue | HKD 42.5 billion | EV and AI investment dilutes margins by about 3% |
-| 2026 | Share buyback | HKD 20 billion (announced at the start of the year) | About 2.9% of market cap, fully executed |
+| 2026 | Share buyback | HKD 20 billion (announced at the start of the year) | approx. 2.9% of market cap, fully executed |
 | 2018—2026 | Cash dividend | 0 | No dividend in eight years since listing |
 
 > All amounts are as publicly disclosed. The 2026 buyback figure reflects the planned amount announced at the start of the year; actual execution remains subject to monthly buyback announcements. The USD 10 billion car-making investment refers to the ten-year plan announced in March 2021, not the amount invested to date.

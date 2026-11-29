@@ -2,7 +2,7 @@
 
 - Research date：2026/10/05
 - Price：189.4 USD
-- Market cap：About USD 456 billion
+- Market cap：approx. USD 456 billion
 
 ## Notes
 
@@ -13,12 +13,12 @@ This report is an investment research exercise, not investment advice. 2026Q2 fi
 | Metric | 2025A | 2026E | 2027E | 2028E |
 |---|---|---|---|---|
 | Operating revenue | 4,480 | 8,155 | 11,800 | 15,500 |
-| Year-on-year growth rate | Approximately +56% | +82% | +45% | +31% |
-| GAAP operating margin | Approximately 22% | 47% | 48% | 49% |
-| GAAP operating profit | Approximately 985 | 3,833 | 5,664 | 7,595 |
-| GAAP net profit | Approximately 1,100 | 4,500 | 6,300 | 8,300 |
-| Free cash flow | Approximately 2,000 | 5,060 | 7,320 | 9,610 |
-| Free cash flow margin | Approximately 45% | 62% | 62% | 62% |
+| Year-on-year growth rate | approx. +56% | +82% | +45% | +31% |
+| GAAP operating margin | approx. 22% | 47% | 48% | 49% |
+| GAAP operating profit | approx. 985 | 3,833 | 5,664 | 7,595 |
+| GAAP net profit | approx. 1,100 | 4,500 | 6,300 | 8,300 |
+| Free cash flow | approx. 2,000 | 5,060 | 7,320 | 9,610 |
+| Free cash flow margin | approx. 45% | 62% | 62% | 62% |
 
 > 2025A is back-solved from 2026 guidance of USD 8.155 billion (+82%). 2026E uses the guidance midpoint of USD 8.155 billion; 2027–2028E are this report's base-case assumptions. Net profit includes interest income and therefore exceeds operating profit. Free cash flow is estimated at 62% of revenue. Unit: USD million.
 

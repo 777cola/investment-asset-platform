@@ -2,7 +2,7 @@
 
 - Research date：2026/11/16
 - Price：592.85 USD
-- Market cap：About USD 1.26 trillion
+- Market cap：approx. USD 1.26 trillion
 
 ## Notes
 

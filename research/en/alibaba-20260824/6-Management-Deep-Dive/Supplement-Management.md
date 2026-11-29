@@ -12,8 +12,8 @@ Shareholdings and compensation are drawn from the FY2026 annual report (disclose
 
 | Name | Position | Shareholding | Background and responsibilities |
 |---|---|---|---|
-| Joseph Tsai | Group Chairman | Approximately 1.43% (management maximum) | Joined in 1999, a former CFO, now overseeing capital allocation, external relations and the board |
-| Wu Yongming | Group CEO, also oversees AI and cloud | Approximately 0.29% | A technologist by background and Alibaba's 18th employee, he took over as CEO in September 2023 and directly oversees the AI unit |
+| Joseph Tsai | Group Chairman | approx. 1.43% (management maximum) | Joined in 1999, a former CFO, now overseeing capital allocation, external relations and the board |
+| Wu Yongming | Group CEO, also oversees AI and cloud | approx. 0.29% | A technologist by background and Alibaba's 18th employee, he took over as CEO in September 2023 and directly oversees the AI unit |
 | Jiang Fan | CEO of Alibaba's E-commerce Business Group | Not separately disclosed | Joined in 2013, the 40-year-old now oversees Taobao and Tmall, instant retail and international e-commerce |
 | Xu Hong | Group CFO | Not separately disclosed | Age 53; appointed Alibaba partner in June 2026, overseeing finance and investor relations |
 | Zhou Jingren | Group Senior Vice President (AI) | Not separately disclosed | AI scientist, promoted to partner in June 2026, heads the Tongyi model system |

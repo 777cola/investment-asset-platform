@@ -2,7 +2,7 @@
 
 - Research date：2026/11/02
 - Price：606.73 USD
-- Market cap：About USD 1.58 trillion
+- Market cap：approx. USD 1.58 trillion
 
 ## Notes
 
@@ -12,7 +12,7 @@ Sources: Meta 2026Q3 results and call; 2025Q4 results (2026/01/28, full-year cap
 
 | Metric | Company figures | Threshold | Determination |
 |---|---|---|---|
-| ROE | Approximately 33% (rough estimate) | ≥15% | Passed |
+| ROE | approx. 33% (rough estimate) | ≥15% | Passed |
 | Gross margin | 79.3% | ≥40% | Passed |
 | Net margin | 15.3% | ≥10% | Through |
 | Net cash | Cash and securities of USD 82 billion; interest-bearing debt below cash | Net cash positive | Through |

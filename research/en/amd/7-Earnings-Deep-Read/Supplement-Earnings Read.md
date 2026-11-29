@@ -2,7 +2,7 @@
 
 - Research date：2026/08/07
 - Price：483.36 USD
-- Market cap：About USD 802 billion
+- Market cap：approx. USD 802 billion
 
 ## Notes
 
@@ -39,11 +39,11 @@ Data source: AMD 2026Q2 earnings release (after market close on 2026/08/04) and 
 
 | Metric | 2026Q2 | Basis of presentation |
 |---|---|---|
-| Operating cash flow | Approximately 3,000 | Net profit of 2,297 plus depreciation and amortisation of roughly RMB 0.8bn, on a rough estimate |
+| Operating cash flow | approx. 3,000 | Net profit of 2,297 plus depreciation and amortisation of roughly RMB 0.8bn, on a rough estimate |
 | Capital expenditure | 808 | The company disclosed, with the market expecting 299 |
-| Free cash flow | Approximately 2,200 | Operating cash flow minus capex, rough calculation |
-| Equity incentives (non-cash) | Approximately 400 | The 463 gap between GAAP and non-GAAP net income breaks down into its main components |
-| Long-term debt | Approximately 3,000 | Notes issued in 2024, magnitude basis |
+| Free cash flow | approx. 2,200 | Operating cash flow minus capex, rough calculation |
+| Equity incentives (non-cash) | approx. 400 | The 463 gap between GAAP and non-GAAP net income breaks down into its main components |
+| Long-term debt | approx. 3,000 | Notes issued in 2024, magnitude basis |
 | Net cash | Positive | Cash and short-term investments exceed long-term debt; not verified line by line |
 
 > The cash flow statement has not been reconciled line by line to the original 10-Q. Operating cash flow and free cash flow are rough estimates (flagged) and indicate direction only; capex of USD 808 million is the company-disclosed figure.

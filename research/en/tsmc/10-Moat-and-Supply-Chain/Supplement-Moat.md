@@ -26,11 +26,11 @@ The moat score is a subjective 10-point scale calculated as positive items minus
 
 | The company | Most advanced mass-production node | Foundry share (estimated) | Key customers | Gap |
 |---|---|---|---|---|
-| TSMC | 2nm (mass production in 2026) | About 70% | Apple, Nvidia, AMD, Qualcomm | Benchmark |
-| Samsung Foundry | 2nm (yield ramp underway) | About 8% | Samsung's in-house chips and some Qualcomm orders | Yields and delivery stability lag by 1–2 years |
+| TSMC | 2nm (mass production in 2026) | approx. 70% | Apple, Nvidia, AMD, Qualcomm | Benchmark |
+| Samsung Foundry | 2nm (yield ramp underway) | approx. 8% | Samsung's in-house chips and some Qualcomm orders | Yields and delivery stability lag by 1–2 years |
 | Intel Foundry | 18A (2026 ramp-up) | Less than 3% | US government programs and a small number of external customers | Lacks scale and customer trust, but has policy backing |
 | SMIC | 7nm-class (DUV multi-patterning) | Around 5% | Chinese domestic design companies | Constrained by equipment controls, more than 3 generations behind |
-| UMC / GlobalFoundries | 14/12 nm | About 11% in total | Mature-node customers | Does not compete in advanced process nodes |
+| UMC / GlobalFoundries | 14/12 nm | approx. 11% in total | Mature-node customers | Does not compete in advanced process nodes |
 
 > Share based on TrendForce estimates for 2026Q2. Node classifications reflect each company's publicly disclosed mass-production progress rather than roadmap commitments.
 

@@ -2,7 +2,7 @@
 
 - Research date：2026/10/16
 - Price：1641.52 USD
-- Market cap：About USD 624 billion (about EUR 538 billion)
+- Market cap：approx. USD 624 billion (about EUR 538 billion)
 
 ## Notes
 
@@ -16,7 +16,7 @@ Metrics follow the seven quality-screen disqualification criteria. ROE, interest
 | 5-year cumulative free cash flow | Turned positive and rose each year, helped by strong operating cash flow in the first three quarters of 2026 | Positive | Through |
 | Interest coverage ratio (EBIT/interest) | Above 50x (our rough calculation; interest-bearing debt is mostly low-coupon bonds) | ≥2x | Through |
 | Long-term gross margin | 44.7% (2019 low) – 57.5% (2026Q3) | ≥15% | Approved, with upside |
-| Operating cash flow/net profit (5-year average) | Approximately 0.95–1.05 | ≥0.7 | Passed |
+| Operating cash flow/net profit (5-year average) | approx. 0.95–1.05 | ≥0.7 | Passed |
 | Long-term net margin | 22%–42% (Q3 2026 includes one-off items) | ≥5% | Through |
 | 5-year total share count dilution | Negative growth: from about 417 million shares in 2021 to 384 million shares | ≤+20% | Approved; buyback exceeds dilution |
 

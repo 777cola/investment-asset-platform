@@ -2,7 +2,7 @@
 
 - Research date：2026/10/09
 - Price：337.0 HKD
-- Market cap：About HKD 59.6 billion
+- Market cap：approx. HKD 59.6 billion
 
 ## Notes
 
@@ -15,7 +15,7 @@ Share price and events: the stock closed at HKD 302.2 on 7/28, down 23.76%, wipi
 | 07/12 | Goldman Sachs target price HKD 1,108 → 650, maintains "Buy" | Closed at HKD 350 on 7/17, down 67% from its all-time high | Noise: sell-side estimate revisions lag price |
 | 07/27 | Laopu Gold issues positive profit alert; H1 net profit up over 80% YoY | Not reflected on the day (after hours) | The signal was misread: the market first took it as bullish |
 | 07/28 | Closed at HKD 302.2, down 23.76% on the day, wiping out roughly HKD 16.7 billion in market value | Plunged, briefly falling below 300 intraday | Signal: Q2 single-quarter structural exposure |
-| 07/29 | Falls another 4.83% to a one-and-a-half-year low | Approximately HKD 288 | Signal: trend confirmation |
+| 07/29 | Falls another 4.83% to a one-and-a-half-year low | approx. HKD 288 | Signal: trend confirmation |
 | 08/09 | Gold posts its biggest weekly gain this year; Laopu up over 8%; Morgan Stanley flags queues returning at some stores in early August | +8% or more | Signal: direct evidence of gold-price beta |
 | 08/24 | Interim results: revenue RMB 19.81 billion, net profit RMB 4.27 billion | Muted reaction | Noise: already priced in by the positive profit alert |
 | 09/01 | Goldman Sachs trims 2026–28 net profit forecasts by 14%–15%; target price HKD 560; Buy maintained | No reversal of the slump | Noise: sell side raises target for the third time |

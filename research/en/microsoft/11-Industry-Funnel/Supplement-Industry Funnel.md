@@ -2,7 +2,7 @@
 
 - Research date：2026/07/31
 - Price：464.72 USD
-- Market cap：About USD 3.45 trillion
+- Market cap：approx. USD 3.45 trillion
 
 ## Notes
 
@@ -12,12 +12,12 @@ Data source: Microsoft FY2026Q4 earnings (2026/07/29) is the sole verified sourc
 
 | The company | Market cap (approx.) | Revenue growth | Gross margin | P/E (TTM) | ROE | Funnel determination |
 |---|---|---|---|---|---|---|
-| Microsoft | USD 3.45 trillion | +17.8%（FY26Q4） | 67.2% | 25.8x | About 39% | Final selection |
-| Alphabet | About USD 3.3 trillion | Approximately +14% | About 58% | Approximately 24x | About 32% | Final shortlist |
-| Amazon | About USD 2.7 trillion | Approximately +12% | Approximately 49% | Approximately 38x | Approximately 24% | Initial screening elimination |
-| Oracle | About USD 850 billion | Approximately +14% | Approximately 68% | Approximately 45x | Negative value (negative equity) | Coarse screening elimination |
-| Salesforce | About USD 260 billion | Approximately +9% | 77% | Approximately 24x | Approximately 11% | Initial screening elimination |
-| Adobe | About USD 190 billion | Approximately +10% | 88% | Approximately 20x | Approximately 35% | Coarse screening elimination |
+| Microsoft | USD 3.45 trillion | +17.8% (FY26Q4)  | 67.2% | 25.8x | approx. 39% | Final selection |
+| Alphabet | approx. USD 3.3 trillion | approx. +14% | approx. 58% | approx. 24x | approx. 32% | Final shortlist |
+| Amazon | approx. USD 2.7 trillion | approx. +12% | approx. 49% | approx. 38x | approx. 24% | Initial screening elimination |
+| Oracle | approx. USD 850 billion | approx. +14% | approx. 68% | approx. 45x | Negative value (negative equity) | Coarse screening elimination |
+| Salesforce | approx. USD 260 billion | approx. +9% | 77% | approx. 24x | approx. 11% | Initial screening elimination |
+| Adobe | approx. USD 190 billion | approx. +10% | 88% | approx. 20x | approx. 35% | Coarse screening elimination |
 
 > Only Microsoft's revenue growth, gross margin and P/E are verified figures (FY2026Q4 results, 2026/07/29). Market cap, growth, gross margin, P/E and ROE for the other five companies are approximations drawn from public data as of mid-2026, used solely for cross-sectional ranking rather than precise comparison. Oracle's ROE is distorted: large-scale buybacks have left shareholder equity negative.
 
@@ -65,4 +65,4 @@ Third: its price has no bubble. 25.8x TTM, versus Alphabet at 24x, Amazon at 38x
 - Microsoft FY2026Q4 call (2026/07/29): capex USD 41 billion; FY2027 capex guided to about USD 175 billion; Copilot at 30 million seats; RPO USD 678 billion
 - Shanghai Securities News, "Microsoft: Major Changes! Shares Already Surged After Hours!" (2026/07/30); Zhitong Finance earnings call transcript (2026/07/30)
 - Citi raised its target price to USD 600 and Goldman Sachs to USD 640 (July 30–31, 2026), putting the post-earnings sell-side average target at about USD 561.
-- Microsoft’s quarterly income statement and free cash flow, through FY2026Q4, are on stockanalysis.com/stocks/msft/financials/. Share price and 52-week range are as of the 2026/07/31 close.
+- Microsoft's quarterly income statement and free cash flow, through FY2026Q4, are on stockanalysis.com/stocks/msft/financials/. Share price and 52-week range are as of the 2026/07/31 close.

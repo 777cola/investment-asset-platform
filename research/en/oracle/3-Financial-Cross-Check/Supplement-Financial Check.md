@@ -2,7 +2,7 @@
 
 - Research date：2026/09/14
 - Price：144.79 USD
-- Market cap：About USD 440 billion
+- Market cap：approx. USD 440 billion
 
 ## Notes
 
@@ -18,8 +18,8 @@ Deviation: absolute value of (A−B)/A. Operating cash flow derivation: FCF = op
 | GAAP net profit | 47.60 | 50.2 (media mostly use non-GAAP) | 5.5% | Keep both; use GAAP as the primary basis in the body text |
 | Capital expenditure | 284.99 | 285 (media paraphrase) | 0.003% | Adopt 284.99 |
 | Free cash flow | -53.96 | -48.5 (excluding finance leases) | 10.0% | Use -53.96, noting that it includes finance leases |
-| Total debt | Approximately 1,295 (including operating leases) | 1,180 (long-term notes only) | 9.7% | Using 1,295, higher leverage is more conservative |
-| Operating cash flow | Approximately 231 (estimated) | 228 (media estimate) | 1.3% | Use estimated values and label them |
+| Total debt | approx. 1,295 (including operating leases) | 1,180 (long-term notes only) | 9.7% | Using 1,295, higher leverage is more conservative |
+| Operating cash flow | approx. 231 (estimated) | 228 (media estimate) | 1.3% | Use estimated values and label them |
 
 > Source A: Oracle FY2027Q1 results and earnings call (after market on 2026/09/10); FY2026 annual report (2026/06/10). Source B: Gelonghui (2026/09/10), Koudai Xuetang (2026/09/11) and iFast research (2026/07.29), as relayed. Operating cash flow is not disclosed separately in the quarterly summary; it is derived as free cash flow plus capex (-53.96 + 284.99 = 231.03) and flagged as derived.
 

@@ -2,7 +2,7 @@
 
 - Research date：2026/08/07
 - Price：483.36 USD
-- Market cap：About USD 802 billion
+- Market cap：approx. USD 802 billion
 
 ## Notes
 
@@ -12,10 +12,10 @@ Shareholding and compensation figures are approximate, based on the 2025 proxy s
 
 | Name | Position | Holding (approx.) | Compensation structure | Resume highlights |
 |---|---|---|---|---|
-| Lisa Su | Chairman, President and CEO | About 4 million shares (including unvested RSUs, rough estimate) | Equity-dominated, with total compensation for fiscal 2025 in the USD 30 million range | MIT PhD in electrical engineering; prior roles at TI, IBM (Cell processor) and Freescale; joined AMD in 2012, became CEO in October 2014 |
-| Hu Zhengming, Jean Hu | Executive Vice President and CFO | Approximately 0.4 million shares (rough estimate) | Cash + equity | Former Marvell CFO and Broadcom finance executive; joined in 2023, led ZT Systems integration and capital structure |
-| Mark Papermaster | Executive Vice President and CTO | Approximately 0.8 million shares (rough estimate) | Cash + equity | Former Apple iPhone hardware lead and former Cisco engineer; joined in 2011, serving as technical lead for the Zen architecture and chiplet strategy |
-| Forrest Norrod | Executive Vice President, Data Center Business Unit | Approximately 600,000 shares (rough estimate) | Cash + equity + performance shares | A Dell server business veteran who joined in 2014 and has run both the EPYC and Instinct product lines |
+| Lisa Su | Chairman, President and CEO | approx. 4 million shares (including unvested RSUs, rough estimate) | Equity-dominated, with total compensation for fiscal 2025 in the USD 30 million range | MIT PhD in electrical engineering; prior roles at TI, IBM (Cell processor) and Freescale; joined AMD in 2012, became CEO in October 2014 |
+| Hu Zhengming, Jean Hu | Executive Vice President and CFO | approx. 0.4 million shares (rough estimate) | Cash + equity | Former Marvell CFO and Broadcom finance executive; joined in 2023, led ZT Systems integration and capital structure |
+| Mark Papermaster | Executive Vice President and CTO | approx. 0.8 million shares (rough estimate) | Cash + equity | Former Apple iPhone hardware lead and former Cisco engineer; joined in 2011, serving as technical lead for the Zen architecture and chiplet strategy |
+| Forrest Norrod | Executive Vice President, Data Center Business Unit | approx. 600,000 shares (rough estimate) | Cash + equity + performance shares | A Dell server business veteran who joined in 2014 and has run both the EPYC and Instinct product lines |
 | John Caldwell | Lead Independent Director | — | Director's fee + equity | Former Visa executive; member of the board's audit and governance committee |
 
 > Shareholding and compensation figures are approximate, based on public proxy-statement data (2025 proxy; the 2026 proxy has not yet been released). They are labelled "rough estimate" and should not be cited as precise data. Biographical details are drawn from company IR pages and public reports.

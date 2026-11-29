@@ -2,7 +2,7 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
+- Market cap：approx. USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
@@ -25,8 +25,8 @@ Compensation data is drawn from the FY2025 proxy statement filed in November 202
 
 | Time | Action | Amount | Outcome assessment |
 |---|---|---|---|
-| 2013 | Acquisition of Elpida | About USD 2.5 billion | Securing the Hiroshima fab and DRAM scale was the starting point for the Japan-US capacity build-out. Buying inside bankruptcy proceedings meant a cheap price. |
-| 2016 | Acquisition of remaining stake in Inotera | About USD 3.2 billion | Secures Taichung/Taoyuan capacity, shifting the DRAM cost curve left |
+| 2013 | Acquisition of Elpida | approx. USD 2.5 billion | Securing the Hiroshima fab and DRAM scale was the starting point for the Japan-US capacity build-out. Buying inside bankruptcy proceedings meant a cheap price. |
+| 2016 | Acquisition of remaining stake in Inotera | approx. USD 3.2 billion | Secures Taichung/Taoyuan capacity, shifting the DRAM cost curve left |
 | 2021 | Exit 3D XPoint, sell Lehi fab in Utah | Sold to Texas Instruments for about USD 900 million | Cut losses early and stopped burning cash on non-core technologies |
 | 2024/12 | CHIPS Act final agreement | USD 6.165 billion subsidy | Idaho and New York projects land, policy assets monetized |
 | 2026/03 | Quarterly dividend raised 30% | USD 0.15 per share | Measured in scale, prioritizing capex protection |

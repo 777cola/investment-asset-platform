@@ -12,12 +12,12 @@
 
 | Company | Market cap (approx., HKD billion) | Latest quarterly revenue growth | Gross margin | 1-year forward PE | ROE (rough estimate) |
 |---|---|---|---|---|---|
-| Tencent 00700 | 40,100 | +11% | 57.8% | 12.3x (11.8x ex-cash) | Approximately 23% |
-| Alibaba 09988 | 21,600 | Single digits to low double digits | About 40% | 12.5x (10.4x ex-cash) | Approximately 12% |
-| NetEase 09999 | 5,700 | Single digits | About 60% | 12.0x (8.0x ex-cash) | About 25% |
-| Meituan 03690 | 4,500 | Under pressure | About 30% | PS 0.8x (loss-making, PE distorted) | Low single digits |
-| Kuaishou 01024 | 1,200 | +1.4% | 51.6% | Around 10–13x | Approximately 10% |
-| Baidu 09888 | Approximately 3,000 | Single digits | About 50% | 13.3x (2.8x ex-cash) | About 8% |
+| Tencent 00700 | 40,100 | +11% | 57.8% | 12.3x (11.8x ex-cash) | approx. 23% |
+| Alibaba 09988 | 21,600 | Single digits to low double digits | approx. 40% | 12.5x (10.4x ex-cash) | approx. 12% |
+| NetEase 09999 | 5,700 | Single digits | approx. 60% | 12.0x (8.0x ex-cash) | approx. 25% |
+| Meituan 03690 | 4,500 | Under pressure | approx. 30% | PS 0.8x (loss-making, PE distorted) | Low single digits |
+| Kuaishou 01024 | 1,200 | +1.4% | 51.6% | Around 10–13x | approx. 10% |
+| Baidu 09888 | approx. 3,000 | Single digits | approx. 50% | 13.3x (2.8x ex-cash) | approx. 8% |
 
 > The 1-year forward P/E and ex-cash P/E are taken from Citi's China Internet valuation report dated 2026/06/28. Tencent's revenue and gross margin are 2026Q2 reported figures; Kuaishou's are also for 2026Q2 (RMB 35.535 billion, +1.4%, gross margin 51.6%). Growth and gross margin for the remaining companies are range estimates drawn from public reports. Market caps are order-of-magnitude figures from a market snapshot rather than closing prices on 8/14, and ROE is a rough calculation.
 

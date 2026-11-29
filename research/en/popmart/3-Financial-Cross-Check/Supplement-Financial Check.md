@@ -2,7 +2,7 @@
 
 - Research date：2026/09/07
 - Price：156.2 HKD
-- Market cap：About HKD 209 billion
+- Market cap：approx. HKD 209 billion
 
 ## Notes
 
@@ -13,13 +13,13 @@ Cross-validation: HKEXnews company announcements are Source A; the China Securit
 | Indicator | Source A (company announcement) | Source B (public reporting) | Deviation | Process |
 |---|---|---|---|---|
 | Operating revenue | 171.73 | 171.7 (China Securities Journal/Cailian Press) | 0.02% | Adopt 171.73 |
-| Net profit attributable to shareholders | 50.38（+10.1%） | 50.4 (+8.9%, BT Finance) | 1.5% (growth rate) | Using 50.38 / +10.1%; the +8.9% is likely pre-tax or includes minorities |
-| Adjusted net profit | 51.56（+9.5%） | Not separately disclosed | — | Adopt 51.56 |
-| Overseas revenue | 49.72（-11.1%） | 49.72 (-11.6%, 21st Century Business Herald) | 0.5pct (growth rate) | Adopted -11.1%; the sum-of-the-parts base of RMB 5.602 billion implies -11.2%; the -11.6% may include an FX adjustment |
-| Mainland China revenue | 122.01（+47.3%） | 122（+47%） | 0.01% | Adopt 122.01 |
+| Net profit attributable to shareholders | 50.38 (+10.1%)  | 50.4 (+8.9%, BT Finance) | 1.5% (growth rate) | Using 50.38 / +10.1%; the +8.9% is likely pre-tax or includes minorities |
+| Adjusted net profit | 51.56 (+9.5%)  | Not separately disclosed | — | Adopt 51.56 |
+| Overseas revenue | 49.72 (-11.1%)  | 49.72 (-11.6%, 21st Century Business Herald) | 0.5pct (growth rate) | Adopted -11.1%; the sum-of-the-parts base of RMB 5.602 billion implies -11.2%; the -11.6% may include an FX adjustment |
+| Mainland China revenue | 122.01 (+47.3%)  | 122 (+47%)  | 0.01% | Adopt 122.01 |
 | Total store count | 676 (net increase of 46) | 676 (Asia-Pacific 90 / Americas 86 / Europe 45) | 0 | Consensus |
 | Membership numbers | 82.44 million domestically, over 100 million globally | 82.44 million (members contributed 92.9%) | 0 | Different scope (domestic vs global), not contradictory |
-| 2025 net profit | 127.76（+308.8%） | Working paper 130.12; adjusted 130.8 | 1.8% | TTM stays at 134.74; see the variance below |
+| 2025 net profit | 127.76 (+308.8%)  | Working paper 130.12; adjusted 130.8 | 1.8% | TTM stays at 134.74; see the variance below |
 
 > Source A: Pop Mart 2026 interim results announcement (2026/08/20) and 2025 annual results announcement (2026/03/24). Source B: China Securities Journal, Cailian Press, BT Finance and 21st Century Business Herald (all 2026/08/20–24). Deviation = (A-B)/A.
 

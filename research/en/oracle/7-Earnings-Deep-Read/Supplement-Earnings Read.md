@@ -2,7 +2,7 @@
 
 - Research date：2026/09/14
 - Price：144.79 USD
-- Market cap：About USD 440 billion
+- Market cap：approx. USD 440 billion
 
 ## Notes
 
@@ -13,11 +13,11 @@ FY27Q1 is fiscal 2026's first quarter (June–August 2026), reported after the U
 | Metric | FY27Q1 | FY26Q1 (estimated) | Year-on-year | As a share of revenue |
 |---|---|---|---|---|
 | Operating revenue | 193.45 | 148.81 | +30% | 100% |
-| Cost of revenue | Approximately 67.4 | Approximately 52.1 | +29% | 34.8% |
-| Gross profit | Approximately 126.0 | Approximately 96.7 | +30% | 65.2% |
-| Operating expenses (selling/R&D/G&A) | About 44.8 | About 36.6 | +22% | 23.2% |
-| Operating profit | Approximately 81.2 | Approximately 60.1 | +35% | 42.0% |
-| Net interest expense | Approximately 16 | Approximately 11 | +45% | 8.3% |
+| Cost of revenue | approx. 67.4 | approx. 52.1 | +29% | 34.8% |
+| Gross profit | approx. 126.0 | approx. 96.7 | +30% | 65.2% |
+| Operating expenses (selling/R&D/G&A) | approx. 44.8 | approx. 36.6 | +22% | 23.2% |
+| Operating profit | approx. 81.2 | approx. 60.1 | +35% | 42.0% |
+| Net interest expense | approx. 16 | approx. 11 | +45% | 8.3% |
 | GAAP net profit | 47.60 | 29.27 | +62.6% | 24.6% |
 | GAAP EPS (USD) | 1.56 | 0.98 | +59% | — |
 
@@ -27,11 +27,11 @@ FY27Q1 is fiscal 2026's first quarter (June–August 2026), reported after the U
 
 | Metric | FY27Q1 | FY2026 full year | Explanation |
 |---|---|---|---|
-| Operating cash flow | Approximately 231 (estimated) | 320 | Derived from free cash flow + capital expenditure |
+| Operating cash flow | approx. 231 (estimated) | 320 | Derived from free cash flow + capital expenditure |
 | Capital expenditure | 284.99 | 556.6 | FY27 guidance 900–950, net cap 700 |
 | Free cash flow | -53.96 | -237 | Negative for several consecutive quarters |
 | Equity financing (ATM) | 200 | — | Completed this quarter, equivalent to 4.5% of market cap |
-| Total debt | Approximately 1,295 | — | Debt/EBITDA 4.3x, rated BBB- |
+| Total debt | approx. 1,295 | — | Debt/EBITDA 4.3x, rated BBB- |
 | RPO remaining performance obligations | 6,640 | 6,380 | Up 46% YoY, up 260% in a single quarter |
 
 > Data source: company FY27Q1 results and earnings call (2026/09/10), FY2026 annual report (2026/06/10). Operating cash flow estimated; total debt includes operating leases.
@@ -40,10 +40,10 @@ FY27Q1 is fiscal 2026's first quarter (June–August 2026), reported after the U
 
 | Segment | Revenue (USD billion) | Year-on-year | Share | Gross margin estimate |
 |---|---|---|---|---|
-| Cloud infrastructure OCI | 73.88 | +121% | 38% | Approximately 25%–35% |
-| Cloud application SaaS | 42.19 | +10% | 22% | Approximately 65%–75% |
-| Software licensing and support | 55.50 | -3% | 29% | Approximately 90% |
-| Hardware | 7.74 | +15% | 4% | About 30% |
+| Cloud infrastructure OCI | 73.88 | +121% | 38% | approx. 25%–35% |
+| Cloud application SaaS | 42.19 | +10% | 22% | approx. 65%–75% |
+| Software licensing and support | 55.50 | -3% | 29% | approx. 90% |
+| Hardware | 7.74 | +15% | 4% | approx. 30% |
 | Services | 14.14 | +5% | 7% | Around 20% |
 
 > Revenue and YoY are as disclosed by the company. Gross margins are estimated ranges based on industry practice, as the company does not disclose gross margin by segment; these are therefore marked as estimates.

@@ -2,7 +2,7 @@
 
 - Research date：2026/11/13
 - Price：78.97 USD
-- Market cap：About USD 112.4 billion
+- Market cap：approx. USD 112.4 billion
 
 ## Notes
 
@@ -14,7 +14,7 @@ Financials: 2026Q2 revenue RMB 112.36 billion, advertising RMB 57.6 billion, tra
 |---|---|---|---|---|
 | Operating revenue | 3,925 | 4,318 | 4,600 | 4,900 |
 | YoY | — | +10.0% | +6.5% | +6.5% |
-| Gross margin | About 60% | Approximately 59% | 57.5% | 57.0% |
+| Gross margin | approx. 60% | approx. 59% | 57.5% | 57.0% |
 | Non-GAAP net profit | 1,219 | 1,073 | 995 | 900 |
 | YoY | — | −12.0% | −7.3% | −9.5% |
 | Non-GAAP net margin | 31.1% | 24.9% | 21.6% | 18.4% |
@@ -26,8 +26,8 @@ Financials: 2026Q2 revenue RMB 112.36 billion, advertising RMB 57.6 billion, tra
 
 | Metric | 2025A | 2026E | 2027E | Assumptions |
 |---|---|---|---|---|
-| Online marketing services | Approximately 2,290 | 2,330 | 2,377 | 2026 +1.7%, 2027 +2.0%, domestic market tops out |
-| Transaction services | Approximately 2,028 | 2,270 | 2,523 | 2026 +12%, 2027 +11%; Temu localization offsets tariffs |
+| Online marketing services | approx. 2,290 | 2,330 | 2,377 | 2026 +1.7%, 2027 +2.0%, domestic market tops out |
+| Transaction services | approx. 2,028 | 2,270 | 2,523 | 2026 +12%, 2027 +11%; Temu localization offsets tariffs |
 | Total | 4,318 | 4,600 | 4,900 | — |
 
 > The 2025 split is an approximation, back-solved from the 2026Q2 structure (advertising 51.3%, transaction services 48.7%) and full-year growth rates. PDD did not disclose the full-year breakdown, so the margin of error may reach 3%.

@@ -2,7 +2,7 @@
 
 - Research date：2026/09/25
 - Price：1082.28 USD
-- Market cap：About USD 1.22 trillion, on a rough estimate of 1.13 billion shares
+- Market cap：approx. USD 1.22 trillion, on a rough estimate of 1.13 billion shares
 
 ## Notes
 
@@ -14,8 +14,8 @@ Financial data is sourced from Micron's FY26Q3 earnings release and conference c
 |---|---|---|---|---|
 | Revenue | 13,640 | 23,860 | 41,456 | 49,000—51,000 |
 | QoQ | +21% | +75% | +73.8% | +18%—+23% |
-| Gross margin (GAAP) | 56.8% | 74.4% | 84.9% | Approximately 86% |
-| Gross margin (Non-GAAP) | 56.8% | 74.9% | 84.9% | Approximately 86% |
+| Gross margin (GAAP) | 56.8% | 74.4% | 84.9% | approx. 86% |
+| Gross margin (Non-GAAP) | 56.8% | 74.9% | 84.9% | approx. 86% |
 | Net profit (GAAP) | 5,240 | 13,785 | 28,240 | — |
 | EPS (Non-GAAP, USD) | 4.78 | 12.20 | 25.11 | 30—32 |
 
@@ -25,7 +25,7 @@ Financial data is sourced from Micron's FY26Q3 earnings release and conference c
 
 | Business segment | Revenue | Year-on-year | Change in gross margin | Business description |
 |---|---|---|---|---|
-| Core Data Center CDBU | Approximately 11,500 | +653% | 38% → 87% | HBM, data center DRAM |
+| Core Data Center CDBU | approx. 11,500 | +653% | 38% → 87% | HBM, data center DRAM |
 | Cloud storage CMBU | 13,770 | +307% | — | Enterprise SSD, cloud NAND |
 | Mobile and Client MCBU | 11,520 | +254% | 24% → 87% | DRAM/NAND for smartphones and PCs |
 | Automotive and Embedded AEBU | 4,630 | +311% | 26% → 79% | Automotive-grade, industrial, embedded |
@@ -41,7 +41,7 @@ Financial data is sourced from Micron's FY26Q3 earnings release and conference c
 | Net capital expenditure | 7,084 | — | Accounts for 17% of revenue |
 | Adjusted free cash flow | 18,304 | — | Highest single-quarter level on record |
 | Cash and investments | 30,200 | — | Total liquidity 32,200 |
-| Customer deposits (SCA) | Approximately 22,000 (committed amount) | — | Counted in contract liabilities, not revenue |
+| Customer deposits (SCA) | approx. 22,000 (committed amount) | — | Counted in contract liabilities, not revenue |
 
 > Data source: Micron FY26Q3 results. Customer deposits comprise cumulative cash deposits and financial commitments under 16 SCAs (about USD 22 billion); they are a balance-sheet item and do not enter current-period revenue.
 
@@ -49,12 +49,12 @@ Financial data is sourced from Micron's FY26Q3 earnings release and conference c
 
 | Indicator | FY2018 peak | FY2022 top | FY2026E |
 |---|---|---|---|
-| Fiscal year revenue | USD 30.4 billion | USD 30.8 billion | About USD 129 billion |
+| Fiscal year revenue | USD 30.4 billion | USD 30.8 billion | approx. USD 129 billion |
 | Gross margin | 58.9% | 45.2% | 84.9% (Q3 single quarter) |
 | Net margin | 46% | 28% | 68% (Q3 single quarter) |
-| Capex / revenue | About 25% | Approximately 35% | 17% (Q3 single quarter; to recover in FY27) |
+| Capex / revenue | approx. 25% | approx. 35% | 17% (Q3 single quarter; to recover in FY27) |
 | Next fiscal year | FY19 revenue -23%, net profit -55% | FY23 revenue -50%, net loss of RMB 5.8 billion | Unknown |
-| Maximum drawdown from the peak share price | Approximately -40% | Approximately -50% | Unknown |
+| Maximum drawdown from the peak share price | approx. -40% | approx. -50% | Unknown |
 
 > Historical data is annual, based on Micron's financial reports by year; media retrospectives draw on 21st Century Business Herald and Nasdaq coverage of FY22/FY23. FY2026E is approximated as Q1–Q3 actuals plus the midpoint of Q4 guidance. Stock price drawdown is estimated from the earnings-season high to the subsequent trough.
 

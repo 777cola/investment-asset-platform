@@ -2,7 +2,7 @@
 
 - Research date：2026/10/05
 - Price：189.4 USD
-- Market cap：About USD 456 billion
+- Market cap：approx. USD 456 billion
 
 ## Notes
 
@@ -12,12 +12,12 @@
 
 | The company | Market cap | Revenue growth | Gross margin | Price-to-sales ratio | Operating margin | Conclusion |
 |---|---|---|---|---|---|---|
-| Palantir | About USD 456 billion | +93% | Approximately 80% | Approximately 74x | 47%（GAAP） | Final selection, but valuation vetoes |
-| Microsoft | About USD 3.5 trillion | Approximately +15% | Approximately 69% | About 12x | About 45% | Screened out — insufficient AI elasticity |
-| Databricks | Not listed (USD 100 billion scale) | Approximately +50% | About 75% | — | Approaching break-even | Screened out, not investable |
-| Snowflake | About USD 70 billion | About +25% | Approximately 68% | About 13x | About 5% (adjusted) | Eliminated: margins too thin |
-| Booz Allen | About USD 18 billion | Approximately +8% | Approximately 22% | — (PE 15x) | Approximately 10% | Eliminated: not software |
-| C3.ai | About USD 3 billion | Approximately +20% | About 60% | About 3x | Loss | Eliminated: losing on both scale and profitability |
+| Palantir | approx. USD 456 billion | +93% | approx. 80% | approx. 74x | 47% (GAAP)  | Final selection, but valuation vetoes |
+| Microsoft | approx. USD 3.5 trillion | approx. +15% | approx. 69% | approx. 12x | approx. 45% | Screened out — insufficient AI elasticity |
+| Databricks | Not listed (USD 100 billion scale) | approx. +50% | approx. 75% | — | Approaching break-even | Screened out, not investable |
+| Snowflake | approx. USD 70 billion | approx. +25% | approx. 68% | approx. 13x | approx. 5% (adjusted) | Eliminated: margins too thin |
+| Booz Allen | approx. USD 18 billion | approx. +8% | approx. 22% | — (PE 15x) | approx. 10% | Eliminated: not software |
+| C3.ai | approx. USD 3 billion | approx. +20% | approx. 60% | approx. 3x | Loss | Eliminated: losing on both scale and profitability |
 
 > Market cap, growth, gross margin and multiples are ranges drawn from public reports and market data for September–October 2026, not precise values. Booz Allen is valued on P/E as a services company, so price-to-sales does not apply.
 

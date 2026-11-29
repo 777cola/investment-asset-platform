@@ -25,12 +25,12 @@ Of the three tables in this module, revenue, net profit, gross margin, EPS, cape
 
 | Metric | 2026Q2 | Explanation |
 |---|---|---|
-| Cash flow from operating activities | Approximately 9,500 | Net profit 7,065.6 + depreciation approx. 2,000 + changes in working capital |
-| Capital expenditure | Approximately 4,950 | USD 15.7 billion converted at an exchange rate of 31.5 |
-| Free cash flow | Approximately 4,550 | OCF − capex |
-| Cash and cash equivalents | Approximately 35,000 | Including short-term investments |
-| Interest-bearing debt | Approximately 10,000 | Primarily corporate bonds, largely denominated in New Taiwan dollars and US dollars |
-| Net cash | Approximately 25,000 | No debt pressure |
+| Cash flow from operating activities | approx. 9,500 | Net profit 7,065.6 + depreciation approx. 2,000 + changes in working capital |
+| Capital expenditure | approx. 4,950 | USD 15.7 billion converted at an exchange rate of 31.5 |
+| Free cash flow | approx. 4,550 | OCF − capex |
+| Cash and cash equivalents | approx. 35,000 | Including short-term investments |
+| Interest-bearing debt | approx. 10,000 | Primarily corporate bonds, largely denominated in New Taiwan dollars and US dollars |
+| Net cash | approx. 25,000 | No debt pressure |
 
 > All figures are rough estimates derived from disclosed capex of USD 15.7 billion and net profit, with depreciation and working capital changes assumed at historical quarterly averages. For gauging magnitude only, not a precise basis.
 
@@ -44,7 +44,7 @@ Of the three tables in this module, revenue, net profit, gross margin, EPS, cape
 | Automotive electronics | 4% | +15% | Inventory restocking |
 | Digital consumer electronics | 1% | +5% | Negligible share |
 | 2nm | 3% | First full quarter | Rapid ramp-up in the second half |
-| 7 nm and below combined | 77% | — | 5nm 33%、3nm 30%、7nm 11% |
+| 7 nm and below combined | 77% | — | 5nm 33%, 3nm 30%, 7nm 11% |
 
 > Data source: TSMC 2026Q2 earnings call presentation. QoQ figures are platform revenue growth rates, not changes in revenue mix.
 

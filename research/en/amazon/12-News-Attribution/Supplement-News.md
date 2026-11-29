@@ -2,7 +2,7 @@
 
 - Research date：2026/11/06
 - Price：259.3 USD
-- Market cap：About USD 2.80 trillion
+- Market cap：approx. USD 2.80 trillion
 
 ## Notes
 
@@ -14,12 +14,12 @@ Share price and range data are sourced from batchdata daily bars (2026/08/10–2
 |---|---|---|---|
 | 08/10 | AI trade cools as shares retreat from YTD high of 284.02 | 278.09 (start of range) | Noise: sector sentiment |
 | 09/07–09/30 | OpenAI's GPT-6 Astra and Bedrock Managed Agents launch on AWS; Fortune 500 spending on Bedrock is up nearly 7x YoY | 256.97 → 249.15, -3.0% within the month | Noise skews positive: long-term bullish, with no near-term price or volume reaction |
-| 10/07 | Amazon has started a fresh round of small-scale layoffs, with retail the hardest-hit area, after cutting more than 3.0 thousand corporate roles over the past year | 259.92（+1.4%） | Noise: marginal contribution to profit margin |
-| 10/20 | Deutsche Bank raises 2027 capex forecast to about USD 330 billion | 262.63（+0.1%） | Signal: market has already priced in high capex |
-| 10/22 | AI sector pulls back, no company-specific news | 250.38（-4.6%） | Noise: sentiment |
-| 10/27 | FCC approves Amazon Leo's USD 11.5 billion acquisition of roughly 25 MHz of Globalstar spectrum | 253.10（+1.6%） | Neutral: long-dated options, no current profit |
+| 10/07 | Amazon has started a fresh round of small-scale layoffs, with retail the hardest-hit area, after cutting more than 3.0 thousand corporate roles over the past year | 259.92 (+1.4%)  | Noise: marginal contribution to profit margin |
+| 10/20 | Deutsche Bank raises 2027 capex forecast to about USD 330 billion | 262.63 (+0.1%)  | Signal: market has already priced in high capex |
+| 10/22 | AI sector pulls back, no company-specific news | 250.38 (-4.6%)  | Noise: sentiment |
+| 10/27 | FCC approves Amazon Leo's USD 11.5 billion acquisition of roughly 25 MHz of Globalstar spectrum | 253.10 (+1.6%)  | Neutral: long-dated options, no current profit |
 | 10/29–10/30 | Q3 results: revenue RMB 201.9 billion and operating profit RMB 28.08 billion; capex RMB 77.26 billion, up 120% YoY, with 2027 spending guided to "increase significantly" | 254.60 → 243.79 → 240.35, down 5.6% over two days and falling as much as 7%–12% after hours | Signal: capex is the only pricing variable |
-| 11/04 | Midterms conclude, AI regulatory concerns ease, cloud stocks rally across the board (Microsoft +6% to a record high) | 266.03（+6.1%） | Noise: macro events |
+| 11/04 | Midterms conclude, AI regulatory concerns ease, cloud stocks rally across the board (Microsoft +6% to a record high) | 266.03 (+6.1%)  | Noise: macro events |
 
 > Share prices are closing prices from batchdata daily bars as of 2026/11/06. Event dates: earnings (10/29), the Deutsche Bank report (2026/10/20), FCC approval reports (2026/10/27), layoff reports (2026/10/07), and midterm election and cloud vendor rebound reports (2026/11/04–05). "Fell 7%–12% at one point after hours" reflects media accounts at different points in time.
 

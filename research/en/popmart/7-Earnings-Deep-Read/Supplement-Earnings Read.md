@@ -2,7 +2,7 @@
 
 - Research date：2026/09/07
 - Price：156.2 HKD
-- Market cap：About HKD 209 billion
+- Market cap：approx. HKD 209 billion
 
 ## Notes
 
@@ -31,7 +31,7 @@ Data sources: Pop Mart 2026 interim results announcement (2026/08/20); BT Financ
 |---|---|---|---|
 | Mainland China | 122.01 | +47.3% | Online revenue reached RMB 4.78 billion, up 62.7%, of which the box-drawing machine app contributed RMB 2.06 billion |
 | Asia-Pacific | 25.80 | -9.7% | -39.8% |
-| Americas | 18.90 | -16.5% | -45.6%（Shopee -62.1%） |
+| Americas | 18.90 | -16.5% | -45.6% (Shopee -62.1%)  |
 | Europe and other regions | 5.10 | +5.9% | -59.0% |
 | Wholesale and other (new business formats) | 5.53 | +111.7% | — |
 

@@ -12,12 +12,12 @@ Market caps and P/Es are cross-market order-of-magnitude estimates (Taiwan, Kore
 
 | The company | Market-cap scale | Revenue growth | Gross margin | PE | ROE |
 |---|---|---|---|---|---|
-| TSMC | About USD 1.95 trillion | +36%（2026Q2） | 67.7% | 27.9x（TTM） | Approximately 33% |
-| Samsung Electronics (including foundry) | On the order of USD 500 billion | Foundry business valued at +20% | Foundry estimated at 30%–40% | Approximately 10–12x | Approximately 12% |
-| Intel (including foundry) | Around USD 200 billion | Foundry business still loss-making | Overall approximately 35% | — (profit too low) | Approximately 3% |
-| SMIC | Around USD 100 billion | +36%（2026Q2） | Approximately 22% | Approximately 80x | Approximately 3% |
-| United Microelectronics Corporation | Around USD 20 billion | Single-digit growth | Approximately 30% | Around 14x | Approximately 12% |
-| GlobalFoundries | On the order of USD 25 billion | Single-digit growth | About 25% | Approximately 25x | About 8% |
+| TSMC | approx. USD 1.95 trillion | +36% (2026Q2)  | 67.7% | 27.9x (TTM)  | approx. 33% |
+| Samsung Electronics (including foundry) | On the order of USD 500 billion | Foundry business valued at +20% | Foundry estimated at 30%–40% | approx. 10–12x | approx. 12% |
+| Intel (including foundry) | Around USD 200 billion | Foundry business still loss-making | Overall approximately 35% | — (profit too low) | approx. 3% |
+| SMIC | Around USD 100 billion | +36% (2026Q2)  | approx. 22% | approx. 80x | approx. 3% |
+| United Microelectronics Corporation | Around USD 20 billion | Single-digit growth | approx. 30% | Around 14x | approx. 12% |
+| GlobalFoundries | On the order of USD 25 billion | Single-digit growth | approx. 25% | approx. 25x | approx. 8% |
 
 > Market cap and P/E are order-of-magnitude estimates as of September 2026 (cross-market conversion; FX is volatile) and serve only for ranking, not as a precise basis. Samsung and Intel are shown on a group-wide basis; foundry results are not disclosed separately.
 

@@ -12,13 +12,13 @@ The metrics apply the seven deterioration filters used throughout this series: (
 
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
-| ① 10-year average ROE | Approximately 22%–25% (since its 2016 listing) | >8% | Through |
+| ① 10-year average ROE | approx. 22%–25% (since its 2016 listing) | >8% | Through |
 | ② 5-year cumulative free cash flow | positive, negative in 2021–2022, turning positive from 2023 | >0 | Pass (thin) |
 | ③ Interest coverage (EBIT/interest) | Above 20x (net cash, low interest-bearing debt ratio) | >2x | Through |
 | ④ Long-term gross margin | 23.93% (2026H1), 20%–26% over the past five years | >15% | Through |
 | ⑤ Operating cash flow/net profit | Average of about 1.9x over the past three years | >0.7 | Through |
 | ⑥ Long-term net margin | 15.6% (2026H1), 10%–18% over the past five years | >5% | Passed |
-| ⑦ Five-year share count dilution | About 2.4 billion shares → 4.627 billion shares, nominal +93% | <20% | However (due to the capitalization issue) |
+| ⑦ Five-year share count dilution | approx. 2.4 billion shares → 4.627 billion shares, nominal +93% | <20% | However (due to the capitalization issue) |
 
 > All figures are approximate, based on public annual and interim reports. ROE and OCF/net profit are estimated averages for 2016–2025 and are not listed year by year. Share capital changes are set out in the note below.
 

@@ -2,7 +2,7 @@
 
 - Research date：2026/10/05
 - Price：189.4 USD
-- Market cap：About USD 456 billion
+- Market cap：approx. USD 456 billion
 
 ## Notes
 
@@ -13,7 +13,7 @@
 | Metric | 2026Q2 | 2025Q2 | YoY | As a share of revenue |
 |---|---|---|---|---|
 | Total revenue | 1,935.5 | 1,003.7 | +93% | 100% |
-| Gross profit (about 80%) | Approximately 1,548 | Approximately 800 | +94% | 80% |
+| Gross profit (about 80%) | approx. 1,548 | approx. 800 | +94% | 80% |
 | GAAP operating profit | 912.0 | 269.3 | +239% | 47.1% |
 | Adjusted operating profit | 1,194.5 | 464.4 | +157% | 61.7% |
 | GAAP net profit | 1,061.9 | — | — | 54.9% |
@@ -29,7 +29,7 @@
 | US commercial | 764 | +149% | 39.5% | AIP remains the key battleground and has now accelerated for a second consecutive period |
 | The US government | 809 | +90% | 41.8% | Stable, large, politically sensitive |
 | US total | 1,573 | +115% | 81.3% | All sources of growth |
-| International (government and commercial) | 362 | Approximately +33% (back-solved) | 18.7% | Clear weakness |
+| International (government and commercial) | 362 | approx. +33% (back-solved) | 18.7% | Clear weakness |
 
 > International revenue is derived as total revenue less US revenue, and its YoY growth is calculated from US revenue growth of +115% and total revenue growth of +93%; it is not a company-disclosed figure.
 
@@ -38,11 +38,11 @@
 | Metric | 2026Q2 | Note |
 |---|---|---|
 | Adjusted free cash flow | 1,220.4 | On a company basis, the margin was 63.1% |
-| Estimated capex | About 20 | Estimated at 1% of revenue (rough calculation) |
-| Operating cash flow (estimated) | Approximately 1,240 | FCF + capex back-solve |
-| Cash and cash equivalents at period end | Approximately 9,200 | No material interest-bearing debt |
+| Estimated capex | approx. 20 | Estimated at 1% of revenue (rough calculation) |
+| Operating cash flow (estimated) | approx. 1,240 | FCF + capex back-solve |
+| Cash and cash equivalents at period end | approx. 9,200 | No material interest-bearing debt |
 | Share-based compensation (non-cash) | 265.0 | 13.7% of revenue |
-| Share capital changes | Approximately +2% per year | Dilution rate |
+| Share capital changes | approx. +2% per year | Dilution rate |
 
 > Cash and free cash flow are reported figures. Capex and operating cash flow are derived estimates, calculated roughly, as the company's quarterly reports do not break out capex separately.
 

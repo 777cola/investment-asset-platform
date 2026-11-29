@@ -2,7 +2,7 @@
 
 - Research date：2026/08/10
 - Price：126.25 CNY
-- Market cap：About RMB 1.08 trillion
+- Market cap：approx. RMB 1.08 trillion
 
 ## Notes
 
@@ -16,10 +16,10 @@ Publishable copy, approximately 1,500 words. Sources: SMIC 2026Q1 results announ
 | 2026Q1 net profit | USD 197 million (+5%) | Almost zero growth |
 | Depreciation and amortization | USD 1.088 billion (+25.7%) | Capture the incremental growth |
 | Gross margin | 20.1% (-2.4pct YoY) | Weighed down by depreciation |
-| 2026 depreciation guidance | About USD 5 billion | Seven times net profit |
-| Capital expenditure | Approximately USD 8.1 billion per year | 87% of revenue |
-| Valuation | 205x PE、6.3x PB | Highest among global peers |
-| A/H premium | Approximately 121% | A-share RMB 126.25 vs H-share HKD 57.2 |
+| 2026 depreciation guidance | approx. USD 5 billion | Seven times net profit |
+| Capital expenditure | approx. USD 8.1 billion per year | 87% of revenue |
+| Valuation | 205x PE, 6.3x PB | Highest among global peers |
+| A/H premium | approx. 121% | A-share RMB 126.25 vs H-share HKD 57.2 |
 
 > Data as of market close 2026/08/10; sources: SMIC 2026Q1 results announcement, 2025 annual report, exchange daily quotes.
 

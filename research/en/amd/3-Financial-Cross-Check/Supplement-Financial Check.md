@@ -2,7 +2,7 @@
 
 - Research date：2026/08/07
 - Price：483.36 USD
-- Market cap：About USD 802 billion
+- Market cap：approx. USD 802 billion
 
 ## Notes
 
@@ -18,7 +18,7 @@ Compare the same metric across two independent sources and flag any variance abo
 | GAAP net profit | USD 2.297 billion | USD 2.29 billion | 0.3% | Using USD 2,297 million |
 | Non-GAAP EPS | USD 1.66 | USD 1.66 (consensus 1.62) | 0 | Adopt 1.66 |
 | Q3 revenue guidance | USD 13 billion ±300 million | USD 13 billion (consensus: USD 12.5 billion) | 0 | Adopt 12,700–13,300 |
-| Capital expenditure | USD 808 million | Approximately USD 800 million | 1.0% | Using 808 million shares; media rounded the figure |
+| Capital expenditure | USD 808 million | approx. USD 800 million | 1.0% | Using 808 million shares; media rounded the figure |
 | 2025Q2 segment revenue | Original statements were not obtained item by item | 3,240 / 2,490 / 1,129 / 826 (derived) | Likely >1% | Analyst estimate, for growth-rate illustration only |
 
 > Source A: AMD 2026Q2 results and 8-K (released after the close on 2026/08/04); Source B: stockanalysis.com quarterly income statement, Jiwei and Read the AI Era reports (2026/08/05). Deviation = |A-B| / A. The eighth row is back-solved: 2026Q2 segment revenue divided by (1+YoY growth); after rounding, the 11,536 total matches the aggregate, though individual line items may carry a 1%–2% error.

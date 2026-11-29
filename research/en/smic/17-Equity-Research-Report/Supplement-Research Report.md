@@ -2,7 +2,7 @@
 
 - Research date：2026/08/10
 - Price：126.25 CNY
-- Market cap：About RMB 1.08 trillion
+- Market cap：approx. RMB 1.08 trillion
 
 ## Notes
 
@@ -26,10 +26,10 @@ Data sources: SMIC 2025 annual report (2026/03/25), Q1 2026 results announcement
 
 | Metric | 2026E | 2027E (neutral) | 2027E (bear case) |
 |---|---|---|---|
-| Sales revenue (USD billion) | Approximately 114 | Approximately 135 | Approximately 118 |
-| Gross margin | Approximately 21% | Approximately 26% | Approximately 20% |
-| Net profit attributable to shareholders (RMB billion) | Approximately 60 | Approximately 150 | Approximately 100 |
-| Net asset value per share (RMB) | Approximately 21.0 | Approximately 21.8 | Approximately 21.2 |
+| Sales revenue (USD billion) | approx. 114 | approx. 135 | approx. 118 |
+| Gross margin | approx. 21% | approx. 26% | approx. 20% |
+| Net profit attributable to shareholders (RMB billion) | approx. 60 | approx. 150 | approx. 100 |
+| Net asset value per share (RMB) | approx. 21.0 | approx. 21.8 | approx. 21.2 |
 | Target PB | — | 5.5x | 4.0x |
 | Target price (RMB) | — | 120 | 88 |
 

@@ -2,7 +2,7 @@
 
 - Research date：2026/09/14
 - Price：144.79 USD
-- Market cap：About USD 440 billion
+- Market cap：approx. USD 440 billion
 
 ## Notes
 
@@ -13,7 +13,7 @@ Seven thresholds: ROE ≥15%, gross margin ≥40%, net margin ≥10%, positive f
 | Indicator | Oracle figures | Threshold | Determination | Note |
 |---|---|---|---|---|
 | ROE | TTM above 80% (rough estimate) | ≥15% | Over (distorted) | Buybacks had long held the equity base at around USD 20 billion; this quarter's USD 20 billion issuance has pushed the denominator back up |
-| Gross margin | About 65% (this quarter, rough estimate) | ≥40% | Past | Software and support gross margin remains above 90%, but OCI weighs on the total, and the trend is down |
+| Gross margin | approx. 65% (this quarter, rough estimate) | ≥40% | Past | Software and support gross margin remains above 90%, but OCI weighs on the total, and the trend is down |
 | Net margin | 24.6% (GAAP, this quarter) | ≥10% | Passed | RMB 4.76bn/RMB 19.35bn including one-off gains; sustainability yet to be verified |
 | Free cash flow | -USD 5.396 billion (single quarter) | Positive | However | FY26 full year -RMB 23.7 billion; FCF/net profit negative |
 | Interest coverage | EBIT/interest approximately 4.6x (rough calculation) | ≥8x | However | FY27E EBIT of roughly RMB 30bn covers annual interest of RMB 6.0–6.5bn, and that interest burden is still climbing as debt grows |

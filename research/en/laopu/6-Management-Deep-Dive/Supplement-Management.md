@@ -2,7 +2,7 @@
 
 - Research date：2026/10/09
 - Price：337.0 HKD
-- Market cap：About HKD 59.6 billion
+- Market cap：approx. HKD 59.6 billion
 
 ## Notes
 
@@ -16,7 +16,7 @@ Sources: 2024 prospectus, 2025 annual report, 2026 interim report and 19 May 202
 | Xu Dongbo | Shareholders, persons acting in concert | 14,319,200 shares (8.1%) | Xu Gaoming's son signed a joint control confirmation with his father on 2023/11/08 |
 | Beijing Hongqiao Jinji | Controlling shareholder | 56,101,300 shares (31.7%) | Xu Gaoming holds a 70% interest in it |
 | Combined total of the three | — | 102,690,600 shares (58.10%) | May 19, 2026, post-increase basis |
-| Public shareholders | — | Approximately 41.9% | H-share float; lock-up expires July 2025, one year after listing |
+| Public shareholders | — | approx. 41.9% | H-share float; lock-up expires July 2025, one year after listing |
 
 > Shareholding data is sourced from the company's 2026/05/19 disclosure of interests and the 2026 interim report. Remuneration is not itemised by individual in the public summary and is therefore not listed. Xu Gaoming directly holds 31.9344 million shares (year-end 2025); Hongqiao Jinji holds 56.1013 million shares.
 

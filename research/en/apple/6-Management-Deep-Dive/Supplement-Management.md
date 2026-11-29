@@ -2,7 +2,7 @@
 
 - Research date：2026/08/03
 - Price：303.42 USD
-- Market cap：About USD 4.41 trillion
+- Market cap：approx. USD 4.41 trillion
 
 ## Notes
 
@@ -12,12 +12,12 @@ Shareholding and compensation are approximate magnitudes taken from the proxy st
 
 | Name | Position | Shareholding | Compensation (prior fiscal year) | Resume highlights |
 |---|---|---|---|---|
-| Tim Cook | CEO (as of September 1) | Approximately 3.3 million shares (0.02%) | Approximately USD 74.6 million | Joined in 1998 to run the supply chain and became CEO in 2011, nearly quadrupling revenue during his tenure |
-| John Ternus | CEO (from September 1) | About 500,000 shares (rough estimate) | About USD 27 million (SVP basis) | John Ternus, Senior Vice President of Hardware Engineering, joined Apple in 2001 and has led Mac custom silicon, iPad and AirPods |
-| Kevin Parekh | CFO | Approximately 200,000 shares (rough estimate) | About USD 10 million | Appointed CFO in 2025, having previously headed financial planning and analysis |
-| Sabih Khan | COO | Approximately 30 million shares (rough estimate) | Approximately USD 15 million | Joined in 1995 and has overseen global supply chain and operations; became COO in 2025 |
-| Craig Federighi | Senior Vice President of Software Engineering | Approximately 0.4 million shares (rough estimate) | About USD 20 million | The executive directly responsible for iOS and Siri AI is the one actually delivering on the AI narrative |
-| Arthur Levinson | Chairman | About 200,000 shares (rough estimate) | Director compensation of approximately USD 400,000 | Former Google CEO, chairman since 2011, led CEO succession |
+| Tim Cook | CEO (as of September 1) | approx. 3.3 million shares (0.02%) | approx. USD 74.6 million | Joined in 1998 to run the supply chain and became CEO in 2011, nearly quadrupling revenue during his tenure |
+| John Ternus | CEO (from September 1) | approx. 500,000 shares (rough estimate) | approx. USD 27 million (SVP basis) | John Ternus, Senior Vice President of Hardware Engineering, joined Apple in 2001 and has led Mac custom silicon, iPad and AirPods |
+| Kevin Parekh | CFO | approx. 200,000 shares (rough estimate) | approx. USD 10 million | Appointed CFO in 2025, having previously headed financial planning and analysis |
+| Sabih Khan | COO | approx. 30 million shares (rough estimate) | approx. USD 15 million | Joined in 1995 and has overseen global supply chain and operations; became COO in 2025 |
+| Craig Federighi | Senior Vice President of Software Engineering | approx. 0.4 million shares (rough estimate) | approx. USD 20 million | The executive directly responsible for iOS and Siri AI is the one actually delivering on the AI narrative |
+| Arthur Levinson | Chairman | approx. 200,000 shares (rough estimate) | Director compensation of approximately USD 400,000 | Former Google CEO, chairman since 2011, led CEO succession |
 
 > Shareholdings and compensation are proxy-statement magnitude (approximate). Ternus's CEO pay package will only be disclosed after he takes office; the figures above are SVP-level. Shareholdings exclude unvested RSUs.
 
@@ -25,10 +25,10 @@ Shareholding and compensation are approximate magnitudes taken from the proxy st
 
 | Metric | Amount | Nature | Comment |
 |---|---|---|---|
-| Cumulative buyback | About USD 500 billion (seven years) | Ordinary shareholder returns | Roughly RMB 70 billion a year on average; the 2026 annualised run rate has reached RMB 100 billion, achieved by buying at highs |
+| Cumulative buyback | approx. USD 500 billion (seven years) | Ordinary shareholder returns | Roughly RMB 70 billion a year on average; the 2026 annualised run rate has reached RMB 100 billion, achieved by buying at highs |
 | Dividend | Roughly USD 15.6 billion a year, rising for 13 consecutive years | Regular dividend | Dividend yield of about 0.35%, below government bonds; returns come from buybacks, not dividends |
-| R&D investment | About USD 40 billion in FY2026 (8.5% of revenue) | Operating investment | AI and in-house baseband chips remain the key focus, though the results have yet to show up in revenue |
-| Capital expenditure | About USD 12 billion annually | Operating investment | Ultra-light asset structure; AI servers and data centres are starting to push this line item higher |
+| R&D investment | approx. USD 40 billion in FY2026 (8.5% of revenue) | Operating investment | AI and in-house baseband chips remain the key focus, though the results have yet to show up in revenue |
+| Capital expenditure | approx. USD 12 billion annually | Operating investment | Ultra-light asset structure; AI servers and data centres are starting to push this line item higher |
 | M&A | Apple's acquisitions include Beats at USD 3bn (2014), Intel's baseband unit at USD 1bn (2019) and roughly 20 small AI deals (2024–2026) | Closing the gaps | No large-scale M&A is itself a form of discipline; building AI through in-house development plus bolt-on acquisitions is the slower route |
 | Irish back taxes | EUR 13 billion (final ruling in 2024) | One-off expense | Already fully paid; no impact on current-period cash flow |
 
@@ -52,7 +52,7 @@ Second, no cycle experience. Cook lived through three downturns—2008, 2019 and
 
 Third, the product roadmap depends on whether he dares to bet. The foldable (market expects 2027), AI glasses and on-device model chips all require investment two years ahead. The Cook-era style was "wait for others to validate, then do it best"; if Ternus continues this style, Apple will fall behind in the AI hardware battle.
 
-## Three takes on the Cook era’s governance record
+## Three takes on the Cook era's governance record
 
 The first is the Irish back-tax bill. In 2016 the EU ruled that Apple's tax arrangement with Ireland constituted illegal state aid and ordered it to pay EUR 13 billion. Apple appealed for eight years and lost its final appeal at the European Court of Justice in 2024; the money has been paid in full. This is not tax evasion but exploitation of the rules—yet once the rules were rewritten, Apple became one of the biggest payers. It also explains why Apple's effective tax rate now sits at 15%–16%, higher than a decade ago.
 

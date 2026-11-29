@@ -2,7 +2,7 @@
 
 - Research date：2026/10/16
 - Price：1641.52 USD
-- Market cap：About USD 624 billion (about EUR 538 billion)
+- Market cap：approx. USD 624 billion (about EUR 538 billion)
 
 ## Notes
 
@@ -15,17 +15,17 @@ Shareholding and compensation: the company discloses supervisory board and manag
 | Christophe Fouquet | CEO / President (since April 2024) | No per-person disclosure available | See the annual report for structure and totals | French national; joined in 2008, having previously led EUV and applications |
 | Roger Dassen | CFO (since 2018) | No per-person disclosure obtained | Same as above | Former Deloitte Global Vice CEO, with a finance and tax background |
 | Martin van den Brink | President/CTO (retired in 2024) | — | — | Joined in 1984; key driver of the EUV roadmap |
-| Peter Wennink | CEO（2013–2024） | — | — | Appointed CFO in 1999; market cap grew more than tenfold during his tenure |
+| Peter Wennink | CEO (2013–2024)  | — | — | Appointed CFO in 1999; market cap grew more than tenfold during his tenure |
 | Board of Supervisors | The Dutch two-tier board system is independent of management | — | — | No dual-hatting for management; major matters require supervisory board approval |
 
 ## Capital allocation record (2013–2026)
 
 | Time | Action | Amount | Assessment |
 |---|---|---|---|
-| 2013 | Acquisition of Cymer (light source) | About USD 2.5 billion | A key vertical-integration step that locks in the light source |
-| 2016 | Acquisition of HMI (electron-beam inspection) | About USD 3 billion | Closing the metrology gap to compete with KLA |
+| 2013 | Acquisition of Cymer (light source) | approx. USD 2.5 billion | A key vertical-integration step that locks in the light source |
+| 2016 | Acquisition of HMI (electron-beam inspection) | approx. USD 3 billion | Closing the metrology gap to compete with KLA |
 | 2016 | Stake acquisition in ZEISS SMT | 24.9% equity stake + R&D funding | Locking in an exclusive optical supply deal offers the best value |
-| 2020 | Acquisition of Berliner Glas | Approximately EUR 1.1 billion | In-house production of optics and wafer clamps |
+| 2020 | Acquisition of Berliner Glas | approx. EUR 1.1 billion | In-house production of optics and wafer clamps |
 | 2025/9 | Stake in Mistral AI | EUR 1.3 billion (about 11%) | Non-core business; Q3 has already generated EUR 500 million in revaluation gains |
 | 2022–2026 | Share buyback | Cumulative over EUR 10 billion (rough estimate) | The share count fell from 417 million to 384 million |
 | 2026Q3 | Single-quarter buyback + interim dividend | EUR 4.1 billion + EUR 1.88/share | Cash still increased by RMB 5.15 billion |

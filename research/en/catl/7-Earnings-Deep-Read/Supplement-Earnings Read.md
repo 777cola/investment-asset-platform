@@ -16,7 +16,7 @@ Data source: CATL 2026 interim report (2026/07/24) and 2026 Q1 report (2026/04/1
 | Power battery system | 1,921.25 | 1,315.8 | +46.0% | Gross margin 20.63%, -1.78pct |
 | Energy storage battery systems | 532.61 | 284.0 | +87.5% | Gross margin 23.96%, -1.56pct |
 | Battery materials and recycling, among others | 315.31 | 188.8 | +67.0% (derived) | Gross margin 27.04% |
-| Blended gross margin | 23.93% | Approximately 25.0% | -1.07pct | The direct read on the price war |
+| Blended gross margin | 23.93% | approx. 25.0% | -1.07pct | The direct read on the price war |
 | Net profit attributable to shareholders | 432.84 | 304.86 | +42.0% | Q2 single-quarter 225.46, +36.5% |
 | Net margin | 15.6% | 17.0% | -1.4pct | Why profit lagged revenue |
 | R&D investment | 113.76 | 100.9 | +12.7% | R&D expense ratio 4.11%, versus 5.64% last year |
@@ -30,8 +30,8 @@ Data source: CATL 2026 interim report (2026/07/24) and 2026 Q1 report (2026/04/1
 | Operating revenue (RMB billion) | 1,477.86 | 1,291.31 | +14.4% | Q2 YoY +56.9% (derived) |
 | Net profit attributable to shareholders (RMB billion) | 225.46 | 207.38 | +8.7% | Q2 up 36.5% YoY, Q1 up 48.5% |
 | Net margin | 15.3% | 16.1% | -0.8pct | Single-quarter profitability is retreating |
-| Battery sales volume (GWh) | Approximately 240 | Approximately 200 | +20% | H1 total of approximately 440GWh |
-| Unit net profit (RMB/kWh) | About 94 | Approximately 104 | -10% | Net profit ÷ sales volume (rough calculation) |
+| Battery sales volume (GWh) | approx. 240 | approx. 200 | +20% | H1 total of approximately 440GWh |
+| Unit net profit (RMB/kWh) | approx. 94 | approx. 104 | -10% | Net profit ÷ sales volume (rough calculation) |
 | Production volume (GWh) | — | — | — | H1 total 498GWh |
 | Capacity utilisation rate | — | — | — | H1 was 94.86% (498÷525) |
 

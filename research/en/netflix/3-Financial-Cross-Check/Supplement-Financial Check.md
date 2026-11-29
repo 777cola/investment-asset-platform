@@ -2,7 +2,7 @@
 
 - Research date：2026/10/23
 - Price：65.85 USD
-- Market cap：About USD 270 billion
+- Market cap：approx. USD 270 billion
 
 ## Notes
 
@@ -19,7 +19,7 @@ Stock split check: Netflix announced a 10-for-1 forward split on 2025/10/30 (SEC
 | Q3 diluted EPS | USD 0.87 | USD 0.86 | 1.2% | Using 0.87 (as reported), with deviation due to rounding |
 | Q3 free cash flow | USD 2.884 billion | USD 2.88 billion | 0.1% | Use original value |
 | 2026 advertising revenue guidance | USD 2.7 billion | USD 2.7 billion | 0.0% | Use the original figure (original guidance of RMB 3 billion) |
-| Market cap | — (4.11 billion shares) | About USD 270 billion | 0.2% | RMB 4.11 billion × 65.85 = RMB 270.6 billion (approximate) |
+| Market cap | — (4.11 billion shares) | approx. USD 270 billion | 0.2% | RMB 4.11 billion × 65.85 = RMB 270.6 billion (approximate) |
 
 > Source A: Netflix 2026Q3 earnings release and shareholder letter (published after the market close on October 20, 2026). Source B: Zhitong Finance, "Netflix Q3 Revenue Up 12% YoY, Full-Year Advertising Revenue Outlook Cut" (October 21, 2026), plus Reuters' contemporaneous earnings coverage. Items the media did not report separately are marked "—" and are not estimated. Deviation = |A−B| ÷ A.
 

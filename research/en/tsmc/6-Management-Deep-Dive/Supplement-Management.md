@@ -12,12 +12,12 @@ Shareholding percentages are approximate, derived from the 2025 annual report an
 
 | Name | Position | Holding (approx.) | Background |
 |---|---|---|---|
-| C.C. Wei | Chairman and President | Approximately 0.05% | Joined in 1998, has overseen process and operations since, and was appointed President in 2018 and Chairman in 2024 |
-| Mi Yujie | Executive Vice President and Co-Chief Operating Officer | Approximately 0.02% | R&D background; led the 7/5/3/2nm technology roadmap |
-| Qin Yongpei | Executive Vice President and Co-Chief Operating Officer | Approximately 0.02% | Manufacturing and facilities background, with responsibility for the global capacity build-out |
-| Huang Renzhao | Senior Vice President and Chief Financial Officer | Approximately 0.01% | Became CFO in 2019, having previously headed investor and institutional relations |
-| He Limei | Senior Vice President (Human Resources) | Approximately 0.01% | Former CFO, moved to human resources in 2019 |
-| Zhang Xiaoqiang | Senior Vice President (Business Development) | Approximately 0.01% | Leads advanced-node customer and product planning |
+| C.C. Wei | Chairman and President | approx. 0.05% | Joined in 1998, has overseen process and operations since, and was appointed President in 2018 and Chairman in 2024 |
+| Mi Yujie | Executive Vice President and Co-Chief Operating Officer | approx. 0.02% | R&D background; led the 7/5/3/2nm technology roadmap |
+| Qin Yongpei | Executive Vice President and Co-Chief Operating Officer | approx. 0.02% | Manufacturing and facilities background, with responsibility for the global capacity build-out |
+| Huang Renzhao | Senior Vice President and Chief Financial Officer | approx. 0.01% | Became CFO in 2019, having previously headed investor and institutional relations |
+| He Limei | Senior Vice President (Human Resources) | approx. 0.01% | Former CFO, moved to human resources in 2019 |
+| Zhang Xiaoqiang | Senior Vice President (Business Development) | approx. 0.01% | Leads advanced-node customer and product planning |
 
 > The shareholding ratio approximates shares held directly by directors and managers as a percentage of issued shares, based on the 2025 annual report and 25.93 billion shares and excluding holdings of spouses and minor children. Treat it as an order-of-magnitude reference, not a precise basis.
 
@@ -25,7 +25,7 @@ Shareholding percentages are approximate, derived from the 2025 annual report an
 
 | Metric | Amount/scale | Rating |
 |---|---|---|
-| Annual capital expenditure | About USD 15 billion in 2019 → USD 60–64 billion in 2026 | TSMC has quadrupled in four years, staying ahead of demand through every cycle |
+| Annual capital expenditure | approx. USD 15 billion in 2019 → USD 60–64 billion in 2026 | TSMC has quadrupled in four years, staying ahead of demand through every cycle |
 | Cash dividend | RMB 10 per share in 2019 → RMB 24 in 2026 | Rising every year, with the payout ratio held at 20%–25% |
 | Large-scale M&A | None (no M&A deals above USD 1 billion in the past decade) | Don't buy scale, build capacity only |
 | Overseas investment | Arizona adds USD 100 billion; Kumamoto, Japan and Dresden, Germany | Customers and policy requirements both demand it, so they actively pay insurance premiums |

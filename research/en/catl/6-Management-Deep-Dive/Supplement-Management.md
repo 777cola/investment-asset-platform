@@ -13,7 +13,7 @@ Biographies and titles are sourced from company annual reports and public report
 | People | Position | Shareholding | Resume and role | Implications for investors |
 |---|---|---|---|---|
 | Zeng Yuqun | Chairman | ~23% (indirect, including Ruiting Investment and concert parties) | Born in 1968 and trained in physics, he founded ATL in 1999 to make consumer batteries, then spun off the power battery business in 2011 to establish CATL. | The final decision-maker on technology roadmaps and customer relationships — the executive who placed two early bets |
-| Huang Shilin | Co-founder (stepped back from day-to-day management in 2022) | About 9% (indirect) | One of CATL's early technical leads, who drove the buildout of the energy-storage business | The energy-storage strategy originated with the founder, who remains the largest shareholder post-exit, keeping interests aligned with the company |
+| Huang Shilin | Co-founder (stepped back from day-to-day management in 2022) | approx. 9% (indirect) | One of CATL's early technical leads, who drove the buildout of the energy-storage business | The energy-storage strategy originated with the founder, who remains the largest shareholder post-exit, keeping interests aligned with the company |
 | Wu Kai | Chief Scientist | Not separately disclosed | Long-tenured head of cell and materials R&D; technical lead behind the Qilin and Shenxing ultra-fast-charging batteries | Execution layer of technology iteration; key person for solid-state battery progress |
 | Zhou Jia | General Manager | Not separately disclosed | Oversees daily operations and the ramp-up of overseas bases | Executor of overseas capacity rollout |
 
@@ -23,10 +23,10 @@ Biographies and titles are sourced from company annual reports and public report
 
 | Time | Action | Amount | Direction/Result |
 |---|---|---|---|
-| 2018 | A-share IPO | Approximately RMB 5.46 billion | Expansion at the Huxi and Liyang bases |
+| 2018 | A-share IPO | approx. RMB 5.46 billion | Expansion at the Huxi and Liyang bases |
 | 2022 | Private placement | RMB 45 billion | The Fuding, Zhaoqing and Hungary capacity made it one of the largest private placements on the A-share market at the time |
 | 2022—2025 | Annual dividend | Rising year by year | The dividend payout ratio was previously low but has risen markedly since 2024 |
-| 2025 | H-share IPO | About HKD 35.6 billion | CATL (3750.HK): Hungary plant phase one; first power-battery leader listed in Hong Kong |
+| 2025 | H-share IPO | approx. HKD 35.6 billion | CATL (3750.HK): Hungary plant phase one; first power-battery leader listed in Hong Kong |
 | 2026H1 | Interim dividend | RMB 14.11 per 10 shares (about RMB 6.53 billion) | Dividend payout ratio 15.1% (rough estimate) |
 | 2026/09 | Share buyback plan | RMB 20–40 billion | Sold off to a 52-week low, equivalent to 1.5%–3.0% of market cap |
 

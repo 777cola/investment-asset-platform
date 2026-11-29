@@ -2,7 +2,7 @@
 
 - Research date：2026/07/27
 - Price：1816000 KRW
-- Market cap：About KRW 1,291trn (about USD 920bn)
+- Market cap：approx. KRW 1,291trn (about USD 920bn)
 
 ## Notes
 
@@ -12,9 +12,9 @@ Comparison sources: SK hynix Q1 2026 results; Samsung's preliminary Q2 results d
 
 | The company | Market cap | Latest quarterly growth | Gross margin | Valuation | Conclusion |
 |---|---|---|---|---|---|
-| SK hynix (000660.KS) | Approximately KRW 1,291 trillion (≈USD 920 billion) | 2026Q1 revenue +198% | 79% | 17.2x TTM / 5.5x 2026E | Final selection |
-| Samsung Electronics (005930.KS) | Approximately KRW 2,000 trillion (rough estimate) | 2026Q2 operating profit +1,814% (preliminary) | About 40% for the group (higher for storage) | — (group-level distortion) | Eliminated: mixed businesses |
-| Micron (MU) | — (not captured on report date) | FY26Q3 revenue +346% | 84.9% | About 6x FY27E (brokers) | Eliminated: low HBM share |
+| SK hynix (000660.KS) | approx. KRW 1,291 trillion (≈USD 920 billion) | 2026Q1 revenue +198% | 79% | 17.2x TTM / 5.5x 2026E | Final selection |
+| Samsung Electronics (005930.KS) | approx. KRW 2,000 trillion (rough estimate) | 2026Q2 operating profit +1,814% (preliminary) | approx. 40% for the group (higher for storage) | — (group-level distortion) | Eliminated: mixed businesses |
+| Micron (MU) | — (not captured on report date) | FY26Q3 revenue +346% | 84.9% | approx. 6x FY27E (brokers) | Eliminated: low HBM share |
 | Kioxia (285A.T) | — (not captured on the report date) | — (NAND price-hike cycle) | — | — | Eliminated: NAND only |
 | ChangXin Memory Technologies (unlisted) | — (STAR Market IPO approved at the 5/27 review meeting) | DRAM revenue share 8% (Q1 2026, Counterpoint) | — | — | Eliminated: not listed |
 | Yangtze Memory Technologies (unlisted) | — | — | — | — | Eliminated: unlisted + NAND |

@@ -2,7 +2,7 @@
 
 - Research date：2026/09/21
 - Price：275000.0 KRW
-- Market cap：About KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
+- Market cap：approx. KRW 1,793trn (USD 1.20trn, on 6.52bn shares at KRW 1,500/USD)
 
 ## Notes
 
@@ -28,7 +28,7 @@ Moat scores are this report's subjective judgment on a 0–10 scale, not an indu
 | Company | DRAM share | HBM share | Operating margin | Key levels and playbook |
 |---|---|---|---|---|
 | Samsung Electronics | 39.4% | 33% | 52.2% | All-round leader: largest share, first to mass-produce HBM4, with foundry as an option |
-| SK hynix | 24.9% | 50% | 71.5%（2026Q1） | HBM leader: Nvidia-linked, highest purity, greatest elasticity |
+| SK hynix | 24.9% | 50% | 71.5% (2026Q1)  | HBM leader: Nvidia-linked, highest purity, greatest elasticity |
 | Micron | 23.3% | 18% | Gross margin 84.9% (FY26Q3) | Pure Storage: 16 long-term contracts lock in pricing, with price floors and take-or-pay terms |
 | ChangXin Memory Technologies | 9.5% | — | — | DDR5 ramps up in the consumer segment, competing on price |
 | Kioxia | — | — | — | NAND-only, no DRAM, pricing purely passive |

@@ -2,7 +2,7 @@
 
 - Research date：2026/11/06
 - Price：259.3 USD
-- Market cap：About USD 2.80 trillion
+- Market cap：approx. USD 2.80 trillion
 
 ## Notes
 
@@ -14,11 +14,11 @@ Industry-chain gross margin ranges are industry estimates, based on each company
 |---|---|---|---|---|
 | HBM / DRAM / NAND | Samsung, SK hynix, Micron | 45%–55% (rising after the 2026 price increase) | Very strong; capacity is king | Memory price hikes are a direct headwind to AWS gross margin |
 | AI chip design | NVIDIA, Broadcom, AMD | Above 70% | Very strong | Procurement costs remain a headwind, partly offset by in-house Trainium |
-| Advanced-node foundry | TSMC | Approximately 58% | Strong; production capacity is queued | Headwind: capacity allocation is not decided by the buyer |
+| Advanced-node foundry | TSMC | approx. 58% | Strong; production capacity is queued | Headwind: capacity allocation is not decided by the buyer |
 | Optical modules / power supplies / transformers | Zhongji Innolight, Vertiv, Eaton | 25%–35% | Moderately strong (long delivery lead times) | Lead times emerge as a bottleneck for capacity ramp-up |
 | Server and rack OEM | Hon Hai, Quanta, Wistron | 5%–8% | Weak | Neutral: substitutable, with bargaining power resting with the buyer |
 | Data centers and power | Utilities, Digital Realty, Equinix | Rental yield 8%–10% | China (3–5 year grid-connection queue) | Key: self-build plus long-term leases to lock in supply |
-| Cloud and compute leasing | AWS、Azure、Google Cloud | AWS operating margin 38.7% | Strong (switching costs) | Amazon's home turf, the profit pool |
+| Cloud and compute leasing | AWS, Azure, Google Cloud | AWS operating margin 38.7% | Strong (switching costs) | Amazon's home turf, the profit pool |
 | E-commerce platforms and advertising | Amazon, Walmart, Temu | Platform commissions are high, and advertising earns extremely high gross margins | Strong (traffic and transaction intent) | Amazon's home turf: source of retail profit |
 | Logistics fulfillment | Amazon Logistics, UPS, FedEx | Low single-digit operating margin | Medium (density determines cost) | Amazon has internalized it; the source of cost advantage |
 

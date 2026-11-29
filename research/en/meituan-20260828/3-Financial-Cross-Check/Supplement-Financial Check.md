@@ -19,7 +19,7 @@ Verification: company announcements are the primary source, cross-checked agains
 | 2025 net loss | Annual report: RMB 23.36 billion | Shanghai Securities News RMB 23.4 billion | 0.19% | Using the annual report figure of 233.55 |
 | Food-delivery order volume share | Goldman Sachs March 2026: about 51% (by order volume, as of February 2026) | Company FY2025 annual report: GTV share above 60% | More than 9 percentage points | Different scopes; list both, do not average |
 | Taobao Flash Sale share | Goldman Sachs March 2026: about 42% (by order volume) | Media August 2026: 45.7% (on-demand retail revenue basis) | 3.7 percentage points | Timing and scope differ; do not extrapolate |
-| Net cash | Cash and equivalents of RMB 104.7 billion plus short-term wealth management products of RMB 63.6 billion give a gross total of RMB 168.3 billion | Working papers/media: about RMB 120 billion (net) | About 29% | Use RMB 120 billion for valuation and RMB 168.3 billion for the balance sheet |
+| Net cash | Cash and equivalents of RMB 104.7 billion plus short-term wealth management products of RMB 63.6 billion give a gross total of RMB 168.3 billion | Working papers/media: about RMB 120 billion (net) | approx. 29% | Use RMB 120 billion for valuation and RMB 168.3 billion for the balance sheet |
 
 > All Source A figures are taken from Meituan's original announcements (2026 interim results, 2025 annual results); Source B draws on public media reports and broker research. Deviation = |A-B|/A. The deviations in rows 6, 7 and 8 reflect definitional differences rather than errors and are explained item by item in the text.
 

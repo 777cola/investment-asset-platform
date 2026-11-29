@@ -2,7 +2,7 @@
 
 - Research date：2026/11/13
 - Price：78.97 USD
-- Market cap：About USD 112.4 billion
+- Market cap：approx. USD 112.4 billion
 
 ## Notes
 
@@ -12,10 +12,10 @@ Market cap: Pinduoduo 78.97 × 1.423 billion ADS = USD 112.4 billion; Alibaba 24
 
 | The company | Market cap | Latest quarterly revenue growth | Gross margin | TTM PE | ROE (rough estimate) | Funnel conclusion |
 |---|---|---|---|---|---|---|
-| Pinduoduo | USD 112.4 billion | +8.0% | 57.3% | 8.2x | Approximately 18% | Final selection |
-| Alibaba | About USD 235 billion | +9.0% | About 38% | 13.4x | Approximately 11% | Screening out: half of the valuation is AI cloud |
-| JD.com | Approximately USD 37.5 billion | −2.9% | Approximately 9% | 17.0x | About 9% | Excluded: thin proprietary margins, negative revenue growth |
-| Amazon | About USD 2.88 trillion | Double-digit | About 48% | Approximately 21.5x | Approximately 20% | Initial screen: valuation and circle of competence |
+| Pinduoduo | USD 112.4 billion | +8.0% | 57.3% | 8.2x | approx. 18% | Final selection |
+| Alibaba | approx. USD 235 billion | +9.0% | approx. 38% | 13.4x | approx. 11% | Screening out: half of the valuation is AI cloud |
+| JD.com | approx. USD 37.5 billion | −2.9% | approx. 9% | 17.0x | approx. 9% | Excluded: thin proprietary margins, negative revenue growth |
+| Amazon | approx. USD 2.88 trillion | Double-digit | approx. 48% | approx. 21.5x | approx. 20% | Initial screen: valuation and circle of competence |
 | Douyin e-commerce | Not listed | Not disclosed | Not disclosed | — | — | Not investable |
 | SHEIN | Not listed | Not disclosed | Not disclosed | — | — | Not investable |
 

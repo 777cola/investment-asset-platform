@@ -20,7 +20,7 @@ This report reflects research as of 24 August 2026 and uses no later information
 | Adjusted EBITA | — | 273.0 | -30% |
 | Capital expenditure | — | 676.8 | +75% |
 | Free cash flow | — | -446.7 | The gap widened 1.4x |
-| Cash and liquid investments | 3,168（3/31） | 4,745.05（6/30） | — |
+| Cash and liquid investments | 3,168 (3/31)  | 4,745.05 (6/30)  | — |
 
 > FY2026 runs April 2025 to March 2026; FY2027Q1 covers April to June 2026. Data come from the company's annual and quarterly reports.
 
@@ -28,7 +28,7 @@ This report reflects research as of 24 August 2026 and uses no later information
 
 | Fiscal year | Non-GAAP net profit | YoY | Corresponding PE |
 |---|---|---|---|
-| FY2026 (actual) | 1,059.0（GAAP） | — | — |
+| FY2026 (actual) | 1,059.0 (GAAP)  | — | — |
 | FY2027E | 1,058.1 | Roughly flat | 20.0x |
 | FY2028E | 1,418.7 | +34% | 14.9x |
 | FY2029E | 1,853.7 | +31% | 11.4x |

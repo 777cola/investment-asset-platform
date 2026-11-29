@@ -2,7 +2,7 @@
 
 - Research date：2026/11/06
 - Price：259.3 USD
-- Market cap：About USD 2.80 trillion
+- Market cap：approx. USD 2.80 trillion
 
 ## Notes
 
@@ -12,8 +12,8 @@ Basis: all figures as of end-Q3 2026 or the first nine months (company financial
 
 | Indicator | Company data | Threshold | Determination |
 |---|---|---|---|
-| ROE (return on equity) | About 30% (rough estimate) | ≥15% | Exceeded |
-| ROIC (return on invested capital) | About 15% (rough estimate) | ≥12% | Passed, but marginally down |
+| ROE (return on equity) | approx. 30% (rough estimate) | ≥15% | Exceeded |
+| ROIC (return on invested capital) | approx. 15% (rough estimate) | ≥12% | Passed, but marginally down |
 | Gross margin | 52.4% (first three quarters of 2026) | ≥40% | Past |
 | Net margin | 19.4%; 10.4% excluding the unrealized gain on Anthropic | ≥10% | Barely passed |
 | Operating cash flow / net profit | 1.24x (TTM) | ≥1.0 | Past |

@@ -2,7 +2,7 @@
 
 - Research date：2026/09/14
 - Price：144.79 USD
-- Market cap：About USD 440 billion
+- Market cap：approx. USD 440 billion
 
 ## Notes
 
@@ -16,9 +16,9 @@ Gross margin ranges are approximate and drawn from public filings and industry r
 | Upstream: memory and optical modules | Micron, SK hynix, Zhongji Innolight, Broadcom | 35%–55% | Strong | HBM and 800G/1.6T optical modules remain in tight supply |
 | Upstream: power and cooling | Eaton, Siemens Energy, Vertiv | 25%–35% | Strong | Transformer lead times now exceed 2 years and grid-connection queues run 3–5 years |
 | Midstream: servers and integration | Hon Hai, Quanta, Dell | 5%–12% | Weak | Contract manufacturing model, priced per order |
-| Midstream: cloud infrastructure IaaS | AWS、Azure、GCP、OCI、CoreWeave | 25%–70% | Divergence | The three major clouds derive over 60% of their business from ecosystems, versus 25%–40% from pure compute leasing |
+| Midstream: cloud infrastructure IaaS | AWS, Azure, GCP, OCI, CoreWeave | 25%–70% | Divergence | The three major clouds derive over 60% of their business from ecosystems, versus 25%–40% from pure compute leasing |
 | Midstream: enterprise software and databases | Oracle, SAP, Salesforce, Microsoft | 70%–90% | Strong | Migration costs determine pricing power |
-| Downstream: model companies | OpenAI、Anthropic、xAI、Meta | Uncertain | Strong demand side | Procurement volumes are huge, yet most players remain unprofitable |
+| Downstream: model companies | OpenAI, Anthropic, xAI, Meta | Uncertain | Strong demand side | Procurement volumes are huge, yet most players remain unprofitable |
 | Downstream: traditional enterprise customers | Banks, telecom, government, healthcare | — | Weak | Locked in by software vendors, paying annually |
 
 > Gross margin ranges are approximate, based on each company's latest fiscal-year public filings and industry reports, and serve only as a relative ranking. The wide IaaS range reflects the fundamentally different profit structures of the three major clouds — ecosystem premiums included — versus pure compute leasing.

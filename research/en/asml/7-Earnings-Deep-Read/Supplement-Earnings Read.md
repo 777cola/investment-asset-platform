@@ -2,7 +2,7 @@
 
 - Research date：2026/10/16
 - Price：1641.52 USD
-- Market cap：About USD 624 billion (about EUR 538 billion)
+- Market cap：approx. USD 624 billion (about EUR 538 billion)
 
 ## Notes
 
@@ -14,17 +14,17 @@ ASML 2026Q3 results and earnings call (2026/10/13). Gross profit of 6,706 = 11,6
 |---|---|---|---|---|
 | Net sales | 11,662 | 7,516 | +55.2% | Guidance at the high end of RMB 11–12 billion |
 | Gross profit | 6,706 | — | Gross margin 57.5% | Calculated value, guidance upper limit 57% |
-| Installation management revenue | 3,289 | — | About +50% | Above the guidance of about 290 million |
+| Installation management revenue | 3,289 | — | approx. +50% | Above the guidance of about 290 million |
 | Net profit | 4,960 | 2,125 | +133.4% | Including about 500 one-off |
 | Net margin | 42.5% | 28.3% | +14.2pct | Excluding the one-off ~38% |
-| Earnings per share | EUR 12.93 | 5.48 euros | +136% | Approximately 384 million shares outstanding |
+| Earnings per share | EUR 12.93 | 5.48 euros | +136% | approx. 384 million shares outstanding |
 
 ## Cash and shareholder returns (EUR million)
 
 | Metric | 2026Q3 | End of Q2 2026 | Change |
 |---|---|---|---|
 | Cash and short-term investments | 12,735 | 7,582 | +5,153 |
-| Single-quarter buyback | Approximately 4,100 | — | Share capital falls to about 384 million shares |
+| Single-quarter buyback | approx. 4,100 | — | Share capital falls to about 384 million shares |
 | Interim dividend | EUR 1.88 per share | — | Full-year dividend expected at around EUR 7 |
 | Operating cash flow (derived) | Above 8,000 | — | Net cash increase + buyback |
 
@@ -34,8 +34,8 @@ ASML 2026Q3 results and earnings call (2026/10/13). Gross profit of 6,706 = 11,6
 
 | Segment | Amount | Share | Note |
 |---|---|---|---|
-| EUV systems | Approximately 4,100 | 35% | Up 94% YoY, 17 units |
-| Non-EUV systems | Approximately 4,273 | 37% | 96 units, including ArFi/ArF/KrF/i-line |
+| EUV systems | approx. 4,100 | 35% | Up 94% YoY, 17 units |
+| Non-EUV systems | approx. 4,273 | 37% | 96 units, including ArFi/ArF/KrF/i-line |
 | Installation management | 3,289 | 28% | Upgrades, refurbishment, spare parts, services |
 | Total | 11,662 | 100% | 113 new machines + 8 used machines |
 

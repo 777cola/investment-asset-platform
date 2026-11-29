@@ -46,7 +46,7 @@ All financial data is sourced from JD.com's Q2 and interim 2026 results announce
 | Operating cash flow | 378 | +54.5% | 5.3x net profit |
 | Free cash flow | 318 | +44.6% | Capital expenditure is being squeezed |
 | Rolling 12-month free cash flow | 314 | Same period last year 101 | Triple improvement |
-| Net cash per share (rough estimate) | Approximately RMB 83.5 / approximately HKD 91 | 2,351 ÷ 2.818 billion shares | Equivalent to 90% of the share price |
+| Net cash per share (rough estimate) | approx. RMB 83.5 / approximately HKD 91 | 2,351 ÷ 2.818 billion shares | Equivalent to 90% of the share price |
 
 > JD.com 2026Q2 results announcement. Net cash per share is our own calculation, converted at RMB/HKD 1.09, before deducting interest-bearing debt and including restricted cash.
 

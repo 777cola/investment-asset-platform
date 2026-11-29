@@ -12,11 +12,11 @@ Basis: FY2026 (April 2025–March 2026) revenue of RMB 1,023.67 billion, gross p
 
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
-| Revenue growth | FY2026 +2.74%；FY27Q1 +9% | Average >10% per year over the past three years | However |
+| Revenue growth | FY2026 +2.74%; FY27Q1 +9% | Average >10% per year over the past three years | However |
 | Gross margin | 39.8% (FY2026), three-year range 37.7%–40.0% | >30% and stable | Past |
-| Operating margin | 6.2%（FY2026）；FY27Q1 5.6% | >10% | However |
-| Net margin | 10.3%（FY2026）；FY27Q1 3.9% | >8% | Above (threshold) |
-| Operating cash flow / net profit | 218%（229.5 / 105.4） | >80% | Over |
+| Operating margin | 6.2% (FY2026) ; FY27Q1 5.6% | >10% | However |
+| Net margin | 10.3% (FY2026) ; FY27Q1 3.9% | >8% | Above (threshold) |
+| Operating cash flow / net profit | 218% (229.5 / 105.4)  | >80% | Over |
 | Free cash flow | RMB 44.67bn in the quarter, versus RMB 18.82bn a year earlier | Positive | However |
 | Share capital and shareholder returns | Alibaba (BABA) placement: HKD 80 billion of new shares, 710 million shares, 3.47% dilution | No dilution, with buyback and cancellation | However |
 

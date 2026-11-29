@@ -2,7 +2,7 @@
 
 - Research date：2026/11/16
 - Price：592.85 USD
-- Market cap：About USD 1.26 trillion
+- Market cap：approx. USD 1.26 trillion
 
 ## Notes
 
@@ -28,7 +28,7 @@ This report follows the full 12-chapter broker format. Financial data sources: 2
 
 | Scenario | Core assumptions | Target price | Relative to the current price | Corresponding valuation |
 |---|---|---|---|---|
-| Pessimistic | Safe-haven flows recede, underwriting keeps sliding | USD 488 | -18% | About 1.30x one-year forward book |
+| Pessimistic | Safe-haven flows recede, underwriting keeps sliding | USD 488 | -18% | approx. 1.30x one-year forward book |
 | Neutral | Book value rose 8% YoY, buybacks held steady and underwriting remained stable. | USD 626 | +6% | 1.62x forward book value |
 | Optimistic | Risk-off persists + USD 50 billion mega-merger closes | USD 734 | +24% | 1.85x book value after one year |
 

@@ -12,11 +12,11 @@ BYD trades at a market cap of roughly RMB 850 billion (RMB 93.47 at the 2026/07/
 
 | The company | Market cap (approx.) | 2026H1 scale | Gross margin | P/E (TTM) | ROE | Funnel conclusion |
 |---|---|---|---|---|---|---|
-| Tesla | USD 1.48 trillion | Delivered 83.8 million units (+16%) | 16.8% | About 389x | Approximately 5% | Final pick, but the price is wrong |
-| BYD | Around RMB 850 billion | Sales volume: 1.809 million vehicles (-15.7%) | Approximately 18% | About 30x | Approximately 15% | Eliminated: growth turns negative |
-| Xiaomi Corporation | About HKD 700 billion | Auto business scaling; group profit still hinges on handsets and IoT | Automobiles about 20% | 17.5x | Approximately 12% | Eliminated: autos account for a small share |
-| Li Auto | — | Delivered about 9.5 million vehicles in Q1 2026 | 7.9%（Q1） | Losses; PE distorted | Negative | Eliminated: gross margin collapse |
-| Toyota | About USD 300 billion | Global annual sales of about 10 million vehicles | Approximately 20% | About 10x | Approximately 14% | Eliminated: lagging in electrification |
+| Tesla | USD 1.48 trillion | Delivered 83.8 million units (+16%) | 16.8% | approx. 389x | approx. 5% | Final pick, but the price is wrong |
+| BYD | Around RMB 850 billion | Sales volume: 1.809 million vehicles (-15.7%) | approx. 18% | approx. 30x | approx. 15% | Eliminated: growth turns negative |
+| Xiaomi Corporation | approx. HKD 700 billion | Auto business scaling; group profit still hinges on handsets and IoT | Automobiles about 20% | 17.5x | approx. 12% | Eliminated: autos account for a small share |
+| Li Auto | — | Delivered about 9.5 million vehicles in Q1 2026 | 7.9% (Q1)  | Losses; PE distorted | Negative | Eliminated: gross margin collapse |
+| Toyota | approx. USD 300 billion | Global annual sales of about 10 million vehicles | approx. 20% | approx. 10x | approx. 14% | Eliminated: lagging in electrification |
 | Waymo | Not listed (Alphabet subsidiary) | 500,000 paid orders per week, 10 cities | Not applicable | Not applicable | Not applicable | Eliminated: cannot buy |
 
 > Market caps are approximate for the 2026/07/18–22 range. P/E (TTM) is based on public market data; for Tesla it is calculated roughly as USD 1.48 trillion ÷ TTM net profit of USD 3.804 billion. ROE figures are approximate and have not been checked line by line against the latest filings. Li Auto's market cap is missing, as no reliable data was obtained.

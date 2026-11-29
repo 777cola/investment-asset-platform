@@ -2,7 +2,7 @@
 
 - Research date：2026/10/30
 - Price：279.84 USD
-- Market cap：About USD 3.42 trillion
+- Market cap：approx. USD 3.42 trillion
 
 ## Notes
 
@@ -13,8 +13,8 @@ Position sizing reflects each name's share of portfolio market value, assuming t
 | Scenario | Price range | Target weight | Rationale |
 |---|---|---|---|
 | Initiate position at current price | USD 279–300 | 4% (half the target) | 21x EV/EBIT for 25% growth is fair, not cheap |
-| Buy the dip, go all in | USD 240–270 | 8% | About 18x EV/EBIT, leaving a buffer for depreciation risk |
-| Extreme decline | <200 USD | 10% (cap) | About 14x EV/EBIT, with the market pricing it as an asset-heavy company |
+| Buy the dip, go all in | USD 240–270 | 8% | approx. 18x EV/EBIT, leaving a buffer for depreciation risk |
+| Extreme decline | <200 USD | 10% (cap) | approx. 14x EV/EBIT, with the market pricing it as an asset-heavy company |
 | Do not chase the rally | >USD 350 | Hold, no add | At 25x 2027 EPS, the AI option is already priced in |
 | Thesis falsified | — | Halved to 2% | Cloud growth below 30% with capex not falling, or operating margin below 26% |
 

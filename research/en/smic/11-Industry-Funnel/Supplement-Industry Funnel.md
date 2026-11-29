@@ -2,7 +2,7 @@
 
 - Research date：2026/08/10
 - Price：126.25 CNY
-- Market cap：About RMB 1.08 trillion
+- Market cap：approx. RMB 1.08 trillion
 
 ## Notes
 
@@ -12,12 +12,12 @@ Revenue and gross margin: TSMC 2026Q2 earnings call (2026/07/16), UMC 2026Q2 (20
 
 | The company | Latest quarterly revenue | Year-on-year | Gross margin | Global share | PE magnitude | ROE | Positioning |
 |---|---|---|---|---|---|---|---|
-| TSMC | USD 40.2 billion | +33.7% | 67.7% | 73% | Approximately 25–28x | About 33% | Advanced-node monopoly |
-| Samsung Foundry | Not separately disclosed (Group Semiconductor) | — | Group level | 6.4% | The group trades at about 10x | About 10% of the group | Second in advanced process, yield under pressure |
-| SMIC | USD 2.506 billion | +11.5% | 20.1% | 5% | Approximately 205x | Approximately 2.7% | The only scaled player in mainland China |
-| UMC | USD 2.18 billion | +17.0% | 32.5% | 4% | Approximately 12x | Approximately 12% | Mature-node follower |
-| GlobalFoundries | USD 1.786 billion | +5.8% | 28.3% | 3% | Approximately 20x | Approximately 5% | Specialty processes (RF, power) |
-| Hua Hong | USD 661 million | +22.2% | 13.0% | Approximately 2% | Approximately 40x (A-shares) | Approximately 2% | Specialty processes (power, analog) |
+| TSMC | USD 40.2 billion | +33.7% | 67.7% | 73% | approx. 25–28x | approx. 33% | Advanced-node monopoly |
+| Samsung Foundry | Not separately disclosed (Group Semiconductor) | — | Group level | 6.4% | The group trades at about 10x | approx. 10% of the group | Second in advanced process, yield under pressure |
+| SMIC | USD 2.506 billion | +11.5% | 20.1% | 5% | approx. 205x | approx. 2.7% | The only scaled player in mainland China |
+| UMC | USD 2.18 billion | +17.0% | 32.5% | 4% | approx. 12x | approx. 12% | Mature-node follower |
+| GlobalFoundries | USD 1.786 billion | +5.8% | 28.3% | 3% | approx. 20x | approx. 5% | Specialty processes (RF, power) |
+| Hua Hong | USD 661 million | +22.2% | 13.0% | approx. 2% | approx. 40x (A-shares) | approx. 2% | Specialty processes (power, analog) |
 
 > Revenue and gross margin are based on each company's latest reported quarter (TSMC, UMC and GlobalFoundries 2026Q2; SMIC and Hua Hong 2026Q1), with share on Counterpoint's 2026Q1 basis. P/E and ROE are magnitude estimates as of early August, used for ranking only and not for precise citation.
 

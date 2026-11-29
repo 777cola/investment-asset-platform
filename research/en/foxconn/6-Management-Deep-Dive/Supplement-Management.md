@@ -2,7 +2,7 @@
 
 - Research date：2026/10/19
 - Price：239.5 TWD
-- Market cap：About TWD 3.37 trillion
+- Market cap：approx. TWD 3.37 trillion
 
 ## Notes
 
@@ -13,7 +13,7 @@ Sharp's JPY 388.8 billion transaction amount is as announced in March 2016. FII'
 | Name / mechanism | Position | Shareholding | Resume and role |
 |---|---|---|---|
 | Liu Young-way | Chairman (July 2019–present) | Not separately disclosed; management team combined below 1% | Electrophysics degree from National Chiao Tung University; MS in Electrical Engineering from USC. Former General Manager of Hon Hai's S Business Group and a Sharp board director, where he led semiconductor and AI server initiatives. |
-| Terry Gou | Founder | About 10%, the largest individual shareholder | Founded Foxconn in 1974 and handed over the reins in 2019; remains influential on major investments |
+| Terry Gou | Founder | approx. 10%, the largest individual shareholder | Founded Foxconn in 1974 and handed over the reins in 2019; remains influential on major investments |
 | Zheng Hongmeng | Chairman of Foxconn Industrial Internet (601138.SH) | (FII does not disclose executive shareholdings on an individual basis) | The de facto operator of the cloud networking business, on the front line of AI rack orders |
 | Nine-member management committee | Collective decision-making mechanism (since 2019) | — | Founder-centric decision-making gives way to a committee structure, with major capex and business-unit restructuring now subject to committee approval |
 
@@ -23,10 +23,10 @@ Sharp's JPY 388.8 billion transaction amount is as announced in March 2016. FII'
 
 | Year | Action | Amount | Results and assessment |
 |---|---|---|---|
-| 2016 | Acquire a 66% stake in Sharp | About JPY 388.8 billion | Panel, brand and home-appliance channels secured. Loss-making for years before turning profitable after 2020. Strategically necessary, but financially mediocre returns |
+| 2016 | Acquire a 66% stake in Sharp | approx. JPY 388.8 billion | Panel, brand and home-appliance channels secured. Loss-making for years before turning profitable after 2020. Strategically necessary, but financially mediocre returns |
 | 2018 | Foxconn Industrial Internet listed on the A-share market | Raised approximately RMB 27.1 billion | The cloud business operates as a standalone platform and has become the valuation anchor for this AI rally — a cleanly structured step |
 | 2020 | Launches MIH open EV platform | Asset-light alliance | Scale revenue remains elusive: the alliance is loud, but orders are small |
-| 2022 | Buy the Lordstown plant in Ohio | About USD 230 million | EV contract manufacturing: the partnership was scaled back in 2023, leaving capacity idle; widely regarded as a failed case |
+| 2022 | Buy the Lordstown plant in Ohio | approx. USD 230 million | EV contract manufacturing: the partnership was scaled back in 2023, leaving capacity idle; widely regarded as a failed case |
 | 2023 | Exits India semiconductor joint venture (Vedanta) | — | Cut losses promptly and stop funding wafer projects that are going nowhere. |
 | 2024–2026 | US, Mexico, Vietnam and India expand AI cabinet production | Capex rises year by year (no absolute figure given for any single year) | The decisive factor this cycle — and the main reason free cash flow turned negative |
 
