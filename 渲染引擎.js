@@ -67,6 +67,9 @@ function updateLangLabel(state) {
     "en": "EN"
   };
   if (langLabel) langLabel.textContent = langMap[lang] || "简体";
+  document.querySelectorAll(".lang-switch .lang").forEach(b => {
+    b.classList.toggle("active", b.dataset.lang === lang);
+  });
 
   const localized = {
     zh: {

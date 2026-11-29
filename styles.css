@@ -212,6 +212,31 @@ button { cursor: pointer; }
   box-shadow: var(--shadow-orange);
 }
 
+/* ── 语言切换：展开式胶囊（全站统一组件） ── */
+.lang-switch {
+  display: flex; align-items: center; gap: 2px;
+  padding: 3px; border-radius: 14px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.lang-switch .lang {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 88px; height: 30px; padding: 0;
+  border: 0; border-radius: 11px; background: transparent;
+  font-family: inherit; font-size: 12px; line-height: 1;
+  color: var(--text-secondary); white-space: nowrap; overflow: hidden;
+  transition: background var(--t-fast), color var(--t-fast);
+}
+.lang-switch .lang:hover { color: var(--text-primary); }
+.lang-switch .lang.active { background: var(--blue-500); color: #fff; font-weight: 600; }
+.lang-switch .full {
+  display: inline-grid; grid-template-columns: 0fr;
+  transition: grid-template-columns .3s var(--ease);
+  margin-left: 3px;
+}
+.lang-switch .lang.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+
 /* ── ICON BUTTONS ── */
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;
@@ -1158,7 +1183,14 @@ tbody tr:hover { background: var(--surface-hover); }
 }
 
 /* ── 480px：小屏手机 ── */
+@media (max-width:1024px) {
+  .lang-switch { border-radius: 12px; }
+  .lang-switch .lang { width: 54px; height: 26px; font-size: 11px; }
+  .lang-switch .full { display: none; }
+}
+
 @media (max-width:480px) {
+  .lang-switch .lang { width: 40px; height: 24px; font-size: 10.5px; }
   .app-shell { width: calc(100% - 16px); }
   .navbar { height: 50px; margin: 6px 0 10px; padding: 0 10px; border-radius: var(--r-md); }
   .brand-logo { width: 32px; height: 32px; font-size: 0.75rem; border-radius: var(--r-md); }
