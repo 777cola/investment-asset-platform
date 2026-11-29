@@ -48,7 +48,7 @@ Capital allocation has been restrained: the 2026 dividend is TWD 24 per share, u
 
 ## Gate 5: Margin of safety — 5/10
 
-NTD 2,410 implies a market cap of TWD 62.5 trillion (NTD 2,410 × 25.93 billion shares, rough calculation; about USD 1.95 trillion) and 27.9x P/E (TTM). On full-year 2026 EPS of about NTD 106 (H1 49.33 plus an estimated H2 of about 57), the forward P/E is about 22.7x. That price embeds two assumptions: revenue grows another 18%+ in 2027, and gross margin holds at 60%.
+TWD 2,410 implies a market cap of TWD 62.5 trillion (TWD 2,410 × 25.93 billion shares, rough calculation; about USD 1.95 trillion) and 27.9x P/E (TTM). On full-year 2026 EPS of about TWD 106 (H1 49.33 plus an estimated H2 of about 57), the forward P/E is about 22.7x. That price embeds two assumptions: revenue grows another 18%+ in 2027, and gross margin holds at 60%.
 
 Both are reasonable, but neither leaves room for error. More important is the direction of gross margin: Q3 guidance of 65%–67%, a midpoint 1.7 percentage points below Q2, with the 2nm ramp diluting 3–4 percentage points and overseas fabs a further 2–3 percentage points. Revenue is still hitting new highs while gross margin has already turned—a combination that only appears late in a cycle. The fifth gate can therefore only score 5: the company is not the problem; the price has already used up the good news.
 

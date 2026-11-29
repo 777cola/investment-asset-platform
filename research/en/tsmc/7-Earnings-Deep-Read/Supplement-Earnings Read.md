@@ -6,7 +6,7 @@
 
 ## Notes
 
-Of the three tables in this module, revenue, net profit, gross margin, EPS, capex and revenue mix are company-reported. Operating gross profit, operating profit, cash flow line items and balance sheet line items are rough estimates derived from reported figures and historical ratios, as flagged in the table notes. FX is converted at NTD 31.5 per 1 USD, approximating the 2026Q2 average. 2025Q2 figures are back-calculated from YoY growth rates.
+Of the three tables in this module, revenue, net profit, gross margin, EPS, capex and revenue mix are company-reported. Operating gross profit, operating profit, cash flow line items and balance sheet line items are rough estimates derived from reported figures and historical ratios, as flagged in the table notes. FX is converted at TWD 31.5 per 1 USD, approximating the 2026Q2 average. 2025Q2 figures are back-calculated from YoY growth rates.
 
 ## Consolidated income statement (TWD billion)
 
