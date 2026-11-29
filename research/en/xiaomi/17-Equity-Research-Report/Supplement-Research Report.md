@@ -2,7 +2,7 @@
 
 - Research date：2026/08/21
 - Price：29.02 HKD
-- Market cap：About HKD 747 billion
+- Market cap：approx. HKD 747 billion
 
 ## Notes
 
@@ -12,7 +12,7 @@ Views and all data are as of 21 August 2026. Financials come from Xiaomi's 2026Q
 
 | Metric | 2026E | 2027E neutral | 2027E bear case |
 |---|---|---|---|
-| Operating revenue (RMB billion) | Approximately 4,300 | Approximately 4,700 | Approximately 4,300 |
+| Operating revenue (RMB billion) | approx. 4,300 | approx. 4,700 | approx. 4,300 |
 | Consolidated gross margin | 19.5% | 21.0% | 18.5% |
 | Adjusted net profit (RMB billion) | 246 | 300 | 200 |
 | Net margin | 5.7% | 6.4% | 4.7% |

@@ -6,24 +6,24 @@
 
 ## Notes
 
-Market cap basis is set out in the table notes. P/E uses the latest disclosed financials or consensus estimates as of each company's report date, not post-report-date share prices. ROE is approximate: Nvidia uses annualised net profit / average equity; TSMC, Broadcom and AMD use annualised net profit from public financials divided by period-end equity. Cambricon market cap is based on the August 17 close of RMB 1,156 on about 629 million shares (approximately RMB 727.1 billion, consistent with the working papers).
+Market cap basis is set out in the table notes. P/E uses the latest disclosed financials or consensus estimates as of each company's report date, not post-report-date share prices. ROE is approximate: Nvidia uses annualised net profit / average equity; TSMC, Broadcom and AMD use annualised net profit from public financials divided by period-end equity. Cambricon market cap is based on the August 17 close of USD 1,156 on about 629 million shares (approximately USD 727.1 billion, consistent with the working papers).
 
 ## AI compute: six-company comparison (August 2026 basis)
 
 | The company | Market cap | Latest quarterly growth rate | Gross margin | PE | ROE | One-line positioning |
 |---|---|---|---|---|---|---|
-| NVIDIA NVDA | USD 5.33 trillion | Revenue +106% | 75.0% | 28x TTM / 15x FY28 | Approximately 124% (annualized) | Compute toll booth, the most expensive |
-| TSMC TSM | About USD 1.9 trillion | Revenue +36% (2026Q2) | 67.7% | Approximately 26x | Approximately 35% | The water seller is the steadiest |
-| Broadcom AVGO | About USD 2.0 trillion | Triple-digit growth in AI semiconductors | 77.1%（FY26Q2） | Approximately 22x FY27 | About 30% | Biggest beneficiary of custom ASIC |
-| Micron MU | About USD 1.1 trillion | Revenue +346% (FY26Q3) | 84.9% | Approximately 6.5x | Very high (cycle peak) | Cyclical stocks: cheapest and most dangerous |
-| AMD | About USD 800 billion | Revenue +50% (2026Q2) | 56.0% | Approximately 125x | Approximately 15% | The challenger, with ecosystem as its weak point |
-| Cambricon | Approximately RMB 727.1 billion | Revenue +108% (2026H1) | 55.3%（H1） | Approximately 218x | Low | Domestic substitution: the most expensive small company |
+| NVIDIA NVDA | USD 5.33 trillion | Revenue +106% | 75.0% | 28x TTM / 15x FY28 | approx. 124% (annualized) | Compute toll booth, the most expensive |
+| TSMC TSM | approx. USD 1.9 trillion | Revenue +36% (2026Q2) | 67.7% | approx. 26x | approx. 35% | The water seller is the steadiest |
+| Broadcom AVGO | approx. USD 2.0 trillion | Triple-digit growth in AI semiconductors | 77.1% (FY26Q2)  | approx. 22x FY27 | approx. 30% | Biggest beneficiary of custom ASIC |
+| Micron MU | approx. USD 1.1 trillion | Revenue +346% (FY26Q3) | 84.9% | approx. 6.5x | Very high (cycle peak) | Cyclical stocks: cheapest and most dangerous |
+| AMD | approx. USD 800 billion | Revenue +50% (2026Q2) | 56.0% | approx. 125x | approx. 15% | The challenger, with ecosystem as its weak point |
+| Cambricon | approx. USD 727.1 billion | Revenue +108% (2026H1) | 55.3% (H1)  | approx. 218x | Low | Domestic substitution: the most expensive small company |
 
 > Market caps are approximate, calculated as closing price around the report date multiplied by share count, and are intended for magnitude comparison only (NVIDIA at 220.78 × 2.419 billion shares; TSMC, Broadcom and Micron at late-August ranges; AMD at USD 483.36 in early August; Cambricon at the 8/17 close). Gross margins, growth rates and P/E use the latest financials each company disclosed before the report date: TSMC 2026Q2, Broadcom FY26Q2, Micron FY26Q3, AMD 2026Q2, Cambricon 2026H1. ROE is an approximate estimate or range, marked "approx."
 
 ## Coarse screen: three elimination lines
 
-First filter: will it still be at the table in three years. Cambricon fails — not because the company is bad, but because its 218x P/E already prices in "domestic substitution will inevitably succeed." H1 2026 revenue of RMB 5.996 billion and net profit of RMB 2.311 billion are real, but Q2 grew only 7.8% QoQ and inventory of RMB 8.248 billion equals 60.8% of net assets. A company with growth shifting down a gear, bloated inventory and a 218x valuation does not deserve portfolio allocation.
+First filter: will it still be at the table in three years. Cambricon fails — not because the company is bad, but because its 218x P/E already prices in "domestic substitution will inevitably succeed." H1 2026 revenue of USD 5.996 billion and net profit of USD 2.311 billion are real, but Q2 grew only 7.8% QoQ and inventory of USD 8.248 billion equals 60.8% of net assets. A company with growth shifting down a gear, bloated inventory and a 218x valuation does not deserve portfolio allocation.
 
 Second filter: is it earning its own money. Broadcom is held back here — AI semiconductor revenue growing triple digits YoY and Non-GAAP gross margin of 77% mean extremely high business quality, but the scale of the financing it arranges for customers cannot be calculated from the outside. The same disease as Nvidia, except Nvidia's cause is documented more clearly (USD 108.5 billion in guarantees and USD 279 billion in commitments all have figures).
 

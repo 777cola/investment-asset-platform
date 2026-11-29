@@ -12,11 +12,11 @@ Correlation coefficients are qualitative judgments based on daily returns from J
 
 | Scenario | Trigger conditions | Target position | Rationale |
 |---|---|---|---|
-| Optimistic chasing of rallies | FY2027Q3 revenue above RMB 115 billion, gross margin 75%, receivables days held at 60 | 7%–8% | The 70% slope is validated, leaving room for a re-rating from 15x to 18x |
+| Optimistic chasing of rallies | FY2027Q3 revenue above USD 115 billion, gross margin 75%, receivables days held at 60 | 7%–8% | The 70% slope is validated, leaving room for a re-rating from 15x to 18x |
 | Baseline (current) | USD 220.78, 15x FY2028, cash conversion 36% | 5% | Good company, reasonable price, unmeasurable off-balance-sheet risk |
 | Buy the dip | Below USD 180 (12.3x FY2028) | 8% | That position paid for uncertainty |
 | Damaged by the paper | Payment period exceeds 75 days, or quarterly revenue turns negative QoQ | 3% | Cash flow deteriorates; valuation approach must be rewritten |
-| Tail risk | Actual compensation was triggered on RMB 108.5 billion of guarantees, equivalent to capex cuts of more than 10% by two cloud vendors | 0%–2% | Uncertainty turns into real losses |
+| Tail risk | Actual compensation was triggered on USD 108.5 billion of guarantees, equivalent to capex cuts of more than 10% by two cloud vendors | 0%–2% | Uncertainty turns into real losses |
 
 > Position is shown as a percentage of the equity portfolio, excluding cash. The base-case position is set at the 2026/08/31 close of USD 220.78. Scenarios are not cumulative; select the closest tier based on the latest facts.
 
@@ -24,13 +24,13 @@ Correlation coefficients are qualitative judgments based on daily returns from J
 
 On business quality alone, Nvidia warrants a 10% weight: 75% gross margin, 62% net margin, 106% growth and a moat score of 8.9 make it the best asset in the portfolio.
 
-Three structural factors cap it at 5%. First, cash conversion of 36%. Part of its "profit" is therefore accounting earnings, and once the market prices on cash flow the stock will de-rate. Second, off-balance-sheet guarantees of RMB 108.5 billion plus supply commitments of RMB 279 billion. Neither sits on the balance sheet, but both resurface when demand weakens. Third, no succession plan. Jensen Huang is 63, with no COO and no designated number two — a risk no valuation model captures.
+Three structural factors cap it at 5%. First, cash conversion of 36%. Part of its "profit" is therefore accounting earnings, and once the market prices on cash flow the stock will de-rate. Second, off-balance-sheet guarantees of USD 108.5 billion plus supply commitments of USD 279 billion. Neither sits on the balance sheet, but both resurface when demand weakens. Third, no succession plan. Jensen Huang is 63, with no COO and no designated number two — a risk no valuation model captures.
 
 Together these argue for a 5% "participate, don't bet" position: upside participation without the downside pain.
 
 ## Increase position, reduce position, no stop-loss
 
-Add line at USD 180. That equates to 12.3x FY2028 EPS of USD 14.61 and 15.5x FY2028 free cash flow (about RMB 280 billion). What that price implies: even if FY2028 grows only 30% (bear-case EPS 11.22), the multiple is still 16x — not expensive. USD 180 is the level at which "you don't need to believe the guidance."
+Add line at USD 180. That equates to 12.3x FY2028 EPS of USD 14.61 and 15.5x FY2028 free cash flow (about USD 280 billion). What that price implies: even if FY2028 grows only 30% (bear-case EPS 11.22), the multiple is still 16x — not expensive. USD 180 is the level at which "you don't need to believe the guidance."
 
 Trim triggers: DSO above 75 days, quarterly revenue turning negative QoQ, Q4 gross margin falling below 71%, or two cloud vendors cutting 2027 capex by more than 10%. Any one trigger trims the position to 3%.
 

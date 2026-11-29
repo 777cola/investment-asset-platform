@@ -2,7 +2,7 @@
 
 - Research date：2026/08/21
 - Price：29.02 HKD
-- Market cap：About HKD 747 billion
+- Market cap：approx. HKD 747 billion
 
 ## Notes
 
@@ -44,10 +44,10 @@ All data are from Xiaomi's 2026Q2 results announcement (2026/08/18). Unit econom
 |---|---|---|
 | Gross profit per bike | RMB 44,000 (RMB 4.4 million) | RMB 229,300 × 19.2% |
 | Loss on bike operations | RMB 25,000 (RMB 2.5 million) | RMB 2.6 billion ÷ 104,199 vehicles |
-| Fixed costs and expenses per vehicle | Approximately RMB 6.9 million | 4.4 + 2.5 |
-| Handset ASP | About RMB 1,322 | Back-calculated from a 25.9% YoY rise in ASP to roughly RMB 1,050 in 2025Q2 |
-| Smartphone shipments | Approximately 31.85 million units | RMB 42.1 billion ÷ RMB 1,322 |
-| Gross profit per handset | Approximately RMB 112 | RMB 42.1 billion × 8.5% ÷ 31.85 million units |
+| Fixed costs and expenses per vehicle | approx. RMB 6.9 million | 4.4 + 2.5 |
+| Handset ASP | approx. RMB 1,322 | Back-calculated from a 25.9% YoY rise in ASP to roughly RMB 1,050 in 2025Q2 |
+| Smartphone shipments | approx. 31.85 million units | RMB 42.1 billion ÷ RMB 1,322 |
+| Gross profit per handset | approx. RMB 112 | RMB 42.1 billion × 8.5% ÷ 31.85 million units |
 | R&D expense ratio | 8.4% | RMB 9.2 billion ÷ RMB 108.922 billion |
 
 > All figures are arithmetic estimates derived from announced data. The company has not disclosed handset shipment volumes or per-vehicle costs; these are labelled rough calculations and should not be cited as company figures.

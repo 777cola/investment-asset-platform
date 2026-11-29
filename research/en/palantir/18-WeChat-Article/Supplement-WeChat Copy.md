@@ -6,7 +6,7 @@
 
 ## Notes
 
-Every figure in this note ties to the main report: revenue RMB 1.935 billion (+93%), GAAP operating margin 47.1%, FCF margin 63.1%, US commercial +149%, US government +90%, TCV +49%, 1,049 customers (+24%), SBC RMB 265 million (13.7%), market cap RMB 456 billion, P/S 74x and 2.41 billion shares. The 2032 scenario methodology and three-scenario valuation are set out in the notes to m01 and m04.
+Every figure in this note ties to the main report: revenue USD 1.935 billion (+93%), GAAP operating margin 47.1%, FCF margin 63.1%, US commercial +149%, US government +90%, TCV +49%, 1,049 customers (+24%), SBC USD 265 million (13.7%), market cap USD 456 billion, P/S 74x and 2.41 billion shares. The 2032 scenario methodology and three-scenario valuation are set out in the notes to m01 and m04.
 
 ## Main text (ready to copy and publish)
 

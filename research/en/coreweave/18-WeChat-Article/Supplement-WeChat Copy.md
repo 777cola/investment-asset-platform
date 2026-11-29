@@ -10,7 +10,7 @@ WeChat article copy, plain text ready to copy. Sources: CoreWeave 2026Q3 earning
 
 ## Title options (choose one)
 
-- Revenue doubled and orders reached RMB 132.5 billion, yet the stock is down 71%: demand is not this company's problem
+- Revenue doubled and orders reached USD 132.5 billion, yet the stock is down 71%: demand is not this company's problem
 
 - Burning USD 7.5 billion a quarter with interest at 2.2x profit: inside CoreWeave's books
 
@@ -38,13 +38,13 @@ The problem is the "spend first, collect later" rhythm. Cash capex this quarter 
 
 Hence the strange phenomenon: revenue is flying, cash is leaking. Growth is not organic — it is bought with borrowed money.
 
-## Part Two: The RMB 132.5 billion order is real, but only on paper
+## Part Two: The USD 132.5 billion order is real, but only on paper
 
-Backlog rose RMB 28.5 billion in a single quarter, from RMB 104.0 billion to RMB 132.5 billion. The number is real and the cross-checks hold up.
+Backlog rose USD 28.5 billion in a single quarter, from USD 104.0 billion to USD 132.5 billion. The number is real and the cross-checks hold up.
 
 Orders and cash are two different things. Most of these contracts are "maximum commitment" agreements: customers pay for actual usage, not "pay whether they use it or not." If customers use less, the company does not collect the full amount, yet the racks, power and debt have been provisioned for full capacity.
 
-The conversion rate makes this clear: single-quarter revenue of RMB 3.661 billion ÷ orders of RMB 132.5 billion = 2.8%. If these contracts all run five years, the annualised conversion rate should be around 20%. Actual is only 11%, indicating a large chunk of the backlog consists of projects not yet powered up or started. The orders are real, but their time horizon is far longer than the interest bill.
+The conversion rate makes this clear: single-quarter revenue of USD 3.661 billion ÷ orders of USD 132.5 billion = 2.8%. If these contracts all run five years, the annualised conversion rate should be around 20%. Actual is only 11%, indicating a large chunk of the backlog consists of projects not yet powered up or started. The orders are real, but their time horizon is far longer than the interest bill.
 
 ## Part Three: Why a 71% drop still leaves it expensive
 
@@ -70,7 +70,7 @@ Neither buy nor short. Keep it on the watchlist and wait for conditions to chang
 
 - Free cash flow gap narrows for two consecutive quarters, and management can specify which year and which quarter it turns positive
 
-- Debt duration extends: the RMB 13.4 billion maturing within two years is swapped into 5-year-plus maturities, or new bonds are issued at a coupon below 10%
+- Debt duration extends: the USD 13.4 billion maturing within two years is swapped into 5-year-plus maturities, or new bonds are issued at a coupon below 10%
 
 - At least one major customer shifts its contract from a "maximum commitment amount" to "guaranteed minimum payment"
 

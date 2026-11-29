@@ -6,7 +6,7 @@
 
 ## Notes
 
-Scoring basis: 10 points per gate; composite is the sum of six gates (maximum 60). Operating margin = 405.76/1,275.77 = 31.8%; Google Services operating margin = 391.57/963.02 = 40.7%; net cash = RMB 265.1 billion cash and securities − RMB 125.1 billion long-term debt = RMB 140 billion (rough calculation, excluding short-term debt and operating leases); enterprise value = RMB 3.42 trillion − RMB 140 billion = RMB 3.28 trillion; implied 2026 EBIT = RMB 3.28 trillion/21 ≈ RMB 156 billion (back-solved). 2025Q3 segment data back-solved from announced YoY growth rates.
+Scoring basis: 10 points per gate; composite is the sum of six gates (maximum 60). Operating margin = 405.76/1,275.77 = 31.8%; Google Services operating margin = 391.57/963.02 = 40.7%; net cash = USD 265.1 billion cash and securities − USD 125.1 billion long-term debt = USD 140 billion (rough calculation, excluding short-term debt and operating leases); enterprise value = USD 3.42 trillion − USD 140 billion = USD 3.28 trillion; implied 2026 EBIT = USD 3.28 trillion/21 ≈ USD 156 billion (back-solved). 2025Q3 segment data back-solved from announced YoY growth rates.
 
 ## Six-gate screening table (Buffett pre-purchase checklist)
 
@@ -18,7 +18,7 @@ Scoring basis: 10 points per gate; composite is the sum of six gates (maximum 60
 | Stage 4: Management | Passed | 8/10 | Pichai's AI judgement validated by Q3 data; capital-allocation shift carries marks: USD 28.7 billion debt issuance, 36 million new shares, buyback suspended |
 | Gate Five: Margin of safety | Passed | 6/10 | At 21x 2026E EV/EBIT, the stock trades 30.5% below its 52-week high. The 2027 EPS denominator, however, rests on two assumptions: cloud growth and depreciation |
 | Level six: discipline | Barely | 6/10 | A Buy rating rests on two conditions holding at once: cloud growth of at least 50% and depreciation that does not erode margins. If either breaks, the thesis needs to be reworked. This is not a position you can hold without watching. |
-| Comprehensive | Through | 47/60 | Good business, good price, good management. The only uncertainty is the payback period on the RMB 20 billion capex. Buy, in tranches |
+| Comprehensive | Through | 47/60 | Good business, good price, good management. The only uncertainty is the payback period on the USD 20 billion capex. Buy, in tranches |
 
 > Scores are subjective ratings under this framework: 10 points per gate, with the composite equal to the sum of the six gates. Financial data source: Alphabet 2026Q3 earnings release (after market close on 10/28/2026); share price and 52-week range: NASDAQ daily chart, close on 10/30/2026.
 
@@ -28,7 +28,7 @@ Alphabet's revenue mix is the most straightforward of any tech giant: Search and
 
 The real difficulty is pricing the AI option. The Gemini App has 1 billion users and the model API processes nearly 32 billion tokens per minute (four times the level a year ago), but this usage is currently monetised mainly indirectly, through improving search quality and selling cloud compute, with no standalone P&L. Understanding the business does not mean you can value the option. That is why this criterion scores 9 rather than 10.
 
-## Gate two: a good business — 32% operating margin on RMB 200 billion of capex
+## Gate two: a good business — 32% operating margin on USD 200 billion of capex
 
 Q3 revenue of USD 127.58 billion, +25% YoY, marks the 13th consecutive quarter of double-digit growth. Operating income was USD 40.58 billion, +30% YoY, at a 32% operating margin, up 1 percentage point from a year earlier. It is the only one of the four hyperscalers to raise margins while doubling capex YoY. Meta spent USD 33.94 billion on capex over the same period and posted free cash flow of -USD 2.12 billion; Alphabet spent more on capex yet delivered higher margins.
 
@@ -56,17 +56,17 @@ At 21x, a company growing revenue 25% with cloud +103% and a 32% operating margi
 
 The question is not whether Alphabet is a good company but whether "I can hold it." The buy case rests on two conditions holding simultaneously: cloud growth stays above 50% in 2027, and rising depreciation does not push the operating margin below 28%. Both are falsifiable by quarterly reports—a strength, and far more robust than an unverifiable narrative like "AI will win in ten years."
 
-A score of 6, because the conditions are demanding: Q3 cloud +103% came off a low base (RMB 15.1 billion last year) and included a one-off contribution from external TPU sales; a slowdown in 2027 is inevitable—the only question is whether growth drops to 60% or 35%. Operationally, therefore, build a half position first, then wait for the cloud growth and depreciation data from Q1 and Q2 2027 before deciding whether to add.
+A score of 6, because the conditions are demanding: Q3 cloud +103% came off a low base (USD 15.1 billion last year) and included a one-off contribution from external TPU sales; a slowdown in 2027 is inevitable—the only question is whether growth drops to 60% or 35%. Operationally, therefore, build a half position first, then wait for the cloud growth and depreciation data from Q1 and Q2 2027 before deciding whether to add.
 
 ## Veto items and items pending verification
 
-Disqualifiers: none. No sign of financial fraud, no opaque revenue sources, no insolvency risk (net cash RMB 140 billion) and no fatal governance flaw—the founder's dual-class structure is a known variable, not a new risk. The worst antitrust outcome, a breakup of Chrome or Android, was ruled out in the December 2025 remedies ruling.
+Disqualifiers: none. No sign of financial fraud, no opaque revenue sources, no insolvency risk (net cash USD 140 billion) and no fatal governance flaw—the founder's dual-class structure is a known variable, not a new risk. The worst antitrust outcome, a breakup of Chrome or Android, was ruled out in the December 2025 remedies ruling.
 
-- To verify 1: the slope of cloud growth. Can it stay above 50% in 2027? Watch cloud revenue and backlog in the February 2027 Q4 report (Q3 was RMB 56.1 billion, slightly more than 55% of which is recognised within 24 months).
+- To verify 1: the slope of cloud growth. Can it stay above 50% in 2027? Watch cloud revenue and backlog in the February 2027 Q4 report (Q3 was USD 56.1 billion, slightly more than 55% of which is recognised within 24 months).
 
-- To verify 2: the depreciation curve. Annual depreciation on RMB 200 billion of capex doubles to more than RMB 50 billion in 2027—can the operating margin hold at 28%? Watch the depreciation and amortisation detail in the 10-Q.
+- To verify 2: the depreciation curve. Annual depreciation on USD 200 billion of capex doubles to more than USD 50 billion in 2027—can the operating margin hold at 28%? Watch the depreciation and amortisation detail in the 10-Q.
 
-- To verify 3: when free cash flow turns positive. Q3 was -RMB 9.07 billion, leaving only RMB 19.7 billion over the past 12 months. If full-year 2027 is still negative, the valuation must be recalculated on an asset-heavy utility basis.
+- To verify 3: when free cash flow turns positive. Q3 was -USD 9.07 billion, leaving only USD 19.7 billion over the past 12 months. If full-year 2027 is still negative, the valuation must be recalculated on an asset-heavy utility basis.
 
 - To verify 4: search cannibalising itself. Q3 search +12% (below the consensus of +14%). Two consecutive quarters below 8% would signal that AI answers are eating clicks.
 

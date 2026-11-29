@@ -14,11 +14,11 @@ Source A: Meituan Q3 2026 results announcement (2026/11/27), 2026 interim result
 |---|---|---|---|---|
 | 2026Q3 revenue | RMB 115.56 billion | Financial news flash RMB 115.56 billion | 0.00% | Adopt 1,155.56 |
 | 2026 Q3 net profit | RMB 2.071 billion | News flash: RMB 2.07 billion | 0.05% | Adopt 20.71 |
-| 2026 Q3 adjusted net profit | RMB 1.85 billion | Some terminals: RMB 1.79–1.82 billion | Approximately 1.6%–3.2% | Adopted the announced 18.50; the difference lies in the treatment of SBC and investment fair value |
+| 2026 Q3 adjusted net profit | RMB 1.85 billion | Some terminals: RMB 1.79–1.82 billion | approx. 1.6%–3.2% | Adopted the announced 18.50; the difference lies in the treatment of SBC and investment fair value |
 | R&D expenses | Year-on-year +11.3% | Media: "R&D investment of around RMB 8.6 billion" | Estimated value differs by 0.6% | Use growth rate of +11.3%, mark the absolute amount as "estimated" |
 | Core local commerce operating profit | The announcement does not break this out separately | Broker quick take: about RMB 4.3–4.7 billion | — | Take the ~RMB 4.5 billion midpoint, marked "estimated" |
 | Food delivery order volume share | The company did not disclose. | Goldman Sachs 2026/03: about 51%; our industry estimate for the quarter: about 50% | Timing gap | List both time points; do not average them |
-| Net cash | Cash of RMB 104.7 billion plus short-term wealth management products of RMB 63.6 billion gives RMB 168.3 billion gross | Media/working papers: about RMB 120 billion (net) | About 29% | Use RMB 120 billion for valuation and RMB 168.3 billion for the balance sheet |
+| Net cash | Cash of RMB 104.7 billion plus short-term wealth management products of RMB 63.6 billion gives RMB 168.3 billion gross | Media/working papers: about RMB 120 billion (net) | approx. 29% | Use RMB 120 billion for valuation and RMB 168.3 billion for the balance sheet |
 | Market cap | HKD 67.85 × 6.175 billion shares = HKD 419.0 billion | Market terminal HKD 418.5–419.5 billion | 0.2% | Adopt RMB 419.0 billion |
 
 > Deviation = |A-B|/A; differences within 0.5% are treated as rounding. Adjusted net profit shows the largest deviation, since terminals define "adjusted" differently: the company excludes share-based compensation and fair value changes on investments, while some terminals exclude only share-based compensation, yielding lower figures. Share and net cash figures are non-disclosed and for reference only.

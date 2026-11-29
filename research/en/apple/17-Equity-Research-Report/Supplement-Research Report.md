@@ -19,7 +19,7 @@ FY2026Q3 financials in this 12-chapter report come from company statements dated
 | Diluted EPS (USD) | 7.46 | 9.06 | 10.00 | Share capital 15.0 → 14.7 → 14.4 billion shares |
 | Dividend per share (USD) | 1.04 | 1.08 | 1.12 | 13 consecutive years of growth |
 
-> FY2025 is on an annual-report basis: revenue RMB 416.16 billion, net profit about RMB 112 billion, diluted share count 15 billion. FY2026E is derived from Q3 actuals and Q4 guidance; FY2027E reflects this report's assumptions. Buybacks shrink the share count about −1.9% a year, from 15 billion in FY2025 to 14.7 billion in FY2026E and 14.4 billion in FY2027E. EPS = net profit ÷ the corresponding share count.
+> FY2025 is on an annual-report basis: revenue USD 416.16 billion, net profit about USD 112 billion, diluted share count 15 billion. FY2026E is derived from Q3 actuals and Q4 guidance; FY2027E reflects this report's assumptions. Buybacks shrink the share count about −1.9% a year, from 15 billion in FY2025 to 14.7 billion in FY2026E and 14.4 billion in FY2027E. EPS = net profit ÷ the corresponding share count.
 
 ## Valuation: three scenarios (anchored on FY2027 EPS)
 
@@ -74,13 +74,13 @@ The three layers support each other: hardware provides the entry point (2.3 bill
 
 ## Chapter 4 Financial analysis: record June quarter and peak gross margin
 
-FY2026Q3 revenue RMB 109.42 billion (+16.4%), gross profit RMB 54.77 billion (gross margin 50.1%, +3.6pct), operating profit RMB 35.70 billion (operating margin 32.6%), net income RMB 29.79 billion (net margin 27.2%), diluted EPS USD 2.02 (+28.7%). Every line item hit a record high for the period.
+FY2026Q3 revenue USD 109.42 billion (+16.4%), gross profit USD 54.77 billion (gross margin 50.1%, +3.6pct), operating profit USD 35.70 billion (operating margin 32.6%), net income USD 29.79 billion (net margin 27.2%), diluted EPS USD 2.02 (+28.7%). Every line item hit a record high for the period.
 
 The beat warrants a discount. EPS of USD 2.02 includes USD 0.11 of tariff refunds (about USD 1.6 billion); excluding them, EPS is USD 1.91, up 21.7% YoY and just USD 0.02 above consensus of USD 1.91. Revenue came in 0.5% above consensus, EPS was carried by a one-off and guidance fell below expectations — the combination drove a 7.35% single-day drop after the results.
 
 Gross margin by segment: products 40.1%, services 75.6%. Services were flat YoY; products rose 5.6 points from about 34.5%, of which about 2 points came from tariff refunds, about 2 points from Pro mix and about 1.5 points from fewer promotions. Refunds and promotions are not sustainable, hence guidance of 47%–48% for next quarter.
 
-Cash flow: TTM operating cash flow about RMB 115.00 billion, capex about RMB 12.00 billion, free cash flow about USD 103.00 billion (rough calculation); buybacks about RMB 100.00 billion and dividends about RMB 15.60 billion, together exceeding free cash flow. Net cash fell from over RMB 80.00 billion three years ago to about RMB 30.00 billion.
+Cash flow: TTM operating cash flow about USD 115.00 billion, capex about USD 12.00 billion, free cash flow about USD 103.00 billion (rough calculation); buybacks about USD 100.00 billion and dividends about USD 15.60 billion, together exceeding free cash flow. Net cash fell from over USD 80.00 billion three years ago to about USD 30.00 billion.
 
 Deferred revenue deserves separate attention. Service subscriptions are "cash first, recognition later", and this sits on the liability side. Consecutive growth in deferred revenue is the source of visibility for service revenue; once it declines, new subscriptions are shrinking — an earlier signal than the current-quarter growth rate.
 
@@ -128,7 +128,7 @@ Memory's competitive structure: Samsung, SK hynix and Micron together hold more 
 
 ③ Regulatory breakup (30% probability): The EU DMA and the US Epic case already require opening external payments. A systemic cut in take rate to 15% would trim EPS 6%–8% and the multiple by 5x.
 
-④ Greater China (40% probability): Growth has stepped down for three consecutive quarters (38%→28%→22.4%), with Huawei foldables applying sustained pressure. A revenue drop to RMB 15 billion would shave 3 points off global growth.
+④ Greater China (40% probability): Growth has stepped down for three consecutive quarters (38%→28%→22.4%), with Huawei foldables applying sustained pressure. A revenue drop to USD 15 billion would shave 3 points off global growth.
 
 ⑤ Form-factor shift (20% probability / ten years): If interaction moves from screens to voice and glasses, the iPhone goes from gateway to accessory and the moat needs re-rating of −30%. Also watch FX (a 2.5pct drag next quarter) and rates (interest income on cash).
 
@@ -136,9 +136,9 @@ Geopolitics and tariffs: about 80% of Apple's assembly is in China, with India c
 
 ## Chapter 9 Earnings Forecasts and Key Assumptions
 
-FY2026E revenue RMB 469.0 billion (+12.7%): Q1 about RMB 138.0 billion (+11%), Q2 about RMB 108.7 billion (+14%), Q3 actual RMB 109.417 billion (+16.4%), Q4 about RMB 113.0 billion (+10.3%, midpoint of guidance). Q1/Q2 are derived from YoY growth rates, not company-disclosed figures.
+FY2026E revenue USD 469.0 billion (+12.7%): Q1 about USD 138.0 billion (+11%), Q2 about USD 108.7 billion (+14%), Q3 actual USD 109.417 billion (+16.4%), Q4 about USD 113.0 billion (+10.3%, midpoint of guidance). Q1/Q2 are derived from YoY growth rates, not company-disclosed figures.
 
-FY2026E net profit RMB 133.3 billion and EPS USD 9.06 on 147 billion shares. FY2027E revenue RMB 506.0 billion (+7.9%), net profit RMB 144.4 billion and EPS USD 10.00 on 144 billion shares, with buybacks of about −1.9% per year. Gross margin assumed at 49.0% for FY2026 and 48.0% for FY2027.
+FY2026E net profit USD 133.3 billion and EPS USD 9.06 on 147 billion shares. FY2027E revenue USD 506.0 billion (+7.9%), net profit USD 144.4 billion and EPS USD 10.00 on 144 billion shares, with buybacks of about −1.9% per year. Gross margin assumed at 49.0% for FY2026 and 48.0% for FY2027.
 
 Gross margin is the key variable: each 1-point deviation moves EPS by USD 0.27, versus USD 0.09 for each 1-point deviation in revenue growth. This report therefore lists gross margin as the primary metric to track.
 

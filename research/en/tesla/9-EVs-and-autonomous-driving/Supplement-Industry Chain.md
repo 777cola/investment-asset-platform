@@ -25,7 +25,7 @@ Industry data: global power-battery share and gross margins are from CATL's Q1 2
 
 ## Upstream: lithium prices flatline, resources no longer the bottleneck
 
-Lithium carbonate spiked to RMB 600,000/tonne in 2022; by mid-2026 it trades at RMB 80,000–100,000/tonne. Lithium is no longer scarce, and upstream bargaining power has gone with it. Good news for automakers as battery costs fall; bad news for lithium miners, whose gross margins have slid from 40% to around 15%.
+Lithium carbonate spiked to USD 600,000/tonne in 2022; by mid-2026 it trades at USD 80,000–100,000/tonne. Lithium is no longer scarce, and upstream bargaining power has gone with it. Good news for automakers as battery costs fall; bad news for lithium miners, whose gross margins have slid from 40% to around 15%.
 
 Tesla's response is to build its own capacity: a Texas lithium refinery planned at 30GWh equivalent, plus 10GWh of cathode material and 7GWh of LFP cells in Nevada. The rationale is supply security, not cost savings — ensuring Tesla is not choked off when supply chains tighten. Returns on that capital are modest, however, and a considerable portion of 2026 capex of USD 25 billion goes into these "defensive assets."
 

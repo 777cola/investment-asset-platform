@@ -32,7 +32,7 @@ Data sources: Microsoft FY2026Q4 earnings report and earnings call (2026/07/29);
 | Shareholder returns | FY2026: USD 43 billion in total, comprising about USD 25.8 billion of dividends and about USD 17.2 billion of buybacks | FY2026 | Dividends have grown for consecutive years, while buybacks remain small relative to market cap |
 | Capital expenditure | FY2026 capex of USD 115.9 billion, with FY2027 planned at about USD 175 billion | FY2026–FY2027 | To be verified: returns after 2028 |
 
-> Figures are drawn from public disclosures and press reports. The dividend/buyback split is a rough estimate derived from the RMB 43 billion full-year total and the quarterly dividend level, since the company did not separately disclose the FY2026 buyback amount.
+> Figures are drawn from public disclosures and press reports. The dividend/buyback split is a rough estimate derived from the USD 43 billion full-year total and the quarterly dividend level, since the company did not separately disclose the FY2026 buyback amount.
 
 ## What Nadella got right was not the technology but the charging model.
 

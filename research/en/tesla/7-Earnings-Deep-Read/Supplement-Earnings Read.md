@@ -45,7 +45,7 @@ All figures are from Tesla's 2026Q2 financial report (released after market clos
 | Segment | Revenue (USD million) | Year-on-year | Gross margin | Key notes |
 |---|---|---|---|---|
 | Automotive | 20,516 | +23.1% | 16.9% | Deliveries +25%, average selling price falling; 146 including regulatory credits |
-| Energy generation and storage | 3,139 | +12.6% | 20.4% | Energy storage deployments reached 13.5GWh (+41%), including a RMB 240 million warranty provision |
+| Energy generation and storage | 3,139 | +12.6% | 20.4% | Energy storage deployments reached 13.5GWh (+41%), including a USD 240 million warranty provision |
 | Services and other | 4,581 | +50.4% | Not separately disclosed | Supercharging, insurance, used cars, FSD subscriptions, gross margin expansion |
 | Regulatory credits (included in automotive) | 146 | -66.7% | Close to 100% | 439 in the same period last year, unrecoverable following the policy change |
 
@@ -53,7 +53,7 @@ All figures are from Tesla's 2026Q2 financial report (released after market clos
 
 ## Tier 1 revenue mix: vehicles still dominate, services surprise
 
-Automotive accounted for RMB 20.516 billion of the RMB 28.236 billion total (72.7%), services for RMB 4.581 billion (16.2%) and energy for RMB 3.139 billion (11.1%). Automotive's share slipped from 74% in Q2 2025 to 72.7% — not on weak car sales, but because services grew so fast.
+Automotive accounted for USD 20.516 billion of the USD 28.236 billion total (72.7%), services for USD 4.581 billion (16.2%) and energy for USD 3.139 billion (11.1%). Automotive's share slipped from 74% in Q2 2025 to 72.7% — not on weak car sales, but because services grew so fast.
 
 Services rose 50.4% YoY to a record high, the only segment in this report posting gains in both volume and price. Management attributes this to higher supercharging usage and to insurance and FSD subscription revenue. Strategically this business matters more than it does financially: it is the only evidence that Tesla is shifting from selling hardware to collecting subscription fees. The company discloses neither its gross margin nor the specific FSD amount.
 
@@ -61,25 +61,25 @@ Energy grew just 12.6% YoY, yet deployments rose 41% — unit prices fell by a f
 
 ## Second layer, gross profit and expenses: gross profit held up while expenses collapsed
 
-Gross profit came in at RMB 4.751 billion, a 16.8% gross margin, down just 0.4pp YoY — better than the market feared, given concerns that record deliveries had been bought with steep price cuts. The answer: the cuts were real, but falling per-vehicle manufacturing cost (4680 batteries, single-piece casting, supply-chain localisation) offset most of them.
+Gross profit came in at USD 4.751 billion, a 16.8% gross margin, down just 0.4pp YoY — better than the market feared, given concerns that record deliveries had been bought with steep price cuts. The answer: the cuts were real, but falling per-vehicle manufacturing cost (4680 batteries, single-piece casting, supply-chain localisation) offset most of them.
 
-The real problem is expenses. Operating expenses reached RMB 4.353 billion, up 47% YoY and equal to 92% of gross profit (76% a year earlier). Management cites four drivers: AI R&D, spending on Optimus and Robotaxi, share-based compensation tied to the 2025 pay package, and G&A. Of these, the first three will keep rising.
+The real problem is expenses. Operating expenses reached USD 4.353 billion, up 47% YoY and equal to 92% of gross profit (76% a year earlier). Management cites four drivers: AI R&D, spending on Optimus and Robotaxi, share-based compensation tied to the 2025 pay package, and G&A. Of these, the first three will keep rising.
 
-As a result, operating profit fell from RMB 923 million to RMB 398 million and operating margin from 4.1% to 1.4%. RMB 28.2 billion of revenue generating just RMB 400 million from the core business — a ratio that would be dangerous in any industry.
+As a result, operating profit fell from USD 923 million to USD 398 million and operating margin from 4.1% to 1.4%. USD 28.2 billion of revenue generating just USD 400 million from the core business — a ratio that would be dangerous in any industry.
 
-## Tier 3 profit and one-offs: half of the RMB 1.114 billion net profit is non-operating
+## Tier 3 profit and one-offs: half of the USD 1.114 billion net profit is non-operating
 
-Net profit attributable to shareholders was RMB 1.114 billion, down just 5% YoY—far milder than the -57% decline in operating profit. The gap reflects USD 590 million of other income, including fair value changes on bitcoin holdings and FX gains, neither of which has anything to do with selling cars.
+Net profit attributable to shareholders was USD 1.114 billion, down just 5% YoY—far milder than the -57% decline in operating profit. The gap reflects USD 590 million of other income, including fair value changes on bitcoin holdings and FX gains, neither of which has anything to do with selling cars.
 
-Non-GAAP net profit was RMB 1.153 billion, down 17% YoY—a more honest number, since it strips out some one-off items but not bitcoin or FX. Non-GAAP EPS came in at USD 0.33 against consensus of USD 0.51–0.53, a 35% miss that directly triggered the 4% after-hours share price drop this quarter.
+Non-GAAP net profit was USD 1.153 billion, down 17% YoY—a more honest number, since it strips out some one-off items but not bitcoin or FX. Non-GAAP EPS came in at USD 0.33 against consensus of USD 0.51–0.53, a 35% miss that directly triggered the 4% after-hours share price drop this quarter.
 
-Regulatory credits are another hidden drag, falling from RMB 439 million to RMB 146 million. This revenue carries zero cost and flows straight into gross profit; last year it contributed about 2pp to gross margin, this year only 0.5pp. In other words, even with expenses flat, gross margin falls 1.5pp simply because the credits disappear.
+Regulatory credits are another hidden drag, falling from USD 439 million to USD 146 million. This revenue carries zero cost and flows straight into gross profit; last year it contributed about 2pp to gross margin, this year only 0.5pp. In other words, even with expenses flat, gross margin falls 1.5pp simply because the credits disappear.
 
-## Tier 4 cash flow and balance sheet: operating cash generation of RMB 4.7 billion; capex of RMB 5.8 billion
+## Tier 4 cash flow and balance sheet: operating cash generation of USD 4.7 billion; capex of USD 5.8 billion
 
-Operating cash flow of RMB 4.697 billion, up 85% YoY, was the healthiest number this quarter, driven mainly by delivery growth and inventory drawdown: production of 451,800 vehicles against deliveries of 480,100, a net drawdown of 28,400 vehicles that released working capital.
+Operating cash flow of USD 4.697 billion, up 85% YoY, was the healthiest number this quarter, driven mainly by delivery growth and inventory drawdown: production of 451,800 vehicles against deliveries of 480,100, a net drawdown of 28,400 vehicles that released working capital.
 
-Capex of RMB 5.789 billion, up 142% YoY, left free cash flow at negative RMB 1.092 billion.Management guides full-year capex above USD 25 billion (USD 8.5 billion in 2025) and has lined up borrowing capacity of up to USD 30 billion. With RMB 43.524 billion of cash on hand, there is no near-term solvency pressure, but the "net cash company" label will most likely have to go this year.The balance sheet structure remains healthy: little interest-bearing debt, with liabilities mainly accounts payable and deferred revenue.That means it can absorb one to two years of negative free cash flow, but not three.Before 2028, Robotaxi or Optimus must start contributing cash flow, otherwise the company will need equity financing — and that is the real dilution.
+Capex of USD 5.789 billion, up 142% YoY, left free cash flow at negative USD 1.092 billion.Management guides full-year capex above USD 25 billion (USD 8.5 billion in 2025) and has lined up borrowing capacity of up to USD 30 billion. With USD 43.524 billion of cash on hand, there is no near-term solvency pressure, but the "net cash company" label will most likely have to go this year.The balance sheet structure remains healthy: little interest-bearing debt, with liabilities mainly accounts payable and deferred revenue.That means it can absorb one to two years of negative free cash flow, but not three.Before 2028, Robotaxi or Optimus must start contributing cash flow, otherwise the company will need equity financing — and that is the real dilution.
 
 One more easily overlooked detail:the cash contribution from inventory reduction was roughly USD 1.5–2 billion.Production of 451,800 vehicles against deliveries of 480,100, a net drawdown of 28,400 vehicles — this destocking flattered operating cash flow considerably. If Q3 returns to the normal pattern of production slightly above deliveries, that cash contribution disappears,and operating cash flow could fall back to around USD 3 billion.
 

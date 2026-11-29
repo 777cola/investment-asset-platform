@@ -6,7 +6,7 @@
 
 ## Notes
 
-This module applies Duan Yongping's publicly stated investment logic — don't invest in what you don't understand, differentiation, margin of safety, either don't buy or buy enough — and is not his own view. The financials cited tie to the underlying model: 2026Q2 revenue of RMB 11.536 billion, gross margin of 56.0%, data center revenue of RMB 6.718 billion, a 2027 EPS target of USD 20 and a current price of USD 483.36.
+This module applies Duan Yongping's publicly stated investment logic — don't invest in what you don't understand, differentiation, margin of safety, either don't buy or buy enough — and is not his own view. The financials cited tie to the underlying model: 2026Q2 revenue of USD 11.536 billion, gross margin of 56.0%, data center revenue of USD 6.718 billion, a 2027 EPS target of USD 20 and a current price of USD 483.36.
 
 ## Six questions at a glance
 

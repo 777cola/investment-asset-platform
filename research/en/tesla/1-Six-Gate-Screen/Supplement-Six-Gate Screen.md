@@ -13,10 +13,10 @@ The six-gate score and verdict follow the working paper "Tesla 2026-07-22 Six-Ga
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
 | Gate one: circle of competence | Through | 8/10 | Selling cars, storage, software and capacity: the car maths works, Robotaxi unit economics don't |
-| Stage two: a good business | Narrowly passed | 6/10 | Auto gross margin 16.9%, operating margin 1.4%; quarterly capex of RMB 5.79 billion exceeds operating cash flow |
+| Stage two: a good business | Narrowly passed | 6/10 | Auto gross margin 16.9%, operating margin 1.4%; quarterly capex of USD 5.79 billion exceeds operating cash flow |
 | Stage three: the moat | Through | 8/10 | Brand, 70,000 superchargers, vertical integration and the FSD data loop — but the price war is eroding the brand, and the supercharger network is now open |
 | Stage four: management | Questionable | 6/10 | Musk's USD 1 trillion pay package locks in ten years; attention split across xAI, SpaceX and politics |
-| Gate 5: Margin of safety | Fail | 2/10 | Auto, energy storage and net cash together support at most RMB 570 billion against a market cap of RMB 1.48 trillion, leaving 62% as optionality |
+| Gate 5: Margin of safety | Fail | 2/10 | Auto, energy storage and net cash together support at most USD 570 billion against a market cap of USD 1.48 trillion, leaving 62% as optionality |
 | Level six: discipline | Does not pass | 3/10 | The buy case rests on the Robotaxi and Optimus timelines, both narrative-driven and unverifiable |
 | Comprehensive | Fails to pass | 33/60 | Added to the watchlist; awaiting a pullback below USD 300 or separate disclosure of FSD revenue |
 
@@ -72,9 +72,9 @@ The verifiable metrics are in fact clear: whether FSD revenue is broken out sepa
 
 ## Veto items and items to be verified
 
-Two veto items: margin of safety and discipline. The first is a price issue—an operating business worth RMB 570 billion against a market cap of RMB 1.48 trillion. The second is a method issue—using businesses that have yet to materialise to justify the current price. Both point to the same action: do not buy. Four items to verify:- The number of cities where Robotaxi operates without safety drivers, and weekly trips. The earnings report cites only "seven major metropolitan areas," while Waymo covered 10 cities at 50.0 thousand trips per week over the same period—that gap anchors the valuation.
+Two veto items: margin of safety and discipline. The first is a price issue—an operating business worth USD 570 billion against a market cap of USD 1.48 trillion. The second is a method issue—using businesses that have yet to materialise to justify the current price. Both point to the same action: do not buy. Four items to verify:- The number of cities where Robotaxi operates without safety drivers, and weekly trips. The earnings report cites only "seven major metropolitan areas," while Waymo covered 10 cities at 50.0 thousand trips per week over the same period—that gap anchors the valuation.
 
-- Whether FSD revenue is separately disclosed in the financial statements. As long as it stays buried in the RMB 4.58 billion of "services and other," the value of the option cannot be verified.
+- Whether FSD revenue is separately disclosed in the financial statements. As long as it stays buried in the USD 4.58 billion of "services and other," the value of the option cannot be verified.
 
 - Whether the energy storage segment's gross margin can return above 25%. The 20.4% includes a one-time warranty provision, but also a permanent factor: the disappearance of tariff benefits.
 

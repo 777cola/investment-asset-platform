@@ -2,7 +2,7 @@
 
 - Research date：2026/11/23
 - Price：63.55 HKD
-- Market cap：About HKD 168 billion (roughly USD 21.5 billion)
+- Market cap：approx. HKD 168 billion (roughly USD 21.5 billion)
 
 ## Notes
 
@@ -12,7 +12,7 @@ Peer data are rough order-of-magnitude estimates, not checked against each compa
 
 | The company | Market cap scale | Latest quarterly revenue growth | Gross margin magnitude | PE magnitude | ROE magnitude | This round of drawdown | Conclusion |
 |---|---|---|---|---|---|---|---|
-| Baidu | About HKD 168 billion | -1.1% | 35% | 19.7x (distorted) | Approximately 2% | -60% | Final selection (watchlist) |
+| Baidu | approx. HKD 168 billion | -1.1% | 35% | 19.7x (distorted) | approx. 2% | -60% | Final selection (watchlist) |
 | Alibaba | Trillion-HKD scale | Single-digit growth | Around 40% | Low-to-mid teens | Double-digit | -20% or more | Out: cloud re-rating already priced in |
 | Tencent | At the HKD 3 trillion level | Double-digit growth | Around 45% | Around twenty times | Around 20% | -30% or more | Out: valuation is not cheap |
 | Kuaishou | Hundreds of HKD billion | Double-digit growth | Around 50% | Low-to-mid teens | Double-digit | Sharp drawdown | Out: no proprietary compute |

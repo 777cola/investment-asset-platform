@@ -39,7 +39,7 @@ Financial data sources: company 2026Q1 report (2026/04/22: revenue KRW 52.5763tr
 | Metric | 2026Q1 | 2025Q4 | Interpretation |
 |---|---|---|---|
 | Operating cash flow (rough estimate) | approx. 28 | approx. 16 | Net profit + D&A − working capital absorbed, rough calculation |
-| Capital expenditure (rough estimate) | approx. 10 | approx. 7 | Spreading the full-year RMB 38–40 trillion evenly across four quarters |
+| Capital expenditure (rough estimate) | approx. 10 | approx. 7 | Spreading the full-year KRW 38–40 trillion evenly across four quarters |
 | Free cash flow | 18.67 | 9.00 | Expanding capacity while still generating substantial cash |
 | Net cash (rough estimate) | approx. 58 | approx. 40 | Turned net cash positive in 2025, rising to about 95 after the July ADR |
 | Inventory (trend) | Rising | Rising | In price upcycles inventory is carried at cost, so book value appreciation lags market price |
@@ -55,7 +55,7 @@ The key to the mix shift is not the ratio but capacity allocation: management ex
 
 ## Second layer: gross margin at 79%, no upside left in that number
 
-A 79% gross margin means materials, labour, depreciation and electricity together absorb only RMB 21 of every RMB 100 of revenue. Memory's historical gross margin peak was around 55%; this cycle has gone straight to 79%, driven by two factors in combination: the structural premium on HBM (unit price roughly 3x) and a broad shortage of commodity DRAM.
+A 79% gross margin means materials, labour, depreciation and electricity together absorb only KRW 21 of every KRW 100 of revenue. Memory's historical gross margin peak was around 55%; this cycle has gone straight to 79%, driven by two factors in combination: the structural premium on HBM (unit price roughly 3x) and a broad shortage of commodity DRAM.
 
 Is there room to go higher? Almost none. Wafer cost is rigid, and a further 10% price increase would lift gross margin only to 81%. To the downside, a 30% price decline would push gross margin below 65% and halve operating profit. The significance of 79% is not "it can go higher" but "it can only go lower".
 
@@ -71,11 +71,11 @@ Net profit of KRW 40.35 trillion is KRW 2.7 trillion above operating profit, the
 
 ## Tier four: cash flow tracks profit, though it will thin in 2H
 
-Single-quarter free cash flow was RMB 1.867 trillion, up 582% YoY. Capex this quarter came to only about RMB 1 trillion (rough estimate); the full-year pace of RMB 3.8–4.0 trillion implies RMB 1.0–1.1 trillion per quarter over the next three quarters, which would compress free cash flow to around RMB 1 trillion.
+Single-quarter free cash flow was KRW 1.867 trillion, up 582% YoY. Capex this quarter came to only about KRW 1 trillion (rough estimate); the full-year pace of KRW 3.8–4.0 trillion implies KRW 1.0–1.1 trillion per quarter over the next three quarters, which would compress free cash flow to around KRW 1 trillion.
 
-The balance sheet holds no hidden concerns: the company turned net cash in 2025, with net cash of about RMB 5.8 trillion in 2026Q1 (rough estimate), rising to around RMB 9.5 trillion after the USD 26.5 billion ADR raise in July, equivalent to 7% of market cap. Inventory and receivables are both rising, but that is normal in a price upcycle—inventory is carried at cost, so market-price gains are not yet reflected on the books, effectively concealing part of profit.
+The balance sheet holds no hidden concerns: the company turned net cash in 2025, with net cash of about KRW 5.8 trillion in 2026Q1 (rough estimate), rising to around KRW 9.5 trillion after the USD 26.5 billion ADR raise in July, equivalent to 7% of market cap. Inventory and receivables are both rising, but that is normal in a price upcycle—inventory is carried at cost, so market-price gains are not yet reflected on the books, effectively concealing part of profit.
 
-The real risk is not cash-flow quality but cash-flow sustainability: a substantial portion of this quarter's RMB 2.8 trillion in operating cash flow is "passive working-capital appreciation from price increases," not volume growth. Volumes did not grow while cash flow surged; money of this kind reverses the moment the cycle turns.
+The real risk is not cash-flow quality but cash-flow sustainability: a substantial portion of this quarter's KRW 2.8 trillion in operating cash flow is "passive working-capital appreciation from price increases," not volume growth. Volumes did not grow while cash flow surged; money of this kind reverses the moment the cycle turns.
 
 ## Three accounting details beyond the four layers
 

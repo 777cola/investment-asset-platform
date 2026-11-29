@@ -12,7 +12,7 @@ This module poses hypothetical questions on Oracle framed around the investment 
 
 Answer: Half good, half bad — and the good half is shrinking. The database is a good business: customers can't switch out, gross margin is 90%, and they accept price increases. That is classic differentiation. OCI is not: customers shop on price and go with whoever is cheaper, so you have to keep investing to retain them. What makes a good business? One that grows on its own without you putting money in. Oracle's current business does not grow unless money is spent.
 
-Some will point to its RMB 664 billion order book. Orders are orders; business is business. Orders must be fulfilled through data centers, data centers must be built with borrowed money, and borrowed money must be repaid. If a business needs to keep borrowing to turn orders into revenue, its profits do not fully belong to shareholders.
+Some will point to its USD 664 billion order book. Orders are orders; business is business. Orders must be fulfilled through data centers, data centers must be built with borrowed money, and borrowed money must be repaid. If a business needs to keep borrowing to turn orders into revenue, its profits do not fully belong to shareholders.
 
 ## Q: Will it still be around in ten years?
 
@@ -49,7 +49,7 @@ My approach is simple: stay away, watch, and let it prove itself. The market is 
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
 - Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Gelonghui, "Record USD 664 billion order book, yet cash flow swings to a USD 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
 - iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

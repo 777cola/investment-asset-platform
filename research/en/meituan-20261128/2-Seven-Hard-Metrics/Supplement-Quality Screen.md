@@ -15,7 +15,7 @@ Basis: ROE = net profit attributable to shareholders / parent equity at period e
 | ROE | Net loss of RMB 2.60 billion in the first three quarters of 2026; full-year figure remains negative (RMB -23.355 billion in 2025) | ≥15% | However |
 | Gross margin | 34.7% (Q3E); 33.5% in Q2 2026; c.33% for full-year 2025 | ≥30% and stable | Through |
 | Net margin | Q3 alone 1.8%; first three quarters combined -0.8% | ≥8% | However |
-| Revenue growth | Q3 +21.6%（Q2 +14.4%、Q1 +9.2%） | ≥10% | Through |
+| Revenue growth | Q3 +21.6% (Q2 +14.4%, Q1 +9.2%)  | ≥10% | Through |
 | Operating cash flow/net profit | Q2 was 4.5x; Q3 on the same basis is estimated at over 4x | ≥1.0 | Through |
 | Interest-bearing debt/equity | Net cash of roughly RMB 120 billion, comprising RMB 104.7 billion of cash and RMB 63.6 billion of short-term wealth management products (RMB 168.3 billion gross) | ≤50% | Passed |
 | Free cash flow | Negative in 2025, with operating cash flow of -RMB 13.82 billion, turning positive in 2026Q1-Q3E | Positive for 3 consecutive years | Narrowly passed |

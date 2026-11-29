@@ -15,7 +15,7 @@ Data sources: Microsoft FY2026Q4 earnings and earnings call (2026/07/29); Shangh
 | Early May 2026 | All four major North American cloud providers are raising 2026 capex | The sector rallied early before flattening out, leaving Microsoft without a clear excess return | Industry signal (real, but already priced in) |
 | Early June 2026 | DRAM contract prices up 60%–70% and NAND up over 100%, pushing server costs higher | Microsoft flat, memory stocks surge | Cost signal (real, ignored by the market) |
 | Late June 2026 | EU advances probe into cloud licensing terms, demands remedy proposals | Small single-day decline, recovered within two days | Noise (predictable, recurring cost) |
-| After market close on 2026/07/29 | FY2026Q4 results: revenue RMB 90.01 billion, +17.8%; Azure +43%; RPO RMB 678 billion | Up about 16% after hours | Signal (genuine, changes valuation) |
+| After market close on 2026/07/29 | FY2026Q4 results: revenue USD 90.01 billion, +17.8%; Azure +43%; RPO USD 678 billion | Up about 16% after hours | Signal (genuine, changes valuation) |
 | 2026/07/30 | Gapped up at the open and closed at about USD 451 | +16% | Signal delivered, but priced in |
 | 2026/07/30–31 | Citi raised its target to USD 600 and Goldman Sachs to USD 640, implying an average of about 561 | Closed at USD 464.72 on 7/31, +3.02% | Sentiment (follow-through, not new information) |
 
@@ -29,7 +29,7 @@ The market overlooked the most informative item: DRAM up 60%–70%, NAND up more
 
 ## Phase two (July 29): one day overturned every assumption
 
-Three figures from the earnings release settle every prior doubt: Azure accelerated from 40% to 43%, guidance for next quarter is 45%, and RPO reached RMB 678 billion, up 84% YoY (still up 25% excluding OpenAI). The market had worried that AI revenue was simply money moving from one pocket to another; this quarter's orders from non-OpenAI customers prove otherwise.
+Three figures from the earnings release settle every prior doubt: Azure accelerated from 40% to 43%, guidance for next quarter is 45%, and RPO reached USD 678 billion, up 84% YoY (still up 25% excluding OpenAI). The market had worried that AI revenue was simply money moving from one pocket to another; this quarter's orders from non-OpenAI customers prove otherwise.
 
 The stock rose 16% after hours, then gapped up the next day and closed at USD 451. The reaction is reasonable—not sentiment, but a change in the denominator of the valuation model: the market had expected FY2027 EPS of about USD 19, and after the report that was broadly raised above USD 20. At the same 23x multiple, the price should rise 5%–8%; add a lower risk premium, and 16% is not excessive.
 

@@ -6,11 +6,11 @@
 
 ## Notes
 
-Text-only copy. Three visuals recommended: Q1 income statement screenshot; share price chart, RMB 2.919 million to RMB 1.816 million; HBM market share pie chart. Data sources as per main text.
+Text-only copy. Three visuals recommended: Q1 income statement screenshot; share price chart, KRW 2.919 million to KRW 1.816 million; HBM market share pie chart. Data sources as per main text.
 
 ## Title and lead-in
 
-Alternative headlines: ① "RMB 3.76 trillion profit in a single quarter, stock down 38%: the two faces of the memory king" ② "Profit at a record high, market cap down RMB 78 trillion: what happened to this company" ③ "The whole world is scrambling for its memory, yet its stock is crashing"
+Alternative headlines: ① "KRW 3.76 trillion profit in a single quarter, stock down 38%: the two faces of the memory king" ② "Profit at a record high, market cap down KRW 78 trillion: what happened to this company" ③ "The whole world is scrambling for its memory, yet its stock is crashing"
 
 Lead: On July 27, 2026, SK hynix closed at KRW 1.816 million, down 37.8% from its high five weeks earlier. Yet the company had just reported the strongest quarterly results in its history: operating profit of KRW 37.61 trillion for the quarter, an operating margin of 71.5%. Both happened at once, and they do not contradict each other. Understand this contradiction and you understand cyclical stocks.
 

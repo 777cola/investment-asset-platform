@@ -6,14 +6,14 @@
 
 ## Notes
 
-All five pages in this module draw on the 2026Q2 earnings report (2026/07/22) and public industry data. The four perspectives are written independently; in consolidating them, the Team Lead values the business by segment: automotive RMB 450 billion, energy storage RMB 80 billion, net cash RMB 40 billion, options RMB 910 billion (RMB 1.48 trillion in total).
+All five pages in this module draw on the 2026Q2 earnings report (2026/07/22) and public industry data. The four perspectives are written independently; in consolidating them, the Team Lead values the business by segment: automotive USD 450 billion, energy storage USD 80 billion, net cash USD 40 billion, options USD 910 billion (USD 1.48 trillion in total).
 
 ## Comparison of conclusions from four perspectives
 
 | Perspective | Key findings | Conclusion | Contribution to rating |
 |---|---|---|---|
 | Business (Duan Yongping) | Net profit per vehicle is USD 2,320, of which vehicle manufacturing contributes only about USD 900 | You can read the cars, but not the capacity | Not rated Buy |
-| Financials (Buffett) | Operating margin 1.4%, ROIC about 2%, FCF -RMB 1.09 billion | No margin of safety | Not rated Buy |
+| Financials (Buffett) | Operating margin 1.4%, ROIC about 2%, FCF -USD 1.09 billion | No margin of safety | Not rated Buy |
 | Industry (Munger) | Overcapacity in complete vehicles; intelligent driving still immature; energy storage expanding but under price pressure | Three clocks counted as one | Not rated Buy |
 | Risk (Li Lu) | FSD regulation and key-person dependence are thesis-level risks | Do not take exposure at this price | Not rated Buy |
 

@@ -14,7 +14,7 @@ This article follows a Duan Yongping Q&A format; the views expressed are inferen
 |---|---|---|
 | Is this a good business? | Very good | 75% gross margin, 8.7% expense ratio, customers queue up and pay upfront |
 | Will it still be around in ten years? | Most likely yes, but the form will change | Compute demand remains intact, but the model may shift from "selling GPUs" to "selling racks + collecting rent" |
-| Can you understand it? | The core business is understandable; the off-balance-sheet items are not | RMB 108.5 billion guarantee has only a cap, no structure |
+| Can you understand it? | The core business is understandable; the off-balance-sheet items are not | USD 108.5 billion guarantee has only a cap, no structure |
 | At what price to buy | Below USD 180 | At 12x FY2028, no need to believe the guidance |
 | What is there to fear most? | Customers have no money. | 1/4 FY27 revenue hinges on balance-sheet support |
 | How should the position be sized? | 5%, cap 8% | A good company with unquantifiable off-balance-sheet exposure warrants only a limited position |
@@ -55,7 +55,7 @@ My principle: what I do not understand does not count toward value, and then I a
 
 Answer: below USD 180.
 
-Where does that number come from? FY2028 EPS of USD 14.61 (on revenue of RMB 641.3 billion and a 55% net margin), and USD 180 corresponds to 12.3x. Buying a company whose growth may fall from 70% to 20% at 12x means you don't lose even if guidance is cut by 30%.
+Where does that number come from? FY2028 EPS of USD 14.61 (on revenue of USD 641.3 billion and a 55% net margin), and USD 180 corresponds to 12.3x. Buying a company whose growth may fall from 70% to 20% at 12x means you don't lose even if guidance is cut by 30%.
 
 Another approach: FY2027 free cash flow of about USD 140 billion; USD 180 implies a market cap of USD 4.34 trillion, or 31x; if FY2028 free cash flow doubles to USD 280 billion, that is 15.5x. Both measures sit in the "not expensive" range.
 

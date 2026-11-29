@@ -2,7 +2,7 @@
 
 - Research date：2026/11/09
 - Price：1411.95 USD
-- Market cap：About USD 1.33 trillion
+- Market cap：approx. USD 1.33 trillion
 
 ## Notes
 
@@ -12,9 +12,9 @@ Assumptions tie to the valuation model herein: bear case 33 / base case 42 / bul
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| ① Tirzepatide full-year 2026 sales ≥ USD 60 billion | First three quarters: RMB 43.77bn; Q4 needs over RMB 16.2bn (Q3: RMB 16.08bn) | Q4 single quarter ≥ USD 16.2 billion | In orbit (slightly tight) |
-| ② Foundayo 2027 revenue ≥ USD 4 billion | Q3 came in at just RMB 184 million — RMB 740 million annualised — and sell-side has already cut its 2026 forecast from RMB 3 billion to RMB 1.3 billion | Quarterly ≥ USD 1 billion | Severe deviation |
-| ③ 2027 revenue growth ≥18% (revenue ≥ RMB 107.5 billion) | Management described 2027 only as "strong", without providing figures | 2027 guidance (expected February 2027) | To be verified |
+| ① Tirzepatide full-year 2026 sales ≥ USD 60 billion | First three quarters: USD 43.77bn; Q4 needs over USD 16.2bn (Q3: USD 16.08bn) | Q4 single quarter ≥ USD 16.2 billion | In orbit (slightly tight) |
+| ② Foundayo 2027 revenue ≥ USD 4 billion | Q3 came in at just USD 184 million — USD 740 million annualised — and sell-side has already cut its 2026 forecast from USD 3 billion to USD 1.3 billion | Quarterly ≥ USD 1 billion | Severe deviation |
+| ③ 2027 revenue growth ≥18% (revenue ≥ USD 107.5 billion) | Management described 2027 only as "strong", without providing figures | 2027 guidance (expected February 2027) | To be verified |
 | ④ Non-GAAP gross margin ≥82% in 2027 | Q3 84.4%, up 0.8pct YoY; overseas share rose to 38% | Quarterly gross margin QoQ | In orbit |
 | ⑤ Actual US selling price annual decline ≤10% | Q3 US -7%, overseas -29% | Quarterly US real selling price | In orbit (slightly tight) |
 | ⑥ Retatrutide to file for marketing approval in Q1 2027 | Phase III TRIUMPH-2 data show 20.8% weight loss at 80 weeks, and the company has disclosed filing plans | Filing acceptance announcement | In orbit |

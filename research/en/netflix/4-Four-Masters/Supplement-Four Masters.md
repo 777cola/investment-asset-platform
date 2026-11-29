@@ -40,7 +40,7 @@ Munger would not ask "how high can it go"; he would ask "under what circumstance
 
 - Revenue growth falls below 8% in 2027, and the market de-rates the stock to 14–15x. This is not a low-probability event—Q3 was already 11.8%, and advertising guidance was cut again.
 
-- Advertising fails to become a second growth curve within two years, with RMB 2.7 billion stalled in place. This is already happening, but because advertising is only 5.3% of revenue, it weighs on the valuation, not on profit.
+- Advertising fails to become a second growth curve within two years, with USD 2.7 billion stalled in place. This is already happening, but because advertising is only 5.3% of revenue, it weighs on the valuation, not on profit.
 
 - Content costs resume rising, with sports live rights (NFL, boxing) and top-tier series pushing the operating margin back down to 28%. This is the most dangerous trigger because it hits both profit and the narrative at once.
 

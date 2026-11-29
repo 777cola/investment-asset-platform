@@ -6,7 +6,7 @@
 
 ## Notes
 
-This is a full brokerage-format research report built on a 12-chapter structure. All financial figures are sourced in the appendix to Chapter 12. The 2026E/2027E figures are sell-side model estimates, not company guidance; 2025 revenue and net profit are derived from the first three quarters' YoY growth rate and EPS and are labelled "derived/rough calculation". The RMB 280 target price corresponds to the neutral scenario and does not constitute investment advice. Report date 2026/10/19; no information after that date is used.
+This is a full brokerage-format research report built on a 12-chapter structure. All financial figures are sourced in the appendix to Chapter 12. The 2026E/2027E figures are sell-side model estimates, not company guidance; 2025 revenue and net profit are derived from the first three quarters' YoY growth rate and EPS and are labelled "derived/rough calculation". The TWD 280 target price corresponds to the neutral scenario and does not constitute investment advice. Report date 2026/10/19; no information after that date is used.
 
 ## Financial summary (TWD billion)
 
@@ -16,20 +16,20 @@ This is a full brokerage-format research report built on a 12-chapter structure.
 | Gross margin | approx. 6.2% | 6.1% | 6.2% |
 | Operating margin | approx. 3.4% | 3.8% | 3.9% |
 | Net profit after tax (attributable to shareholders) | approx. 1,676 (rough estimate) | approx. 2,680 (rough estimate) | approx. 3,160 (rough estimate) |
-| EPS (RMB) | 12.09 | 19.06 | 22.50 |
-| PE (current price RMB 239.5) | 19.8x | 12.6x | 10.6x |
+| EPS (TWD) | 12.09 | 19.06 | 22.50 |
+| PE (current price TWD 239.5) | 19.8x | 12.6x | 10.6x |
 
-> 2025 EPS of RMB 12.09, 2026E of RMB 19.06 and 2027E of RMB 22.50 come from foreign-broker models (Goldman Sachs, 2026/06/02; another foreign broker, 2026/07/20), not company guidance. We back-solve 2025 revenue and net profit from first-three-quarter 2026 YoY growth rates and EPS; 2026E/2027E revenue and net profit are rough estimates of EPS × approximately 14.06 billion shares. P/E is the current price against EPS for each year.
+> 2025 EPS of TWD 12.09, 2026E of TWD 19.06 and 2027E of TWD 22.50 come from foreign-broker models (Goldman Sachs, 2026/06/02; another foreign broker, 2026/07/20), not company guidance. We back-solve 2025 revenue and net profit from first-three-quarter 2026 YoY growth rates and EPS; 2026E/2027E revenue and net profit are rough estimates of EPS × approximately 14.06 billion shares. P/E is the current price against EPS for each year.
 
 ## Three-scenario valuation
 
 | Scenario | 2027E EPS | PE | Target price | Relative to the current price |
 |---|---|---|---|---|
 | Pessimistic | 15.0 yuan | 10x | NT$160 | -33% |
-| Neutral | RMB 22.5 | 12.5x | NT$280 | +17% |
-| Optimistic | RMB 25.3 | 15x | NT$380 | +59% |
+| Neutral | TWD 22.5 | 12.5x | NT$280 | +17% |
+| Optimistic | TWD 25.3 | 15x | NT$380 | +59% |
 
-> EPS comes from foreign-broker models. The pessimistic case, cut to RMB 15, assumes slower cloud-provider capex and is a framework assumption. The P/E range references Foxconn's 8–15x mid-point over the past decade. Target price is on a 12-month horizon.
+> EPS comes from foreign-broker models. The pessimistic case, cut to TWD 15, assumes slower cloud-provider capex and is a framework assumption. The P/E range references Foxconn's 8–15x mid-point over the past decade. Target price is on a 12-month horizon.
 
 ## Chapter 1 Company Overview
 
@@ -113,11 +113,11 @@ Quarterly breakdown: Q3 revenue of 3,026.9 billion has been announced; at a 2.37
 
 ## Chapter 10 Valuation
 
-Three scenarios: bear RMB 160 (EPS RMB 15 × 10x), base RMB 280 (RMB 22.5 × 12.5x), bull RMB 380 (RMB 25.3 × 15x). Probabilities 40%/45%/15%, weighted RMB 247, +3.1% versus the current price of RMB 239.5.
+Three scenarios: bear TWD 160 (EPS TWD 15 × 10x), base TWD 280 (TWD 22.5 × 12.5x), bull TWD 380 (TWD 25.3 × 15x). Probabilities 40%/45%/15%, weighted TWD 247, +3.1% versus the current price of TWD 239.5.
 
 Cross-sectionally, 12.6x 2026E P/E is below Quanta's 18x, Wiwynn's 20x and Wistron's 15x, but above Compal's 10x. The discount reflects thin margins and high cyclicality, not a market error. At 1.5x, PB sits mid-range versus the 1.2–1.8x historical band, not at the bottom. Valuation is fair and offers no margin of safety.
 
-PB and dividend views agree. The current price implies about 1.5x PB against a 1.2–1.8x historical range and a median of about 1.45x, so the stock trades slightly above the median. The payout ratio is about 55%, and RMB 239.5 implies a yield below 3%, under the 4%–5% on Taiwan high-dividend names. Valuation is fair, neither cheap nor expensive, with no margin of safety.
+PB and dividend views agree. The current price implies about 1.5x PB against a 1.2–1.8x historical range and a median of about 1.45x, so the stock trades slightly above the median. The payout ratio is about 55%, and TWD 239.5 implies a yield below 3%, under the 4%–5% on Taiwan high-dividend names. Valuation is fair, neither cheap nor expensive, with no margin of safety.
 
 History gives the reference point: before the AI rally began in 2021, Hon Hai's P/E held at 9–11x for a long stretch; after AI servers became the main theme in 2024, it re-rated to 12–14x. The current 12.6x sits at the midpoint of this post-re-rating range: the "AI premium" is already priced in, and further multiple expansion requires gross margin, not revenue.
 
@@ -127,13 +127,13 @@ For buyers, watch PB: below 1.15x, asset protection starts to appear; above 1.5x
 
 ## Chapter 11 Investment Recommendations
 
-Initiate at Watch, 12-month target price RMB 280 (base case): +17% upside versus -33% downside; risk/reward is unattractive. Do not build a position at RMB 239.5.
+Initiate at Watch, 12-month target price TWD 280 (base case): +17% upside versus -33% downside; risk/reward is unattractive. Do not build a position at TWD 239.5.
 
-Two buy triggers: ① share price ≤ RMB 180 (10x 2027E EPS of RMB 18, PB about 1.15x); ② gross margin ≥6.5% for two consecutive quarters (denominator revised up, base-case EPS rises to RMB 26). Reduce/avoid triggers: gross margin
+Two buy triggers: ① share price ≤ TWD 180 (10x 2027E EPS of TWD 18, PB about 1.15x); ② gross margin ≥6.5% for two consecutive quarters (denominator revised up, base-case EPS rises to TWD 26). Reduce/avoid triggers: gross margin
 
 At the portfolio level, do not hold alongside TSMC and Quanta — correlation above 0.8 means it is the same bet.
 
-Position sizing: 0% at the current price, 1%–2% at RMB 180, 3%–4% at RMB 160; if gross margin reaches 6.5% for two consecutive quarters, build 1% first without waiting for the price. Hon Hai's daily return correlation with TSMC, Quanta and Wistron is above 0.8; do not hold it simultaneously with these names, otherwise you are leveraging the same risk factor. Stop-loss is structural, not price-based: clear the position if gross margin is <5.8% for two quarters.
+Position sizing: 0% at the current price, 1%–2% at TWD 180, 3%–4% at TWD 160; if gross margin reaches 6.5% for two consecutive quarters, build 1% first without waiting for the price. Hon Hai's daily return correlation with TSMC, Quanta and Wistron is above 0.8; do not hold it simultaneously with these names, otherwise you are leveraging the same risk factor. Stop-loss is structural, not price-based: clear the position if gross margin is <5.8% for two quarters.
 
 ## Chapter 12 Appendix: Data Sources and Definitions
 

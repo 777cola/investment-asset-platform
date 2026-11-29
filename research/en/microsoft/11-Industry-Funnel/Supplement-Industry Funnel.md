@@ -53,7 +53,7 @@ But one thing must be clear: this is not "Microsoft is better than Alphabet," it
 
 ## Why it: three sentences
 
-First: it is the only company collecting two taxes at once — compute (Azure, RMB 214 billion/year) and seats (M365 + Copilot). Companies with a single revenue source deserve a valuation discount; those with two do not.
+First: it is the only company collecting two taxes at once — compute (Azure, USD 214 billion/year) and seats (M365 + Copilot). Companies with a single revenue source deserve a valuation discount; those with two do not.
 
 Second: its customers cannot leave. A switching-cost score of 9 is the highest among the six — not a technological advantage but an advantage of time: two decades of enterprise IT inertia.
 

@@ -50,7 +50,7 @@ The Karp compensation package approved in 2024 caps out at about USD 1.1 billion
 
 Look closely, though, at what it locks onto. The milestones are set on share price, not revenue, profit or ROIC. Management's incentive is therefore tied directly to market cap, not to value creation. At 74x price-to-sales, the two can diverge for a long time.
 
-Now look at equity incentives across the workforce: RMB 265 million in a single quarter, 13.7% of revenue. That hands shareholders' money to employees at a scale exceeding USD 1 billion a year. For a company with net profit of RMB 326 million (TTM), it is equivalent to transferring a third of "profit" out in the form of stock. It does not show up in cash flow; it shows up in share count — 2% a year.
+Now look at equity incentives across the workforce: USD 265 million in a single quarter, 13.7% of revenue. That hands shareholders' money to employees at a scale exceeding USD 1 billion a year. For a company with net profit of USD 326 million (TTM), it is equivalent to transferring a third of "profit" out in the form of stock. It does not show up in cash flow; it shows up in share count — 2% a year.
 
 ## Sources
 

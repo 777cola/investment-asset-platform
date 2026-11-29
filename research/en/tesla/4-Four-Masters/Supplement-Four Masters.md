@@ -58,9 +58,9 @@ The real inflection point is not the share price but the structure of the financ
 
 ## Our weighted valuation sits below the working paper, a point of disagreement worth flagging
 
-The working paper assigns USD 380 under the base case, implying option value of about RMB 930 billion. Probability-weighting that option — 0 in the bear case, RMB 600 billion in the base case and RMB 1.6 trillion in the bull case, at weights of 25/50/25 — gives RMB 700 billion, which together with RMB 570 billion for the core business totals RMB 1,270 billion, or USD 321 per share.
+The working paper assigns USD 380 under the base case, implying option value of about USD 930 billion. Probability-weighting that option — 0 in the bear case, USD 600 billion in the base case and USD 1.6 trillion in the bull case, at weights of 25/50/25 — gives USD 700 billion, which together with USD 570 billion for the core business totals USD 1,270 billion, or USD 321 per share.
 
-The USD 59 (15%) gap sits not in the core business but in the option: the working paper's base case implies Robotaxi is worth RMB 930 billion once it begins charging on a small scale in 2027; we put that probability at only 50%. Waymo has run for eight years across 10 cities at 500,000 rides a week and still has not disclosed per-vehicle profitability — evidence that this business pays off more slowly than the story suggests.
+The USD 59 (15%) gap sits not in the core business but in the option: the working paper's base case implies Robotaxi is worth USD 930 billion once it begins charging on a small scale in 2027; we put that probability at only 50%. Waymo has run for eight years across 10 cities at 500,000 rides a week and still has not disclosed per-vehicle profitability — evidence that this business pays off more slowly than the story suggests.
 
 Approach: keep the working paper's USD 380 as the published target price (consistent with the rating and conclusion), but use USD 321 in internal odds calculations. Both point to the same action — do not buy at the current price. The disagreement does not change the conclusion, only the anchor for "fair value".
 

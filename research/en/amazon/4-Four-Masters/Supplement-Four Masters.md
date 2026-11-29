@@ -23,7 +23,7 @@ Valuation: our 2027 EPS is an in-house estimate, not company guidance (base TTM 
 | Master | Core question | The Company's answer | Ruling |
 |---|---|---|---|
 | Duan Yongping | Why users come, and why they stay | Cheap, fast and broad assortment; Prime locks in repeat purchases, with per-order fulfilment cost falling for a fourth consecutive year | Passed |
-| Buffett | Will the moat still be intact in ten years, and is the return on capital adequate? | Four moats reinforce one another, but RMB 220 billion of capex dilutes returns on capital and free cash flow is negative | Retain |
+| Buffett | Will the moat still be intact in ten years, and is the return on capital adequate? | Four moats reinforce one another, but USD 220 billion of capex dilutes returns on capital and free cash flow is negative | Retain |
 | Munger | What if demand halves? | AWS margin contracted from 38.7% to around 25% and group operating profit fell by a fifth, with retail and advertising cushioning the downside | Pass (do not go all-in) |
 | Li Lu | Is this infrastructure asset the backbone of a civilisation-level shift? | The railway and toll booth of the compute era, playing three roles at once: building the road, selling the rails and collecting the tolls | Through |
 
@@ -49,7 +49,7 @@ The one detail he would press on is depreciation: servers are depreciated over 5
 
 Munger would not ask whether AI demand will persist; he would ask what happens if it halves next year. That scenario is modelable: AWS revenue growth slows from 39% to 15%, existing customers' routine workloads stay in place and revenue does not collapse—but the data centers already built and the chips already bought must be depreciated over 5–6 years, and that cost is rigid, pushing AWS operating margin from 38.7% down to around 25%.
 
-At the group level, AWS operating profit falls from RMB 17.78 billion to about RMB 11.5 billion and group operating profit from RMB 28.08 billion to about RMB 21.8 billion, a decline of roughly 20%. Retail (RMB 8.72 billion) and advertising remain.That is the value of a diversified business—it does not raise the ceiling, it lowers the floor.
+At the group level, AWS operating profit falls from USD 17.78 billion to about USD 11.5 billion and group operating profit from USD 28.08 billion to about USD 21.8 billion, a decline of roughly 20%. Retail (USD 8.72 billion) and advertising remain.That is the value of a diversified business—it does not raise the ceiling, it lowers the floor.
 
 His second line of questioning: is management clear-eyed? Jassy volunteered two unfavorable facts on the earnings call—AI services carry lower margins than the core cloud business, and rising prices for components such as storage are creating pressure. The CFO also acknowledged that spending will "increase significantly" in 2027.Management willing to deliver bad news in its best quarter is usually more credible than management that only delivers good news.Munger's conclusion would be: you can buy it, but not to the full position—because the ceiling on this business is now set by someone else's capex.
 

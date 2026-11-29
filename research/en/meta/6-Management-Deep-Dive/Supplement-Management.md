@@ -26,14 +26,14 @@ Shareholding and voting power: as of October 1, 2026, Zuckerberg held 13.4% econ
 |---|---|---|---|
 | 2012 | Acquisition of Instagram | USD 1 billion | Contribute about one-third of ad inventory in ten years |
 | 2014 | Acquisition of WhatsApp | USD 19 billion | User growth succeeded, monetization consistently restrained |
-| 2014 | Acquisition of Oculus | USD 2 billion | Evolved into Reality Labs, with cumulative losses exceeding RMB 100 billion |
+| 2014 | Acquisition of Oculus | USD 2 billion | Evolved into Reality Labs, with cumulative losses exceeding USD 100 billion |
 | 2021–2025 | Metaverse investment | USD 10–20 billion per year | VR strategy contracts in 2026 as resources shift to agents |
 | 2025 | Capital expenditure | USD 72.2 billion | Paving the way for a doubling in 2026 |
 | First three quarters of 2026 | Capital expenditure | USD 83.06 billion | Free cash flow turns negative |
 | First nine months of 2026 | Share buybacks | 0 | From buyback machine to financing machine |
 | 2026/10/26 | Equity financing | USD 37.5 billion priced + USD 60 billion ATM | Largest equity financing in history |
 
-> Reality Labs' cumulative losses "exceeding RMB 100 billion" are sourced from 21st Century Business Herald (2026/10/22); 2025 capex of RMB 72.2 billion from the 2025Q4 earnings report (2026/01/28); and the financing size from the October 26 announcement and Wallstreetcn reporting.
+> Reality Labs' cumulative losses "exceeding USD 100 billion" are sourced from 21st Century Business Herald (2026/10/22); 2025 capex of USD 72.2 billion from the 2025Q4 earnings report (2026/01/28); and the financing size from the October 26 announcement and Wallstreetcn reporting.
 
 ## Key person: this is a "one-man company"
 

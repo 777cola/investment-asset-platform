@@ -6,13 +6,13 @@
 
 ## Notes
 
-These assumptions and validation metrics are an investor-built framework, not company guidance. Status as of 2026/09/11. The 2027 EPS figures (RMB 95/125/140) are scenario assumptions, not consensus.
+These assumptions and validation metrics are an investor-built framework, not company guidance. Status as of 2026/09/11. The 2027 EPS figures (TWD 95/125/140) are scenario assumptions, not consensus.
 
 ## Core assumptions and validation status
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| AI compute demand keeps growing | August revenue of RMB 514.81 billion rose 53.3% YoY, the fourth consecutive monthly record, as HPC reached 66%, up 20% QoQ | Monthly revenue; capex guidance from the four largest North American cloud providers | Established |
+| AI compute demand keeps growing | August revenue of TWD 514.81 billion rose 53.3% YoY, the fourth consecutive monthly record, as HPC reached 66%, up 20% QoQ | Monthly revenue; capex guidance from the four largest North American cloud providers | Established |
 | Process leadership can be sustained for one to two generations | Only 2nm node in high-volume production, accounting for 3% of revenue in Q2; A16 planned for risk production in the second half of 2026 | Samsung/Intel yield progress, flagship order allocation | Established |
 | Gross margin held above 60% | Q2 gross margin 67.7%; Q3 guidance 65%–67% (midpoint 66%), with overseas fabs a 2–3pct dilution and 2nm a further 3–4pct | Quarterly gross margin versus guidance gap | Weakening (still above 60%) |
 | Capex can convert into revenue | TSMC guides 2026 capex of USD 60–64 billion, with customers prepaying for capacity; roughly 1.5x conversion over five years | Capex/revenue ratio, capacity utilization rate | Established |
@@ -22,7 +22,7 @@ These assumptions and validation metrics are an investor-built framework, not co
 
 ## 1. Point one: AI demand is still accelerating
 
-This is the foundation of the thesis, and the evidence chain has three layers: TSMC's own monthly revenue (RMB 514.806 billion in August, +53.3% YoY), customer order behaviour (HPC +20% QoQ, capacity booked through 2027) and downstream capex (the four major North American cloud providers sharply raising 2026 budgets). The three layers corroborate each other; this is not a single data point.
+This is the foundation of the thesis, and the evidence chain has three layers: TSMC's own monthly revenue (TWD 514.806 billion in August, +53.3% YoY), customer order behaviour (HPC +20% QoQ, capacity booked through 2027) and downstream capex (the four major North American cloud providers sharply raising 2026 budgets). The three layers corroborate each other; this is not a single data point.
 
 The falsification test is equally clear: monthly revenue turning negative on a sequential basis for two consecutive months. Note this is QoQ, not YoY. YoY is distorted by base effects; QoQ reflects the true change in demand. In October 2022, QoQ turned negative first while YoY was still growing, and the stock had already peaked.
 
@@ -30,7 +30,7 @@ The falsification test is equally clear: monthly revenue turning negative on a s
 
 Q2's 67.7% was a historical peak. Management's own Q3 guidance of 65%–67% (midpoint 66%) points to a pullback, not a collapse, for two reasons — both active choices: the 2nm ramp sacrifices near-term yield, and overseas fabs trade higher costs for supply-chain security.
 
-The key question is whether gross margin can return to 65% in 2027. If it can, pricing power remains intact and 67.7% was merely cyclical. If it cannot — or even falls below 60% — this is a structural step-down, and the valuation centre must fall from 22x to 18x, implying a share price near RMB 1,900. This is the single number to watch most closely in this thesis.
+The key question is whether gross margin can return to 65% in 2027. If it can, pricing power remains intact and 67.7% was merely cyclical. If it cannot — or even falls below 60% — this is a structural step-down, and the valuation centre must fall from 22x to 18x, implying a share price near TWD 1,900. This is the single number to watch most closely in this thesis.
 
 ## III. Article 4: Conversion rate of capital expenditure
 
@@ -46,9 +46,9 @@ Watch calendar: monthly revenue around the 10th of each month; the Q3 earnings c
 
 ## V. The payoff structure of the thesis
 
-Thesis holds (base case): 2027 EPS of RMB 125, 21x, RMB 2,625, +9%. Thesis disproved (bear case): EPS of RMB 95, 18x, RMB 1,710, -29%. That is 9% upside against 29% downside — a 1:3 risk-reward.
+Thesis holds (base case): 2027 EPS of TWD 125, 21x, TWD 2,625, +9%. Thesis disproved (bear case): EPS of TWD 95, 18x, TWD 1,710, -29%. That is 9% upside against 29% downside — a 1:3 risk-reward.
 
-The structure carries one message: a thesis that has not broken is not a reason to add. The case for holding is "stay at the table," not "double down." Wait for the bear case to be priced in — below RMB 2,000 — before adding; there the risk-reward improves beyond 1:1.3.
+The structure carries one message: a thesis that has not broken is not a reason to add. The case for holding is "stay at the table," not "double down." Wait for the bear case to be priced in — below TWD 2,000 — before adding; there the risk-reward improves beyond 1:1.3.
 
 Add a time dimension: the thesis holds roughly through mid-2027. Three things land at once by then — whether 2nm is fully loaded (which decides whether gross margin can return to 65%), the 2027 capex decision (which sets depreciation pressure) and the growth rate of AI capex (which drives revenue). If two of the three turn adverse by mid-2027, the thesis needs rewriting, not patching.
 
@@ -58,5 +58,5 @@ Add a time dimension: the thesis holds roughly through mid-2027. Three things la
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)
-- TSMC August revenue rose double digits on both measures to RMB 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
+- TSMC August revenue rose double digits on both measures to TWD 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
 - TSMC (2330.TW) trades near the top of its 52-week range, per batchdata market data as of the September 11, 2026 close.

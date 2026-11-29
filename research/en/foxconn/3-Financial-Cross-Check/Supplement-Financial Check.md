@@ -12,12 +12,12 @@ Deviation = |A−B|/A. Q3 revenue of 946.5 + 921.8 + 1,158.6 = TWD 3,026.9bn, in
 
 | Indicator | Source A | Source B | Deviation | Processing |
 |---|---|---|---|---|
-| 2026Q2 revenue RMB 2,525.9 billion | Company financials 2,525.9 billion | Media aggregation 2,526 billion | 0.0% | Adopt financial reporting |
-| 2026Q3 revenue RMB 3,026.9 billion | Company announcement dated October 5 | July–September total 946.5+921.8+1,158.6 | 0.0% | Adopt the announcement |
-| September revenue RMB 1,158.6 billion / +38.42% | Company announcement +38.42% | Economic Daily +38.4% | 0.05% | Adopted the announcement |
+| 2026Q2 revenue TWD 2,525.9 billion | Company financials 2,525.9 billion | Media aggregation 2,526 billion | 0.0% | Adopt financial reporting |
+| 2026Q3 revenue TWD 3,026.9 billion | Company announcement dated October 5 | July–September total 946.5+921.8+1,158.6 | 0.0% | Adopt the announcement |
+| September revenue TWD 1,158.6 billion / +38.42% | Company announcement +38.42% | Economic Daily +38.4% | 0.05% | Adopted the announcement |
 | 2026Q2 gross margin 6.12% | Earnings call 6.12% | Back-solve 1,545/25,259 = 6.12% | 0.0% | Adopt earnings call |
-| 2026E EPS RMB 19.06 | Yuanta-compiled foreign brokerage models 19.06 | Goldman Sachs 19.04 | 0.1% | Adopt 19.06 |
-| 2027E EPS RMB 22.5 | Foreign model 22.52 | Goldman Sachs 22.49 | 0.1% | Adopt 22.5 |
+| 2026E EPS TWD 19.06 | Yuanta-compiled foreign brokerage models 19.06 | Goldman Sachs 19.04 | 0.1% | Adopt 19.06 |
+| 2027E EPS TWD 22.5 | Foreign model 22.52 | Goldman Sachs 22.49 | 0.1% | Adopt 22.5 |
 | 2026 full-year AI server revenue | Company: multiple growth, above the trillion mark | Sell-side models put it at about USD 1.4 trillion | approx. -30% | Use direction only, not absolute values |
 | 2026E EPS vs annualized Q2 | Foreign capital 19.06 | 4.27×4 = 17.08 | 10.4% | Retain sell-side valuation and explain seasonality |
 
@@ -25,9 +25,9 @@ Deviation = |A−B|/A. Q3 revenue of 946.5 + 921.8 + 1,158.6 = TWD 3,026.9bn, in
 
 ## Start with the six that line up: no dispute at the revenue level
 
-The strongest verification is the internal cross-check: Q3 revenue of RMB 302.69 billion exactly equals July's RMB 94.65 billion + August's RMB 92.18 billion + September's RMB 115.86 billion. The monthly announcements are statutory disclosures and the quarterly figure is their sum; the two reconcile precisely, leaving no room for window dressing at this level. Gross margin of 6.12% also ties out both ways: the figure reported at the earnings call matches gross profit divided by revenue.
+The strongest verification is the internal cross-check: Q3 revenue of TWD 302.69 billion exactly equals July's TWD 94.65 billion + August's TWD 92.18 billion + September's TWD 115.86 billion. The monthly announcements are statutory disclosures and the quarterly figure is their sum; the two reconcile precisely, leaving no room for window dressing at this level. Gross margin of 6.12% also ties out both ways: the figure reported at the earnings call matches gross profit divided by revenue.
 
-The two foreign brokers' EPS estimates differ by RMB 0.02 (19.06 vs 19.04; 22.52 vs 22.49), a 0.1% deviation — model minutiae. That consistency is itself informative: sell-side profit forecasts for Hon Hai diverge very little, because revenue is determined by customer orders, not by management's intentions. Low dispersion is a good thing, but it also means expectations are already fairly full.
+The two foreign brokers' EPS estimates differ by TWD 0.02 (19.06 vs 19.04; 22.52 vs 22.49), a 0.1% deviation — model minutiae. That consistency is itself informative: sell-side profit forecasts for Hon Hai diverge very little, because revenue is determined by customer orders, not by management's intentions. Low dispersion is a good thing, but it also means expectations are already fairly full.
 
 ## Deviation one: AI server revenue — a 30% gap is not a calculation error
 
@@ -37,13 +37,13 @@ The fix is simple: write only "multiple growth" and "cloud and networking produc
 
 ## Deviation 2: the 10.4% EPS gap reflects seasonality, not optimism
 
-2026E EPS of RMB 19.06 less the RMB 7.83 already delivered in H1 (3.56 + 4.27) leaves RMB 11.23 for H2, 43% above H1. That looks aggressive, but Q3 revenue already grew 20.4% QoQ and broke the trillion mark in September alone; at a rough 2.37% net margin, Q3 EPS is about RMB 5.1. Q4 then needs only RMB 6.1 to hit the number, and Q4 is the traditional peak for AI rack deliveries.
+2026E EPS of TWD 19.06 less the TWD 7.83 already delivered in H1 (3.56 + 4.27) leaves TWD 11.23 for H2, 43% above H1. That looks aggressive, but Q3 revenue already grew 20.4% QoQ and broke the trillion mark in September alone; at a rough 2.37% net margin, Q3 EPS is about TWD 5.1. Q4 then needs only TWD 6.1 to hit the number, and Q4 is the traditional peak for AI rack deliveries.
 
-The same calculation yields a checkpoint: H2 EPS of RMB 11.23 requires an H2 net margin of no less than 2.45%. If gross margin falls another 0.2pp, operating margin cannot hold and the RMB 19.06 fails — sell-side models in fact embed an assumption that gross margin stops deteriorating, and that assumption has already been broken for two consecutive quarters in 2026.
+The same calculation yields a checkpoint: H2 EPS of TWD 11.23 requires an H2 net margin of no less than 2.45%. If gross margin falls another 0.2pp, operating margin cannot hold and the TWD 19.06 fails — sell-side models in fact embed an assumption that gross margin stops deteriorating, and that assumption has already been broken for two consecutive quarters in 2026.
 
 ## Final adopted basis
 
-Revenue, gross margin, operating margin and EPS are company-disclosed. 2026E/2027E EPS are drawn from foreign-brokerage models and labelled "sell-side estimates, not company guidance". Market cap is RMB 239.5 × about 14.06 billion shares = TWD 3.37 trillion, consistent with the working papers. PB is roughly 1.5x on 2026Q2 equity attributable to the parent.EV/EBITDA is not used: Foxconn's depreciation lives and lease treatment are opaque, and the EV-based error exceeds the P/E-based error.
+Revenue, gross margin, operating margin and EPS are company-disclosed. 2026E/2027E EPS are drawn from foreign-brokerage models and labelled "sell-side estimates, not company guidance". Market cap is TWD 239.5 × about 14.06 billion shares = TWD 3.37 trillion, consistent with the working papers. PB is roughly 1.5x on 2026Q2 equity attributable to the parent.EV/EBITDA is not used: Foxconn's depreciation lives and lease treatment are opaque, and the EV-based error exceeds the P/E-based error.
 
 Two further disciplines apply. First, no absolute figures are given other than "AI server revenue share". Second, all cash-flow statements give direction only ("negative", "under pressure") rather than amounts, because the earnings call did not break them out and any specific number would be fabricated.
 

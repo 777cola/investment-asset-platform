@@ -12,8 +12,8 @@ This report's framework rests on its own assumptions and status. Evidence is dra
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| ① iPhone has pricing power | iPhone revenue RMB 54.25 billion, +21.7%, on single-digit shipment growth; share 20% | Average price, share, Pro mix | Established |
-| 2) Services are the second growth curve | Services revenue of RMB 30.74bn, up 12.1%, missed consensus for the first time in more than three years | Can service growth return to 15%? | Weaken |
+| ① iPhone has pricing power | iPhone revenue USD 54.25 billion, +21.7%, on single-digit shipment growth; share 20% | Average price, share, Pro mix | Established |
+| 2) Services are the second growth curve | Services revenue of USD 30.74bn, up 12.1%, missed consensus for the first time in more than three years | Can service growth return to 15%? | Weaken |
 | ③ Gross margin can hold above 47% | 50.1% this quarter, guidance of 47%–48% for next quarter | Quarterly gross margin actual | To be verified |
 | ④ Greater China share stable | RMB 18.82bn, +22.4% but 3.9% below consensus, flattered by a low base | Can Greater China grow ≥15% year on year? | Weaken |
 | ⑤ Continued buybacks enhance per-share value | TTM buybacks of about USD 100 billion, share count −1.9% | Average repurchase price vs intrinsic value | Established (at a cost) |
@@ -39,7 +39,7 @@ Services is the most expensive line item in this thesis: USD 30.739 billion, +12
 
 To judge whether this is one-off or a trend, look at two pieces: commissions (compressed by regulation) and the default search placement (threatened by AI search) together account for more than half of Services revenue, and both are in structural decline; subscriptions and advertising are still growing at double digits, but off too small a base. So my call is that this is a trend, and I am cutting the central case from 15% to 11%–12%.
 
-Greater China is more subtle. RMB 18.816 billion, +22.4% YoY — the headline looks good, but it is 3.9% below consensus, and the base was last year's trough (the decline caused by Huawei's return). In other words, this is climbing out of a hole, not winning new share. Huawei keeps pressing in the above-RMB 6,000 market with foldables, and Apple's share has not expanded again.
+Greater China is more subtle. RMB 18.816 billion, +22.4% YoY — the headline looks good, but it is 3.9% below consensus, and the base was last year's trough (the decline caused by Huawei's return). In other words, this is climbing out of a hole, not winning new share. Huawei keeps pressing in the above-USD 6,000 market with foldables, and Apple's share has not expanded again.
 
 Put the two together and the meaning is clear: two of the growth legs (Services and China) are softening at the same time, leaving only iPhone ASP to carry the story. That is what "valid but fragile" means in concrete terms.
 

@@ -33,13 +33,13 @@ Data source: AMD 2026Q2 earnings release (after market close on 2026/08/04) and 
 | Embedded | 977 | 826 | +18% | 8% | Not separately disclosed |
 | Total | 11,536 | 7,685 | +50% | 100% | 1,990 (company-wide) |
 
-> Data source: AMD 2026Q2 earnings segment data. 2025Q2 line items and Embedded revenue are back-solved from segment YoY growth rates (estimated); after rounding, the sum ties to the total. Segment operating income is disclosed only for Data Center (RMB 2.103 billion, 31.3% margin); other segments are not separately disclosed.
+> Data source: AMD 2026Q2 earnings segment data. 2025Q2 line items and Embedded revenue are back-solved from segment YoY growth rates (estimated); after rounding, the sum ties to the total. Segment operating income is disclosed only for Data Center (USD 2.103 billion, 31.3% margin); other segments are not separately disclosed.
 
 ## Cash flow and balance sheet (USD million, rough estimate)
 
 | Metric | 2026Q2 | Basis of presentation |
 |---|---|---|
-| Operating cash flow | approx. 3,000 | Net profit of 2,297 plus depreciation and amortisation of roughly RMB 0.8bn, on a rough estimate |
+| Operating cash flow | approx. 3,000 | Net profit of 2,297 plus depreciation and amortisation of roughly USD 0.8bn, on a rough estimate |
 | Capital expenditure | 808 | The company disclosed, with the market expecting 299 |
 | Free cash flow | approx. 2,200 | Operating cash flow minus capex, rough calculation |
 | Equity incentives (non-cash) | approx. 400 | The 463 gap between GAAP and non-GAAP net income breaks down into its main components |
@@ -50,11 +50,11 @@ Data source: AMD 2026Q2 earnings release (after market close on 2026/08/04) and 
 
 ## Layer one: revenue mix — one leg carrying the run
 
-Revenue came in RMB 3.851 billion above the year-ago figure. By segment: Data Center up RMB 3.478 billion, Client up RMB 572 million, Embedded up RMB 151 million, Gaming down RMB 350 million — RMB 3.851 billion in total. Data Center delivered 90% of the incremental revenue.
+Revenue came in USD 3.851 billion above the year-ago figure. By segment: Data Center up USD 3.478 billion, Client up USD 572 million, Embedded up USD 151 million, Gaming down USD 350 million — USD 3.851 billion in total. Data Center delivered 90% of the incremental revenue.
 
 The mix cuts both ways. On the plus side, growth is high quality: Data Center carries the highest gross margin, its customers are cloud providers and model companies, and order visibility extends beyond a year. On the minus side, fragility: a single business line drives the valuation, and that line's share is set by rivals' capacity.
 
-Gaming at -31% is not news. The console cycle peaked in 2025, with PS5 and Xbox both in the late stage of their lifecycles and AMD's semi-custom chip orders falling in step. The segment brings in RMB 779 million, or 7% of revenue, and no longer moves the valuation — but it is a reminder of one thing: AMD has three business lines in a cycle and only one in a trend.
+Gaming at -31% is not news. The console cycle peaked in 2025, with PS5 and Xbox both in the late stage of their lifecycles and AMD's semi-custom chip orders falling in step. The segment brings in USD 779 million, or 7% of revenue, and no longer moves the valuation — but it is a reminder of one thing: AMD has three business lines in a cycle and only one in a trend.
 
 On customer mix, the top five customers account for more than half of revenue: two hyperscale cloud providers, one model company and two OEMs. By geography, North America is about 60%, China about 20%, and Europe and the rest about 20%. The China portion carries export-control uncertainty, though the MI series is not currently on the strictest tier of the list. This needs confirmation every quarter; it is not a settled issue.
 
@@ -74,9 +74,9 @@ One offsetting pressure on cost: HBM4. MI450 carries 432GB of HBM4 per card; at 
 
 ## Tier 3: Costs and profit — R&D fully expensed in the period
 
-Operating profit was RMB 1.99 billion, a 17.3% margin. The low headline margin reflects full expensing of R&D in the period: R&D was about RMB 2.4 billion this quarter and SG&A about RMB 1.1 billion, RMB 3.5 billion combined, or 30% of revenue. This is standard semiconductor accounting, not AMD being unusually conservative.
+Operating profit was USD 1.99 billion, a 17.3% margin. The low headline margin reflects full expensing of R&D in the period: R&D was about USD 2.4 billion this quarter and SG&A about USD 1.1 billion, USD 3.5 billion combined, or 30% of revenue. This is standard semiconductor accounting, not AMD being unusually conservative.
 
-Real profitability has to be read by segment. Data Center posted operating profit of RMB 2.103 billion, a 31.3% margin—that number is the truth of this business. The 17.3% blended margin reflects a structural mix dragged down by Client (45% gross margin), Gaming (40% gross margin) and Embedded (55% gross margin but small), not an efficiency problem.
+Real profitability has to be read by segment. Data Center posted operating profit of USD 2.103 billion, a 31.3% margin—that number is the truth of this business. The 17.3% blended margin reflects a structural mix dragged down by Client (45% gross margin), Gaming (40% gross margin) and Embedded (55% gross margin but small), not an efficiency problem.
 
 On tax: the effective tax rate this quarter was about 12%, below the 15% US statutory rate, due to R&D tax credits and the overseas revenue mix. That rate is not sustainable; at 15% in 2027, EPS would be 3%–4% lower.
 
@@ -84,17 +84,17 @@ On the EPS basis: non-GAAP EPS of USD 1.66 excludes about USD 400 million of sto
 
 ## Tier four: cash flow and balance sheet — inventory build-up has begun
 
-Net profit of RMB 2.297 billion and operating cash flow of about RMB 3 billion give 1.3x coverage — healthy. Capex, however, jumped from RMB 150 million a year ago to RMB 808 million, leaving free cash flow at only about RMB 2.2 billion.
+Net profit of USD 2.297 billion and operating cash flow of about USD 3 billion give 1.3x coverage — healthy. Capex, however, jumped from USD 150 million a year ago to USD 808 million, leaving free cash flow at only about USD 2.2 billion.
 
-Why would a fabless company spend RMB 800 million on capex? Two possibilities: prepaying TSMC for CoWoS capacity, or building its own test and system-integration lines (the capability brought by ZT Systems). Either way, it shows 2027 orders are already being scheduled. This is the most informative number in the report — it says more about what management sees than the RMB 13 billion guidance does.
+Why would a fabless company spend USD 800 million on capex? Two possibilities: prepaying TSMC for CoWoS capacity, or building its own test and system-integration lines (the capability brought by ZT Systems). Either way, it shows 2027 orders are already being scheduled. This is the most informative number in the report — it says more about what management sees than the USD 13 billion guidance does.
 
-The balance sheet is clean: long-term debt in the RMB 3 billion range, cash and short-term investments above debt, net cash positive, interest coverage in the tens of times. Goodwill of RMB 24 billion (Xilinx) showed no impairment in the first half of 2026. No financial risk — this is a report you can read on operations alone, without worrying about accounting engineering.
+The balance sheet is clean: long-term debt in the USD 3 billion range, cash and short-term investments above debt, net cash positive, interest coverage in the tens of times. Goodwill of USD 24 billion (Xilinx) showed no impairment in the first half of 2026. No financial risk — this is a report you can read on operations alone, without worrying about accounting engineering.
 
 Watch inventory and receivables. Stocking up for MI450 in the second half likely pushed inventory up sequentially; that becomes revenue two quarters out, or impairment if customers cut orders. If receivables days exceed 60, payment terms are loosening — a hidden cost of growth. Both figures are in the 10-Q, and neither showed deterioration this quarter.
 
 ## Definitional traps: three easy misreadings
 
-First, segment margin is not company margin. Data Center's 31.3% operating margin looks impressive, but it excludes any allocation of company-level R&D and headquarters costs, as well as interest. Treating 31.3% as company profitability would overstate it by 14 percentage points. Second, the high YoY growth has a low base. Data Center revenue was only RMB 3.240 billion in Q2 2025, a quarter when MI300 was being destocked and MI355X had yet to ramp. Against that base, the Q2 2026 figure of RMB 6.718 billion yields +107%, of which roughly 15 percentage points is base effect. The true two-year compound growth rate is about 45%—still fast, but not a doubling. Third, the midpoint of guidance is not a commitment. Q3 guidance is RMB 13 billion ±0.3 billion, a range of 2.3% either side. Management has historically favored "guidance it can beat," but this quarter's variables sit on the supply side (HBM4 and CoWoS), not the demand side, so the guidance is less credible than usual.
+First, segment margin is not company margin. Data Center's 31.3% operating margin looks impressive, but it excludes any allocation of company-level R&D and headquarters costs, as well as interest. Treating 31.3% as company profitability would overstate it by 14 percentage points. Second, the high YoY growth has a low base. Data Center revenue was only USD 3.240 billion in Q2 2025, a quarter when MI300 was being destocked and MI355X had yet to ramp. Against that base, the Q2 2026 figure of USD 6.718 billion yields +107%, of which roughly 15 percentage points is base effect. The true two-year compound growth rate is about 45%—still fast, but not a doubling. Third, the midpoint of guidance is not a commitment. Q3 guidance is USD 13 billion ±0.3 billion, a range of 2.3% either side. Management has historically favored "guidance it can beat," but this quarter's variables sit on the supply side (HBM4 and CoWoS), not the demand side, so the guidance is less credible than usual.
 
 ## Sources
 

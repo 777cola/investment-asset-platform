@@ -6,7 +6,7 @@
 
 ## Notes
 
-All figures are from Amazon's published 2026Q3 consolidated income statement and cash flow statement (released October 29, 2026): net sales 201,944, products 75,296, services 126,648, cost of sales 94,573, fulfilment 29,997, technology and infrastructure 34,814, sales and marketing 11,649, general and administrative 2,701, operating income 28,076, interest expense 1,691, other income -703, net income 20,685 and diluted EPS 1.89. First-nine-month and prior-year figures are from the comparable columns of the same statements (584,069 / 503,538; 79,389 / 54,998; 113,587 / 56,478). Segment data: 112,852/8,723, 43,108/1,580 and 45,980/17,773. "First nine months capex of approximately RMB 165 billion" is our rough calculation based on the quarterly run rate; the full-year guidance of RMB 220 billion is cited from the earnings call. TTM operating cash flow of 168,300 and free cash flow of -42,400 are on the company's disclosed basis.
+All figures are from Amazon's published 2026Q3 consolidated income statement and cash flow statement (released October 29, 2026): net sales 201,944, products 75,296, services 126,648, cost of sales 94,573, fulfilment 29,997, technology and infrastructure 34,814, sales and marketing 11,649, general and administrative 2,701, operating income 28,076, interest expense 1,691, other income -703, net income 20,685 and diluted EPS 1.89. First-nine-month and prior-year figures are from the comparable columns of the same statements (584,069 / 503,538; 79,389 / 54,998; 113,587 / 56,478). Segment data: 112,852/8,723, 43,108/1,580 and 45,980/17,773. "First nine months capex of approximately USD 165 billion" is our rough calculation based on the quarterly run rate; the full-year guidance of USD 220 billion is cited from the earnings call. TTM operating cash flow of 168,300 and free cash flow of -42,400 are on the company's disclosed basis.
 
 ## Consolidated income statement (USD million)
 
@@ -55,23 +55,23 @@ All figures are from Amazon's published 2026Q3 consolidated income statement and
 
 ## Layer one: revenue mix — services become the sole growth driver for the first time
 
-Net sales reached RMB 201.94 billion, split between product sales of RMB 75.29 billion, up just 1.7%, and service sales of RMB 126.65 billion, up 19.4%. This marks a structural shift: Amazon's growth has decoupled from selling goods. The first nine months tell the same story: products up 8.7%, services up 21.1%, with services now 61.6% of total revenue.
+Net sales reached USD 201.94 billion, split between product sales of USD 75.29 billion, up just 1.7%, and service sales of USD 126.65 billion, up 19.4%. This marks a structural shift: Amazon's growth has decoupled from selling goods. The first nine months tell the same story: products up 8.7%, services up 21.1%, with services now 61.6% of total revenue.
 
-The segment breakdown is starker still. Online stores rose only 2% to RMB 68.47 billion, against nearly 10% growth a year earlier, while third-party seller services grew 9% to RMB 46.49 billion; seller goods now account for 61% of global paid units, so Amazon increasingly resembles a platform collecting rent rather than a store earning the spread. Advertising grew 12% to RMB 19.64 billion and subscriptions 11% to RMB 14.01 billion, the two highest-margin businesses. In short: first-party is decelerating while platform, advertising and cloud accelerate, and revenue quality is improving.
+The segment breakdown is starker still. Online stores rose only 2% to USD 68.47 billion, against nearly 10% growth a year earlier, while third-party seller services grew 9% to USD 46.49 billion; seller goods now account for 61% of global paid units, so Amazon increasingly resembles a platform collecting rent rather than a store earning the spread. Advertising grew 12% to USD 19.64 billion and subscriptions 11% to USD 14.01 billion, the two highest-margin businesses. In short: first-party is decelerating while platform, advertising and cloud accelerate, and revenue quality is improving.
 
 One markdown to flag: management attributes advertising's mere 11%–12% growth to Prime Day shifting from Q3 to Q2, an impact of about 850 basis points, yet paid units still grew 12% over the same period. The explanation is credible but does not account for everything; Q4 guidance of a return to high-teens growth is a promise still to be verified.
 
 ## Layer two: gross profit and expenses — three expense lines in conflict
 
-Gross profit: revenue of RMB 201.94 billion less cost of revenue of RMB 94.57 billion gives gross profit of RMB 107.37 billion and a gross margin of 53.2% (52.4% for the first three quarters), up 2.4 percentage points from 50.8% a year earlier. The margin expansion was not price-driven; it came from the revenue mix shifting from goods to services.
+Gross profit: revenue of USD 201.94 billion less cost of revenue of USD 94.57 billion gives gross profit of USD 107.37 billion and a gross margin of 53.2% (52.4% for the first three quarters), up 2.4 percentage points from 50.8% a year earlier. The margin expansion was not price-driven; it came from the revenue mix shifting from goods to services.
 
-The three expense lines moved in completely different directions: fulfillment expenses of RMB 29.997 billion, +8.4%, below the 12% volume growth — operating leverage at work; technology and infrastructure of RMB 34.814 billion, +20.2% (+23.3% for the first three quarters), reflecting AWS depreciation plus technical headcount, the fastest-growing line; sales and marketing of RMB 11.649 billion, -0.3%, and general and administrative of RMB 2.701 billion, -6.1% — the organizational contraction after cutting 30,000 jobs shows up directly in these two lines.
+The three expense lines moved in completely different directions: fulfillment expenses of USD 29.997 billion, +8.4%, below the 12% volume growth — operating leverage at work; technology and infrastructure of USD 34.814 billion, +20.2% (+23.3% for the first three quarters), reflecting AWS depreciation plus technical headcount, the fastest-growing line; sales and marketing of USD 11.649 billion, -0.3%, and general and administrative of USD 2.701 billion, -6.1% — the organizational contraction after cutting 30,000 jobs shows up directly in these two lines.
 
 Taken together, the operating expense ratio fell from 90.3% to 86.1%, and the operating margin was 13.9%. The quality of this improvement is good: it was not bought by cutting long-term investment (technology and infrastructure is still surging), but came from fulfillment efficiency and organizational slimming.
 
 ## Layer three: profit — operating profit is real, net profit is not
 
-Operating profit was RMB 28.076 billion, up 61.2% YoY for a 13.9% operating margin — the highest quarter in the company's history. AWS contributed 17.773 billion (63.3%), North America 8.723 billion (31.1%) and International 1.580 billion (5.6%). The margin gap across the three segments shows that this business earns almost all its profit from "renting out assets", not from "selling goods".
+Operating profit was USD 28.076 billion, up 61.2% YoY for a 13.9% operating margin — the highest quarter in the company's history. AWS contributed 17.773 billion (63.3%), North America 8.723 billion (31.1%) and International 1.580 billion (5.6%). The margin gap across the three segments shows that this business earns almost all its profit from "renting out assets", not from "selling goods".
 
 Net profit, by contrast, was 20.685 billion, down 2.4% YoY, and EPS was USD 1.89, down 3.1%. The cause is not weaker operations but the USD 9.5 billion pre-tax gain on Anthropic in the year-earlier period, which raised the base. Other income this quarter was in fact -703 million. In other words: operating profit rose 10.85 billion YoY while net profit fell 502 million — the entire gap comes from non-operating items.
 
@@ -79,9 +79,9 @@ The first three quarters need more careful reading: other income totaled 68.359 
 
 ## Layer four: cash flow and balance sheet — where the money went. The answer is a single line
 
-Operating cash flow of RMB 168.3 billion TTM, +28.7% YoY, is healthy. Capex on property and equipment reached RMB 77.26 billion in the quarter, +120% YoY — roughly RMB 165 billion cumulative over the first three quarters on a quarterly run-rate basis, against full-year guidance of RMB 220 billion. Free cash flow TTM was negative RMB 42.4 billion versus negative RMB 7.6 billion at the second-quarter report, implying the third quarter alone burned about RMB 34.8 billion.
+Operating cash flow of USD 168.3 billion TTM, +28.7% YoY, is healthy. Capex on property and equipment reached USD 77.26 billion in the quarter, +120% YoY — roughly USD 165 billion cumulative over the first three quarters on a quarterly run-rate basis, against full-year guidance of USD 220 billion. Free cash flow TTM was negative USD 42.4 billion versus negative USD 7.6 billion at the second-quarter report, implying the third quarter alone burned about USD 34.8 billion.
 
-Two balance-sheet shifts stand out: long-term debt rose from RMB 65.6 billion to RMB 173.1 billion, up RMB 107.5 billion in a year, while quarterly interest expense climbed from RMB 538 million to RMB 1.691 billion. The company is funding its AI buildout with debt — the marker of a transition from cash-rich to capital-intensive. Interest coverage still stands at 16.6x; the problem is that multiple is falling fast.
+Two balance-sheet shifts stand out: long-term debt rose from USD 65.6 billion to USD 173.1 billion, up USD 107.5 billion in a year, while quarterly interest expense climbed from USD 538 million to USD 1.691 billion. The company is funding its AI buildout with debt — the marker of a transition from cash-rich to capital-intensive. Interest coverage still stands at 16.6x; the problem is that multiple is falling fast.
 
 An easily missed signal: sales and marketing and G&A expense lines are declining, while technology and infrastructure grows +20%. The company is cutting 30,000 corporate roles while installing one AI accelerator every 14 seconds — its current capital allocation stance in a nutshell: swap labour cost for compute capital, betting the latter earns the higher return.
 
@@ -89,7 +89,7 @@ An easily missed signal: sales and marketing and G&A expense lines are declining
 
 "Other income (net)" came in at -USD 703 million this quarter, versus +USD 10.186 billion in the prior-year period. The line swung from a large positive contribution to a modest drag—a USD 10.89 billion swing—which on its own accounts for the entire -2.4% YoY decline in net profit and has nothing to do with operations.
 
-When reading quarterly reports, the sign change on this line warrants separate flagging: it sits outside operating control, yet it can turn "profit growth" into "profit decline." By the same token, the cumulative +RMB 68.359 billion over the first three quarters lifted net profit to +101% YoY. One line item, two directions, two narratives—readers of financial statements must decide for themselves which one to believe.
+When reading quarterly reports, the sign change on this line warrants separate flagging: it sits outside operating control, yet it can turn "profit growth" into "profit decline." By the same token, the cumulative +USD 68.359 billion over the first three quarters lifted net profit to +101% YoY. One line item, two directions, two narratives—readers of financial statements must decide for themselves which one to believe.
 
 ## Sources
 

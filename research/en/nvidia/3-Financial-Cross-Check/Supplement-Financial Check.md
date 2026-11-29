@@ -18,8 +18,8 @@ Reconciliation method: Source A draws on the company's original disclosures (pre
 | Non-GAAP EPS | USD 2.22 | USD 2.22 (same as above) | 0 | Adopt 2.22 |
 | GAAP net profit | 59,688 | USD 59.7 billion (same as above) | 0.02% | Adopt 59,688 |
 | Market cap (8/31) | 5.332 trillion (220.78 × 2.419 billion shares) | 5.3 trillion (terminal) | 0.06% | Use 5.33 trillion, noting basic share capital |
-| P/E (TTM) | 27.9x (based on TTM net profit of RMB 191.0 billion) | 28x (terminal) | 0.4% | Using approximately 28x |
-| FY2027 full-year revenue | RMB 400.8 billion (Q1+Q2+Q3 guidance+Q4 estimated at 1,150) | RMB 410.8 billion (if Q4 = 1,250) | <b>2.5%</b> | Use 4,008 as the base case and run a separate sensitivity analysis |
+| P/E (TTM) | 27.9x (based on TTM net profit of USD 191.0 billion) | 28x (terminal) | 0.4% | Using approximately 28x |
+| FY2027 full-year revenue | USD 400.8 billion (Q1+Q2+Q3 guidance+Q4 estimated at 1,150) | USD 410.8 billion (if Q4 = 1,250) | <b>2.5%</b> | Use 4,008 as the base case and run a separate sensitivity analysis |
 
 > Source A is NVIDIA's FY2027Q2 earnings release and 10-Q (filed 2026/08/26); Source B comprises Cailian Press (2026/08/27), NetEase Finance (2026/08/26), an AAStocks snapshot (2026/08/26) and market data terminals. Deviation = |A−B| / A.
 
@@ -29,9 +29,9 @@ The simplest reconciliation of the three is this: the company filed its quarterl
 
 - The 75.0% gross margin is both GAAP and non-GAAP. From FY2027Q1 the company's non-GAAP measure no longer excludes stock-based compensation, so the two gross margins are fully identical this time, and the prior-year gap of 75.0% versus 75.7% has disappeared. Many quick takes omitted this, making it easy to misread as "higher on an adjusted basis."
 
-- Of the RMB 59.688 billion net profit, RMB 7.771 billion is investment gain. Other income, net was RMB 7.773 billion, of which equity securities gains were RMB 7.771 billion (H1 cumulative RMB 23.707 billion). Excluding this, net profit is RMB 53.20 billion and net margin 55.3%. The working paper uses the GAAP basis, which is fine, but this layer must be understood when comparing net margins.
+- Of the USD 59.688 billion net profit, USD 7.771 billion is investment gain. Other income, net was USD 7.773 billion, of which equity securities gains were USD 7.771 billion (H1 cumulative USD 23.707 billion). Excluding this, net profit is USD 53.20 billion and net margin 55.3%. The working paper uses the GAAP basis, which is fine, but this layer must be understood when comparing net margins.
 
-- Data center RMB 89.023 billion = hyperscale 48.710 + ACIE 40.313, and the two items add up exactly to the total, indicating the segment breakdown does not mix in edge computing. Edge is listed separately at RMB 7.2 billion.
+- Data center USD 89.023 billion = hyperscale 48.710 + ACIE 40.313, and the two items add up exactly to the total, indicating the segment breakdown does not mix in edge computing. Edge is listed separately at USD 7.2 billion.
 
 ## The only 2.5% deviation: that Q4 hole
 
@@ -43,7 +43,7 @@ Treatment: the main text and valuation use 400.8 billion throughout, with a 410.
 
 ## Two easily misread points in the media roundup
 
-Point one: "Revenue of RMB 96.2 billion, doubled YoY" and "up 18% QoQ" sitting side by side read all too easily as acceleration. The opposite is true. Data center revenue over the last four quarters ran USD 51.2 billion → 62.3 billion → 75.2 billion → 89.0 billion, with QoQ growth of 21.7%, 20.7% and 18.4%, converging downward throughout; YoY growth of +117% still looks so high only because of last year's low base. Absolute revenue is growing while the growth rate slows — the standard curve for a large platform entering its mature volume-ramp phase, not acceleration.
+Point one: "Revenue of USD 96.2 billion, doubled YoY" and "up 18% QoQ" sitting side by side read all too easily as acceleration. The opposite is true. Data center revenue over the last four quarters ran USD 51.2 billion → 62.3 billion → 75.2 billion → 89.0 billion, with QoQ growth of 21.7%, 20.7% and 18.4%, converging downward throughout; YoY growth of +117% still looks so high only because of last year's low base. Absolute revenue is growing while the growth rate slows — the standard curve for a large platform entering its mature volume-ramp phase, not acceleration.
 
 Point two: A "75% gross margin" without a time dimension misleads. The company also laid out a path of 74% in Q3, 71%–72% in Q4 and a return to 72%–73% in FY2028. In other words, 75.0% is the peak of this cycle, not the norm. The draft's summary_rows correctly flags gross margin as yellow, but notes only "Q3 guidance 74%"; I added Q4's 71%–72% in m07 — the most easily overlooked line in the entire earnings report, because it sets the starting point for FY2028 EPS.
 

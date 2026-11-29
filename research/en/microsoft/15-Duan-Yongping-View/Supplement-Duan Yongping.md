@@ -36,7 +36,7 @@ My principle: what I do not understand does not affect my judgment of whether it
 
 USD 464, 25.8x P/E. Not expensive, but not cheap either.
 
-Back-of-envelope: it earns RMB 133.7 billion a year; at 25x that's RMB 3.3 trillion, roughly in line with the current market cap. In other words, at the current price you are being paid for future profit growth, not for a valuation re-rating. How much can profit grow? Azure up 43%, total revenue up 18%, profit up around 20%. That implies an annualised return of roughly 15%–20%, provided the valuation holds.
+Back-of-envelope: it earns USD 133.7 billion a year; at 25x that's USD 3.3 trillion, roughly in line with the current market cap. In other words, at the current price you are being paid for future profit growth, not for a valuation re-rating. How much can profit grow? Azure up 43%, total revenue up 18%, profit up around 20%. That implies an annualised return of roughly 15%–20%, provided the valuation holds.
 
 15%–20% annualised, for a company with this much certainty, is acceptable in my view. But if it falls to 430, the annualised return becomes 22%–25%, which would be very comfortable. So my approach is: buy a little now, buy more below 430.
 
@@ -44,7 +44,7 @@ Back-of-envelope: it earns RMB 133.7 billion a year; at 25x that's RMB 3.3 trill
 
 The biggest fear isn't Google, and it isn't antitrust. It's that "AI ultimately isn't that big a deal."
 
-The market now assumes AI will transform everything the way the internet did, and on that basis is willing to pay a premium for compute. If, three years from now, AI turns out to be just a better search engine plus a better writing assistant, and enterprises are willing to pay only USD 10 per user per month extra rather than USD 30, then Azure's growth falls from 43% to 15% and the RMB 175 billion investment has been wasted.
+The market now assumes AI will transform everything the way the internet did, and on that basis is willing to pay a premium for compute. If, three years from now, AI turns out to be just a better search engine plus a better writing assistant, and enterprises are willing to pay only USD 10 per user per month extra rather than USD 30, then Azure's growth falls from 43% to 15% and the USD 175 billion investment has been wasted.
 
 How big is this risk? I don't know. But one thing I do know: when everyone believes the same thing, the price of that thing has already priced in the good news. So I won't go all in.
 

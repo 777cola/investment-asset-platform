@@ -15,7 +15,7 @@ Basis of presentation: (1) Revenue, margins and cash flow are 2026Q2 (April–Ju
 | Gate One: Circle of Competence | Through | 8/10 | Connect scattered data into an ontology, run decisions on top of it and charge by subscription—that is the model in one sentence |
 | Stage Two: A Good Business | Through | 9/10 | GAAP operating margin 47%, adjusted 62%, free cash flow margin 63% — pricing power on this scale is rare |
 | Stage Three: Moat | Passed | 8/10 | Government security clearance, the Ontology data model and the migration cost of on-site implementation are all real |
-| Level 4: Management | Questionable | 6/10 | Strong product judgement, but stock-based compensation of RMB 265 million in the quarter, 13.7% of revenue, and continued selling by the team |
+| Level 4: Management | Questionable | 6/10 | Strong product judgement, but stock-based compensation of USD 265 million in the quarter, 13.7% of revenue, and continued selling by the team |
 | Level 5 Margin of safety | Does not pass | 1/10 | At 74x price-to-sales and roughly 140x P/E (TTM), there is no cushion whatsoever |
 | Level Six: Discipline | Fails | 3/10 | The buy case rests on "a greater fool paying up" rather than on any verifiable value premise |
 | Comprehensive | Does not pass | 35/60 | Palantir: a good business at an extreme valuation. On the watchlist; we are not participating at current pricing. |

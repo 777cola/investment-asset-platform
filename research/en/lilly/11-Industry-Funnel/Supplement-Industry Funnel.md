@@ -2,7 +2,7 @@
 
 - Research date：2026/11/09
 - Price：1411.95 USD
-- Market cap：About USD 1.33 trillion
+- Market cap：approx. USD 1.33 trillion
 
 ## Notes
 
@@ -12,12 +12,12 @@ Screening process: roughly twenty innovative-drug companies market-wide with mar
 
 | Company | Market cap | Revenue growth | Gross margin | P/E (TTM) | ROE | Metabolic-pipeline positioning |
 |---|---|---|---|---|---|---|
-| Eli Lilly | About USD 1.33 trillion | +38.6% | 84.4% | 48.2x | 74.6%（2024） | Eli Lilly (LLY) 2026Q3: tirzepatide sales reach USD 16.075 billion in a single quarter, 60% share |
-| Novo Nordisk | About USD 182 billion | Net sales under pressure (-4% in Q1 2026) | Approximately 84% | 10.6x | Around 30% | 40% share, oral Wegovy leads |
-| Amgen | About USD 170 billion | Single digits to low double digits | About 70% | Around 15x | Above 80% (leverage-driven) | MariTide monthly formulation, Phase III |
-| Pfizer | About USD 140 billion | Single digits | Approximately 70% | 9–10x | Around 10% | Oral GLP-1 pipeline, clinical stage |
-| Merck | About USD 220 billion | Single digits | Approximately 76% | Around 10x | Around 35% | No core GLP-1 assets, Keytruda patent cliff looming |
-| Innovent Biologics (Hong Kong stocks) | About HKD 150 billion | Around +40% | Approximately 80% | Early stage of turning losses into profits | Low | Mazdutide (dual-target) ramping up in China |
+| Eli Lilly | approx. USD 1.33 trillion | +38.6% | 84.4% | 48.2x | 74.6% (2024)  | Eli Lilly (LLY) 2026Q3: tirzepatide sales reach USD 16.075 billion in a single quarter, 60% share |
+| Novo Nordisk | approx. USD 182 billion | Net sales under pressure (-4% in Q1 2026) | approx. 84% | 10.6x | Around 30% | 40% share, oral Wegovy leads |
+| Amgen | approx. USD 170 billion | Single digits to low double digits | approx. 70% | Around 15x | Above 80% (leverage-driven) | MariTide monthly formulation, Phase III |
+| Pfizer | approx. USD 140 billion | Single digits | approx. 70% | 9–10x | Around 10% | Oral GLP-1 pipeline, clinical stage |
+| Merck | approx. USD 220 billion | Single digits | approx. 76% | Around 10x | Around 35% | No core GLP-1 assets, Keytruda patent cliff looming |
+| Innovent Biologics (Hong Kong stocks) | approx. HKD 150 billion | Around +40% | approx. 80% | Early stage of turning losses into profits | Low | Mazdutide (dual-target) ramping up in China |
 
 > Eli Lilly data is sourced from the 2026Q3 financial report and the 2026/11/09 close. Novo's market cap is approximated as the 11/09 ADR of USD 41.40 × 4.406 billion shares, with the P/E of about 10.6x an approximate TTM figure. Amgen, Pfizer, Merck and Innovent are order-of-magnitude estimates based on public quotes and the latest financial reports; these have not been verified item by item and are used only for ranking, not as a basis for valuation.
 

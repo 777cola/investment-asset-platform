@@ -6,7 +6,7 @@
 
 ## Notes
 
-Sharp's JPY 388.8 billion transaction amount is as announced in March 2016. FII's June 2018 IPO raised about RMB 27.1 billion, and the Lordstown plant was acquired for about USD 230 million in May 2022. The Wisconsin investment commitment and subsequent scale-back are drawn from public reports spanning 2017–2020. The payout ratio of about 55% and yield below 3% are rough calculations based on recent dividends and the current price. Liu Young-way's birth year and education are taken from his public résumé.
+Sharp's JPY 388.8 billion transaction amount is as announced in March 2016. FII's June 2018 IPO raised about TWD 27.1 billion, and the Lordstown plant was acquired for about USD 230 million in May 2022. The Wisconsin investment commitment and subsequent scale-back are drawn from public reports spanning 2017–2020. The payout ratio of about 55% and yield below 3% are rough calculations based on recent dividends and the current price. Liu Young-way's birth year and education are taken from his public résumé.
 
 ## Key people and decision-making mechanism
 
@@ -24,7 +24,7 @@ Sharp's JPY 388.8 billion transaction amount is as announced in March 2016. FII'
 | Year | Action | Amount | Results and assessment |
 |---|---|---|---|
 | 2016 | Acquire a 66% stake in Sharp | approx. JPY 388.8 billion | Panel, brand and home-appliance channels secured. Loss-making for years before turning profitable after 2020. Strategically necessary, but financially mediocre returns |
-| 2018 | Foxconn Industrial Internet listed on the A-share market | Raised approximately RMB 27.1 billion | The cloud business operates as a standalone platform and has become the valuation anchor for this AI rally — a cleanly structured step |
+| 2018 | Foxconn Industrial Internet listed on the A-share market | Raised approximately TWD 27.1 billion | The cloud business operates as a standalone platform and has become the valuation anchor for this AI rally — a cleanly structured step |
 | 2020 | Launches MIH open EV platform | Asset-light alliance | Scale revenue remains elusive: the alliance is loud, but orders are small |
 | 2022 | Buy the Lordstown plant in Ohio | approx. USD 230 million | EV contract manufacturing: the partnership was scaled back in 2023, leaving capacity idle; widely regarded as a failed case |
 | 2023 | Exits India semiconductor joint venture (Vedanta) | — | Cut losses promptly and stop funding wafer projects that are going nowhere. |

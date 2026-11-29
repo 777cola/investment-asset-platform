@@ -12,11 +12,11 @@ The thresholds come from a seven-metric hard screen designed to weed out weak co
 
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
-| ROE (TTM)  | ~5.2% (net profit of RMB 3.80 billion ÷ equity of ~RMB 73 billion, rough calculation) | ≥15%, five consecutive years | However |
+| ROE (TTM)  | ~5.2% (net profit of USD 3.80 billion ÷ equity of ~USD 73 billion, rough calculation) | ≥15%, five consecutive years | However |
 | Gross margin | 16.8% (automotive business 16.9%) | ≥30% | However |
 | Net margin | 3.9% (operating margin 1.4%) | ≥10% | However |
 | Debt-to-asset ratio | Net cash of about 40% of the total (no interest-bearing debt pressure) | ≤50% | Through |
-| Operating cash flow/net profit | 4.2x (RMB 4.697 billion ÷ RMB 1.114 billion) | ≥1x | Passed |
+| Operating cash flow/net profit | 4.2x (USD 4.697 billion ÷ USD 1.114 billion) | ≥1x | Passed |
 | Free cash flow | -USD 1.092 billion (capex USD 5.789 billion) | Positive | However |
 | Revenue and profit grow in tandem | Revenue +25.5%, net profit attributable to shareholders -4.9% | Same direction, with profit growth no lower than revenue growth | However |
 
@@ -40,11 +40,11 @@ Together, the two points say one thing: Tesla will not die from a lack of money,
 
 ## Are the five non-passing items fatal? Fatal for DCF; not applicable to option pricing
 
-Run a DCF and all five tests fail, each on a hard point: a 3.9% net margin means any price war wipes out profit entirely; negative free cash flow means expansion is funded by financing; poor growth quality means revenue growth creates no shareholder value. On a DCF basis, the RMB 1.48 trillion market cap requires free cash flow of more than USD 70 billion by 2035 — the combined total of Toyota, BYD and CATL today.
+Run a DCF and all five tests fail, each on a hard point: a 3.9% net margin means any price war wipes out profit entirely; negative free cash flow means expansion is funded by financing; poor growth quality means revenue growth creates no shareholder value. On a DCF basis, the USD 1.48 trillion market cap requires free cash flow of more than USD 70 billion by 2035 — the combined total of Toyota, BYD and CATL today.
 
 But the market is not buying a DCF. Tesla buyers are pricing three things: software revenue from FSD, capacity revenue from Robotaxi and robot revenue from Optimus. None of the three sits in the income statement today, so none of the seven hard metrics can measure them. This is where "negative screening" breaks down on an option-type company — it can tell you this is not a first-tier manufacturer, but not what the option is worth.
 
-The practical approach is to separate the two: use the seven tests to judge what the physical "auto + energy storage" business is worth (conclusion: RMB 500–600 billion), and probability weighting to judge what the option is worth (conclusion: the current price has already prepaid most of the probability of success). Only adding the two together fully explains the USD 374 figure.
+The practical approach is to separate the two: use the seven tests to judge what the physical "auto + energy storage" business is worth (conclusion: USD 500–600 billion), and probability weighting to judge what the option is worth (conclusion: the current price has already prepaid most of the probability of success). Only adding the two together fully explains the USD 374 figure.
 
 ## Sources
 

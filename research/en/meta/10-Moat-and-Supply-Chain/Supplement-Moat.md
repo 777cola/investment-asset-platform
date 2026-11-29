@@ -25,11 +25,11 @@ Competitor data is sourced from each company's 2026Q3 financial reports and the 
 
 | Competitor | Scale/growth | Monetization exit | The threat to Meta | Threat level |
 |---|---|---|---|---|
-| Google | Revenue of RMB 127.58 billion, up 24.7%, including advertising revenue of RMB 82.01 billion, +10.6% | Search ads + cloud + subscriptions | The only rival with models, chips, cloud and distribution under one roof | High |
+| Google | Revenue of USD 127.58 billion, up 24.7%, including advertising revenue of USD 82.01 billion, +10.6% | Search ads + cloud + subscriptions | The only rival with models, chips, cloud and distribution under one roof | High |
 | ByteDance/TikTok | Unlisted, global leader in short video | Advertising + e-commerce | Capture user time, especially among 18–34 year-olds | Mid-to-high |
-| Amazon | Revenue of RMB 201.94bn, up 12.1%, including advertising revenue of RMB 19.64bn | Retail media advertising + AWS | E-commerce entry point; Muse operations already blocked | Mid |
+| Amazon | Revenue of USD 201.94bn, up 12.1%, including advertising revenue of USD 19.64bn | Retail media advertising + AWS | E-commerce entry point; Muse operations already blocked | Mid |
 | OpenAI | Not listed; subscription + API | The model is the product | Seizing the AI agent gateway, without a social graph | Mid |
-| Snap / Pinterest / Reddit | Quarterly revenue RMB 1.72 / 1.17 / 0.895 billion | Single-advertising | The scale differs by an order of magnitude and poses no direct threat | Low |
+| Snap / Pinterest / Reddit | Quarterly revenue USD 1.72 / 1.17 / 0.895 billion | Single-advertising | The scale differs by an order of magnitude and poses no direct threat | Low |
 
 > Google and Amazon figures are taken from each company's 2026Q3 report as compiled by Everbright Securities (2026/10/30). Snap has yet to report for Q3, so Q2 data is used; Pinterest and Reddit figures are for 2026Q3 (released 10/28). ByteDance and OpenAI are unlisted and disclose no public financials.
 
@@ -57,7 +57,7 @@ Third, construction timelines. A hyperscale data centre takes 18 to 30 months fr
 
 Google has built TPUs in-house over a decade, with unit inference costs far below buying GPUs, and its cloud business can sell idle compute; Microsoft has Azure, so the same capex serves both internal and external customers; Amazon has AWS, where capex turns directly into revenue.
 
-Meta has none of this. Every GPU it buys serves only its own advertising and Muse, with no second outlet. Spend the same RMB 100 billion: Google recovers RMB 30 billion, while Meta recovers only incremental advertising — hence its cost advantage score of 4/10. In-house MTIA can fill part of the gap, but it covers inference only, not training.
+Meta has none of this. Every GPU it buys serves only its own advertising and Muse, with no second outlet. Spend the same USD 100 billion: Google recovers USD 30 billion, while Meta recovers only incremental advertising — hence its cost advantage score of 4/10. In-house MTIA can fill part of the gap, but it covers inference only, not training.
 
 ## An underappreciated moat: advertisers' organisational inertia
 
@@ -71,7 +71,7 @@ This is not a TikTok story. TikTok competes for time spent, and Meta has already
 
 The Google threat is structural: Gemini (models), TPU (chips), cloud (the monetisation outlet), and Android and Chrome (distribution) — all four in place. For the same USD 20 billion of investment, Google's risk exposure is only half of Meta's, because it can sell compute to customers to recoup the cost. In the agent battle, Google also has search and email as two natural task entry points.
 
-The second-layer threat is entry-point migration. If agents become the primary entry point, Meta's feed degrades from an entry point to a content source. That will not materialise within a year, but it is the only reason worth committing RMB 140 billion of capex — the bet is on not being pushed downstream by Google and OpenAI.
+The second-layer threat is entry-point migration. If agents become the primary entry point, Meta's feed degrades from an entry point to a content source. That will not materialise within a year, but it is the only reason worth committing USD 140 billion of capex — the bet is on not being pushed downstream by Google and OpenAI.
 
 ## Where will the moat be breached first?
 

@@ -36,7 +36,7 @@ If a business's profit is determined by something I do not understand, I should 
 
 Answer: I am not buying at the current price. USD 1,082, or 6.5x 2027 expected earnings, sounds cheap, but those earnings rest on an 84.9% gross margin. If gross margin reverts to 45%, the same price becomes 24x or 28x — no longer cheap.
 
-My usual approach: how much can this company earn in a normal year? On RMB 150 billion revenue, a 45% gross margin and a 30% net margin, it earns RMB 13.5 billion a year, or about USD 12 per share. At 15x, that is USD 160; at 20x, USD 240. Even if AI has structurally raised its center, 30x gets you only USD 360. The current USD 1,082 already prices in the wildest assumptions.
+My usual approach: how much can this company earn in a normal year? On USD 150 billion revenue, a 45% gross margin and a 30% net margin, it earns USD 13.5 billion a year, or about USD 12 per share. At 15x, that is USD 160; at 20x, USD 240. Even if AI has structurally raised its center, 30x gets you only USD 360. The current USD 1,082 already prices in the wildest assumptions.
 
 Of course, the market can stay crazier than me for longer. So I will not short it; I just will not buy it. Below 700, I will take a serious look — not because it is cheap, but because the risk-reward would then be right.
 

@@ -2,7 +2,7 @@
 
 - Research date：2026/08/21
 - Price：29.02 HKD
-- Market cap：About HKD 747 billion
+- Market cap：approx. HKD 747 billion
 
 ## Notes
 
@@ -14,9 +14,9 @@ Share price: 2026/05/26 29.76 → 2026/06/26 21.42 → 2026/07/29 31.88 → 2026
 |---|---|---|---|
 | 2026/05/26 | Q1 results: adjusted net profit down c.40% YoY; company simultaneously announces HKD 20bn buyback | Next day -4.6% (29.76 → 28.40) | Fundamentals are bearish, the buyback is bullish; net effect negative |
 | 2026/06/26 | Memory contract prices have been revised higher again, while the Hang Seng Tech Index has fallen to a fresh low for the year | -3.9% to 21.42, 52-week low | Signal: cost shock + sector liquidity |
-| 2026/07/08 | No company announcements; Hang Seng Tech rebounds in a single day | +9.5%（23.10 → 25.30） | Noise: sector recovery + short covering |
+| 2026/07/08 | No company announcements; Hang Seng Tech rebounds in a single day | +9.5% (23.10 → 25.30)  | Noise: sector recovery + short covering |
 | 2026/07/27—07/29 | PENGCHENG pre-sale and delivery schedule disclosed early by channels, lifting market expectations | Three days +19.3% (26.72 → 31.88) | Half-signal: new model expectations not yet confirmed by order data |
-| 2026/07/31 | Spiked then pulled back, no substantive news | -7.3%（31.04 → 28.78） | Noise: profit-taking |
+| 2026/07/31 | Spiked then pulled back, no substantive news | -7.3% (31.04 → 28.78)  | Noise: profit-taking |
 | 2026/08/18 | Q2 results: revenue -6.1%, adjusted net profit -42.6%, automotive gross margin 19.2% | +1.2% on the day, +4.8% the next day | Signal: bad news fully priced in, expectations already cut to the bone |
 | 2026/08/21 | Four-day winning run; Hang Seng Tech firms | +4.5% to 29.02 | Noise + sentiment: oversold rebound |
 

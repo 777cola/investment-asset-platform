@@ -6,17 +6,17 @@
 
 ## Notes
 
-Correlation coefficients are subjective estimates; no regression was run. Position size is measured as a share of the equity portfolio's market value. Trigger prices refer to closing prices; execute in tranches. Dividends assume RMB 24 per share for 2026 (RMB 6 per quarter).
+Correlation coefficients are subjective estimates; no regression was run. Position size is measured as a share of the equity portfolio's market value. Trigger prices refer to closing prices; execute in tranches. Dividends assume TWD 24 per share for 2026 (TWD 6 per quarter).
 
 ## Positioning recommendation (% of equity portfolio market value)
 
 | Scenario | Target position | Rationale |
 |---|---|---|
-| Already held (cost below RMB 1,800) | Maintain 8%–10%, no profit-taking | The thesis holds; selling risks buying back above 30% |
-| Already held (cost above RMB 2,200) | Hold at 8%, no change | Thin margin of safety; rely on dividends and time to build a buying opportunity |
-| Zero position | 0%, place orders in batches at RMB 2,000 | Current odds 1:3, neutral scenario only +9% |
-| RMB 2,000 trigger | Build to 6% | Corresponds to 19x in 2026 and 16x in 2027 |
-| RMB 1,800 trigger | Build to 10% | Trading at 14x 2027 earnings, near the low end of its historical mid-range |
+| Already held (cost below TWD 1,800) | Maintain 8%–10%, no profit-taking | The thesis holds; selling risks buying back above 30% |
+| Already held (cost above TWD 2,200) | Hold at 8%, no change | Thin margin of safety; rely on dividends and time to build a buying opportunity |
+| Zero position | 0%, place orders in batches at TWD 2,000 | Current odds 1:3, neutral scenario only +9% |
+| TWD 2,000 trigger | Build to 6% | Corresponds to 19x in 2026 and 16x in 2027 |
+| TWD 1,800 trigger | Build to 10% | Trading at 14x 2027 earnings, near the low end of its historical mid-range |
 | Gross margin falls below 60%; monthly revenue turns negative MoM | Cut to 4% or exit the position | The thesis is disproven; the valuation center shifts lower |
 
 > Position sizing is expressed as a percentage of the equity portfolio's market value, excluding cash and bonds. Trigger prices are based on closing prices; stagger purchases to avoid single-point timing and buy no more than half the target position at a time.
@@ -42,9 +42,9 @@ Two constraints bind. The first is concentration: TSMC's correlation with Nvidia
 
 ## II. Three price levels for adding to positions
 
-First tranche at RMB 2,000 (19x 2026, 16x 2027), building to 6%. At this level the market starts to discount cyclical risk, and risk-reward improves from 1:3 to 1:1.3.
+First tranche at TWD 2,000 (19x 2026, 16x 2027), building to 6%. At this level the market starts to discount cyclical risk, and risk-reward improves from 1:3 to 1:1.3.
 
-Second tranche at RMB 1,800 (14x 2027), building to 10% — the lower edge of the 2015–2025 P/E midpoint, a level historically seen only in downturns. Third tranche below RMB 1,600 (13x 2027), building to the 12% cap; this tranche requires confirmation that gross margin has already fallen to around 58%, otherwise it risks catching a falling knife.
+Second tranche at TWD 1,800 (14x 2027), building to 10% — the lower edge of the 2015–2025 P/E midpoint, a level historically seen only in downturns. Third tranche below TWD 1,600 (13x 2027), building to the 12% cap; this tranche requires confirmation that gross margin has already fallen to around 58%, otherwise it risks catching a falling knife.
 
 ## III. Trimming and stop-losses: let the thesis, not the price, drive the decision
 
@@ -56,11 +56,11 @@ The probability of both conditions being met at once is not high, but once they 
 
 Rebalance quarterly, in sync with the earnings call. Rule: if the position exceeds the upper limit by 2 percentage points (e.g., rises to 14%), trim it back to 12%; if it falls 2 percentage points below the lower limit (e.g., drops to 6%) and the thesis is intact, top it up to 8%. No monthly fine-tuning, to avoid trading costs and emotional interference.
 
-Dividend treatment: RMB 24 per share in 2026, a 1.0% dividend yield; reinvest rather than withdraw. TSMC's compounding comes mainly from capital appreciation; dividends are just a rounding error.
+Dividend treatment: TWD 24 per share in 2026, a 1.0% dividend yield; reinvest rather than withdraw. TSMC's compounding comes mainly from capital appreciation; dividends are just a rounding error.
 
 ## V. Stress test: what if AI capex is halved
 
-Assume the four major North American cloud providers cut capex 30% YoY in 2027. TSMC's revenue growth then slows to -5%, gross margin reverts to 53% and EPS comes in at about RMB 78. At 16x — a typical downcycle multiple — the stock is worth RMB 1,248, 48% below the current price. This is a stress test, not a forecast.
+Assume the four major North American cloud providers cut capex 30% YoY in 2027. TSMC's revenue growth then slows to -5%, gross margin reverts to 53% and EPS comes in at about TWD 78. At 16x — a typical downcycle multiple — the stock is worth TWD 1,248, 48% below the current price. This is a stress test, not a forecast.
 
 In that scenario a 12% position would cut portfolio returns by 5.8pp. Is that tolerable? It depends on what else is in the portfolio: hold Nvidia and ASML alongside it and the correlation across the three would amplify total losses to 12%–15%. This is why AI exposure must be sized on a combined basis, not by looking at the position size of a single name.
 
@@ -72,5 +72,5 @@ Conclusion: the 12% cap is the cap for "can withstand a halving." If your tolera
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)
-- TSMC August revenue rose double digits on both measures to RMB 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
+- TSMC August revenue rose double digits on both measures to TWD 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
 - TSMC (2330.TW) trades near the top of its 52-week range, per batchdata market data as of the September 11, 2026 close.

@@ -86,11 +86,11 @@ The on-balance-sheet picture is clean: USD 59.6 billion of fixed-rate debt, long
 
 ## Chain the four quarters together: this is acceleration, not a step change
 
-The quarterly AI revenue trajectory can be reconstructed: roughly RMB 8.76 billion in FY26Q1, RMB 10.84 billion in Q2, RMB 16.7 billion in Q3, and guidance of RMB 21.7 billion for Q4 (Q1 and Q2 back-solved from full-year guidance of RMB 58 billion). Sequential growth was +24%, +54% and +30%, respectively.
+The quarterly AI revenue trajectory can be reconstructed: roughly USD 8.76 billion in FY26Q1, USD 10.84 billion in Q2, USD 16.7 billion in Q3, and guidance of USD 21.7 billion for Q4 (Q1 and Q2 back-solved from full-year guidance of USD 58 billion). Sequential growth was +24%, +54% and +30%, respectively.
 
 These three numbers carry more information than the +221% YoY figure. YoY compares against last year's low base; sequential shows current acceleration or deceleration. Q3's +54% is an outlier, reflecting Google TPU v7 volume shipments plus Anthropic's initial deployment; Q4 falling back to +30% signals the high base has arrived.
 
-FY26 full-year RMB 58 billion and FY27 guidance of RMB 115 billion imply growth of +98%. That number needs unpacking: if Q4 annualises to RMB 86.8 billion, then FY27's RMB 115 billion means a further 32% for the full year—not a doubling, but sustaining Q4's run rate for four quarters. So "doubling" is a YoY measure, not a growth-rate measure. The market is sensitive to this distinction, which is why the stock did not rise after guidance.
+FY26 full-year USD 58 billion and FY27 guidance of USD 115 billion imply growth of +98%. That number needs unpacking: if Q4 annualises to USD 86.8 billion, then FY27's USD 115 billion means a further 32% for the full year—not a doubling, but sustaining Q4's run rate for four quarters. So "doubling" is a YoY measure, not a growth-rate measure. The market is sensitive to this distinction, which is why the stock did not rise after guidance.
 
 ## Three items that are not on the income statement
 

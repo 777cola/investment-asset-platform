@@ -6,7 +6,7 @@
 
 ## Notes
 
-This chapter has 12 sections in the standard sell-side report structure. Earnings forecasts are our own: 2026E revenue at the midpoint of company guidance, EBITDA at a 62% margin and capex at the RMB 37–39 billion guidance midpoint; 2027E assumes order conversion and declining capex intensity. Valuation methodology is consistent with m04. Historical financials come from the 2026Q3 earnings release and 10-Q; prices and market cap as of the November 20, 2026 close.
+This chapter has 12 sections in the standard sell-side report structure. Earnings forecasts are our own: 2026E revenue at the midpoint of company guidance, EBITDA at a 62% margin and capex at the USD 37–39 billion guidance midpoint; 2027E assumes order conversion and declining capex intensity. Valuation methodology is consistent with m04. Historical financials come from the 2026Q3 earnings release and 10-Q; prices and market cap as of the November 20, 2026 close.
 
 ## Financial summary (USD million)
 
@@ -27,9 +27,9 @@ This chapter has 12 sections in the standard sell-side report structure. Earning
 
 | Metric | 2026E | 2027E | Assumptions |
 |---|---|---|---|
-| Revenue | 131.5 | 250 | 2026 guidance midpoint of RMB 13.0–13.3 billion; 2027 to double as orders convert |
+| Revenue | 131.5 | 250 | 2026 guidance midpoint of USD 13.0–13.3 billion; 2027 to double as orders convert |
 | Adjusted EBITDA | 81.5 | 130 | 62% → 52% (lower rents, higher power tariffs) |
-| Net interest | -35 | -45 | Debt from RMB 53 billion to RMB 56 billion, cost 8%–9% |
+| Net interest | -35 | -45 | Debt from USD 53 billion to USD 56 billion, cost 8%–9% |
 | Operating cash flow | 55 | 110 | Including customer prepayments |
 | Capital expenditure | 370 | 70 | 2027: intensity falls to 28% of revenue (core variable) |
 | Free cash flow | -295 | +40 | Re-rating hinges on a sharp step-down in capex |
@@ -69,19 +69,19 @@ Competitors can replicate this model: Nebius, Crusoe and IREN use the same templ
 
 ## IV. Financial analysis: growth and cash burn move in lockstep
 
-Growth quality: revenue beat guidance for three consecutive quarters, yet adjusted operating margin fell from 15.9% a year earlier to 10.4%. Expenses are outrunning revenue, with no scale effect yet. The bright spot is GAAP operating profit turning positive for the first time (RMB 207 million), a genuine improvement at the operating level.
+Growth quality: revenue beat guidance for three consecutive quarters, yet adjusted operating margin fell from 15.9% a year earlier to 10.4%. Expenses are outrunning revenue, with no scale effect yet. The bright spot is GAAP operating profit turning positive for the first time (USD 207 million), a genuine improvement at the operating level.
 
-Cash quality is the weak spot. Operating cash flow was RMB 1.975 billion, of which RMB 2.127 billion was customer prepayments, leaving a negative figure after exclusion. Capex cash spending was RMB 9.441 billion (RMB 14.5 billion on an accrual basis), and free cash flow was negative RMB 7.466 billion, widening each quarter (-4.71 / -5.74 / -7.47). Debt: RMB 46.873 billion at a cost of 7.9%, RMB 41.6 billion with recourse, RMB 13.4 billion due within two years, cash of RMB 5.5 billion.
+Cash quality is the weak spot. Operating cash flow was USD 1.975 billion, of which USD 2.127 billion was customer prepayments, leaving a negative figure after exclusion. Capex cash spending was USD 9.441 billion (USD 14.5 billion on an accrual basis), and free cash flow was negative USD 7.466 billion, widening each quarter (-4.71 / -5.74 / -7.47). Debt: USD 46.873 billion at a cost of 7.9%, USD 41.6 billion with recourse, USD 13.4 billion due within two years, cash of USD 5.5 billion.
 
-The trend across the three quarters of 2026 is clear: revenue of RMB 1.82 → 2.58 → 3.66 billion (the latter two derived), free cash flow of negative RMB 4.71 → 5.74 → 7.47 billion. For every RMB 100 million of additional revenue, the cash shortfall widens by about RMB 140 million — direct evidence of negative operating leverage.
+The trend across the three quarters of 2026 is clear: revenue of USD 1.82 → 2.58 → 3.66 billion (the latter two derived), free cash flow of negative USD 4.71 → 5.74 → 7.47 billion. For every USD 100 million of additional revenue, the cash shortfall widens by about USD 140 million — direct evidence of negative operating leverage.
 
-One item deserves separate accounting: customer prepayments are booked as deferred revenue (a liability). The RMB 2.127 billion increase this quarter means equivalent compute must be delivered in future to convert it into revenue. If delivery slips, the money must be refunded or compensated — and with only 1.7GW of 4.6GW in operation, delivery risk is not hypothetical.
+One item deserves separate accounting: customer prepayments are booked as deferred revenue (a liability). The USD 2.127 billion increase this quarter means equivalent compute must be delivered in future to convert it into revenue. If delivery slips, the money must be refunded or compensated — and with only 1.7GW of 4.6GW in operation, delivery risk is not hypothetical.
 
 ## V. Management: score execution and capital allocation separately
 
 The three founders split responsibilities cleanly: Michael Intrator (CEO; founded former energy trading software company GasTech) runs strategy and external affairs, Brian Venturo (CSO; former hedge fund trader) runs capital, and Brannin McBee (CDO) runs site selection, power and contracts. Delivery speed is the industry benchmark: 900MW of contracts added and 200MW brought online in a single quarter.
 
-Capital allocation is aggressive. In 2025 it planned to acquire Core Scientific (gaining power and ready-built data centers) with about USD 9 billion in stock, which the target's shareholders rejected in October; it then shifted to leasing power and self-building. In 2026 it is simultaneously pursuing RMB 4.2 billion in convertible bonds, RMB 2.6 billion in delayed-draw loans and a 35 million share follow-on offering. Dual-class shares and the Nvidia affiliation triangle (supplier + shareholder + backstop) constitute a governance discount.
+Capital allocation is aggressive. In 2025 it planned to acquire Core Scientific (gaining power and ready-built data centers) with about USD 9 billion in stock, which the target's shareholders rejected in October; it then shifted to leasing power and self-building. In 2026 it is simultaneously pursuing USD 4.2 billion in convertible bonds, USD 2.6 billion in delayed-draw loans and a 35 million share follow-on offering. Dual-class shares and the Nvidia affiliation triangle (supplier + shareholder + backstop) constitute a governance discount.
 
 The incentive structure merits attention: management compensation is mainly equity, tightly linking the share price to personal wealth. That is a positive incentive during expansion, but with the stock -71.4% from its high it could induce "more aggressive financing to sustain growth" — bad for creditors and not necessarily good for shareholders either.
 
@@ -93,7 +93,7 @@ All three legs face constraints. The power ramp is capped by grid connection and
 
 Customer mix has eased only slightly. The top two customers at 54% of revenue is a 2026Q3 figure; Microsoft alone accounted for 62% in 2024. What that buys is "multiple customers can all build their own" — diversification has not reduced risk, it has shifted it from "one customer" to "one industry."
 
-One ratio captures the quality of the growth drivers: new orders of USD 28.5 billion ÷ new cash capex of USD 9.441 billion ≈ 3.0. That implies RMB 0.33 of equipment investment per RMB 1 of orders — not bad on the face of it, but orders are paid in installments over 5 years while equipment is paid in cash up front. The timing mismatch is the problem.
+One ratio captures the quality of the growth drivers: new orders of USD 28.5 billion ÷ new cash capex of USD 9.441 billion ≈ 3.0. That implies USD 0.33 of equipment investment per USD 1 of orders — not bad on the face of it, but orders are paid in installments over 5 years while equipment is paid in cash up front. The timing mismatch is the problem.
 
 ## VII. Competitive landscape: the middleman occupies the most awkward position
 
@@ -105,7 +105,7 @@ Nebius and IREN show what that leverage costs. Revenue models are similar across
 
 ## VIII. Risk warnings: five types, four tied to capital structure
 
-① Refinancing risk: RMB 13.4 billion matures in 2027 against RMB 5.5 billion of cash; unsecured bond yields have risen to about 15%. ② Customer concentration: the top two customers account for 54%, and contracts represent maximum commitment amounts, not guaranteed payments. ③ Depreciation assumptions: extending from 6 years to 4 years turns GAAP operating profit negative immediately and adds RMB 11.5 billion in annual depreciation.
+① Refinancing risk: USD 13.4 billion matures in 2027 against USD 5.5 billion of cash; unsecured bond yields have risen to about 15%. ② Customer concentration: the top two customers account for 54%, and contracts represent maximum commitment amounts, not guaranteed payments. ③ Depreciation assumptions: extending from 6 years to 4 years turns GAAP operating profit negative immediately and adds USD 11.5 billion in annual depreciation.
 
 ④ Equity dilution: 35 million shares issued (about 6.3%) plus roughly 3% annual equity compensation. ⑤ Circular financing breaks down: Nvidia is under SEC investigation over its accounting treatment and Jensen Huang has resigned as CEO, weakening the credibility of supply priority and backstop commitments. The five risks reinforce one another; their transmission paths all point to dilution.
 
@@ -133,7 +133,7 @@ The asset method offers another lens: 4.6GW × USD 30 million/MW ≈ USD 138 bil
 
 ## 11. Investment recommendation: avoid, with no buy price set
 
-The argument is not that AI demand will fall — that probability is very low. It is that equity is priced off the credit market, not off AI demand. In mid-November its unsecured bond yield was about 15%: the bond market is already pricing default, while the equity market is still pricing the RMB 132.5 billion order book.
+The argument is not that AI demand will fall — that probability is very low. It is that equity is priced off the credit market, not off AI demand. In mid-November its unsecured bond yield was about 15%: the bond market is already pricing default, while the equity market is still pricing the USD 132.5 billion order book.
 
 A reassessment requires all three: ① free cash flow gap narrows for two consecutive quarters, with management specifying the quarter it turns positive; ② debt duration extended beyond 5 years, or a successful new issue with a coupon below 10%; ③ at least one major customer contract converted to guaranteed payment. The same view can be expressed through NVIDIA, TSMC, the three HBM players, or Microsoft.
 
@@ -143,9 +143,9 @@ The conclusion is the same for every investor type; only the framing differs. Va
 
 ## 12. Appendix: Debt, Operations and Methodology Notes
 
-Debt: Total debt RMB 46.873 billion at an average cost of 7.9%, comprising RMB 41.6 billion of recourse debt, with roughly RMB 13.4 billion maturing within two years; the 9.625% unsecured notes issued in June traded at a secondary-market yield of about 15% in mid-November. Operations: 4.6GW contracted and 1.7GW in operation, with +900MW contracted and +200MW brought into operation in the quarter.
+Debt: Total debt USD 46.873 billion at an average cost of 7.9%, comprising USD 41.6 billion of recourse debt, with roughly USD 13.4 billion maturing within two years; the 9.625% unsecured notes issued in June traded at a secondary-market yield of about 15% in mid-November. Operations: 4.6GW contracted and 1.7GW in operation, with +900MW contracted and +200MW brought into operation in the quarter.
 
-Guidance: Full-year capex of RMB 37–39 billion and revenue of RMB 13–13.3 billion; Q4 interest of RMB 1.05–1.15 billion; customer prepayments of about RMB 9 billion. Definitions: Free cash flow = operating cash flow − cash capex (−RMB 7.466 billion, the most optimistic basis); net debt including lease liabilities of about RMB 61 billion; market cap = 39.51 × 556.13 million shares = USD 21.98 billion.
+Guidance: Full-year capex of USD 37–39 billion and revenue of USD 13–13.3 billion; Q4 interest of USD 1.05–1.15 billion; customer prepayments of about USD 9 billion. Definitions: Free cash flow = operating cash flow − cash capex (−USD 7.466 billion, the most optimistic basis); net debt including lease liabilities of about USD 61 billion; market cap = 39.51 × 556.13 million shares = USD 21.98 billion.
 
 Data definitions: throughout this report "USD billion" means 100 million = 1 unit; free cash flow is consistently on a cash-capex basis; net debt includes lease liabilities when discussing EV. m03 reconciles these three definitions in detail for readers to cross-check.
 

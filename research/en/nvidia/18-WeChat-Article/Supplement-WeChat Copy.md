@@ -8,7 +8,7 @@
 
 WeChat official account post, plain text, ready to copy. Sources: NVIDIA FY2027Q2 earnings release and 10-Q (2026/08/26), earnings call (2026/08/26), daily close 2026/08/31 (USD 220.78). The USD 530.5 billion of total off-balance-sheet commitments is an Australian Financial Review estimate derived from the 10-Q notes, not a company figure. Not investment advice.
 
-## The company generated RMB 59.7 billion in a single quarter.
+## The company generated USD 59.7 billion in a single quarter.
 
 Nvidia reported FY2027 second-quarter results after the close on August 26.
 

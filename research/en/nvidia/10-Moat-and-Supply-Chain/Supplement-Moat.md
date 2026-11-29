@@ -6,13 +6,13 @@
 
 ## Notes
 
-Moat scores are proprietary to this report; weights are set out in the table notes. Competitor data: AMD 2026Q2 data center USD 6.718 billion (August 2026 earnings), Cambricon 2026H1 revenue RMB 5.996 billion (August 2026 interim report), NVIDIA FY2027Q2 data center USD 89.023 billion. The Groq transaction, a publicly disclosed asset and technology licensing deal worth approximately USD 20 billion, included USD 2.944 billion paid in cash this quarter (see financing activities in the cash flow statement).
+Moat scores are proprietary to this report; weights are set out in the table notes. Competitor data: AMD 2026Q2 data center USD 6.718 billion (August 2026 earnings), Cambricon 2026H1 revenue USD 5.996 billion (August 2026 interim report), NVIDIA FY2027Q2 data center USD 89.023 billion. The Groq transaction, a publicly disclosed asset and technology licensing deal worth approximately USD 20 billion, included USD 2.944 billion paid in cash this quarter (see financing activities in the cash flow statement).
 
 ## Moat scorecard, item by item (10-point scale)
 
 | Dimension | Rating | Based on | Boundary |
 |---|---|---|---|
-| Brand | 9/10 | “AI compute” means Nvidia: customers specify it by name, and OEMs pride themselves on securing an allocation | Brands cannot stop customers from building in-house |
+| Brand | 9/10 | 'AI compute' means Nvidia: customers specify it by name, and OEMs pride themselves on securing an allocation | Brands cannot stop customers from building in-house |
 | Cost | 7/10 | Scale brings procurement advantages, but HBM and foundry costs are set upstream, and Q4 gross margin fell to 71%–72% | Cost advantage is being eroded by rising memory prices |
 | Network effects | 10/10 | CUDA's millions of developers, along with its models, libraries and tutorials, treat Nvidia as the default platform | Open-source alternatives such as Triton and ROCm are slowly gaining traction |
 | Switching costs | 10/10 | Switching platforms requires rewriting code, retraining teams and redoing performance tuning — a process that takes years | Inference switching costs are far lower than in training |

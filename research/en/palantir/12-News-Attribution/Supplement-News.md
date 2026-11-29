@@ -14,7 +14,7 @@
 |---|---|---|---|---|
 | 07/22 | No company announcements; AI software sector pulls back | −6.1% | USD 124.57 | Noise |
 | 07/28 | No company announcement; sharp decline for a second consecutive week | −6.1% | USD 123.53 | Noise |
-| 08/03 | Q2 2026 results (released after the close): revenue RMB 1.935 billion, +93%; full-year guidance raised to RMB 8.15 billion | Next day +29.5% | USD 162.66 (8/4) | Signal |
+| 08/03 | Q2 2026 results (released after the close): revenue USD 1.935 billion, +93%; full-year guidance raised to USD 8.15 billion | Next day +29.5% | USD 162.66 (8/4) | Signal |
 | 08/07 | Sell-side analysts focused on raising target prices post-earnings (inferred) | +10.3% | USD 172.01 | Half-signal |
 | 08/27 | No announcement; volume expanded | +4.7% | USD 185.93 | Noise |
 | 09/02 | No announcement; rangebound at highs | −5.8% | USD 169.46 | Noise |

@@ -13,14 +13,14 @@ The seven thresholds below define this report's elimination line. Calculation: (
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
 | Operating margin | 31.5% (2026 guidance) | ≥15% | Through |
-| Net margin | 25.2% (RMB 12.9 billion ÷ RMB 51.1 billion, approximate) | ≥10% | Through |
+| Net margin | 25.2% (USD 12.9 billion ÷ USD 51.1 billion, approximate) | ≥10% | Through |
 | Revenue growth | +13% (2026 guidance) | ≥10% | Through |
-| Operating cash flow / net profit | 86% (Q3 basis: RMB 3.162 billion ÷ RMB 3.664 billion) | ≥80% | Through |
-| Net debt / operating profit | 0.44x (RMB 7.1 billion ÷ RMB 16.1 billion, approximate) | ≤2x | Passed |
-| Free cash flow yield | 4.4% (RMB 12 billion ÷ RMB 270 billion) | ≥3.5% | Through |
+| Operating cash flow / net profit | 86% (Q3 basis: USD 3.162 billion ÷ USD 3.664 billion) | ≥80% | Through |
+| Net debt / operating profit | 0.44x (USD 7.1 billion ÷ USD 16.1 billion, approximate) | ≤2x | Passed |
+| Free cash flow yield | 4.4% (USD 12 billion ÷ USD 270 billion) | ≥3.5% | Through |
 | Consecutive dividend payments | No dividend (has never paid a dividend since listing) | Three consecutive years of dividends | However |
 
-> These thresholds are the disqualifying lines set for this report, not industry standards. Net margin and net debt/operating profit are calculated as follows: 2026 revenue guidance of RMB 51.1 billion × 31.5% = RMB 16.1 billion operating profit (rough calculation); normalized net profit of RMB 12.9 billion implies EPS of USD 3.14 × 4.11 billion shares (rough calculation). Operating cash flow and net profit are 2026Q3 single-quarter figures.
+> These thresholds are the disqualifying lines set for this report, not industry standards. Net margin and net debt/operating profit are calculated as follows: 2026 revenue guidance of USD 51.1 billion × 31.5% = USD 16.1 billion operating profit (rough calculation); normalized net profit of USD 12.9 billion implies EPS of USD 3.14 × 4.11 billion shares (rough calculation). Operating cash flow and net profit are 2026Q3 single-quarter figures.
 
 ## The only item it fails: no dividend, but that is not a flaw
 
@@ -42,9 +42,9 @@ Net debt/operating profit of 0.44x makes it almost a net cash company. With 15.3
 
 The negative screen is designed to rule out companies whose business model does not work. Netflix passes six of the seven criteria, and all six are clear passes, so business quality is not the risk here.The issue with the current share price is valuation, not quality—the two must be kept separate.
 
-Where does the valuation problem come from? The market repricing the "growth ceiling." Q3 revenue growth of 11.8% was the lowest in three years, advertising revenue was cut from RMB 3 billion to RMB 2.7 billion, and Q4 operating margin guidance is 26.0% (dragged down 1.2 percentage points by severance costs). Taken together, these three data points led the market to conclude that "growth is over."
+Where does the valuation problem come from? The market repricing the "growth ceiling." Q3 revenue growth of 11.8% was the lowest in three years, advertising revenue was cut from USD 3 billion to USD 2.7 billion, and Q4 operating margin guidance is 26.0% (dragged down 1.2 percentage points by severance costs). Taken together, these three data points led the market to conclude that "growth is over."
 
-The seven hard metrics suggest that conclusion goes too far. A company with a 31.5% operating margin, FCF of RMB 12 billion, net debt of 0.44x and still doing large buybacks is a high-quality asset even if growth slows to 8%—it is simply no longer a growth stock.Buying it at a growth-stock valuation is wrong; buying it at a mature-media valuation is a bargain—today's 18x is the latter.
+The seven hard metrics suggest that conclusion goes too far. A company with a 31.5% operating margin, FCF of USD 12 billion, net debt of 0.44x and still doing large buybacks is a high-quality asset even if growth slows to 8%—it is simply no longer a growth stock.Buying it at a growth-stock valuation is wrong; buying it at a mature-media valuation is a bargain—today's 18x is the latter.
 
 ## Sources
 

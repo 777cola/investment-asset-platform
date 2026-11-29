@@ -18,8 +18,8 @@ Stock split check: Netflix announced a 10-for-1 forward split on 2025/10/30 (SEC
 | Q3 net profit | USD 3.664 billion | USD 3.66 billion | 0.1% | Use original value |
 | Q3 diluted EPS | USD 0.87 | USD 0.86 | 1.2% | Using 0.87 (as reported), with deviation due to rounding |
 | Q3 free cash flow | USD 2.884 billion | USD 2.88 billion | 0.1% | Use original value |
-| 2026 advertising revenue guidance | USD 2.7 billion | USD 2.7 billion | 0.0% | Use the original figure (original guidance of RMB 3 billion) |
-| Market cap | — (4.11 billion shares) | approx. USD 270 billion | 0.2% | RMB 4.11 billion × 65.85 = RMB 270.6 billion (approximate) |
+| 2026 advertising revenue guidance | USD 2.7 billion | USD 2.7 billion | 0.0% | Use the original figure (original guidance of USD 3 billion) |
+| Market cap | — (4.11 billion shares) | approx. USD 270 billion | 0.2% | USD 4.11 billion × 65.85 = USD 270.6 billion (approximate) |
 
 > Source A: Netflix 2026Q3 earnings release and shareholder letter (published after the market close on October 20, 2026). Source B: Zhitong Finance, "Netflix Q3 Revenue Up 12% YoY, Full-Year Advertising Revenue Outlook Cut" (October 21, 2026), plus Reuters' contemporaneous earnings coverage. Items the media did not report separately are marked "—" and are not estimated. Deviation = |A−B| ÷ A.
 
@@ -33,9 +33,9 @@ Third, how advertising revenue is recognized. The USD 2.7 billion is "revenue re
 
 ## The only line item deviating by more than 1%, and why it does not matter
 
-EPS of 0.87 versus 0.86 is a 1.2% deviation — the only one of the eight items above the line. The explanation is simple: net income of RMB 3.664 billion ÷ 4.211 billion diluted shares = USD 0.8700, so rounding to either 0.87 or 0.86 is defensible for the media. This is a printing-precision issue, not a data-quality issue. We therefore use the reported 0.87 and retain two decimal places in all EPS-derived calculations to avoid error accumulation.
+EPS of 0.87 versus 0.86 is a 1.2% deviation — the only one of the eight items above the line. The explanation is simple: net income of USD 3.664 billion ÷ 4.211 billion diluted shares = USD 0.8700, so rounding to either 0.87 or 0.86 is defensible for the media. This is a printing-precision issue, not a data-quality issue. We therefore use the reported 0.87 and retain two decimal places in all EPS-derived calculations to avoid error accumulation.
 
-Cross-check: RMB 3.664 billion net income ÷ USD 0.87 EPS = 4.211 billion diluted shares, 100 million shares more than the 4.11 billion total shares. The gap reflects the time-weighted effect of buybacks during Q3 — the 639,000 shares repurchased occurred at different points within the quarter, and diluted shares use a weighted average. The two figures reconcile, confirming the financial statements are internally consistent.
+Cross-check: USD 3.664 billion net income ÷ USD 0.87 EPS = 4.211 billion diluted shares, 100 million shares more than the 4.11 billion total shares. The gap reflects the time-weighted effect of buybacks during Q3 — the 639,000 shares repurchased occurred at different points within the quarter, and diluted shares use a weighted average. The two figures reconcile, confirming the financial statements are internally consistent.
 
 Conversely, an EPS of 0.86 would imply 4.26 billion shares, 150 million above total shares — a deviation too large to explain. So 0.87 is the only self-consistent value. This kind of cross-check is more useful than dual-source comparison: it validates the internal logic of the financial statements, not whether two media outlets copied correctly.
 

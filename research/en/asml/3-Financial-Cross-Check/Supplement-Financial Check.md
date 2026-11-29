@@ -14,12 +14,12 @@ Sources: ASML 2026Q3 results and earnings call (2026/10/13); AWP/Alliance News (
 |---|---|---|---|---|
 | Net sales | Earnings 11,662 | AWP/Alliance News RMB 11.66 billion | 0.03% | Adopt 11,662 |
 | Gross margin | Financial report 57.5% | Chinese media 57.5% (a few write 57.4%) | 0.1pct | Adopt 57.5% |
-| Net profit | Earnings RMB 49.60 billion | Media RMB 4.96bn, or RMB 4.46bn excluding one-offs | 10.7% (definitional difference) | Adopt 4,960, annotate once throughout the text |
-| Installation management revenue | Earnings report 3,289 | Conference call RMB 3.29 billion | 0.03% | Adopt 3,289 |
-| EUV system sales | Zhitong Finance approximately RMB 4.1 billion (YoY +94%) | The report does not break out this line item separately | Single source | Labeled "single source, media figures" |
+| Net profit | Earnings RMB 49.60 billion | Media EUR 4.96bn, or EUR 4.46bn excluding one-offs | 10.7% (definitional difference) | Adopt 4,960, annotate once throughout the text |
+| Installation management revenue | Earnings report 3,289 | Conference call EUR 3.29 billion | 0.03% | Adopt 3,289 |
+| EUV system sales | Zhitong Finance approximately EUR 4.1 billion (YoY +94%) | The report does not break out this line item separately | Single source | Labeled "single source, media figures" |
 | Mainland China accounts for net system sales | Earnings 23% (single quarter) | Chinese media 20% (full-year guidance) | 3pct (definitional difference) | Keep both figures and state them separately |
 | Market cap | Market cap: 1,641.52 × 380 million shares = USD 623.8 billion | EUR 538 billion × 1.16 = USD 624.1 billion | 0.05% | Use "approximately USD 624 billion" |
-| P/E (TTM) | 6,240 ÷ TTM net profit of RMB 15.2 billion ≈ 41x | ≈ 43x excluding one-off items | 5% | Headline 41x, footnote 43x |
+| P/E (TTM) | 6,240 ÷ TTM net profit of EUR 15.2 billion ≈ 41x | ≈ 43x excluding one-off items | 5% | Headline 41x, footnote 43x |
 
 ## First discrepancy: EUR 500 million in net profit
 

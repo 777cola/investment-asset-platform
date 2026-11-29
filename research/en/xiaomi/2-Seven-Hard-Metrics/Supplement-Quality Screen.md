@@ -2,7 +2,7 @@
 
 - Research date：2026/08/21
 - Price：29.02 HKD
-- Market cap：About HKD 747 billion
+- Market cap：approx. HKD 747 billion
 
 ## Notes
 
@@ -12,7 +12,7 @@ The seven metrics use a negative screen: (1) 10-year average ROE ≥8%; (2) cumu
 
 | Indicator | Xiaomi figures | Threshold | Determination |
 |---|---|---|---|
-| ① 10-year average ROE | Approximately 8.5% (2016–2025, rough estimate) | ≥8% | Boundary passed |
+| ① 10-year average ROE | approx. 8.5% (2016–2025, rough estimate) | ≥8% | Boundary passed |
 | ② 5-year cumulative free cash flow | Positive, though EV capex absorbs most of it over 2024–2026; broadly break-even across the last four quarters | Positive | Boundary passed |
 | ③ Interest coverage ratio | Far above 10x, with minimal interest-bearing debt and negligible interest expense | ≥2x | Through |
 | ④ Long-term gross margin | 19.8% (2026Q2); range of 17%–22% over the past five years | ≥15% | Through |

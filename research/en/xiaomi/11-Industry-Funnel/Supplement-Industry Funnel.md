@@ -2,7 +2,7 @@
 
 - Research date：2026/08/21
 - Price：29.02 HKD
-- Market cap：About HKD 747 billion
+- Market cap：approx. HKD 747 billion
 
 ## Notes
 
@@ -12,11 +12,11 @@ Xiaomi data: 2026Q2 results and the 21 August 2026 close (HKD 29.02, 25.741 bill
 
 | The company | Market cap | Latest revenue growth | Gross margin | PE | ROE |
 |---|---|---|---|---|---|
-| Xiaomi | HKD 747 billion | -6.1% | 19.8% | 19.6x TTM / 28x 2026E | About 8.5% |
-| Apple | About USD 3.3 trillion | Around +5% | Approximately 46% | Approximately 30x | Very high (inflated by buybacks, distorted) |
-| BYD | About RMB 1.0 trillion | Around +15% | Approximately 18% | Approximately 20x | Approximately 20% |
-| Li Auto | About HKD 180 billion | Negative growth | Approximately 19% | Approximately 18x | Approximately 8% |
-| Transsion | Approximately RMB 70 billion | Negative growth | Approximately 20% | Approximately 12x | Approximately 15% |
+| Xiaomi | HKD 747 billion | -6.1% | 19.8% | 19.6x TTM / 28x 2026E | approx. 8.5% |
+| Apple | approx. USD 3.3 trillion | Around +5% | approx. 46% | approx. 30x | Very high (inflated by buybacks, distorted) |
+| BYD | approx. RMB 1.0 trillion | Around +15% | approx. 18% | approx. 20x | approx. 20% |
+| Li Auto | approx. HKD 180 billion | Negative growth | approx. 19% | approx. 18x | approx. 8% |
+| Transsion | approx. RMB 70 billion | Negative growth | approx. 20% | approx. 12x | approx. 15% |
 | Huawei | Not listed | Handset share recovers | Not disclosed | — | — |
 
 > Xiaomi is shown on a 2026Q2 reported basis, with market cap at the 2026/08/21 close. All other figures are approximate August 2026 market magnitudes — rounded market caps, and growth and gross margin as latest-quarter ranges — rather than precise readings, and serve only for cross-sectional ranking. Huawei is unlisted and excluded from the valuation comparison.

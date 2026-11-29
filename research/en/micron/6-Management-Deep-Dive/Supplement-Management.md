@@ -30,7 +30,7 @@ Compensation data is drawn from the FY2025 proxy statement filed in November 202
 | 2021 | Exit 3D XPoint, sell Lehi fab in Utah | Sold to Texas Instruments for about USD 900 million | Cut losses early and stopped burning cash on non-core technologies |
 | 2024/12 | CHIPS Act final agreement | USD 6.165 billion subsidy | Idaho and New York projects land, policy assets monetized |
 | 2026/03 | Quarterly dividend raised 30% | USD 0.15 per share | Measured in scale, prioritizing capex protection |
-| 2026/06 | FY26 capex raised to USD 27 billion; FY27 guidance above USD 40 billion | RMB 27 billion / >RMB 40 billion | Betting demand holds up through 2028 — the largest single risk exposure in this cycle |
+| 2026/06 | FY26 capex raised to USD 27 billion; FY27 guidance above USD 40 billion | USD 27 billion / >USD 40 billion | Betting demand holds up through 2028 — the largest single risk exposure in this cycle |
 | 2026/07 | US long-term investment raised from USD 200 billion to USD 250 billion | USD 250 billion (by 2035) | Target 40% of DRAM output in the US: right strategy, real cost burden |
 
 > Historical M&A amounts are based on public disclosures. 2026 capex reflects guidance from the FY26Q3 earnings call, which cited Q3 single-quarter net capex of USD 7.084 billion. The US investment plan was announced on 2026/07/09 at the new Syracuse, New York facility.
@@ -53,7 +53,7 @@ This is not "reckless spending" but a function of the industry's structure — n
 
 ## Integrity and governance: no fatal flaws, but two areas to watch
 
-No fatal flaws. SCA's disclosure quality ranks high for the industry: price floors and ceilings, take-or-pay terms, customer deposit amounts and coverage periods are all public, with none of the vague filler such as "letters of intent" or "framework agreements." GAAP and Non-GAAP net income differ by only 2.2% (RMB 28.24 billion vs RMB 28.86 billion), so there is no dressing up of profit through adjustments. Single-class equity structure, one share one vote, no dual-class governance discount.
+No fatal flaws. SCA's disclosure quality ranks high for the industry: price floors and ceilings, take-or-pay terms, customer deposit amounts and coverage periods are all public, with none of the vague filler such as "letters of intent" or "framework agreements." GAAP and Non-GAAP net income differ by only 2.2% (USD 28.24 billion vs USD 28.86 billion), so there is no dressing up of profit through adjustments. Single-class equity structure, one share one vote, no dual-class governance discount.
 
 The first thing to watch is the CEO also serving as chairman. In 2026, Micron is at a stage where "one person decides the direction of USD 250 billion in investment," and combining the chairman and CEO roles means the board's check on the pace of capital expenditure rests mainly on the self-discipline of independent directors. This is not a scandal, it is a structural issue, especially at the top of the cycle, when management is naturally inclined to give higher guidance.
 

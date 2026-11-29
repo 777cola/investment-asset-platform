@@ -12,10 +12,10 @@ Screening criteria: ① AI revenue already on the income statement; ② at least
 
 | The company | Main battlefield | Key changes in the latest quarter | Capex intensity | Screening conclusions |
 |---|---|---|---|---|
-| Alphabet | Search ads + cloud + models + TPU | Revenue of RMB 127.58bn (+25%), with cloud up 103% and free cash flow of -RMB 9.07bn | Very high (revenue ~40%, full-year RMB 195–205 billion) | Shortlisted |
+| Alphabet | Search ads + cloud + models + TPU | Revenue of USD 127.58bn (+25%), with cloud up 103% and free cash flow of -USD 9.07bn | Very high (revenue ~40%, full-year USD 195–205 billion) | Shortlisted |
 | Microsoft | Enterprise software + Azure + OpenAI tie-up | Copilot and enterprise AI rollouts depend on external models | High | Shortlisted |
 | Amazon | E-commerce + AWS + in-house Trainium | Cloud is the largest profit contributor, with advertising second | High | Shortlisted |
-| Meta | Social advertising + in-house AI | Q3 capex RMB 33.94 billion, FCF -RMB 2.12 billion, no external cloud business | Very high (almost entirely for own use) | AI monetisation remains confined to its own advertising inventory, with no second growth curve |
+| Meta | Social advertising + in-house AI | Q3 capex USD 33.94 billion, FCF -USD 2.12 billion, no external cloud business | Very high (almost entirely for own use) | AI monetisation remains confined to its own advertising inventory, with no second growth curve |
 | Oracle | Database + OCI | Backlog leads; FCF to turn positive in H2 FY2028; shares up 12% since July | High | Eliminated: expectations already priced in |
 | OpenAI (unlisted) | Model | Revenue is growing fast, but cash burn persists, with no proprietary compute and no distribution channel | — (relying on financing and cloud vendors) | Eliminated: no public equities available to buy |
 | Baidu | Search + cloud + models | AI monetisation is lagging expectations, and the core advertising business is under pressure | The middle | The removal of the market and regulatory discount does not change the investment thesis |
@@ -30,7 +30,7 @@ Screening criteria: ① AI revenue already on the income statement; ② at least
 | Model | Gemini in-house (app 1 billion users) | Relies on OpenAI plus in-house small models | Invest in Anthropic + develop Nova in-house |
 | Distribution channels | Chrome/Android/Search/YouTube | Windows/Office/Teams | E-commerce/Alexa/Prime |
 | Monetization methods | Advertising + cloud + subscription | Software subscriptions + cloud | E-commerce + cloud + advertising |
-| Current cash flow | FCF of -RMB 9.07 billion, negative for a second consecutive quarter | Not verified under the scope of this report | Not verified under the scope of this report |
+| Current cash flow | FCF of -USD 9.07 billion, negative for a second consecutive quarter | Not verified under the scope of this report | Not verified under the scope of this report |
 | Core risks | Depreciation eats profits, search gets displaced | Reliance on OpenAI, slow Copilot monetization | Cloud capex and e-commerce margins |
 
 > This table is a structural comparison. Cells without verified financial figures are left blank to avoid presumption.
@@ -43,7 +43,7 @@ Alphabet is unusual in being the first three at once: selling chips (TPU externa
 
 ## Screening out: why three were eliminated
 
-Meta is excluded not because it is weak, but because it lacks a second curve. Q3 capex was RMB 33.94 billion and free cash flow -RMB 2.12 billion, all of it directed at its own recommendation system and advertising tools rather than an external cloud business. Its AI spending can therefore be monetised only through ad ROI gains, with the ceiling set by the advertising market. Alphabet has cloud as a second curve; Meta does not.
+Meta is excluded not because it is weak, but because it lacks a second curve. Q3 capex was USD 33.94 billion and free cash flow -USD 2.12 billion, all of it directed at its own recommendation system and advertising tools rather than an external cloud business. Its AI spending can therefore be monetised only through ad ROI gains, with the ceiling set by the advertising market. Alphabet has cloud as a second curve; Meta does not.
 
 Oracle is excluded because the good news is already in the price. OCI's backlog leads the industry, but free cash flow will not turn positive until the second half of fiscal 2028, and the stock has risen 12% since July. Buying it means buying expectations already realised. Baidu is excluded because the thesis is different: its core search advertising business is under pressure, AI monetisation is slow, and it faces a regulatory and market environment entirely different from Alphabet's, so it does not belong in the same comparable group.
 

@@ -30,7 +30,7 @@ Third, three funding channels opened simultaneously in 2026: USD 4.2 billion con
 
 ## Said versus done
 
-Three categories of management commitment stand out across the past four quarters of earnings calls. Delivery commitments were met: contracted power rose from about 2.5GW at end-2025 to 4.6GW, and operating capacity from just over 1GW to 1.7GW, broadly in line with quarterly targets. Profitability commitments were met only in part: adjusted operating margin fell to 10.4% from 15.9% a year earlier; Q3 beat the upper end of guidance, but the full-year trend is downward. Financing commitments were the weakest: the line that "prepayments and deposits will cover most capex" recurred across three quarters, yet debt rose from the RMB 30 billion level to RMB 46.87 billion.
+Three categories of management commitment stand out across the past four quarters of earnings calls. Delivery commitments were met: contracted power rose from about 2.5GW at end-2025 to 4.6GW, and operating capacity from just over 1GW to 1.7GW, broadly in line with quarterly targets. Profitability commitments were met only in part: adjusted operating margin fell to 10.4% from 15.9% a year earlier; Q3 beat the upper end of guidance, but the full-year trend is downward. Financing commitments were the weakest: the line that "prepayments and deposits will cover most capex" recurred across three quarters, yet debt rose from the USD 30 billion level to USD 46.87 billion.
 
 The pattern points to one conclusion: a reliable contractor on engineering and delivery, but an increasingly leveraged borrower in its capital structure. Management should be scored separately on each count.
 

@@ -14,7 +14,7 @@ Key dates: company announcements on 18 September 2026 (chairman handover), 7 Nov
 |---|---|---|---|
 | 2026/09/18 | Buffett steps down as chairman, with Howard Buffett succeeding him; Buffett becomes chairman emeritus | Flat on the day; the handover was flagged a year in advance | Signal, but already priced in |
 | Mid-October 2026 | AI trade wobbles; tech choppy at highs as capital rotates into low-volatility assets | Berkshire starts to outperform, trading volume expands | Real signal: a turning point in liquidity |
-| 2026/11/07 | Q3 results: operating profit -5.8%, underwriting -43%; Q3 buyback RMB 9.647 billion | Did not fall; continued to climb after earnings | Fundamental event overlooked by the market |
+| 2026/11/07 | Q3 results: operating profit -5.8%, underwriting -43%; Q3 buyback USD 9.647 billion | Did not fall; continued to climb after earnings | Fundamental event overlooked by the market |
 | 2026/11/08 | Media coverage has centred on "mountains of cash and large buybacks: Berkshire faces an asset shortage too" | Sentiment-driven, single-week gain | Noise (narrative interpretation) |
 | 2026/11/12 | That equates to 19.2 percentage points of outperformance versus the S&P in a single month, the widest margin since 2010 | Safe-haven buying accelerates, hitting a record high | True signal: crowding indicators |
 | 2026/11/16 | Q3 13F: top five holdings 68.5% of portfolio; Alphabet 12% | Closed down 0.02% at USD 592.85, 0.02% below the high | Structural signal (rising concentration) |
@@ -29,9 +29,9 @@ On the numbers, the stock rose 13.2% in a month and outperformed the S&P by 19.2
 
 That is also the most fragile link: safe-haven money arrives fast and leaves faster. It does not need the company to deteriorate — only for the panic to end.
 
-## Real signal two: management raised the buyback from RMB 4.5 billion to RMB 9.6 billion — a statement of intent
+## Real signal two: management raised the buyback from USD 4.5 billion to USD 9.6 billion — a statement of intent
 
-Q3 buybacks were USD 9.647 billion, Q2 USD 4.527 billion and Q1 just ~USD 230 million (derived by subtracting from the RMB 14.4 billion nine-month total). Over three quarters, buybacks grew 40-fold. The acceleration came as the stock rose from 540 to 590 — the opposite direction to what the normal logic would dictate, namely buying less as the price rises.
+Q3 buybacks were USD 9.647 billion, Q2 USD 4.527 billion and Q1 just ~USD 230 million (derived by subtracting from the USD 14.4 billion nine-month total). Over three quarters, buybacks grew 40-fold. The acceleration came as the stock rose from 540 to 590 — the opposite direction to what the normal logic would dictate, namely buying less as the price rises.
 
 Two explanations: ① management believes intrinsic value is far above book value (replacement cost of the railroads and utilities, unrealized gains on Apple and Amex); ② the new leadership wants to use buybacks to prop up relative performance. Either way, it points to one thing: the USD 377.4 billion will not sit in short-term Treasuries forever.
 

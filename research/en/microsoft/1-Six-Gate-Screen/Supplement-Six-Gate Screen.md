@@ -46,13 +46,13 @@ In other words, you are buying rising profit alongside shrinking cash. That is n
 
 ## Gate 6: Can the buy thesis be written as three falsifiable sentences?
 
-Yes. First, Azure growth held above 35% in all four quarters of FY2027 (43% in Q4, with guidance of 45% for the next quarter). Second, of the RMB 678 billion in commercial RPO, the 30% recognized within 12 months converted to revenue on schedule, implying a commercial bookings conversion rate of no less than 30% over the next four quarters. Third, paid Copilot seats rose from 30 million to 60 million, and the company began disclosing ARPU.
+Yes. First, Azure growth held above 35% in all four quarters of FY2027 (43% in Q4, with guidance of 45% for the next quarter). Second, of the USD 678 billion in commercial RPO, the 30% recognized within 12 months converted to revenue on schedule, implying a commercial bookings conversion rate of no less than 30% over the next four quarters. Third, paid Copilot seats rose from 30 million to 60 million, and the company began disclosing ARPU.
 
 All three can be reconciled quarterly, which is Microsoft's biggest advantage: it does not ask you to believe any story, only to look at the numbers. Discipline scores 7; the deduction is for execution difficulty. The stock rose 19% in the two days after earnings, so a one-time purchase means paying for someone else's unrealized gains. Scaling in is not market timing; it is refusing to let a single-point judgment determine the entire cost basis.
 
 ## Beyond the six gates: two things easily overlooked
 
-First, RPO quality matters more than the headline number. RPO stands at RMB 678 billion, up 84% YoY, but only +25% excluding OpenAI. Non-frontier-model customers provide a floor, yet OpenAI alone accounts for a large chunk of the increment. Weighted duration is 2.3 years, with only 30% recognised within 12 months—the order book is not revenue, it is a commitment.
+First, RPO quality matters more than the headline number. RPO stands at USD 678 billion, up 84% YoY, but only +25% excluding OpenAI. Non-frontier-model customers provide a floor, yet OpenAI alone accounts for a large chunk of the increment. Weighted duration is 2.3 years, with only 30% recognised within 12 months—the order book is not revenue, it is a commitment.
 
 Second, the counterparty on the other side of capex is shifting. Microsoft plans to invest USD 175 billion in FY2027, equivalent to 53% of full-year FY2026 revenue. Amazon and Google are doing the same, and Oracle is taking OpenAI orders to grab capacity. The three no longer compete on whose technology is better, but on whose money is cheaper and whose power arrives sooner. This layer of competition does not show up in the financials.
 

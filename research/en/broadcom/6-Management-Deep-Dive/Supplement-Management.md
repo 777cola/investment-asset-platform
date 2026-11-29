@@ -27,7 +27,7 @@ Key-person holdings and compensation rely on public disclosure (FY25) and have n
 | 2017 | Brocade | approx. USD 5.5 billion | Buy Fibre Channel switches to strengthen data centre networking |
 | 2018 | CA Technologies | approx. USD 18.9 billion | First large-scale software acquisition marks shift from chips to "chips + software" |
 | 2019 | Symantec's enterprise security business | approx. USD 10.7 billion | Acquire enterprise security customers to grow the software subscription base |
-| 2023 | VMware | approx. USD 61 billion (equity consideration) | The acquisition of the virtualization standard doubled software revenue and pushed debt into the RMB 60 billion range |
+| 2023 | VMware | approx. USD 61 billion (equity consideration) | The acquisition of the virtualization standard doubled software revenue and pushed debt into the USD 60 billion range |
 | 2026 | AI customer financing platform | Scale not disclosed | Instead of buying the company outright, it structures financing for clients — the "quasi-capital-allocation" move this report views with the most concern |
 
 > The figure shown is the announced equity consideration; including assumed debt, the VMware deal is worth roughly USD 69 billion. The 2026 row reflects a financing arrangement rather than an M&A transaction, and the company did not disclose its size.

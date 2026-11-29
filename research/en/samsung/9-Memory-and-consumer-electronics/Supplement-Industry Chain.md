@@ -38,7 +38,7 @@ The materials segment is weaker. Silicon wafers (Shin-Etsu, SUMCO), photoresist 
 
 Memory manufacturing is the only link in this chain where "pricing is set by the players themselves (the three)". In 2026Q2, Samsung's gross margin was 69.6%, SK hynix's operating margin 71.5% and Micron's gross margin 84.9% — all three at their highest-ever profitability at the same time, a textbook year of industry-chain profit concentrating in the midstream.
 
-But this is also the most dangerous position. Upstream equipment makers can raise prices and downstream chipmakers can pass costs through; only midstream manufacturing must bear the "capacity expansion—glut—price cuts" cycle alone. The 69.6% gross margin of 2026 was bought with the RMB 436 billion loss of 2023.
+But this is also the most dangerous position. Upstream equipment makers can raise prices and downstream chipmakers can pass costs through; only midstream manufacturing must bear the "capacity expansion—glut—price cuts" cycle alone. The 69.6% gross margin of 2026 was bought with the KRW 436 billion loss of 2023.
 
 HBM is the only subsegment here with a "customer relationship" attribute. It must be validated and iterated alongside the GPU, and customers will not switch suppliers just because a rival is 5% cheaper. So HBM gross margins run 15–20 percentage points above ordinary DRAM, and they fall more slowly when prices decline.
 

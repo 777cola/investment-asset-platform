@@ -12,12 +12,12 @@ Value-chain margins at each link are industry-level estimates (rough calculation
 
 | Segment | Representative companies | Value / profit margin | Bargaining power | Berkshire's position |
 |---|---|---|---|---|
-| Upstream: risk underwriting (auto, property, large-limit liability and reinsurance) | GEICO, Progressive, Chubb, Munich Re | Underwriting margin 5%–15%, with wide cyclical swings | Weak with individual clients, strong with corporate clients | Core: underwriting profit RMB 1.352 billion per quarter |
-| Upstream: funding supply (float, bonds, equities) | Berkshire, Markel, and Buffett's imitators | Cost of float -1% to -3% (negative cost) | Very strong (scarce AAA-rated balance sheet) | Key: float RMB 178.5 billion |
-| Midstream: capital allocation (M&A, controlling stakes, buybacks) | Berkshire, Loews, Exor, 3G Capital | Returns depend on the purchase price, 10%–20% | Strong (cash buyers have pricing power in a crisis) | Core: RMB 377.4 billion in cash ready to deploy |
+| Upstream: risk underwriting (auto, property, large-limit liability and reinsurance) | GEICO, Progressive, Chubb, Munich Re | Underwriting margin 5%–15%, with wide cyclical swings | Weak with individual clients, strong with corporate clients | Core: underwriting profit USD 1.352 billion per quarter |
+| Upstream: funding supply (float, bonds, equities) | Berkshire, Markel, and Buffett's imitators | Cost of float -1% to -3% (negative cost) | Very strong (scarce AAA-rated balance sheet) | Key: float USD 178.5 billion |
+| Midstream: capital allocation (M&A, controlling stakes, buybacks) | Berkshire, Loews, Exor, 3G Capital | Returns depend on the purchase price, 10%–20% | Strong (cash buyers have pricing power in a crisis) | Core: USD 377.4 billion in cash ready to deploy |
 | Downstream: rail freight | BNSF, Union Pacific, CSX, Norfolk Southern | Operating margin 30%–38% | China (constrained by cargo owners and regulators) | BNSF: 1.729 billion/quarter, +19.3% |
-| Downstream: regulated power and utilities | BHE, NextEra, Duke, Southern Company | Regulated ROE 9%–11% | Weak (rates set by state commission) | BHE: RMB 1.612 billion/quarter, +8.3% |
-| Downstream: manufacturing, services and retail | Precision Castparts, Lubrizol, Clayton, McLane | Operating margin 10%–18% | Moderate (dispersed, by industry) | RMB 4.04 billion/quarter, +11.8% |
+| Downstream: regulated power and utilities | BHE, NextEra, Duke, Southern Company | Regulated ROE 9%–11% | Weak (rates set by state commission) | BHE: USD 1.612 billion/quarter, +8.3% |
+| Downstream: manufacturing, services and retail | Precision Castparts, Lubrizol, Clayton, McLane | Operating margin 10%–18% | Moderate (dispersed, by industry) | USD 4.04 billion/quarter, +11.8% |
 
 > Margin ranges are order-of-magnitude estimates based on public industry data (rough calculations), not precise figures for any single company; Berkshire segment data is sourced from the 2026Q3 financial report.
 
@@ -33,9 +33,9 @@ The "upstream" therefore has to be viewed in two halves: commercial insurance is
 
 The most accurate way to view Berkshire is as "a capital allocation company": its product is "converting low-cost liabilities into high-return assets," its customers are shareholders and its suppliers are policyholders.
 
-The key to this business is the purchase price, not operational improvement. Buying Precision Castparts for RMB 32.1 billion in 2016 was the wrong price (roughly RMB 9.8 billion written down in 2020); buying Japan's five major trading houses in 2020 was the right price (dividend yield 5%+, financing cost 0.5%). Same company, same method — the difference lies in price.
+The key to this business is the purchase price, not operational improvement. Buying Precision Castparts for USD 32.1 billion in 2016 was the wrong price (roughly USD 9.8 billion written down in 2020); buying Japan's five major trading houses in 2020 was the right price (dividend yield 5%+, financing cost 0.5%). Same company, same method — the difference lies in price.
 
-The problem now is no price: RMB 377.4 billion in cash, three years without a single deployment above USD 30 billion. The middle-machine is idling, and this is the biggest risk to the valuation.
+The problem now is no price: USD 377.4 billion in cash, three years without a single deployment above USD 30 billion. The middle-machine is idling, and this is the biggest risk to the valuation.
 
 ## Downstream: three regulated cash-flow machines
 
@@ -43,7 +43,7 @@ BNSF is one of two oligopolists in the western United States, with a rail networ
 
 BHE is the most capital-rich of the regulated utilities, and data-center power demand is turning the industry from a "bond substitute" into a "utility with volume." Wildfire litigation, however, is a long-term tail risk; several cases combined could reach USD 10 billion or more.
 
-Manufacturing, services and retail is a grab bag: aerospace forgings (PCP), lubricant additives (Lubrizol), prefabricated housing (Clayton), food distribution (McLane). There is no synergy, but each piece generates cash flow, totaling RMB 4.04 billion per quarter, +11.8%.
+Manufacturing, services and retail is a grab bag: aerospace forgings (PCP), lubricant additives (Lubrizol), prefabricated housing (Clayton), food distribution (McLane). There is no synergy, but each piece generates cash flow, totaling USD 4.04 billion per quarter, +11.8%.
 
 ## Cycle position: four sub-sectors, four different clocks
 

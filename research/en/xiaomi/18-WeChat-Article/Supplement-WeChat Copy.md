@@ -2,7 +2,7 @@
 
 - Research date：2026/08/21
 - Price：29.02 HKD
-- Market cap：About HKD 747 billion
+- Market cap：approx. HKD 747 billion
 
 ## Notes
 
@@ -74,7 +74,7 @@ Either signal can come first. Until then, the best action is no action.
 
 ## 6. Final sentence
 
-Xiaomi's results prove “success” and “making money” are two different things.
+Xiaomi's results prove 'success' and 'making money' are two different things.
 
 Moving 100,000 vehicles in a single quarter is real success; a -43% profit is also real. The stock rose 11% in four days as the market bet on a cycle reversal, but at 28x 2026 expectations that bet is no longer cheap.
 

@@ -50,7 +50,7 @@ Hence this gate scores 6 rather than lower. One caveat on the valuation basis: t
 
 I do not accept the premise of being "long-term bullish on AI." This discipline requires writing assumptions as numbers and checking them every quarter. Three metrics are on paper for now: AWS growth of no less than 35%; North America retail operating margin of no less than 7%; TTM free cash flow back above zero within 2027. The first two have already been validated once; the third has not.
 
-The benefit of these three is that all can be falsified. If AWS growth falls below 30%, retail margin drops back to 5%, or free cash flow is still at -RMB 30 billion in 2027, any one of these breaks the buy thesis, and there is no need to discuss the narrative further. Conversely, if all three hold, earnings will catch up with the 20.8x valuation, rather than the return coming from multiple expansion.
+The benefit of these three is that all can be falsified. If AWS growth falls below 30%, retail margin drops back to 5%, or free cash flow is still at -USD 30 billion in 2027, any one of these breaks the buy thesis, and there is no need to discuss the narrative further. Conversely, if all three hold, earnings will catch up with the 20.8x valuation, rather than the return coming from multiple expansion.
 
 ## Sources
 

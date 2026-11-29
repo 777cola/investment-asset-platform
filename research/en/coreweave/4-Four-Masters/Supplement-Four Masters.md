@@ -12,9 +12,9 @@ Valuation: EV/EBITDA less net debt to derive equity value. Base case: 2027 reven
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
-| Pessimistic | The refinancing window is narrowing: RMB 13.4 billion matures in 2027 and will require refinancing at high rates or equity financing, with heavy share dilution | $12 | -70% |
-| Neutral | 2027 revenue of RMB 25 billion and adjusted EBITDA of RMB 13 billion, at 7x EV/EBITDA less net debt of RMB 65 billion | $43 | +9% |
-| Optimistic | Orders converted on schedule and advance payments continued, with EBITDA of RMB 16 billion valued at 8x and net debt held at RMB 68 billion | $97 | +145% |
+| Pessimistic | The refinancing window is narrowing: USD 13.4 billion matures in 2027 and will require refinancing at high rates or equity financing, with heavy share dilution | $12 | -70% |
+| Neutral | 2027 revenue of USD 25 billion and adjusted EBITDA of USD 13 billion, at 7x EV/EBITDA less net debt of USD 65 billion | $43 | +9% |
+| Optimistic | Orders converted on schedule and advance payments continued, with EBITDA of USD 16 billion valued at 8x and net debt held at USD 68 billion | $97 | +145% |
 
 > Share count 560–620 million (including potential issuance); current price USD 39.51. No P/E applied—GAAP losses persist and distort the multiple. See m03 methodology and the final paragraph of this section for method notes.
 
@@ -28,9 +28,9 @@ Another line from Duan Yongping cuts deeper: "If the business model is bad, no p
 
 ## Buffett: read the balance sheet first, the income statement can wait
 
-When Buffett looks at a company like this, the first thing he flips to is the balance sheet: total debt of RMB 46.87 billion, of which RMB 41.6 billion is recourse debt at an average cost of 7.9%, with about RMB 13.4 billion maturing over the next two years. Then he looks at cash: about RMB 5.5 billion. Put those two numbers together and any talk of an "order book of RMB 132.5 billion" loses its weight — orders are future, debt is present, and creditors rank ahead of shareholders.
+When Buffett looks at a company like this, the first thing he flips to is the balance sheet: total debt of USD 46.87 billion, of which USD 41.6 billion is recourse debt at an average cost of 7.9%, with about USD 13.4 billion maturing over the next two years. Then he looks at cash: about USD 5.5 billion. Put those two numbers together and any talk of an "order book of USD 132.5 billion" loses its weight — orders are future, debt is present, and creditors rank ahead of shareholders.
 
-He would also point to an accounting fact: in this kind of business depreciation is a real economic cost, because you have to keep buying new cards to replace old ones, so the 62% adjusted EBITDA margin is meaningless. In his words, "depreciation is a real expense, it is just paid a little later." Interest, by contrast, is not paid later — the RMB 846 million this quarter is cash out the door.
+He would also point to an accounting fact: in this kind of business depreciation is a real economic cost, because you have to keep buying new cards to replace old ones, so the 62% adjusted EBITDA margin is meaningless. In his words, "depreciation is a real expense, it is just paid a little later." Interest, by contrast, is not paid later — the USD 846 million this quarter is cash out the door.
 
 As for "it's down 71%, so it's cheap," he would probably invoke the reverse of his 1999 logic: for a company that needs to keep borrowing from others to survive, no amount of share-price decline turns into a "margin of safety" — it only becomes a "cheaper option." Berkshire's insurance float is negative-cost liability; CoreWeave's debt is liability at 7.9% cost. That is the essential difference.
 
@@ -62,7 +62,7 @@ Assign probabilities to the three scenarios: bear 35%, base 45%, bull 20%. Expec
 
 More critically, the payoff asymmetry is inverted: a normal good opportunity is "lose 20%, make 100%"; here it is "lose 70%, make 145%" — and the bull case requires three things to hold at once: 100% order conversion, continued prepayments and credit markets staying open. On that structure, no position should be opened, however small.
 
-The bonds offer another angle. In mid-November the unsecured bond yield was about 15%, implying the bond market assigns a not-low implied default probability, while the equity market is still pricing in RMB 132.5 billion of orders. Two prices for the same company, and the bond one is usually right — it has priority claim, and those who cannot afford to lose are the most serious.
+The bonds offer another angle. In mid-November the unsecured bond yield was about 15%, implying the bond market assigns a not-low implied default probability, while the equity market is still pricing in USD 132.5 billion of orders. Two prices for the same company, and the bond one is usually right — it has priority claim, and those who cannot afford to lose are the most serious.
 
 ## Sources
 

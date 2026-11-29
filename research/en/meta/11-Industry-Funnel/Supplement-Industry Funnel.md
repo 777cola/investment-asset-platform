@@ -29,7 +29,7 @@ The fourth rule flags Meta itself — Q3 free cash flow was -USD 2.12 billion, n
 
 ## First round: start by cutting those that are "not big enough"
 
-Snap posted RMB 1.72 billion in a single quarter (Q2 basis), Pinterest RMB 1.17 billion and Reddit RMB 895 million — combined, less than 6% of Meta. Growth is not the problem (Reddit +53%); the business models are too one-dimensional, with advertising as the only revenue line, no second growth curve and no in-house compute. In the AI era they will be forced to buy inference capacity from cloud providers.
+Snap posted USD 1.72 billion in a single quarter (Q2 basis), Pinterest USD 1.17 billion and Reddit USD 895 million — combined, less than 6% of Meta. Growth is not the problem (Reddit +53%); the business models are too one-dimensional, with advertising as the only revenue line, no second growth curve and no in-house compute. In the AI era they will be forced to buy inference capacity from cloud providers.
 
 The reason for elimination is not that they are "bad," but that they are "not in the same weight class."Their value to research lies in reading industry signals (Pinterest fell 14% after earnings, showing advertisers are pulling back experimental budgets), not in serving as investment targets.
 
@@ -41,7 +41,7 @@ Microsoft is even more extreme: revenue +18.8%, cloud +48.2%, operating margin 4
 
 ## Final pick: Meta vs Google — a trade-off between growth and price
 
-Both are worth tracking. Meta wins on growth: advertising +25.9% versus +10.6%, with share expanding. It loses on price and cash flow: 21x versus 14.8x, and free cash flow of -RMB 212 million versus a negative figure of a different order of magnitude.
+Both are worth tracking. Meta wins on growth: advertising +25.9% versus +10.6%, with share expanding. It loses on price and cash flow: 21x versus 14.8x, and free cash flow of -USD 212 million versus a negative figure of a different order of magnitude.
 
 Google's problem is an income statement dragged down by non-recurring investment losses (SpaceX and other equity stakes); the stock fell 13% after its October 29 earnings, wiping out USD 500 billion in market value. The market's tolerance for "AI spending that doesn't translate into profit" dropped sharply at the end of October. That is a cautionary tale for Meta: it may be next in line for the same treatment.
 

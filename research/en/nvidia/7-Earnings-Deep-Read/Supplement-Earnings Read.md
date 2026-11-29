@@ -6,7 +6,7 @@
 
 ## Notes
 
-All figures are from NVIDIA's FY2027Q2 financial report and 10-Q (2026/08/26). H1: revenue 177,837, operating income 117,270, net income 118,010, operating cash flow 74,421, capex 4,434, equity purchases 42,404, buybacks 39,044, dividends 6,290 (USD mn). Prior-quarter-end receivables of 40,713 = 63,059 − 22,346; days sales outstanding, calculated as ending receivables / quarterly revenue × 91 days, is ≈ 59.6 days, consistent with the "60 days" cited on the earnings call. Free cash flow = 24,077 − 2,677 − 59 = 21,341. A rough estimate of the net income impact of a 2-point change in gross margin for FY2028: RMB 641.3bn × 2% × (1−16.5%) ≈ RMB 10.7bn, rounded to a range of RMB 11–13bn.
+All figures are from NVIDIA's FY2027Q2 financial report and 10-Q (2026/08/26). H1: revenue 177,837, operating income 117,270, net income 118,010, operating cash flow 74,421, capex 4,434, equity purchases 42,404, buybacks 39,044, dividends 6,290 (USD mn). Prior-quarter-end receivables of 40,713 = 63,059 − 22,346; days sales outstanding, calculated as ending receivables / quarterly revenue × 91 days, is ≈ 59.6 days, consistent with the "60 days" cited on the earnings call. Free cash flow = 24,077 − 2,677 − 59 = 21,341. A rough estimate of the net income impact of a 2-point change in gross margin for FY2028: USD 641.3bn × 2% × (1−16.5%) ≈ USD 10.7bn, rounded to a range of USD 11–13bn.
 
 ## Income statement (USD million)
 
@@ -33,11 +33,11 @@ All figures are from NVIDIA's FY2027Q2 financial report and 10-Q (2026/08/26). H
 | Operating cash flow | 24,077 | 15,365 | 40.3% of net profit, versus 58.1% last year |
 | Capital expenditure | 2,677 | 1,894 | 2.8% of revenue, asset-light |
 | Free cash flow | 21,341 | 13,450 | 35.8% of net profit, versus 50.9% last year |
-| Change in accounts receivable | -22,346 | -5,675 | Balance RMB 63.06 billion, payment term 60 days |
-| Change in inventories | -5,784 | -3,622 | Balance of RMB 31.58 billion, stocking up for Rubin |
+| Change in accounts receivable | -22,346 | -5,675 | Balance USD 63.06 billion, payment term 60 days |
+| Change in inventories | -5,784 | -3,622 | Balance of USD 31.58 billion, stocking up for Rubin |
 | Purchase of equity securities | -15,822 | -346 | H1 cumulative -42,404 |
-| Debt issuance | +24,896 | 0 | Long-term borrowings rose to RMB 32.37 billion |
-| Buybacks + dividends | -25,779 | -9,965 | Returned RMB 26 billion, 122% of FCF |
+| Debt issuance | +24,896 | 0 | Long-term borrowings rose to USD 32.37 billion |
+| Buybacks + dividends | -25,779 | -9,965 | Returned USD 26 billion, 122% of FCF |
 
 > Data source: NVIDIA FY2027Q2 cash flow statement (2026/08/26). Free cash flow = operating cash flow − capex − principal repayments on equipment. Buybacks 19,732 + dividends 6,047 = 25,779.
 
@@ -66,7 +66,7 @@ The China treatment also deserves a note: H200 shipments under US government lic
 
 ## Tier two: gross margin — 75% is the ceiling this cycle
 
-Gross margin 75.0%, identical on a GAAP and non-GAAP basis, as non-GAAP no longer excludes stock-based compensation from FY2027Q1. Cost of revenue RMB 24.079 billion, +87% YoY, trailing revenue growth of +106%, so scale effects persist. Operating margin 66.2%, up from 65.6% last quarter.
+Gross margin 75.0%, identical on a GAAP and non-GAAP basis, as non-GAAP no longer excludes stock-based compensation from FY2027Q1. Cost of revenue USD 24.079 billion, +87% YoY, trailing revenue growth of +106%, so scale effects persist. Operating margin 66.2%, up from 65.6% last quarter.
 
 Guidance, however, points down: Q3 74%±50bp, a trough of 71%–72% in Q4, then recovery to 72%–73% in FY2028 as price increases take effect. The driver: memory price hikes are "far exceeding prior expectations" and will keep rising next year.
 
@@ -76,33 +76,33 @@ The risk is timing. If demand weakens in 2027H2 while costs are already locked t
 
 ## Layer 3: Cost and profit — operating leverage has little room left
 
-Operating expenses came in at RMB 8.408 billion, up 10% QoQ and 55% YoY, an expense ratio of 8.7%. R&D was RMB 7.054 billion (+64% YoY) and sales and administrative RMB 1.354 billion (+21% YoY). At an 8.7% expense ratio, every RMB 10 billion of revenue adds only RMB 870 million of expenses, with the rest dropping through to operating profit.
+Operating expenses came in at USD 8.408 billion, up 10% QoQ and 55% YoY, an expense ratio of 8.7%. R&D was USD 7.054 billion (+64% YoY) and sales and administrative USD 1.354 billion (+21% YoY). At an 8.7% expense ratio, every USD 10 billion of revenue adds only USD 870 million of expenses, with the rest dropping through to operating profit.
 
-That leverage is now exhausted. Q3 guidance points to operating expenses of RMB 9.2 billion GAAP and RMB 9.0 billion non-GAAP, with full-year operating expense growth of "mid-to-high teens, around 50%". Expense growth will run well ahead of the past two years for two reasons: an expanded product matrix (five lines — GPU, CPU, networking, LPU, robotics), and the compute and headcount costs of adopting AI tools at scale.
+That leverage is now exhausted. Q3 guidance points to operating expenses of USD 9.2 billion GAAP and USD 9.0 billion non-GAAP, with full-year operating expense growth of "mid-to-high teens, around 50%". Expense growth will run well ahead of the past two years for two reasons: an expanded product matrix (five lines — GPU, CPU, networking, LPU, robotics), and the compute and headcount costs of adopting AI tools at scale.
 
-Other income was RMB 7.773 billion, including RMB 7.771 billion of gains on equity securities (H1 total RMB 23.707 billion). This lifted net profit from RMB 53.2 billion to RMB 59.7 billion and net margin from 55.3% to 62.0%. The gains are real but unstable — when the market falls, they bite back. Valuation should rest on the 55% net margin, not 62%.
+Other income was USD 7.773 billion, including USD 7.771 billion of gains on equity securities (H1 total USD 23.707 billion). This lifted net profit from USD 53.2 billion to USD 59.7 billion and net margin from 55.3% to 62.0%. The gains are real but unstable — when the market falls, they bite back. Valuation should rest on the 55% net margin, not 62%.
 
-Tax was RMB 1.182 billion, an effective tax rate of 16.5%, within the 16%–18% guidance. Tax will not be a swing factor, which shows earnings are in fact highly predictable — as long as revenue and gross margin are predictable.
+Tax was USD 1.182 billion, an effective tax rate of 16.5%, within the 16%–18% guidance. Tax will not be a swing factor, which shows earnings are in fact highly predictable — as long as revenue and gross margin are predictable.
 
 ## Layer four: cash flow and balance sheet — the layer that matters most
 
-Operating cash flow of RMB 24.08 billion versus net profit of RMB 59.69 billion leaves a RMB 35.6 billion gap, explained by three "+" items — accounts receivable +RMB 22.35 billion (balance RMB 63.06 billion, 60-day terms), inventory +RMB 5.78 billion (balance RMB 31.58 billion) and prepayments and other assets +RMB 5.50 billion — plus investment income of −RMB 7.77 billion with no cash impact.
+Operating cash flow of USD 24.08 billion versus net profit of USD 59.69 billion leaves a USD 35.6 billion gap, explained by three "+" items — accounts receivable +USD 22.35 billion (balance USD 63.06 billion, 60-day terms), inventory +USD 5.78 billion (balance USD 31.58 billion) and prepayments and other assets +USD 5.50 billion — plus investment income of −USD 7.77 billion with no cash impact.
 
-On the investing side, capex was RMB 2.68 billion against RMB 15.82 billion of equity securities purchases. Cash spent buying other companies' equity is 6x the cash spent on its own equipment. H1 equity purchases total RMB 42.40 billion; available-for-sale equity of RMB 42.78 billion plus unlisted equity of RMB 51.16 billion comes to RMB 93.94 billion, or 29.3% of total assets (16.3% at the start of the year).
+On the investing side, capex was USD 2.68 billion against USD 15.82 billion of equity securities purchases. Cash spent buying other companies' equity is 6x the cash spent on its own equipment. H1 equity purchases total USD 42.40 billion; available-for-sale equity of USD 42.78 billion plus unlisted equity of USD 51.16 billion comes to USD 93.94 billion, or 29.3% of total assets (16.3% at the start of the year).
 
-On the financing side, bond issuance of RMB 24.90 billion (long-term borrowings 7.47 → 32.37 billion), buybacks of RMB 19.73 billion and dividends of RMB 6.05 billion. RMB 25.78 billion was returned, exceeding free cash flow of RMB 21.34 billion for the quarter — the gap was borrowed. The quarter also included RMB 2.94 billion of cash paid for the Groq asset transaction.
+On the financing side, bond issuance of USD 24.90 billion (long-term borrowings 7.47 → 32.37 billion), buybacks of USD 19.73 billion and dividends of USD 6.05 billion. USD 25.78 billion was returned, exceeding free cash flow of USD 21.34 billion for the quarter — the gap was borrowed. The quarter also included USD 2.94 billion of cash paid for the Groq asset transaction.
 
-The balance sheet itself is solid: total assets RMB 320.27 billion, total liabilities RMB 91.29 billion, debt-to-asset ratio 28.5% and net cash RMB 23.22 billion. But the nature of the assets has changed: three-tenths are equity in customers and potential customers, and a quarter of next year's revenue must be supported by its own balance sheet. In one sentence: it increasingly resembles a holding company, not a chip company.
+The balance sheet itself is solid: total assets USD 320.27 billion, total liabilities USD 91.29 billion, debt-to-asset ratio 28.5% and net cash USD 23.22 billion. But the nature of the assets has changed: three-tenths are equity in customers and potential customers, and a quarter of next year's revenue must be supported by its own balance sheet. In one sentence: it increasingly resembles a holding company, not a chip company.
 
 ## Layer five: how to read the three off-balance-sheet lines
 
 Three lines of numbers, three ways to read them.
 
-Supply and capacity commitments of RMB 279 billion: These are purchase commitments to suppliers, not debt. The risk is not "cannot pay" but "bought it and cannot sell it." Remaining payments are RMB 92 billion in FY2027, RMB 87 billion in FY2028 and RMB 88 billion in FY2029—the cost curve is already drawn; the revenue curve is not. If demand falls 20% in 2027, the portion of the RMB 279 billion due in the latter two years will need impairment or renegotiation.
+Supply and capacity commitments of USD 279 billion: These are purchase commitments to suppliers, not debt. The risk is not "cannot pay" but "bought it and cannot sell it." Remaining payments are USD 92 billion in FY2027, USD 87 billion in FY2028 and USD 88 billion in FY2029—the cost curve is already drawn; the revenue curve is not. If demand falls 20% in 2027, the portion of the USD 279 billion due in the latter two years will need impairment or renegotiation.
 
-Credit guarantees of RMB 108.5 billion: A ceiling figure, triggered only by counterparty default or the satisfaction of agreed conditions. The company says this compute ultimately flows to investment-grade customers or customers backed by investment-grade entities—if true, real exposure is small; if not, it is a cohort of NeoClouds expanding on debt. The key point is that the company has not disclosed the counterparty list; this is "uncertainty," not "risk."
+Credit guarantees of USD 108.5 billion: A ceiling figure, triggered only by counterparty default or the satisfaction of agreed conditions. The company says this compute ultimately flows to investment-grade customers or customers backed by investment-grade entities—if true, real exposure is small; if not, it is a cohort of NeoClouds expanding on debt. The key point is that the company has not disclosed the counterparty list; this is "uncertainty," not "risk."
 
-Cloud service purchase commitments of RMB 36 billion: Nvidia has committed to buying a portion of future cloud services. This line is the easiest to overlook, but it means the company appears on both the buy side and the sell side—buying cloud services for internal R&D and also to provide a floor for customers. The amount is not large, but the nature of it is worth noting.
+Cloud service purchase commitments of USD 36 billion: Nvidia has committed to buying a portion of future cloud services. This line is the easiest to overlook, but it means the company appears on both the buy side and the sell side—buying cloud services for internal R&D and also to provide a floor for customers. The amount is not large, but the nature of it is worth noting.
 
 ## The three things to watch most closely
 
@@ -110,7 +110,7 @@ First, is the 71% gross margin the floor? Q4 will settle it. If Q4 lands at the 
 
 Second, will receivables days of 60 breach 70? That is the only dividing line between a "payment-terms problem" and a "demand problem." Holding within 65 days points to a change in customer mix; breaching 75 days means someone is stalling on payment.
 
-Third, will inventory backing the RMB 279 billion supply commitment be impaired? Current inventory of RMB 31.575 billion, or 119 days of cost of sales, is a healthy stocking level. If revenue misses guidance next quarter while inventory keeps rising, that is the inflection point.
+Third, will inventory backing the USD 279 billion supply commitment be impaired? Current inventory of USD 31.575 billion, or 119 days of cost of sales, is a healthy stocking level. If revenue misses guidance next quarter while inventory keeps rising, that is the inflection point.
 
 The first two of these three questions will have answers by November 17. That is also why I put the nearest checkpoint on the Q3 report rather than the share price—this company's problem is not in market sentiment; it is in the three financial statements and the three footnotes.
 

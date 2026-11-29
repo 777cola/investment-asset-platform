@@ -96,7 +96,7 @@ Executive ownership and pay: apart from founder Reed Hastings, no core executive
 
 ## Chapter 6 Growth Drivers
 
-Three drivers, ranked by certainty: 1) price increases (5%–8% a year, with 2026 already confirming no rise in churn); 2) advertising (RMB 2.7 billion to over RMB 3.5 billion by 2027, contingent on execution of the 15-country expansion in March 2027); 3) user growth in emerging markets (Latin America +17%, Asia-Pacific +12%, India watch time +24%).
+Three drivers, ranked by certainty: 1) price increases (5%–8% a year, with 2026 already confirming no rise in churn); 2) advertising (USD 2.7 billion to over USD 3.5 billion by 2027, contingent on execution of the 15-country expansion in March 2027); 3) user growth in emerging markets (Latin America +17%, Asia-Pacific +12%, India watch time +24%).
 
 Price increases are the most certain, but headroom is narrowing: the US standard tier already costs close to USD 200 a year, near the psychological threshold set by cable TV. Advertising offers the most elasticity, but off a small base (5.3%), so even doubling it adds only 5 points of revenue growth.
 
@@ -114,7 +114,7 @@ Treat share data with caution. The 7.8% and 14% US viewing shares come from thir
 
 ## Chapter 8 Risk Disclosures
 
-① Advertising execution risk: 2026 guidance cut from RMB 3 billion to RMB 2.7 billion; if it has still not recovered above RMB 3.5 billion after the March 2027 country expansion, the second-curve thesis fails and the multiple de-rates 3–4 turns. ② Engagement and competition risk: US viewing share of 7.8% versus YouTube's 14%; a widening gap would cap long-term growth below 8%.
+① Advertising execution risk: 2026 guidance cut from USD 3 billion to USD 2.7 billion; if it has still not recovered above USD 3.5 billion after the March 2027 country expansion, the second-curve thesis fails and the multiple de-rates 3–4 turns. ② Engagement and competition risk: US viewing share of 7.8% versus YouTube's 14%; a widening gap would cap long-term growth below 8%.
 
 ③ Content cost risk: sports rights (NFL, boxing) rising 8%–10% a year; if spending outpaces subscriber growth, operating margin could fall back to 28%–30% (the 2022 script). ④ Organizational risk: October 2026 layoffs of 6% and the departures of the content chief and film head; the impact on content output will show in 2027–2028. ⑤ Financial risk: buybacks at 1.66x free cash flow, net debt rising about USD 7 billion annualized, leverage could reach 1.7x operating profit in three years.
 

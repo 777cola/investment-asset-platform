@@ -28,8 +28,8 @@ Sources: BYD 2026 interim report (2026/08/28); Jiemian News (2026/08/29); broker
 | Basis of presentation | Overseas | Domestic | Total | Overseas share |
 |---|---|---|---|---|
 | Automobiles and related products | 1,295 | 1,456 | 2,751 | 47.1% |
-| Electronics and other (derived) | Approximately 519 | Approximately 178 | Approximately 697 | Approximately 74% |
-| Group total | Approximately 1,814 | Approximately 1,634 | 3,448 | 52.6% |
+| Electronics and other (derived) | approx. 519 | approx. 178 | approx. 697 | approx. 74% |
+| Group total | approx. 1,814 | approx. 1,634 | 3,448 | 52.6% |
 
 > Automotive segment figures are as disclosed in the interim report: domestic RMB 145.6 billion, -33.6% YoY; overseas RMB 129.5 billion, +55.8% YoY. Electronics and others is derived as group overseas RMB 181.4 billion (344.8 × 52.6%) less automotive overseas RMB 129.5 billion. The derived figure serves only to explain the variance and should not be cited as a disclosed value.
 
@@ -66,6 +66,6 @@ Figures not provided: domestic sales growth on a standalone basis. Total volume 
 - BYD 2026 Interim Report (released August 28, 2026)
 - Jiemian News, "BYD earned RMB 3.2 billion less in the first half — where did the profit go?" (2026/08/29)
 - Sina Finance / Broker Research Report: "BYD 2026 Interim Results Review: Domestic Demand Recovers After Pressure, Exports Boom, 2Q26 Per-Vehicle Profit Up Sharply" (2026/08/29)
-- Securities Star, “BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead” (2026/08/27)
+- Securities Star, 'BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead' (2026/08/27)
 - BYD FY25: net profit RMB 32.62bn, -18.97% YoY (disclosed 28 March 2026)
 - Share price vs 52-week range: A-share daily data as of the 4 September 2026 close (52-week high RMB 110.63, low RMB 77.84)

@@ -12,8 +12,8 @@ Shareholding percentages are approximate economic interests as disclosed in the 
 
 | People | Position | Shareholding/Voting rights | Background and responsibilities |
 |---|---|---|---|
-| Wang Xing | Chairman and CEO | About 9% (Class A shares, over 40% voting power) | Born 1979; studied electronic engineering at Tsinghua University; founder of Xiaonei and Fanfou; founded Meituan in 2010 and now oversees strategy and overseas operations |
-| Mu Rongjun | Co-founder, Senior Vice President | Approximately 2% | Tsinghua University, computer science. Oversees technology infrastructure, data and compliance; the company's internal "second decision-maker" |
+| Wang Xing | Chairman and CEO | approx. 9% (Class A shares, over 40% voting power) | Born 1979; studied electronic engineering at Tsinghua University; founder of Xiaonei and Fanfou; founded Meituan in 2010 and now oversees strategy and overseas operations |
+| Mu Rongjun | Co-founder, Senior Vice President | approx. 2% | Tsinghua University, computer science. Oversees technology infrastructure, data and compliance; the company's internal "second decision-maker" |
 | Wang Puzhong | CEO of Core Local Commerce | Not disclosed | Joined in 2015, rose through the food delivery business to head of Core Local Commerce (appointed April 2024) and led the response to questions on the Q3 earnings call |
 | Chen Shaohui | CFO | Not disclosed | Joined in 2014, led the USD 10 billion-plus financing in 2021 and has overseen buyback execution since 2024; said publicly in June 2026 that the stock is "severely undervalued" |
 

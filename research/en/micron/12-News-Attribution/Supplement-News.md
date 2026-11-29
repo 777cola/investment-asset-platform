@@ -24,7 +24,7 @@ Events and dates are drawn from public reports (TrendForce 2026/09/07, Counterpo
 
 ## The 226% gain was not driven by any single news item
 
-The +226% year-to-date move reflects a process of "continuous re-rating" rather than any single news item, and breaks into three phases. The first was the March FY26Q2 results (revenue RMB 23.86 billion, gross margin 74.4%), which confirmed the pricing upcycle; the second was the June FY26Q3 results (revenue RMB 41.46 billion, gross margin 84.9%), which confirmed the earnings elasticity; the third is September's "methodology switch", as sell-side analysts began valuing the stock on 2029 earnings.
+The +226% year-to-date move reflects a process of "continuous re-rating" rather than any single news item, and breaks into three phases. The first was the March FY26Q2 results (revenue USD 23.86 billion, gross margin 74.4%), which confirmed the pricing upcycle; the second was the June FY26Q3 results (revenue USD 41.46 billion, gross margin 84.9%), which confirmed the earnings elasticity; the third is September's "methodology switch", as sell-side analysts began valuing the stock on 2029 earnings.
 
 The driver is the same across all three phases: earnings expectations were repeatedly revised upward, and the share price was revised upward even faster. Mid-September P/E (2027E) was 5.77x; it is now 6.5x. The rising multiple shows this rally is no longer purely earnings-driven and now carries an element of "valuation expansion" — which is where caution is warranted.
 

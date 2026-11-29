@@ -13,7 +13,7 @@ Scores are subjective ratings on the unified dimensions used across this report 
 | Dimension | Rating | Based on | What can it block |
 |---|---|---|---|
 | Technology/process | 9 | HBM4 12-layer 2.0–3.0 is in mass production, with yields comparable to HBM3E and wafer cost roughly 12% below Samsung. 1c DRAM yields stand at 80%, and more than half of capacity will convert to 1c within the year | Blocks challengers for 1.5–2 years; cannot block price |
-| Cost | 8 | One of the three lowest bit-cost players and the last to lose money in a downturn; scale dilutes R&D spend (annual R&D of roughly RMB 1.2 trillion, rough estimate) | Blocks second-tier players; cannot block Samsung's capacity |
+| Cost | 8 | One of the three lowest bit-cost players and the last to lose money in a downturn; scale dilutes R&D spend (annual R&D of roughly KRW 1.2 trillion, rough estimate) | Blocks second-tier players; cannot block Samsung's capacity |
 | Customer switching costs | 7 | Joint HBM-GPU design and qualification run on a quarterly cycle, with Nvidia, Broadcom and AMD all multi-year relationships | The moat deters new entrants, but it cannot stop share loss to second- and third-tier suppliers |
 | Scale | 7 | The world's No. 2 in DRAM and No. 1 in HBM, with 2026 capex of 38–40 trillion won, second only to Samsung | Dilute fixed costs; non-exclusive |
 | Brand | 3 | A standardised B2B product: end consumers have no idea who made the memory | Barely blocks anything |

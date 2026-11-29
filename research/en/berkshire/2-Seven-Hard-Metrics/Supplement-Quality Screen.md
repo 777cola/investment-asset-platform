@@ -6,7 +6,7 @@
 
 ## Notes
 
-ROE: annualised net profit of RMB 77.19 billion ÷ average equity of RMB 73.95 billion = 10.4% (approx.). Return on operating assets: operating profit of RMB 50.82 billion ÷ (7,614−3,774) = 13.2% (approx.; excludes goodwill). Underwriting margin: 13.52/157.2 (premiums back-solved from a combined ratio of 91.4%) = 8.6%. Sources: 2026Q3 financial report, 10-Q.
+ROE: annualised net profit of USD 77.19 billion ÷ average equity of USD 73.95 billion = 10.4% (approx.). Return on operating assets: operating profit of USD 50.82 billion ÷ (7,614−3,774) = 13.2% (approx.; excludes goodwill). Underwriting margin: 13.52/157.2 (premiums back-solved from a combined ratio of 91.4%) = 8.6%. Sources: 2026Q3 financial report, 10-Q.
 
 ## Seven hard metrics (2026Q3 data; thresholds per quality screen criteria)
 

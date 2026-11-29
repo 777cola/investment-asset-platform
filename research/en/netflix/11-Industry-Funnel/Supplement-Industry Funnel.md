@@ -12,7 +12,7 @@ The funnel screen is a qualitative comparison. Netflix is the only company with 
 
 | The company | Position | Profitability | Valuation/capital status | Funnel determination |
 |---|---|---|---|---|
-| Netflix | Global subscriptions rank first; advertising is only just beginning | Operating margin 31.5% (2026 guidance) | 18x 2026E P/E, with roughly RMB 19 billion of annual buybacks (our rough estimate) | Final selection |
+| Netflix | Global subscriptions rank first; advertising is only just beginning | Operating margin 31.5% (2026 guidance) | 18x 2026E P/E, with roughly USD 19 billion of annual buybacks (our rough estimate) | Final selection |
 | Disney+ | Strongest IP, second in global distribution | Streaming margins in the single digits to low double digits | Group valuation dragged down by parks and cable | Eliminated: streaming margins too thin |
 | Paramount Skydance | Cinemas + streaming | Consolidation phase, profit under pressure | Acquired WBD for about USD 110 billion in February 2026, leaving debt high | Eliminated: leverage and integration risk |
 | Warner Bros. Discovery | Traditional cable + streaming | Offline declines, streaming just turned profitable | Acquired, no longer independently listed | Eliminated: target removed |
@@ -41,7 +41,7 @@ Amazon and YouTube: Not killed by fundamentals, but by "unpricability." Prime Vi
 
 ## Netflix is the only name that satisfies all three criteria simultaneously
 
-The final pick is not "it is the best" but "it is the only one that satisfies all three conditions at once." Condition one: self-funding — a 31.5% operating margin, RMB 12 billion of free cash flow, no reliance on parent-company capital injections. Condition two: global distribution — over 190 countries, nearly 1 billion viewers, the thinnest content-cost spread in the industry. Condition three: positive shareholder returns — roughly RMB 19 billion of annual buybacks (rough estimate), with the share count down 6%–7% a year.
+The final pick is not "it is the best" but "it is the only one that satisfies all three conditions at once." Condition one: self-funding — a 31.5% operating margin, USD 12 billion of free cash flow, no reliance on parent-company capital injections. Condition two: global distribution — over 190 countries, nearly 1 billion viewers, the thinnest content-cost spread in the industry. Condition three: positive shareholder returns — roughly USD 19 billion of annual buybacks (rough estimate), with the share count down 6%–7% a year.
 
 It is the only company in this industry that satisfies all three at once. Amazon satisfies one and three, but its video business cannot be priced; Disney satisfies two, but one is insufficient; Paramount satisfies none.
 

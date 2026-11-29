@@ -25,7 +25,7 @@ All derived figures can be recomputed from the announced numbers and are not pre
 | General and administrative expenses | 32.0 | 33.8 | 29.9 | -5.3% |
 | Operating profit | 17.1 | -178.0 | 26.9 | Turning profitable |
 | Net profit (attributable to shareholders) | 20.71 | -186.32 | 21.6 | Turning profitable |
-| Adjusted net profit | 18.50 | Approximately -180 | 25.2 | Turning positive |
+| Adjusted net profit | 18.50 | approx. -180 | 25.2 | Turning positive |
 
 > Bold figures: revenue, net profit, adjusted net profit and R&D growth are as disclosed in the company announcement. Cost of sales, gross profit, selling and marketing, general and administrative, and operating profit are estimated in this report. Cost of sales is based on the Q2 cost ratio, adjusted for the cost uplift from nationwide coverage of the "new occupational injury" insurance for riders from July. The sum of the three expense lines and operating profit is consistent with the operating profit range back-solved from the announced net profit. 2025Q3 adjusted net profit is an approximate figure cited by the media.
 
@@ -34,8 +34,8 @@ All derived figures can be recomputed from the announced numbers and are not pre
 | Segment | 2026Q3 revenue | YoY | Q3 operating profit | Operating margin |
 |---|---|---|---|---|
 | Core local commerce | 800.2 | +17.9% | 45.2 | 5.6% |
-| Among these, delivery services | Approximately 300 | Approximately +20% | — | — |
-| Among these, merchant services | Approximately 440 | Approximately +8% | — | — |
+| Among these, delivery services | approx. 300 | approx. +20% | — | — |
+| Among these, merchant services | approx. 440 | approx. +8% | — | — |
 | New business | 355.4 | +30.8% | -21.6 | -6.1% |
 | Unallocated items | — | — | -6.5 | — |
 | Group total | 1,155.56 | +21.6% | 17.1 | 1.5% |
@@ -46,12 +46,12 @@ All derived figures can be recomputed from the announced numbers and are not pre
 
 | Metric | 2026Q3 | 2026Q2 | Explanation |
 |---|---|---|---|
-| Operating cash flow | Approximately 85 | 97 | Peak-season advance receipts rise, cash conversion above 4x |
-| Capital expenditure | About 25 | Approximately 22 | Mainly cold chain, warehousing and unmanned delivery |
-| Free cash flow | Around 60 | Approximately 75 | Positive for two consecutive quarters |
+| Operating cash flow | approx. 85 | 97 | Peak-season advance receipts rise, cash conversion above 4x |
+| Capital expenditure | approx. 25 | approx. 22 | Mainly cold chain, warehousing and unmanned delivery |
+| Free cash flow | Around 60 | approx. 75 | Positive for two consecutive quarters |
 | Cash and cash equivalents | 1,047 | 1,012 | 2026Q2 reported basis |
 | Short-term wealth management | 636 | 620 | As disclosed, included in net cash |
-| Net cash | Approximately 1,200 | Approximately 1,150 | Net basis, media estimates |
+| Net cash | approx. 1,200 | approx. 1,150 | Net basis, media estimates |
 
 > Operating cash flow, capex and free cash flow are estimates. We apply a 4.5x conversion to the RMB 2.155 billion Q2 net profit, in line with the RMB 9.7 billion cash flow actually reported, and 4.1x for Q3, slightly lower on slower advance-receipt growth after subsidy tapering. Cash and wealth-management balances are approximate on the disclosed basis; net cash is estimated after deducting merchant settlement payables, rider payables and short-term borrowings.
 

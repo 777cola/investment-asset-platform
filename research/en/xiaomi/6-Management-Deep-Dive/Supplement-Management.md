@@ -2,7 +2,7 @@
 
 - Research date：2026/08/21
 - Price：29.02 HKD
-- Market cap：About HKD 747 billion
+- Market cap：approx. HKD 747 billion
 
 ## Notes
 
@@ -12,9 +12,9 @@ Shareholdings are approximate, based on the annual report and HKEX disclosure of
 
 | Name | Position | Holding (approx.) | Compensation | Track record and key decisions |
 |---|---|---|---|---|
-| Lei Jun | Founder, Chairman and CEO, and de facto head of the automotive business | About 23% (including Class A shares, rough estimate) | Not separately disclosed | He founded Kingsoft before starting Xiaomi in 2010, and in 2021 committed to building cars, pledging USD 10 billion of investment over 10 years |
+| Lei Jun | Founder, Chairman and CEO, and de facto head of the automotive business | approx. 23% (including Class A shares, rough estimate) | Not separately disclosed | He founded Kingsoft before starting Xiaomi in 2010, and in 2021 committed to building cars, pledging USD 10 billion of investment over 10 years |
 | Lu Weibing | Partner, Group President and President of the Mobile Phone Division | Less than 1% | Not separately disclosed | A former Gionee president who joined in 2019, led Redmi and the overseas push, and has run handsets since 2024 |
-| Lin Bin | Co-founder and Vice Chairman | About 2% (rough estimate) | Not separately disclosed | A former Google engineering director who built out the early R&D system; stepped down as president in 2019 to focus on strategy and investment |
+| Lin Bin | Co-founder and Vice Chairman | approx. 2% (rough estimate) | Not separately disclosed | A former Google engineering director who built out the early R&D system; stepped down as president in 2019 to focus on strategy and investment |
 | Lin Shiwei | Chief Financial Officer | Less than 0.1% | Not separately disclosed | Former head of Credit Suisse Asia-Pacific investment banking; joined in 2020; led the HKD 42.5 billion 2025 rights issue and the 2026 buyback |
 | Yu Liguo | Vice President, Automotive Division | Less than 0.1% | Not separately disclosed | Former Arcfox (BAIC) head, joined in 2021; oversees manufacturing and supply chain |
 

@@ -14,31 +14,31 @@ We hold no position in CoreWeave; this thesis tracker is framed on an "if evalua
 |---|---|---|---|
 | H1 scale effects will turn free cash flow positive | Free cash flow deteriorated every quarter, from USD -4.71 billion to -5.74 billion and then to -7.47 billion, against capex guidance of USD 37–39 billion | Quarterly FCF gap narrowed for two consecutive quarters, with positive FCF guided for the quarter | Disproven |
 | H2 delivery pace forms a defensible moat | Microsoft is reviewing USD 80 billion of external compute and has cancelled a USD 3.22 billion order with Nscale; Nadella has publicly questioned the outsourcing model | Renewal rates and contract terms for the top two customers, including whether they have moved to guaranteed minimum payment | Partially disproven |
-| H3 financing cost manageable (7.9% covers it) | Unsecured bond yields have climbed to around 15%, pushing the credit into distressed territory, with RMB 13.4 billion maturing within two years | New bond coupon and subscription multiple; yield back below 10% | Disproven |
-| H4 RMB 132.5 billion in orders will convert as planned | Single-quarter additions of RMB 28.5 billion reconcile, but only 1.7GW of the 4.6GW is in operation | Quarterly revenue/backlog conversion rate (currently ~2.8% per quarter) | To be verified |
+| H3 financing cost manageable (7.9% covers it) | Unsecured bond yields have climbed to around 15%, pushing the credit into distressed territory, with USD 13.4 billion maturing within two years | New bond coupon and subscription multiple; yield back below 10% | Disproven |
+| H4 USD 132.5 billion in orders will convert as planned | Single-quarter additions of USD 28.5 billion reconcile, but only 1.7GW of the 4.6GW is in operation | Quarterly revenue/backlog conversion rate (currently ~2.8% per quarter) | To be verified |
 | H5 GPU 6-year depreciation assumption holds | Nvidia refreshes its product line every year. Rental rates for older cards currently run 30%–50% higher, though this depends on shortages | Whether to shorten depreciation periods; second-hand GPU pricing and rental curves | To be verified (negative bias) |
 
-> Rough conversion math: quarterly revenue of RMB 3.661 billion ÷ RMB 132.5 billion backlog ≈ 2.8%, or about 11% annualised, implying an average contract term of roughly 9 years. That gap versus 5-year contracts suggests the backlog includes long-dated projects not yet started.
+> Rough conversion math: quarterly revenue of USD 3.661 billion ÷ USD 132.5 billion backlog ≈ 2.8%, or about 11% annualised, implying an average contract term of roughly 9 years. That gap versus 5-year contracts suggests the backlog includes long-dated projects not yet started.
 
 ## Why H1 was judged falsified
 
-Management has argued since 2025 that "scale effects will bring unit costs down and turn free cash flow positive." Three quarters on, revenue has nearly doubled while the free cash flow gap has widened from -RMB 4.71 billion to -RMB 7.47 billion. Scale arrived; cash flow did not follow, because every additional RMB 1 of revenue requires RMB 2.58 of capex.
+Management has argued since 2025 that "scale effects will bring unit costs down and turn free cash flow positive." Three quarters on, revenue has nearly doubled while the free cash flow gap has widened from -USD 4.71 billion to -USD 7.47 billion. Scale arrived; cash flow did not follow, because every additional USD 1 of revenue requires USD 2.58 of capex.
 
 This is a wrong directional assumption, not a delayed realisation. For it to hold, capex intensity must fall from 258% to below 80% while revenue keeps growing, which means the company must stop buying market share and shift to monetising the installed base—yet in neocloud competition, stopping the land grab means ceding share. A dilemma.
 
 ## H3 Why it is the most lethal
 
-H3 is the only assumption that cannot be remedied once broken. If H1 breaks, you can wait it out; if H2 breaks, you can switch customers; if H3 breaks, the RMB 13.4 billion of debt maturing in 2027 must be repaid with equity, and the equity is already at USD 39.51.
+H3 is the only assumption that cannot be remedied once broken. If H1 breaks, you can wait it out; if H2 breaks, you can switch customers; if H3 breaks, the USD 13.4 billion of debt maturing in 2027 must be repaid with equity, and the equity is already at USD 39.51.
 
-A 15% refinancing cost implies annual interest of RMB 1.5 billion on every RMB 10 billion borrowed—4x its single-quarter adjusted operating profit. This is not "a bit more expensive"; it is "borrowing still kills you." So credit metrics matter more than the financials: bond yields are the leading indicator, the financials the lagging one.
+A 15% refinancing cost implies annual interest of USD 1.5 billion on every USD 10 billion borrowed—4x its single-quarter adjusted operating profit. This is not "a bit more expensive"; it is "borrowing still kills you." So credit metrics matter more than the financials: bond yields are the leading indicator, the financials the lagging one.
 
 ## Watch calendar for next steps
 
 - Weekly: secondary-market yield on the unsecured bonds (currently about 15%) and the spread over US Treasuries of matching maturity
 
-- December 2026: delivery against Q4 guidance — does revenue reach around RMB 4 billion, and do customer prepayments actually hit RMB 9 billion?
+- December 2026: delivery against Q4 guidance — does revenue reach around USD 4 billion, and do customer prepayments actually hit USD 9 billion?
 
-- January–February 2027: 2027 capex guidance (key question: does it come down from RMB 37–39 billion?)
+- January–February 2027: 2027 capex guidance (key question: does it come down from USD 37–39 billion?)
 
 - March 2027: refinancing plan for the first tranche of maturing debt (coupon, tenor, secured or not)
 

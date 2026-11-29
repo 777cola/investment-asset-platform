@@ -12,13 +12,13 @@ Verification: each metric is cross-checked against at least two independent sour
 
 | Metric | Source A (company disclosure) | Source B (media/broker) | Deviation | Processing |
 |---|---|---|---|---|
-| Total revenue | 29,591 (company financial report) | 29,591 (Yicai citing financial report, RMB 29.59 billion) | 0% | Adopt |
-| Semiconductor solutions | 20,840 (reportable segment) | 20,840 (Stockstar, RMB 20.84 billion) | 0% | Adopt |
+| Total revenue | 29,591 (company financial report) | 29,591 (Yicai citing financial report, USD 29.59 billion) | 0% | Adopt |
+| Semiconductor solutions | 20,840 (reportable segment) | 20,840 (Stockstar, USD 20.84 billion) | 0% | Adopt |
 | AI semiconductors among them | 16,700 (call basis) | 16,700 (written as 16.7 billion in the media) | <0.1% | Adopt |
 | Infrastructure software | 8,751 (total revenue − semiconductor, estimated) | 8,750 (media, 8.75 billion) | 0.01% | Use estimated values and label them |
 | Non-GAAP gross margin | 75.0% (financial report) | 74.9% (rounded by some media) | 0.1pct | Adopt financial reports |
-| Non-GAAP net profit | 16,372 (financial report) | 16,370 (media, RMB 16.37 billion) | 0.01% | Adopt financial reporting |
-| Fixed-rate debt | 59,600 (financial statement notes) | RMB 59.6 billion (as reported) | 0% | Adopt |
+| Non-GAAP net profit | 16,372 (financial report) | 16,370 (media, USD 16.37 billion) | 0.01% | Adopt financial reporting |
+| Fixed-rate debt | 59,600 (financial statement notes) | USD 59.6 billion (as reported) | 0% | Adopt |
 | FY26Q4 revenue | 34,800 (company guidance) | 35,030 (LSEG consensus) | 0.66% | Do not consolidate; report the two bases separately |
 
 > Source A: Broadcom FY26Q3 results and earnings call (2026/09/02). Source B: Yicai (2026/09/03), Stockstar (2026/09/02), Sinolink Securities (2026/09/04). Deviation = |A − B| / A.
@@ -43,7 +43,7 @@ Third, FY26Q4 AI guidance of 21,700, up +236% YoY, implies AI revenue of 6,458 a
 
 All margins and EPS in this report are on a Non-GAAP basis; net assets and tax burden are on a GAAP basis. Segment revenue uses company-disclosed figures; software revenue is an estimate and is flagged as such. Market cap is USD 355.14 × 4.77 billion shares; the P/E denominator is the FY27 consensus EPS of USD 19.38.
 
-Avoiding the media convention is a practical choice: media often label Non-GAAP net income as "net income" and conflate the RMB 16.372 billion figure with the GAAP figure of RMB 13.1 billion, turning a 44% net margin into 55%. The same filing yields two net margins; the only difference is whether amortisation and stock-based compensation are excluded. This report gives both and labels the basis.
+Avoiding the media convention is a practical choice: media often label Non-GAAP net income as "net income" and conflate the USD 16.372 billion figure with the GAAP figure of USD 13.1 billion, turning a 44% net margin into 55%. The same filing yields two net margins; the only difference is whether amortisation and stock-based compensation are excluded. This report gives both and labels the basis.
 
 One final discipline: no information after the report date is used. All figures are as of the September 2, 2026 filing; the share price is as of the October 2 close.
 

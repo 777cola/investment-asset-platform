@@ -2,7 +2,7 @@
 
 - Research date：2026/11/09
 - Price：1411.95 USD
-- Market cap：About USD 1.33 trillion
+- Market cap：approx. USD 1.33 trillion
 
 ## Notes
 
@@ -64,7 +64,7 @@ This is the quarter's most counterintuitive point. Realised price fell -15% comp
 
 The mechanism has limits, however: dilution is one-time, while price cuts persist. Once capacity utilisation approaches full and prices keep falling, gross margin will start to decline. We prefer to read 84.4% as "the top of this cycle" rather than "the new normal"—modelling 82% for 2027 and 79% for 2028 is the more prudent approach.
 
-There is also a structural angle: gross margin is a weighted average. US revenue was RMB 15.1 billion with prices down only 7%; overseas revenue was RMB 9.3 billion with prices down 29%. The higher the overseas mix, the worse the overall gross margin looks. This quarter overseas growth (+47%) outpaced the US (+34%), lifting the overseas mix from 36% to 38%—if this trend continues, overall gross margin will be gradually dragged down even if US prices hold. This is the most easily overlooked slope in the financials.
+There is also a structural angle: gross margin is a weighted average. US revenue was USD 15.1 billion with prices down only 7%; overseas revenue was USD 9.3 billion with prices down 29%. The higher the overseas mix, the worse the overall gross margin looks. This quarter overseas growth (+47%) outpaced the US (+34%), lifting the overseas mix from 36% to 38%—if this trend continues, overall gross margin will be gradually dragged down even if US prices hold. This is the most easily overlooked slope in the financials.
 
 ## Tier 3: Cost and profit — where the 23-percentage-point gap comes from
 

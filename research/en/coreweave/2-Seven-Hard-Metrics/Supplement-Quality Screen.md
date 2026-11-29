@@ -13,14 +13,14 @@ Screening thresholds: ROE ≥15%, gross margin ≥40%, OCF/net profit ≥80%, in
 | Indicator | Company data | Threshold | Determination |
 |---|---|---|---|
 | ROE (5 consecutive years) | Q3 net loss of USD 709 million, taking the cumulative loss over the first three quarters wider | ≥15%, for 5 consecutive years | ❌ However |
-| Gross margin | Roughly 70% (our estimate: revenue of RMB 3.661 billion less direct costs; the company does not disclose gross profit separately) | ≥40% and stable | ✅ Passed |
+| Gross margin | Roughly 70% (our estimate: revenue of USD 3.661 billion less direct costs; the company does not disclose gross profit separately) | ≥40% and stable | ✅ Passed |
 | Operating cash flow / net profit | Operating cash flow of USD 1.975 billion included USD 2.127 billion of customer prepayments; excluding these, OCF was negative | ≥80% | ❌ However (net profit negative, ratio distorted) |
 | Interest coverage (EBIT/interest) | 2.07 billion / 8.46 billion = 0.24x; Q4 interest guidance 1.05–1.15 billion | ≥5x | ❌ However |
-| Net debt / adjusted EBITDA | Net debt of roughly RMB 61bn against LTM EBITDA of roughly RMB 5.5–6.0bn implies ~10–11x (our rough calculation) | ≤2x | ❌ However |
+| Net debt / adjusted EBITDA | Net debt of roughly USD 61bn against LTM EBITDA of roughly USD 5.5–6.0bn implies ~10–11x (our rough calculation) | ≤2x | ❌ However |
 | Free cash flow (past 3 years) | 2026 first three quarters: USD -4.71bn / -5.74bn / -7.47bn; negative throughout | At least 2 of 3 years positive | ❌ However |
 | Share dilution | Q3 disclosed plans to issue 35 million shares, about 6.3% of existing share capital, extending the steady issuance since IPO | Annual average ≤2%, with buybacks/dividends | ❌ However |
 
-> Thresholds follow the seven quality screens. LTM EBITDA is our own rough calculation from quarterly revenue and adjusted EBITDA margin (Q1 revenue about RMB 1.82 billion, Q2 about RMB 2.58 billion, Q3 RMB 3.661 billion; Q1/Q2 revenue back-solved from Q3's +42% QoQ), not the company-disclosed LTM basis. Sources: 2026Q3 earnings release and 10-Q, stockanalysis.com share count data.
+> Thresholds follow the seven quality screens. LTM EBITDA is our own rough calculation from quarterly revenue and adjusted EBITDA margin (Q1 revenue about USD 1.82 billion, Q2 about USD 2.58 billion, Q3 USD 3.661 billion; Q1/Q2 revenue back-solved from Q3's +42% QoQ), not the company-disclosed LTM basis. Sources: 2026Q3 earnings release and 10-Q, stockanalysis.com share count data.
 
 ## The one that got through is precisely the one least deserving of trust
 
@@ -30,7 +30,7 @@ To judge whether the business actually makes money, look at what is left after d
 
 ## The six points all point to the same problem: surviving on financing
 
-Line up the three cash-flow metrics and the picture becomes clear. Operating cash flow was RMB 1.975 billion—healthy at face value—but RMB 2.127 billion of it was customer prepayments. Prepayments exceed total operating cash flow, so excluding them, day-to-day operations were net cash outflows. Capex was RMB 9.441 billion, leaving free cash flow at negative RMB 7.466 billion. What fills the gap? RMB 4.2 billion in convertible bonds, RMB 2.6 billion in delayed-draw loans, 35 million shares in a follow-on offering, and roughly RMB 9 billion of prepayments over the next three months.
+Line up the three cash-flow metrics and the picture becomes clear. Operating cash flow was USD 1.975 billion—healthy at face value—but USD 2.127 billion of it was customer prepayments. Prepayments exceed total operating cash flow, so excluding them, day-to-day operations were net cash outflows. Capex was USD 9.441 billion, leaving free cash flow at negative USD 7.466 billion. What fills the gap? USD 4.2 billion in convertible bonds, USD 2.6 billion in delayed-draw loans, 35 million shares in a follow-on offering, and roughly USD 9 billion of prepayments over the next three months.
 
 Interest coverage of 0.24x and net debt/EBITDA of 10x measure the same thing: the absolute scale of debt has outstripped the business's ability to generate cash. Q4 interest guidance is USD 1.05–1.15 billion against adjusted operating profit of USD 379 million this quarter—even doubling margins would not cover the interest.
 

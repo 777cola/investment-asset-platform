@@ -36,7 +36,7 @@ So 6.5x is not the market making a mistake; it is the market saying: I know this
 
 ## What is truly worth examining is that contract.
 
-The headline number in this earnings report is not the RMB 28.2 billion net profit; it is the 16 long-term contracts.
+The headline number in this earnings report is not the USD 28.2 billion net profit; it is the 16 long-term contracts.
 
 Micron has signed five-year strategic customer agreements with 16 customers — take-or-pay, committed volumes, and price floors and ceilings. Of these, 14 are measured at the minimum price, corresponding to about USD 100 billion of revenue; customers have already paid about USD 22 billion in cash deposits.
 

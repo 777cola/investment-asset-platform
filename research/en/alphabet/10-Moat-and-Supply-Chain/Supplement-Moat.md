@@ -59,9 +59,9 @@ The second threat is search cannibalising itself: if AI answers directly and use
 
 ## Does ROIC exceed the cost of capital? That is the economic test of a moat.
 
-The ultimate test of a moat is not "will users leave" but "can invested capital earn a return above the cost of capital." A rough calculation: 2026 invested capital of about RMB 200 billion (capex) plus existing assets, annualised operating profit of about RMB 160 billion, or about RMB 125 billion after tax. On invested capital of RMB 600–700 billion, that implies ROIC of 18%–20%, clearly above the 8%–9% weighted cost of capital.
+The ultimate test of a moat is not "will users leave" but "can invested capital earn a return above the cost of capital." A rough calculation: 2026 invested capital of about USD 200 billion (capex) plus existing assets, annualised operating profit of about USD 160 billion, or about USD 125 billion after tax. On invested capital of USD 600–700 billion, that implies ROIC of 18%–20%, clearly above the 8%–9% weighted cost of capital.
 
-The issue is at the margin: if the new RMB 200 billion earns only a 15% pre-tax return, it dilutes overall ROIC. Cloud operating margin rising from 23.7% to 36.2% shows new investment is currently earning a decent return, but whether it falls below 20% once depreciation ramps is the key question for 2027.
+The issue is at the margin: if the new USD 200 billion earns only a 15% pre-tax return, it dilutes overall ROIC. Cloud operating margin rising from 23.7% to 36.2% shows new investment is currently earning a decent return, but whether it falls below 20% once depreciation ramps is the key question for 2027.
 
 The test is fixed: if ROIC falls below 12% in 2028, the moat has failed to convert into economic returns—at that point, even if the business survives, the valuation should be that of a utility.
 

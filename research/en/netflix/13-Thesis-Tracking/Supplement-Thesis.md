@@ -6,19 +6,19 @@
 
 ## Notes
 
-The framework rests on five assumptions, each directly verifiable from quarterly filings and shareholder letters. FCF/net income of 93% = RMB 12.0 billion ÷ RMB 12.9 billion, where RMB 12.9 billion is normalized net income (EPS of USD 3.14 × 4.11 billion shares). Buybacks were approximately 1.66x FCF = 48 ÷ 28.84 (2026Q3 single quarter). All per-share data are post-split, reflecting the 10-for-1 split effective 2025/11/17.
+The framework rests on five assumptions, each directly verifiable from quarterly filings and shareholder letters. FCF/net income of 93% = USD 12.0 billion ÷ USD 12.9 billion, where USD 12.9 billion is normalized net income (EPS of USD 3.14 × 4.11 billion shares). Buybacks were approximately 1.66x FCF = 48 ÷ 28.84 (2026Q3 single quarter). All per-share data are post-split, reflecting the 10-for-1 split effective 2025/11/17.
 
 ## Five core assumptions and validation status
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
 | Pricing power intact: 5%–8% annual price increases with no subscriber churn | Churn fell YoY following the 2026 price increase, and operating margin expanded from 29.5% to 31.5% | Monthly churn following each annual price increase; ARM by region | Established |
-| Advertising as a second growth engine (RMB 350mn+ in 2027) | 2026: 2.7 billion (previously 3 billion); 2027/3 rollout to 15 countries | Quarterly advertising revenue, CPM after country expansion | To be verified |
+| Advertising as a second growth engine (USD 350mn+ in 2027) | 2026: 2.7 billion (previously 3 billion); 2027/3 rollout to 15 countries | Quarterly advertising revenue, CPM after country expansion | To be verified |
 | Operating margin holds at 32% | 2026 guidance 31.5%; Q4 guidance 26.0%, with layoff costs a 1.2pct drag | Full-year 2027 operating margin | To be verified |
-| Buybacks remain sustainable without straining the balance sheet | Q3 buyback RMB 4.8 billion; RMB 22.3 billion remaining under authorization; net debt RMB 7.1 billion | Net debt/operating profit, quarterly buyback amount | Established but with limits |
+| Buybacks remain sustainable without straining the balance sheet | Q3 buyback USD 4.8 billion; USD 22.3 billion remaining under authorization; net debt USD 7.1 billion | Net debt/operating profit, quarterly buyback amount | Established but with limits |
 | Content input-output ratio does not deteriorate | FCF growth of 8.4% lagged revenue growth of 11.8%, with FCF/net profit at 93% | FCF ÷ normalized net profit ≥85% | Established |
 
-> All evidence is drawn from the Netflix 2026Q3 earnings report (2026/10/20) and full-year guidance. FCF/net income = RMB 12 billion ÷ RMB 12.9 billion = 93% (normalised net income is a derived figure). ARM denotes average revenue per member per month.
+> All evidence is drawn from the Netflix 2026Q3 earnings report (2026/10/20) and full-year guidance. FCF/net income = USD 12 billion ÷ USD 12.9 billion = 93% (normalised net income is a derived figure). ARM denotes average revenue per member per month.
 
 ## Assumption one: pricing power — already proven, in three numbers
 
@@ -46,17 +46,17 @@ This assumption carries the highest weight because it affects both profit and na
 
 ## Assumptions 4 and 5: buybacks and content efficiency underpin downside protection
 
-The buyback thesis holds, with limits. Q3 buybacks totalled RMB 4.8 billion against RMB 22.3 billion of remaining authorization, with net debt of RMB 7.1 billion (0.44x operating profit). The limit: buybacks ran at 1.66x FCF, with the gap funded by cash and debt. Watch net debt/operating profit; stop adding above 1x.
+The buyback thesis holds, with limits. Q3 buybacks totalled USD 4.8 billion against USD 22.3 billion of remaining authorization, with net debt of USD 7.1 billion (0.44x operating profit). The limit: buybacks ran at 1.66x FCF, with the gap funded by cash and debt. Watch net debt/operating profit; stop adding above 1x.
 
 The content-efficiency thesis also holds. FCF growth of 8.4% trails revenue growth of 11.8%, pointing to accelerating content cash spending that remains under control; FCF/net income of 93% sits in the healthy 85%–100% range. Watch this ratio; below 80% would signal content investment is starting to erode cash flow.
 
-Both are downside protection, not upside drivers. They won't push the stock up, but they will keep it from falling — because a company buying back RMB 19 billion a year with RMB 12 billion of FCF and 0.44x net debt will find strong buyers at USD 45.
+Both are downside protection, not upside drivers. They won't push the stock up, but they will keep it from falling — because a company buying back USD 19 billion a year with USD 12 billion of FCF and 0.44x net debt will find strong buyers at USD 45.
 
 ## Falsification conditions and monitoring calendar
 
 Three falsification triggers: 1) 2027 revenue guidance of single-digit growth; 2) 2027 operating margin below 30%; 3) net debt/operating profit above 1x. If any one of the three materialises, the thesis is void and the action is to trim or exit entirely — regardless of the share price at the time.
 
-Watch calendar: mid-to-late January 2027 Q4 results (check whether revenue is ≥ RMB 13.3 billion, whether Q4 operating margin is ≥26.0%, and the first sentence of 2027 guidance); March 2027 advertising expansion into 15 countries goes live; April 2027 Q1 results (check advertising revenue QoQ and churn rate); every quarter check buyback amount and net debt.
+Watch calendar: mid-to-late January 2027 Q4 results (check whether revenue is ≥ USD 13.3 billion, whether Q4 operating margin is ≥26.0%, and the first sentence of 2027 guidance); March 2027 advertising expansion into 15 countries goes live; April 2027 Q1 results (check advertising revenue QoQ and churn rate); every quarter check buyback amount and net debt.
 
 This calendar is more useful than a target price. A target price is a guess; a calendar waits for facts. In the end, investing earns money from "waiting for facts to materialise," not from "guessing the price right."
 

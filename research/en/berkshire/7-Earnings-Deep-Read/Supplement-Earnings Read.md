@@ -6,7 +6,7 @@
 
 ## Notes
 
-Segment share = each segment's pre-tax profit ÷ total segment pre-tax profit of 11,469. Implied premium = 1,352 ÷ 0.086 = 15,721 (rough calculation). Estimated interest income = 3,774 × 4.5% ÷ 4 = RMB 4.25bn, before fund attribution and tax-exempt structures. All company-disclosed figures are from the 2026Q3 financial report and Form 10-Q (2026/11/07).
+Segment share = each segment's pre-tax profit ÷ total segment pre-tax profit of 11,469. Implied premium = 1,352 ÷ 0.086 = 15,721 (rough calculation). Estimated interest income = 3,774 × 4.5% ÷ 4 = USD 4.25bn, before fund attribution and tax-exempt structures. All company-disclosed figures are from the 2026Q3 financial report and Form 10-Q (2026/11/07).
 
 ## Income statement: segment breakdown (USD million, pre-tax)
 
@@ -52,7 +52,7 @@ Segment share = each segment's pre-tax profit ÷ total segment pre-tax profit of
 
 ## Tier 1 revenue structure: half premiums, half real economy
 
-Of the five segments, the two insurance businesses combined posted RMB 4.086 billion pre-tax, 35.6% of the segment total; the three physical businesses posted RMB 7.383 billion, 64.4%. This is where Berkshire least resembles an "insurance company" — two-thirds of its profit comes from railroads, power and manufacturing.
+Of the five segments, the two insurance businesses combined posted USD 4.086 billion pre-tax, 35.6% of the segment total; the three physical businesses posted USD 7.383 billion, 64.4%. This is where Berkshire least resembles an "insurance company" — two-thirds of its profit comes from railroads, power and manufacturing.
 
 That structure saved it in Q3 2026. Insurance alone would have shown a 26.4% profit decline — an ugly quarter; adding the physical businesses' +12.6% narrowed it to -5.8%.
 
@@ -68,15 +68,15 @@ Margins at the operating businesses are improving: BNSF +19.3% as volume recover
 
 ## Tier 3 Costs and investment income: short-term bond yields are a hidden drag
 
-Insurance investment income of RMB 2.734 billion, -14.1%, is a line many analyses skip. It comes mainly from interest on USD 377.4 billion of cash and short-term bonds — short-term bond yields slid from a 2024 high of 5.25% to 4.4%–4.6%, so the same principal earns 15% less. This is the inevitable result of falling rates, unrelated to operating capability.
+Insurance investment income of USD 2.734 billion, -14.1%, is a line many analyses skip. It comes mainly from interest on USD 377.4 billion of cash and short-term bonds — short-term bond yields slid from a 2024 high of 5.25% to 4.4%–4.6%, so the same principal earns 15% less. This is the inevitable result of falling rates, unrelated to operating capability.
 
 Another angle: 377.4 billion × 4.5% ÷ 4 ≈ USD 4.2 billion per quarter of interest income (rough calculation, including taxable versus tax-exempt structural differences); the gap versus the actual 2.734 billion comes from part of the funds being railroad/energy working capital and from the duration structure of the bond portfolio. The order of magnitude checks out.
 
-The RMB 9.4 billion gap between GAAP net profit of RMB 22.112 billion and operating profit of RMB 12.705 billion is entirely investment gains and losses (mark-to-market on equities). The sign of this item can reverse every quarter and should not be used to judge operations.
+The USD 9.4 billion gap between GAAP net profit of USD 22.112 billion and operating profit of USD 12.705 billion is entirely investment gains and losses (mark-to-market on equities). The sign of this item can reverse every quarter and should not be used to judge operations.
 
 ## Layer 4 Cash flow and balance sheet: cash is building, the asset base is getting heavier
 
-Cash plus short-term debt reached RMB 377.4 billion, up again from the second quarter, while buybacks over the same period totalled RMB 9.647 billion and M&A spend RMB 16.2 billion (first three quarters). Spending heavily while cash still rises means operating cash flow far exceeds the sum of these two items.
+Cash plus short-term debt reached USD 377.4 billion, up again from the second quarter, while buybacks over the same period totalled USD 9.647 billion and M&A spend USD 16.2 billion (first three quarters). Spending heavily while cash still rises means operating cash flow far exceeds the sum of these two items.
 
 The arithmetic is proof of an "asset shortage": money compounds faster than it can be deployed. Berkshire is not unwilling to buy; there are simply no targets large enough, or prices are not right.
 

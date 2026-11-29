@@ -24,7 +24,7 @@ When Duan Yongping assesses a manufacturer, his first question is whether a pric
 
 He would not deny the company's strength, but he would deny its predictability. Q1 2026 revenue rose 60% quarter on quarter on flat shipments — all the profit came from price. The cycle always takes price gains back; the only question is which month. His conclusion would most likely be "wait until it falls to the point where nobody wants it", rather than calling it cheap after a 38% drop — a 38% drop only shows how much it had risen before.
 
-He would add one point on management: in 2023, when the whole industry cut capex, it did not cut HBM — that is doing one's duty; in 2026, raising USD 26.5 billion at the peak while approving RMB 4 trillion of capex — that is going with the flow. Both are right, but only the first proves the people.
+He would add one point on management: in 2023, when the whole industry cut capex, it did not cut HBM — that is doing one's duty; in 2026, raising USD 26.5 billion at the peak while approving KRW 4 trillion of capex — that is going with the flow. Both are right, but only the first proves the people.
 
 ## Buffett: calculate owner earnings first, then talk multiples
 

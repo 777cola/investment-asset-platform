@@ -18,7 +18,7 @@ Events and data: Tesla Q1 delivery announcement (2026/04/02); Q1 results (2026/0
 | 05/21 | Tesla's supervised FSD has launched in China, taking the rollout to 10 markets: the US, Canada, Mexico, China, Australia, New Zealand, South Korea, the Netherlands and Lithuania | Rising, but the upside is limited | Real signal (medium term) |
 | June | Robotaxi coverage now spans the entire Austin metro area, and Dallas and Houston have operated without safety drivers since April | Rise | Real signal (long-term) |
 | 07/02 | Q2 deliveries hit 480,126 vehicles (+25%), beating consensus by roughly 74,000 and cutting inventory by 28,400 vehicles | Rise | Real signal |
-| 07/22 | Q2 results: revenue beat consensus, but non-GAAP EPS of USD 0.33 came in 35% below consensus and free cash flow was -RMB 1.092 billion | Down about 4% after hours | Genuine signal (negative) |
+| 07/22 | Q2 results: revenue beat consensus, but non-GAAP EPS of USD 0.33 came in 35% below consensus and free cash flow was -USD 1.092 billion | Down about 4% after hours | Genuine signal (negative) |
 
 > Dates and sources are listed at the end. The share-price reaction column shows direction and relative magnitude only; precise levels cite just three verifiable anchors: the July 22 close of USD 374.01 (-1.3%), roughly -4% after hours, and the 52-week high of USD 489.88. Daily percentage moves for the other events were not individually verified and are therefore not given.
 
@@ -44,7 +44,7 @@ This is Tesla's information dilemma: the most important progress is precisely th
 
 ## If you remember only one thing: the after-hours bearish candle on July 22
 
-Today's print rewards a second read: revenue of RMB 28.236 billion, 7–10% above consensus; deliveries of 480,126 units, 74,000 above consensus; energy storage 13.5GWh, +41% YoY. All three beat, and the stock fell 4% after hours.
+Today's print rewards a second read: revenue of USD 28.236 billion, 7–10% above consensus; deliveries of 480,126 units, 74,000 above consensus; energy storage 13.5GWh, +41% YoY. All three beat, and the stock fell 4% after hours.
 
 For one reason only: Non-GAAP EPS of USD 0.33 against expectations of USD 0.51–0.53, a 35% miss. In real money, the market has told the company it no longer pays for selling more cars, only for making more money.
 

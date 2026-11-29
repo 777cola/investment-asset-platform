@@ -6,14 +6,14 @@
 
 ## Notes
 
-BYD trades at a market cap of roughly RMB 850 billion (RMB 93.47 at the 2026/07/18 close, 9.117 billion shares outstanding) and about 30x P/E (TTM), on market data as of 2026/07/28. Xiaomi's market cap stood at roughly HKD 701.3 billion on 2026/07/22, with P/E (TTM) of 17.5. Li Auto posted a 2026Q1 gross margin of 7.9% and a net loss of RMB 2.3 billion; Toyota figures are approximate and on a fiscal 2025 basis. Tesla H1 deliveries of 838,000 units = 358,000 (Q1) + 480,100 (Q2), up roughly 16% YoY on a weighted basis (Q1 +6.5%, Q2 +25%).
+BYD trades at a market cap of roughly USD 850 billion (USD 93.47 at the 2026/07/18 close, 9.117 billion shares outstanding) and about 30x P/E (TTM), on market data as of 2026/07/28. Xiaomi's market cap stood at roughly HKD 701.3 billion on 2026/07/22, with P/E (TTM) of 17.5. Li Auto posted a 2026Q1 gross margin of 7.9% and a net loss of USD 2.3 billion; Toyota figures are approximate and on a fiscal 2025 basis. Tesla H1 deliveries of 838,000 units = 358,000 (Q1) + 480,100 (Q2), up roughly 16% YoY on a weighted basis (Q1 +6.5%, Q2 +25%).
 
 ## Peer comparison (mid-July 2026)
 
 | The company | Market cap (approx.) | 2026H1 scale | Gross margin | P/E (TTM) | ROE | Funnel conclusion |
 |---|---|---|---|---|---|---|
 | Tesla | USD 1.48 trillion | Delivered 83.8 million units (+16%) | 16.8% | approx. 389x | approx. 5% | Final pick, but the price is wrong |
-| BYD | Around RMB 850 billion | Sales volume: 1.809 million vehicles (-15.7%) | approx. 18% | approx. 30x | approx. 15% | Eliminated: growth turns negative |
+| BYD | Around USD 850 billion | Sales volume: 1.809 million vehicles (-15.7%) | approx. 18% | approx. 30x | approx. 15% | Eliminated: growth turns negative |
 | Xiaomi Corporation | approx. HKD 700 billion | Auto business scaling; group profit still hinges on handsets and IoT | Automobiles about 20% | 17.5x | approx. 12% | Eliminated: autos account for a small share |
 | Li Auto | — | Delivered about 9.5 million vehicles in Q1 2026 | 7.9% (Q1)  | Losses; PE distorted | Negative | Eliminated: gross margin collapse |
 | Toyota | approx. USD 300 billion | Global annual sales of about 10 million vehicles | approx. 20% | approx. 10x | approx. 14% | Eliminated: lagging in electrification |
@@ -31,7 +31,7 @@ The third layer is endgame position: who can hold manufacturing, data, energy an
 
 ## Rough screening: why four companies were eliminated first
 
-BYD: H1 2026 sales of 1.809 million units, -15.7% YoY — the steepest decline among Chinese automakers that have disclosed figures — with exports of 789,000 units, +70.5% YoY, propping up the total. Its cost advantage remains, but the growth story has shifted from domestic to overseas, and the valuation must be recalculated as a cyclical stock. Xiaomi: Group P/E 17.5x, market cap HKD 700 billion; the auto business is scaling, but its share is still small, with profit coming mainly from phones and IoT. Buying it means buying a "phone company + auto option" combination, not a pure autonomous-driving play. Li Auto: 2026Q1 gross margin 7.9%, net loss RMB 2.3 billion, product mix in transition (new L9/L8 delivered in May and June). An automaker whose gross margin falls below 8% lacks the fundamentals of a "first-tier company" and is out. Toyota: Global annual sales of 10 million units, 20% gross margin, P/E 10x — a model student of manufacturing. But its electrification transition is slow, autonomous driving lags, and software capability is weak; buying it means buying "cash flow + dividends," not "autonomous driving." Waymo: Ahead in both technology and operations, but unlisted, so ordinary investors cannot buy it. The only way to hold it indirectly is to buy Alphabet, and Waymo accounts for less than 5% of Alphabet's market cap.
+BYD: H1 2026 sales of 1.809 million units, -15.7% YoY — the steepest decline among Chinese automakers that have disclosed figures — with exports of 789,000 units, +70.5% YoY, propping up the total. Its cost advantage remains, but the growth story has shifted from domestic to overseas, and the valuation must be recalculated as a cyclical stock. Xiaomi: Group P/E 17.5x, market cap HKD 700 billion; the auto business is scaling, but its share is still small, with profit coming mainly from phones and IoT. Buying it means buying a "phone company + auto option" combination, not a pure autonomous-driving play. Li Auto: 2026Q1 gross margin 7.9%, net loss USD 2.3 billion, product mix in transition (new L9/L8 delivered in May and June). An automaker whose gross margin falls below 8% lacks the fundamentals of a "first-tier company" and is out. Toyota: Global annual sales of 10 million units, 20% gross margin, P/E 10x — a model student of manufacturing. But its electrification transition is slow, autonomous driving lags, and software capability is weak; buying it means buying "cash flow + dividends," not "autonomous driving." Waymo: Ahead in both technology and operations, but unlisted, so ordinary investors cannot buy it. The only way to hold it indirectly is to buy Alphabet, and Waymo accounts for less than 5% of Alphabet's market cap.
 
 ## Final pick: why Tesla
 

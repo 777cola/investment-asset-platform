@@ -6,14 +6,14 @@
 
 ## Notes
 
-Calculation basis: book value per B-share equivalent = Class A book value per share of USD 536,590 ÷ 1,500 = USD 357.7; P/B = 592.85/357.7 = 1.66x. Annualised operating profit = RMB 12.705 billion × 4 = RMB 50.82 billion; market cap of RMB 1.26 trillion ÷ RMB 50.82 billion = 24.8x. Annualised net profit = first three quarters RMB 57.89 billion × 4/3 = RMB 77.19 billion; ROE = 77.19/((71.75+76.14)/2) = 10.4%. Sources: 2026Q3 financial report and 10-Q, batchdata B9.json (2026/11/16 close).
+Calculation basis: book value per B-share equivalent = Class A book value per share of USD 536,590 ÷ 1,500 = USD 357.7; P/B = 592.85/357.7 = 1.66x. Annualised operating profit = USD 12.705 billion × 4 = USD 50.82 billion; market cap of USD 1.26 trillion ÷ USD 50.82 billion = 24.8x. Annualised net profit = first three quarters USD 57.89 billion × 4/3 = USD 77.19 billion; ROE = 77.19/((71.75+76.14)/2) = 10.4%. Sources: 2026Q3 financial report and 10-Q, batchdata B9.json (2026/11/16 close).
 
 ## Six-gate assessment (2026/11/16, share price USD 592.85)
 
 | Checkpoint | Determination | Rating | Based on |
 |---|---|---|---|
 | Gate One: Circle of Competence | Through | 9/10 | "Use float to buy good businesses" — clear in one sentence; segment reporting is transparent |
-| Stage Two: A Good Business | Passed | 8/10 | Float of RMB 178.5 billion is negative-cost capital, while rail and utilities are quasi-monopolies |
+| Stage Two: A Good Business | Passed | 8/10 | Float of USD 178.5 billion is negative-cost capital, while rail and utilities are quasi-monopolies |
 | Stage Three: Moat | Through | 9/10 | GEICO's cost advantage, BNSF's network, regulatory licences and the balance sheet — four factors |
 | Gate 4: Management | Passed | 7/10 | Abel's first standalone quarterly report: a smooth handover, but the capital-allocation track record is not yet established |
 | Gate 5: Margin of safety | Does not pass | 3/10 | 1.66x book and about 25x annualised operating profit, both at the top of the historical range |
@@ -46,7 +46,7 @@ The fourth is Berkshire itself: USD 377.4 billion in cash plus the "Buffett's co
 
 Timeline first: Abel becomes CEO on January 1, 2026; Buffett hands the chairman role to Howard on September 18; and this third-quarter report lands on November 7. It is the new team's first quarterly report with no Buffett signature on it at all — part results, part exam.
 
-The answer is decent. Underwriting profit falls 43%, yet the combined ratio holds at 91.4% — earning less, not losing money. Buybacks rise from RMB 4.527 billion in the second quarter to RMB 9.647 billion, a clear willingness to return capital. Jain continues to run insurance, with no personnel changes.
+The answer is decent. Underwriting profit falls 43%, yet the combined ratio holds at 91.4% — earning less, not losing money. Buybacks rise from USD 4.527 billion in the second quarter to USD 9.647 billion, a clear willingness to return capital. Jain continues to run insurance, with no personnel changes.
 
 The 3-point deduction reflects insufficient sample, not doubt about ability: he has yet to steer the company through a real crisis or complete a USD 30 billion-scale acquisition. Those 3 points can only be earned back in the next round of panic.
 

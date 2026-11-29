@@ -18,7 +18,7 @@ Metric definitions: revenue growth is GAAP YoY; gross margin is approximate, cal
 | ROE | ~30% (trailing four quarters' net profit / shareholders' equity at end-Q3, rough calculation) | ≥15% | Passed |
 | Operating cash flow / net profit | Q3 42.29 billion / 26.17 billion = 1.62x | ≥1.0x | Passed |
 | Free cash flow | Q3: -USD 9.07 billion; trailing 12 months +USD 19.7 billion, negative for a second consecutive quarter | Positive | However |
-| Net cash / interest coverage | Net cash is about RMB 140 billion, after deducting long-term debt of RMB 125.1 billion from cash and securities of RMB 265.1 billion | Net cash positive | Through |
+| Net cash / interest coverage | Net cash is about USD 140 billion, after deducting long-term debt of USD 125.1 billion from cash and securities of USD 265.1 billion | Net cash positive | Through |
 
 > Thresholds set the minimum bar for a "first-class company" under this framework. Gross margin and ROE are rough estimates, as full 10-Q line-item detail is unavailable; all other figures are as disclosed by the company. Source: Alphabet 2026Q3 results (October 28, 2026).
 
@@ -30,15 +30,15 @@ The most telling is operating cash flow at 1.62x net income. Q3 net income was d
 
 ## The one that failed: negative FCF, driven by deliberate investment rather than operational deterioration
 
-Q3 operating cash flow was RMB 42.29 billion against capex of RMB 51.36 billion, leaving free cash flow negative at RMB 9.07 billion — the second consecutive quarter in negative territory. On this metric alone, Alphabet would be screened out outright — which is exactly what hard metrics are for: they force you to explain where the money went.
+Q3 operating cash flow was USD 42.29 billion against capex of USD 51.36 billion, leaving free cash flow negative at USD 9.07 billion — the second consecutive quarter in negative territory. On this metric alone, Alphabet would be screened out outright — which is exactly what hard metrics are for: they force you to explain where the money went.
 
 It went to three places: servers and networking (about 65% of Q3 capex), data centers and land-use rights (about 35%), and TPU inventory build (one reason operating cash flow fell YoY). This is capacity buildout, not maintenance spending. Maintenance capex is roughly 30%; the remaining 70% is incremental compute, in theory corresponding to future incremental revenue. The verdict should therefore read "a fail, but not fatal."
 
 ## Not fatal, but worth underlining: when does this clause turn fatal?
 
-If any two of the three conditions hold, negative FCF turns from "investment" into "cash burn": ① cloud revenue growth falls below 30%, meaning the compute it bought cannot be sold; ② operating margin drops below 28% after depreciation steps up, meaning the return on new capacity is below the cost of capital; ③ the company keeps plugging cash flow with debt and equity issuance (it issued RMB 28.7 billion of debt in Q3 and raised RMB 12.4 billion net from 36 million new shares) rather than self-funding from operating cash flow.
+If any two of the three conditions hold, negative FCF turns from "investment" into "cash burn": ① cloud revenue growth falls below 30%, meaning the compute it bought cannot be sold; ② operating margin drops below 28% after depreciation steps up, meaning the return on new capacity is below the cost of capital; ③ the company keeps plugging cash flow with debt and equity issuance (it issued USD 28.7 billion of debt in Q3 and raised USD 12.4 billion net from 36 million new shares) rather than self-funding from operating cash flow.
 
-Only half of the third condition holds for now: the company is indeed raising external financing, but the scale is small relative to its RMB 265.1 billion cash pile, looking more like "financing into an attractive rate window" than "being short of money." Once conditions ① and ② appear, this hard metric turns from yellow to red, and there will be no need to wait for the annual report — the Q2 results should trigger a trim.
+Only half of the third condition holds for now: the company is indeed raising external financing, but the scale is small relative to its USD 265.1 billion cash pile, looking more like "financing into an attractive rate window" than "being short of money." Once conditions ① and ② appear, this hard metric turns from yellow to red, and there will be no need to wait for the annual report — the Q2 results should trigger a trim.
 
 ## What this screen actually rules out
 

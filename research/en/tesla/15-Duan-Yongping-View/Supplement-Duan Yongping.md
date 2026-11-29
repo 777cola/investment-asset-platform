@@ -14,10 +14,10 @@ This article uses Duan Yongping's publicly stated investment philosophy — buyi
 |---|---|---|
 | Is this a good business? | Half good | Autos is a tough business, energy storage a good one, and robotics and transport capacity are not yet businesses. |
 | Will it still be around in ten years? | Present, but not necessarily first | Brand and manufacturing capability remain intact, but share and gross margin cannot hold |
-| Can you understand it? | The car makes sense; the valuation doesn't | Of the RMB 1.48 trillion, RMB 910 billion has no matching revenue |
+| Can you understand it? | The car makes sense; the valuation doesn't | Of the USD 1.48 trillion, USD 910 billion has no matching revenue |
 | At what price to buy? | Talk again below USD 300 | Options account for 55% of the total; only then does the risk-reward turn positive |
 | What is the biggest fear? | Fear that it becomes "the right company, the wrong stock" | The company keeps improving, yet shareholder returns keep getting worse |
-| Growth is this fast—why not be tempted? | Growth was bought with spending | Revenue +26%, net profit -5%, free cash flow -RMB 1.09 billion |
+| Growth is this fast—why not be tempted? | Growth was bought with spending | Revenue +26%, net profit -5%, free cash flow -USD 1.09 billion |
 
 > This table summarises the Q&A highlights; the full transcript follows in the next section.
 
@@ -41,9 +41,9 @@ When I bought Apple, I asked: will people still use the iPhone in ten years? The
 
 Answer: I understand the car business; I do not understand the valuation. These are two separate matters.
 
-On the car side the math is straightforward: 48.0 vehicles, RMB 28.2 billion revenue, RMB 4.75 billion gross profit, RMB 400 million operating profit. Every line is in the financials. Energy storage is equally tractable: 13.5GWh, RMB 3.14 billion revenue, 20.4% gross margin.
+On the car side the math is straightforward: 48.0 vehicles, USD 28.2 billion revenue, USD 4.75 billion gross profit, USD 400 million operating profit. Every line is in the financials. Energy storage is equally tractable: 13.5GWh, USD 3.14 billion revenue, 20.4% gross margin.
 
-But of the RMB 1.48 trillion market cap, RMB 910 billion has no corresponding revenue. Robotaxi discloses no trip volumes, FSD discloses no dollar amounts, Optimus has not shipped. Believing those three together are worth RMB 910 billion is not investing — it is faith.
+But of the USD 1.48 trillion market cap, USD 910 billion has no corresponding revenue. Robotaxi discloses no trip volumes, FSD discloses no dollar amounts, Optimus has not shipped. Believing those three together are worth USD 910 billion is not investing — it is faith.
 
 I have nothing against faith; I have believed in things myself. But faith should not be practised under the name of margin of safety.
 
@@ -69,7 +69,7 @@ The third fear is that "the story keeps getting bigger." Today it is Robotaxi, t
 
 ## Q: Growth is this fast—why aren't you tempted?
 
-A: Because I ran the numbers — and the growth was bought.Revenue +26%, net profit -5%, free cash flow -RMB 1.09 billion: put those three lines together and the story tells itself.
+A: Because I ran the numbers — and the growth was bought.Revenue +26%, net profit -5%, free cash flow -USD 1.09 billion: put those three lines together and the story tells itself.
 
 At my age, "growth rates" don't move me easily.Growth can be bought; profit cannot.If a company has to spend two times the capex to buy one time the revenue growth, that growth is worth nothing to shareholders.
 

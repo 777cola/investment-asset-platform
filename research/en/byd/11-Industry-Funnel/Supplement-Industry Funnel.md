@@ -13,11 +13,11 @@ The five coarse screens applied in this report are: two consecutive years of pro
 | The company | Market cap (approx.) | 2026H1 sales volume/growth rate | Gross margin | Valuation | Determination |
 |---|---|---|---|---|---|
 | BYD | RMB 796.8 billion | 1.81 million units (-15.7%) | 18.85% | 27x TTM | Final selection |
-| Geely Automobile | About HKD 240 billion | Total sales +1%, new energy +10% | About 16% (order of magnitude) | Single-digit PE | Second choice (no in-house battery supply) |
-| Li Auto | About HKD 130 billion | Unverified | Around 20% (order of magnitude) | Around 20x | Eliminated (range-extender only, no overseas exposure) |
-| Leapmotor | About HKD 70 billion | Unverified | 10%–15% (order of magnitude) | High (thin profit) | Eliminated (gross margin too thin) |
-| Xiaomi Corporation | About HKD 900 billion | Unverified | Automotive business loss | Above 30x | Eliminated (autos contribute no profit) |
-| Tesla | About USD 1.0 trillion | Unverified | About 18% (magnitude) | High (narrative-driven) | Eliminated (not comparable) |
+| Geely Automobile | approx. HKD 240 billion | Total sales +1%, new energy +10% | approx. 16% (order of magnitude) | Single-digit PE | Second choice (no in-house battery supply) |
+| Li Auto | approx. HKD 130 billion | Unverified | Around 20% (order of magnitude) | Around 20x | Eliminated (range-extender only, no overseas exposure) |
+| Leapmotor | approx. HKD 70 billion | Unverified | 10%–15% (order of magnitude) | High (thin profit) | Eliminated (gross margin too thin) |
+| Xiaomi Corporation | approx. HKD 900 billion | Unverified | Automotive business loss | Above 30x | Eliminated (autos contribute no profit) |
+| Tesla | approx. USD 1.0 trillion | Unverified | approx. 18% (magnitude) | High (narrative-driven) | Eliminated (not comparable) |
 
 > Market caps and gross margins are approximate orders of magnitude as of early September 2026 and have not been verified line by line; only BYD's sales volume, gross margin and P/E are verifiable exact figures. Screening criteria are set out in "Five Rough Screens" in the main text.
 
@@ -60,6 +60,6 @@ Put another way, at RMB 70 (23x base-case net profit) the funnel's conclusion wo
 - BYD 2026 Interim Report (released August 28, 2026)
 - Jiemian News, "BYD earned RMB 3.2 billion less in the first half — where did the profit go?" (2026/08/29)
 - Sina Finance / Broker Research Report: "BYD 2026 Interim Results Review: Domestic Demand Recovers After Pressure, Exports Boom, 2Q26 Per-Vehicle Profit Up Sharply" (2026/08/29)
-- Securities Star, “BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead” (2026/08/27)
+- Securities Star, 'BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead' (2026/08/27)
 - BYD FY25: net profit RMB 32.62bn, -18.97% YoY (disclosed 28 March 2026)
 - Share price vs 52-week range: A-share daily data as of the 4 September 2026 close (52-week high RMB 110.63, low RMB 77.84)

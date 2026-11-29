@@ -19,7 +19,7 @@ This 12-chapter sell-side report draws on Amazon's 2026Q3 earnings (2026/10/29) 
 | Operating cash flow (TTM) | — | 130,700 | approx. 190,000 | To be watched |
 | Free cash flow (TTM) | — | +14,800 | -42,400 (actual) | Close to zero or negative |
 
-> 2026E revenue: 584,069 for the first three quarters plus 243,500, the midpoint of Q4 guidance (rough calculation). 2026E operating profit: 793.89 plus 310 (midpoint of Q4 guidance). 2027E is this report's assumption (revenue +12%, operating margin 13.5%), not company guidance. Capex reflects company guidance of approximately RMB 220 billion for 2026 and the sell-side range for 2027 (Deutsche Bank RMB 330 billion, UBS above RMB 300 billion). Full-scope figures for 2024A/2025A were unavailable and are left blank rather than fabricated.
+> 2026E revenue: 584,069 for the first three quarters plus 243,500, the midpoint of Q4 guidance (rough calculation). 2026E operating profit: 793.89 plus 310 (midpoint of Q4 guidance). 2027E is this report's assumption (revenue +12%, operating margin 13.5%), not company guidance. Capex reflects company guidance of approximately USD 220 billion for 2026 and the sell-side range for 2027 (Deutsche Bank USD 330 billion, UBS above USD 300 billion). Full-scope figures for 2024A/2025A were unavailable and are left blank rather than fabricated.
 
 ## Three-scenario valuation (12 months)
 
@@ -59,21 +59,21 @@ Profit structure dictates the valuation method: AWS contributes 63.3% of operati
 
 ## IV. Financial analysis
 
-Operating profit reached a record RMB 28.08 billion, +61%, at a 13.9% operating margin. Gross margin was 53.2% (50.8% prior year). Fulfillment expenses rose 8.4%, below volume growth; technology and infrastructure +20.2%; sales and marketing -0.3%; general and administrative -6.1%.
+Operating profit reached a record USD 28.08 billion, +61%, at a 13.9% operating margin. Gross margin was 53.2% (50.8% prior year). Fulfillment expenses rose 8.4%, below volume growth; technology and infrastructure +20.2%; sales and marketing -0.3%; general and administrative -6.1%.
 
-Cash generation was the weakest on record: purchases of property and equipment of RMB 77.26 billion, +120%, and TTM free cash flow of -RMB 42.4 billion (prior year +RMB 14.8 billion), still -RMB 7.6 billion at the second-quarter report. Long-term debt rose from RMB 65.6 billion to RMB 173.1 billion. Interest expense was RMB 1.69 billion in the quarter, +214%, with interest coverage of 16.6x. Operating cash flow TTM was RMB 168.3 billion, +28.7%.
+Cash generation was the weakest on record: purchases of property and equipment of USD 77.26 billion, +120%, and TTM free cash flow of -USD 42.4 billion (prior year +USD 14.8 billion), still -USD 7.6 billion at the second-quarter report. Long-term debt rose from USD 65.6 billion to USD 173.1 billion. Interest expense was USD 1.69 billion in the quarter, +214%, with interest coverage of 16.6x. Operating cash flow TTM was USD 168.3 billion, +28.7%.
 
-Profit quality is the caveat: other income of RMB 68.36 billion over the first three quarters accounted for 46% of pre-tax profit. Excluding it, net margin was 10.4% (19.4% reported) and the TTM P/E rose from 20.8x to about 34x.
+Profit quality is the caveat: other income of USD 68.36 billion over the first three quarters accounted for 46% of pre-tax profit. Excluding it, net margin was 10.4% (19.4% reported) and the TTM P/E rose from 20.8x to about 34x.
 
 ## V. Management and governance
 
 Andy Jassy became CEO in July 2021. He joined in 1997, founded AWS in 2006 and was AWS CEO from 2016. CFO Brian Olsavsky has held the role since 2015; Matt Garman has led AWS since June 2024 and Doug Herrington heads Worldwide Stores.
 
-Bezos holds 884 million shares (8.2%) and serves as Executive Chairman; Jassy holds 2.3 million shares (0.02%) plus 1.049 million unvested RSUs; institutions hold about 76% (Vanguard 7.8%, BlackRock 6.9%). The governance record is clean: no accounting restatements, no SEC enforcement, though the FTC antitrust lawsuit is still advancing. Capital allocation is aggressive: 2026 capex of RMB 220 billion, RMB 107.5 billion in debt raised, and no dividend or buyback.
+Bezos holds 884 million shares (8.2%) and serves as Executive Chairman; Jassy holds 2.3 million shares (0.02%) plus 1.049 million unvested RSUs; institutions hold about 76% (Vanguard 7.8%, BlackRock 6.9%). The governance record is clean: no accounting restatements, no SEC enforcement, though the FTC antitrust lawsuit is still advancing. Capital allocation is aggressive: 2026 capex of USD 220 billion, USD 107.5 billion in debt raised, and no dividend or buyback.
 
 ## Six, growth drivers
 
-Four drivers, ranked by certainty. First, AWS capacity release: a RMB 578 billion backlog locked through 2027–2028, with management guiding growth above 40% in both 2027 and 2028. Second, retail margins: North America at 7.7% versus 4.3% a year earlier, as robotic warehouses and regionalised fulfilment ramp and per-order fulfilment cost falls for a fourth consecutive year. Third, advertising: Q4 guidance back to high-teens, with Bedrock and the enterprise customer data loop providing long-term support. Fourth, in-house chips: Graviton/Trainium revenue commitments up 20x YoY, external sales by end-2027, and customers saving over USD 2 billion this quarter.
+Four drivers, ranked by certainty. First, AWS capacity release: a USD 578 billion backlog locked through 2027–2028, with management guiding growth above 40% in both 2027 and 2028. Second, retail margins: North America at 7.7% versus 4.3% a year earlier, as robotic warehouses and regionalised fulfilment ramp and per-order fulfilment cost falls for a fourth consecutive year. Third, advertising: Q4 guidance back to high-teens, with Bedrock and the enterprise customer data loop providing long-term support. Fourth, in-house chips: Graviton/Trainium revenue commitments up 20x YoY, external sales by end-2027, and customers saving over USD 2 billion this quarter.
 
 Option-like businesses excluded from earnings forecasts: Amazon Leo (Globalstar spectrum for USD 11.5 billion, initial operations by end-2026), Zoox, pharmacy (customers +60%).
 
@@ -85,7 +85,7 @@ Microsoft is the most dangerous rival: as AI spending shifts from "innovation pr
 
 ## VIII. Risk factors
 
-① Capex out of control: RMB 330 billion in 2027 (Deutsche Bank) leaves free cash flow negative; UBS calls it "close to zero or negative." ② Depreciation pressure: computing assets added in 2026 carry roughly USD 40 billion of average annual incremental depreciation, released in a concentrated wave in 2027–2028; operating margin could fall back from 13.9% to 11%–12%. ③ Competitive price cuts: every 5% cut by AWS costs the group about -2.8pct of margin. ④ Demand cadence: one year of slower AI training demand growth immediately pressures capacity utilization. ⑤ Debt cost: long-term debt +RMB 107.5 billion in a year; rising rates amplify interest expense. ⑥ Regulation: FTC antitrust case; AI regulation concerns ease after the November 2026 midterms.
+① Capex out of control: USD 330 billion in 2027 (Deutsche Bank) leaves free cash flow negative; UBS calls it "close to zero or negative." ② Depreciation pressure: computing assets added in 2026 carry roughly USD 40 billion of average annual incremental depreciation, released in a concentrated wave in 2027–2028; operating margin could fall back from 13.9% to 11%–12%. ③ Competitive price cuts: every 5% cut by AWS costs the group about -2.8pct of margin. ④ Demand cadence: one year of slower AI training demand growth immediately pressures capacity utilization. ⑤ Debt cost: long-term debt +USD 107.5 billion in a year; rising rates amplify interest expense. ⑥ Regulation: FTC antitrust case; AI regulation concerns ease after the November 2026 midterms.
 
 ## VIII (Addendum) Stress Test: Share-Price Implications Under Three Bad Scenarios
 
@@ -111,7 +111,7 @@ Valuation basis matters here. The EPS above is "book EPS," which includes ongoin
 
 ## 10 (Supplementary) Sum-of-the-Parts (SOTP) Cross-Check
 
-Cross-check on a different basis: value the three segments separately. AWS: annualised revenue RMB 184 billion; on 2027 revenue of RMB 260 billion and a 38% operating margin, operating profit of about RMB 98.8 billion; at 25x (the typical range for cloud companies), about USD 2.47 trillion. Retail (North America + International): annualised revenue about RMB 620 billion and operating profit about RMB 40 billion; at 15x, about RMB 600 billion. Advertising: annualised RMB 80 billion; at a 45% margin, operating profit RMB 36 billion; at 20x, about RMB 720 billion. The three sum to about USD 3.79 trillion, or about USD 350 per share.
+Cross-check on a different basis: value the three segments separately. AWS: annualised revenue USD 184 billion; on 2027 revenue of USD 260 billion and a 38% operating margin, operating profit of about USD 98.8 billion; at 25x (the typical range for cloud companies), about USD 2.47 trillion. Retail (North America + International): annualised revenue about USD 620 billion and operating profit about USD 40 billion; at 15x, about USD 600 billion. Advertising: annualised USD 80 billion; at a 45% margin, operating profit USD 36 billion; at 20x, about USD 720 billion. The three sum to about USD 3.79 trillion, or about USD 350 per share.
 
 That is 6% above the neutral-case USD 330, so the direction is consistent. All three assumptions are loose, however: 25x for AWS is not low, the 45% advertising margin is a rough estimate, and 15x for retail already prices in an efficiency-improvement premium. Tighten each assumption one notch (AWS 22x, advertising 18x, retail 12x) and the result is USD 2.9 trillion, or USD 268 per share—almost exactly the current price.
 
@@ -125,7 +125,7 @@ Three reasons not to buy the full position: free cash flow is negative, leaving 
 
 ## XI (Addendum) Comparison of Sell-Side Views
 
-A week after earnings, sell-side views diverged sharply. Cuts: Oppenheimer 320 to 285 and Morgan Stanley 350 to 335, both citing capex above expectations and deteriorating free cash flow. Hikes: UBS 318 to 348 (pre-earnings), arguing "the market is underestimating 2027 AWS margins"; StoneX 400 to 380, maintaining Buy while flagging TTM levered free cash flow of -RMB 46.9 billion.
+A week after earnings, sell-side views diverged sharply. Cuts: Oppenheimer 320 to 285 and Morgan Stanley 350 to 335, both citing capex above expectations and deteriorating free cash flow. Hikes: UBS 318 to 348 (pre-earnings), arguing "the market is underestimating 2027 AWS margins"; StoneX 400 to 380, maintaining Buy while flagging TTM levered free cash flow of -USD 46.9 billion.
 
 The split is about time horizon. Twelve-month views focus on free cash flow; 24-month views on AWS margins. This report takes the middle path: a 12-month price target of USD 330 (close to the lowered sell-side median), with position size cut to one-third, awaiting depreciation data in Q1 2027. Not fence-sitting: translating "can't see clearly" into "buy less."
 
@@ -137,7 +137,7 @@ Derived figures are flagged as such: net margin excluding investment gains (10.4
 
 ## Appendix 2: Three counterarguments to our conclusions
 
-Let me list the strongest counterarguments to my own conclusion. One, the depreciation timing mismatch: the 2026 margin was earned before depreciation ramped up, so deriving 2027 EPS from an unsustainable margin is inherently optimistic. Two, AWS is no longer the fastest-growing cloud. Azure grew 48% and Google Cloud 103%. If incremental customers are captured by model-bound platforms, AWS becomes "the largest legacy cloud" and its valuation should gravitate toward a utility. Three, capex financing is deteriorating. Long-term debt rose RMB 107.5 billion in a year and interest expense jumped 214%. That path works for two or three years; five years will force an equity issuance.
+Let me list the strongest counterarguments to my own conclusion. One, the depreciation timing mismatch: the 2026 margin was earned before depreciation ramped up, so deriving 2027 EPS from an unsustainable margin is inherently optimistic. Two, AWS is no longer the fastest-growing cloud. Azure grew 48% and Google Cloud 103%. If incremental customers are captured by model-bound platforms, AWS becomes "the largest legacy cloud" and its valuation should gravitate toward a utility. Three, capex financing is deteriorating. Long-term debt rose USD 107.5 billion in a year and interest expense jumped 214%. That path works for two or three years; five years will force an equity issuance.
 
 None of these three overturns "Buy," but all overturn "heavy position." This report maintains the Buy rating and caps the initial position at one-third precisely to price in these three arguments.
 

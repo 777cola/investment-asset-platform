@@ -12,7 +12,7 @@ These six pages draw on the same 2026Q3 earnings data, released after the market
 
 The first four pages are independent close readings, each answering a single question: what does this earnings report show under a given methodology. Page five addresses overlaps and conflicts; page six translates the conclusions into language the ordinary reader can follow.
 
-All six pages draw on one set of numbers: revenue RMB 12.874 billion, operating profit RMB 4.459 billion, operating margin 34.6%, net profit RMB 3.664 billion, EPS 0.87, FCF RMB 2.884 billion, buybacks RMB 4.8 billion. The same number reads differently across pages; that is not contradiction, it is angle.
+All six pages draw on one set of numbers: revenue USD 12.874 billion, operating profit USD 4.459 billion, operating margin 34.6%, net profit USD 3.664 billion, EPS 0.87, FCF USD 2.884 billion, buybacks USD 4.8 billion. The same number reads differently across pages; that is not contradiction, it is angle.
 
 ## Sources
 

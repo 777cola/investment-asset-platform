@@ -56,7 +56,7 @@ He would, however, flag the cyclicality: ASIC demand rests on the capex of six c
 
 Three scenarios side by side: 37% downside, 42% upside, 9% neutral. The range is roughly symmetric; the probabilities are not.
 
-The upside case requires six things to hold simultaneously: FY27 AI revenue of RMB 115 billion delivered, six customers spending as planned, gross margin held at 71%, software not decelerating, the financing platform not blowing up, and the market willing to pay 20x. The downside case requires only one of them to fail.
+The upside case requires six things to hold simultaneously: FY27 AI revenue of USD 115 billion delivered, six customers spending as planned, gross margin held at 71%, software not decelerating, the financing platform not blowing up, and the market willing to pay 20x. The downside case requires only one of them to fail.
 
 On expected value: weighted 25%/50%/25%, the target price is about USD 351, essentially the current price. That is the mathematical meaning of "watch"—not bearish, just no positive expectancy.
 
@@ -66,7 +66,7 @@ Only two paths turn it into positive expectancy: the price falls below USD 300 (
 
 One gap runs through all four analyses: nobody can say where the gross margin floor is.
 
-What is known: FY25Q4 78%, FY26Q2 77.1%, FY26Q3 75.0%, FY26Q4 guidance 73%. On the AI revenue path of RMB 58 billion in FY26 and RMB 115 billion in FY27, the XPU mix will keep rising and so will the HBM cost share, so 73% is most likely not the floor.
+What is known: FY25Q4 78%, FY26Q2 77.1%, FY26Q3 75.0%, FY26Q4 guidance 73%. On the AI revenue path of USD 58 billion in FY26 and USD 115 billion in FY27, the XPU mix will keep rising and so will the HBM cost share, so 73% is most likely not the floor.
 
 Rough estimate: if 66% of FY27 revenue of USD 173.5 billion is AI chips and 34% is software and non-AI, blended gross margin will fall another 2–3 points from FY26 to around 71%. That is not a disaster—a 71% gross margin still exceeds that of any large semiconductor company—but it changes how the stock is valued: the market will no longer apply a "software company" multiple, but a "hardware company plus software attach" multiple.
 

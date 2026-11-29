@@ -68,19 +68,19 @@ The pace is slowing, however: +2pct in 2026, and we expect only about +1pct in 2
 
 ## Layer three: costs and profit — how much of the 44% net profit growth is operational
 
-Net profit RMB 3.664 billion, up 44% YoY; EPS 0.87, up 47.5% YoY, with EPS growth outpacing net profit as buybacks reduced the share count. But 44% net profit growth far exceeds 37.3% operating profit growth, and the gap comes from non-operating items.
+Net profit USD 3.664 billion, up 44% YoY; EPS 0.87, up 47.5% YoY, with EPS growth outpacing net profit as buybacks reduced the share count. But 44% net profit growth far exceeds 37.3% operating profit growth, and the gap comes from non-operating items.
 
-Breaking it down: operating profit RMB 4.459 billion against net profit RMB 3.664 billion leaves net profit at 82.2% of operating profit (rough calculation). Normally this ratio should be 75%–80%, after ~20% tax and a small amount of interest income. 82.2% implies a lighter tax burden or non-operating gains this quarter. Add in Q1's RMB 5.28 billion net profit (up 83% YoY), and part of 2026 earnings cannot be counted as "operating capability."
+Breaking it down: operating profit USD 4.459 billion against net profit USD 3.664 billion leaves net profit at 82.2% of operating profit (rough calculation). Normally this ratio should be 75%–80%, after ~20% tax and a small amount of interest income. 82.2% implies a lighter tax burden or non-operating gains this quarter. Add in Q1's USD 5.28 billion net profit (up 83% YoY), and part of 2026 earnings cannot be counted as "operating capability."
 
 That is why the market assigns 18x rather than 21x. 18x is "cheap including one-off gains"; 21x is "a fair price for true operating profit." Write both clearly, or you are fooling yourself.
 
 ## Layer 4: Cash flow and balance sheet — buybacks outpace earnings
 
-Operating cash flow RMB 3.162 billion (+11.9%), free cash flow RMB 2.884 billion (+8.4%). FCF growth trailing revenue growth points to accelerating content cash spend—consistent with the direction of sports rights investment. Full-year guidance of RMB 12 billion equates to 4.4% of the RMB 270 billion market cap.
+Operating cash flow USD 3.162 billion (+11.9%), free cash flow USD 2.884 billion (+8.4%). FCF growth trailing revenue growth points to accelerating content cash spend—consistent with the direction of sports rights investment. Full-year guidance of USD 12 billion equates to 4.4% of the USD 270 billion market cap.
 
-Balance sheet: RMB 15.3 billion debt, RMB 8.2 billion cash, RMB 7.1 billion net debt. Against RMB 16.1 billion of annual operating profit, that is 0.44x leverage—very clean. The trend bears watching, though: Netflix was once a net cash company, and with buybacks scaling up in 2026, cash is heading lower.
+Balance sheet: USD 15.3 billion debt, USD 8.2 billion cash, USD 7.1 billion net debt. Against USD 16.1 billion of annual operating profit, that is 0.44x leverage—very clean. The trend bears watching, though: Netflix was once a net cash company, and with buybacks scaling up in 2026, cash is heading lower.
 
-The most striking comparison: Q3 buybacks of RMB 4.8 billion versus FCF of only RMB 2.884 billion—buybacks at 1.66x FCF. The average buyback price of USD 75.12 also sits 14% above the current USD 65.85. Together these two facts suggest management sees intrinsic value above USD 75—a positive signal, but one that also implies the buyback pace won't accelerate on share price declines, since the authorization is a predetermined plan rather than an opportunistic one.
+The most striking comparison: Q3 buybacks of USD 4.8 billion versus FCF of only USD 2.884 billion—buybacks at 1.66x FCF. The average buyback price of USD 75.12 also sits 14% above the current USD 65.85. Together these two facts suggest management sees intrinsic value above USD 75—a positive signal, but one that also implies the buyback pace won't accelerate on share price declines, since the authorization is a predetermined plan rather than an opportunistic one.
 
 ## Sources
 

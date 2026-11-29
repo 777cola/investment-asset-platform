@@ -2,7 +2,7 @@
 
 - Research date：2026/11/09
 - Price：1411.95 USD
-- Market cap：About USD 1.33 trillion
+- Market cap：approx. USD 1.33 trillion
 
 ## Notes
 
@@ -13,12 +13,12 @@ Gross margin ranges are order-of-magnitude estimates drawn from public industry 
 | Segment | Representative companies | Value / gross margin | Bargaining power |
 |---|---|---|---|
 | Upstream: peptide active pharmaceutical ingredients (APIs) | Bachem, PolyPeptide, WuXi AppTec (STA), Nuotai Biology | Gross margin 30%–40%; peptide solid-phase synthesis capacity remains the bottleneck | China. Pricing power persists through capacity shortages and fades after 2027 as capacity expands |
-| Upstream: injection pens and drug-delivery devices | Ypsomed、SHL Medical | Gross margin 20%–30%, value per unit USD 2–5 | Medium-low. Technical barriers rest on patents and moulds, with moderate substitutability |
-| Upstream: glass vials, rubber stoppers, cold chain | Schott、Gerresheimer、Thermo Fisher | Gross margin 25%–35% | Low. High degree of standardization |
+| Upstream: injection pens and drug-delivery devices | Ypsomed, SHL Medical | Gross margin 20%–30%, value per unit USD 2–5 | Medium-low. Technical barriers rest on patents and moulds, with moderate substitutability |
+| Upstream: glass vials, rubber stoppers, cold chain | Schott, Gerresheimer, Thermo Fisher | Gross margin 25%–35% | Low. High degree of standardization |
 | Midstream: formulation and fill-finish (CDMO) | Lonza, WuXi Biologics, Samsung Biologics; Lilly also builds some capacity in-house | Gross margin 35%–45% | Lilly is using its own capacity to weaken counterparty bargaining power here. Medium-low. |
 | Midstream: patent drug companies (branding and clinical) | Eli Lilly, Novo Nordisk | Gross margin 84.4%, operating margin 52%–52.5% | High. Exclusive pricing during the patent term, though constrained by payers |
-| Downstream: PBM / pharmacy benefit management | CVS Caremark、Express Scripts、Optum Rx | Net margin 2%–5%, but formulary listings under control | High. Determines whether a drug secures reimbursement and how much patients pay out of pocket |
-| Downstream: retail pharmacies and telemedicine | CVS、Walgreens、Hims & Hers | Retail net margin 3%–5%; telemedicine growing fast but at low gross margin | China. Oral drugs raise the weighting of channels |
+| Downstream: PBM / pharmacy benefit management | CVS Caremark, Express Scripts, Optum Rx | Net margin 2%–5%, but formulary listings under control | High. Determines whether a drug secures reimbursement and how much patients pay out of pocket |
+| Downstream: retail pharmacies and telemedicine | CVS, Walgreens, Hims & Hers | Retail net margin 3%–5%; telemedicine growing fast but at low gross margin | China. Oral drugs raise the weighting of channels |
 | Terminal payer | Medicare/Medicaid, commercial insurance, patient out-of-pocket | Medicare net price of USD 245 per month, with patient out-of-pocket costs capped at USD 50 | Highest. It sets the price, not the drugmaker |
 
 > Gross margin ranges are order-of-magnitude estimates drawn from public industry data and company filings rather than item-by-item verification. Eli Lilly's 84.4% is the 2026Q3 non-GAAP figure; 52%–52.5% is 2026 operating margin guidance. Medicare net prices are taken from the November 2025 MFN agreement.

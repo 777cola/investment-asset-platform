@@ -20,7 +20,7 @@ Point-in-time research as of November 2, 2026; all data reflect information publ
 | Capital expenditure | 34,910 | +85.6% | 140,000 | 160,000 |
 | Free cash flow | -2,120 | Turns negative | approx. -5,000 | approx. 5,000 |
 
-> 2026E revenue is 181,708 for the first three quarters plus a Q4 guidance midpoint of 74,500. 2027E is our own assumption (revenue +15%, capex RMB 160 billion). Adjusted EPS is an estimate, not company guidance.
+> 2026E revenue is 181,708 for the first three quarters plus a Q4 guidance midpoint of 74,500. 2027E is our own assumption (revenue +15%, capex USD 160 billion). Adjusted EPS is an estimate, not company guidance.
 
 ## Earnings Forecasts and Valuation (Report Assumptions)
 
@@ -81,17 +81,17 @@ Inventory merits separate mention. Reels monetisation long lagged the feed, and 
 
 ## Chapter 4 Financial Analysis
 
-Revenue was near-flawless at RMB 64.60 billion, +26.1%, with advertising at RMB 63.06 billion, +26.0%. Costs came under pressure: cost of revenue +45.2%, gross margin down from 82.0% to 79.3%, R&D +32.4%. One-offs distorted profit: a RMB 9.89 billion settlement cut operating profit to RMB 12.99 billion (-37%); excluding it, operating profit was RMB 22.88 billion (+11%).
+Revenue was near-flawless at USD 64.60 billion, +26.1%, with advertising at USD 63.06 billion, +26.0%. Costs came under pressure: cost of revenue +45.2%, gross margin down from 82.0% to 79.3%, R&D +32.4%. One-offs distorted profit: a USD 9.89 billion settlement cut operating profit to USD 12.99 billion (-37%); excluding it, operating profit was USD 22.88 billion (+11%).
 
-Cash flow is the sole red flag: operating cash flow RMB 32.79 billion, capex RMB 34.91 billion, free cash flow -RMB 2.12 billion. First three quarters capex RMB 83.06 billion, full-year guidance RMB 135–145 billion.
+Cash flow is the sole red flag: operating cash flow USD 32.79 billion, capex USD 34.91 billion, free cash flow -USD 2.12 billion. First three quarters capex USD 83.06 billion, full-year guidance USD 135–145 billion.
 
-Earnings quality: adjusted operating margin 35%, flat YoY; GAAP 20%, depressed by the settlement charge. ROE roughly 33% (TTM net profit of about RMB 75 billion ÷ equity of about RMB 225 billion), ROIC roughly above 50%, though capex is rapidly inflating the denominator.
+Earnings quality: adjusted operating margin 35%, flat YoY; GAAP 20%, depressed by the settlement charge. ROE roughly 33% (TTM net profit of about USD 75 billion ÷ equity of about USD 225 billion), ROIC roughly above 50%, though capex is rapidly inflating the denominator.
 
 Debt and liquidity: cash and marketable securities USD 82 billion, interest-bearing debt below cash, plus USD 825 billion of lease and purchase commitments off balance sheet. CDS spreads rose to elevated levels after the results.
 
-By segment: Family of Apps revenue RMB 64.16 billion, contributing almost all profit; Reality Labs revenue RMB 443 million, loss RMB 4.13 billion. For every 100 of profit earned, 18 is eaten by the hardware division.
+By segment: Family of Apps revenue USD 64.16 billion, contributing almost all profit; Reality Labs revenue USD 443 million, loss USD 4.13 billion. For every 100 of profit earned, 18 is eaten by the hardware division.
 
-The negative free cash flow sits entirely on the spending side: operating cash flow of RMB 32.79 billion is itself still growing. Of the RMB 33.94 billion in purchases of property and equipment, about RMB 20 billion is maintenance spend (server replacement, data center upkeep) and about RMB 14 billion is expansion spend (new clusters, new data centers). The maintenance portion cannot stop; the expansion portion can stop—but stopping means exiting the race. That is the real trade-off management faces, and the bill shareholders pay.
+The negative free cash flow sits entirely on the spending side: operating cash flow of USD 32.79 billion is itself still growing. Of the USD 33.94 billion in purchases of property and equipment, about USD 20 billion is maintenance spend (server replacement, data center upkeep) and about USD 14 billion is expansion spend (new clusters, new data centers). The maintenance portion cannot stop; the expansion portion can stop—but stopping means exiting the race. That is the real trade-off management faces, and the bill shareholders pay.
 
 ## Chapter 5 Management
 
@@ -119,7 +119,7 @@ Expenses are the only real variable in 2027. On revenue, the market has already 
 
 ## Chapter 7 Competitive Landscape
 
-Google, not TikTok, is the most dangerous competitor. It combines frontier models (Gemini), in-house chips (TPU), cloud (Q3 revenue RMB 30.71 billion, +102.6%) and distribution (Android, Chrome, search). On the same capex, Google has cloud to recoup returns; Meta has only advertising. The second-layer threat is migration of the agent entry point.
+Google, not TikTok, is the most dangerous competitor. It combines frontier models (Gemini), in-house chips (TPU), cloud (Q3 revenue USD 30.71 billion, +102.6%) and distribution (Android, Chrome, search). On the same capex, Google has cloud to recoup returns; Meta has only advertising. The second-layer threat is migration of the agent entry point.
 
 ByteDance (TikTok) captures time spent and has high penetration among 18 to 34 year olds, but its US position is subject to policy and it will not further squeeze Meta's daily active users in 2026. Amazon's advertising growth slowed from 26.2% to 10.9%, and it has begun blocking Muse from executing operations on its websites — a downstream counter-move against the entry point. OpenAI's Dots competes head-on with Muse and has no social graph, but leads on model capability.
 

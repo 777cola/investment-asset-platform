@@ -14,7 +14,7 @@ Positioning recommendations in this report rest on the three-scenario valuation 
 |---|---|---|---|
 | Current | USD 374, market cap USD 1.48 trillion | 0% | Options account for 61% of the total, with an unfavourable risk-reward skew (neutral +2%, bearish -33%) |
 | Down one notch | USD 300–330 (market cap USD 1.19–1.31 trillion) | 1–2% | Options-implied probability fell to 55%, still insufficient to cover tail risk |
-| Pull back two notches | Below USD 250 (market cap approx. USD 0.99 trillion) | 3–5% | Tangible business worth RMB 570bn, plus an option discount; risk/reward now favourable |
+| Pull back two notches | Below USD 250 (market cap approx. USD 0.99 trillion) | 3–5% | Tangible business worth USD 570bn, plus an option discount; risk/reward now favourable |
 | Evidence-driven | Separate disclosure of FSD/Robotaxi revenue, annualised at >USD 5 billion | 2–3% | Look at the evidence, not the price; replace assumptions with facts |
 | Already held | Costs above USD 400 | Cut to below 1% | The valuation framework has changed as the business model shifts asset-heavy, and the original buy case no longer holds. |
 

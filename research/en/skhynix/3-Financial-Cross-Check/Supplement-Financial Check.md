@@ -13,22 +13,22 @@ Source A: company filings and disclosures (2026/01/27, 2026/04/22); Source B: Yo
 | Indicator | Source A | Source B | Deviation | Processing |
 |---|---|---|---|---|
 | 2026Q1 revenue | Company financials 52.5763 trillion | Yonhap / Xinhua Finance: 52.6 trillion | 0.05% | Adopt 52.58 trillion |
-| 2026Q1 operating profit | Company financials 37.6103 trillion | Market consensus RMB 3.57 trillion (pre-earnings) | +5.4% (actual above consensus) | Use 37.61 trillion, noting it is above the consensus |
-| 2026Q1 net profit | Company financials RMB 4.035 trillion | East Money/Sohu RMB 40.3 trillion | 0.12% | Adopt 40.35 trillion |
-| 2025 full-year revenue | Company financials RMB 97.1467 trillion | stockanalysis.com 97.15 trillion | 0.003% | Adopt 97.15 trillion |
+| 2026Q1 operating profit | Company financials 37.6103 trillion | Market consensus KRW 3.57 trillion (pre-earnings) | +5.4% (actual above consensus) | Use 37.61 trillion, noting it is above the consensus |
+| 2026Q1 net profit | Company financials KRW 4.035 trillion | East Money/Sohu KRW 40.3 trillion | 0.12% | Adopt 40.35 trillion |
+| 2025 full-year revenue | Company financials KRW 97.1467 trillion | stockanalysis.com 97.15 trillion | 0.003% | Adopt 97.15 trillion |
 | Market cap on 2026/06/22 | Reported basis: 2,072 trillion | KRW 2,919,000 × 711 million shares = KRW 2,075 trillion | 0.14% | The counter-evidence: 711 million shares are available. |
-| 2026Q2 operating profit | KIS 60.4 trillion | Market consensus RMB 6.5 trillion | -7.1% | Use a range of 60–65, with a valuation of 60.4 |
+| 2026Q2 operating profit | KIS 60.4 trillion | Market consensus KRW 6.5 trillion | -7.1% | Use a range of 60–65, with a valuation of 60.4 |
 | 2026 Q2 DRAM prices | KIS blended ASP up about 30% QoQ | TrendForce conventional DRAM contract prices +58%–63% | A methodology gap of about 28pct | Disclosed in parallel, valuation uses 30% |
-| 2026 capital expenditure | Brokerages RMB 38 trillion | Another brokerage above RMB 40 trillion | 5% | Use the RMB 38–40 trillion range |
+| 2026 capital expenditure | Brokerages KRW 38 trillion | Another brokerage above KRW 40 trillion | 5% | Use the KRW 38–40 trillion range |
 | HBM share (2026E) | Working paper 56% | Counterpoint HBM4 share 54% | 2pct | Adopt 54%–56% |
 
 > Deviation = (B−A) / A. Company financials are on a K-IFRS consolidated basis and were disclosed on 2026/04/22; consensus figures are drawn from pre-earnings media compilations. The market-cap back-calculation assumes 711 million shares, broadly in line with the 713 million total shares implied by the 146.1 million SK Square shares the company discloses holding (20.5%).
 
 ## Seven line items reconcile, confirming the working papers rest on solid financial foundations
 
-Revenue, operating profit, net profit and full-year revenue all tie exactly to company disclosures, with discrepancies in media reprints within 0.2%. The market cap line provides a useful check: the June 22 closing price of RMB 2.919 million multiplied by 711 million shares gives RMB 2,075 trillion, 0.14% above the RMB 2,072 trillion reported that day—confirming the share count basis is correct, and all subsequent per-share calculations rest on this figure.
+Revenue, operating profit, net profit and full-year revenue all tie exactly to company disclosures, with discrepancies in media reprints within 0.2%. The market cap line provides a useful check: the June 22 closing price of KRW 2.919 million multiplied by 711 million shares gives KRW 2,075 trillion, 0.14% above the KRW 2,072 trillion reported that day—confirming the share count basis is correct, and all subsequent per-share calculations rest on this figure.
 
-The 5.4% operating profit beat also merits attention: first-quarter consensus stood at RMB 35.7 trillion against an actual RMB 37.61 trillion. Revenue, however, came in slightly below the RMB 53.6 trillion consensus at RMB 52.58 trillion. A revenue miss alongside a profit beat implies costs and product mix were better than the market expected.
+The 5.4% operating profit beat also merits attention: first-quarter consensus stood at KRW 35.7 trillion against an actual KRW 37.61 trillion. Revenue, however, came in slightly below the KRW 53.6 trillion consensus at KRW 52.58 trillion. A revenue miss alongside a profit beat implies costs and product mix were better than the market expected.
 
 ## The key divergence: how much did prices actually rise in Q2
 

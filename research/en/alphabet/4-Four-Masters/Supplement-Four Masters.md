@@ -36,7 +36,7 @@ Conclusion: he would buy, but demand a lower price. He would probably say, "At U
 
 Munger does not ask "how much can it rise" but "how could it lose." Three triggers: ① A depreciation peak arrives; operating margin falls from 32% to 26% in 2027, and the market reprices the stock as a heavy-asset utility; ② Cloud growth drops from 103% to below 30% while capex does not fall, and free cash flow stays negative for three consecutive years; ③ AI answers queries directly and users stop clicking links, pushing search revenue growth below 5%.
 
-The three are entirely different in nature. The first is a math problem—RMB 200 billion of capex depreciated over six years means RMB 33 billion of new cost each year; by 2027 depreciation doubles to above RMB 50 billion. It is almost certain to happen; only the magnitude is uncertain. The second requires demand-side deterioration, and there is no evidence of that now. The third is an industry-level risk; search +12% in Q3 shows it has not happened yet.
+The three are entirely different in nature. The first is a math problem—USD 200 billion of capex depreciated over six years means USD 33 billion of new cost each year; by 2027 depreciation doubles to above USD 50 billion. It is almost certain to happen; only the magnitude is uncertain. The second requires demand-side deterioration, and there is no evidence of that now. The third is an industry-level risk; search +12% in Q3 shows it has not happened yet.
 
 The most dangerous is not the third but the first—because it is "bad news that is certain to happen," and the market, pricing at 21x EV/EBIT, is still using a 32% margin.
 
@@ -46,7 +46,7 @@ Li Lu's test is "whether this company sits on the inevitable path of a civilisat
 
 He tracks two numbers: Gemini App users at 1 billion, the fastest-growing product in Google's history, and the in-house model API processing nearly 32 billion tokens per minute, four times the level of a year ago. AI is not a concept but something already being used at scale. Two questions remain: can usage turn into revenue, and can revenue cover the investment.
 
-His answer is usually "yes, but it takes five years, not five quarters." So he will not care about the 2027 depreciation peak; he cares about whether this company has secured a foothold at the entrance to the next decade. If it has, today's RMB 20 billion is the Android investment of 2010; if not, it is the Google+ of 2013.
+His answer is usually "yes, but it takes five years, not five quarters." So he will not care about the 2027 depreciation peak; he cares about whether this company has secured a foothold at the entrance to the next decade. If it has, today's USD 20 billion is the Android investment of 2010; if not, it is the Google+ of 2013.
 
 ## Risk/reward: 29% downside, 25% upside, expected value +21%
 
@@ -60,7 +60,7 @@ Actionable conclusion: scale in, do not build a heavy position. Open with half t
 
 Put the four passages together: the Duan Yongping–Buffett disagreement is over "whether capex counts as part of a good business," and the Munger–Li Lu disagreement is over "whether the depreciation peak matters." But these two disagreements are essentially the same question: what time scale do you use to do the math.
 
-Duan Yongping runs a three-year clock: can the cloud business hold margins within three years? If so, buy. Buffett runs five years: can cumulative free cash flow over five years cover this RMB 200 billion? If so, buy. Munger runs two years: will depreciation hit first within two years? If so, hold off. Li Lu runs ten years: will the gateway still be there in ten years? If so, buy.
+Duan Yongping runs a three-year clock: can the cloud business hold margins within three years? If so, buy. Buffett runs five years: can cumulative free cash flow over five years cover this USD 200 billion? If so, buy. Munger runs two years: will depreciation hit first within two years? If so, hold off. Li Lu runs ten years: will the gateway still be there in ten years? If so, buy.
 
 The four time scales yield four answers: buy, buy, wait, buy. Hence the final conclusion, "buy, in tranches"—it accommodates both "buy now" (Duan, Li) and "don't buy it all at once" (Buffett, Munger). If you can only listen to one person, listen to Buffett: he sees both the moat and the cash flow, and he demands the smallest discount.
 

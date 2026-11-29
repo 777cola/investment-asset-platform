@@ -2,7 +2,7 @@
 
 - Research date：2026/11/09
 - Price：1411.95 USD
-- Market cap：About USD 1.33 trillion
+- Market cap：approx. USD 1.33 trillion
 
 ## Notes
 
@@ -42,7 +42,7 @@ He also noticed a detail: Eli Lilly booked USD 4.2 billion of acquired in-proces
 
 Think in reverse: under what circumstances would buying Eli Lilly lose money? Not because the company turns bad, but because it becomes "less good." A 48x P/E does not price "good," it prices "better." Revenue growth slipping from 39% to 25% leaves the income statement still handsome, yet the valuation has to be cut by a third.
 
-He would list the risks: Foundayo oral ramp fails (Q3 only RMB 184 million, 63,000 weekly prescriptions vs 183,000 for oral Wegovy); a price war in Europe and emerging markets (overseas pricing -29%); US Medicare coverage at a net price of USD 245 per month, with price cuts not yet finished; USD 27 billion of capacity becoming an impairment if demand slows; the 2036 patent cliff.Each of the five risks has a low probability on its own, but if any one lands, 48x will not hold.
+He would list the risks: Foundayo oral ramp fails (Q3 only USD 184 million, 63,000 weekly prescriptions vs 183,000 for oral Wegovy); a price war in Europe and emerging markets (overseas pricing -29%); US Medicare coverage at a net price of USD 245 per month, with price cuts not yet finished; USD 27 billion of capacity becoming an impairment if demand slows; the 2036 patent cliff.Each of the five risks has a low probability on its own, but if any one lands, 48x will not hold.
 
 There is another layer he rarely states but cares about most: buying at an all-time high (-0.4% from the 52-week high), and the opportunity cost of being forced to hold for five years once trapped. Today the FDA required a GLP-1 eye-disease warning, and the stock rose 4.28% anyway—the market reads even bad news as good, a signal that consensus is so strong it has no cracks. Where consensus is that strong, there is no excess return.
 

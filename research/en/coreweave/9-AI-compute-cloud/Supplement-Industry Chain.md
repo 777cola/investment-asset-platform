@@ -12,7 +12,7 @@ Value distribution ratios are industry-level estimates, not company disclosures:
 
 | Segment | Representative companies | Value / gross margin | Bargaining power |
 |---|---|---|---|
-| GPU and accelerator cards | NVIDIA, AMD | NVIDIA gross margin above 70%; FY27Q3 revenue RMB 115.8bn, +103% | Very strong (ecosystem + capacity) |
+| GPU and accelerator cards | NVIDIA, AMD | NVIDIA gross margin above 70%; FY27Q3 revenue USD 115.8bn, +103% | Very strong (ecosystem + capacity) |
 | HBM and memory | SK hynix, Samsung, Micron | 2026 contract pricing surges; HBM supply stays tight through 2027 | Strong (three-player oligopoly) |
 | Networking and optical modules | Broadcom, Zhongji Innolight | 800G/1.6T optical module gross margin 30%–40% | Moderately strong (fast technology iteration) |
 | Power equipment and liquid cooling | Vertiv, Delta, gas turbine manufacturers | Transformer and grid-connection equipment lead times: 2–3 years | Strong (supply bottleneck) |
@@ -26,7 +26,7 @@ Value distribution ratios are industry-level estimates, not company disclosures:
 
 The cost structure of a GB300 rack breaks down roughly as follows: GPU and full system 70%–75%, networking and optical modules 8%–10%, power and cooling 8%–10%, facility and land 5%–8%. CoreWeave earns the operating spread on the last 20%–30%, yet carries 100% of the capex and debt behind it.
 
-That explains the shape of its financials: revenue of RMB 3.661 billion, adjusted EBITDA of RMB 2.256 billion (62%) and GAAP operating income of RMB 207 million (5.7%). The 62% is the cash portion of the "operating spread"; the 5.7% is the true residual after equipment depreciation. Value is captured upstream along the chain; what CoreWeave gets is an operating fee.
+That explains the shape of its financials: revenue of USD 3.661 billion, adjusted EBITDA of USD 2.256 billion (62%) and GAAP operating income of USD 207 million (5.7%). The 62% is the cash portion of the "operating spread"; the 5.7% is the true residual after equipment depreciation. Value is captured upstream along the chain; what CoreWeave gets is an operating fee.
 
 ## CoreWeave's true position in the chain
 

@@ -28,7 +28,7 @@ Shareholding and compensation: the company discloses supervisory board and manag
 | 2020 | Acquisition of Berliner Glas | approx. EUR 1.1 billion | In-house production of optics and wafer clamps |
 | 2025/9 | Stake in Mistral AI | EUR 1.3 billion (about 11%) | Non-core business; Q3 has already generated EUR 500 million in revaluation gains |
 | 2022–2026 | Share buyback | Cumulative over EUR 10 billion (rough estimate) | The share count fell from 417 million to 384 million |
-| 2026Q3 | Single-quarter buyback + interim dividend | EUR 4.1 billion + EUR 1.88/share | Cash still increased by RMB 5.15 billion |
+| 2026Q3 | Single-quarter buyback + interim dividend | EUR 4.1 billion + EUR 1.88/share | Cash still increased by EUR 5.15 billion |
 
 ## Power structure: a smooth but telling handover
 

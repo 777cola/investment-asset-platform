@@ -12,11 +12,11 @@ Reconciliation method: for each metric, cross-check two sources — the company'
 
 | Indicator | Source A (company filings) | Source B (media/sell-side) | Deviation | Process |
 |---|---|---|---|---|
-| Total revenue | 109,417 | RMB 109.42 billion (Wallstreetcn) | 0.0% | Adopt 109,417 |
-| Net profit | 29,789 | RMB 29.79 billion (National Business Daily) | 0.0% | Adopt 29,789 |
+| Total revenue | 109,417 | USD 109.42 billion (Wallstreetcn) | 0.0% | Adopt 109,417 |
+| Net profit | 29,789 | USD 29.79 billion (National Business Daily) | 0.0% | Adopt 29,789 |
 | Diluted EPS | USD 2.02 | USD 2.02 (Reuters consensus) | 0.0% | Adopt 2.02, noting 0.11 includes tax rebate |
-| iPhone revenue | 54,252 | RMB 54.25 billion | 0.0% | Adopt 54,252 |
-| Service revenue | 30,739 | RMB 30.74 billion (actual) / RMB 31.36 billion (expected) | −2.0% (vs. consensus) | Actuals use 30,739; consensus is used for evaluation only |
+| iPhone revenue | 54,252 | USD 54.25 billion | 0.0% | Adopt 54,252 |
+| Service revenue | 30,739 | USD 30.74 billion (actual) / USD 31.36 billion (expected) | −2.0% (vs. consensus) | Actuals use 30,739; consensus is used for evaluation only |
 | Greater China revenue | 18,816 | RMB 18.82 billion (actual) / RMB 19.58 billion (expected) | −3.9% (vs. consensus) | Actual value uses 18,816 |
 | Gross margin | 50.1% (company basis) | 50.06% (calculated as 54,770/109,417) | 0.04pct | Adopted 50.1%; calculated value for reference |
 | Market cap | 4.41 trillion (303.42 × 14.53 billion shares) | 4.35 trillion (on 14.71 billion diluted shares) | 1.4% | Use 4.41, noting the basic share count basis |
@@ -29,11 +29,11 @@ Market cap is the only line item above 1%, for a mundane reason: Apple reports i
 
 We use 145.3 billion shares throughout, as that is the denominator for per-share metrics and the measure most widely used by the market; the trade-off is a market cap slightly below the figures shown on some terminals. This difference does not affect any conclusion—34x or 33.6x makes no difference to the judgment of whether it is expensive.
 
-Note that the numerator and denominator of P/E must be on the same basis: if market cap is calculated on diluted shares, diluted EPS must be used; mixing the two creates a 1% valuation gap out of thin air. This report uses one consistent basis throughout: basic-share market cap of RMB 4.41 trillion ÷ TTM net profit of RMB 129.6 billion = 34.0x.
+Note that the numerator and denominator of P/E must be on the same basis: if market cap is calculated on diluted shares, diluted EPS must be used; mixing the two creates a 1% valuation gap out of thin air. This report uses one consistent basis throughout: basic-share market cap of USD 4.41 trillion ÷ TTM net profit of USD 129.6 billion = 34.0x.
 
 ## Two substantive expectation gaps matter more than the data deviation
 
-Services revenue of RMB 30.739 billion came in 2.0% below the RMB 31.36 billion consensus — a gap of USD 620 million. The magnitude matters: the "USD 6.2 billion below expectations" figure circulating in the market is a magnitude error that turns 620 million into 6.2 billion; this report treats it as USD 620 million. Yet even at just 2%, the nature of the miss matters: this is the first quarter in more than three years that services revenue has fallen short of expectations.
+Services revenue of USD 30.739 billion came in 2.0% below the USD 31.36 billion consensus — a gap of USD 620 million. The magnitude matters: the "USD 6.2 billion below expectations" figure circulating in the market is a magnitude error that turns 620 million into 6.2 billion; this report treats it as USD 620 million. Yet even at just 2%, the nature of the miss matters: this is the first quarter in more than three years that services revenue has fallen short of expectations.
 
 Greater China revenue was RMB 18.816 billion against RMB 19.58 billion expected, 3.9% below, or roughly USD 760 million. The gap itself is not large, but set beside a flattering +22.4% YoY print it is easy to overlook. The market had looked for +25% or more; the actual 22.4% shows share gains are not as fast as imagined.
 
@@ -49,9 +49,9 @@ Final treatment: the body text and tables retain USD 2.02 (the company-reported 
 
 ## Cross-check by aggregation: both independent equations hold up
 
-Line-item reconciliation only proves the numbers were copied correctly; aggregate reconciliation alone proves they were broken down correctly. Two equations. First: product gross margin 40.1% × 786.78 = RMB 315.5 billion; services 75.6% × 307.39 = RMB 232.4 billion; total RMB 547.9 billion. Reported gross profit of USD 54,770 million = RMB 547.7 billion. The USD 20 million gap comes from rounding the gross margin; the structure holds.
+Line-item reconciliation only proves the numbers were copied correctly; aggregate reconciliation alone proves they were broken down correctly. Two equations. First: product gross margin 40.1% × 786.78 = USD 315.5 billion; services 75.6% × 307.39 = USD 232.4 billion; total USD 547.9 billion. Reported gross profit of USD 54,770 million = USD 547.7 billion. The USD 20 million gap comes from rounding the gross margin; the structure holds.
 
-Second: regional revenue discloses only the Americas at RMB 457.81 billion, Europe at RMB 293.95 billion and Greater China at RMB 188.16 billion, totaling RMB 939.92 billion. Total revenue is RMB 1,094.17 billion; the RMB 154.25 billion difference is Japan plus the rest of Asia-Pacific. This derived figure can be checked against the year-earlier period — the same-basis difference in FY2025Q3 was RMB 134.3 billion, up 14.8% YoY, slower than the 16.4% overall, indicating Japan and Southeast Asia were the weak spots this quarter.
+Second: regional revenue discloses only the Americas at RMB 457.81 billion, Europe at RMB 293.95 billion and Greater China at RMB 188.16 billion, totaling RMB 939.92 billion. Total revenue is RMB 1,094.17 billion; the RMB 154.25 billion difference is Japan plus the rest of Asia-Pacific. This derived figure can be checked against the year-earlier period — the same-basis difference in FY2025Q3 was USD 134.3 billion, up 14.8% YoY, slower than the 16.4% overall, indicating Japan and Southeast Asia were the weak spots this quarter.
 
 Both derivations point to the same conclusion: the segment data in this report is internally consistent. The problem is not the statistics but the structure — growth is overly concentrated in iPhone and in the Americas and Europe, while Japan, Asia-Pacific and Greater China all grew below the overall rate. Only two regions outgrowing the average is normal for a global company in a year of currency headwinds; in a year of currency tailwinds it is not.
 

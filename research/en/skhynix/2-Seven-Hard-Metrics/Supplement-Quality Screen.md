@@ -14,13 +14,13 @@ The seven thresholds follow the unified methodology applied across our report se
 |---|---|---|---|
 | ROE (10-year average) | approx. 12% (-13% in 2023, about 33% in 2025) | ≥15% and without sharp swings | However |
 | Gross margin (10-year range) | -1% to 79%, averaging about 36% | ≥35% with volatility <10pct | However |
-| Operating cash flow / net profit | approx. 1.2x in 2025; operating cash flow stayed positive in 2023 despite a net loss of RMB 9.1 trillion | ≥1.0x | Through |
+| Operating cash flow / net profit | approx. 1.2x in 2025; operating cash flow stayed positive in 2023 despite a net loss of KRW 9.1 trillion | ≥1.0x | Through |
 | Net debt / EBITDA | Net cash turned positive in 2025 and was further boosted by the USD 26.5 billion ADR raise in July | <2.0x | Through |
-| Five-year revenue CAGR | 2021: RMB 42.99 trillion → 2026E: about RMB 300 trillion, ~47% CAGR | ≥10% | Passed |
-| Free cash flow (10-year cumulative) | Positive but thin: negative in 2018, 2022 and 2023, cumulative about RMB 2 trillion, less than two quarters of 2026 | Consistently positive and cumulatively substantial | However |
+| Five-year revenue CAGR | 2021: KRW 42.99 trillion → 2026E: about KRW 300 trillion, ~47% CAGR | ≥10% | Passed |
+| Free cash flow (10-year cumulative) | Positive but thin: negative in 2018, 2022 and 2023, cumulative about KRW 2 trillion, less than two quarters of 2026 | Consistently positive and cumulatively substantial | However |
 | Share dilution | Broadly flat over five years, with a 2.1% buyback and cancellation in February 2026 and ADR issuance of about 2.5% in July | Five-year dilution <10% | Through |
 
-> Basis: ROE = net profit / period-end shareholders' equity, 2016–2025. 2025 net profit RMB 4.295 trillion; year-end equity roughly RMB 13 trillion. Gross margin is consolidated, with the historical range drawn from annual reports; 2026Q1 at 79%. Free cash flow = operating cash flow − capex, 2026Q1 at RMB 1.867 trillion (stockanalysis basis). The ten-year cumulative figure is a rough estimate, used for ranking only and not for precise citation.
+> Basis: ROE = net profit / period-end shareholders' equity, 2016–2025. 2025 net profit KRW 4.295 trillion; year-end equity roughly KRW 13 trillion. Gross margin is consolidated, with the historical range drawn from annual reports; 2026Q1 at 79%. Free cash flow = operating cash flow − capex, 2026Q1 at KRW 1.867 trillion (stockanalysis basis). The ten-year cumulative figure is a rough estimate, used for ranking only and not for precise citation.
 
 ## The three that fell short all point to the same thing.
 
@@ -40,7 +40,7 @@ A clean balance sheet: the company swung from net debt to net cash in 2025, and 
 
 None of the three is fatal. Low ROE is a denominator problem: equity is eroded by losses at the cycle trough and rapidly padded by profits at the peak, which naturally drags the average down. Gross margin volatility is an industry trait, and thin free cash flow is inevitable during capacity expansion.
 
-But they dictate the valuation method: DCF is unusable, PEG is unusable; only cyclical normalized profit times a multiple works. On 2026 operating profit of RMB 23 trillion, any price looks cheap; on 2029 normalized profit of RMB 12 trillion, the current price is over 10x. Which denominator you pick is the investment decision itself.
+But they dictate the valuation method: DCF is unusable, PEG is unusable; only cyclical normalized profit times a multiple works. On 2026 operating profit of KRW 23 trillion, any price looks cheap; on 2029 normalized profit of KRW 12 trillion, the current price is over 10x. Which denominator you pick is the investment decision itself.
 
 ## Three reasons to add it to the watchlist
 

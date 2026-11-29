@@ -22,7 +22,7 @@ Fiscal year: Broadcom's FY ends in early November. FY26Q3 spans May 2026 to 2 Au
 | Non-GAAP EPS (USD) | 6.92 (rough calculation) | 13.10 | 19.38 | 21.40 |
 | Year-on-year | — | +89% | +48% | +10% |
 
-> FY26Q3 and prior periods are reported figures. FY25A, full-year FY26E, FY27E and FY28E are forecasts from this report (rough estimates); methodology is in the appendix. FY25 AI revenue of RMB 20.3 billion is back-solved from FY26 guidance of RMB 58 billion / +186%.
+> FY26Q3 and prior periods are reported figures. FY25A, full-year FY26E, FY27E and FY28E are forecasts from this report (rough estimates); methodology is in the appendix. FY25 AI revenue of USD 20.3 billion is back-solved from FY26 guidance of USD 58 billion / +186%.
 
 ## Valuation (based on FY27 consensus EPS of USD 19.38)
 

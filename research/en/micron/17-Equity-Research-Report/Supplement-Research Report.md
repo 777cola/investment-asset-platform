@@ -19,7 +19,7 @@ Research record as of 25 September 2026; all data reflect information publicly a
 | EPS (USD) | -5.34 | 0.70 | 7.60 | 73 | 166 |
 | Capital expenditure | 7,700 | 8,100 | approx. 13,000 | 27,000 | >40,000 |
 
-> FY23–FY25 are company-reported. FY26E is our rough calculation: Q1 RMB 13.64 billion + Q2 RMB 23.86 billion + Q3 RMB 41.46 billion + the RMB 50 billion midpoint of Q4 guidance. FY27E EPS of USD 166 is late-September consensus, derived from a market cap of RMB 1.22 trillion ÷ 6.5x and in line with sell-side estimates of USD 166–169. Revenue of RMB 249 billion and net profit of RMB 188 billion are our rough calculations, derived from an 88% gross margin and 75% net margin, not company guidance.
+> FY23–FY25 are company-reported. FY26E is our rough calculation: Q1 USD 13.64 billion + Q2 USD 23.86 billion + Q3 USD 41.46 billion + the USD 50 billion midpoint of Q4 guidance. FY27E EPS of USD 166 is late-September consensus, derived from a market cap of USD 1.22 trillion ÷ 6.5x and in line with sell-side estimates of USD 166–169. Revenue of USD 249 billion and net profit of USD 188 billion are our rough calculations, derived from an 88% gross margin and 75% net margin, not company guidance.
 
 ## Valuation: three scenarios and sell-side comparison
 
@@ -143,7 +143,7 @@ Results: bear case USD 400 (5x EPS 80), base case USD 1,120 (6.7x EPS 166), bull
 
 Versus the sell-side: Citi 1,300, Wells Fargo 1,400, BofA 1,550, UBS 1,625. The difference is the earnings year, not the multiple: the sell-side uses 2028–2029, we use 2027, given visibility for 2028 below 50%.
 
-Cross-check on normalized earnings: revenue RMB 150 billion, gross margin 45%, net margin 30%, EPS about USD 39. At 15x = USD 585, 20x = USD 780, 25x = USD 975. The current USD 1,082 implies about 28x normalized earnings—a consistent conclusion: the stock is not cheap; investors are paying for optimistic assumptions.
+Cross-check on normalized earnings: revenue USD 150 billion, gross margin 45%, net margin 30%, EPS about USD 39. At 15x = USD 585, 20x = USD 780, 25x = USD 975. The current USD 1,082 implies about 28x normalized earnings—a consistent conclusion: the stock is not cheap; investors are paying for optimistic assumptions.
 
 ## Chapter 11 Investment Recommendations
 
@@ -151,7 +151,7 @@ Rating: Hold, 12-month target price USD 1,120, no adding to position. The compan
 
 Action plan: existing holders continue to hold (low cost basis, do not sell; cost above USD 950, cut by half); no position, wait for below USD 800 (about 4.8x 2027E) or disclosed SCA coverage above 30%. Three discipline lines: build at USD 800, trim at USD 1,300, cut exposure once contract prices turn negative month-on-month for two consecutive months.
 
-Catalysts: FY26Q4 results on September 30 (consensus revenue RMB 50.8–51.4 billion, EPS 31.5–31.75), HBM4 supply guidance around CES in January 2027, quarterly contract prices. Risks: contract prices turn negative early, Samsung's HBM share breaks above 40%.
+Catalysts: FY26Q4 results on September 30 (consensus revenue USD 50.8–51.4 billion, EPS 31.5–31.75), HBM4 supply guidance around CES in January 2027, quarterly contract prices. Risks: contract prices turn negative early, Samsung's HBM share breaks above 40%.
 
 Tracking cadence and review discipline: each quarterly report, check three things — gross margin direction quarter-on-quarter, disclosed SCA coverage, capital expenditure pace; each month, check one thing — DRAM contract prices month-on-month. If any two of these four turn at the same time, downgrade to Reduce immediately; no need to wait for the price to break the stop-loss line. Conversely, if coverage rises for two consecutive quarters and gross margin stays above 85%, upgrade to Buy and recalculate the target price at 9x 2027E.
 

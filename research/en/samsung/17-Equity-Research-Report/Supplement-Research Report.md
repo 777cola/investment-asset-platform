@@ -31,7 +31,7 @@ This report does not constitute investment advice.
 
 ## Three-scenario valuation (2027 net profit as denominator)
 
-| Scenario | 2027 net profit (RMB trillion) | Multiple | Target price | Relative to the current price |
+| Scenario | 2027 net profit (KRW trillion) | Multiple | Target price | Relative to the current price |
 |---|---|---|---|---|
 | Bearish | 180 | 4.0x | ₩110,000 | -60% |
 | Neutral | 350 | 5.0x | ₩268,000 | -3% |
@@ -151,7 +151,7 @@ Trim: cut one-third above KRW 330,000 and a further half above KRW 400,000. Logi
 
 Why not a straight "Buy"? The neutral-case target price sits almost level with the current price, leaving thin payoff. The case rests on downside cushioned by net assets, upside optionality from share gains and a staged entry that lowers cost — not on clear undervaluation. All three strengthen below KRW 240,000, which is why staging is key.
 
-Portfolio level: Samsung's correlation with SK hynix and Micron exceeds 0.85, and stands at 0.6–0.7 with TSMC and Nvidia. It is not a diversification tool but another expression of the same bet. If the portfolio already carries memory or AI chip exposure, count Samsung's 5% within the 15% sector exposure. On FX, KRW assets carry extra volatility for RMB investors, but a 5% position does not warrant a separate hedge.
+Portfolio level: Samsung's correlation with SK hynix and Micron exceeds 0.85, and stands at 0.6–0.7 with TSMC and Nvidia. It is not a diversification tool but another expression of the same bet. If the portfolio already carries memory or AI chip exposure, count Samsung's 5% within the 15% sector exposure. On FX, KRW assets carry extra volatility for KRW investors, but a 5% position does not warrant a separate hedge.
 
 ## Chapter 12 Appendix: Key Data and Definitions
 

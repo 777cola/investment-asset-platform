@@ -24,11 +24,11 @@ Key-person timeline: Abel becomes CEO on 2026/01/01; Buffett steps down as chair
 
 | Time | Action | Amount | Results/assessment |
 |---|---|---|---|
-| 2016 | Acquisition of Precision Castparts | USD 32.1 billion | The largest deal; roughly RMB 9.8 billion written off in 2020 — the lesson |
+| 2016 | Acquisition of Precision Castparts | USD 32.1 billion | The largest deal; roughly USD 9.8 billion written off in 2020 — the lesson |
 | 2020 | Building positions in Japan's five major trading houses | Starting at about USD 6 billion | Its most successful call in recent years: the double kicker of dividends plus appreciation |
 | 2022 | Acquisition of Alleghany Reinsurance | USD 11.6 billion | Reasonably priced, filling the reinsurance capacity gap |
 | 2023–2025 | Persistent net selling of stocks | Cumulative hundreds of billions | On 4.5% short bonds and the like, the opportunity cost is a matter of opinion |
-| First three quarters of 2026 | RMB 14.4 billion in buybacks + RMB 16.2 billion in M&A | USD 30.6 billion | Buyback pace accelerates markedly at 1.6x book |
+| First three quarters of 2026 | USD 14.4 billion in buybacks + USD 16.2 billion in M&A | USD 30.6 billion | Buyback pace accelerates markedly at 1.6x book |
 | 2026Q3 | Close Taylor Morrison (homebuilding) | USD 6.8 billion | Cash acquisition to fill out the property chain |
 
 > The 2016 write-down, the 2020 build of the trading-house stake and the 2022 Alleghany deal are all publicly disclosed; the 2026 figures are drawn from the Q3 report and the 10-Q.

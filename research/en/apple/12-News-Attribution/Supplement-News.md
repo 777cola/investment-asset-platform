@@ -26,7 +26,7 @@ Share-price reactions use Nasdaq daily closes through 2026/08/03 (close 303.42, 
 
 The −6.12% move on June 25 was one of the largest single-day declines of the quarter. The cause was not trouble at Apple but Samsung and SK hynix notifying a further 15%–20% rise in third-quarter DRAM contract prices. The market did the math at the time: memory accounts for about 12% of the iPhone BOM, and another 20% increase means gross margin drops another 0.8–1 point. The math was right, and the guidance a month later was 47%–48%.
 
-The −7.35% on July 31 confirmed the same thing. The results themselves were not bad: revenue of RMB 109.42 billion, 0.5% above consensus, iPhone +21.7%. But gross margin guidance went straight from 50.1% to 47%–48%, effectively telling the market the cost shock will persist into the next quarter, while services growth of 12.1% and Greater China below expectations appeared at the same time. Three marginal changes together, and the valuation premium could not hold.
+The −7.35% on July 31 confirmed the same thing. The results themselves were not bad: revenue of USD 109.42 billion, 0.5% above consensus, iPhone +21.7%. But gross margin guidance went straight from 50.1% to 47%–48%, effectively telling the market the cost shock will persist into the next quarter, while services growth of 12.1% and Greater China below expectations appeared at the same time. Three marginal changes together, and the valuation premium could not hold.
 
 What these two have in common: they change cash flow assumptions, not sentiment. The test is simple — if a piece of news makes you rewrite next year's EPS, it is a signal; if it does not, it is noise.
 

@@ -33,7 +33,7 @@ Progressive and Chubb are pure insurers with no physical assets and no capital a
 
 Compare Berkshire, Chubb and Union Pacific on cash flow quality. Union Pacific runs a 38% operating margin and 35% ROE, but that ROE is manufactured through buybacks and leverage, capex absorbs most of cash flow, and the business is single-industry with no diversification. Chubb earns a 10% underwriting margin and trades at 12x P/E — cheap, but investment income depends on a bond portfolio, so profits shrink when rates fall.
 
-Berkshire: negative-cost float, no net debt at the parent, RMB 377.4 billion in cash, and two-thirds of profit from operating businesses. Of the three, it has the highest cash flow quality and also the highest valuation.
+Berkshire: negative-cost float, no net debt at the parent, USD 377.4 billion in cash, and two-thirds of profit from operating businesses. Of the three, it has the highest cash flow quality and also the highest valuation.
 
 ## Final pick: why it is still the one, but not now
 

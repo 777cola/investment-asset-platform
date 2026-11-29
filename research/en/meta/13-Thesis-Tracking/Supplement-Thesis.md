@@ -13,10 +13,10 @@ Hypothesis-tracking table for the watchlist, not a holdings record. Status crite
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
 | Ad pricing power persists, with unit prices up more than 10% a year | Q3 impressions +10%, price per unit +14%; Q2 was +14%/+12% | Next quarter's ASP growth ≥10% | Incorporated |
-| Capex peaks in 2027 | 2026 guidance is RMB 135–145 billion, with the Q3 lower bound raised by RMB 5 billion; the CFO sees flexibility only in 2028 | 2027 capex guidance ≤ RMB 150 billion | Unverified (deteriorating) |
-| Expense growth below revenue growth | 2026 expenses of RMB 175–179 billion; 2027 guidance limited to "increase significantly" | <p class='txt'>2027 expense guidance growth < revenue growth</p> | Unverified |
+| Capex peaks in 2027 | 2026 guidance is USD 135–145 billion, with the Q3 lower bound raised by USD 5 billion; the CFO sees flexibility only in 2028 | 2027 capex guidance ≤ USD 150 billion | Unverified (deteriorating) |
+| Expense growth below revenue growth | 2026 expenses of USD 175–179 billion; 2027 guidance limited to "increase significantly" | <p class='txt'>2027 expense guidance growth < revenue growth</p> | Unverified |
 | Muse to cut costs 10x in 2027 as subscriptions scale | 10mn accounts in 40 days, 25% daily active; cost per user about USD 37 per month | Subscription revenue is disclosed separately, with gross margin turning positive | Unverified |
-| Shareholders not diluted, buyback continues | Zero buybacks in the first nine months of 2026, with RMB 3.75 billion of equity already priced plus a RMB 60 billion ATM | Share capital change <2%/year | Disproven |
+| Shareholders not diluted, buyback continues | Zero buybacks in the first nine months of 2026, with USD 3.75 billion of equity already priced plus a USD 60 billion ATM | Share capital change <2%/year | Disproven |
 
 > Evidence sources: Meta 2026Q2 and Q3 earnings releases and conference calls; the October 26 follow-on offering announcement; Jiemian News AIX Finance (2026/10/23) on Morgan Stanley's per-user cost estimates. Status determinations follow this report's definitions: Confirmed = supported by two consecutive quarters of data; Unverified = no data; Disproven = facts contradict the assumption.
 
@@ -52,7 +52,7 @@ The first two dates concern structure, the last two the numbers. Structure sets 
 
 ## At each quarterly reconciliation, ask only three questions
 
-First, is ad unit price still rising? That drives revenue; two consecutive quarters below 10% and the story is over. Second, is capex still climbing? That drives cash flow; 2027 guidance above RMB 170 billion and there is no need to wait. Third, does Muse disclose revenue separately? That determines whether the option can convert into cash flow.
+First, is ad unit price still rising? That drives revenue; two consecutive quarters below 10% and the story is over. Second, is capex still climbing? That drives cash flow; 2027 guidance above USD 170 billion and there is no need to wait. Third, does Muse disclose revenue separately? That determines whether the option can convert into cash flow.
 
 The answers combine into only four outcomes: three point to "keep watching", one to "give up". Only one combination truly points to "buy": costs peak + unit price still rising. We are still far from that now.
 

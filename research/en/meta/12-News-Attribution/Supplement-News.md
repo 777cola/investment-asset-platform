@@ -17,7 +17,7 @@ Share price data is from batchdata daily bars (close, 2026/08/04–2026/11/02); 
 | 9/21 | Muse tops US App Store, Wells Fargo raises target price | +11.3% | Noise | Market cap up USD 192 billion in a single day, with no change in fundamentals |
 | 9/24 | Intraday 52-week high of USD 777.59 | — | Noise | Sentiment peak |
 | 10/13 | Launches Muse Wonder and Wonder Full frontier models | +3.4% | Signal | Model capabilities rounded out, but no benchmark data disclosed |
-| 10/22 | Q3 results: revenue beat consensus; free cash flow -RMB 2.12 billion | -7.0% | Signal | Valuation logic shifts from "growth" to "cash flow" |
+| 10/22 | Q3 results: revenue beat consensus; free cash flow -USD 2.12 billion | -7.0% | Signal | Valuation logic shifts from "growth" to "cash flow" |
 | 10/26 | EU antitrust fine of EUR 798 million, alongside a USD 95 billion equity raise launched the same day | -1.9% | Signal (financing) / noise (fines) | Fine equals 0.05% of market cap; financing is the real focus |
 
 > Share price is the batchdata daily close: 8/25 570.05→8/26 576.14; 9/8 613.48→9/9 653.69; 9/18 665.75→9/21 741.245; 10/12 742.96→10/13 762.5; 10/21 697.52→10/22 648.85; 10/23 642.62→10/26 630.56. The 9/24 high of 777.59 is the 52-week highest close.
@@ -36,7 +36,7 @@ Market cap rose about USD 300 billion over the month, reflecting the narrative t
 
 ## Phase 3 (late October): cash flow takes center stage
 
-Earnings after the close on October 21: revenue of RMB 64.6 billion beat consensus and the stock rose as much as 6% after hours, but the call was all about capex and 2027 expenses. The next day the stock fell 7.0%, then slid for four straight sessions from 697.52 to 612.49 — a cumulative -12.2%.
+Earnings after the close on October 21: revenue of USD 64.6 billion beat consensus and the stock rose as much as 6% after hours, but the call was all about capex and 2027 expenses. The next day the stock fell 7.0%, then slid for four straight sessions from 697.52 to 612.49 — a cumulative -12.2%.
 
 On October 26, the EU's EUR 798 million fine and a USD 95 billion equity financing landed on the same day. The stock fell 1.9%. The fine barely registered (0.05% of market cap); the financing was the slow burn — the stock fell another 4% over the next five days.
 

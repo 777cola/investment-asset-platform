@@ -6,7 +6,7 @@
 
 ## Notes
 
-The Q&A format mimics Duan Yongping's public speaking style; the views are compiled by the analyst on his behalf and are not his own remarks. Figures are drawn from the 2026Q3 financial report: float of RMB 178.5 billion, a combined ratio of 91.4%, P/B of 1.66x and the top five 13F holdings at 68.5%. Historical P/B lows (2011, 2020/03, 2022) are derived from public share price and book value data.
+The Q&A format mimics Duan Yongping's public speaking style; the views are compiled by the analyst on his behalf and are not his own remarks. Figures are drawn from the 2026Q3 financial report: float of USD 178.5 billion, a combined ratio of 91.4%, P/B of 1.66x and the top five 13F holdings at 68.5%. Historical P/B lows (2011, 2020/03, 2022) are derived from public share price and book value data.
 
 ## Question 1: Is this a good business?
 
@@ -18,13 +18,13 @@ That said, it is not a "phenomenal business." A phenomenal business is one like 
 
 It will still be there, and in all likelihood be larger than it is now. The reason is not the name "Buffett" but its structure: no debt maturity dates, no single customer, no technology-substitution risk. Any one of those three can kill 90% of companies; it is exposed to none of them.
 
-The only thing likely to change in ten years is its "character." If the RMB 377.4 billion keeps buying short-term debt, it will gradually turn into a quasi-bond yielding 4.5%; if Abel puts it to work, it will remain an 8%–10% compounding machine. Neither outcome counts as "not there," but the returns differ by a factor of two.
+The only thing likely to change in ten years is its "character." If the USD 377.4 billion keeps buying short-term debt, it will gradually turn into a quasi-bond yielding 4.5%; if Abel puts it to work, it will remain an 8%–10% compounding machine. Neither outcome counts as "not there," but the returns differ by a factor of two.
 
 ## Question 3: Do you understand it?
 
 Eighty percent is understandable; the other twenty percent is not. The understandable part—how premiums are collected, how claims are paid, how railroads make money, how electricity tariffs are set—sits in the financial statements and is a matter of arithmetic.
 
-The part I cannot understand comes down to two things. First, the intrinsic value of the equity portfolio. Apple, American Express, Coca-Cola, Alphabet and Bank of America account for 68.5% of the 13F; what they are worth depends on the next ten years of the US stock market, and that I cannot judge. Second, the price discipline on buybacks. Buying back RMB 9.6 billion at 1.66 times book—management sees something different from what I see, and I do not know what they see.
+The part I cannot understand comes down to two things. First, the intrinsic value of the equity portfolio. Apple, American Express, Coca-Cola, Alphabet and Bank of America account for 68.5% of the 13F; what they are worth depends on the next ten years of the US stock market, and that I cannot judge. Second, the price discipline on buybacks. Buying back USD 9.6 billion at 1.66 times book—management sees something different from what I see, and I do not know what they see.
 
 What I cannot understand is not fatal, but it warrants a discount. My approach: I pay for the "ununderstandable" only when the price offers a sufficient margin of safety. At the current price, I am being asked to pay a premium for the parts I cannot understand—that will not do.
 

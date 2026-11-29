@@ -18,7 +18,7 @@ Scoring: six gates, 10 points each, 60 maximum. The composite reflects only TSMC
 | Stage four: management ", " passed ", " 9/10 | C.C. Wei has kept expansion conservative; customers are driving the 2026 capex increase, while dividends have risen for consecutive years |
 | Gate 5: Margin of safety, "barely passes", "5/10 | 22.7x 2026E P/E, a 67.7% gross margin that is unsustainable, and the stock trading just 4% below its high |
 | Stage six: discipline", ", pass", ", 7/10 | Monthly revenue and quarterly guidance are both verifiable line by line. The drawback: an entry point is hard to wait for, and there is no information edge to monetise. |
-| Combined ", " through ", " 50/60 | Core holding; existing holders stay invested, while those without a position should wait for a pullback below RMB 2,000 |
+| Combined ", " through ", " 50/60 | Core holding; existing holders stay invested, while those without a position should wait for a pullback below TWD 2,000 |
 
 > Scoring basis: each checkpoint is scored on a 10-point scale, assessed on the company's own merits with no cross-sectional comparison against peers (see m11 for the cross-sectional view). Price-related data as of the 2026/09/11 close.
 
@@ -32,7 +32,7 @@ Where the money flows is equally legible: a 2nm fab starts at USD 20 billion, eq
 
 Foundry is a capital-intensive, deeply cyclical grind and, by conventional logic, should not earn a 10. TSMC's heavy assets are not the same as everyone else's: its capacity is booked by customers first, then built with capital. 2026 capex was raised from USD 52–56 billion to USD 60–64 billion, not because "we want to expand" but because customers are pushing.
 
-By the numbers: 2026Q2 gross margin 67.7%, operating margin about 57%, net margin 55.6%, ROE about 33%. Install a set of equipment, recover the cost within the five-year depreciation period and still keep gross margin above 60% — a return profile with almost no second in manufacturing. Durability matters more: in the 2019 industry downturn its gross margin was 46%, still the highest among global foundries. The business does not lose money at its worst, and at its best it earns RMB 706.56 billion in a single quarter, so it gets full marks.
+By the numbers: 2026Q2 gross margin 67.7%, operating margin about 57%, net margin 55.6%, ROE about 33%. Install a set of equipment, recover the cost within the five-year depreciation period and still keep gross margin above 60% — a return profile with almost no second in manufacturing. Durability matters more: in the 2019 industry downturn its gross margin was 46%, still the highest among global foundries. The business does not lose money at its worst, and at its best it earns TWD 706.56 billion in a single quarter, so it gets full marks.
 
 ## Gate three: moat — 10/10
 
@@ -62,7 +62,7 @@ That suits holders but penalises anyone trying to profit from an information edg
 
 The structure is typical: business 29/30, price 5/10, discipline 7/10. That is not a score for "the company has several hard flaws" but for "the company is fine, the price is the problem."
 
-The approach follows. Those already holding stay put: there is no reason to sell an asset that can still grow 18% in 2027 with gross margin holding at 60%. Those with no position should not chase RMB 2,410 and should instead wait for below RMB 2,000 (about 19x 2026E P/E) or for a signal that gross margin has bottomed.The difference between these two waits: the former waits for price, the latter waits for bad news.The latter is more reliable, because when bad news arrives, the market usually hits the price first and revises expectations afterward.
+The approach follows. Those already holding stay put: there is no reason to sell an asset that can still grow 18% in 2027 with gross margin holding at 60%. Those with no position should not chase TWD 2,410 and should instead wait for below TWD 2,000 (about 19x 2026E P/E) or for a signal that gross margin has bottomed.The difference between these two waits: the former waits for price, the latter waits for bad news.The latter is more reliable, because when bad news arrives, the market usually hits the price first and revises expectations afterward.
 
 ## Sources
 
@@ -70,5 +70,5 @@ The approach follows. Those already holding stay put: there is no reason to sell
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)
-- TSMC August revenue rose double digits on both measures to RMB 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
+- TSMC August revenue rose double digits on both measures to TWD 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
 - TSMC (2330.TW) trades near the top of its 52-week range, per batchdata market data as of the September 11, 2026 close.

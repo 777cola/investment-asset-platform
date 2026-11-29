@@ -26,8 +26,8 @@ The moat score is proprietary to this report, with weights approximated by 2026Q
 
 | Players | Order volume share | Latest quarterly performance | Approach | Weaknesses |
 |---|---|---|---|---|
-| Meituan | About 50% | Q3 revenue RMB 115.56 billion, +21.6%; net profit RMB 2.07 billion | Defend unit economics and high average order value; deploy flash sales to broaden category coverage | Thin profit, share not recovering |
-| Taobao Shangou (Alibaba) | About 43% | Q2 instant retail revenue RMB 53.3 billion, +45% | Main-site traffic plus subsidies in exchange for share | Per-order fulfilment cost exceeds Meituan's, subsidised by e-commerce profit |
+| Meituan | approx. 50% | Q3 revenue RMB 115.56 billion, +21.6%; net profit RMB 2.07 billion | Defend unit economics and high average order value; deploy flash sales to broaden category coverage | Thin profit, share not recovering |
+| Taobao Shangou (Alibaba) | approx. 43% | Q2 instant retail revenue RMB 53.3 billion, +45% | Main-site traffic plus subsidies in exchange for share | Per-order fulfilment cost exceeds Meituan's, subsidised by e-commerce profit |
 | JD.com | Around 7% | Share fell back from peak | Quality food delivery entry, bundled with PLUS membership | Order density remains insufficient, and fulfillment cost is the highest |
 | Douyin (in-store) | In-store GTV above RMB 800 billion (2025) | In-store growth slowed from 60% to about 30% | Content seeding + low commission | In-store service is the only viable option; fulfilment is not |
 

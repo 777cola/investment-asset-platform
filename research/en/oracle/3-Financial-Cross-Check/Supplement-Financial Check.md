@@ -31,11 +31,11 @@ Cross-validation is not about finding errors; it is about confirming which basis
 
 ## Three deviations above 1%, explained one by one
 
-First discrepancy: total debt RMB 129.5 billion vs RMB 118 billion (9.7% gap). The RMB 11.5 billion difference is mainly operating lease liabilities and project financing added this quarter. Media habitually count only long-term notes payable because that line sits in the most prominent position on the balance sheet. But for a company leasing land, power and data centers at scale, lease liabilities are as rigid as notes — miss the rent and the data center goes dark. This report therefore uses RMB 129.5 billion and sets debt/EBITDA at 4.3x.
+First discrepancy: total debt USD 129.5 billion vs USD 118 billion (9.7% gap). The USD 11.5 billion difference is mainly operating lease liabilities and project financing added this quarter. Media habitually count only long-term notes payable because that line sits in the most prominent position on the balance sheet. But for a company leasing land, power and data centers at scale, lease liabilities are as rigid as notes — miss the rent and the data center goes dark. This report therefore uses USD 129.5 billion and sets debt/EBITDA at 4.3x.
 
-Second discrepancy: free cash flow -RMB 5.396 billion vs -RMB 4.85 billion (10% gap). Company-defined capex includes equipment acquired via finance leases (GPUs can also be obtained through leases); stripping this out improves quarterly cash flow by RMB 540 million. But leased equipment still has to be paid for, just in later years. Moving leases out of capex shifts the spend from "now" to "later" without changing the total.
+Second discrepancy: free cash flow -USD 5.396 billion vs -USD 4.85 billion (10% gap). Company-defined capex includes equipment acquired via finance leases (GPUs can also be obtained through leases); stripping this out improves quarterly cash flow by USD 540 million. But leased equipment still has to be paid for, just in later years. Moving leases out of capex shifts the spend from "now" to "later" without changing the total.
 
-Third discrepancy: net profit RMB 4.760 billion vs RMB 5.02 billion (5.5% gap). Non-GAAP adds back share-based compensation (roughly RMB 340 million this quarter) and restructuring costs. For a company aggressively expanding data center operations and sales headcount, share-based compensation is a real cost, merely non-cash in accounting terms. This report relies primarily on GAAP and uses non-GAAP only when discussing management guidance (FY27 EPS USD 8.10), with explicit labeling.
+Third discrepancy: net profit USD 4.760 billion vs USD 5.02 billion (5.5% gap). Non-GAAP adds back share-based compensation (roughly USD 340 million this quarter) and restructuring costs. For a company aggressively expanding data center operations and sales headcount, share-based compensation is a real cost, merely non-cash in accounting terms. This report relies primarily on GAAP and uses non-GAAP only when discussing management guidance (FY27 EPS USD 8.10), with explicit labeling.
 
 ## The final adopted basis versus the figures not used
 
@@ -48,7 +48,7 @@ One number this report deliberately avoids: the widely circulated "OpenAI contra
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
 - Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Gelonghui, "Record USD 664 billion order book, yet cash flow swings to a USD 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
 - iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

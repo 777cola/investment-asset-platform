@@ -14,7 +14,7 @@ Verification: company disclosures are the primary source (earnings call presenta
 |---|---|---|
 | Consolidated revenue", "Earnings call presentation 12,703.8 | Media USD 1.27 trillion / USD 40.2 billion", "0.03% | Adopt 12,703.8 |
 | Gross margin", "earnings call 67.7% | Media 67.7% (some write 67.6%), 0.1pct | Adopt 67.7% |
-| "Net profit after tax", "Earnings call 7,065.6 | Media RMB 706.6 billion (rounded), 0.01% | Adopt 7,065.6 |
+| "Net profit after tax", "Earnings call 7,065.6 | Media TWD 706.6 billion (rounded), 0.01% | Adopt 7,065.6 |
 | EPS
 Investor call 27.25
 Net profit ÷ 25.93 billion shares = 27.25
@@ -40,7 +40,7 @@ Management guided to USD 60–64 billion on the earnings call, yet media widely 
 
 How to handle it: write "USD 60–64 billion" throughout, and where a single value is needed use 62 flagged as "range midpoint." Likewise, Q3 gross margin guidance of 65%–67% should not be read as 66% in the company's language; use the midpoint only for sensitivity analysis.
 
-## Third point: the working paper's "RMB 1.5 trillion over five years" is too low; recalculated here
+## Third point: the working paper's "TWD 1.5 trillion over five years" is too low; recalculated here
 
 The working paper (m04, the Duan Yongping section) claims TSMC could earn TWD 1.5 trillion a year five years out. That figure cannot stand: 2026 alone already reaches TWD 2.75 trillion (EPS TWD 106 × 25.93 billion shares), and a five-year-out number below today's fails on logic alone.
 
@@ -49,11 +49,11 @@ We therefore recalculate on a comparable basis. From 2026 net profit of TWD 2.75
 ## TSMC (2330.TW / TSM US)
 2025Q2 figures are back-calculated and should be flagged
 
-The 2025Q2 revenue of RMB 934.1 billion, net profit of RMB 398.3 billion and gross margin of 58.6% are back-solved from the company-disclosed YoY growth rates (revenue +36.0%, net profit +77.4%, gross margin +9.1pct YoY), not reported figures. The back-solve error is within 0.5% — acceptable, but this must be flagged clearly in the table notes; otherwise readers will mistake these for disclosed figures and trade on them.
+The 2025Q2 revenue of TWD 934.1 billion, net profit of TWD 398.3 billion and gross margin of 58.6% are back-solved from the company-disclosed YoY growth rates (revenue +36.0%, net profit +77.4%, gross margin +9.1pct YoY), not reported figures. The back-solve error is within 0.5% — acceptable, but this must be flagged clearly in the table notes; otherwise readers will mistake these for disclosed figures and trade on them.
 
-EPS is the cross-check that holds: RMB 66.25 for full-year 2025, RMB 49.33 for 2026H1, TTM RMB 86.3. TTM net profit of RMB 2.24 trillion ÷ 25.93 billion shares = RMB 86.4, a 0.1% difference from 86.3, so the cross-validation passes. The entire profit series is therefore self-consistent and safe to use.
+EPS is the cross-check that holds: TWD 66.25 for full-year 2025, TWD 49.33 for 2026H1, TTM TWD 86.3. TTM net profit of TWD 2.24 trillion ÷ 25.93 billion shares = TWD 86.4, a 0.1% difference from 86.3, so the cross-validation passes. The entire profit series is therefore self-consistent and safe to use.
 
-A further consistency check: full-year 2025 EPS of RMB 66.25 and 2026H1 EPS of RMB 49.33 imply RMB 37.00 for 2025H2, so TTM = 37.00 + 49.33 = RMB 86.33, consistent with the 86.3 in the working papers. Revenue also ties out: about RMB 1.05 trillion for full-year 2025 and RMB 240 billion for 2026H1 (Q1 1,134.1 + Q2 1,270.38 = RMB 240.45 billion), with YoY growth matching the company's +36% figure. Four data chains corroborate each other, confirming that these financial working papers are safe to use.
+A further consistency check: full-year 2025 EPS of TWD 66.25 and 2026H1 EPS of TWD 49.33 imply TWD 37.00 for 2025H2, so TTM = 37.00 + 49.33 = TWD 86.33, consistent with the 86.3 in the working papers. Revenue also ties out: about TWD 1.05 trillion for full-year 2025 and TWD 240 billion for 2026H1 (Q1 1,134.1 + Q2 1,270.38 = TWD 240.45 billion), with YoY growth matching the company's +36% figure. Four data chains corroborate each other, confirming that these financial working papers are safe to use.
 
 ## Sources
 
@@ -61,5 +61,5 @@ A further consistency check: full-year 2025 EPS of RMB 66.25 and 2026H1 EPS of R
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)
-- TSMC August revenue rose double digits on both measures to RMB 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
+- TSMC August revenue rose double digits on both measures to TWD 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
 - TSMC (2330.TW) trades near the top of its 52-week range, per batchdata market data as of the September 11, 2026 close.

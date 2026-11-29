@@ -6,7 +6,7 @@
 
 ## Notes
 
-① All 2026Q2 figures are from the company's 2026/08/03 earnings release and 10-Q; 2025Q2 comparatives are back-solved from disclosed growth rates, with ±1% error. ② Gross profit of 1,548 assumes an 80% gross margin (rough calculation); the company did not break out gross profit in the release. ③ Expense ratios of 33% and 46% are back-solved as revenue − operating profit − gross profit. ④ Net margin 54.9% = 1,061.9 ÷ 1,935.5. ⑤ Average TCV per contract = RMB 3.373 billion ÷ 220 = USD 15.33 million (rough calculation, counting only contracts above USD 1 million). ⑥ International revenue growth is back-solved at +33% by weighting US +115% and total +93%, consistent with the company's disclosed direction of "low growth in international markets."
+① All 2026Q2 figures are from the company's 2026/08/03 earnings release and 10-Q; 2025Q2 comparatives are back-solved from disclosed growth rates, with ±1% error. ② Gross profit of 1,548 assumes an 80% gross margin (rough calculation); the company did not break out gross profit in the release. ③ Expense ratios of 33% and 46% are back-solved as revenue − operating profit − gross profit. ④ Net margin 54.9% = 1,061.9 ÷ 1,935.5. ⑤ Average TCV per contract = USD 3.373 billion ÷ 220 = USD 15.33 million (rough calculation, counting only contracts above USD 1 million). ⑥ International revenue growth is back-solved at +33% by weighting US +115% and total +93%, consistent with the company's disclosed direction of "low growth in international markets."
 
 ## Key income statement items (USD million)
 
@@ -64,9 +64,9 @@ But mind the limits of this leverage. R&D is about 15% of revenue, already at a 
 
 ## Layer 3: Net profit and cash flow — read the two separately
 
-GAAP net income was RMB 1.062 billion, a net margin of 54.9%, 7.8 percentage points above the operating margin. A single item explains the gap: interest income on USD 9.2 billion of cash (roughly USD 370 million annualized). Judge this company on operating profit, not net income.
+GAAP net income was USD 1.062 billion, a net margin of 54.9%, 7.8 percentage points above the operating margin. A single item explains the gap: interest income on USD 9.2 billion of cash (roughly USD 370 million annualized). Judge this company on operating profit, not net income.
 
-Free cash flow was RMB 1.220 billion, a margin of 63.1%, 16 percentage points above the operating margin. Two items drive the gap: RMB 265 million of share-based compensation, a non-cash expense added back, and an increase in deferred revenue from customer prepayments. The first flatters the print; the second is real cash. Of the 63%, 13.7 percentage points is the share-based compensation add-back and the rest is customer prepayments — that structure matters more than the number itself.
+Free cash flow was USD 1.220 billion, a margin of 63.1%, 16 percentage points above the operating margin. Two items drive the gap: USD 265 million of share-based compensation, a non-cash expense added back, and an increase in deferred revenue from customer prepayments. The first flatters the print; the second is real cash. Of the 63%, 13.7 percentage points is the share-based compensation add-back and the rest is customer prepayments — that structure matters more than the number itself.
 
 The balance sheet is clean: USD 9.2 billion of cash, no material interest-bearing debt, no history of goodwill impairment. A company growing 93% that does not need to raise capital is a rarity among 2026 growth stocks.
 

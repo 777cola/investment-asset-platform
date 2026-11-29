@@ -27,7 +27,7 @@ Screen one, growth ≥30%: Nvidia +106%, AMD +50%, Broadcom +70%, TSMC +35% and 
 
 Three screens leave Nvidia, TSMC and Broadcom. No surprise here — profit in the AI compute chain concentrates in these three: one defines the ecosystem, one defines manufacturing, one defines custom silicon.
 
-AMD falls down on ROE because its 2022 Xilinx acquisition was paid in stock, inflating net assets to RMB 63 billion while profit has only just recovered. Not fatal, but its role in the screen is to remind you that capital efficiency has yet to reach top-tier.
+AMD falls down on ROE because its 2022 Xilinx acquisition was paid in stock, inflating net assets to USD 63 billion while profit has only just recovered. Not fatal, but its role in the screen is to remind you that capital efficiency has yet to reach top-tier.
 
 ## Final pick: Nvidia vs TSMC, and why AMD is not the third option
 

@@ -12,11 +12,11 @@ Correlations are rough estimates based on daily returns in the first half of 202
 
 | Scenario | Recommended position | Rationale |
 |---|---|---|
-| Zero position | 0% | Current price implies 7x 2027 earnings. Our Neutral target of RMB 1.65 million sits 9% below the current price. With earnings due in two days, there is no cost to waiting. |
-| Already holding, cost below RMB 1.2 million | Maintain 100%, no addition | Large unrealised gains mean any sale would trigger taxes and forfeit optionality. We are not adding, however, because the risk-reward has reversed |
-| Already holding, cost above RMB 2 million | Cut to 50% | Asymmetric risk-reward: neutral -9%, bear case -52%. Cut exposure first; hold half the position into earnings |
+| Zero position | 0% | Current price implies 7x 2027 earnings. Our Neutral target of KRW 1.65 million sits 9% below the current price. With earnings due in two days, there is no cost to waiting. |
+| Already holding, cost below KRW 1.2 million | Maintain 100%, no addition | Large unrealised gains mean any sale would trigger taxes and forfeit optionality. We are not adding, however, because the risk-reward has reversed |
+| Already holding, cost above KRW 2 million | Cut to 50% | Asymmetric risk-reward: neutral -9%, bear case -52%. Cut exposure first; hold half the position into earnings |
 | Trading below KRW 1.65 million, with the financial case not yet disproven | Build 1/3 position | 6x in 2027, 10% margin of safety; odds turn positive at 1.4 million |
-| Share price below RMB 1.4 million | Raise to 1/2 position | 5x upside in 2027; downside case now only -37%, expected value turns positive |
+| Share price below KRW 1.4 million | Raise to 1/2 position | 5x upside in 2027; downside case now only -37%, expected value turns positive |
 | Contract prices fall MoM for a second straight month | Cut to 0 | First hard signal of a cycle reversal; historically, declines have accelerated once confirmed |
 | Samsung HBM share disclosed at >35% | Cut to 0–1/3 | Valuation multiple de-rates from 6x to 4x |
 

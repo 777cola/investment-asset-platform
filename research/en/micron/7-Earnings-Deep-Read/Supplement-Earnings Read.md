@@ -29,7 +29,7 @@ Financial data is sourced from Micron's FY26Q3 earnings release and conference c
 | Cloud storage CMBU | 13,770 | +307% | — | Enterprise SSD, cloud NAND |
 | Mobile and Client MCBU | 11,520 | +254% | 24% → 87% | DRAM/NAND for smartphones and PCs |
 | Automotive and Embedded AEBU | 4,630 | +311% | 26% → 79% | Automotive-grade, industrial, embedded |
-| Total | 41,420 | +346% | — | The RMB 36 million gap versus total revenue reflects rounding |
+| Total | 41,420 | +346% | — | The USD 36 million gap versus total revenue reflects rounding |
 
 > Data source: Micron FY26Q3 earnings release and conference call. Gross margin changes are on the segment basis disclosed by management.
 
@@ -53,16 +53,16 @@ Financial data is sourced from Micron's FY26Q3 earnings release and conference c
 | Gross margin | 58.9% | 45.2% | 84.9% (Q3 single quarter) |
 | Net margin | 46% | 28% | 68% (Q3 single quarter) |
 | Capex / revenue | approx. 25% | approx. 35% | 17% (Q3 single quarter; to recover in FY27) |
-| Next fiscal year | FY19 revenue -23%, net profit -55% | FY23 revenue -50%, net loss of RMB 5.8 billion | Unknown |
+| Next fiscal year | FY19 revenue -23%, net profit -55% | FY23 revenue -50%, net loss of USD 5.8 billion | Unknown |
 | Maximum drawdown from the peak share price | approx. -40% | approx. -50% | Unknown |
 
 > Historical data is annual, based on Micron's financial reports by year; media retrospectives draw on 21st Century Business Herald and Nasdaq coverage of FY22/FY23. FY2026E is approximated as Q1–Q3 actuals plus the midpoint of Q4 guidance. Stock price drawdown is estimated from the earnings-season high to the subsequent trough.
 
 ## Tier-one revenue structure: flat volumes, rising prices, all four segments up together
 
-Total revenue RMB 41.456 billion, +345.7% YoY and +73.8% QoQ — a fifth consecutive record quarter and RMB 7.9 billion above the top end of guidance (RMB 33.57 billion ± 0.75 billion). Consensus ahead of the print was roughly RMB 35.69 billion, so the actual beat by 16%.
+Total revenue USD 41.456 billion, +345.7% YoY and +73.8% QoQ — a fifth consecutive record quarter and USD 7.9 billion above the top end of guidance (USD 33.57 billion ± 0.75 billion). Consensus ahead of the print was roughly USD 35.69 billion, so the actual beat by 16%.
 
-By product: DRAM revenue RMB 31.3 billion, 76% of total, +343% YoY and +67% QoQ; NAND revenue RMB 9.9 billion, 24% of total, +361% YoY. DRAM bit shipments rose only low single digits QoQ, with ASP up just over 60%; NAND bits rose mid single digits, with ASP up about 85%. At unchanged prices, revenue this quarter would have been only about RMB 26 billion — the extra RMB 15 billion is entirely price.
+By product: DRAM revenue USD 31.3 billion, 76% of total, +343% YoY and +67% QoQ; NAND revenue USD 9.9 billion, 24% of total, +361% YoY. DRAM bit shipments rose only low single digits QoQ, with ASP up just over 60%; NAND bits rose mid single digits, with ASP up about 85%. At unchanged prices, revenue this quarter would have been only about USD 26 billion — the extra USD 15 billion is entirely price.
 
 One mix signal merits separate note: data-center NAND bit shipments rose 28% QoQ with ASP up 42% QoQ, and global enterprise SSD share climbed to second place in the industry. NAND here is rising on both volume and price — higher quality than DRAM's pure price gain.
 
@@ -80,25 +80,25 @@ A simple stress test: if ASPs return to 2025 levels in 2027 (about 45%–50% of 
 
 Revenue growth fully diluted operating expenses. A gross margin of 84.9% and an operating margin near 75% mean sales, R&D and G&A combined account for only about 10% of revenue—in a normal year that ratio is 25%–30%. This is not better cost control; it is a bigger denominator.
 
-Down to net income: GAAP net income of RMB 28.24 billion, a net margin of 68%; Non-GAAP of RMB 28.86 billion, EPS of USD 25.11. GAAP and Non-GAAP differ by only 2.2% (USD 620 million), the gap being stock-based compensation and restructuring charges. That gap is very clean for a tech company—at many semiconductor companies it runs 10%–20%.
+Down to net income: GAAP net income of USD 28.24 billion, a net margin of 68%; Non-GAAP of USD 28.86 billion, EPS of USD 25.11. GAAP and Non-GAAP differ by only 2.2% (USD 620 million), the gap being stock-based compensation and restructuring charges. That gap is very clean for a tech company—at many semiconductor companies it runs 10%–20%.
 
 The key watch item is not the tax rate or expenses but the 68% net margin itself. The storage industry's historical peak net margin was about 35% in the 2018 cycle and about 25% in the 2022 cycle. At 68%, the margin is an extreme with no historical reference point; it can only be explained by supply gap plus pricing power, not by operating capability.
 
-One more layer: net income contains no large non-operating gains. Interest income rose on USD 30.2 billion of cash, but it is a rounding error against RMB 28.2 billion of net income; there were no asset disposals, no investment gains and no tax rebates. These are statements with clean profit sources and fragile sources.
+One more layer: net income contains no large non-operating gains. Interest income rose on USD 30.2 billion of cash, but it is a rounding error against USD 28.2 billion of net income; there were no asset disposals, no investment gains and no tax rebates. These are statements with clean profit sources and fragile sources.
 
-## Layer four: cash flow and balance sheet — free cash flow of RMB 18.3 billion, albeit at a discount
+## Layer four: cash flow and balance sheet — free cash flow of USD 18.3 billion, albeit at a discount
 
-Operating cash flow of RMB 25.39 billion (RMB 11.9 billion last quarter, RMB 4.61 billion a year earlier), less net capex of RMB 7.084 billion, gives adjusted free cash flow of RMB 18.304 billion — a single-quarter record. Cash and investments RMB 30.2 billion; liquidity RMB 32.2 billion.
+Operating cash flow of USD 25.39 billion (USD 11.9 billion last quarter, USD 4.61 billion a year earlier), less net capex of USD 7.084 billion, gives adjusted free cash flow of USD 18.304 billion — a single-quarter record. Cash and investments USD 30.2 billion; liquidity USD 32.2 billion.
 
-One cross-statement tie-out needs explaining: net profit of RMB 28.24 billion against operating cash flow of RMB 25.39 billion, a ratio of 0.90x. The gap reflects working-capital absorption — revenue up 74% QoQ, with receivables and inventory expanding in step. That is normal in a high-growth phase, not a fraud signal. Nor does it warrant a "high-quality cash flow" verdict; the real test is the next down quarter: when revenue falls 40%, does inventory turn into impairments?
+One cross-statement tie-out needs explaining: net profit of USD 28.24 billion against operating cash flow of USD 25.39 billion, a ratio of 0.90x. The gap reflects working-capital absorption — revenue up 74% QoQ, with receivables and inventory expanding in step. That is normal in a high-growth phase, not a fraud signal. Nor does it warrant a "high-quality cash flow" verdict; the real test is the next down quarter: when revenue falls 40%, does inventory turn into impairments?
 
-Another item easily misread: 16 SCA long-term contracts bring roughly USD 22 billion of customer cash deposits and financial commitments. On the balance sheet this sits as contract liabilities — not current revenue, and not free cash flow. It means customers have locked in supply with real money, not that the company earned an extra RMB 22 billion.
+Another item easily misread: 16 SCA long-term contracts bring roughly USD 22 billion of customer cash deposits and financial commitments. On the balance sheet this sits as contract liabilities — not current revenue, and not free cash flow. It means customers have locked in supply with real money, not that the company earned an extra USD 22 billion.
 
 ## Put this quarter in historical context: comparing three peaks
 
 Set FY26 against the prior two peaks and an uncomfortable fact emerges: margins this cycle are more than 1.5x the historical extreme. At the FY18 peak, gross margin was 58.9% and net margin 46%; at the FY22 peak, 45.2% and 28%; in FY26Q3, 84.9% and 68%. The higher the margin, the larger the absolute magnitude of the reversion.
 
-The last cycle's outcome is well documented: FY19 revenue -23%, net profit -55%; in FY23 revenue halved from RMB 30.8 billion to RMB 15.5 billion with a net loss of RMB 5.8 billion, and the stock fell about 50% from its peak. This cycle starts from a higher base with more cash (net cash RMB 30.2 billion), so the probability that "the company doesn't survive" is very low, but the probability of "the stock halving" is no lower.
+The last cycle's outcome is well documented: FY19 revenue -23%, net profit -55%; in FY23 revenue halved from USD 30.8 billion to USD 15.5 billion with a net loss of USD 5.8 billion, and the stock fell about 50% from its peak. This cycle starts from a higher base with more cash (net cash USD 30.2 billion), so the probability that "the company doesn't survive" is very low, but the probability of "the stock halving" is no lower.
 
 The one difference is the SCA long-term contract. Neither of the prior two peaks had contractual protection; this cycle has 20% of revenue locked up under a five-year contract. That is the only reason Micron may fall less this time than history suggests, and the only reason holders have to wait.
 
@@ -106,9 +106,9 @@ The one difference is the SCA long-term contract. Neither of the prior two peaks
 
 - Has gross margin peaked? Q4 guidance of 86% implies only +1pct QoQ, and any sequential decline in 2027 would be the first hard signal that this cycle is topping out
 
-- SCA coverage: currently about 20% (RMB 100 billion minimum revenue ÷ five years ≈ RMB 20 billion a year, against FY26 revenue of RMB 129 billion). Reaching 50% is what determines whether the valuation can re-rate from 6.5x to 10x
+- SCA coverage: currently about 20% (USD 100 billion minimum revenue ÷ five years ≈ USD 20 billion a year, against FY26 revenue of USD 129 billion). Reaching 50% is what determines whether the valuation can re-rate from 6.5x to 10x
 
-- Capex cadence: RMB 27 billion in FY26, over RMB 40 billion in FY27. If all three expand capacity sharply at the same time in 2027, depreciation and supply will hit together in 2028
+- Capex cadence: USD 27 billion in FY26, over USD 40 billion in FY27. If all three expand capacity sharply at the same time in 2027, depreciation and supply will hit together in 2028
 
 ## Sources
 

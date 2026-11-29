@@ -26,12 +26,12 @@ The report has 12 chapters: overview, industry, business model, financials, mana
 
 | Segment | Valuation methodology | Implied value (USD trillion) | Explanation |
 |---|---|---|---|
-| Search and other advertising | 2026E EBIT of about RMB 147 billion × 15x | 2.2 | Mature cash cow, 12% growth |
+| Search and other advertising | 2026E EBIT of about USD 147 billion × 15x | 2.2 | Mature cash cow, 12% growth |
 | YouTube ads | Merged into the services segment | (already included above) | Do not break out separately |
-| Google Cloud | 2027E revenue RMB 195 billion × 25% margin × 25x | 1.0 | High growth, deserving a growth premium |
-| Other bets (Waymo, etc.) | Count as zero | 0.0 | Annual loss exceeds RMB 8 billion; option value overlooked |
-| Net cash | RMB 265.1 billion cash − RMB 125.1 billion debt | +0.14 | Accounting basis |
-| Total | — | 3.34 | Against a current market cap of RMB 3.42 trillion, a 2% discount |
+| Google Cloud | 2027E revenue USD 195 billion × 25% margin × 25x | 1.0 | High growth, deserving a growth premium |
+| Other bets (Waymo, etc.) | Count as zero | 0.0 | Annual loss exceeds USD 8 billion; option value overlooked |
+| Net cash | USD 265.1 billion cash − USD 125.1 billion debt | +0.14 | Accounting basis |
+| Total | — | 3.34 | Against a current market cap of USD 3.42 trillion, a 2% discount |
 
 > Segment valuation is indicative only: EBIT is annualised from segment operating profit. For search advertising, EBIT approximates Google Services operating profit less Cloud and Other. The 15x/25x multiples are set for this report, benchmarked against peers and historical ranges.
 
@@ -65,11 +65,11 @@ One revenue item is easily overlooked: external sales of TPU systems are booked 
 
 ## Chapter 4 Financial Analysis
 
-Income statement: revenue RMB 127.58 billion (+25%), operating profit RMB 40.58 billion (+30%), operating margin 31.8% (+1.3pct). Net profit of RMB 26.17 billion (-25%) is accounting noise: fair value on equity securities swung from +RMB 8.6 billion to -RMB 8.7 billion, a RMB 17.3 billion round trip. Excluding it, EPS was USD 2.67, up YoY.
+Income statement: revenue USD 127.58 billion (+25%), operating profit USD 40.58 billion (+30%), operating margin 31.8% (+1.3pct). Net profit of USD 26.17 billion (-25%) is accounting noise: fair value on equity securities swung from +USD 8.6 billion to -USD 8.7 billion, a USD 17.3 billion round trip. Excluding it, EPS was USD 2.67, up YoY.
 
-Cash flow: operating cash flow RMB 42.29 billion (-12.6%), capex RMB 51.36 billion (+114%), free cash flow -RMB 9.07 billion (versus +RMB 24.46 billion last year). FCF over the past 12 months is down to RMB 19.7 billion, a 0.6% yield on the RMB 3.42 trillion market cap. Balance sheet: cash and securities RMB 265.1 billion, long-term debt RMB 125.1 billion, net cash RMB 140 billion—no near-term risk, but the direction is weakening.
+Cash flow: operating cash flow USD 42.29 billion (-12.6%), capex USD 51.36 billion (+114%), free cash flow -USD 9.07 billion (versus +USD 24.46 billion last year). FCF over the past 12 months is down to USD 19.7 billion, a 0.6% yield on the USD 3.42 trillion market cap. Balance sheet: cash and securities USD 265.1 billion, long-term debt USD 125.1 billion, net cash USD 140 billion—no near-term risk, but the direction is weakening.
 
-Return on capital is strong. Annualised operating profit of about RMB 160 billion, roughly RMB 125 billion after tax, on invested capital of RMB 600–700 billion, puts ROIC at 18%–20%, well above the 8%–9% weighted cost of capital. Capital allocation over the past decade has been effective. The risk is at the margin: if the incremental RMB 200 billion earns only a 15% pre-tax return, it will dilute overall ROIC.
+Return on capital is strong. Annualised operating profit of about USD 160 billion, roughly USD 125 billion after tax, on invested capital of USD 600–700 billion, puts ROIC at 18%–20%, well above the 8%–9% weighted cost of capital. Capital allocation over the past decade has been effective. The risk is at the margin: if the incremental USD 200 billion earns only a 15% pre-tax return, it will dilute overall ROIC.
 
 ## Chapter 5 Management
 
@@ -97,11 +97,11 @@ The most dangerous challenger is not a big tech company but OpenAI, which has ca
 
 One easily overlooked player: Apple. Google pays Apple tens of billions of dollars a year for the default search slot — a cost that is also part of its moat. If renewal terms deteriorate in 2027 (a price hike or opening the slot to multi-party bidding), Alphabet's traffic cost and gateway stability would both suffer. This is the line to watch most closely in the "competition" chapter.
 
-Meta offers the contrast: all of its AI investment is for internal use; Q3 capex was RMB 33.94 billion and free cash flow was -RMB 2.12 billion, with no external cloud business. For the same money, Meta can only monetize through advertising ROI, while Alphabet can charge directly through cloud. That is the difference between having a second growth curve and not.
+Meta offers the contrast: all of its AI investment is for internal use; Q3 capex was USD 33.94 billion and free cash flow was -USD 2.12 billion, with no external cloud business. For the same money, Meta can only monetize through advertising ROI, while Alphabet can charge directly through cloud. That is the difference between having a second growth curve and not.
 
 ## Chapter 8 Risk factors
 
-- Depreciation risk (high probability): Depreciation doubles to over RMB 50 billion in 2027; operating margin falls from 32% to 30% (bear case 26%).
+- Depreciation risk (high probability): Depreciation doubles to over USD 50 billion in 2027; operating margin falls from 32% to 30% (bear case 26%).
 
 - Cloud growth risk (low probability, high impact): Cloud growth drops below 30% while capex stays flat, leaving purchased compute unsold.
 
@@ -117,17 +117,17 @@ The risks amplify one another. Worst chain: AI demand disappoints → cloud grow
 
 ## Chapter 9 Earnings Forecast
 
-2026E revenue RMB 495 billion (+24%), operating profit RMB 158 billion (31.9% margin), adjusted EPS USD 11.0, capex RMB 200 billion and free cash flow of about -RMB 5 billion. 2027E revenue RMB 605 billion (+22%), operating profit RMB 181 billion (29.9% margin), adjusted EPS USD 14.0 and free cash flow of about +RMB 10 billion.
+2026E revenue USD 495 billion (+24%), operating profit USD 158 billion (31.9% margin), adjusted EPS USD 11.0, capex USD 200 billion and free cash flow of about -USD 5 billion. 2027E revenue USD 605 billion (+22%), operating profit USD 181 billion (29.9% margin), adjusted EPS USD 14.0 and free cash flow of about +USD 10 billion.
 
 Three key assumptions: 1) cloud +100% in 2026 and +55% in 2027; 2) advertising +11% in 2026 and +9% in 2027; 3) depreciation as a share of revenue rising from about 5% in 2026 to about 9% in 2027. The third is the most certain (mathematics), the first the least (demand), and the second sits in between. The first is the biggest source of forecast error: every 10-percentage-point difference in cloud growth moves 2027 EPS by about USD 0.8.
 
 Sensitivity: every 10-percentage-point difference in cloud growth moves 2027 EPS by about USD 0.8; every 2-percentage-point difference in operating margin moves EPS by about USD 1.1; every one-year extension of depreciation lives moves EPS by about USD 0.6. Operating margin has the largest impact of the three variables and depreciation largely determines it — so "depreciation" alone explains almost all of the forecast error.
 
-Capex is the most critical assumption for 2027: I assume RMB 230 billion (+15% YoY); if management truly "significantly increases" it to RMB 260 billion, free cash flow swings from +RMB 10 billion to -RMB 20 billion, the valuation must be recalculated as an "asset-heavy utility" and the target price cut to below 300.
+Capex is the most critical assumption for 2027: I assume USD 230 billion (+15% YoY); if management truly "significantly increases" it to USD 260 billion, free cash flow swings from +USD 10 billion to -USD 20 billion, the valuation must be recalculated as an "asset-heavy utility" and the target price cut to below 300.
 
 ## Chapter 10 Valuation
 
-The two methods validate each other. ① Sum-of-the-parts: search advertising RMB 2.2 trillion (15x EBIT) + cloud RMB 1.0 trillion (25x 2027 EBIT) + net cash RMB 0.14 trillion = RMB 3.34 trillion, a 2% discount to the current market cap of RMB 3.42 trillion. ② Multiple valuation: 2026E adjusted EPS of USD 11.0, current price implies 25.4x P/E; 21x EV/EBIT. Both point to "fair, not cheap."
+The two methods validate each other. ① Sum-of-the-parts: search advertising USD 2.2 trillion (15x EBIT) + cloud USD 1.0 trillion (25x 2027 EBIT) + net cash USD 0.14 trillion = USD 3.34 trillion, a 2% discount to the current market cap of USD 3.42 trillion. ② Multiple valuation: 2026E adjusted EPS of USD 11.0, current price implies 25.4x P/E; 21x EV/EBIT. Both point to "fair, not cheap."
 
 Target price USD 350 = 2027E EPS 14.0 × 25x. Why 25x rather than 20x? Cloud's share is rising and margins are climbing, so the growth premium is not yet exhausted. Why not 30x? After the shift to heavy assets, the market will no longer award light-asset multiples. 25x is the balance point between these two forces.
 

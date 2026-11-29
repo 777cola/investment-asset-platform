@@ -6,7 +6,7 @@
 
 ## Notes
 
-Data sources: Microsoft FY2026Q4 earnings release and press release (after market close on 2026/07/29); earnings call transcript (2026/07/29); Shanghai Securities News (2026/07/30); Zhitong Finance (2026/07/30); Citi and Goldman Sachs target prices (2026/07/30–31); stockanalysis.com; batchdata share price (2026/07/31). Calculations: FY2026 net income = 34,500 ÷ 25.8 = RMB 133.7 billion (back-solved); operating cash flow = 670 + 1,159 = RMB 182.9 billion (back-solved); operating income = 3,310 × 45% ≈ RMB 149.0 billion (rough estimate); EPS = 1,337 ÷ 74.3 = 18.0; P/B = 34,500 ÷ 3,400 = 10.1; P/S = 34,500 ÷ 3,310 = 10.4; FY2027 free cash flow = 2,195 − 1,750 = RMB 44.5 billion (operating cash flow roughly estimated at +20%); payoff ratio = (564−464.72) ÷ (464.72−400) = 1.53. FY2024/FY2025 figures are on a reported basis.
+Data sources: Microsoft FY2026Q4 earnings release and press release (after market close on 2026/07/29); earnings call transcript (2026/07/29); Shanghai Securities News (2026/07/30); Zhitong Finance (2026/07/30); Citi and Goldman Sachs target prices (2026/07/30–31); stockanalysis.com; batchdata share price (2026/07/31). Calculations: FY2026 net income = 34,500 ÷ 25.8 = USD 133.7 billion (back-solved); operating cash flow = 670 + 1,159 = USD 182.9 billion (back-solved); operating income = 3,310 × 45% ≈ USD 149.0 billion (rough estimate); EPS = 1,337 ÷ 74.3 = 18.0; P/B = 34,500 ÷ 3,400 = 10.1; P/S = 34,500 ÷ 3,310 = 10.4; FY2027 free cash flow = 2,195 − 1,750 = USD 44.5 billion (operating cash flow roughly estimated at +20%); payoff ratio = (564−464.72) ÷ (464.72−400) = 1.53. FY2024/FY2025 figures are on a reported basis.
 
 ## Financial summary (USD million, except per-share data)
 
@@ -20,7 +20,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 | Capital expenditure (cash) | 44,477 | 64,551 | 115,900 | +79.6% |
 | Free cash flow | 74,071 | 71,611 | 67,000 | -6.4% |
 
-> FY2024 and FY2025 come from public filings. FY2026 revenue of RMB 331.0 billion, free cash flow of RMB 67.0 billion and cash capex of RMB 115.9 billion are taken from company disclosures. Three figures are estimates: net profit of RMB 133.7 billion, derived from a 25.8x P/E and a market cap of RMB 3.45 trillion; operating profit of RMB 149.0 billion, assuming a 45% operating margin; and operating cash flow of RMB 182.9 billion, derived from free cash flow plus capex. EPS is calculated on a diluted 7.43 billion shares.
+> FY2024 and FY2025 come from public filings. FY2026 revenue of USD 331.0 billion, free cash flow of USD 67.0 billion and cash capex of USD 115.9 billion are taken from company disclosures. Three figures are estimates: net profit of USD 133.7 billion, derived from a 25.8x P/E and a market cap of USD 3.45 trillion; operating profit of USD 149.0 billion, assuming a 45% operating margin; and operating cash flow of USD 182.9 billion, derived from free cash flow plus capex. EPS is calculated on a diluted 7.43 billion shares.
 
 ## Earnings forecast (report assumptions, USD million)
 
@@ -30,7 +30,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 | Operating profit | 149,000 | 170,000 | 197,000 | Operating margin 44.6%→45.0% |
 | Net profit | 133,700 | 150,000 | 174,500 | Effective tax rate back to 19% |
 | Diluted EPS (USD) | 18.0 | 20.2 | 23.5 | Share capital essentially unchanged |
-| Capital expenditure (cash) | 115,900 | 175,000 | 185,000 | FY2027 company guidance RMB 175 billion |
+| Capital expenditure (cash) | 115,900 | 175,000 | 185,000 | FY2027 company guidance USD 175 billion |
 | Free cash flow | 67,000 | 44,500 | 70,000 | Trough in FY2027, with recovery in FY2028 once depreciation peaks |
 
 > For FY2026A, revenue, capex and free cash flow are company-disclosed; all other figures are derived. Forecasts reflect my own assumptions, not company guidance or sell-side consensus.
@@ -81,15 +81,15 @@ To the customer, Microsoft sells "the choice you won't be blamed for": a CIO who
 
 ## Chapter 4 Financial Analysis
 
-FY2026Q4: revenue RMB 90.01 billion (+17.8%), gross profit RMB 60.49 billion (gross margin 67.2%, -1.4pct), operating profit RMB 40.6 billion (margin 45.1%), net income RMB 35.77 billion (+31.3%, including a RMB 3.2 billion gain on the Anthropic investment), diluted EPS USD 4.81. Excluding one-off gains, net income grew about +21% YoY.
+FY2026Q4: revenue USD 90.01 billion (+17.8%), gross profit USD 60.49 billion (gross margin 67.2%, -1.4pct), operating profit USD 40.6 billion (margin 45.1%), net income USD 35.77 billion (+31.3%, including a USD 3.2 billion gain on the Anthropic investment), diluted EPS USD 4.81. Excluding one-off gains, net income grew about +21% YoY.
 
-Cash generation is strong but capital intensity is rising. Operating cash flow RMB 55.4 billion (+30%), cash capex RMB 35.76 billion, free cash flow RMB 19.6 billion (-23%). Full-year operating cash flow RMB 182.9 billion, capex RMB 115.9 billion, free cash flow RMB 67 billion, yield 1.94%. Operating cash flow covers net income 1.55x, pointing to high earnings quality; capex/operating cash flow, however, reached 74% in the quarter and 63% for the full year — the only one of the seven hard metrics it fails.
+Cash generation is strong but capital intensity is rising. Operating cash flow USD 55.4 billion (+30%), cash capex USD 35.76 billion, free cash flow USD 19.6 billion (-23%). Full-year operating cash flow USD 182.9 billion, capex USD 115.9 billion, free cash flow USD 67 billion, yield 1.94%. Operating cash flow covers net income 1.55x, pointing to high earnings quality; capex/operating cash flow, however, reached 74% in the quarter and 63% for the full year — the only one of the seven hard metrics it fails.
 
-Two quality issues weigh on the print. The effective tax rate of 17% sits below the statutory 21% and is unsustainable. Depreciation lives were extended from 15 to 25 years, which by rough calculation cuts annual depreciation by RMB 4–5 billion, or about USD 0.5 of EPS; the company did not quantify it.
+Two quality issues weigh on the print. The effective tax rate of 17% sits below the statutory 21% and is unsustainable. Depreciation lives were extended from 15 to 25 years, which by rough calculation cuts annual depreciation by USD 4–5 billion, or about USD 0.5 of EPS; the company did not quantify it.
 
 Segment margins: Intelligent Cloud about 40%, Productivity and Business Processes about 55%, Personal Computing about 30%. The mix is shifting toward Intelligent Cloud, diluting the overall margin — a long-term trend, not quarterly noise.
 
-Shareholder returns are funded from operating cash flow, but the capex step-up changes the arithmetic. FY2026 shareholder returns RMB 43 billion against capex of RMB 115.9 billion, with operating cash flow covering the gap. If FY2027 capex does reach RMB 175 billion, free cash flow will fall to RMB 44.5 billion, squeezing room for dividends and buybacks — a layer that must be factored into valuation.
+Shareholder returns are funded from operating cash flow, but the capex step-up changes the arithmetic. FY2026 shareholder returns USD 43 billion against capex of USD 115.9 billion, with operating cash flow covering the gap. If FY2027 capex does reach USD 175 billion, free cash flow will fall to USD 44.5 billion, squeezing room for dividends and buybacks — a layer that must be factored into valuation.
 
 ## Chapter 5 Management
 
@@ -105,7 +105,7 @@ On incentives, Nadella's pay is almost entirely stock, tied to three-year shareh
 
 - Azure supply unlock: Faster capacity onboarding and higher GPU utilisation lifted Azure growth from 40% to 43%, with guidance of 45% for next quarter (constant currency).
 
-- Order book conversion: RPO of RMB 678 billion, up 84% YoY; 30% will be recognised within 12 months, implying roughly USD 203.4 billion of revenue over the next four quarters (rough calculation); still up 25% excluding OpenAI.
+- Order book conversion: RPO of USD 678 billion, up 84% YoY; 30% will be recognised within 12 months, implying roughly USD 203.4 billion of revenue over the next four quarters (rough calculation); still up 25% excluding OpenAI.
 
 - Copilot penetration: 30 million seats (20 million last quarter), roughly 7.5% penetration of the more than 400 million M365 seats (rough calculation), or about USD 10.8 billion annualised at list price.
 
@@ -127,7 +127,7 @@ Share data: Azure holds about 25% of global cloud share (rough estimate), AWS ab
 
 ## Chapter 8 Risk factors
 
-- Capex mismatch: RMB 290 billion invested over two years against a 5–8 year asset payback period and RPO weighted duration of 2.3 years — a maturity mismatch.
+- Capex mismatch: USD 290 billion invested over two years against a 5–8 year asset payback period and RPO weighted duration of 2.3 years — a maturity mismatch.
 
 - AI demand peaking: if demand growth slows to 15% in 2028, capacity sits idle and operating margin could compress to 38%.
 
@@ -145,13 +145,13 @@ FX: about one-third of revenue comes from outside the US, and a stronger dollar 
 
 ## Chapter 9 Earnings Forecast
 
-FY2027E: revenue RMB 381 billion (+15%), operating profit RMB 170 billion (44.6% margin, 0.5 pt depreciation drag), net income RMB 150 billion, EPS USD 20.2; capex RMB 175 billion, operating cash flow c.RMB 219.5 billion (+20%), free cash flow falling to RMB 44.5 billion (trough).
+FY2027E: revenue USD 381 billion (+15%), operating profit USD 170 billion (44.6% margin, 0.5 pt depreciation drag), net income USD 150 billion, EPS USD 20.2; capex USD 175 billion, operating cash flow c.USD 219.5 billion (+20%), free cash flow falling to USD 44.5 billion (trough).
 
-FY2028E: revenue RMB 438 billion (+15%), operating profit RMB 197 billion (45.0% margin; depreciation peaks while costs dilute), net income RMB 174.5 billion, EPS USD 23.5; capex RMB 185 billion, free cash flow recovering to c.RMB 70 billion.
+FY2028E: revenue USD 438 billion (+15%), operating profit USD 197 billion (45.0% margin; depreciation peaks while costs dilute), net income USD 174.5 billion, EPS USD 23.5; capex USD 185 billion, free cash flow recovering to c.USD 70 billion.
 
 Three assumptions underpin this: Azure growth holds above 35% in FY2027 before easing to 28%–30% in FY2028; the effective tax rate normalises to 19% from 17%; and the share count is broadly unchanged as buybacks offset option dilution. A deviation in any one moves EPS by about 10%.
 
-Azure growth drives the outcome. At 20% rather than 28% in FY2028, revenue is about RMB 30 billion lower and EPS falls to around USD 21 — the bear case. Valuation is highly sensitive to Azure growth.
+Azure growth drives the outcome. At 20% rather than 28% in FY2028, revenue is about USD 30 billion lower and EPS falls to around USD 21 — the bear case. Valuation is highly sensitive to Azure growth.
 
 ## Chapter 10 Valuation
 
@@ -179,7 +179,7 @@ Tracking cadence: update three numbers after each quarterly report — Azure gro
 
 ## Chapter 12 Appendix
 
-Basis of presentation: financials are GAAP. Capex is finance-lease-inclusive unless stated otherwise (RMB 41.0 billion for the quarter); on a cash basis it is RMB 35.76 billion (operating cash flow of RMB 55.4 billion less free cash flow of RMB 19.64 billion). Free cash flow is company-defined. Market cap uses USD 464.72 × about 7.42 billion shares (share count derived as market cap ÷ share price).
+Basis of presentation: financials are GAAP. Capex is finance-lease-inclusive unless stated otherwise (USD 41.0 billion for the quarter); on a cash basis it is USD 35.76 billion (operating cash flow of USD 55.4 billion less free cash flow of USD 19.64 billion). Free cash flow is company-defined. Market cap uses USD 464.72 × about 7.42 billion shares (share count derived as market cap ÷ share price).
 
 Sources: Microsoft FY2026Q4 earnings release and earnings call (2026/07/29); Shanghai Securities News, "Microsoft, Major Changes! Shares Already Up Sharply After Hours!" (2026/07/30); Zhitong Caijing conference call transcript (2026/07/30); Citi (USD 600) and Goldman Sachs (USD 640) price targets (2026/07/30–31); stockanalysis.com/stocks/msft/financials/; batchdata share price data (2026/07/31 close USD 464.72, +3.02%, 52-week high 492.02, -5.6% from the high).
 

@@ -16,9 +16,9 @@ The framework sets seven metric thresholds: 10-year ROE>8%, 5-year cumulative FC
 | ② 5-year cumulative free cash flow | Not yet a positive: 2026H1 operating cash flow was just RMB 311 million, with inventory build-up and capex absorbing most of it | >0 | However |
 | ③ Interest coverage (EBIT/interest) | Virtually no interest-bearing debt, with negligible interest expense | >2x | Pass (N/A counts as pass) |
 | ④ Long-term gross margin | 55.25% (2026H1), 55.15% (full-year 2025) | >15% | Through |
-| ⑤ Operating cash flow/net profit | 0.13（3.11 / 23.11） | >0.7 | However |
+| ⑤ Operating cash flow/net profit | 0.13 (3.11 / 23.11)  | >0.7 | However |
 | ⑥ Long-term net margin | 38.54% (2026H1), 31.7% (2025), negative from 2020 to 2024 | >5% | Passed (in just two years) |
-| ⑦ 5-year share count dilution | Approximately 417 million shares → 628 million shares, +50.6% (10-for-4.9 bonus issue + equity incentive) | <20% | However (non-cash dilution) |
+| ⑦ 5-year share count dilution | approx. 417 million shares → 628 million shares, +50.6% (10-for-4.9 bonus issue + equity incentive) | <20% | However (non-cash dilution) |
 
 > Data sources: 2026 interim report, 2025 annual report, 2026 restricted stock incentive plan (draft). ROE is calculated on period-end net assets: 2025 20.59/118.36, 2026H1 23.11/135.55; net margin 2025 = 20.59/64.97. Thresholds are fixed values of this framework, not industry standards.
 

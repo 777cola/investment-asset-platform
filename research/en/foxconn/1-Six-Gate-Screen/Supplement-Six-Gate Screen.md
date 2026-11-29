@@ -28,7 +28,7 @@ Hon Hai's model has not changed in thirty years: buy materials for brand owners,
 
 The 2 points are deducted on the demand side. Cloud and networking products were already Hon Hai's largest segment in Q2 2026, at more than 40% of revenue (roughly estimated on the earnings-call basis), with orders coming from the capex of five North American CSPs. This variable is not in Hon Hai's financials; it shifts quarter to quarter only in customers' guidance. Understanding the business does not mean accurately sizing how much of it will remain next year.
 
-## Stage two: a good business — RMB 2.4 of profit per RMB 100 of revenue
+## Stage two: a good business — TWD 2.4 of profit per TWD 100 of revenue
 
 2026Q2 breakdown: revenue TWD 2,525.9 billion, gross profit TWD 154.5 billion (6.12%), operating expenses TWD 59.7 billion, operating profit TWD 94.8 billion (3.75%), net profit attributable to shareholders TWD 59.97 billion (2.37%), EPS TWD 4.27. Every TWD 1 of revenue growth leaves just 2.4 cents behind. This is not operational mismanagement: the most expensive GPUs, HBM and high-capacity storage in the racks are customer-specified and booked at market prices, and the foundry merely handles them without ever taking ownership.
 
@@ -48,9 +48,9 @@ Three points deducted for how the money is spent. The payout ratio is about 55%,
 
 ## Gate 5: Margin of safety — paying 12.6x for peak-cycle earnings
 
-RMB 239.5 × about 14.06 billion shares ≈ TWD 3.37 trillion market cap. On 2026E EPS of RMB 19.06 the stock trades at 12.6x, and on 2027E EPS of RMB 22.5 at 10.6x, with PB around 1.5x. Foxconn's P/E has ranged roughly 8–15x over the past decade; at 12.6x it sits below the midpoint, so on an absolute basis it is not expensive — which is why it clears the fifth gate.
+TWD 239.5 × about 14.06 billion shares ≈ TWD 3.37 trillion market cap. On 2026E EPS of TWD 19.06 the stock trades at 12.6x, and on 2027E EPS of TWD 22.5 at 10.6x, with PB around 1.5x. Foxconn's P/E has ranged roughly 8–15x over the past decade; at 12.6x it sits below the midpoint, so on an absolute basis it is not expensive — which is why it clears the fifth gate.
 
-But "cheap" can be computed two ways. On normalized EPS: if cloud capex slows in 2027 and EPS falls back to RMB 15, RMB 239.5 implies 16x. On assets: 1.5x PB is only at the historical midpoint, not the bottom. In other words, the current price already discounts half of the "AI rack volumes keep ramping" story, leaving only half a margin of safety. Score 5, a marginal pass.
+But "cheap" can be computed two ways. On normalized EPS: if cloud capex slows in 2027 and EPS falls back to TWD 15, TWD 239.5 implies 16x. On assets: 1.5x PB is only at the historical midpoint, not the bottom. In other words, the current price already discounts half of the "AI rack volumes keep ramping" story, leaving only half a margin of safety. Score 5, a marginal pass.
 
 ## Gate 6: Discipline — the buy thesis is not in your hands
 

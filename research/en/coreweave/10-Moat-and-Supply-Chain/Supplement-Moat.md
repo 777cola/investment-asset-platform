@@ -25,7 +25,7 @@ The moat score is a subjective rating; see m04 and m05. Details are drawn from p
 
 | The company | Model | Capital structure | Customer concentration | Relative advantage |
 |---|---|---|---|---|
-| CoreWeave | GPU cloud rental | Debt RMB 46.87 billion, D/E 16.5 | The top two account for 54% | Delivery speed, NVIDIA priority supply |
+| CoreWeave | GPU cloud rental | Debt USD 46.87 billion, D/E 16.5 | The top two account for 54% | Delivery speed, NVIDIA priority supply |
 | Nebius | GPU cloud + in-house cloud platform | Lighter leverage, ample cash | More dispersed | Proprietary software stack, European market |
 | IREN | Mining farms pivot to AI data centers | Moderate leverage | More dispersed | Captive power and land |
 | Crusoe | Captive campuses + energy | Mainly private placements, unlisted | Relatively concentrated | Self-generated associated gas power, low cost |
@@ -45,7 +45,7 @@ At 4.6GW, CoreWeave's contracted power is the largest among global neoclouds and
 
 In an upcycle this structure is a moat, locking in scarce grid interconnection points first; in a downcycle it becomes a burden, paying fixed costs continuously for capacity that goes unused. Whether the cycle turns up or down depends on whether customers keep paying for committed volumes — precisely the part it controls least.
 
-## The real moat is "being able to borrow RMB 46.9 billion"
+## The real moat is "being able to borrow USD 46.9 billion"
 
 Of the six scores, only supply chain (6/10) carries real weight, and that advantage traces back to Nvidia's strategic investment. As for how it could borrow USD 46.873 billion and sign 4.6GW of power — that capital came from the capital markets, not from customers.
 

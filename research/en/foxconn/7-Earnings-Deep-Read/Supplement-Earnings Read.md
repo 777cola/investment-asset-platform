@@ -17,7 +17,7 @@ Basis: 2026Q2 revenue TWD 2,525.9 billion, gross margin 6.12%, operating margin 
 | Operating expenses | 56 | 55.3 | 59.7 | +6% |
 | Operating profit | 57 | 75.7 | 94.8 | +68% |
 | Net profit after tax (attributable to shareholders) | 44.4 | 49.9 | 60.0 | +35% |
-| EPS (RMB) | 3.19 | 3.56 | 4.27 | +34% |
+| EPS (TWD) | 3.19 | 3.56 | 4.27 | +34% |
 | Gross margin | 6.33% | 6.18% | 6.12% | -0.21pct |
 | Operating margin | 3.16% | 3.57% | 3.75% | +0.6pct |
 | Net margin | 2.48% | 2.36% | 2.37% | Roughly flat |
@@ -28,7 +28,7 @@ Basis: 2026Q2 revenue TWD 2,525.9 billion, gross margin 6.12%, operating margin 
 
 | Period | Revenue | YoY | Note |
 |---|---|---|---|
-| July 2026 | 946.5 | +54.19% | First time above RMB 900 billion in a single month |
+| July 2026 | 946.5 | +54.19% | First time above TWD 900 billion in a single month |
 | August 2026 | 921.8 | +51.98% | Highest in August over the years |
 | September 2026 | 1,158.6 | +38.42% | First single-month revenue above TWD 1 trillion, a first for Taiwan |
 | 2026Q3 total | 3,026.9 | +47.12% | Up 20.44% quarter over quarter |
@@ -64,9 +64,9 @@ Three specific drivers: ① GPUs and HBM are booked at market prices; 2026 DRAM 
 
 ## Layer 3: Costs and profit — the 0.6 percentage point saved
 
-Operating expenses were RMB 59.7 billion, up just 6% and equal to 2.36% of revenue (3.13% a year earlier). Revenue grew 41% against 6% expense growth — the inevitable outcome of running utilisation at full tilt, which diluted depreciation, G&A and R&D. Operating profit reached RMB 94.8 billion, +68% YoY, 27 percentage points ahead of revenue growth of +41%, and this was the sole driver.
+Operating expenses were TWD 59.7 billion, up just 6% and equal to 2.36% of revenue (3.13% a year earlier). Revenue grew 41% against 6% expense growth — the inevitable outcome of running utilisation at full tilt, which diluted depreciation, G&A and R&D. Operating profit reached TWD 94.8 billion, +68% YoY, 27 percentage points ahead of revenue growth of +41%, and this was the sole driver.
 
-That leverage, however, is nearly exhausted. The expense ratio has already fallen to 2.36%; a further 0.3pct of compression would add only RMB 7.6 billion pre-tax — equivalent to 12% of net profit. In other words, the expense line can still spring one small surprise, but it cannot underpin a re-rating. Gross margin remains the real variable.
+That leverage, however, is nearly exhausted. The expense ratio has already fallen to 2.36%; a further 0.3pct of compression would add only TWD 7.6 billion pre-tax — equivalent to 12% of net profit. In other words, the expense line can still spring one small surprise, but it cannot underpin a re-rating. Gross margin remains the real variable.
 
 ## Layer four: cash flow and balance sheet — growth is eating cash
 

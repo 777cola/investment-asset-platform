@@ -28,7 +28,7 @@ Moat scores in this report are assigned on a 10-point scale using public data: r
 | BYD | Sales 1.809 million units (-15.7%); exports 789,000 units (+70.5%) | approx. 18% | God's Eye (in-house + suppliers, lidar in parallel) | High: lower cost, directly capturing incremental market share |
 | Xiaomi Auto | Group market cap around HKD 700 billion; auto business scaling up | approx. 20% | In-house end-to-end + ecosystem synergy | Mid-to-high: targeting China's RMB 200,000–300,000 price band |
 | Waymo | 10 cities, 500,000 paid rides per week, fleet of about 3,000 vehicles | Not applicable (unlisted) | LiDAR + HD maps | Very high: racing toward the Robotaxi endgame |
-| Li Auto | Delivered about 95,000 vehicles in 2026Q1 at a 7.9% gross margin, with a net loss of RMB 2.3 billion | 7.9% (Q1)  | In-house development + EREV route | Low: limited overlap with the price band and market |
+| Li Auto | Delivered about 95,000 vehicles in 2026Q1 at a 7.9% gross margin, with a net loss of USD 2.3 billion | 7.9% (Q1)  | In-house development + EREV route | Low: limited overlap with the price band and market |
 | Toyota | Global annual sales of about 10 million vehicles | approx. 20% | Hybrids dominate; ADAS follows | Low: slower electrification shift, but highly stable cash flow |
 
 > BYD figures cover January–June 2026 sales and exports (CPCA/broker commentary); Xiaomi market cap is on a Hong Kong stock basis as of 2026/07/22; Waymo data as disclosed in March 2026; Li Auto figures from its Q1 2026 results; Toyota figures are approximate, on a fiscal 2025 basis.

@@ -6,7 +6,7 @@
 
 ## Notes
 
-Eight long-form articles draw on a single dataset: Amazon 2026Q3 earnings (2026/10/29), the earnings call transcript (2026/10/30), Alphabet and Microsoft 2026Q3 earnings, and batchdata daily bars (2026/11/06). Recurring figures (RMB 45.98 billion, 38.7%, RMB 77.26 billion, -RMB 42.4 billion, RMB 578.0 billion, 20.8x) all trace to these sources; derived values are flagged as such.
+Eight long-form articles draw on a single dataset: Amazon 2026Q3 earnings (2026/10/29), the earnings call transcript (2026/10/30), Alphabet and Microsoft 2026Q3 earnings, and batchdata daily bars (2026/11/06). Recurring figures (USD 45.98 billion, 38.7%, USD 77.26 billion, -USD 42.4 billion, USD 578.0 billion, 20.8x) all trace to these sources; derived values are flagged as such.
 
 ## Sources
 

@@ -15,7 +15,7 @@ Events and timing are drawn from company disclosures (the October 13, 2026 earni
 | 2026-07-15 | Q2 results: revenue c.EUR 9.33bn (derived), gross margin 54.0%, 86 new machines, China 14% | — (no daily data available) | Fundamentals confirmed |
 | 2026-08 | Market chatter suggests DUV licences for China could tighten further, though no formal document has been issued | — (no daily data available) | Policy noise |
 | 2026-09 | North American cloud providers raise 2026 capex; HBM shortage persists into 2027 | The sector strengthened broadly (qualitative) | Demand-side signals |
-| 2026-10-13 | Q3 results: revenue RMB 11.662 billion, gross margin 57.5%; full-year guidance raised to RMB 44–45 billion | Fell more than 2% cumulatively across the two sessions after the earnings release | Good news priced in |
+| 2026-10-13 | Q3 results: revenue EUR 11.662 billion, gross margin 57.5%; full-year guidance raised to EUR 44–45 billion | Fell more than 2% cumulatively across the two sessions after the earnings release | Good news priced in |
 | 2026-10-13 | ASML earnings call: 30% capacity growth in 2027–2028 still falls short; further expansion under review | Same as above (same day as the earnings release) | The real signal |
 | 2026-10-13 | Discloses a c.EUR 500 million gain on revaluation of its Mistral AI stake | Overlooked by the market | Noise (non-cash) |
 | 2026-10-16 | Close USD 1,641.52, -0.96%, -17.5% from the 52-week high | -0.96% on the day | Valuation digestion |
@@ -28,7 +28,7 @@ Customers are already discussing orders for 2029–2030. If that holds, the curr
 
 ## Why the best earnings report fails to lift the stock
 
-Three reasons. First, expectations were already stretched: the market looked for Q3 revenue of RMB 11–12 billion and a gross margin of 55%–57%, and the actual results landed at the top of that range — above consensus but within the frame. Second, part of the net profit beat came from a EUR 500 million revaluation gain, which institutions saw through immediately. Third, AI trades turned more volatile in October, and equipment stocks were sold off alongside them as "shadows of AI capex."
+Three reasons. First, expectations were already stretched: the market looked for Q3 revenue of EUR 11–12 billion and a gross margin of 55%–57%, and the actual results landed at the top of that range — above consensus but within the frame. Second, part of the net profit beat came from a EUR 500 million revaluation gain, which institutions saw through immediately. Third, AI trades turned more volatile in October, and equipment stocks were sold off alongside them as "shadows of AI capex."
 
 The deeper issue: the share price gains from 2025 through the first half of 2026 had already priced in "supply falling short of demand through 2028." The earnings report merely stated this more clearly; it added no new present value.
 
@@ -46,7 +46,7 @@ The near-term share-price decline (-0.96%, -17.5% from the high) is therefore no
 
 ## The three market moves on October 13
 
-Results hit pre-market. Act one: the stock spiked at the open as revenue of RMB 11.662 billion and a 57.5% gross margin both beat guidance. Act two: it faded once the call began — management's 2027 commentary, though upbeat, contained no upside numbers, and analysts pressed on the EUR 500 million revaluation embedded in net profit. Act three: it weakened into the close and the following day, down more than 2% cumulatively over two sessions.
+Results hit pre-market. Act one: the stock spiked at the open as revenue of EUR 11.662 billion and a 57.5% gross margin both beat guidance. Act two: it faded once the call began — management's 2027 commentary, though upbeat, contained no upside numbers, and analysts pressed on the EUR 500 million revaluation embedded in net profit. Act three: it weakened into the close and the following day, down more than 2% cumulatively over two sessions.
 
 The pattern echoes the post-earnings reactions of 2024 and 2025 — ASML's share price has become desensitised to "beats" and responds only to the size of guidance raises. This time guidance was raised only at the low end (EUR 43 billion to EUR 44 billion), a "modest in-line raise" insufficient to move the stock.
 

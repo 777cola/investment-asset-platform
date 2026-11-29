@@ -53,7 +53,7 @@ What I focus on more is the detail of "doing three things at once": issuing debt
 
 Alphabet has a long regulatory record, but two categories should be kept distinct. The first is business conduct violations, chiefly EU antitrust fines: EUR 2.95 billion over ad tech in September 2025, EUR 890 million under the DMA in July 2026, EUR 460 million over self-preferencing in September 2026, plus the European Court of Justice's July 2026 rejection of the Android fine appeal, upholding EUR 4.1 billion. These are operating costs, not integrity issues—nothing was concealed or fabricated; the rules themselves are changing.
 
-The second is governance structure. Dual-class shares give the founders control of about 51% of voting power on roughly 11% of economic interest, leaving outside shareholders with no veto over major decisions (such as the RMB 200 billion in capital expenditure). The structure is known and predates the listing, so it is not a new risk, but it leaves "voting with your feet" as the only check. The 2024 layoffs and the 2025 organisational flattening drew internal controversy, but no financial integrity incident emerged.
+The second is governance structure. Dual-class shares give the founders control of about 51% of voting power on roughly 11% of economic interest, leaving outside shareholders with no veto over major decisions (such as the USD 200 billion in capital expenditure). The structure is known and predates the listing, so it is not a new risk, but it leaves "voting with your feet" as the only check. The 2024 layoffs and the 2025 organisational flattening drew internal controversy, but no financial integrity incident emerged.
 
 ## Succession: not a problem, but a hidden risk
 

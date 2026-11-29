@@ -28,9 +28,9 @@ Not understanding doesn't mean you can't own it; it means you can't take a heavy
 
 ## Q: At what price would you buy?
 
-Below 8x P/E, around RMB 160. Back then I did not need to call the next year — only to judge that the company would not collapse and the industry would not disappear. Time would do the rest.
+Below 8x P/E, around TWD 160. Back then I did not need to call the next year — only to judge that the company would not collapse and the industry would not disappear. Time would do the rest.
 
-Or the other scenario: gross margin genuinely rises and holds above 6.5% for two or three consecutive quarters, at which point I am willing to buy at RMB 240. By then it is no longer a "foundry" but an "integrator with pricing power," and the valuation framework has changed. But I will not bet on this in advance; I want to see the numbers.
+Or the other scenario: gross margin genuinely rises and holds above 6.5% for two or three consecutive quarters, at which point I am willing to buy at TWD 240. By then it is no longer a "foundry" but an "integrator with pricing power," and the valuation framework has changed. But I will not bet on this in advance; I want to see the numbers.
 
 ## Q: What is the biggest fear?
 

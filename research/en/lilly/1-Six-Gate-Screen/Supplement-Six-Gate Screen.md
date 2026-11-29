@@ -2,7 +2,7 @@
 
 - Research date：2026/11/09
 - Price：1411.95 USD
-- Market cap：About USD 1.33 trillion
+- Market cap：approx. USD 1.33 trillion
 
 ## Notes
 
@@ -30,7 +30,7 @@ The mechanism and the demand are understandable: the GIP/GLP-1 dual target produ
 
 ## Second gate: good business, 10 points
 
-An 84.4% non-GAAP gross margin means USD 84 of gross profit on every USD 100 of sales, leaving USD 26.4 of net profit after sales expenses and R&D (Q3 net profit RMB 6.451 billion on revenue RMB 24.397 billion). Fewer than twenty companies worldwide can achieve this structure.
+An 84.4% non-GAAP gross margin means USD 84 of gross profit on every USD 100 of sales, leaving USD 26.4 of net profit after sales expenses and R&D (Q3 net profit USD 6.451 billion on revenue USD 24.397 billion). Fewer than twenty companies worldwide can achieve this structure.
 
 More critical is this quarter's volume-price mix: company-wide volume +53% against a realised selling price of -15%, yet revenue still +39%. The demand curve is far from exhausted—a 15% price cut bought 53% volume, implying price elasticity above 1. US volume rose +41% with price down only 7%; overseas volume is large and price low (volume +76%, price -29%). The same drug sells on completely different price curves in two markets—evidence of pricing power, and a hidden risk to future margins.
 

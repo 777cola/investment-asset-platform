@@ -38,11 +38,11 @@ Scale buys profit, expenses rescue gross margin. The revenue is real, the effici
 
 ## 12.6x PE — is that cheap?
 
-At RMB 239.5 the market cap is RMB 3.37 trillion, or 12.6x 2026E EPS of RMB 19.06 and 10.6x 2027E EPS of RMB 22.5 — below Quanta at 18x and Wiwynn at 20x.
+At TWD 239.5 the market cap is TWD 3.37 trillion, or 12.6x 2026E EPS of TWD 19.06 and 10.6x 2027E EPS of TWD 22.5 — below Quanta at 18x and Wiwynn at 20x.
 
-The case rests on the denominator. That EPS is peak-cycle EPS. If cloud capex decelerates in 2027 and EPS falls back to RMB 15, RMB 239.5 implies 16x — not cheap.
+The case rests on the denominator. That EPS is peak-cycle EPS. If cloud capex decelerates in 2027 and EPS falls back to TWD 15, TWD 239.5 implies 16x — not cheap.
 
-Three scenarios: bear case RMB 160 (EPS RMB 15 × 10x), base case RMB 280 (RMB 22.5 × 12.5x) and bull case RMB 380 (RMB 25.3 × 15x). Weighted at 40%, 45% and 15%, the expected value is RMB 247, 3% above the current price.
+Three scenarios: bear case TWD 160 (EPS TWD 15 × 10x), base case TWD 280 (TWD 22.5 × 12.5x) and bull case TWD 380 (TWD 25.3 × 15x). Weighted at 40%, 45% and 15%, the expected value is TWD 247, 3% above the current price.
 
 That is 33% downside for a 3% expected return. Those odds do not justify action.
 
@@ -62,13 +62,13 @@ For a company running a 2.37% net margin, that matters: growth has to be funded 
 
 I owe you an actionable answer. Two conditions, and I would revisit only if either is met:
 
-- The stock falls below RMB 180. That is 10x 2027 EPS of RMB 18 and about 1.15x PB, close to the two cycle lows of 2019 and 2022. By then the bear case is largely priced in.
+- The stock falls below TWD 180. That is 10x 2027 EPS of TWD 18 and about 1.15x PB, close to the two cycle lows of 2019 and 2022. By then the bear case is largely priced in.
 
-- Gross margin holds above 6.5% for two consecutive quarters. That would show the product mix has genuinely improved and the denominator is revised up, making even RMB 239 cheap.
+- Gross margin holds above 6.5% for two consecutive quarters. That would show the product mix has genuinely improved and the denominator is revised up, making even TWD 239 cheap.
 
 Until either condition holds, revenue breaking the trillion mark a few more times is no reason to buy. Gross margin, not revenue, sets the valuation ceiling on this business.
 
-One fair point in closing: Hon Hai executes better than any company in this AI buildout, with over 40% global AI server share, and it is the only one that can deliver simultaneously from Mexico, Vietnam, India and the US. It deserves respect; it does not deserve to be chased at RMB 239.
+One fair point in closing: Hon Hai executes better than any company in this AI buildout, with over 40% global AI server share, and it is the only one that can deliver simultaneously from Mexico, Vietnam, India and the US. It deserves respect; it does not deserve to be chased at TWD 239.
 
 Good company, bad business, fair price, wrong odds. That is all.
 

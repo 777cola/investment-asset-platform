@@ -6,7 +6,7 @@
 
 ## Notes
 
-Reporting period: Q3 FY2026 (July–September 2026), released after market close on November 10, 2026. Stock-based compensation is derived from the gap between adjusted operating income of 379 and GAAP operating income of 207 (about USD 172 million) and is a rough estimate. Q1/Q2 revenue and Q2 adjusted operating income are derived figures, as noted in the table. Capex is presented on both an accrual basis (RMB 14.5 billion) and a cash basis (RMB 9.441 billion).
+Reporting period: Q3 FY2026 (July–September 2026), released after market close on November 10, 2026. Stock-based compensation is derived from the gap between adjusted operating income of 379 and GAAP operating income of 207 (about USD 172 million) and is a rough estimate. Q1/Q2 revenue and Q2 adjusted operating income are derived figures, as noted in the table. Capex is presented on both an accrual basis (USD 14.5 billion) and a cash basis (USD 9.441 billion).
 
 ## Income statement and unit economics (USD million)
 
@@ -38,7 +38,7 @@ Reporting period: Q3 FY2026 (July–September 2026), released after market close
 
 ## Layer one: revenue mix — growth is entirely from newly energised racks
 
-Hourly GPU compute rental accounts for the vast majority of the RMB 3.661 billion in revenue. The +42% QoQ was driven not by pricing—which phases in gradually under contracts—but by new racks coming online: power in operation rose from about 1.5GW to 1.7GW in the quarter, with utilisation of the existing fleet also improving. That also explains why the 25% price hike in July did not accelerate QoQ growth: only newly signed contracts carry the new price, while existing contracts wait for renewal.
+Hourly GPU compute rental accounts for the vast majority of the USD 3.661 billion in revenue. The +42% QoQ was driven not by pricing—which phases in gradually under contracts—but by new racks coming online: power in operation rose from about 1.5GW to 1.7GW in the quarter, with utilisation of the existing fleet also improving. That also explains why the 25% price hike in July did not accelerate QoQ growth: only newly signed contracts carry the new price, while existing contracts wait for renewal.
 
 Customer concentration warrants the most caution: the top two customers account for 54% of revenue, and contracts are written as a "maximum commitment amount" rather than a "guaranteed minimum payment." Revenue visibility therefore hinges on the capex decisions of two companies rather than on diversified market demand. The industry generally treats any single customer above 20% as a warning sign; here it is 54%.
 
@@ -50,21 +50,21 @@ Cost growth is more telling. Revenue rose 168% YoY, yet the adjusted operating m
 
 ## Tier 3: Expenses and profit — interest is the real expense line
 
-Adjusted operating profit of RMB 379 million becomes a net loss of RMB -709 million, bridged by three items: share-based compensation of about RMB 170 million (back-solved from 379−207), net interest of RMB 846 million, and a small residual. Of these, net interest of RMB 846 million equals 23.1% of revenue and 2.2x adjusted operating profit. That is the company's real "expense sheet," and the non-GAAP presentation strips it out entirely.
+Adjusted operating profit of USD 379 million becomes a net loss of USD -709 million, bridged by three items: share-based compensation of about USD 170 million (back-solved from 379−207), net interest of USD 846 million, and a small residual. Of these, net interest of USD 846 million equals 23.1% of revenue and 2.2x adjusted operating profit. That is the company's real "expense sheet," and the non-GAAP presentation strips it out entirely.
 
 Q4 guidance pushes interest to USD 1.05–1.15 billion, implying full-year interest expense of nearly USD 3.5 billion. For comparison, full-year 2026 revenue guidance is USD 13.0–13.3 billion, so interest exceeds 26% of revenue. When a company pays more than a quarter of its revenue to creditors, its income statement structurally does not belong to shareholders.
 
 ## Layer four: cash flow and balance sheet — the gap is widening, not narrowing
 
-Operating cash flow was RMB 1.975 billion, of which RMB 2.127 billion came from an increase in customer prepayments; excluding prepayments, day-to-day operations generated a net cash outflow. Capex cash outlay was RMB 9.441 billion (RMB 14.5 billion on an accrual basis), and free cash flow was -RMB 7.466 billion, with the shortfall widening every quarter: Q1 -47.11, Q2 -57.43, Q3 -74.66.
+Operating cash flow was USD 1.975 billion, of which USD 2.127 billion came from an increase in customer prepayments; excluding prepayments, day-to-day operations generated a net cash outflow. Capex cash outlay was USD 9.441 billion (USD 14.5 billion on an accrual basis), and free cash flow was -USD 7.466 billion, with the shortfall widening every quarter: Q1 -47.11, Q2 -57.43, Q3 -74.66.
 
-On the asset side, 4.6GW of contracted power and 1.7GW in operation imply very large equipment and construction-in-progress balances. On the liability side, total debt stands at RMB 46.873 billion (RMB 41.6 billion with recourse) at an average cost of 7.9%, with about RMB 13.4 billion maturing over the next two years. Against a market cap of RMB 22 billion, equity accounts for only 26% of an enterprise value of about USD 83.5 billion. That structure determines one thing: leverage amplifies any bad news on cash flow 4x on its way to the share price.
+On the asset side, 4.6GW of contracted power and 1.7GW in operation imply very large equipment and construction-in-progress balances. On the liability side, total debt stands at USD 46.873 billion (USD 41.6 billion with recourse) at an average cost of 7.9%, with about USD 13.4 billion maturing over the next two years. Against a market cap of USD 22 billion, equity accounts for only 26% of an enterprise value of about USD 83.5 billion. That structure determines one thing: leverage amplifies any bad news on cash flow 4x on its way to the share price.
 
 ## Addendum: lease liabilities and hidden fixed costs
 
-Total debt of RMB 46.87 billion alone understates fixed obligations: lease liabilities on long-term data center contracts are disclosed separately and sit outside the "debt" line. Include leases and enterprise value rises from RMB 69 billion to RMB 83.5 billion — the RMB 14.5 billion gap is the distance between "debt" and "all rigid payments."
+Total debt of USD 46.87 billion alone understates fixed obligations: lease liabilities on long-term data center contracts are disclosed separately and sit outside the "debt" line. Include leases and enterprise value rises from USD 69 billion to USD 83.5 billion — the USD 14.5 billion gap is the distance between "debt" and "all rigid payments."
 
-Why this matters: lease liabilities and debt are identical in nature, both being pre-committed payment obligations that trigger cross-default clauses on breach. Rating agencies and bond investors look at the latter; retail investors typically look at the former. That is why the bond market demands a 15% yield on the same company while the equity market is still going long on RMB 132.5 billion of orders — the two crowds are reading different balance sheets.
+Why this matters: lease liabilities and debt are identical in nature, both being pre-committed payment obligations that trigger cross-default clauses on breach. Rating agencies and bond investors look at the latter; retail investors typically look at the former. That is why the bond market demands a 15% yield on the same company while the equity market is still going long on USD 132.5 billion of orders — the two crowds are reading different balance sheets.
 
 The third easily overlooked fixed cost is electricity. Of the 4.6GW contracted power, even with only 1.7GW operating, capacity reservation, grid connection fees and gas turbine leases on the remainder are still being billed. These costs sit not in "capex" but in future operating costs, and will surface as higher electricity expense as capacity is gradually commissioned.
 

@@ -15,7 +15,7 @@ Correlations are rough approximations based on daily returns from 2026/05/11 to 
 | At present (USD 483) | — | 0% | 125x TTM, 24x 2027 optimistic EPS; odds of 1:1 but with heavier downside |
 | Price pullback | ≤USD 350 | 3% | At 18x neutral-case 2027 EPS, with half the bear case already priced in |
 | Sharp pullback | ≤USD 300 | 5% | That equates to 16x; even on just 15% share, it is not a loss-making position |
-| Evidence first | MI450 quarterly revenue ≥ RMB 3 billion, gross margin ≥ 55% | 2% (can be below 450) | Trade realized results for valuation—lowest risk |
+| Evidence first | MI450 quarterly revenue ≥ USD 3 billion, gross margin ≥ 55% | 2% (can be below 450) | Trade realized results for valuation—lowest risk |
 | Disconfirmed | Gross margin <52% or DC declining QoQ | 0%, and avoid | Paper invalidated; ignore price |
 
 > Position sizing is shown as a percentage of the equity portfolio, excluding cash. Price levels map to three scenarios for 2027 EPS of USD 12/19/24 across a 20–30x range. Correlations are the report's own rough calculations based on daily returns from May to August 2026, at 5.0.

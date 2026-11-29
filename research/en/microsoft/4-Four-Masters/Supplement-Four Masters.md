@@ -28,7 +28,7 @@ He would also like this business's "lack of fuss": no need to guess anew each ye
 
 ## Buffett: Moats vs. Capital Expenditure
 
-He would concede this is his kind of stock: stable demand, prepayments, a dispersed customer base, trustworthy management and a record of consecutive dividend increases — the same checklist he applied when he bought Coca-Cola in 1988. He would also flag one thing: the company is shifting from "asset-light rent collection" to "asset-heavy factory building". FY2026 cash capex was RMB 115.9 billion against free cash flow of RMB 67 billion, a ratio of 1.7:1; FY2027 capex is RMB 175 billion, and that ratio will deteriorate further.
+He would concede this is his kind of stock: stable demand, prepayments, a dispersed customer base, trustworthy management and a record of consecutive dividend increases — the same checklist he applied when he bought Coca-Cola in 1988. He would also flag one thing: the company is shifting from "asset-light rent collection" to "asset-heavy factory building". FY2026 cash capex was USD 115.9 billion against free cash flow of USD 67 billion, a ratio of 1.7:1; FY2027 capex is USD 175 billion, and that ratio will deteriorate further.
 
 His framework is that "every dollar retained must create more than a dollar of market value." Today's capex funds revenue from 2028 onward, so the account is not yet settled. How would he test it? Not on next quarter's growth rate but over ten years: will Azure still be here in ten years, will enterprises still be using Office. The answer is most likely yes — enterprises will not rip out their identity systems twice; the sunk cost of such a migration is too high.
 
@@ -38,7 +38,7 @@ His conclusion would most likely be: buy, but keep the position small enough tha
 
 Ask him directly about the loss paths and there are three answers: ① AI demand peaks in 2028, data centres become idle capacity while depreciation still gets charged; ② the model layer commoditises and the inference price war pushes Azure's gross margin down to 40%; ③ regulation breaks up the vertical integration of cloud and models (the EU is already investigating cloud licensing terms).
 
-The first is the most realistic. The RPO weighted term is 2.3 years, meaning it has to be renegotiated in 2029; if AI demand growth falls to 15% by then, the RMB 175 billion invested today becomes a complete mess—not a loss of money, but return on capital falling below 5% and the valuation de-rating from 24x to 15x. The second carries a not-low probability; inference costs for open-source models halve every year, and Azure's premium can only come from compliance and capacity, not from an "exclusive model."
+The first is the most realistic. The RPO weighted term is 2.3 years, meaning it has to be renegotiated in 2029; if AI demand growth falls to 15% by then, the USD 175 billion invested today becomes a complete mess—not a loss of money, but return on capital falling below 5% and the valuation de-rating from 24x to 15x. The second carries a not-low probability; inference costs for open-source models halve every year, and Azure's premium can only come from compliance and capacity, not from an "exclusive model."
 
 His conclusion is roughly: the odds are acceptable, but room for error must be left—tranches, not all in. He would also add his usual line: invert, always invert—if this business is so good, why does the market only give it 25x instead of 40x? The answer is right there in the capex line.
 

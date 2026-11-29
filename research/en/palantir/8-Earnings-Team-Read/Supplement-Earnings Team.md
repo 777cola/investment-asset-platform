@@ -6,7 +6,7 @@
 
 ## Notes
 
-The four close readings are written for this report according to each role's methodology and do not represent the views of real individuals. Shareholder earnings = free cash flow of 1,220.4 less stock-based compensation of 265.0 = 955.4 (USD million); annualising Q2 gives 3,821.6 million, corresponding to a P/E of RMB 456.0 billion ÷ 3.822 billion = 119.3x (rough calculation). Net profit on the same basis annualised = 1,061.9 × 4 = RMB 4.248 billion, or 107.3x. The 140x used in the working papers is on a TTM net profit basis (market cap ÷ TTM net profit of approximately RMB 3.26 billion); the two use different denominator ranges and do not constitute a contradiction. The remaining figures across the six pages all come from the 2026Q2 financial report (2026/08/03).
+The four close readings are written for this report according to each role's methodology and do not represent the views of real individuals. Shareholder earnings = free cash flow of 1,220.4 less stock-based compensation of 265.0 = 955.4 (USD million); annualising Q2 gives 3,821.6 million, corresponding to a P/E of USD 456.0 billion ÷ 3.822 billion = 119.3x (rough calculation). Net profit on the same basis annualised = 1,061.9 × 4 = USD 4.248 billion, or 107.3x. The 140x used in the working papers is on a TTM net profit basis (market cap ÷ TTM net profit of approximately USD 3.26 billion); the two use different denominator ranges and do not constitute a contradiction. The remaining figures across the six pages all come from the 2026Q2 financial report (2026/08/03).
 
 ## How are these six pages organized?
 

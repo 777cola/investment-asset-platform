@@ -17,7 +17,7 @@ Of the three tables in this module, revenue, net profit, gross margin, EPS, cape
 | Operating profit | 7,240 (rough estimate, about 57%) | — | — | — |
 | Net profit after tax | 7,065.6 | 5,724.8 | 3,983 | +77.4% |
 | Net margin | 55.6% | 50.5% | 42.6% | +13.0pct |
-| Earnings per share (RMB) | 27.25 | 22.08 | 15.36 | +77.4% |
+| Earnings per share (TWD) | 27.25 | 22.08 | 15.36 | +77.4% |
 
 > Revenue, net profit, gross margin and EPS are as disclosed; gross profit and operating profit are our estimates derived from disclosed ratios. For 2025Q2, each line item is back-solved from YoY growth rates rather than reported figures.
 
@@ -96,7 +96,7 @@ First, the gross margin trajectory. The Q3 midpoint is 66%; a Q4 print below 63%
 
 Second, 2027 capex. Further upward revisions signal strong demand; a halt to upward revisions may mean customers are tapping the brakes. This is the most sensitive leading indicator.
 
-Third, month-over-month revenue. August's RMB 514.806 billion is a record high; the next test is whether September–October can hold above RMB 500 billion. Whether AI orders are real shows up in the month-over-month figures, not the year-over-year ones.
+Third, month-over-month revenue. August's TWD 514.806 billion is a record high; the next test is whether September–October can hold above TWD 500 billion. Whether AI orders are real shows up in the month-over-month figures, not the year-over-year ones.
 
 ## Sources
 
@@ -104,5 +104,5 @@ Third, month-over-month revenue. August's RMB 514.806 billion is a record high; 
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)
-- TSMC August revenue rose double digits on both measures to RMB 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
+- TSMC August revenue rose double digits on both measures to TWD 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
 - TSMC (2330.TW) trades near the top of its 52-week range, per batchdata market data as of the September 11, 2026 close.

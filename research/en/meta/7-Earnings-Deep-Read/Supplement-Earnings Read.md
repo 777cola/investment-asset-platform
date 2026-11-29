@@ -35,7 +35,7 @@ Reporting period: Q3 FY2026 (July–September 2026), released after market close
 | Purchase of property and equipment | 33,940 | 18,830 | +80.3% |
 | Capital expenditure (including lease principal) | 34,910 | 18,810 | +85.6% |
 | Free cash flow | -2,120 | 10,630 | Turning from positive to negative |
-| Daily active users (DAP, September average) | RMB 3.64 billion | RMB 3.53 billion | +3.0% |
+| Daily active users (DAP, September average) | USD 3.64 billion | USD 3.53 billion | +3.0% |
 
 > Capex includes principal repayments on finance leases, while purchases of property and equipment are reported on a cash-flow-statement basis; the two differ by about USD 970 million. Free cash flow = 327.9 − 339.4 − 9.7 = -21.2.
 
@@ -43,24 +43,24 @@ Reporting period: Q3 FY2026 (July–September 2026), released after market close
 
 | Quarter | Revenue | YoY | Advertising revenue | Key events |
 |---|---|---|---|---|
-| 2025Q4 | 59,893 | +24% | 58,137 | Full-year capital expenditure RMB 72.2 billion |
-| 2026Q1 | 56,310 | +33% | — | Capex guidance raised by RMB 10 billion |
+| 2025Q4 | 59,893 | +24% | 58,137 | Full-year capital expenditure USD 72.2 billion |
+| 2026Q1 | 56,310 | +33% | — | Capex guidance raised by USD 10 billion |
 | 2026Q2 | 60,801 | +28% | 59,363 | Impressions +14%, average price +12% |
 | 2026Q3 | 64,601 | +26% | 63,060 | Free cash flow turns negative for the first time |
 
-> 2025Q4 figures are taken from the company's financial report dated 2026/01/28. 2026Q1 revenue is derived by subtracting Q2 revenue of RMB 60.801 billion from the 1H total of RMB 117.111 billion; the advertising line item has not been separately verified. 2026Q2 figures are taken from the company's financial report dated 2026/07/29.
+> 2025Q4 figures are taken from the company's financial report dated 2026/01/28. 2026Q1 revenue is derived by subtracting Q2 revenue of USD 60.801 billion from the 1H total of USD 117.111 billion; the advertising line item has not been separately verified. 2026Q2 figures are taken from the company's financial report dated 2026/07/29.
 
 ## Layer one: revenue structure — 97.6% depends on one thing
 
-Advertising revenue reached RMB 63.06 billion, or 97.6% of the total and a single-quarter record. Within that, impressions rose 10% and price per ad 14%. The combination matters: advertisers are paying up to secure slots. Volume up with price down would signal a platform discounting to buy growth; volume and price rising together means both supply (user time) and demand (ad budgets) are tilting toward Meta.
+Advertising revenue reached USD 63.06 billion, or 97.6% of the total and a single-quarter record. Within that, impressions rose 10% and price per ad 14%. The combination matters: advertisers are paying up to secure slots. Volume up with price down would signal a platform discounting to buy growth; volume and price rising together means both supply (user time) and demand (ad budgets) are tilting toward Meta.
 
-Other revenue was RMB 1.097 billion, +59%, on too small a base to signal much. Reality Labs contributed RMB 443 million, -6%, as Quest headset sales declined, partly offset by growth in AI glasses. Beyond advertising, Meta currently has no second pillar.
+Other revenue was USD 1.097 billion, +59%, on too small a base to signal much. Reality Labs contributed USD 443 million, -6%, as Quest headset sales declined, partly offset by growth in AI glasses. Beyond advertising, Meta currently has no second pillar.
 
 ## Layer two: gross margin fell 2.7 points — that is the signal
 
-Operating cost rose 45.2% from RMB 9.21 billion to RMB 13.37 billion, and gross margin fell from 82.0% to 79.3%. Cost grew 19 percentage points faster than revenue, driven by compute, depreciation and content moderation.
+Operating cost rose 45.2% from USD 9.21 billion to USD 13.37 billion, and gross margin fell from 82.0% to 79.3%. Cost grew 19 percentage points faster than revenue, driven by compute, depreciation and content moderation.
 
-R&D expense reached RMB 20.05 billion, +32.4%, also outpacing revenue. "AI efficiency gains" are visible on the revenue side (unit price +14%) but not yet on the cost side. That pattern is common to all early-stage heavy-capex investment: costs come first, returns follow, with a two-to-three-year gap in between.
+R&D expense reached USD 20.05 billion, +32.4%, also outpacing revenue. "AI efficiency gains" are visible on the revenue side (unit price +14%) but not yet on the cost side. That pattern is common to all early-stage heavy-capex investment: costs come first, returns follow, with a two-to-three-year gap in between.
 
 ## Tier 3: one-off items and their pitfalls
 
@@ -76,9 +76,9 @@ Another cut makes this clearer: of the operating profit the family of apps earns
 
 ## Layer 4: Cash flow and balance sheet — the one genuine red flag
 
-Operating cash flow of RMB 32.79 billion, +9.3% — cash generation is fine. Purchases of property and equipment of RMB 33.94 billion, +80.3%, plus RMB 970 million of finance-lease principal, left free cash flow at -RMB 2.12 billion. This is not an operating problem — the company is deliberately burying money in the ground: GPUs and data centers go in, depreciation comes out.
+Operating cash flow of USD 32.79 billion, +9.3% — cash generation is fine. Purchases of property and equipment of USD 33.94 billion, +80.3%, plus USD 970 million of finance-lease principal, left free cash flow at -USD 2.12 billion. This is not an operating problem — the company is deliberately burying money in the ground: GPUs and data centers go in, depreciation comes out.
 
-The other side of the balance sheet: RMB 82 billion of cash and securities and RMB 97 billion of operating cash flow through the first three quarters, against USD 825 billion of signed lease and purchase commitments. On October 26 it raised a further USD 37.5 billion of equity plus a USD 60 billion ATM. "Cash-rich" and "must raise" hold true at the same time — the classic state of a heavy-asset transition.
+The other side of the balance sheet: USD 82 billion of cash and securities and USD 97 billion of operating cash flow through the first three quarters, against USD 825 billion of signed lease and purchase commitments. On October 26 it raised a further USD 37.5 billion of equity plus a USD 60 billion ATM. "Cash-rich" and "must raise" hold true at the same time — the classic state of a heavy-asset transition.
 
 ## Four-quarter trend: growth is slowing but remains the fastest in the industry
 
@@ -88,7 +88,7 @@ Q4 guidance of USD 73–76 billion implies roughly +24% YoY at the midpoint, con
 
 ## Cost structure: the R&D growth delivered by 12,000 people
 
-Headcount stood at 66,775 at end-September, down roughly 12,000 YoY, while R&D expense over the same period reached RMB 20.05 billion, up 32.4% YoY. Headcount fell by three-tenths as R&D expense rose by three-tenths, with the incremental spend going entirely into compute, model training and the restructuring of hardware teams.
+Headcount stood at 66,775 at end-September, down roughly 12,000 YoY, while R&D expense over the same period reached USD 20.05 billion, up 32.4% YoY. Headcount fell by three-tenths as R&D expense rose by three-tenths, with the incremental spend going entirely into compute, model training and the restructuring of hardware teams.
 
 This is the textbook case of capital substituting for labour. The upside is a higher variable-cost share: severance is a one-off outlay, after which the company saves tens of billions of dollars in annual labour cost. The downside is rigid depreciation: servers, once purchased, must be depreciated over five to six years and cannot be stopped even if revenue slows. Shifting the cost structure from people to machines trades flexibility for rigidity.
 
@@ -106,13 +106,13 @@ On costs, full-year guidance is USD 175–179 billion, with capex of USD 135–1
 
 ## Where does it diverge from sell-side expectations?
 
-Revenue beat the RMB 1.2 billion consensus (646 vs 634). Operating profit fell well short on settlement costs, but excluding those it was RMB 22.88 billion at a 35% margin, broadly in line. Report-day reaction was therefore positive (up as much as 6% after hours), before reversing into a 7% drop the next day—the market first treated the settlement as one-off, then grasped that cash flow is the real problem.
+Revenue beat the USD 1.2 billion consensus (646 vs 634). Operating profit fell well short on settlement costs, but excluding those it was USD 22.88 billion at a 35% margin, broadly in line. Report-day reaction was therefore positive (up as much as 6% after hours), before reversing into a 7% drop the next day—the market first treated the settlement as one-off, then grasped that cash flow is the real problem.
 
 At least 13 investment banks raised target prices post-results (Bernstein, Morgan Stanley and others), citing advertising resilience and Muse's potential. Sell-side optimism alongside share-price weakness usually signals that the disagreement is over "timing", not "direction".
 
 ## Three caveats on the metrics
 
-① Capex is disclosed on two bases: RMB 34.91 billion including finance-lease principal, and RMB 33.94 billion of purchases of property and equipment. The RMB 970 million gap matters — mixing the two definitions flips free cash flow to negative RMB 1.15 billion. ② 2025Q3 carries a one-off tax charge of RMB 18.95 billion, so any YoY comparison built on that quarter will be distorted. ③ Diluted EPS of USD 3.83 is GAAP; adjusted EPS is USD 7.40, nearly double, so any argument over whether the stock is expensive must specify which measure it uses.
+① Capex is disclosed on two bases: USD 34.91 billion including finance-lease principal, and USD 33.94 billion of purchases of property and equipment. The USD 970 million gap matters — mixing the two definitions flips free cash flow to negative USD 1.15 billion. ② 2025Q3 carries a one-off tax charge of USD 18.95 billion, so any YoY comparison built on that quarter will be distorted. ③ Diluted EPS of USD 3.83 is GAAP; adjusted EPS is USD 7.40, nearly double, so any argument over whether the stock is expensive must specify which measure it uses.
 
 ## Sources
 

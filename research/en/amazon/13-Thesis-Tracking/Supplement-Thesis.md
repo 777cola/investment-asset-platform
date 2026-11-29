@@ -12,9 +12,9 @@ Assumptions and verification indicators draw on this report's proprietary framew
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| AWS still growing above 40% in 2027 (company guidance) | Q3 +39.3%, the sixth consecutive quarter of acceleration; backlog RMB 578 billion, up triple digits YoY | AWS revenue rose YoY in the quarter, with backlog up QoQ | Under verification: direction right, magnitude to be proven |
+| AWS still growing above 40% in 2027 (company guidance) | Q3 +39.3%, the sixth consecutive quarter of acceleration; backlog USD 578 billion, up triple digits YoY | AWS revenue rose YoY in the quarter, with backlog up QoQ | Under verification: direction right, magnitude to be proven |
 | North America retail operating margin holds firmly above 7% | Q3 7.7% (prior year 4.3%); freight +11% < volume +12% | Q4 holiday-season margin, excluding the Prime Day timing shift | Verified once, pending second confirmation |
-| Capex peaks in 2027, free cash flow turns positive in 2028 | Capex guidance: RMB 220 billion in 2026 and "significantly higher" in 2027; Deutsche Bank at RMB 330 billion, UBS at RMB 300 billion+ | Quarterly capex guidance + TTM free cash flow | Contrary evidence (still accelerating) |
+| Capex peaks in 2027, free cash flow turns positive in 2028 | Capex guidance: USD 220 billion in 2026 and "significantly higher" in 2027; Deutsche Bank at USD 330 billion, UBS at USD 300 billion+ | Quarterly capex guidance + TTM free cash flow | Contrary evidence (still accelerating) |
 | AWS operating margin holds at 35% | Q3 38.7%; AI services margins below core cloud; memory price hikes | AWS segment operating margin (quarterly) | Weaker side of verification |
 | Advertising growth back to high-teens | Q3 grew 12%, with the Prime Day timing shift accounting for roughly 850bp; management is committed to a return to high-teens growth in Q4 | Q4 advertising revenue YoY | To be verified |
 | Server depreciation life unchanged (5–6 years) | No change disclosures this quarter | Accounting policies in the annual report notes | To be verified |
@@ -29,7 +29,7 @@ Retail margin expansion is real. North America revenue grew just 6%, yet operati
 
 ## Two pieces of counter-evidence: the paper's weakest points
 
-Capex shows no sign of peaking. 2026 capex of RMB 220 billion is already a record high, and management has guided that 2027 will "increase significantly" — Deutsche Bank sits at RMB 330 billion, UBS at over RMB 300 billion. Free cash flow therefore most likely stays negative or close to zero in 2027 (in UBS's words, "free cash flow expected to be near zero or negative"). The assumption that "free cash flow turns positive in 2028" rests on no company-level evidence; it is pure extrapolation.
+Capex shows no sign of peaking. 2026 capex of USD 220 billion is already a record high, and management has guided that 2027 will "increase significantly" — Deutsche Bank sits at USD 330 billion, UBS at over USD 300 billion. Free cash flow therefore most likely stays negative or close to zero in 2027 (in UBS's words, "free cash flow expected to be near zero or negative"). The assumption that "free cash flow turns positive in 2028" rests on no company-level evidence; it is pure extrapolation.
 
 Depreciation life is an unexploded accounting variable. Servers are depreciated over 5–6 years, and 2026's incremental compute assets imply roughly USD 40 billion of incremental annual depreciation (broker estimates). The company made no change this quarter, which is reassuring; but any change would immediately flatter current-period profit while leaving cash flow unchanged. This item belongs on the checklist not to forecast, but to avoid being fooled.
 

@@ -27,13 +27,13 @@ This report is independent research and does not constitute investment advice. F
 
 | Segment | Valuation methodology | Valuation (USD billion) | Per share (USD) | As % of market cap |
 |---|---|---|---|---|
-| Automotive manufacturing | 2027E net profit RMB 1.81 billion × 25x | 4,500 | 114 | 30% |
-| Energy storage | 2026E revenue RMB 12 billion × 20% net margin × 30x | 800 | 20 | 5% |
+| Automotive manufacturing | 2027E net profit USD 1.81 billion × 25x | 4,500 | 114 | 30% |
+| Energy storage | 2026E revenue USD 12 billion × 20% net margin × 30x | 800 | 20 | 5% |
 | Net cash | Cash 435 − debt of about 50 | 400 | 10 | 3% |
 | Robotaxi/Optimus/FSD | Probability-weighted (pessimistic 0 / neutral 6,000 / optimistic 16,000) | 9,100 | 230 | 62% |
 | Total | — | 14,800 | 374 | 100% |
 
-> Share count: USD 1.48 trillion market cap ÷ USD 374.01 = about 3.96 billion shares. Option value = 0.25×0 + 0.5×6,000 + 0.25×16,000 = RMB 700 billion, against RMB 910 billion implied by the market price. The gap suggests the current price embeds more optimism than the neutral scenario.
+> Share count: USD 1.48 trillion market cap ÷ USD 374.01 = about 3.96 billion shares. Option value = 0.25×0 + 0.5×6,000 + 0.25×16,000 = USD 700 billion, against USD 910 billion implied by the market price. The gap suggests the current price embeds more optimism than the neutral scenario.
 
 ## Three-scenario target price
 
@@ -79,13 +79,13 @@ Software revenue recognition also merits attention: FSD one-time purchases are r
 
 ## Chapter 4 Financial Analysis
 
-2026Q2: revenue RMB 28.236 billion (+25.5%), gross profit RMB 4.751 billion (+22.5%), operating profit RMB 398 million (-56.9%), net profit attributable to shareholders RMB 1.114 billion (-4.9%), Non-GAAP net profit RMB 1.153 billion (-17.2%), operating cash flow RMB 4.697 billion (+84.9%), capex RMB 5.789 billion (+141.8%), free cash flow -RMB 1.092 billion.
+2026Q2: revenue USD 28.236 billion (+25.5%), gross profit USD 4.751 billion (+22.5%), operating profit USD 398 million (-56.9%), net profit attributable to shareholders USD 1.114 billion (-4.9%), Non-GAAP net profit USD 1.153 billion (-17.2%), operating cash flow USD 4.697 billion (+84.9%), capex USD 5.789 billion (+141.8%), free cash flow -USD 1.092 billion.
 
-Three drivers of the profit decline: lower average vehicle selling price, regulatory credits falling from RMB 439 million to RMB 146 million, and operating expenses +47% (AI and robotics investment, share-based compensation). Cash flow turned negative for one reason: capex doubled. The balance sheet remains healthy: cash and short-term investments of RMB 43.524 billion, little interest-bearing debt, debt ratio around 40%. But with full-year capex of RMB 25 billion, the net cash position will most likely be exhausted this year, and the company has already arranged a borrowing facility of up to USD 30 billion.
+Three drivers of the profit decline: lower average vehicle selling price, regulatory credits falling from USD 439 million to USD 146 million, and operating expenses +47% (AI and robotics investment, share-based compensation). Cash flow turned negative for one reason: capex doubled. The balance sheet remains healthy: cash and short-term investments of USD 43.524 billion, little interest-bearing debt, debt ratio around 40%. But with full-year capex of USD 25 billion, the net cash position will most likely be exhausted this year, and the company has already arranged a borrowing facility of up to USD 30 billion.
 
 Gross margin over the last five quarters makes the trend clearer: 2025Q2 17.2%, Q3 18.0%, Q4 20.1%, 2026Q1 21.1%, 2026Q2 16.8%. The rebound in the first three quarters relied on tariff refunds and credits; with those one-offs gone in Q2, the underlying level stands exposed at 16.8%.
 
-Working capital is the hidden contributor: output of 451,800 vehicles against deliveries of 480,100, a net inventory drawdown of 28,400 vehicles, releasing roughly USD 1.5–2.0 billion of cash. Without this destocking, operating cash flow would not have been RMB 4.697 billion but perhaps just over RMB 3 billion. That contribution is not sustainable.
+Working capital is the hidden contributor: output of 451,800 vehicles against deliveries of 480,100, a net inventory drawdown of 28,400 vehicles, releasing roughly USD 1.5–2.0 billion of cash. Without this destocking, operating cash flow would not have been USD 4.697 billion but perhaps just over USD 3 billion. That contribution is not sustainable.
 
 ## Chapter 5 Management and Governance
 
@@ -135,13 +135,13 @@ Expenses are the most uncertain driver. If Optimus mass production slips and AI 
 
 ## Chapter 10 Valuation
 
-SOTP: auto RMB 450 billion (2027E net profit RMB 1.81 billion × 25x), energy storage RMB 80 billion and net cash RMB 40 billion, for a total of RMB 570 billion, or USD 144 per share. Against a current market cap of RMB 1.48 trillion, the market is implying RMB 910 billion of option value, or USD 230 per share.
+SOTP: auto USD 450 billion (2027E net profit USD 1.81 billion × 25x), energy storage USD 80 billion and net cash USD 40 billion, for a total of USD 570 billion, or USD 144 per share. Against a current market cap of USD 1.48 trillion, the market is implying USD 910 billion of option value, or USD 230 per share.
 
-We price that option on a probability-weighted basis: bear case 0 (Robotaxi stuck in pilot), base case RMB 600 billion (10 cities, revenue disclosed separately) and bull case RMB 1.6 trillion (20 cities plus Optimus shipments), weighted 25/50/25 to give RMB 700 billion. Total RMB 1,270 billion, or USD 321 per share.
+We price that option on a probability-weighted basis: bear case 0 (Robotaxi stuck in pilot), base case USD 600 billion (10 cities, revenue disclosed separately) and bull case USD 1.6 trillion (20 cities plus Optimus shipments), weighted 25/50/25 to give USD 700 billion. Total USD 1,270 billion, or USD 321 per share.
 
 At USD 374, the market sits 17% above this base-case valuation, implying a bull-case weight above 25%. That is a choice, not an error—but not one we should make on the market's behalf. 12-month target price USD 380, slightly above base case to reflect option value from the FSD rollout in China.
 
-On historical valuation, Tesla's P/S ranged 10–25x in 2020–2021, fell to 8x in 2024 and is about 14x now (RMB 1.48 trillion ÷ RMB 103.6 billion TTM revenue). At P/S 14x and P/E 389x, the market is pricing sharp margin expansion, not sharp revenue growth.
+On historical valuation, Tesla's P/S ranged 10–25x in 2020–2021, fell to 8x in 2024 and is about 14x now (RMB 1.48 trillion ÷ USD 103.6 billion TTM revenue). At P/S 14x and P/E 389x, the market is pricing sharp margin expansion, not sharp revenue growth.
 
 Cross-check against comparables: Apple P/S about 8x, P/E 30x; Nvidia P/S about 25x, P/E 45x; BYD P/S about 0.9x, P/E 30x. Tesla's P/S sits between Apple and Nvidia, yet its P/E is more than ten times either—it trades on "hardware-company revenue plus software-company valuation," the most dangerous kind of mismatch.
 

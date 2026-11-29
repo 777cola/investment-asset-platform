@@ -12,7 +12,7 @@ ASML 2026Q3 results and earnings call (2026/10/13). Gross profit of 6,706 = 11,6
 
 | Metric | 2026Q3 | 2025Q3 | YoY | Note |
 |---|---|---|---|---|
-| Net sales | 11,662 | 7,516 | +55.2% | Guidance at the high end of RMB 11–12 billion |
+| Net sales | 11,662 | 7,516 | +55.2% | Guidance at the high end of EUR 11–12 billion |
 | Gross profit | 6,706 | — | Gross margin 57.5% | Calculated value, guidance upper limit 57% |
 | Installation management revenue | 3,289 | — | approx. +50% | Above the guidance of about 290 million |
 | Net profit | 4,960 | 2,125 | +133.4% | Including about 500 one-off |
@@ -67,11 +67,11 @@ This is the best balance-sheet shape in the equipment industry—net cash, low-i
 
 The other side: prepayments are "customer commitments to future delivery," and if orders are delayed that money becomes delivery pressure or even refunds. Looking at cash means looking beyond the increase to the maturity structure of contract liabilities—not disclosed in this quarter's press release, so we must wait for the full quarterly report.
 
-## Layer five: guidance — the bridge to RMB 44–45 billion
+## Layer five: guidance — the bridge to EUR 44–45 billion
 
-Full-year guidance was raised to RMB 44–45 billion from RMB 43–45 billion, with only the low end lifted. The arithmetic: the first three quarters total roughly RMB 29.8 billion (Q1 about RMB 8.8 billion, Q2 about RMB 9.33 billion, Q3 RMB 11.66 billion; Q1/Q2 derived), plus Q4 guidance of RMB 14.2–15.2 billion, giving RMB 44–45 billion, midpoint RMB 44.5 billion, up about +36% YoY.
+Full-year guidance was raised to EUR 44–45 billion from EUR 43–45 billion, with only the low end lifted. The arithmetic: the first three quarters total roughly EUR 29.8 billion (Q1 about EUR 8.8 billion, Q2 about EUR 9.33 billion, Q3 EUR 11.66 billion; Q1/Q2 derived), plus Q4 guidance of EUR 14.2–15.2 billion, giving EUR 44–45 billion, midpoint EUR 44.5 billion, up about +36% YoY.
 
-Q4 guidance of RMB 14.2–15.2 billion and gross margin of about 57% implies a further 22%–30% QoQ increase. Delivering that growth in the fourth quarter shows delivery is accelerating—about 65 EUV units for the full year, up more than +50% YoY, with capacity the only constraint. Full-year gross margin guidance is about 56%, a clear step up from 2025.
+Q4 guidance of EUR 14.2–15.2 billion and gross margin of about 57% implies a further 22%–30% QoQ increase. Delivering that growth in the fourth quarter shows delivery is accelerating—about 65 EUV units for the full year, up more than +50% YoY, with capacity the only constraint. Full-year gross margin guidance is about 56%, a clear step up from 2025.
 
 ## Three easily misread points
 

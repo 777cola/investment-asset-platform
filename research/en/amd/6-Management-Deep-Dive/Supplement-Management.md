@@ -20,7 +20,7 @@ Shareholding and compensation figures are approximate, based on the 2025 proxy s
 
 > Shareholding and compensation figures are approximate, based on public proxy-statement data (2025 proxy; the 2026 proxy has not yet been released). They are labelled "rough estimate" and should not be cited as precise data. Biographical details are drawn from company IR pages and public reports.
 
-## The takeover bid: RMB 2.3 billion in cash, with the share price at USD 3
+## The takeover bid: USD 2.3 billion in cash, with the share price at USD 3
 
 By October 2014 AMD stood on the brink of collapse. Revenue was USD 5.5 billion, the company had posted three consecutive years of losses, and cash of USD 2.3 billion sat against USD 2 billion of debt. Intel had squeezed its x86 share below 10%, and its server share was in the single digits. The board cycled through three CEOs before finally choosing an internal technologist — Lisa Su, then COO.
 

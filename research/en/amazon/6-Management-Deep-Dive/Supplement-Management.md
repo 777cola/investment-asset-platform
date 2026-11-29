@@ -25,10 +25,10 @@ Shareholding: Bezos 884 million shares / 8.2%, Jassy 2.3 million shares / 0.02%,
 | Time | Action | Amount | Assessment |
 |---|---|---|---|
 | Full year 2026 | Cash capex (guidance) | approx. USD 220 billion | Record high, nearly double YoY; further "significant increase" planned for 2027 |
-| Q3 2026 single quarter | Purchase of property and equipment | USD 77.26 billion (+120%) | It came in 30% above consensus, pushing TTM free cash flow to negative RMB 42.4 billion |
-| Within 2026 | Long-term debt | RMB 65.6 billion → RMB 173.1 billion (+RMB 107.5 billion) | From "cash-rich" to "debt-financed expansion," with quarterly interest expense of RMB 1.69 billion |
+| Q3 2026 single quarter | Purchase of property and equipment | USD 77.26 billion (+120%) | It came in 30% above consensus, pushing TTM free cash flow to negative USD 42.4 billion |
+| Within 2026 | Long-term debt | USD 65.6 billion → USD 173.1 billion (+USD 107.5 billion) | From "cash-rich" to "debt-financed expansion," with quarterly interest expense of USD 1.69 billion |
 | 2026/10 | Amazon Leo acquires Globalstar spectrum | USD 11.5 billion (FCC approval on 10/27) | The second big opportunity in satellite internet: commercialisation pushed to end-2026 |
-| First half of 2026 | Appreciation of Anthropic equity investment | Book gains within other income: RMB 68.3 billion in 1H–3Q | Non-operating items made up 46% of pre-tax profit, inflating reported net profit |
+| First half of 2026 | Appreciation of Anthropic equity investment | Book gains within other income: USD 68.3 billion in 1H–3Q | Non-operating items made up 46% of pre-tax profit, inflating reported net profit |
 | Within one year from October 2025 | Corporate role layoffs | More than 30,000 positions cumulatively | Largest layoffs on record, with hundreds more cut in October 2026; retail hit hardest |
 | Long term | Dividends / Buybacks | 0 | Never paid a dividend; buybacks serve only to offset equity-incentive dilution |
 
@@ -62,7 +62,7 @@ The second is the shareholding structure. Jassy holds 0.02% and 1.05 million unv
 
 Born in 1968, Jassy turns 58 in 2026, his fifth year as CEO, with no publicly disclosed succession plan. The most likely internal successors are AWS CEO Garman and Worldwide Stores CEO Herrington—one runs the profit pool, the other the traffic pool. The upside of this structure is that neither would cause an immediate loss of control if either took over; the downside is that there is no "all-round" heir.
 
-The real risk is not succession but Bezos's stake. He keeps selling under a 10b5-1 plan, and 8.2% is already a historic low. If he cuts his stake below 5% over the next five years, the company's "founder premium" will disappear and the market's tolerance for long-termism will decline—no small matter for a company burning RMB 220 billion in cash.
+The real risk is not succession but Bezos's stake. He keeps selling under a 10b5-1 plan, and 8.2% is already a historic low. If he cuts his stake below 5% over the next five years, the company's "founder premium" will disappear and the market's tolerance for long-termism will decline—no small matter for a company burning USD 220 billion in cash.
 
 ## Sources
 

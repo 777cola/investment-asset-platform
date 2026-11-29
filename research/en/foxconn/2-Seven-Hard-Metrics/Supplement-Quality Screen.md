@@ -6,7 +6,7 @@
 
 ## Notes
 
-Seven thresholds define the framework: ROE ≥15%; gross margin ≥20% and not declining; operating margin ≥8%; net profit growth ≥ revenue growth; positive FCF for three consecutive years; interest coverage ≥8x with net debt ratio <50%; and payout ratio ≥40% with no frequent equity raises. 2025 ROE is derived from net profit of about RMB 167.6 billion (EPS RMB 12.09 × about 13.86 billion shares) and period-end equity of about RMB 1.9 trillion; 2026E uses net profit of about RMB 264 billion (EPS RMB 19.06 × about 14.06 billion shares). The DuPont breakdown is approximate, with asset turnover and equity multiplier estimated from the 2026Q2 balance sheet.
+Seven thresholds define the framework: ROE ≥15%; gross margin ≥20% and not declining; operating margin ≥8%; net profit growth ≥ revenue growth; positive FCF for three consecutive years; interest coverage ≥8x with net debt ratio <50%; and payout ratio ≥40% with no frequent equity raises. 2025 ROE is derived from net profit of about TWD 167.6 billion (EPS TWD 12.09 × about 13.86 billion shares) and period-end equity of about TWD 1.9 trillion; 2026E uses net profit of about TWD 264 billion (EPS TWD 19.06 × about 14.06 billion shares). The DuPont breakdown is approximate, with asset turnover and equity multiplier estimated from the 2026Q2 balance sheet.
 
 ## Seven hard metrics for weeding out the weak
 

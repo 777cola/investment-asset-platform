@@ -2,7 +2,7 @@
 
 - Research date：2026/11/09
 - Price：1411.95 USD
-- Market cap：About USD 1.33 trillion
+- Market cap：approx. USD 1.33 trillion
 
 ## Notes
 
@@ -15,7 +15,7 @@ Compensation and shareholdings are order-of-magnitude estimates from public prox
 | David Ricks | Chairman and CEO (since 2017) | The stake is minimal (below 0.1%), and total 2024 compensation was around USD 25 million, predominantly performance shares. | Joined Eli Lilly in 1996; previously President of the US region and President of Lilly Bio-Medicines; pharmacy background rather than a finance career |
 | Lucas Montarce | CFO (since 2024) | Undisclosed shareholding | Eli Lilly internal promotion; previously led global finance and business services; has enforced capex discipline since taking over |
 | Daniel Skovronsky | Chief Scientific Officer and President of Lilly Research Laboratories | Undisclosed shareholding | Neuroscience background; led Kisunla (Alzheimer's) and tirzepatide indication expansion |
-| Board of Directors | About 11 people, with independent directors in the majority | — | Single-class share structure with no dual-class voting rights; the CEO and chair roles are not separated |
+| Board of Directors | approx. 11 people, with independent directors in the majority | — | Single-class share structure with no dual-class voting rights; the CEO and chair roles are not separated |
 
 > Compensation and shareholdings are order-of-magnitude estimates drawn from public proxy filings (fiscal 2024) and have not been checked line by line against the latest proxy. Lilly has no dual-class share structure, rare among large pharma companies.
 

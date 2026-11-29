@@ -6,19 +6,19 @@
 
 ## Notes
 
-The assumptions and verification indicators in this report are our own, drawing on the six-gate working papers and earnings call content. Data centre annualised revenue of RMB 26.9 billion = 67.18×4; the basis for the 2027 doubling is ambiguous and is explained in the body text. No official source exists for share data; our estimates reference Mercury Research's historical methodology and public reports.
+The assumptions and verification indicators in this report are our own, drawing on the six-gate working papers and earnings call content. Data centre annualised revenue of USD 26.9 billion = 67.18×4; the basis for the 2027 doubling is ambiguous and is explained in the body text. No official source exists for share data; our estimates reference Mercury Research's historical methodology and public reports.
 
 ## Core assumptions and validation status
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| Data center revenue to roughly double in 2027 to about USD 135 billion | 2026Q2 data centre revenue reached RMB 6.718 billion, up 107% YoY and equivalent to RMB 26.9 billion annualised | Data centre revenue: Q3 ≥ RMB 7.5 billion; Q4 ≥ RMB 8.5 billion | To be verified |
+| Data center revenue to roughly double in 2027 to about USD 135 billion | 2026Q2 data centre revenue reached USD 6.718 billion, up 107% YoY and equivalent to USD 26.9 billion annualised | Data centre revenue: Q3 ≥ USD 7.5 billion; Q4 ≥ USD 8.5 billion | To be verified |
 | Gross margin holds above 55% | 2026Q2 56.0%, up 12.8pct YoY | Q3 and Q4 gross margin ≥55% | Preliminary conclusion |
 | MI450 revenue ≥ USD 3 billion in Q4 2026 alone | Q3 begins to contribute, with management guiding to a significant volume ramp in 2H | Quarterly "Instinct revenue" or data center QoQ incremental | To be verified |
 | AI accelerator share rises from 9% to above 15% | Oracle 50,000 units, OpenAI 6GW, Anthropic 2GW orders | Third-party share data (Mercury/IDC) or Nvidia data-center growth comparison | Unrealized |
 | ROCm ecosystem gap narrows to "portable" | ROCm 7 supports the PyTorch/vLLM mainline | First-day adoption rate of mainstream models; customer migration case studies | Partly realized |
 
-> On the company's definition, "doubling in 2027" means data centre revenue doubles versus 2026. Annualised 2026 data centre revenue is about RMB 26.9 billion (67.18×4), so doubling implies about RMB 54 billion. The "RMB 135 billion in 2027" figure, by contrast, rests on a 2026 base of about RMB 67.5 billion. The two are inconsistent and the company has not specified the base; this report adopts the conservative reading of "annualised doubling." The share data are estimates, with no official basis.
+> On the company's definition, "doubling in 2027" means data centre revenue doubles versus 2026. Annualised 2026 data centre revenue is about USD 26.9 billion (67.18×4), so doubling implies about USD 54 billion. The "USD 135 billion in 2027" figure, by contrast, rests on a 2026 base of about USD 67.5 billion. The two are inconsistent and the company has not specified the base; this report adopts the conservative reading of "annualised doubling." The share data are estimates, with no official basis.
 
 ## The key question: doubling from what base?
 

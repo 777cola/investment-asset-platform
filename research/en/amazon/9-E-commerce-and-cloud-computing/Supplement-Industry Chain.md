@@ -26,7 +26,7 @@ Industry-chain gross margin ranges are industry estimates, based on each company
 
 ## Amazon is the largest buyer and holds the least bargaining power
 
-Profit distribution along the compute chain is clear: the money sits with memory and chips. 2026 DRAM contract prices are rising 60%–70%, NAND is more than doubling, HBM is in short supply, and institutions expect the shortage to persist into 2027. On the call the CFO said plainly that "component pricing remains a headwind," and Jassy likewise flagged "rising costs for components such as memory." This is a company with a market cap of RMB 2.8 trillion bowing to three memory makers.
+Profit distribution along the compute chain is clear: the money sits with memory and chips. 2026 DRAM contract prices are rising 60%–70%, NAND is more than doubling, HBM is in short supply, and institutions expect the shortage to persist into 2027. On the call the CFO said plainly that "component pricing remains a headwind," and Jassy likewise flagged "rising costs for components such as memory." This is a company with a market cap of USD 2.8 trillion bowing to three memory makers.
 
 It is responding on two fronts. First, in-house chips: Graviton delivers 30%–40% better price-performance than peers, Trainium matches Nvidia in inference scenarios, and customers saved over USD 2 billion this quarter as a result. Second, it is scaling procurement volume beyond what others can match — but volume does not equal low prices, and when capacity is constrained, volume buys "priority supply," not a "discount."
 

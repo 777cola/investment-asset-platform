@@ -2,7 +2,7 @@
 
 - Research date：2026/11/09
 - Price：1411.95 USD
-- Market cap：About USD 1.33 trillion
+- Market cap：approx. USD 1.33 trillion
 
 ## Notes
 
@@ -15,9 +15,9 @@
 | Operating revenue | 45,043 | 91,500 | 108,000 | 121,000 |
 | Year-on-year growth rate | +32% | +40% | +18% | +12% |
 | Gross margin | 81.3% | 84.0% | 82.0% | 79.0% |
-| Net profit (Non-GAAP) | Approximately 12,200 | 33,400 | 39,500 | 44,700 |
+| Net profit (Non-GAAP) | approx. 12,200 | 33,400 | 39,500 | 44,700 |
 | Earnings per share (Non-GAAP) | USD 12.99 | USD 35.50 | USD 42.00 | USD 47.50 |
-| Dividend per share | USD 5.20 | USD 4.52 | Approximately USD 5.00 | About USD 5.50 |
+| Dividend per share | USD 5.20 | USD 4.52 | approx. USD 5.00 | approx. USD 5.50 |
 
 > 2024A is company-disclosed: revenue USD 45.043 billion, Non-GAAP EPS USD 12.99. 2026E uses the midpoint of company guidance: revenue 91–92 billion, EPS 35.00–36.00. 2027E/2028E are forecasts in this report, not company guidance: revenue growth 18%/12%, gross margin declining year by year. 2026E net profit is derived as USD 35.50 × 941 million shares.
 
@@ -40,7 +40,7 @@
 | Other products (oncology, immunology, neurology, etc.) | 30,200 | 31,500 | 32,500 | +4% |
 | Total | 91,500 | 108,000 | 121,000 | +18% |
 
-> Tirzepatide 2026E: RMB 43.77 billion for the first three quarters plus approximately RMB 16.2 billion in Q4. Foundayo 2026E uses downward-revised sell-side consensus of USD 1.3 billion (Jiemian News / Pojian Bio, 2026/11/09). Other products are extrapolated from Q3 annualised, at +8.4% YoY. 2027E/2028E are forecasts of this report.
+> Tirzepatide 2026E: USD 43.77 billion for the first three quarters plus approximately USD 16.2 billion in Q4. Foundayo 2026E uses downward-revised sell-side consensus of USD 1.3 billion (Jiemian News / Pojian Bio, 2026/11/09). Other products are extrapolated from Q3 annualised, at +8.4% YoY. 2027E/2028E are forecasts of this report.
 
 ## I. Company Overview
 

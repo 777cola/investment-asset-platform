@@ -6,7 +6,7 @@
 
 ## Notes
 
-Shareholding and compensation are approximate magnitudes taken from the proxy statement; Ternus's compensation is on an SVP basis, while the CEO package has yet to be disclosed. Capital allocation figures are multi-year cumulative amounts aggregated from annual report cash flow line items and have not been verified year by year. The EUR 13 billion Irish back-tax payment and the EUR 1.84 billion EU fine are per public regulatory filings. We estimate R&D and capex in this report from the expense ratio (revenue of RMB 469 billion × 8.5%). The January 2019 guidance cut refers to the company's public letter of January 2, 2019.
+Shareholding and compensation are approximate magnitudes taken from the proxy statement; Ternus's compensation is on an SVP basis, while the CEO package has yet to be disclosed. Capital allocation figures are multi-year cumulative amounts aggregated from annual report cash flow line items and have not been verified year by year. The EUR 13 billion Irish back-tax payment and the EUR 1.84 billion EU fine are per public regulatory filings. We estimate R&D and capex in this report from the expense ratio (revenue of USD 469 billion × 8.5%). The January 2019 guidance cut refers to the company's public letter of January 2, 2019.
 
 ## Key people and governance structure (August 2026)
 
@@ -25,7 +25,7 @@ Shareholding and compensation are approximate magnitudes taken from the proxy st
 
 | Metric | Amount | Nature | Comment |
 |---|---|---|---|
-| Cumulative buyback | approx. USD 500 billion (seven years) | Ordinary shareholder returns | Roughly RMB 70 billion a year on average; the 2026 annualised run rate has reached RMB 100 billion, achieved by buying at highs |
+| Cumulative buyback | approx. USD 500 billion (seven years) | Ordinary shareholder returns | Roughly USD 70 billion a year on average; the 2026 annualised run rate has reached USD 100 billion, achieved by buying at highs |
 | Dividend | Roughly USD 15.6 billion a year, rising for 13 consecutive years | Regular dividend | Dividend yield of about 0.35%, below government bonds; returns come from buybacks, not dividends |
 | R&D investment | approx. USD 40 billion in FY2026 (8.5% of revenue) | Operating investment | AI and in-house baseband chips remain the key focus, though the results have yet to show up in revenue |
 | Capital expenditure | approx. USD 12 billion annually | Operating investment | Ultra-light asset structure; AI servers and data centres are starting to push this line item higher |

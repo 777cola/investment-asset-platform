@@ -42,7 +42,7 @@ Days sales outstanding is the way to verify this: if revenue grows 40% while rec
 
 Three hard triggers, any one of which removes the stock from the watchlist: ① gross margin below 5.8% for two consecutive quarters, signalling structural dilution from the full-cabinet model beyond expectations; ② quarterly revenue falling QoQ with no guidance cut and no explanation on the earnings call, signalling a break in order visibility; ③ receivables turnover days up more than 15 days YoY, signalling deteriorating customer credit.
 
-Conversely, any one of three improvements warrants an upgrade: gross margin above 6.5% for two consecutive quarters, free cash flow turning positive, or the share price falling below RMB 180 (a valuation trigger, not a fundamental one). Why fix these conditions in writing: no need to agonise anew each quarter—just watch the metrics.
+Conversely, any one of three improvements warrants an upgrade: gross margin above 6.5% for two consecutive quarters, free cash flow turning positive, or the share price falling below TWD 180 (a valuation trigger, not a fundamental one). Why fix these conditions in writing: no need to agonise anew each quarter—just watch the metrics.
 
 ## Watch calendar
 

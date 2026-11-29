@@ -26,9 +26,9 @@ This is the full 12-chapter broker-grade report. The rating is consistent with t
 
 | Scenario | 2027 revenue | 2027 net profit | Assign multiple | Target market cap | Target price |
 |---|---|---|---|---|---|
-| Pessimistic | RMB 13 billion | RMB 4.2 billion | 60x | RMB 252 billion | ¥400（−65%） |
-| Neutral | RMB 17.5 billion | RMB 6.5 billion | 80x | RMB 520 billion | ¥830（−28%） |
-| Optimistic | RMB 22 billion | RMB 8.5 billion | 110x | RMB 935.0 billion | ¥1,450（+25%） |
+| Pessimistic | RMB 13 billion | RMB 4.2 billion | 60x | RMB 252 billion | ¥400 (−65%)  |
+| Neutral | RMB 17.5 billion | RMB 6.5 billion | 80x | RMB 520 billion | ¥830 (−28%)  |
+| Optimistic | RMB 22 billion | RMB 8.5 billion | 110x | RMB 935.0 billion | ¥1,450 (+25%)  |
 
 > Target price = target market cap ÷ 628.29 million shares. Upside/(downside) is measured against the current RMB 1,156.00 (17 August 2026 close). Multiples reflect the growth-stock ranges specified in this report, not consensus.
 

@@ -6,7 +6,7 @@
 
 ## Notes
 
-Data as of 2026/08/07; the report runs to 12 chapters. 2026E revenue is built from Q1 of about RMB 10.3 billion (public quarterly report basis), Q2 of 11.536 billion, Q3 guidance of 13 billion and Q4 of about 14 billion. Chapter 9 sets out the assumptions behind the three 2027E scenarios. EPS is calculated on 1.66 billion shares and excludes potential dilution from the OpenAI warrant (capped at 160 million shares). The EBIT multiples used in the sum-of-the-parts valuation are the report's own. All derived figures are marked and are not company-disclosed data.
+Data as of 2026/08/07; the report runs to 12 chapters. 2026E revenue is built from Q1 of about USD 10.3 billion (public quarterly report basis), Q2 of 11.536 billion, Q3 guidance of 13 billion and Q4 of about 14 billion. Chapter 9 sets out the assumptions behind the three 2027E scenarios. EPS is calculated on 1.66 billion shares and excludes potential dilution from the OpenAI warrant (capped at 160 million shares). The EBIT multiples used in the sum-of-the-parts valuation are the report's own. All derived figures are marked and are not company-disclosed data.
 
 ## Financial summary (USD billion)
 
@@ -65,21 +65,21 @@ Cost structure: materials 44% of revenue (HBM and GPU dies the largest component
 
 The difference versus Nvidia is what gets sold: Nvidia sells complete racks (GPU + networking + software + services); AMD sells GPUs and reference designs, leaving OEMs to assemble the racks. AMD's pricing is therefore 20%–30% lower and its gross margin 19 percentage points lower.
 
-Unit economics: the MI450 sells for around USD 30,000 per card against material cost of RMB 1.6–1.8 million, a 40%–45% gross margin; a single EPYC chip sells for USD 8,000–15,000 at a 60%–70% gross margin. The company-wide 56% is the weighted blend. Revenue recognition runs through delivery, racking and acceptance—a 3–6 month cycle.
+Unit economics: the MI450 sells for around USD 30,000 per card against material cost of USD 1.6–1.8 million, a 40%–45% gross margin; a single EPYC chip sells for USD 8,000–15,000 at a 60%–70% gross margin. The company-wide 56% is the weighted blend. Revenue recognition runs through delivery, racking and acceptance—a 3–6 month cycle.
 
 Customer mix: AMD's top five customers contribute about half of revenue, versus about one-third for Nvidia. Higher concentration means greater elasticity—AMD rises faster when demand climbs and falls harder when it turns. This, not the trading structure, is the fundamental reason its beta exceeds 1.
 
 ## Chapter 4 Financial Analysis
 
-2026Q2 revenue RMB 11.536 billion, +50.1% YoY; gross profit RMB 6.463 billion, gross margin 56.0%; operating income RMB 1.990 billion, margin 17.3%; GAAP net income RMB 2.297 billion, EPS USD 1.39, non-GAAP EPS USD 1.66.
+2026Q2 revenue USD 11.536 billion, +50.1% YoY; gross profit USD 6.463 billion, gross margin 56.0%; operating income USD 1.990 billion, margin 17.3%; GAAP net income USD 2.297 billion, EPS USD 1.39, non-GAAP EPS USD 1.66.
 
-Cash generation is strong: operating cash flow of roughly RMB 3 billion (approximate), capex RMB 808 million, free cash flow of roughly RMB 2.2 billion. The balance sheet is clean: long-term debt in the RMB 3 billion range, net cash positive, goodwill RMB 24 billion with no impairment.
+Cash generation is strong: operating cash flow of roughly USD 3 billion (approximate), capex USD 808 million, free cash flow of roughly USD 2.2 billion. The balance sheet is clean: long-term debt in the USD 3 billion range, net cash positive, goodwill USD 24 billion with no impairment.
 
-ROE is 10% — TTM net income of roughly RMB 6.4 billion on net assets of roughly RMB 63 billion — below top-tier semiconductor companies (NVIDIA 80%, TSMC 35%), because the 2022 Xilinx acquisition was paid in stock, inflating net assets.
+ROE is 10% — TTM net income of roughly USD 6.4 billion on net assets of roughly USD 63 billion — below top-tier semiconductor companies (NVIDIA 80%, TSMC 35%), because the 2022 Xilinx acquisition was paid in stock, inflating net assets.
 
-Costs run high for a fabless company: R&D of roughly RMB 2.4 billion (21% of revenue) and SG&A of roughly RMB 1.1 billion (9%), 30% combined, because it must support CPU, GPU and FPGA lines at once. The effective tax rate this quarter was about 12%, below the 15% statutory rate, aided by R&D credits and an overseas structure; likely back to 15% in 2027.
+Costs run high for a fabless company: R&D of roughly USD 2.4 billion (21% of revenue) and SG&A of roughly USD 1.1 billion (9%), 30% combined, because it must support CPU, GPU and FPGA lines at once. The effective tax rate this quarter was about 12%, below the 15% statutory rate, aided by R&D credits and an overseas structure; likely back to 15% in 2027.
 
-The YoY comparison shows the quality: 2025Q2 revenue RMB 7.685 billion, gross margin 43.2%, operating loss RMB 134 million; 2026Q2 revenue RMB 11.536 billion, gross margin 56.0%, operating income RMB 1.990 billion. In one year, from a loss to a 17.3% operating margin — a pace of improvement rarely seen in semiconductor history.
+The YoY comparison shows the quality: 2025Q2 revenue USD 7.685 billion, gross margin 43.2%, operating loss USD 134 million; 2026Q2 revenue USD 11.536 billion, gross margin 56.0%, operating income USD 1.990 billion. In one year, from a loss to a 17.3% operating margin — a pace of improvement rarely seen in semiconductor history.
 
 ## Chapter 5 Management
 
@@ -133,13 +133,13 @@ Sensitivity: every 1-point decline in gross margin cuts EPS by 3%; every 3-point
 
 ## Chapter 9 Earnings Forecast
 
-2026E: revenue about RMB 49 billion (Q1 about 10.3 + Q2 11.536 + Q3 guidance 13 + Q4 about 14), net profit about RMB 10 billion, EPS about USD 6.2.
+2026E: revenue about USD 49 billion (Q1 about 10.3 + Q2 11.536 + Q3 guidance 13 + Q4 about 14), net profit about USD 10 billion, EPS about USD 6.2.
 
-2027E, three scenarios: bear case revenue RMB 70 billion, net profit RMB 20 billion, EPS 12; base case revenue RMB 130 billion, net profit RMB 31.5 billion, EPS 19; bull case revenue RMB 160 billion, net profit RMB 40 billion, EPS 24.
+2027E, three scenarios: bear case revenue USD 70 billion, net profit USD 20 billion, EPS 12; base case revenue USD 130 billion, net profit USD 31.5 billion, EPS 19; bull case revenue USD 160 billion, net profit USD 40 billion, EPS 24.
 
-Key assumptions: the base case assumes data center revenue of RMB 100 billion (share of about 25%), gross margin of 57% and a tax rate of 15%. If share reaches only 15% (data center RMB 60 billion), EPS falls to 13–14, implying a share price below USD 300.
+Key assumptions: the base case assumes data center revenue of USD 100 billion (share of about 25%), gross margin of 57% and a tax rate of 15%. If share reaches only 15% (data center USD 60 billion), EPS falls to 13–14, implying a share price below USD 300.
 
-Quarterly breakdown: Q3 guidance of RMB 13 billion ±0.3 billion, assuming data center 7.8 billion, client 3.3 billion, gaming 0.7 billion and embedded 1.0 billion; Q4 at +8% QoQ to RMB 14 billion, with data center 8.5 billion. Full-year data center revenue about RMB 30 billion, +58% versus RMB 19 billion in 2025.
+Quarterly breakdown: Q3 guidance of USD 13 billion ±0.3 billion, assuming data center 7.8 billion, client 3.3 billion, gaming 0.7 billion and embedded 1.0 billion; Q4 at +8% QoQ to USD 14 billion, with data center 8.5 billion. Full-year data center revenue about USD 30 billion, +58% versus USD 19 billion in 2025.
 
 Visibility into 2028 is zero. Nvidia's Rubin Ultra launches in the second half of 2027, and AMD's MI500 has no public details yet. The 2027 EPS peak may therefore be the high point for the next three years — pricing the 2026 share price on 2027 EPS carries the inherent risk of valuing a cyclical stock on peak earnings.
 

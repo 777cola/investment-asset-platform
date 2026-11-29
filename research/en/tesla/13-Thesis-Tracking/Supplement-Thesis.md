@@ -16,7 +16,7 @@ All evidence is drawn from Tesla's 2026Q2 financial report (2026/07/22), the Q1/
 | Energy storage becomes the second growth curve | Energy storage deployments rose 13.5GWh (+41%), yet revenue grew just 12.6% and segment gross margin came in at 20.4% versus 39.5% a year earlier | Segment gross margin ≥25%, revenue growth ≥25% | Below target |
 | FSD has monetizable scale | Services revenue rose a record 50%, though FSD revenue was not disclosed separately | FSD revenue disclosed separately, or subscriber count disclosed | Unverified |
 | Robotaxi can operate without safety drivers across multiple cities | Robotaxi coverage spans 7 major US metro areas; driverless operations in Dallas and Houston since April | Number of cities without safety drivers, weekly paid orders | Preliminary conclusion |
-| Capex can self-finance | FCF -RMB 1.092 billion; capex RMB 5.789 billion, with full-year capex above RMB 25 billion and a RMB 30 billion facility in reserve | Two consecutive quarters of positive FCF | Disproven |
+| Capex can self-finance | FCF -USD 1.092 billion; capex USD 5.789 billion, with full-year capex above USD 25 billion and a USD 30 billion facility in reserve | Two consecutive quarters of positive FCF | Disproven |
 
 > The assumptions in this report draw on Tesla's 2026Q2 financial statements and public disclosures. Status definitions: Confirmed = metric achieved; Preliminary = direction correct but scale unverified; Under observation = neither deteriorated nor confirmed; Not met = metric clearly missed; Falsified = opposite to the assumed direction.
 
@@ -28,9 +28,9 @@ The absolute level matters less than whether "cost reduction can outrun price cu
 
 ## Hypothesis 2 and 3: energy storage and FSD—one falls short, one is invisible
 
-Energy storage has a volume-up, price-down problem: 13.5GWh, up 41% YoY, but revenue up only 12.6% and unit price down about 20%. Segment gross margin was 20.4%, halved from 39.5% a year earlier, and includes a RMB 240 million supplier battery warranty provision.Add back the one-off and gross margin is roughly 28% — the thesis hasn't broken, it was just obscured by a one-time item.
+Energy storage has a volume-up, price-down problem: 13.5GWh, up 41% YoY, but revenue up only 12.6% and unit price down about 20%. Segment gross margin was 20.4%, halved from 39.5% a year earlier, and includes a USD 240 million supplier battery warranty provision.Add back the one-off and gross margin is roughly 28% — the thesis hasn't broken, it was just obscured by a one-time item.
 
-FSD has a visibility problem: services revenue was RMB 4.581 billion, up 50% YoY, and the company says FSD subscription growth is in there but won't give the amount.A segment contributing 16% of revenue and growing 50%, with no segment data at all — that's rare among large US-listed companies.
+FSD has a visibility problem: services revenue was USD 4.581 billion, up 50% YoY, and the company says FSD subscription growth is in there but won't give the amount.A segment contributing 16% of revenue and growing 50%, with no segment data at all — that's rare among large US-listed companies.
 
 Taken together:energy storage is visibly good but obscured by a one-off; FSD is invisibly good and taken on faith.The former can be verified in the next earnings report; the latter can only wait for the company to disclose it.
 
@@ -44,9 +44,9 @@ The status is therefore "preliminarily established": the technology route works,
 
 ## Assumption 5: capex self-funding — disproven, and this is the most important change
 
-2026Q2 operating cash flow was RMB 4.697 billion, capex RMB 5.789 billion and free cash flow negative RMB 1.092 billion. Full-year guidance exceeds USD 25 billion (USD 8.5 billion in 2025), alongside preparations for a borrowing facility of up to USD 30 billion. Put the three numbers together and only one conclusion holds: starting this year, Tesla will rely on external funding to expand.
+2026Q2 operating cash flow was USD 4.697 billion, capex USD 5.789 billion and free cash flow negative USD 1.092 billion. Full-year guidance exceeds USD 25 billion (USD 8.5 billion in 2025), alongside preparations for a borrowing facility of up to USD 30 billion. Put the three numbers together and only one conclusion holds: starting this year, Tesla will rely on external funding to expand.
 
-This is not a financial crisis—it still holds RMB 43.5 billion in cash, with a debt ratio of about 40%. It is a change in the valuation logic: from a self-funding growth stock to an asset-heavy company that needs continuous financing. The former can command high multiples; the latter only manufacturing multiples.
+This is not a financial crisis—it still holds USD 43.5 billion in cash, with a debt ratio of about 40%. It is a change in the valuation logic: from a self-funding growth stock to an asset-heavy company that needs continuous financing. The former can command high multiples; the latter only manufacturing multiples.
 
 So the falsification of this assumption matters more than the other four combined. It does not change whether the company succeeds; it changes how much the market is willing to pay for that success.
 

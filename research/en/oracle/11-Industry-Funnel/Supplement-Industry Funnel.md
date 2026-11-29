@@ -15,16 +15,16 @@ Market caps are approximate as of early September 2026; P/E is GAAP TTM; ROE is 
 | Microsoft MSFT | USD 4.0 trillion | +18% | approx. 69% | approx. 33x | approx. 35% | Strong positive |
 | Amazon AMZN | USD 2.6 trillion | +13% | approx. 49% | approx. 35x | approx. 24% | Positive, squeezed by capex |
 | Google GOOGL | USD 3.0 trillion | +14% | approx. 58% | approx. 26x | approx. 32% | Strong positive |
-| Oracle ORCL | USD 440 billion | +30% | approx. 65% | 23.5x (GAAP)  | 80%+ (distorted) | Negative RMB 5.4 billion per quarter |
+| Oracle ORCL | USD 440 billion | +30% | approx. 65% | 23.5x (GAAP)  | 80%+ (distorted) | Negative USD 5.4 billion per quarter |
 | Salesforce CRM | USD 250 billion | +9% | approx. 77% | approx. 22x | approx. 12% | Positive |
 | SAP | USD 300 billion | +10% | approx. 73% | approx. 35x | approx. 15% | Positive |
-| CoreWeave | approx. USD 30 billion | +168% | approx. 74% (adjusted) | — (net profit negative) | Negative | Negative RMB 7.5 billion per quarter |
+| CoreWeave | approx. USD 30 billion | +168% | approx. 74% (adjusted) | — (net profit negative) | Negative | Negative USD 7.5 billion per quarter |
 
 > Market caps are approximate as of early September 2026 and intended for relative comparison only. Growth and gross margin are approximate, based on the latest reported fiscal quarter's public disclosures. Oracle's ROE is distorted because years of buybacks have thinned shareholders' equity, and CoreWeave is not assigned a P/E because its net profit is negative. Data were cross-checked against public reports and not verified line by line against original fiscal-year statements.
 
 ## Round one: positive cash flow — cut two
 
-This is the crudest and most effective filter of the round: a company with negative free cash flow has no valuation anchor. Oracle printed -RMB 5.396 billion for the quarter and CoreWeave -RMB 7.466 billion; both were cut. The remaining five, Amazon included, still generate positive free cash flow despite equally enormous capex — the distinction is not how much they invest but whether the money they invest is money they earned.
+This is the crudest and most effective filter of the round: a company with negative free cash flow has no valuation anchor. Oracle printed -USD 5.396 billion for the quarter and CoreWeave -USD 7.466 billion; both were cut. The remaining five, Amazon included, still generate positive free cash flow despite equally enormous capex — the distinction is not how much they invest but whether the money they invest is money they earned.
 
 This filter cuts the sexiest names, and that is precisely its value. The two fastest-growing companies in AI infrastructure happen to be the two with the worst cash flow — no coincidence, but structure: trading financing for growth.
 
@@ -42,7 +42,7 @@ Google at 26x P/E is cheaper, and the cost advantage of its in-house TPU is more
 
 ## Why Oracle drops out of the funnel first
 
-Its growth (+30%) ranks second among the seven, OCI growth (+121%) ranks first and RPO (RMB 664 billion) ranks first. On growth alone, it should make the final cut. But the first filter in the funnel is quality, not growth.
+Its growth (+30%) ranks second among the seven, OCI growth (+121%) ranks first and RPO (USD 664 billion) ranks first. On growth alone, it should make the final cut. But the first filter in the funnel is quality, not growth.
 
 The more fundamental problem: its growth was bought with the balance sheet, and its moat does not extend to the side that is being built. The database's customer dependence does nothing for OCI's pricing power, and OCI's scale does nothing for the database's contraction (-3%). A company that leads on neither side does not survive the second round of the funnel. That is the complete answer to "why not it."
 
@@ -57,7 +57,7 @@ An Oracle turnaround requires three conditions to hold at once — cash flow tur
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
 - Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Gelonghui, "Record USD 664 billion order book, yet cash flow swings to a USD 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
 - iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

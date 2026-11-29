@@ -2,7 +2,7 @@
 
 - Research date：2026/11/23
 - Price：63.55 HKD
-- Market cap：About HKD 168 billion (roughly USD 21.5 billion)
+- Market cap：approx. HKD 168 billion (roughly USD 21.5 billion)
 
 ## Notes
 
@@ -33,7 +33,7 @@ Sources: Baidu 2026Q3 results (2026/11/16); The Paper, "Li Yanhong: AI cloud inv
 | AI applications | 26 | 8% | 0% |
 | AI-native marketing | 24 | 8% | -15% |
 | Total general business | 250 | 81% | +1% |
-| iQIYI and others (back-calculated) | About 58 | 19% | — |
+| iQIYI and others (back-calculated) | approx. 58 | 19% | — |
 
 > Data source: company filings and the 2026/11/15 earnings briefing. The four segments sum to RMB 25.1 billion; the difference versus the RMB 25.0 billion for general business reflects rounding, with iQiyi and others derived by subtracting general business from total revenue.
 
@@ -45,9 +45,9 @@ Sources: Baidu 2026Q3 results (2026/11/16); The Paper, "Li Yanhong: AI cloud inv
 | Capital expenditure | RMB 7.3 billion | Q2 revenue of RMB11.4bn, narrowing QoQ |
 | Free cash flow (rough estimate) | -45 billion | 28 − 73 |
 | Capex / AI cloud revenue | 0.89x | 73 / 82, rough estimate |
-| Depreciation and amortization (back-solved) | About RMB 2.8 billion | Adjusted EBITDA 45 − adjusted operating profit 17 |
+| Depreciation and amortization (back-solved) | approx. RMB 2.8 billion | Adjusted EBITDA 45 − adjusted operating profit 17 |
 | Cash and investments | RMB 276.6 billion | Company basis, including long-term investments |
-| Total share capital | Approximately 2.64 billion shares | Class A/B combined, 1 ADS = 8 shares |
+| Total share capital | approx. 2.64 billion shares | Class A/B combined, 1 ADS = 8 shares |
 
 > D&A is a derived figure: the company does not disclose it in the summary, and it varies slightly depending on whether amortisation of right-of-use assets is included. Free cash flow does not deduct capitalised R&D.
 
@@ -59,7 +59,7 @@ Sources: Baidu 2026Q3 results (2026/11/16); The Paper, "Li Yanhong: AI cloud inv
 | Less: selling and administrative expenses | -55 | Down 17% YoY |
 | Less: R&D expenses | -48 | Down 7% year on year |
 | Subtotal | 6.07 | 109.07 − 55 − 48 |
-| Other items (derived as residual) | Approximately +0.2 | Including asset impairment, government subsidies and other income; not verified line by line |
+| Other items (derived as residual) | approx. +0.2 | Including asset impairment, government subsidies and other income; not verified line by line |
 | Operating profit | 6.3 | Profit margin 2.0% |
 
 > Other items are a balancing figure (6.3 − 6.07) used only to reconcile the total, not a representation of any individual line item; the company did not disclose them separately in the summary.

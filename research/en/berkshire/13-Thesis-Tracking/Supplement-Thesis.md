@@ -6,17 +6,17 @@
 
 ## Notes
 
-Assumptions and validation metrics are analyst-set. Rough option value: RMB 377.4 billion × (8.3% − 4.5%) = RMB 14.3 billion a year, capitalised at 10x to about USD 143 billion — close to the portion of market cap above 1.4x book (about RMB 1.06 trillion). Cash flow data from the 2026Q3 financial report.
+Assumptions and validation metrics are analyst-set. Rough option value: USD 377.4 billion × (8.3% − 4.5%) = USD 14.3 billion a year, capitalised at 10x to about USD 143 billion — close to the portion of market cap above 1.4x book (about USD 1.06 trillion). Cash flow data from the 2026Q3 financial report.
 
 ## Core assumptions and validation status (2026/11/16)
 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
-| Zero-cost float that keeps growing | Float of RMB 178.5 billion, up RMB 2.1 billion from the start of the year; combined ratio 91.4% | Combined ratio <100%; float grew year on year | Established (marginally weakening) |
+| Zero-cost float that keeps growing | Float of USD 178.5 billion, up USD 2.1 billion from the start of the year; combined ratio 91.4% | Combined ratio <100%; float grew year on year | Established (marginally weakening) |
 | Physical assets deliver 8%+ cash flow growth | BNSF USD 1.729 billion, +19.3%; BHE USD 1.612 billion, +8.3%; Manufacturing USD 4.042 billion, +11.8% | Combined year-on-year growth of the three entities ≥8% | Established |
 | Book value grows 8%–10% annually | A-share book value per share USD 536,590, up 10.5% YoY | Annual book value growth rate | Established |
 | Succession poses no threat to culture or underwriting discipline | Abel's first quarterly report did not gloss over the bad news: buybacks accelerated and management was left unchanged. | Underwriting discipline, management stability, shareholder letter quality | To be watched |
-| RMB 377.4 billion deployed at reasonable prices | M&A of RMB 16.2 billion in the first three quarters, including RMB 6.8 billion for Taylor Morrison; no mega-deals in the RMB 30 billion range | Single deal ≥USD 30 billion and price <15x pre-tax profit | Unverified |
+| USD 377.4 billion deployed at reasonable prices | M&A of USD 16.2 billion in the first three quarters, including USD 6.8 billion for Taylor Morrison; no mega-deals in the USD 30 billion range | Single deal ≥USD 30 billion and price <15x pre-tax profit | Unverified |
 
 > Status criteria: Confirmed = evidence across two or more consecutive quarters; Watch = insufficient sample; Unverified = no corresponding event has yet occurred to test the hypothesis.
 
@@ -24,7 +24,7 @@ Assumptions and validation metrics are analyst-set. Rough option value: RMB 377.
 
 Those first four assumptions together are worth roughly 1.3–1.4x book — the midpoint of the past decade's range. The market now assigns 1.66x; the extra 0.25–0.35x pays not for the existing business but for the option that this money will be deployed at good prices.
 
-Value that option: if the RMB 377.4 billion buys assets at 12x pre-tax profit (about RMB 31.5 billion of pre-tax profit), the annualised return is 8.3%; if it keeps buying 4.5% short-term paper, the gap is about 4 percentage points, equivalent to roughly USD 150 billion of market cap — close to the portion of the current market cap above 1.4x book.
+Value that option: if the USD 377.4 billion buys assets at 12x pre-tax profit (about USD 31.5 billion of pre-tax profit), the annualised return is 8.3%; if it keeps buying 4.5% short-term paper, the gap is about 4 percentage points, equivalent to roughly USD 150 billion of market cap — close to the portion of the current market cap above 1.4x book.
 
 In other words, the market has already priced in the return from deploying the cash. That is why this assumption hanging unresolved is more serious than any single one of the others failing.
 
@@ -38,7 +38,7 @@ If any one of the four holds, the rating drops straight from "Watch" to "Avoid" 
 
 ## Watch calendar: what to watch over the next 12 months
 
-Late February 2027: Annual report and Abel's first shareholder letter. Two things to watch: the weighted average buyback price, and how he frames the RMB 377.4 billion—"patience" or "can't find anything". Early May 2027: Annual shareholder meeting. Watch how Abel handles questions when he fields them alone, and whether Buffett attends.
+Late February 2027: Annual report and Abel's first shareholder letter. Two things to watch: the weighted average buyback price, and how he frames the USD 377.4 billion—"patience" or "can't find anything". Early May 2027: Annual shareholder meeting. Watch how Abel handles questions when he fields them alone, and whether Buffett attends.
 
 Within 45 days of each quarter: 13F filings. The focus is not what was bought but whether cash declined. Each quarterly report: three numbers—the combined ratio, float and buyback amount.
 

@@ -13,7 +13,7 @@ Basis for this report and the metrics used to verify it: evidence is drawn from 
 | Assumptions | Current evidence | Validation metrics | Status |
 |---|---|---|---|
 | EUV supply shortage extends to 2028 | Full-year deliveries of about 65 units (+50%), with a 30% capacity increase still insufficient | Annual deliveries, order value | Established |
-| Installation services grow more than 40% annually | Q3 installed base management revenue reached RMB 3.289 billion, up roughly 50% YoY and ahead of guidance | Quarterly installation revenue growth | Established |
+| Installation services grow more than 40% annually | Q3 installed base management revenue reached EUR 3.289 billion, up roughly 50% YoY and ahead of guidance | Quarterly installation revenue growth | Established |
 | Value pricing to take effect in 2027 | Negotiations with key customers completed; impact to be reflected from 2027 | 2027 gross margin ≥57% | To be verified |
 | Gross margin climbs to a new 56%–57% plateau | Q3 57.5%, Q4 guidance about 57%, full year about 56% | Quarterly gross margin | Partly true |
 | AI capex will not lose speed in 2027 | North American cloud capex: the four hyperscalers set to peak in 2026 | Capex guidance from the four major cloud providers; TSMC capital expenditure | To be verified |

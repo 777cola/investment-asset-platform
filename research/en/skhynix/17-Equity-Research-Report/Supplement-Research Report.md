@@ -25,9 +25,9 @@ Full 12-chapter report; data as of 2026/07/27. 2026E/2027E earnings forecasts ar
 
 | Scenario | 2027 operating profit | Multiple | Net cash | Target price | Upside/(Downside) |
 |---|---|---|---|---|---|
-| Pessimistic | RMB 110 trillion | 4.6x | RMB 120 trillion | KRW 880,000 | -52% |
-| Neutral | RMB 180 trillion | 6.0x | RMB 9.5 trillion | KRW 1.65 million | -9% |
-| Optimistic | RMB 250 trillion | 7.0x | 100 trillion | KRW 2.6 million | +43% |
+| Pessimistic | KRW 110 trillion | 4.6x | KRW 120 trillion | KRW 880,000 | -52% |
+| Neutral | KRW 180 trillion | 6.0x | KRW 9.5 trillion | KRW 1.65 million | -9% |
+| Optimistic | KRW 250 trillion | 7.0x | 100 trillion | KRW 2.6 million | +43% |
 
 > Target market cap = operating profit × multiple + net cash; target price = target market cap / 711 million shares. Net cash is a rough estimate: approximately 58 trillion in Q1 2026 plus approximately 37 trillion from the July ADR offering, less subsequent capex. Probability weighting: bear 30%, base 45%, bull 25%; weighted expected return -9%.
 

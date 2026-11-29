@@ -12,12 +12,12 @@ Market caps are approximate as of November 2026 (Alibaba, JD.com and Trip.com on
 
 | Company | Market cap (approx.) | Latest quarterly revenue growth | Operating margin | Valuation | Screening conclusions |
 |---|---|---|---|---|---|
-| Meituan 03690 | HKD 419 billion | +21.6% | 1.5%（Q3） | 2027E 16.8x | Final selection |
-| Alibaba 09988 | About HKD 2.6 trillion | E-commerce mid-single-digit | E-commerce around 20%, instant retail loss-making | Approximately 18x (non-GAAP) | Alternative; no valuation advantage |
-| JD.com 09618 | About HKD 300 billion | Single digits | Retail 3%–4% | Approximately 9x | Eliminated: highest fulfillment cost |
-| Pinduoduo PDD | About HKD 1.6 trillion equivalent | Around +10% | Approximately 25% | Approximately 10x | Eliminated: not in local life |
+| Meituan 03690 | HKD 419 billion | +21.6% | 1.5% (Q3)  | 2027E 16.8x | Final selection |
+| Alibaba 09988 | approx. HKD 2.6 trillion | E-commerce mid-single-digit | E-commerce around 20%, instant retail loss-making | approx. 18x (non-GAAP) | Alternative; no valuation advantage |
+| JD.com 09618 | approx. HKD 300 billion | Single digits | Retail 3%–4% | approx. 9x | Eliminated: highest fulfillment cost |
+| Pinduoduo PDD | approx. HKD 1.6 trillion equivalent | Around +10% | approx. 25% | approx. 10x | Eliminated: not in local life |
 | Douyin (unlisted) | — | In-store +30% or so | In-store penetration extremely high | — | Eliminated: Not investable |
-| Trip.com 09961 | About HKD 400 billion | Around +15% | About 25% | Approximately 20x | Eliminated: travel and hotel bookings only |
+| Trip.com 09961 | approx. HKD 400 billion | Around +15% | approx. 25% | approx. 20x | Eliminated: travel and hotel bookings only |
 
 > Market caps are approximate as of November 2026, based on each company's Hong Kong or US listing, with growth and margin figures reflecting the latest publicly reported financials. Ranges for Alibaba, JD.com and Trip.com are estimates in this report. Douyin is unlisted, so no market cap or valuation is given.
 

@@ -12,7 +12,7 @@ The eight long-form articles in this module are eight facets of a single study, 
 
 Part 1, Cognitive Reset: Shed the Legacy "Growth Stock" Label. Part 2, Business Essence: Three Arithmetic Questions. Part 3, Moat Anatomy: The Width of Six Rivers. Part 4, Financial Truth: The Most Critical Line in the Three Statements Is Not Profit. Part 5, Industry and Competition: Three Battlefields. Part 6, Management: Two Faces. Part 7, Risk Checklist: Five Risks. Part 8, Decision Framework: Three Sheets of Paper.
 
-All eight parts rest on one set of numbers: revenue RMB 12.874 billion (Q3), operating margin 31.5% (full-year guidance), FCF RMB 12 billion, buybacks RMB 4.8 billion (Q3), share price USD 65.85, P/E 18x (21x normalized). All per-share data are post-split, reflecting the 10-for-1 split effective 2025/11/17.
+All eight parts rest on one set of numbers: revenue USD 12.874 billion (Q3), operating margin 31.5% (full-year guidance), FCF USD 12 billion, buybacks USD 4.8 billion (Q3), share price USD 65.85, P/E 18x (21x normalized). All per-share data are post-split, reflecting the 10-for-1 split effective 2025/11/17.
 
 ## Sources
 

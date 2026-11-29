@@ -15,8 +15,8 @@ Revenue: FY2023 USD 383.287 billion, FY2024 USD 391.035 billion and FY2025 USD 4
 | ① ROE | Above 200%, with buybacks having compressed equity to about USD 57 billion | ≥15% | Pass (metric distortion) |
 | ② Gross margin | 50.1% (FY26Q3)  | ≥40% | Passed |
 | ③ Net margin | 27.2% (29,789/109,417)  | ≥10% | Passed |
-| 4) Three-year revenue CAGR | 4.2% (FY23 RMB 383.3 billion → FY25 RMB 416.2 billion) | ≥5% | However |
-| ⑤ Interest-bearing debt/net profit | approx. 0.7x (debt of about RMB 98.0 billion / FY26E net profit of RMB 133.3 billion) | <2x | Through |
+| 4) Three-year revenue CAGR | 4.2% (FY23 USD 383.3 billion → FY25 USD 416.2 billion) | ≥5% | However |
+| ⑤ Interest-bearing debt/net profit | approx. 0.7x (debt of about USD 98.0 billion / FY26E net profit of USD 133.3 billion) | <2x | Through |
 | ⑥ Operating cash flow/net profit | approx. 1.0x (rough TTM calculation) | ≥0.8x | Through |
 | ⑦ Shareholder returns | TTM buybacks of roughly USD 100 billion, plus dividends of about USD 15.6 billion | Sustained dividends or buybacks | Through |
 
@@ -34,7 +34,7 @@ One more word on the quality of the services business. USD 30.739 billion in ser
 
 ## Article 4 passes, though for historical rather than present-day reasons
 
-Revenue was RMB 383.29 billion in FY2023, RMB 391.04 billion in FY2024 and RMB 416.16 billion in FY2025, a two-year CAGR of 4.2%. Apple delivered no volume growth over these three years: iPhone shipments flatlined at 220–230 million units, with all growth coming from ASP (Pro mix) and services. On that 4.2%, buying Apple as a growth stock does not work.
+Revenue was USD 383.29 billion in FY2023, USD 391.04 billion in FY2024 and USD 416.16 billion in FY2025, a two-year CAGR of 4.2%. Apple delivered no volume growth over these three years: iPhone shipments flatlined at 220–230 million units, with all growth coming from ASP (Pro mix) and services. On that 4.2%, buying Apple as a growth stock does not work.
 
 FY2026 changes the slope. Q3 revenue rose 16.4%, iPhone 21.7% and Mac 28.7%; extrapolating the first three quarters implies FY2026 revenue of about USD 469 billion, +12.7% YoY. The acceleration comes from the replacement cycle (a delayed iPhone 17 cycle) and the Mac M5 refresh, not from new categories.
 

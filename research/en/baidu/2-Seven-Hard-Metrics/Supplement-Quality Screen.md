@@ -2,7 +2,7 @@
 
 - Research date：2026/11/23
 - Price：63.55 HKD
-- Market cap：About HKD 168 billion (roughly USD 21.5 billion)
+- Market cap：approx. HKD 168 billion (roughly USD 21.5 billion)
 
 ## Notes
 
@@ -12,13 +12,13 @@ Calculation notes: ① Annualised ROE = 13.95 × 4 ÷ 2,942 = 1.9%; net assets d
 
 | Indicator | Company figures | Threshold | Determination |
 |---|---|---|---|
-| ROE (single-quarter annualized, rough estimate) | Approximately 1.9% | >15% | However |
+| ROE (single-quarter annualized, rough estimate) | approx. 1.9% | >15% | However |
 | Gross margin | 35.4% (rough estimate) | >40% | However |
-| Non-GAAP net margin | 7.8%（23.95/308.07） | >10% | However |
+| Non-GAAP net margin | 7.8% (23.95/308.07)  | >10% | However |
 | Revenue growth | -1.1% | >5% | However |
 | Free cash flow | -45 (operating cash flow 28 − capex 73) | >0 | However |
 | Net cash and investments / market cap | 181% (RMB 276.6 billion vs about RMB 153 billion) | >30% | Passed |
-| Operating cash flow / net profit | 1.2x（28/23.95） | >1.0 | Exceeded |
+| Operating cash flow / net profit | 1.2x (28/23.95)  | >1.0 | Exceeded |
 
 > Data source: Baidu 2026Q3 results (2026/11/16). Annualised ROE = single-quarter net profit attributable to shareholders of RMB 1.395 billion × 4 ÷ net assets; net assets of RMB 294.2 billion derived from market cap of RMB 153 billion ÷ PB 0.52. Free cash flow is a rough measure and does not deduct capitalised R&D.
 

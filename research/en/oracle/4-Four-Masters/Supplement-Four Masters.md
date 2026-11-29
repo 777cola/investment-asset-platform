@@ -6,7 +6,7 @@
 
 ## Notes
 
-The three-scenario EPS figures are analyst assumptions, not company guidance. FY27 non-GAAP EPS guidance is USD 8.10; the FY28 assumption range is USD 7.5–11. Expected return is calculated as 0.3×(-32%) + 0.5×(+12%) + 0.2×(+52%) = +0.2%, with probability weights set subjectively. EV/EBITDA uses net debt of approximately RMB 100 billion, with EBITDA roughly estimated as revenue under each scenario × an assumed margin of 35%–40%.
+The three-scenario EPS figures are analyst assumptions, not company guidance. FY27 non-GAAP EPS guidance is USD 8.10; the FY28 assumption range is USD 7.5–11. Expected return is calculated as 0.3×(-32%) + 0.5×(+12%) + 0.2×(+52%) = +0.2%, with probability weights set subjectively. EV/EBITDA uses net debt of approximately USD 100 billion, with EBITDA roughly estimated as revenue under each scenario × an assumed margin of 35%–40%.
 
 ## Three-scenario valuation (FY2028 non-GAAP EPS × target PE)
 
@@ -32,7 +32,7 @@ Add the two sheets together and you get today's price. He would not call it "abs
 
 ## Munger's inversion: what would drive another halving?
 
-Munger would not bother calculating the RPO conversion rate. He would draw up a "how it dies" list: ① OpenAI's fundraising stalls or it cuts procurement, and growth in the RMB 664 billion order book stalls immediately; ② rates rise or the rating is cut one more notch, BBB- to BB+, issuance costs jump 200 basis points, and project returns turn negative; ③ GPU iteration pushes down rental rates on older cards, the depreciation assumptions are overturned, and accounting profit evaporates; ④ the three major cloud providers use in-house chips (Trainium, Maia, TPU) to drive down cost per token, forcing OCI to follow with price cuts.
+Munger would not bother calculating the RPO conversion rate. He would draw up a "how it dies" list: ① OpenAI's fundraising stalls or it cuts procurement, and growth in the USD 664 billion order book stalls immediately; ② rates rise or the rating is cut one more notch, BBB- to BB+, issuance costs jump 200 basis points, and project returns turn negative; ③ GPU iteration pushes down rental rates on older cards, the depreciation assumptions are overturned, and accounting profit evaporates; ④ the three major cloud providers use in-house chips (Trainium, Maia, TPU) to drive down cost per token, forcing OCI to follow with price cuts.
 
 If any one of these four occurs, the market's valuation of the company switches from "AI growth stock" back to "asset-heavy operator"; USD 144 becomes USD 90 without any earnings decline, merely a re-rating of the multiple. The conclusion of "invert, always invert" is this: the company's fate rests on four variables it cannot control, and that is the worst corporate structure of all — not because management is stupid, but because the structure itself has no margin for error. He would add one more line: no industry in history that used leverage to chase a hot theme has ended well — railways, airlines, fiber optics, shale oil, the list is long.
 
@@ -46,14 +46,14 @@ But he would point to the historical pattern: the gains from infrastructure buil
 
 Three scenarios: downside -32%, base +12%, upside +52%. Weighted 30/50/20, that gives an expected return of roughly +0.2%—essentially zero. The payoff ratio looks like 1:1.6, but that assumes the optimistic case is an independent event with 20% probability, when in fact it requires three things to hold at once: OpenAI honours its commitments, financing costs do not rise, and GPUs do not depreciate. All three are highly correlated—they all hinge on the AI capex cycle not peaking—so the true joint probability is below the apparent 20%.
 
-A better framework is to treat it as a quasi-bond: enterprise value of RMB 540 billion, FY27 EBITDA of about RMB 40 billion, EV/EBITDA of 13.5x, rating BBB-. In bond language, you are getting roughly 9% expected annualised return (if all goes well) while bearing the risk of equity halving on a downgrade to junk. That risk-reward is not worth sizing up. Only at USD 100 (EV/EBITDA of about 9.5x) does the payoff flip.
+A better framework is to treat it as a quasi-bond: enterprise value of USD 540 billion, FY27 EBITDA of about USD 40 billion, EV/EBITDA of 13.5x, rating BBB-. In bond language, you are getting roughly 9% expected annualised return (if all goes well) while bearing the risk of equity halving on a downgrade to junk. That risk-reward is not worth sizing up. Only at USD 100 (EV/EBITDA of about 9.5x) does the payoff flip.
 
 ## Sources
 
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
 - Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Gelonghui, "Record USD 664 billion order book, yet cash flow swings to a USD 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
 - iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

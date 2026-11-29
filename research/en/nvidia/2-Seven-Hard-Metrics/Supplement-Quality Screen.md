@@ -16,8 +16,8 @@ All figures are from NVIDIA's FY2027Q2 financial report (2026/08/26): revenue 96
 | Gross margin | 75.0% (Q3 guidance 74.0%, Q4 guidance 71%–72%) | ≥35% and the trend holds | Pass (trend penalty) |
 | Net margin | 62.0% (55.3% excluding investment income) | ≥8% | Past |
 | ROE (annualized) | 124% (buybacks depressed the denominator) | ≥15% | Exceeded |
-| Operating cash flow/net profit | 40.3% (RMB 24.1 billion / RMB 59.7 billion) | ≥80% | <b>However</b> |
-| Free cash flow/net profit | 35.8% (RMB 21.3 billion / RMB 59.7 billion) | ≥50% | <b>However</b> |
+| Operating cash flow/net profit | 40.3% (USD 24.1 billion / USD 59.7 billion) | ≥80% | <b>However</b> |
+| Free cash flow/net profit | 35.8% (USD 21.3 billion / USD 59.7 billion) | ≥50% | <b>However</b> |
 | Debt-to-asset ratio / Net cash | 28.5% / net cash USD 23.2 billion | ≤50% | Exceeded |
 
 > Basis: single quarter (May–July 2026). Operating cash flow 24,077, capex 2,677, equipment principal repayment USD 59 million, free cash flow USD 21,341 million. Annualised ROE = 596.88×4 ÷ the average of opening and closing equity of USD 193.14 billion. Thresholds are set by this report and are consistent with the "seven (7.0) hard metrics for screening out weak names" framework in the working papers.
@@ -48,7 +48,7 @@ Together the four items exactly explain the gap. This is not financial engineeri
 
 Bottom line: not fatal, but enough to explain why this company deserves only 15x FY2028, not 30x.
 
-Three reasons it is not fatal. First, the customers are investment grade: all four cloud players behind the hyperscaler segment's USD 48.7 billion in revenue have expanding cash and operating cash flow, and the five major cloud players will spend roughly USD 800 billion of capex combined in 2026 and an estimated USD 1.3 trillion in 2027 (company call figures) — these are not marginal customers borrowing to buy chips. Second, the absolute receivables figure is manageable: USD 63 billion equals 0.6 quarters of revenue, and even a full bad-debt provision would wipe out only half a year's profit without damaging the balance sheet. Third, cash is not scarce: RMB 22.443 billion in cash plus RMB 34.143 billion in marketable securities, together with a USD 99 billion buyback authorization, give the company room to slow expansion at any time.
+Three reasons it is not fatal. First, the customers are investment grade: all four cloud players behind the hyperscaler segment's USD 48.7 billion in revenue have expanding cash and operating cash flow, and the five major cloud players will spend roughly USD 800 billion of capex combined in 2026 and an estimated USD 1.3 trillion in 2027 (company call figures) — these are not marginal customers borrowing to buy chips. Second, the absolute receivables figure is manageable: USD 63 billion equals 0.6 quarters of revenue, and even a full bad-debt provision would wipe out only half a year's profit without damaging the balance sheet. Third, cash is not scarce: USD 22.443 billion in cash plus USD 34.143 billion in marketable securities, together with a USD 99 billion buyback authorization, give the company room to slow expansion at any time.
 
 But it caps the valuation. A company with a 36% cash conversion rate will not be priced on DCF by the market, only on P/E — and a P/E the market dares not push too high. The real risk is not this period but the next: if quarterly revenue growth falls below 20%, receivables will crack first, then inventory, then that USD 108.5 billion in guarantees.
 

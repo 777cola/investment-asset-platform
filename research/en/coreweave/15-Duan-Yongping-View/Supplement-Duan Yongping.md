@@ -36,7 +36,7 @@ By my standards, it fails at this gate. Not that it's necessarily bad — I just
 
 Honestly, I can't put a price on it right now. A cheap price won't fix its problems.
 
-Consider the numbers: a RMB 22 billion market cap against RMB 46.9 billion of debt — RMB 83.5 billion of enterprise value in total. A 71% decline sounds dramatic, but the debt hasn't shrunk by a cent. If it can't borrow next year, a 10 yuan share price won't help, because this company doesn't belong to shareholders — it belongs to the creditors.
+Consider the numbers: a USD 22 billion market cap against USD 46.9 billion of debt — USD 83.5 billion of enterprise value in total. A 71% decline sounds dramatic, but the debt hasn't shrunk by a cent. If it can't borrow next year, a 10 yuan share price won't help, because this company doesn't belong to shareholders — it belongs to the creditors.
 
 So when would I start looking? Three conditions: first, it can survive without borrowing more; second, it can borrow for more than five years at under 10% interest; third, its customers will sign take-or-pay contracts. Meet all three and I'll work out a price. Fail any one and I won't look at 20 yuan either.
 
@@ -46,7 +46,7 @@ The biggest fear is not that AI demand rolls over—that is unlikely. It is that
 
 That would signal two things: the credit market has stopped lending, and shareholders have been diluted. Consider what it is doing simultaneously—convertible bonds, delayed draw term loans and a 35 million share follow-on offering. A company running three financing channels at once knows the window could close at any time.
 
-The second fear is customer flight. Its top two customers account for 54% of revenue; Microsoft is already saying "selling to just one or two customers isn't a business" and has cancelled USD 3.2 billion in orders. If the customers leave, the RMB 132.5 billion order book is just paper.
+The second fear is customer flight. Its top two customers account for 54% of revenue; Microsoft is already saying "selling to just one or two customers isn't a business" and has cancelled USD 3.2 billion in orders. If the customers leave, the USD 132.5 billion order book is just paper.
 
 ## Six: If you had to make one bet on AI compute, who would you back?
 

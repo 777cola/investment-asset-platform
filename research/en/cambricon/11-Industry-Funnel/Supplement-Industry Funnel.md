@@ -22,7 +22,7 @@ Valuation bases differ: Hygon is on "dynamic P/E" (current-period annualised), C
 
 | The company | Market cap | 2026H1 revenue | YoY | Gross margin | PE | ROE |
 |---|---|---|---|---|---|---|
-| Cambricon | RMB 726.3 billion | RMB 5.996 billion | +108.13% | 55.25% | 218x（TTM） | 18.2% (half-year) |
+| Cambricon | RMB 726.3 billion | RMB 5.996 billion | +108.13% | 55.25% | 218x (TTM)  | 18.2% (half-year) |
 | Hygon Information Technology | RMB 687.4 billion (8/10) | RMB 9.10 billion | +66.52% | 55.21% | ~250x (forward) | 7.56% (weighted) |
 | Moore Threads | RMB 268.8 billion (8/11) | RMB 1.736 billion | +147.42% | 57.0% | — (loss) | Negative |
 | NVIDIA | USD 4.86 trillion (7/31) | — | — | 70%+ | 30.7x | — |

@@ -15,15 +15,15 @@ The event window runs from 2026/07/23 to 2026/10/23. Share price data (USD 65.85
 | Within 2026 (Q2–Q3) | Netflix signs content licensing deal with Disney; strikes partnership with France's TF1 | — (No notable single-day move) | Signal: fill content breadth |
 | In 2026Q3 | Netflix Ads Suite expands programmatic buying with MercadoLibre and AdForm | — | Signal: adtech catch-up |
 | 2026/10/13 | Co-CEO internal memo: workforce cut of ~6% (nearly 1,000 people); content chief Bela Bajaria ousted; film head Dan Lin departing | — (closing price not available at the time) | Signal: organizational restructuring |
-| October 20, 2026 (after market close) | Q3 results: revenue RMB 12.874 billion (+11.8%), operating margin 34.6%, net profit +44%, RMB 4.8 billion buyback; advertising and FCF guidance cut | Continuous weakness after earnings | Signal: earnings above expectations, guidance cut |
-| 2026/10/21 | Media take: full-year advertising revenue forecast cut to RMB 2.7 billion from RMB 3 billion | Continued decline | Noise (second-hand interpretation of known information) |
+| October 20, 2026 (after market close) | Q3 results: revenue USD 12.874 billion (+11.8%), operating margin 34.6%, net profit +44%, USD 4.8 billion buyback; advertising and FCF guidance cut | Continuous weakness after earnings | Signal: earnings above expectations, guidance cut |
+| 2026/10/21 | Media take: full-year advertising revenue forecast cut to USD 2.7 billion from USD 3 billion | Continued decline | Noise (second-hand interpretation of known information) |
 | 2026/10/23 | Closed at USD 65.85, down 1.79% to a two-year low and 39.8% below its 52-week high | −1.79% | Noise (price itself is not an event) |
 
 > Where a closing-price change is unavailable for a given day, the share-price reaction column shows "—" rather than an estimate. The 52-week high of USD 109.35 and the close of USD 65.85 are both on a post-split basis, reflecting the 10-for-1 split effective 2025/11/17. Event dates and details are sourced from the company's internal letter, the 2026Q3 financial report and the Zhitong Finance report of 2026/10/21.
 
 ## Signal one: Q3 results pair an earnings beat with a guidance cut
 
-This is the most important development of the past three months and the only one that changes the valuation. Profit was near-perfect: operating margin of 34.6% (6.4pp above guidance), net profit of RMB 3.664 billion (+44%) and a record RMB 4.8 billion buyback. Guidance was cut on three items: revenue landed at the low end of the range, advertising from RMB 3 billion to RMB 2.7 billion, and FCF from RMB 12.5 billion to RMB 12 billion.
+This is the most important development of the past three months and the only one that changes the valuation. Profit was near-perfect: operating margin of 34.6% (6.4pp above guidance), net profit of USD 3.664 billion (+44%) and a record USD 4.8 billion buyback. Guidance was cut on three items: revenue landed at the low end of the range, advertising from USD 3 billion to USD 2.7 billion, and FCF from USD 12.5 billion to USD 12 billion.
 
 The market chose to believe the guidance, not the profit—and rightly so: guidance is forward-looking, profit is backward-looking. But the nature of the cuts matters: revenue was trimmed only at the low end of the range (near the midpoint of 51,000–51,400), advertising by 10% and FCF by 4%. Two of the three are minor adjustments; one (advertising) is a substantive cut, but it accounts for just 5.3% of revenue.
 
@@ -49,7 +49,7 @@ It is also one reason for the ad guidance cut: in the early days of a new system
 
 Noise 1: the 1.79% drop on October 23. A single-day move of that size is unremarkable at this volatility — Netflix moves about 2% on an average day. Price alone is not an event unless it comes with new information. There was none that day.
 
-Noise 2: the "advertising collapsed" headlines. RMB 2.7 billion versus RMB 3 billion — a 10% cut, equal to 5.3% of revenue. Calling this "the second curve failed" is clickbait logic, not analysis. The real test is whether ad revenue can recover above RMB 3.5 billion after the country expansion in March 2027.
+Noise 2: the "advertising collapsed" headlines. USD 2.7 billion versus USD 3 billion — a 10% cut, equal to 5.3% of revenue. Calling this "the second curve failed" is clickbait logic, not analysis. The real test is whether ad revenue can recover above USD 3.5 billion after the country expansion in March 2027.
 
 Noise 3: the average buyback price of USD 75 sits above the current price. Some read this as "management overpaid." That is wrong: buybacks are a long-term action, and the right yardstick is "purchase price below intrinsic value," not "below the market price three months later." If intrinsic value is USD 79 (base case), buying back stock at USD 75 is a good deal.
 

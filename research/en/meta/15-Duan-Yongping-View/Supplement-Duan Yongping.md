@@ -20,17 +20,17 @@ The comparison with Apple makes the point. Apple's business also runs on "users 
 
 Yes. People need to deal with people, and that need will not disappear. Facebook may grow old and Instagram may be diverted by other products, but "connecting people to people" will still be there ten years from now.
 
-What is uncertain is whether it will still be the one collecting the toll. Ten years from now, if everyone uses agents to find things and buy things, the feed goes from being the front door to being a corridor. That change will not happen overnight, but once it does, it is hard to turn back. So the company is spending RMB 140 billion to buy a ticket to "keep standing at the door." I understand the logic; I make no judgment on the price.
+What is uncertain is whether it will still be the one collecting the toll. Ten years from now, if everyone uses agents to find things and buy things, the feed goes from being the front door to being a corridor. That change will not happen overnight, but once it does, it is hard to turn back. So the company is spending USD 140 billion to buy a ticket to "keep standing at the door." I understand the logic; I make no judgment on the price.
 
 ## Question three: Can you understand it?
 
 Advertising I understand. It is an attention business: whoever owns the audience can sell it. That much is clear.
 
-What I don't understand is the RMB 140 billion. Buying GPUs, building data centres, signing twenty-year power contracts — and it all ends up as Muse, as agents. What this looks like in three years, I can't say. And what I can't explain, I won't bet big money on. Not because it's bad, but because I don't know where it's good, or how good. If you can't understand it, don't touch it — that's discipline.
+What I don't understand is the USD 140 billion. Buying GPUs, building data centres, signing twenty-year power contracts — and it all ends up as Muse, as agents. What this looks like in three years, I can't say. And what I can't explain, I won't bet big money on. Not because it's bad, but because I don't know where it's good, or how good. If you can't understand it, don't touch it — that's discipline.
 
 ## Question 4: At what price to buy
 
-A rough estimate: EPS of RMB 28 in 2027, and 20x is not expensive for a business like this, which gives 560. It is now 606, a little expensive. But that "little" is before dilution — it has just issued RMB 95 billion of stock, a 6% dilution, which turns the 28 into just over 26, and 20x that is around 530.
+A rough estimate: EPS of USD 28 in 2027, and 20x is not expensive for a business like this, which gives 560. It is now 606, a little expensive. But that "little" is before dilution — it has just issued USD 95 billion of stock, a 6% dilution, which turns the 28 into just over 26, and 20x that is around 530.
 
 So my price is roughly below 500. I will buy a little if it gets there, and wait if it does not. Waiting is not a waste of time; waiting is part of investing. People who rush to buy usually fear missing out, and people who fear missing out usually lose money.
 
@@ -38,7 +38,7 @@ So my price is roughly below 500. I will buy a little if it gets there, and wait
 
 The biggest fear is not that AI fails, but that the money gets spent and the habits change anyway. What does that mean? In the pursuit of saving compute and building agents, the company damages its advertising products — users find them less usable, and advertisers find them less cost-effective. At that point it has lost on both fronts.
 
-The second fear is people. When a company spends RMB 140 billion a year, there must be a very strong rationale, but only a handful of people know what it is. If those few people judge wrong, no one can stop it. I look closely at this in a company — not whether the boss is smart, but whether anyone dares to say "no".
+The second fear is people. When a company spends USD 140 billion a year, there must be a very strong rationale, but only a handful of people know what it is. If those few people judge wrong, no one can stop it. I look closely at this in a company — not whether the boss is smart, but whether anyone dares to say "no".
 
 There is another layer: over the past decade this company has been fined many times, totaling tens of USD billion. The fines themselves are not fatal, but they reveal one thing — when it makes decisions, it does not take external rules very seriously. That trait is an advantage during expansion and a risk in maturity.
 

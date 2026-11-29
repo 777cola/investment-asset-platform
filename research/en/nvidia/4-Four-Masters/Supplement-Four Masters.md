@@ -6,14 +6,14 @@
 
 ## Notes
 
-Valuation basis as set out in the three-scenario table. The four individuals' views are inferences drawn in this report using their respective methodologies, not statements by those individuals. Financial data are from the FY2027Q2 earnings release (2026/08/26); cloud capex of RMB 800 billion / RMB 1.3 trillion, NeoCloud 3GW→8GW, AI venture capital of RMB 400 billion with 70% spent on compute, and the USD 500 billion financing platform all follow the company conference call (2026/08/26). The USD 108.5 billion guarantee cap comes from a 10-Q note and is not an incurred liability.
+Valuation basis as set out in the three-scenario table. The four individuals' views are inferences drawn in this report using their respective methodologies, not statements by those individuals. Financial data are from the FY2027Q2 earnings release (2026/08/26); cloud capex of USD 800 billion / USD 1.3 trillion, NeoCloud 3GW→8GW, AI venture capital of USD 400 billion with 70% spent on compute, and the USD 500 billion financing platform all follow the company conference call (2026/08/26). The USD 108.5 billion guarantee cap comes from a 10-Q note and is not an incurred liability.
 
 ## Three-scenario valuation (FY2028 base year; 12-month target price)
 
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
-| Pessimistic | Cloud capex growth slows to single digits in 2027 and rises just 30% in FY2028; revenue RMB 521.1 billion, net margin 52%, EPS USD 11.22, 15x | $168 | -24% |
-| Neutral | FY2028 revenue up 60%, slightly below guidance, with a 55% net margin; revenue RMB 641.3 billion, EPS USD 14.61, 17x | $248 | +12% |
+| Pessimistic | Cloud capex growth slows to single digits in 2027 and rises just 30% in FY2028; revenue USD 521.1 billion, net margin 52%, EPS USD 11.22, 15x | $168 | -24% |
+| Neutral | FY2028 revenue up 60%, slightly below guidance, with a 55% net margin; revenue USD 641.3 billion, EPS USD 14.61, 17x | $248 | +12% |
 | Optimistic | FY2028 revenue reaches USD 709.5 billion, up more than 70%, as Rubin sustains its premium and inference delivers a second volume ramp; net margin 57%, EPS USD 16.75, 23x | $386 | +75% |
 
 > Base year FY2028 (February 2027–January 2028). We model FY2027 revenue of USD 400.8 billion (Q1 81.615 + Q2 96.221 + Q3 guidance 108.0 + Q4E 115.0) on a share count of 2.415 billion, excluding roughly 1.5% annual share shrinkage from buybacks (conservative). Target price on a 12-month horizon, excluding dividends (USD 1.00 annualised, about 0.45%).

@@ -72,7 +72,7 @@ Three things stand out from the first standalone quarterly report: bad news was 
 
 ## Chapter 6 Growth Drivers
 
-Three points: ① Organic growth in float. Historically 2%–5% a year; on a base of RMB 178.5 billion, that is USD 4–9 billion of new investable capital annually. ② Expansion of the rate base at regulated assets. BHE is accelerating capex on data-center power demand, with allowed returns booked at a fixed percentage. ③ M&A. With USD 377.4 billion of cash, any USD 30 billion deal would lift operating earnings per share by more than 10%.
+Three points: ① Organic growth in float. Historically 2%–5% a year; on a base of USD 178.5 billion, that is USD 4–9 billion of new investable capital annually. ② Expansion of the rate base at regulated assets. BHE is accelerating capex on data-center power demand, with allowed returns booked at a fixed percentage. ③ M&A. With USD 377.4 billion of cash, any USD 30 billion deal would lift operating earnings per share by more than 10%.
 
 The first two are slow variables (3%–6% annualized); the third is a step variable. At 1.66x book, the market is pricing in the third as well.
 

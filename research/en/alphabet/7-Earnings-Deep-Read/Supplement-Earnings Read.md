@@ -6,13 +6,13 @@
 
 ## Notes
 
-Basis notes: (1) The sum of segment operating profit (RMB 39.157 billion + RMB 11.121 billion − RMB 2.047 billion = RMB 48.231 billion) exceeds consolidated operating profit of RMB 40.576 billion; the difference comprises corporate items (AI R&D, corporate expenses) and hedging gains, shown separately in the table. (2) 2025Q3 segment data are back-solved from the YoY growth rates disclosed in the announcement, not originally reported figures. (3) Free cash flow = operating cash flow − capital expenditure (cash basis). (4) Trailing-12-month FCF of RMB 19.7 billion is taken from disclosure on the earnings call.
+Basis notes: (1) The sum of segment operating profit (USD 39.157 billion + USD 11.121 billion − USD 2.047 billion = USD 48.231 billion) exceeds consolidated operating profit of USD 40.576 billion; the difference comprises corporate items (AI R&D, corporate expenses) and hedging gains, shown separately in the table. (2) 2025Q3 segment data are back-solved from the YoY growth rates disclosed in the announcement, not originally reported figures. (3) Free cash flow = operating cash flow − capital expenditure (cash basis). (4) Trailing-12-month FCF of USD 19.7 billion is taken from disclosure on the earnings call.
 
 ## Key consolidated income statement items (USD million)
 
 | Metric | 2026Q3 | 2025Q3 | Year-on-year | Explanation |
 |---|---|---|---|---|
-| Total revenue | 127,577 | 102,346 | +25% | 13 consecutive quarters of double-digit growth, on an annualised run rate of roughly RMB 510 billion |
+| Total revenue | 127,577 | 102,346 | +25% | 13 consecutive quarters of double-digit growth, on an annualised run rate of roughly USD 510 billion |
 | Operating profit | 40,576 | 31,212 | +30% | Growth outpaced revenue, with positive operating leverage |
 | Operating margin | 31.8% | 30.5% | +1.3pct | Margin rises even as capex doubles |
 | Other gains/losses | -8,221 | +12,759 | Turns negative | Net loss on fair value of equity securities 8,664 |
@@ -45,9 +45,9 @@ Basis notes: (1) The sum of segment operating profit (RMB 39.157 billion + RMB 1
 | Operating cash flow | 42,290 | 48,410 | Including the EUR 5.2 billion EU fine payment and TPU inventory build |
 | Capital expenditure | 51,355 | 23,953 | 65% server and networking, 35% data center |
 | Free cash flow | -9,065 | 24,461 | Negative for a second consecutive quarter |
-| Free cash flow over the past 12 months | 19,700 | — | For a market cap of RMB 3.42 trillion, yield 0.6% |
+| Free cash flow over the past 12 months | 19,700 | — | For a market cap of USD 3.42 trillion, yield 0.6% |
 | Cash and marketable securities | 265,100 | — | End of Q3 |
-| Long-term debt | 125,100 | — | Q3 new issuance RMB 28.7 billion |
+| Long-term debt | 125,100 | — | Q3 new issuance USD 28.7 billion |
 | Quarterly buyback | 0 | 11,500 | Paused |
 | Quarterly dividend | approx. 2,600 | approx. 2,500 | USD 0.21 per share (rough total) |
 
@@ -55,7 +55,7 @@ Basis notes: (1) The sum of segment operating profit (RMB 39.157 billion + RMB 1
 
 ## Tier one: revenue mix — advertising decelerating, cloud accelerating
 
-Total revenue of RMB 127.58 billion, +25%, came in below the RMB 128.2 billion consensus — a RMB 400 million miss, or 0.3%, which is noise. The mix is more telling: Search +12% (expected +14%), YouTube +9.2%, Network flat, Cloud +103%. The three advertising lines combined generated RMB 82.61 billion, with growth slowing to just over 10%, while Cloud alone reached RMB 30.71 billion, growing at a triple-digit rate.
+Total revenue of USD 127.58 billion, +25%, came in below the USD 128.2 billion consensus — a USD 400 million miss, or 0.3%, which is noise. The mix is more telling: Search +12% (expected +14%), YouTube +9.2%, Network flat, Cloud +103%. The three advertising lines combined generated USD 82.61 billion, with growth slowing to just over 10%, while Cloud alone reached USD 30.71 billion, growing at a triple-digit rate.
 
 This mix shift changes the quality of revenue: advertising carries zero marginal cost and high cash flow, whereas Cloud carries heavy capex and high growth. Cloud rose from 14.8% of total revenue last year to 24.1%, meaning a quarter of revenue now has to be "repaid" through depreciation. That is no bad thing, but the valuation method must change accordingly — the Cloud business cannot be priced at a pure advertising company's multiple.
 
@@ -67,27 +67,27 @@ Two cost lines bear watching. Traffic acquisition cost (TAC) scales with search 
 
 ## Tier 3: Profit and tax — the -25% net profit is accounting noise
 
-Net profit RMB 26.17 billion, -25%, EPS 2.12 versus 2.87. Ugly on the surface, but meaningless once broken down: other gains/losses swung from +RMB 12.76 billion last year to -RMB 8.22 billion this year — a RMB 20.98 billion round trip, including a net fair value loss of RMB 8.66 billion on equity securities. That reflects mark-to-market revaluation of equity holdings (including unlisted companies); it is unrelated to operations and has no cash impact.
+Net profit USD 26.17 billion, -25%, EPS 2.12 versus 2.87. Ugly on the surface, but meaningless once broken down: other gains/losses swung from +USD 12.76 billion last year to -USD 8.22 billion this year — a USD 20.98 billion round trip, including a net fair value loss of USD 8.66 billion on equity securities. That reflects mark-to-market revaluation of equity holdings (including unlisted companies); it is unrelated to operations and has no cash impact.
 
 Excluding it, EPS is USD 2.67, higher than a year earlier. The correct reading: operating profit grew 30% while book profit fell 25% — both true, but only the former has anything to do with the business. The market's reaction that day (down as much as 10% after hours) shows many read only the headline — which is where the opportunity comes from.
 
 ## Layer four: cash flow and balance sheet — the reason the share price fell
 
-Operating cash flow RMB 42.29 billion (RMB 48.41 billion last year, -12.6%), capex RMB 51.36 billion (RMB 23.95 billion last year), free cash flow -RMB 9.07 billion (+RMB 24.46 billion last year). Two one-offs drove the operating cash flow decline: cash tied up in the TPU inventory build and the USD 5.2 billion EU fine payment. Add both back and FCF only roughly breaks even.
+Operating cash flow USD 42.29 billion (USD 48.41 billion last year, -12.6%), capex USD 51.36 billion (USD 23.95 billion last year), free cash flow -USD 9.07 billion (+USD 24.46 billion last year). Two one-offs drove the operating cash flow decline: cash tied up in the TPU inventory build and the USD 5.2 billion EU fine payment. Add both back and FCF only roughly breaks even.
 
-Balance sheet: cash and securities RMB 265.1 billion, long-term debt RMB 125.1 billion, net cash RMB 140 billion. No near-term solvency risk, but the direction has changed — the company has gone from "steadily growing net cash" to "net cash consumed by capex and topped up with debt." FCF over the past 12 months was just RMB 19.7 billion, a 0.6% yield on a RMB 3.42 trillion market cap. A company growing 25% on a 0.6% FCF yield — that is the entire reason for the market's repricing.
+Balance sheet: cash and securities USD 265.1 billion, long-term debt USD 125.1 billion, net cash USD 140 billion. No near-term solvency risk, but the direction has changed — the company has gone from "steadily growing net cash" to "net cash consumed by capex and topped up with debt." FCF over the past 12 months was just USD 19.7 billion, a 0.6% yield on a USD 3.42 trillion market cap. A company growing 25% on a 0.6% FCF yield — that is the entire reason for the market's repricing.
 
 ## The three things to watch most closely
 
-- The slope of cloud growth. Q3 +103% was flattered by a low base (RMB 15.1 billion last year) and a one-off contribution from external TPU sales. Whether growth can hold 50% in 2027 should be clear within two quarters.
+- The slope of cloud growth. Q3 +103% was flattered by a low base (USD 15.1 billion last year) and a one-off contribution from external TPU sales. Whether growth can hold 50% in 2027 should be clear within two quarters.
 
-- The depreciation curve. Annual depreciation on RMB 200 billion of capex doubles to over RMB 50 billion in 2027; can the operating margin hold at 28%–30%? That figure sits in the depreciation detail of the 10-Q, not in the press release.
+- The depreciation curve. Annual depreciation on USD 200 billion of capex doubles to over USD 50 billion in 2027; can the operating margin hold at 28%–30%? That figure sits in the depreciation detail of the 10-Q, not in the press release.
 
 - When free cash flow turns positive. This is the only hard metric for judging whether AI capex is investment or cash burn. Management guides capex to "increase significantly" in 2027; if FCF is still negative by then, the valuation has to be recalculated as an asset-heavy company.
 
 ## Across four consecutive quarters, the trend matters more than any single quarter
 
-Single-quarter data is easily distorted by base effects; the trend only becomes reliable when four quarters are viewed together. Three observable trends: ① cloud revenue share rises each quarter (14.8% last year → 24.1% this year); ② capex/revenue rises each quarter (23.4% last year → 40.2% this year); ③ free cash flow weakens each quarter (+RMB 24.46 billion last year → -RMB 9.07 billion this year).
+Single-quarter data is easily distorted by base effects; the trend only becomes reliable when four quarters are viewed together. Three observable trends: ① cloud revenue share rises each quarter (14.8% last year → 24.1% this year); ② capex/revenue rises each quarter (23.4% last year → 40.2% this year); ③ free cash flow weakens each quarter (+USD 24.46 billion last year → -USD 9.07 billion this year).
 
 All three point the same way, suggesting this is not a one-quarter anomaly but a structural change. The implication for investors: judge the story not by whether next quarter is better, but by when this structure stabilises. The marker of stabilisation is capex/revenue ceasing to rise—given management's guidance of a "significant increase in 2027," that means the second half of 2027 at the earliest.
 
@@ -95,9 +95,9 @@ One more easily overlooked trend: operating cash flow growth is slowing (Q3 -12.
 
 ## Two details on the balance sheet
 
-Detail one: A substantial portion of the RMB 265.1 billion in cash and securities is long-held equity (including unlisted assets) rather than readily available cash. The "RMB 140 billion net cash" figure is therefore an accounting construct; the true liquidity buffer is smaller. Detail two: The RMB 28.7 billion of new debt issued in Q3 skews long in tenor (over ten years), signalling that the company is locking in long-term funding costs rather than addressing short-term working capital. That is a classic move to prepare for multi-year capex.
+Detail one: A substantial portion of the USD 265.1 billion in cash and securities is long-held equity (including unlisted assets) rather than readily available cash. The "USD 140 billion net cash" figure is therefore an accounting construct; the true liquidity buffer is smaller. Detail two: The USD 28.7 billion of new debt issued in Q3 skews long in tenor (over ten years), signalling that the company is locking in long-term funding costs rather than addressing short-term working capital. That is a classic move to prepare for multi-year capex.
 
-The conclusion: no near-term liquidity risk, but the impression of "lots of money on the books" needs correcting — freely deployable cash is not RMB 265.1 billion. It also explains why a net-cash company would issue debt.
+The conclusion: no near-term liquidity risk, but the impression of "lots of money on the books" needs correcting — freely deployable cash is not USD 265.1 billion. It also explains why a net-cash company would issue debt.
 
 ## Sources
 

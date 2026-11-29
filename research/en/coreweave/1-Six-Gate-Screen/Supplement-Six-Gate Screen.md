@@ -13,10 +13,10 @@ The six-gate score applies the AI Berkshire pre-purchase checklist, with 6 the p
 | Checkpoint | Determination | Score | Based on |
 |---|---|---|---|
 | Gate one: circle of competence | Narrowly passed | 6/10 | Borrowing to buy GPUs, build data centres and lease them out under contract is easy to state; the hard part is judging what a GPU will be worth in three years |
-| Stage two: a good business | Fails | 3/10 | Adjusted EBITDA margin of 62% versus a GAAP operating margin of just 5.7%, the gap reflecting depreciation; net interest of RMB 84.6 million more than absorbed operating profit of RMB 20.7 million |
+| Stage two: a good business | Fails | 3/10 | Adjusted EBITDA margin of 62% versus a GAAP operating margin of just 5.7%, the gap reflecting depreciation; net interest of USD 84.6 million more than absorbed operating profit of USD 20.7 million |
 | Stage three: the moat | Fails | 3/10 | Compute is a commodity: customers can build their own capacity or switch suppliers. Microsoft is reviewing USD 80 billion of external compute and has cancelled a USD 322 million Nscale order. |
-| Stage 4: Management | Questionable | 5/10 | Delivery execution sets the industry benchmark, but with RMB 4.2 billion in convertible bonds, RMB 2.6 billion in delayed-drawdown loans and a 35 million share placement all advancing at once, the capital structure is overly aggressive |
-| Gate 5: Margin of safety | Fails to pass | 1/10 | Market cap RMB 22 billion against RMB 46.9 billion of debt and roughly RMB 61 billion of net debt, with bond yields climbing to about 15% in mid-November |
+| Stage 4: Management | Questionable | 5/10 | Delivery execution sets the industry benchmark, but with USD 4.2 billion in convertible bonds, USD 2.6 billion in delayed-drawdown loans and a 35 million share placement all advancing at once, the capital structure is overly aggressive |
+| Gate 5: Margin of safety | Fails to pass | 1/10 | Market cap USD 22 billion against USD 46.9 billion of debt and roughly USD 61 billion of net debt, with bond yields climbing to about 15% in mid-November |
 | Level six: discipline | Fails to pass | 2/10 | The sole bull case rests on "AI demand will not stop" — a narrative with no verifiable cash-flow premise |
 | Consensus | Does not pass | 20/60 | Demand is not the problem; the balance sheet is fundamentally impaired. Until the debt issue is resolved, no price is cheap. |
 
@@ -50,7 +50,7 @@ Yet in the same quarter the company pushed a USD 4.2 billion convertible bond an
 
 Capital structure: market cap USD 22 billion, total debt USD 46.87 billion (USD 41.6 billion recourse), enterprise value of about USD 83.5 billion including lease liabilities, and net debt of about USD 61 billion. In other words, equity is only 26% of enterprise value — a thin layer sitting on top. A 10% drop in enterprise value takes equity down 38%.
 
-The price signal is more direct still: yields on the 9.625% unsecured notes issued in June had risen to around 15% by mid-November, entering distressed territory, while AAA issuers like Microsoft were funding at under 5% over the same period. For the same company, the bond market is pricing default probability while the stock market is still pricing the RMB 132.5 billion order book. When the two markets disagree, the bond market is usually right.
+The price signal is more direct still: yields on the 9.625% unsecured notes issued in June had risen to around 15% by mid-November, entering distressed territory, while AAA issuers like Microsoft were funding at under 5% over the same period. For the same company, the bond market is pricing default probability while the stock market is still pricing the USD 132.5 billion order book. When the two markets disagree, the bond market is usually right.
 
 ## Level six: the buy case is a narrative, not a premise
 
@@ -60,11 +60,11 @@ Verifiable preconditions should look like this: free cash flow turns positive in
 
 ## Veto items and items to be verified
 
-Dealbreaker: capital structure. The company carries RMB 46.87 billion of debt at an average cost of 7.9%, with about RMB 13.4 billion maturing within two years, against quarterly free cash flow of -RMB 7.466 billion and roughly RMB 5.5 billion of cash on hand. This is not growth-stock volatility; it is a model that cannot operate without continuous refinancing. If the credit window shuts, RMB 132.5 billion of orders will not convert into a single yuan of cash.
+Dealbreaker: capital structure. The company carries USD 46.87 billion of debt at an average cost of 7.9%, with about USD 13.4 billion maturing within two years, against quarterly free cash flow of -USD 7.466 billion and roughly USD 5.5 billion of cash on hand. This is not growth-stock volatility; it is a model that cannot operate without continuous refinancing. If the credit window shuts, USD 132.5 billion of orders will not convert into a single yuan of cash.
 
 Items to verify (in order of importance):
 - Whether management has given a quarterly path for 2027 capex guidance and the point at which free cash flow turns positive
-- Whether customer prepayments can be sustained: RMB 2.127 billion this quarter versus guidance of about RMB 9 billion for Q4, the cheapest and most fragile source of funding
+- Whether customer prepayments can be sustained: USD 2.127 billion this quarter versus guidance of about USD 9 billion for Q4, the cheapest and most fragile source of funding
 - Whether the assumed GPU depreciation life has been cut (if so, reported profit disappears immediately)
 - The final conclusion of Microsoft's USD 80 billion review of external compute, and the impact of Maia 300 volume production in 2027 on demand for external GPU cloud
 - Whether secondary-market yields on unsecured debt fall back below 10% (a leading indicator that the credit window is reopening)

@@ -54,7 +54,7 @@ Samsung's correlation with SK hynix and Micron exceeds 0.85 — the same price c
 
 Position sizing must therefore be calculated on a combined basis: if the portfolio already holds Micron, SK hynix, Nvidia and TSMC, total exposure to memory and AI chips should not exceed 15%. Samsung's 5% must be counted within that 15%, not added on top.
 
-FX is another dimension. Samsung is denominated in Korean won, and the won is weak in 2026 (KRW 1,500/USD). For a RMB investor, the FX exposure of won-denominated assets needs to be partly hedged against the duration of USD or RMB assets — but at a 5% position, FX is not the main issue and does not require a separate hedge.
+FX is another dimension. Samsung is denominated in Korean won, and the won is weak in 2026 (KRW 1,500/USD). For a KRW investor, the FX exposure of won-denominated assets needs to be partly hedged against the duration of USD or KRW assets — but at a 5% position, FX is not the main issue and does not require a separate hedge.
 
 ## Sources
 

@@ -10,11 +10,11 @@ Official account version; data as of the close on November 2, 2026. Sources: Met
 
 ## Look at three numbers first.
 
-RMB 64.6 billion, RMB 34.9 billion, -RMB 2.1 billion.
+USD 64.6 billion, USD 34.9 billion, -USD 2.1 billion.
 
-Third-quarter revenue was RMB 64.6 billion, up 26% YoY and RMB 1.2 billion ahead of consensus. Quarterly capex hit a record RMB 34.9 billion, up 85.6% YoY. Free cash flow was -RMB 2.1 billion — negative for the first time since the company listed in 2012.
+Third-quarter revenue was USD 64.6 billion, up 26% YoY and USD 1.2 billion ahead of consensus. Quarterly capex hit a record USD 34.9 billion, up 85.6% YoY. Free cash flow was -USD 2.1 billion — negative for the first time since the company listed in 2012.
 
-Read the three together: the company earns plenty, spends plenty, and spends more than it earns. This is not an operating problem — operating cash flow for the period was RMB 32.79 billion, up 9.3% YoY. Management chose to bury the money in the ground, and what it buried was GPUs and data centers.
+Read the three together: the company earns plenty, spends plenty, and spends more than it earns. This is not an operating problem — operating cash flow for the period was USD 32.79 billion, up 9.3% YoY. Management chose to bury the money in the ground, and what it buried was GPUs and data centers.
 
 ## Flaming: the advertising machine is still accelerating
 
@@ -26,15 +26,15 @@ Against peers: Google advertising rose 10.6%, Amazon 10.9% and Meta 26%. The sam
 
 ## Seawater: the bill has arrived
 
-Capex was RMB 34.9 billion in the quarter and RMB 83.06 billion cumulative over the first three quarters, against full-year guidance of RMB 135–145 billion. This spending buys GPUs, data centres and twenty-year power purchase agreements; it does not convert into revenue immediately, but from 2027 it converts into depreciation.
+Capex was USD 34.9 billion in the quarter and USD 83.06 billion cumulative over the first three quarters, against full-year guidance of USD 135–145 billion. This spending buys GPUs, data centres and twenty-year power purchase agreements; it does not convert into revenue immediately, but from 2027 it converts into depreciation.
 
-Amortised over five to six years, that adds RMB 20–30 billion of cost a year. Covering it requires RMB 60–70 billion of additional annual revenue—equivalent to growing another 25% on top of this year's base. This year's 27% growth is just enough; at 15% next year, it will not be.
+Amortised over five to six years, that adds USD 20–30 billion of cost a year. Covering it requires USD 60–70 billion of additional annual revenue—equivalent to growing another 25% on top of this year's base. This year's 27% growth is just enough; at 15% next year, it will not be.
 
 The income statement already shows the strain: cost of revenue rose 45.2% and gross margin fell from 82.0% to 79.3%, while R&D expense rose 32.4%. Revenue up 26% against costs up 45%—operating leverage was negative this quarter.
 
 ## A quick note: don't take that +264% net profit at face value
 
-Net profit of RMB 9.86 billion, up 264% YoY — an intimidating headline. But the base is distorted: in Q3 last year Meta booked USD 18.95 billion of income tax at an effective rate of 87%, crushing net profit to USD 2.71 billion. Off such a low base, triple-digit growth was inevitable.
+Net profit of USD 9.86 billion, up 264% YoY — an intimidating headline. But the base is distorted: in Q3 last year Meta booked USD 18.95 billion of income tax at an effective rate of 87%, crushing net profit to USD 2.71 billion. Off such a low base, triple-digit growth was inevitable.
 
 This year adds a USD 9.89 billion litigation settlement — reached in August with the attorneys general of 52 states, totalling up to USD 18.59 billion and payable over ten years. So focus on two numbers: GAAP EPS of USD 3.83, and USD 7.40 excluding the settlement. A gap of nearly double — which one to use depends on the question you are asking.
 

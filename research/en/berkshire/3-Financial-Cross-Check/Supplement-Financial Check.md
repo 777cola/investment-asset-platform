@@ -12,14 +12,14 @@ Verification: company quarterly reports/10-Q are the primary source; Quartr summ
 
 | Metric | Source A (company disclosure) | Source B (secondary check) | Deviation | Processing |
 |---|---|---|---|---|
-| 2026Q3 operating profit | USD 12.705 billion (quarterly report) | RMB 13.485 billion (prior-year period, -5.8% YoY, restated) | 0.0% | Adopt RMB 12.71 billion |
-| 2026 Q3 GAAP net profit | USD 22.112 billion (quarterly report) | RMB 30.80 billion (prior-year period, -28.2% YoY, restated) | 0.0% | Adopt RMB 22.112 billion, including investment gains and losses |
-| Shareholders' equity | USD 761.4 billion (10-Q) | RMB 76.14 billion (Quartr summary, unit missing) | 100x | Ruled a clerical error; RMB 761.4 billion used |
+| 2026Q3 operating profit | USD 12.705 billion (quarterly report) | USD 13.485 billion (prior-year period, -5.8% YoY, restated) | 0.0% | Adopt USD 12.71 billion |
+| 2026 Q3 GAAP net profit | USD 22.112 billion (quarterly report) | USD 30.80 billion (prior-year period, -28.2% YoY, restated) | 0.0% | Adopt USD 22.112 billion, including investment gains and losses |
+| Shareholders' equity | USD 761.4 billion (10-Q) | USD 76.14 billion (Quartr summary, unit missing) | 100x | Ruled a clerical error; USD 761.4 billion used |
 | Book value per share | A-share USD 536,590 (10-Q) | Discounting B shares at USD 357.7 (÷1,500) | 0.0% | Adopt USD 357.7 |
-| Market cap | USD 1.26 trillion (592.85 × 2.13 billion shares) | RMB 1.23 trillion (stockanalysis, mid-November) | -2.4% | Valuation: HKD 1.26 trillion, recalculated on the November 16 close |
-| P/E (TTM) | 16.6x (RMB 1.26 trillion / approx. RMB 76 billion) | 16.11x (stockanalysis)  | -3.0% | Using 16.6x |
+| Market cap | USD 1.26 trillion (592.85 × 2.13 billion shares) | USD 1.23 trillion (stockanalysis, mid-November) | -2.4% | Valuation: HKD 1.26 trillion, recalculated on the November 16 close |
+| P/E (TTM) | 16.6x (USD 1.26 trillion / approx. USD 76 billion) | 16.11x (stockanalysis)  | -3.0% | Using 16.6x |
 | PB | 1.66x (592.85/357.7)  | 1.61x (stockanalysis)  | -3.1% | Using 1.66x |
-| Share buybacks in the first three quarters | USD 14.4 billion (10-Q) | Q3 alone RMB 9.65 billion plus Q2 RMB 4.53 billion = RMB 14.17 billion | -1.6% | Use RMB 14.4 billion, with the difference being the first quarter |
+| Share buybacks in the first three quarters | USD 14.4 billion (10-Q) | Q3 alone USD 9.65 billion plus Q2 USD 4.53 billion = USD 14.17 billion | -1.6% | Use USD 14.4 billion, with the difference being the first quarter |
 
 > Source A: Berkshire 2026Q3 financial report and 10-Q (2026/11/07). Source B: Quartr summary, stockanalysis.com/stocks/brk.b/statistics/, Zhitong Finance and Securities Times reports (2026/11/08–11/16).
 
@@ -31,7 +31,7 @@ The report-date share price of USD 592.85 is batchdata's closing data, so market
 
 The same cause produces a 3% difference in both P/E and P/B. This deviation need not be explained away as a "definitional difference", but it must be flagged in the table; otherwise readers will assume a calculation error.
 
-## Deviation 2: RMB 761.4 billion reported as RMB 76.14 billion, a 100-fold discrepancy
+## Deviation 2: USD 761.4 billion reported as USD 76.14 billion, a 100-fold discrepancy
 
 Quartr's summary puts shareholders' equity at USD 76.14 billion, yet the balance sheet in the 10-Q shows USD 761.4 billion. A simple test settles it: market cap of USD 1.26 trillion ÷ 761.4 billion = 1.66x PB, exactly matching the 1.66x derived from share price/book value. Were equity really 76.1 billion, PB would be 16.6x — absurd.
 
@@ -39,11 +39,11 @@ Such errors are rife in Chinese financial media, which routinely conflate "USD b
 
 One related pitfall: Berkshire's "cash and short-term Treasuries of USD 377.4 billion" is a gross figure. Net of working capital at the railroad and energy businesses and of Treasuries purchased but not yet settled, it is USD 352.3 billion. The company discloses both, and conflating them moves "cash as a percentage of market cap" from 30% to 28%. This article uses the gross figure throughout and flags it wherever ratios are involved.
 
-## Deviation 3: buyback RMB 14.4 billion vs RMB 14.17 billion — the shortfall is Q1
+## Deviation 3: buyback USD 14.4 billion vs USD 14.17 billion — the shortfall is Q1
 
-Q2 buybacks of RMB 4.527 billion plus Q3 buybacks of RMB 9.647 billion come to RMB 14.17 billion, yet the company reports RMB 14.4 billion for the first three quarters. The RMB 230 million gap is Q1 buybacks, rarely mentioned in market coverage because the stock traded near USD 540 in Q1, making the buyback too small to be newsworthy.
+Q2 buybacks of USD 4.527 billion plus Q3 buybacks of USD 9.647 billion come to USD 14.17 billion, yet the company reports USD 14.4 billion for the first three quarters. The USD 230 million gap is Q1 buybacks, rarely mentioned in market coverage because the stock traded near USD 540 in Q1, making the buyback too small to be newsworthy.
 
-The gap itself does not matter; the pace does: roughly RMB 230 million in Q1, RMB 4.527 billion in Q2 and RMB 9.647 billion in Q3. Buybacks are accelerating, and the acceleration came as the stock hit new highs. That is the fact that needs explaining.
+The gap itself does not matter; the pace does: roughly USD 230 million in Q1, USD 4.527 billion in Q2 and USD 9.647 billion in Q3. Buybacks are accelerating, and the acceleration came as the stock hit new highs. That is the fact that needs explaining.
 
 ## Final adopted basis, plus two pitfalls that must not be conflated
 

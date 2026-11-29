@@ -17,7 +17,7 @@ Historical drawdowns: Samsung fell about 40% from its peak in 2022 and about 38%
 | Scenario | Core assumptions | Target price | Relative to the current price |
 |---|---|---|---|
 | Pessimistic | DRAM prices turn down in 2027; HBM share stalls at 33%; net profit falls back to 180 trillion; assign 4x | ₩110,000 | -60% |
-| Neutral | Supply-demand balance stays tight in 2027; net profit of RMB 3.5 trillion supports a 5x P/E, normal for cyclicals | ₩268,000 | -3% |
+| Neutral | Supply-demand balance stays tight in 2027; net profit of KRW 3.5 trillion supports a 5x P/E, normal for cyclicals | ₩268,000 | -3% |
 | Optimistic | HBM share rises to 40%; net profit KRW 400 trillion; 6.5x valuation | ₩399,000 | +45% |
 
 > Valuation: 2027E net profit × 4–6.5x cyclical multiple ÷ 6.52 billion shares. We do not use P/E (TTM), as current profit sits at a cyclical extreme. Our target price is on a 12-month horizon; the current price is KRW 275,000 (2026/09/21). The bear case implies P/B of 0.72x (net assets of about KRW 996 trillion), the base case 1.75x and the bull case 2.61x.

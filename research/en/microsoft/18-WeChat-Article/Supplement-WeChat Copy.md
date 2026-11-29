@@ -30,7 +30,7 @@ That is contracted but not yet recognised revenue. Nearly all of the incremental
 
 This matters because for two years the market's biggest question has been whether Microsoft's AI revenue is simply OpenAI's money passed through. With non-OpenAI orders now underpinning the book, that concern can largely be set aside: excluding OpenAI, RPO still grew 25% YoY.
 
-## Seawater: the RMB 41 billion bill
+## Seawater: the USD 41 billion bill
 
 Capex was USD 41 billion in the quarter, up 70% YoY, roughly two-thirds of it CPUs and GPUs — kit that becomes obsolete within six years.
 
@@ -44,7 +44,7 @@ The real takeaway is not that "Microsoft is raking it in" but that "every dollar
 
 Net profit rose 31.3% YoY, far outpacing 17.8% revenue growth. That is impressive at face value, but it includes a USD 3.2 billion one-off investment gain on appreciation of the company's Anthropic stake. Strip that out and net profit grows about 21% YoY — the true growth rate of the core business, still strong but less spectacular.
 
-The report also contains a quiet adjustment: the depreciation period was extended from 15 years to 25 years. The company did not disclose the financial impact; by conventional estimates, this cuts annual depreciation by RMB 4–5 billion and adds about USD 0.5 to EPS. No extra cash was generated — the books simply look a little better.
+The report also contains a quiet adjustment: the depreciation period was extended from 15 years to 25 years. The company did not disclose the financial impact; by conventional estimates, this cuts annual depreciation by USD 4–5 billion and adds about USD 0.5 to EPS. No extra cash was generated — the books simply look a little better.
 
 ## By the way, Copilot: 30 million seats, and then what?
 
@@ -68,13 +68,13 @@ Sell-side targets rose across the board post-earnings (Citi 600, Goldman Sachs 6
 
 The market is doing the math too. A revenue beat earns credit; capex and cash flow burn it. Net the two out and you get 16%.
 
-Contrast 2023–2024, when a single Nvidia earnings report could move the stock 25%. Nvidia was a pure beneficiary: the shovel seller doesn't care who strikes gold. Microsoft is different—it sells shovels (Azure), digs for gold (Copilot) and buys shovels (RMB 175 billion in capex). With three identities stacked together, the market will not value it on one-sided optimism.
+Contrast 2023–2024, when a single Nvidia earnings report could move the stock 25%. Nvidia was a pure beneficiary: the shovel seller doesn't care who strikes gold. Microsoft is different—it sells shovels (Azure), digs for gold (Copilot) and buys shovels (USD 175 billion in capex). With three identities stacked together, the market will not value it on one-sided optimism.
 
 That is no bad thing. The price still embeds rationality, which means there is no bubble.
 
 ## Finally, three definitions
 
-The RMB 41.0 billion capex figure includes finance leases; cash capex is RMB 35.76 billion, a RMB 5.2 billion gap. The RMB 35.77 billion net profit I cited includes RMB 3.2 billion of one-off investment gains; strip those out and it is RMB 33.1 billion. The 25.8x P/E is on GAAP net profit; ex one-offs it is about 27x.
+The USD 41.0 billion capex figure includes finance leases; cash capex is USD 35.76 billion, a USD 5.2 billion gap. The USD 35.77 billion net profit I cited includes USD 3.2 billion of one-off investment gains; strip those out and it is USD 33.1 billion. The 25.8x P/E is on GAAP net profit; ex one-offs it is about 27x.
 
 The basis itself does not matter; mixing bases does. The same set of financial statements can tell two different stories depending on the basis. When reading financials, the first question to ask is therefore "how was this number calculated?"
 
@@ -82,7 +82,7 @@ The basis itself does not matter; mixing bases does. The same set of financial s
 
 Buy, but don't buy it all at once.
 
-Open one-third of the position at the current price, double it if the stock falls back below 430, and stop chasing once it rises above 560. The certainty of this business justifies paying 25x, but the RMB 175 billion bill has not been settled yet, and the price embeds no discount.
+Open one-third of the position at the current price, double it if the stock falls back below 430, and stop chasing once it rises above 560. The certainty of this business justifies paying 25x, but the USD 175 billion bill has not been settled yet, and the price embeds no discount.
 
 Buy it because in ten years enterprises will still need Office and will still rent compute; buy in tranches because neither you nor I know whether AI demand in 2028 will be as large as everyone assumes today.
 

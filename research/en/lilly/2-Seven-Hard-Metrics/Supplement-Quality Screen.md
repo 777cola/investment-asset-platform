@@ -2,7 +2,7 @@
 
 - Research date：2026/11/09
 - Price：1411.95 USD
-- Market cap：About USD 1.33 trillion
+- Market cap：approx. USD 1.33 trillion
 
 ## Notes
 
@@ -16,7 +16,7 @@ Metric definitions follow the seven quality-screen elimination criteria (10-year
 | 2) Cumulative free cash flow over 5 years | turned positive, with scale expanding every year; capex intensity has risen since 2023, pushing FCF/net profit down to 0.6–0.7 (rough estimate) | Excluded as negative | Through |
 | ③ Interest coverage ratio (EBIT/interest) | Above 50x (our rough calculation: 2026 operating profit of about USD 48 billion, interest expense under USD 1 billion) | < 2x excluded | Through |
 | ④ Long-term gross margin | 84.4% (non-GAAP in Q3 2026), five-year range 79%–85% | < 15% excluded | Through |
-| ⑤ Operating cash flow/net profit (5-year average) | Approximately 1.0 (rough estimate; cash flow for the first three quarters of 2026 was comparable to net profit) | < 0.7 excluded | Through |
+| ⑤ Operating cash flow/net profit (5-year average) | approx. 1.0 (rough estimate; cash flow for the first three quarters of 2026 was comparable to net profit) | < 0.7 excluded | Through |
 | ⑥ Long-term net margin | 26.4% (2026Q3), up from 15% to 26% over five years | < 5% excluded | Through |
 | ⑦ Total share count expansion over 5 years | 950 million shares (2021) → 941 million shares (2026), -1% | > 20% exclusion | Through |
 
@@ -30,7 +30,7 @@ Interest coverage and share count are equally flawless. 2026 operating margin gu
 
 ## Three items that require disclosure of methodology
 
-Read the ROE line with care. Eli Lilly booked a one-off charge in 2017 related to tax reform and reported a loss that year, which dragged down the ten-year average. Excluding that year, ROE has exceeded 20% every year since 2018, reaching 74.6% in 2024 (net income RMB 10.59 billion / net assets RMB 14.19 billion). Half of the high ROE reflects buybacks and dividends thinning the equity base; only the other half is the true return on capital. This line passes comfortably, but it cannot be used as evidence of an "asset-light" model.
+Read the ROE line with care. Eli Lilly booked a one-off charge in 2017 related to tax reform and reported a loss that year, which dragged down the ten-year average. Excluding that year, ROE has exceeded 20% every year since 2018, reaching 74.6% in 2024 (net income USD 10.59 billion / net assets USD 14.19 billion). Half of the high ROE reflects buybacks and dividends thinning the equity base; only the other half is the true return on capital. This line passes comfortably, but it cannot be used as evidence of an "asset-light" model.
 
 I have marked the FCF and OCF/net income lines as "rough estimates." In February 2025 Eli Lilly announced USD 27 billion to build four manufacturing sites in the US (three for API, one for injectables, completed by 2030), pushing capex to historic highs and absorbing a large chunk of free cash flow. Both lines remain positive and still clear the threshold, but "clearing the threshold" and "having ample headroom" are two different things; as capacity comes online in concentrated fashion in 2027–2029, depreciation will push both lines lower.
 
@@ -38,7 +38,7 @@ One more note on the 2017 treatment: that year, US tax reform required multinati
 
 ## What seven passes in a row does and does not tell us
 
-What this shows: Eli Lilly earns real money, not paper wealth. Revenue of RMB 24.397 billion and net profit of RMB 6.451 billion, with cash flow keeping pace; growth is not propped up by leverage; R&D is not funded by issuing stock. These three things rule out 90% of companies that "look great."
+What this shows: Eli Lilly earns real money, not paper wealth. Revenue of USD 24.397 billion and net profit of USD 6.451 billion, with cash flow keeping pace; growth is not propped up by leverage; R&D is not funded by issuing stock. These three things rule out 90% of companies that "look great."
 
 What this does not show: whether buying now makes money. Not one of these seven criteria touches valuation. A company can pass all seven while its share price has already discounted five years of smooth sailing—and that is exactly where Eli Lilly stands: 48x TTM, about 40x 2026 guidance EPS, 33.6x 2027 neutral EPS. Negative screening concludes "should not be excluded," not "should be bought"—an entire valuation step separates the two.
 

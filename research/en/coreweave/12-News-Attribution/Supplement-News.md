@@ -12,10 +12,10 @@ Event dates: 11/09, 11/10, 11/17, 11/18 and 11/20 are exact dates; the mid-Augus
 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
-| Mid-August 2026 | Q2: revenue c.USD 2.58bn (back-solved from Q3 QoQ), adjusted operating margin 5.0%, free cash flow -RMB 5.743bn, backlog RMB 104bn | Having failed to break the prior high, the stock has since moved into sideways trading | Signal: widening cash-flow gap |
+| Mid-August 2026 | Q2: revenue c.USD 2.58bn (back-solved from Q3 QoQ), adjusted operating margin 5.0%, free cash flow -USD 5.743bn, backlog USD 104bn | Having failed to break the prior high, the stock has since moved into sideways trading | Signal: widening cash-flow gap |
 | Late September 2026 | "Circular financing" concerns at Nvidia are gaining traction (invest in customers → customers buy chips → backstop idle capacity), with neocloud names retreating across the board | Fell in line with the sector, with the drawdown widening to around 40% | Systematic + narrative cracks |
 | 2026/11/09 | CoreWeave raised full-year revenue guidance to USD 13.0–13.3 billion | Has not yet bottomed | Noise: demand was never the market's worry |
-| 2026/11/10 | Q3 results (released after the close): revenue RMB 3.661 billion, +168%; net loss RMB 709 million; net interest RMB 846 million; free cash flow -RMB 7.466 billion | After-hours volatility, with further declines the next day | Signal: operating improvement, deteriorating cash |
+| 2026/11/10 | Q3 results (released after the close): revenue USD 3.661 billion, +168%; net loss USD 709 million; net interest USD 846 million; free cash flow -USD 7.466 billion | After-hours volatility, with further declines the next day | Signal: operating improvement, deteriorating cash |
 | 2026/11/17 | Jensen Huang resigns as Nvidia CEO; SEC probes Nvidia accounting; CRWV unsecured bonds yield about 15%, a level widely viewed as distressed | Bond prices plunge, stocks fall in tandem | Signal: Credit markets reprice |
 | 2026/11/18 | Nadella: "selling to only one or two customers is not a business." Microsoft reviews over USD 80 billion of external AI compute and cancels a USD 3.22 billion Nscale order. A line-by-line 10-Q breakdown shows prepayments exceeding operating cash flow | The decline accelerates | Signal: Buy side rejects the moat |
 | 2026/11/20 | Global AI trade unwinds: Nasdaq -5.28%, SOX -10.73%, Nvidia -14% | Down 12.02% to USD 39.51, below the USD 40 IPO price and 71.4% off the peak | Systemic |
@@ -24,13 +24,13 @@ Event dates: 11/09, 11/10, 11/17, 11/18 and 11/20 are exact dates; the mid-Augus
 
 ## The nature of this selloff: a de-rating, not an earnings hit
 
-Line up three months of operating news against the share price and a contradiction emerges: the company raised guidance twice in the period (August and November), revenue beat the top end of guidance for three consecutive quarters, and orders climbed from RMB 104 billion to RMB 132.5 billion — results kept beating expectations, yet the stock fell 71%.
+Line up three months of operating news against the share price and a contradiction emerges: the company raised guidance twice in the period (August and November), revenue beat the top end of guidance for three consecutive quarters, and orders climbed from USD 104 billion to USD 132.5 billion — results kept beating expectations, yet the stock fell 71%.
 
 The market was not rejecting the results; it was rejecting the valuation method. In 2025 it priced the stock on "orders × multiple"; by November 2026 it had switched to "cash flow − debt". The same company, measured with a different ruler, commands a 3x difference in price. That is not sentiment fluctuation but a switch in pricing framework — and such switches are usually irreversible.
 
 ## The three most important things, in order
 
-First, Q3 cash flow. Free cash flow was -RMB 7.466 billion, with the shortfall widening every quarter (Q1 -4.71 billion, Q2 -5.74 billion, Q3 -7.47 billion), and RMB 2.127 billion of operating cash flow is customer prepayments—once the market sees this clearly, "growth" will need redefining. The line-by-line breakdown in the November 18 10-Q put this detail in front of everyone.
+First, Q3 cash flow. Free cash flow was -USD 7.466 billion, with the shortfall widening every quarter (Q1 -4.71 billion, Q2 -5.74 billion, Q3 -7.47 billion), and USD 2.127 billion of operating cash flow is customer prepayments—once the market sees this clearly, "growth" will need redefining. The line-by-line breakdown in the November 18 10-Q put this detail in front of everyone.
 
 Second, the November 17 bond. A 15% yield on unsecured debt means the credit market is already pricing default. Equities can hold up on narrative; bonds cannot—bond investors earn fixed income and cannot afford to lose, so their reading of the same financial report is usually closer to the truth.
 

@@ -35,7 +35,7 @@ All financial data is sourced from BYD's 2026 interim report (2026/08/28). 2025H
 | Gross margin | 18.9% | 18.8% | +0.1pct | — |
 | Gross margin of the automotive business | 23.0% | — | — | +4.3pct |
 | Net profit per vehicle (excluding electronics) | RMB 0.72 million | RMB 0.58 million | +27.5% | — |
-| Estimated YoY change in quarterly net profit | +29.6% | Approximately -55% (rough estimate) | — | The first quarter was a deep pit. |
+| Estimated YoY change in quarterly net profit | +29.6% | approx. -55% (rough estimate) | — | The first quarter was a deep pit. |
 
 > 2026Q1 is derived as H1 less Q2. Back-solving Q2 2025 net profit at 82.4/1.296 = RMB 6.36 billion gives Q1 2025 net profit of 155.1 − 63.6 = RMB 9.15 billion; on that basis Q1 2026's RMB 4.09 billion implies roughly -55% YoY (our calculation). Per-vehicle net profit is on the brokerage estimate basis.
 
@@ -105,6 +105,6 @@ Third, "RMB 7,200 net profit per vehicle." This is a brokerage estimate, derived
 - BYD 2026 Interim Report (released August 28, 2026)
 - Jiemian News, "BYD earned RMB 3.2 billion less in the first half — where did the profit go?" (2026/08/29)
 - Sina Finance / Broker Research Report: "BYD 2026 Interim Results Review: Domestic Demand Recovers After Pressure, Exports Boom, 2Q26 Per-Vehicle Profit Up Sharply" (2026/08/29)
-- Securities Star, “BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead” (2026/08/27)
+- Securities Star, 'BT Earnings Snapshot: BYD H1 revenue down 7%, net profit down 20% — so why did gross margin rise instead' (2026/08/27)
 - BYD FY25: net profit RMB 32.62bn, -18.97% YoY (disclosed 28 March 2026)
 - Share price vs 52-week range: A-share daily data as of the 4 September 2026 close (52-week high RMB 110.63, low RMB 77.84)

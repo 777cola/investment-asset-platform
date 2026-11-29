@@ -16,15 +16,15 @@ The seven metrics apply the AI Berkshire negative screen at the framework's defa
 | Gross margin (10-year range) | 9%–85%, average about 30% | ≥35% with volatility <10pct | However |
 | Operating cash flow / net profit | FY26Q3 253.9 / 282.4 = 0.90x, above 1 in most years over the past decade | ≥1.0x | Narrowly passed |
 | Net debt / EBITDA | Net cash of USD 30.2 billion (cash and investments) and liquidity of USD 32.2 billion | <2.0x | Passed |
-| Five-year revenue CAGR | FY21 RMB 27.7 billion → FY26E c.RMB 129 billion, c.36% CAGR | ≥10% | Through |
-| Free cash flow (ten-year cumulative) | Near zero (FY23: c.-RMB 6.1bn; FY24: c.-RMB 1.2bn; rough estimate) | Consistently positive and cumulatively positive | However |
+| Five-year revenue CAGR | FY21 USD 27.7 billion → FY26E c.USD 129 billion, c.36% CAGR | ≥10% | Through |
+| Free cash flow (ten-year cumulative) | Near zero (FY23: c.-USD 6.1bn; FY24: c.-USD 1.2bn; rough estimate) | Consistently positive and cumulatively positive | However |
 | Share dilution | The share count of 1.13 billion has been broadly flat over five years (about +1%), with no large equity issuance | Five-year dilution <10% | Passed |
 
-> Basis: ROE = net profit / period-end shareholders' equity. The ten-year window spans FY17–FY26E, with FY26E approximated as Q1–Q3 actuals plus the midpoint of Q4 guidance. FY23 free cash flow is approximated as operating cash flow of about RMB 1.6 billion less net capex of about RMB 7.7 billion. Historical data is sourced from Micron's financial reports; media citations follow 21st Century Business Herald and Nasdaq retrospectives on FY22/FY23.
+> Basis: ROE = net profit / period-end shareholders' equity. The ten-year window spans FY17–FY26E, with FY26E approximated as Q1–Q3 actuals plus the midpoint of Q4 guidance. FY23 free cash flow is approximated as operating cash flow of about USD 1.6 billion less net capex of about USD 7.7 billion. Historical data is sourced from Micron's financial reports; media citations follow 21st Century Business Herald and Nasdaq retrospectives on FY22/FY23.
 
 ## The three that fall short all point to the same thing
 
-A ten-year average ROE of 9% tells you nothing: FY18 was 44% on rising DRAM prices, FY23 was -13% on falling ones. What matters is the signal that this company's return on capital is set by price, not by operating efficiency. Same fabs, same engineers: FY23 lost RMB 5.8 billion, FY26 earned over RMB 80 billion.
+A ten-year average ROE of 9% tells you nothing: FY18 was 44% on rising DRAM prices, FY23 was -13% on falling ones. What matters is the signal that this company's return on capital is set by price, not by operating efficiency. Same fabs, same engineers: FY23 lost USD 5.8 billion, FY26 earned over USD 80 billion.
 
 Gross margin has ranged from 9% to 85% over ten years — a 76pp spread. Any valuation model that treats an 85% gross margin as the norm will be wildly wrong. Judge this industry on the direction of change in gross margin, not its level: 2026Q4 guidance is 86%, and any quarter in 2027 that falls below 80% QoQ marks the top of this cycle.
 

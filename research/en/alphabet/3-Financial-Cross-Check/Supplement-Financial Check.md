@@ -27,22 +27,22 @@ Verification process: ① Extract the original figures from the consolidated inc
 
 | Deviation terms | Why the gap? | Which one to use | Impact on the conclusion |
 |---|---|---|---|
-| Net profit RMB 26.17 billion vs RMB 32.2 billion | Adjusted net profit was RMB 32.2 billion, excluding the USD 8.66 billion fair value loss on equity securities that GAAP requires be included | Use GAAP RMB 26.17 billion as the primary measure and adjusted RMB 32.2 billion as the operating measure | Net profit -25% YoY reflects accounting noise and leaves our operating assessment unchanged |
+| Net profit USD 26.17 billion vs USD 32.2 billion | Adjusted net profit was USD 32.2 billion, excluding the USD 8.66 billion fair value loss on equity securities that GAAP requires be included | Use GAAP USD 26.17 billion as the primary measure and adjusted USD 32.2 billion as the operating measure | Net profit -25% YoY reflects accounting noise and leaves our operating assessment unchanged |
 | EPS 2.12 vs 2.67 | Spread across roughly 12.2 billion diluted shares, the same equity gain or loss equates to about USD 0.55 per share. | List both; use adjusted figures for valuation | On a GAAP basis the P/E is 33x; on adjusted figures, 25x — an 8x gap |
-| Capex 51,355 vs 52,800 | The latter includes equipment acquired through finance leases, which is non-cash; the company's FCF definition uses the cash basis | Cash basis 51,355 | Including leases makes FCF more negative, but full-year guidance of RMB 200 billion is unchanged |
+| Capex 51,355 vs 52,800 | The latter includes equipment acquired through finance leases, which is non-cash; the company's FCF definition uses the cash basis | Cash basis 51,355 | Including leases makes FCF more negative, but full-year guidance of USD 200 billion is unchanged |
 | Cloud operating margin 36.2% | Using cloud revenue as the denominator and cloud segment operating profit as the numerator, the two sources are consistent | 36.2% | No impact |
 
 > Basis selection: any metric tied to free cash flow or valuation multiples uses the company's GAAP/cash basis, avoiding multiple distortion from mixed sources.
 
 ## Why these eight metrics need verification: they are the load-bearing walls of the entire report
 
-Every conclusion in this report rests on eight numbers: cloud growth of +103% supports "the second curve is real"; a 32% operating margin supports "best-in-class business quality"; free cash flow of -RMB 9.07 billion supports "what the market is selling"; and 21x EV/EBIT supports "cheap". Get any one number wrong by 10% and the conclusion changes.
+Every conclusion in this report rests on eight numbers: cloud growth of +103% supports "the second curve is real"; a 32% operating margin supports "best-in-class business quality"; free cash flow of -USD 9.07 billion supports "what the market is selling"; and 21x EV/EBIT supports "cheap". Get any one number wrong by 10% and the conclusion changes.
 
 Verification method: pull the company's original filings first (the consolidated income statement and cash flow statement from the English 8-K/10-Q), cross-check against Chinese financial media coverage, then use stockanalysis's quarterly pages as a third-party check. A figure passes only if at least two of the three sources agree. Six of the eight items matched across all three sources; the other two matched across only two, because the media did not publish the detail.
 
 ## The first genuine divergence: the -25% net profit decline is an accounting effect, not an operating one
 
-Net profit fell from RMB 34.98 billion last year to RMB 26.17 billion, down 25% YoY — a decline clickbait headlines frame as a "profit slump." Break it down, though: other income/(loss) swung from +RMB 12.76 billion last year to -RMB 8.22 billion this year, a USD 20.98 billion round trip, of which the net fair value loss on equity securities was RMB 8.66 billion. That line is the mark-to-market revaluation of listed and unlisted equity holdings; it says nothing about how much advertising search sold or how much compute the cloud sold.
+Net profit fell from USD 34.98 billion last year to USD 26.17 billion, down 25% YoY — a decline clickbait headlines frame as a "profit slump." Break it down, though: other income/(loss) swung from +USD 12.76 billion last year to -USD 8.22 billion this year, a USD 20.98 billion round trip, of which the net fair value loss on equity securities was USD 8.66 billion. That line is the mark-to-market revaluation of listed and unlisted equity holdings; it says nothing about how much advertising search sold or how much compute the cloud sold.
 
 Excluding it, EPS was USD 2.67, higher than the same period last year. The "-25% net profit" headline should therefore be downgraded to noise — it moves GAAP P/E (33x vs 25x) but not the judgment on the business. This report uses adjusted EPS throughout for valuation and flags it at every point.
 

@@ -47,7 +47,7 @@ One further detail: Reed Hastings remains in place as executive chairman. The fo
 
 ## Score for management: 6/10 — where points were deducted, and how to add them back
 
-A score of 6 is not a passing grade; it signals "capability is fine, but execution is noisy." Three positives stand out: capital allocation discipline (walking away from the RMB 82.7 billion acquisition), candid communication (owning up to mistakes in 2022) and strategic continuity (both the advertising and sports lines were set in motion three years ago).
+A score of 6 is not a passing grade; it signals "capability is fine, but execution is noisy." Three positives stand out: capital allocation discipline (walking away from the USD 82.7 billion acquisition), candid communication (owning up to mistakes in 2022) and strategic continuity (both the advertising and sports lines were set in motion three years ago).
 
 Two negatives: organisational churn (three rounds of action in one year) and unclear succession (dual CEO plus a founder still in place, with no clear succession path). Neither affects current performance, but both weigh on certainty after 2028.
 

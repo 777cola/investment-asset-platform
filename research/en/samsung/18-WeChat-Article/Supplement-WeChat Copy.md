@@ -20,7 +20,7 @@ Subtitle: HBM share rose from 21% to 33% in a single quarter, DRAM ranks first g
 
 Lead: Samsung Electronics closed at KRW 275,000 on September 21, 2026, up 5.77% but still 24% below its July 52-week high of KRW 362,500. Its second-quarter report had been out for nearly two months: revenue of KRW 171.5 trillion, operating profit of KRW 89.49 trillion and net profit of KRW 71.62 trillion, all three at record highs. Record earnings, a discounted stock — the classic picture of a cyclical.
 
-## Main text 1: What RMB 89 trillion means
+## Main text 1: What KRW 89 trillion means
 
 Scale first: KRW 89.49 trillion, about USD 59.7 billion at KRW 1,500/USD — in a single quarter. Samsung earned more in one quarter than across all of 2023 to 2025 combined.
 

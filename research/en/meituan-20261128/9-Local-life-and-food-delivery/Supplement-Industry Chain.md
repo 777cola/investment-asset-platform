@@ -18,7 +18,7 @@ Industry-chain segments and gross-margin ranges are drawn from public industry i
 | Fulfillment network | Meituan's dedicated delivery network and its crowdsourced platforms — Fengniao, Dada and Shansong | Gross profit of RMB 1–2 per order, gross margin around 10% | China (rider supply determines costs) |
 | Instant retail platforms | Meituan Instashopping, Taobao Shangou, JD Miaosong | Gross margin 15%–25% | Moderately strong (amid category expansion) |
 | Traffic gateway | WeChat, Douyin, Alipay, smartphone makers | Traffic diversion costs account for 2%–5% of GMV | Strong (determines new user acquisition) |
-| Consumer | About 800 million annual transacting users | Average order value RMB 45–55 | Strong (switchable at any time, price-sensitive) |
+| Consumer | approx. 800 million annual transacting users | Average order value RMB 45–55 | Strong (switchable at any time, price-sensitive) |
 
 > Gross margin and value-per-order figures are public industry ranges and estimates from this report, not company disclosures. The in-store commission-rate range draws on restaurant SaaS and publicly disclosed platform fee rates, while gross profit per delivered order is a rough calculation based on Meituan's delivery revenue and rider costs (delivery revenue of roughly RMB 30 billion per quarter; order volume estimated at 80 million orders per day).
 

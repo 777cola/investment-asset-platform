@@ -19,19 +19,19 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 | Investment income (Anthropic) | 3,200 | — | — | One-off, non-recurring |
 | Net profit | 35,766 | 27,233 | +31.3% | Net margin 39.7% |
 | Diluted EPS (USD) | 4.81 | 3.65 | +31.8% | Diluted shares of approximately 7.44 billion |
-| Free cash flow | 19,639 | 25,568 | -23.2% | Operating cash flow of RMB 55.4 billion less cash capex of RMB 35.76 billion |
+| Free cash flow | 19,639 | 25,568 | -23.2% | Operating cash flow of USD 55.4 billion less cash capex of USD 35.76 billion |
 
-> Data source: Microsoft FY2026Q4 results, released after the close on 2026/07/29. Gross profit and expense line items are derived using the stockanalysis.com methodology (gross profit back-solved as revenue × gross margin; expenses = gross profit − operating income) and are not company-disclosed line items. The RMB 3.2 billion of investment income reflects the fair value change on the Anthropic stake recorded in the working papers.
+> Data source: Microsoft FY2026Q4 results, released after the close on 2026/07/29. Gross profit and expense line items are derived using the stockanalysis.com methodology (gross profit back-solved as revenue × gross margin; expenses = gross profit − operating income) and are not company-disclosed line items. The USD 3.2 billion of investment income reflects the fair value change on the Anthropic stake recorded in the working papers.
 
 ## Cash flow and investment (USD million)
 
 | Metric | FY26Q4 | Year-on-year | FY2026 full year | Explanation |
 |---|---|---|---|---|
-| Operating cash flow | 55,400 | +30% | 182,900 | Derived from full-year free cash flow of RMB 67 billion plus cash capex of RMB 115.9 billion |
+| Operating cash flow | 55,400 | +30% | 182,900 | Derived from full-year free cash flow of USD 67 billion plus cash capex of USD 115.9 billion |
 | Cash capital expenditure | 35,761 | — | 115,900 | Derived from operating cash flow minus free cash flow |
-| Capex including finance leases | 41,000 | +70% | — | Including approximately RMB 5.2 billion of new finance leases at the company level |
+| Capex including finance leases | 41,000 | +70% | — | Including approximately USD 5.2 billion of new finance leases at the company level |
 | Free cash flow | 19,639 | -23.2% | 67,000 | Free cash flow yield 1.94% |
-| Shareholder returns | 10,200 | — | 43,000 | Dividends of roughly RMB 25.8 billion plus buybacks of roughly RMB 17.2 billion (approximate split) |
+| Shareholder returns | 10,200 | — | 43,000 | Dividends of roughly USD 25.8 billion plus buybacks of roughly USD 17.2 billion (approximate split) |
 
 > Data source: Microsoft FY2026Q4 earnings report and earnings call; full-year operating cash flow derived as 670 + 1,159 and flagged as an estimate. Free cash flow yield = 670 ÷ 34,500 = 1.94%
 
@@ -40,7 +40,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 | Metric | FY26Q4 | Year-on-year | Explanation |
 |---|---|---|---|
 | Smart cloud revenue | USD 39.3 billion | +32% | Azure is the main engine |
-| Microsoft cloud revenue | USD 59.3 billion | +27% | Full-year RMB 214.0 billion |
+| Microsoft cloud revenue | USD 59.3 billion | +27% | Full-year USD 214.0 billion |
 | Azure and other cloud services | +43% | Up 40% last quarter | Next-quarter guidance of about +45% (constant currency) |
 | The two non-intelligent cloud segments combined | approx. USD 50.7 billion | — | 900.1 − 393 rough calculation, covering Office, LinkedIn, Windows, gaming and search |
 | Commercial remaining performance obligations | USD 678 billion | +84% | Excluding OpenAI, +25%, weighted tenor 2.3 years |
@@ -51,7 +51,7 @@ Data sources: Microsoft FY2026Q4 earnings release and press release (after marke
 
 ## Layer one: revenue mix — Azure drives acceleration, Office provides the floor
 
-Intelligent Cloud generated RMB 39.3 billion of the RMB 90.01 billion in revenue, up 32% YoY and reaccelerating from last quarter; the remaining two segments (Office Commercial, LinkedIn, Dynamics and Windows, Gaming, Search) contributed about RMB 50.7 billion, growing around 10% — the "quiet but steady" part of the business. The structure matters: Azure drives the valuation, Office underpins the base.
+Intelligent Cloud generated USD 39.3 billion of the USD 90.01 billion in revenue, up 32% YoY and reaccelerating from last quarter; the remaining two segments (Office Commercial, LinkedIn, Dynamics and Windows, Gaming, Search) contributed about USD 50.7 billion, growing around 10% — the "quiet but steady" part of the business. The structure matters: Azure drives the valuation, Office underpins the base.
 
 Azure accelerated from 40% to 43%, which management attributed to faster capacity coming online and higher GPU utilization rather than a sudden improvement in demand. That line matters — the bottleneck sits on the supply side (power, racks, chips), not the demand side. Supply-constrained growth is higher quality: no need to cut prices to win volume, and prices can even move higher. Guidance for next quarter is 45% (constant currency), implying the acceleration is not over.
 
@@ -61,25 +61,25 @@ Copilot is the third curve: 30 million paid seats, up 10 million from 20 million
 
 Gross margin 67.2%, down 1.4pp YoY; cloud gross margin 65% and also trending down. Three drivers: a richer mix of Azure and AI infrastructure, front-loaded GPU depreciation, and the power and bandwidth costs of AI inference. Software carries an 80% gross margin, compute 60%, inference just over 50% — the more revenue shifts toward compute, the lower the blended gross margin.
 
-Is that bad? No. Gross profit rose 15.4% YoY and is still growing in absolute terms; and once built, compute revenue is long-duration and contractually locked in (RPO RMB 678 billion). The risk is pricing: if the inference price war pushes per-token prices down faster than usage rises, gross margin will fall faster than the mix shift alone implies. Not yet visible, but watch whether cloud gross margin holds 60%.
+Is that bad? No. Gross profit rose 15.4% YoY and is still growing in absolute terms; and once built, compute revenue is long-duration and contractually locked in (RPO USD 678 billion). The risk is pricing: if the inference price war pushes per-token prices down faster than usage rises, gross margin will fall faster than the mix shift alone implies. Not yet visible, but watch whether cloud gross margin holds 60%.
 
 ## Tier three: costs controlled like a mature company
 
-Sales, R&D and G&A combined reached RMB 19.88 billion, up 9.9% YoY and well below revenue growth of 17.8%, cutting the expense ratio from 23.7% to 22.1%. This is why operating margin still edged up 0.2pct: mix diluted gross margin while scale diluted expenses, and the two offset each other.
+Sales, R&D and G&A combined reached USD 19.88 billion, up 9.9% YoY and well below revenue growth of 17.8%, cutting the expense ratio from 23.7% to 22.1%. This is why operating margin still edged up 0.2pct: mix diluted gross margin while scale diluted expenses, and the two offset each other.
 
-Two items bridge operating profit of RMB 40.6 billion to net profit of RMB 35.77 billion: add RMB 3.2 billion of investment income from Anthropic and subtract about RMB 710 million of net interest expense, giving roughly RMB 43.09 billion pre-tax; an effective tax rate of about 17% then yields net profit of RMB 35.77 billion. That 17% rate is low against the 21% US statutory rate, mainly due to R&D tax credits and the overseas structure — this rate is unsustainable and will most likely revert to 19%–20% over the next two to three years, meaning the same operating profit would produce roughly 1.5 points less net profit. The market broadly overlooks this.
+Two items bridge operating profit of USD 40.6 billion to net profit of USD 35.77 billion: add USD 3.2 billion of investment income from Anthropic and subtract about USD 710 million of net interest expense, giving roughly USD 43.09 billion pre-tax; an effective tax rate of about 17% then yields net profit of USD 35.77 billion. That 17% rate is low against the 21% US statutory rate, mainly due to R&D tax credits and the overseas structure — this rate is unsustainable and will most likely revert to 19%–20% over the next two to three years, meaning the same operating profit would produce roughly 1.5 points less net profit. The market broadly overlooks this.
 
 ## Layer four: cash flow and balance sheet — the account is still open
 
-Operating cash flow of RMB 55.4 billion, up 30% YoY, is very healthy: against net profit of RMB 35.77 billion it covers 1.55x, so earnings are not being dragged down by receivables or inventory. The problem sits on the next line: cash capex of RMB 35.76 billion, or RMB 41 billion including finance leases, leaves free cash flow of just RMB 19.6 billion, down 23% YoY.
+Operating cash flow of USD 55.4 billion, up 30% YoY, is very healthy: against net profit of USD 35.77 billion it covers 1.55x, so earnings are not being dragged down by receivables or inventory. The problem sits on the next line: cash capex of USD 35.76 billion, or USD 41 billion including finance leases, leaves free cash flow of just USD 19.6 billion, down 23% YoY.
 
-The full year makes it clearer: operating cash flow of RMB 182.9 billion, cash capex of RMB 115.9 billion, free cash flow of RMB 67 billion. And FY2027 plans to invest RMB 175 billion—if operating cash flow grows 20% to RMB 219.5 billion, free cash flow drops to just RMB 44.5 billion, another one-third decline YoY. That is the valuation ceiling: not insufficient profit, but cash intercepted by capex.
+The full year makes it clearer: operating cash flow of USD 182.9 billion, cash capex of USD 115.9 billion, free cash flow of USD 67 billion. And FY2027 plans to invest USD 175 billion—if operating cash flow grows 20% to USD 219.5 billion, free cash flow drops to just USD 44.5 billion, another one-third decline YoY. That is the valuation ceiling: not insufficient profit, but cash intercepted by capex.
 
-The balance sheet still has room: cash and short-term investments of about RMB 90 billion, long-term debt of about RMB 60 billion, shareholders' equity of about RMB 340 billion, positive net cash and a AAA rating.In other words, Microsoft can borrow another RMB 100 billion without damaging its credit—which also means the downside protection of "capex stops because the money runs out" does not exist; it will keep investing until demand peaks.
+The balance sheet still has room: cash and short-term investments of about USD 90 billion, long-term debt of about USD 60 billion, shareholders' equity of about USD 340 billion, positive net cash and a AAA rating.In other words, Microsoft can borrow another USD 100 billion without damaging its credit—which also means the downside protection of "capex stops because the money runs out" does not exist; it will keep investing until demand peaks.
 
 ## The three things to watch most closely
 
-- Depreciation life extended from 15 to 25 years. Management did not quantify the impact; a rough estimate implies RMB 4–5 billion less depreciation per year, or about USD 0.5 of EPS. Not fatal, but loosening an accounting estimate at the peak of the capex cycle warrants attention—watch the policy notes in the next earnings report.
+- Depreciation life extended from 15 to 25 years. Management did not quantify the impact; a rough estimate implies USD 4–5 billion less depreciation per year, or about USD 0.5 of EPS. Not fatal, but loosening an accounting estimate at the peak of the capex cycle warrants attention—watch the policy notes in the next earnings report.
 
 - Azure growth: price versus volume. If the 45% guidance is driven mainly by price (e.g., AI service surcharges), its sustainability deserves a discount; if usage is the main driver, demand is real.
 

@@ -14,9 +14,9 @@ Seven metric definitions: revenue growth is latest-quarter YoY; gross and net ma
 |---|---|---|---|
 | Revenue growth | USD 11.536 billion, +50.1% YoY | ≥15% | Through |
 | Gross margin | 56.0% (+12.8pct YoY) | ≥40% and trending upward | Through |
-| Net margin | GAAP 19.9% (net profit RMB 2.297 billion) | ≥10% | Through |
-| ROE | approx. 10% (TTM net profit RMB 6.4 billion / net assets of approximately RMB 63 billion) | ≥15% | Does not pass |
-| Operating cash flow / net profit | ~1.0x (OCF c.RMB 0.3bn, rough estimate) | ≥0.8 | Through |
+| Net margin | GAAP 19.9% (net profit USD 2.297 billion) | ≥10% | Through |
+| ROE | approx. 10% (TTM net profit USD 6.4 billion / net assets of approximately USD 63 billion) | ≥15% | Does not pass |
+| Operating cash flow / net profit | ~1.0x (OCF c.USD 0.3bn, rough estimate) | ≥0.8 | Through |
 | Interest-bearing debt / EBITDA | Net cash (long-term debt in the region of USD 3 billion) | ≤2x | Through |
 | Valuation | PE (TTM) 125x; PEG about 2.5 | PE ≤ 30 or PEG ≤ 1.5 | Fails to pass |
 
@@ -40,7 +40,7 @@ The valuation test leaves no room for interpretation. At 125x TTM against 50% gr
 
 ## But whether they are fatal: one is not fatal, one is fatal
 
-ROE is not fatal. It is an accounting consequence, not an operating one: absent goodwill impairment, with profit growing and buybacks sustained, ROE will be revised upward year after year. On TTM net profit of RMB 6.4 billion and net assets of RMB 63 billion, if net profit reaches RMB 33 billion in 2027 (EPS 20 × 1.66 billion shares), ROE jumps above 45% — this metric will resolve itself.
+ROE is not fatal. It is an accounting consequence, not an operating one: absent goodwill impairment, with profit growing and buybacks sustained, ROE will be revised upward year after year. On TTM net profit of USD 6.4 billion and net assets of USD 63 billion, if net profit reaches USD 33 billion in 2027 (EPS 20 × 1.66 billion shares), ROE jumps above 45% — this metric will resolve itself.
 
 Valuation is fatal, because it is the one metric that no amount of operating improvement can resolve, however good the company. There are only two solutions to 125x: earnings go up, or the share price comes down. Earnings would have to rise 5x to get back to 25x, and that is a 2029 story; a 50% share-price decline needs only one quarter of sentiment reversal.The seven screens are not there to pick good companies; they are there to exclude the "good company + bad price" combination, and AMD currently sits squarely in that cell.
 

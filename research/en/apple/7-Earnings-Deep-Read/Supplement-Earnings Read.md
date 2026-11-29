@@ -78,17 +78,17 @@ One layer deeper: how much this memory cycle actually takes. Memory is about 12%
 
 ## Tier 3 Costs and Profit: 32.6% Operating Margin, Cost Control as an Invisible Moat
 
-Gross profit of RMB 54.77 billion and operating profit of RMB 35.695 billion imply total expenses of RMB 18.952 billion, a 17.3% expense ratio. R&D accounted for about RMB 9.9 billion (9.0% of revenue) and SG&A about RMB 9.0 billion (8.2%). A company with RMB 460 billion in revenue that holds SG&A below 8% is an outlier in hardware—Samsung runs about 17%, Xiaomi about 9% (albeit on a gross margin of only 19.8%).
+Gross profit of USD 54.77 billion and operating profit of USD 35.695 billion imply total expenses of USD 18.952 billion, a 17.3% expense ratio. R&D accounted for about USD 9.9 billion (9.0% of revenue) and SG&A about USD 9.0 billion (8.2%). A company with USD 460 billion in revenue that holds SG&A below 8% is an outlier in hardware—Samsung runs about 17%, Xiaomi about 9% (albeit on a gross margin of only 19.8%).
 
 R&D at 9% of revenue is a historical high. Where does the money go? Three areas: A-series and M-series chips, in-house 5G baseband (C-series), and AI models and on-device inference. All three are bets where spending does not guarantee success but not spending guarantees falling behind, and they are the structural reason gross margin stays under pressure over the long run.
 
-Net income was RMB 29.789 billion, a 27.2% net margin, up 27.1% YoY. But quality needs spelling out: of the USD 2.02 EPS, USD 0.11 came from a tariff refund, leaving USD 1.91, up 21.7% YoY. Revenue 0.5% above consensus, EPS propped up by a one-off, guidance below consensus—those three together fully explain the 7.35% drop after the results.
+Net income was USD 29.789 billion, a 27.2% net margin, up 27.1% YoY. But quality needs spelling out: of the USD 2.02 EPS, USD 0.11 came from a tariff refund, leaving USD 1.91, up 21.7% YoY. Revenue 0.5% above consensus, EPS propped up by a one-off, guidance below consensus—those three together fully explain the 7.35% drop after the results.
 
 One more detail: diluted shares fell 1.9% YoY, so EPS growth (+28.7%) outpaced net income growth (+27.1%). Buybacks automatically add about 2% to per-share growth each year, the most reliable "hidden growth" in Apple's financials.
 
 At the operating profit line there is an overlooked comparison: a 32.6% operating margin versus about 15% at Samsung Electronics over the same period (rough estimate, based on the structure before memory price increases). Both make hardware, yet Apple's operating margin is more than double Samsung's—that is the difference between an integrator and a component supplier. Conversely, Samsung benefits from the memory upcycle while Apple absorbs the cost, and the two margins are converging.
 
-## Layer 4 Cash flow and balance sheet: RMB 100 billion a year returned to shareholders
+## Layer 4 Cash flow and balance sheet: USD 100 billion a year returned to shareholders
 
 Operating cash flow runs at roughly USD 115 billion a year, capex at about USD 12 billion and free cash flow at about USD 103 billion (rough calculation). Nearly all of that goes back out the door in buybacks and dividends: roughly USD 100 billion of buybacks and about USD 15.6 billion of dividends over the past four quarters, which together exceed free cash flow. The gap is funded with cash on hand and debt issuance — Apple's standard playbook for over a decade.
 

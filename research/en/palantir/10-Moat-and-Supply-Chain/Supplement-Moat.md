@@ -6,7 +6,7 @@
 
 ## Notes
 
-① The moat score is this report's subjective judgment, assessed on Buffett's brand/cost/network/switching cost/licence framework, with "licence" replaced by "government security clearance" to fit the industry. ② Competitor scale and valuation data are drawn from public reports of September–October 2026; unlisted companies are valued on primary-market valuations, all stated as ranges. ③ Average annual revenue per customer of USD 5.87 million = TTM revenue of RMB 6.162 billion ÷ 1,049 customers (rough calculation).
+① The moat score is this report's subjective judgment, assessed on Buffett's brand/cost/network/switching cost/licence framework, with "licence" replaced by "government security clearance" to fit the industry. ② Competitor scale and valuation data are drawn from public reports of September–October 2026; unlisted companies are valued on primary-market valuations, all stated as ranges. ③ Average annual revenue per customer of USD 5.87 million = TTM revenue of USD 6.162 billion ÷ 1,049 customers (rough calculation).
 
 ## Moat scorecard by item (out of 10)
 

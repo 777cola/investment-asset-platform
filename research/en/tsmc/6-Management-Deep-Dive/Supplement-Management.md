@@ -26,7 +26,7 @@ Shareholding percentages are approximate, derived from the 2025 annual report an
 | Metric | Amount/scale | Rating |
 |---|---|---|
 | Annual capital expenditure | approx. USD 15 billion in 2019 → USD 60–64 billion in 2026 | TSMC has quadrupled in four years, staying ahead of demand through every cycle |
-| Cash dividend | RMB 10 per share in 2019 → RMB 24 in 2026 | Rising every year, with the payout ratio held at 20%–25% |
+| Cash dividend | TWD 10 per share in 2019 → TWD 24 in 2026 | Rising every year, with the payout ratio held at 20%–25% |
 | Large-scale M&A | None (no M&A deals above USD 1 billion in the past decade) | Don't buy scale, build capacity only |
 | Overseas investment | Arizona adds USD 100 billion; Kumamoto, Japan and Dresden, Germany | Customers and policy requirements both demand it, so they actively pay insurance premiums |
 | Share capital | 25.93 billion shares, within +0.5% five-year average annual | No large dilution, no buyback |
@@ -73,5 +73,5 @@ One further governance detail: TSMC discloses related-party transactions in fine
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)
-- TSMC August revenue rose double digits on both measures to RMB 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
+- TSMC August revenue rose double digits on both measures to TWD 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
 - TSMC (2330.TW) trades near the top of its 52-week range, per batchdata market data as of the September 11, 2026 close.

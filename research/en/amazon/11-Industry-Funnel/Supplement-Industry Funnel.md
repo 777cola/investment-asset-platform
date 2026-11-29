@@ -12,9 +12,9 @@ Screening criteria for the candidate pool: first, an independently reconcilable 
 
 | The company | Market cap | Cloud/core growth | PE | 2026 capital expenditure | Funnel conclusion |
 |---|---|---|---|---|---|
-| Amazon | USD 2.80 trillion (11/06) | AWS +39.3% (RMB 46 billion) | 20.8x TTM (about 34x excluding unrealized gains) | approx. RMB 220 billion, rising further in 2027 | Final pick: the only name generating cash flow across all three legs |
-| Microsoft | USD 3.45 trillion (07/31) | Azure +48% | 25.8x TTM | RMB 170 billion (after downward revision) | Final pick: better company, pricier valuation |
-| Alphabet | USD 3.42 trillion (10/30) | Google Cloud +103% (RMB 30.7 billion) | EV/EBIT approximately 21x | RMB 195–205 billion | Screened in but not top picks: subscale cloud, advertising reliant on search |
+| Amazon | USD 2.80 trillion (11/06) | AWS +39.3% (USD 46 billion) | 20.8x TTM (about 34x excluding unrealized gains) | approx. USD 220 billion, rising further in 2027 | Final pick: the only name generating cash flow across all three legs |
+| Microsoft | USD 3.45 trillion (07/31) | Azure +48% | 25.8x TTM | USD 170 billion (after downward revision) | Final pick: better company, pricier valuation |
+| Alphabet | USD 3.42 trillion (10/30) | Google Cloud +103% (USD 30.7 billion) | EV/EBIT approximately 21x | USD 195–205 billion | Screened in but not top picks: subscale cloud, advertising reliant on search |
 | Meta | USD 1.58 trillion (11/02) | No external cloud business | 21x TTM | AI only serves advertising | AI capex with returns that cannot be independently verified has been eliminated |
 | Alibaba | HKD 2.30 trillion (08/24) | No. 1 in China cloud share | 31x TTM (profit distorted by AI investment) | Domestic computing power investment | Eliminated: geographic segmentation + cloud profit undisclosed |
 | JD.com | HKD 280 billion (10/26) | Retail-driven, no scaled cloud | 7.5x 2026E adjusted | Asset-light | Eliminated: retail chain single-segment only |
@@ -33,9 +33,9 @@ The three that remain (Amazon, Microsoft, Alphabet) share one trait: all can be 
 
 This is the hardest comparison, because Microsoft wins on many dimensions: Azure grew 48% versus AWS at 39.3%, its enterprise relationships run deeper, and its asset base is lighter (capex was even cut by 5 billion). If the only question is "who is better," the answer is Microsoft.
 
-But buying a stock means buying the gap between price and expectations. Three sets of numbers: One, valuation — Amazon at 20.8x versus Microsoft at 25.8x, a 24% gap; Two, business completeness — Amazon has a retail traffic pool and advertising (RMB 19.64 billion, +12%), while Microsoft has no consumer traffic; Three, expectation gap — the market reads Microsoft's capex cut as "rational" and Amazon's capex increase as "burning money," so sentiment around the two is completely different.
+But buying a stock means buying the gap between price and expectations. Three sets of numbers: One, valuation — Amazon at 20.8x versus Microsoft at 25.8x, a 24% gap; Two, business completeness — Amazon has a retail traffic pool and advertising (USD 19.64 billion, +12%), while Microsoft has no consumer traffic; Three, expectation gap — the market reads Microsoft's capex cut as "rational" and Amazon's capex increase as "burning money," so sentiment around the two is completely different.
 
-Alphabet is a third case: Google Cloud's +103% is the standout number, but cloud is only a small share of group revenue (RMB 30.7 billion against a group in the hundred-billion range), and its valuation anchor is search advertising, not cloud. Buying Alphabet means buying the present value of search plus an option on cloud; buying Amazon means buying the present value of cloud plus retail efficiency gains — the latter is easier to underwrite.
+Alphabet is a third case: Google Cloud's +103% is the standout number, but cloud is only a small share of group revenue (USD 30.7 billion against a group in the hundred-billion range), and its valuation anchor is search advertising, not cloud. Buying Alphabet means buying the present value of search plus an option on cloud; buying Amazon means buying the present value of cloud plus retail efficiency gains — the latter is easier to underwrite.
 
 ## "Why it" and "when it is not"
 

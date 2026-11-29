@@ -12,14 +12,14 @@ This report has 12 chapters. Financial data come from NVIDIA's FY2027Q2 earnings
 
 | Metric | FY2026A | FY2027E | FY2028E (neutral) | FY2028E (bear case) |
 |---|---|---|---|---|
-| Operating revenue | Approximately 203 (estimated) | 400.8 | 641.3 | 521.1 |
-| Year-on-year growth rate | — | Approximately +97% | +60% | +30% |
-| Gross margin | Approximately 73% | 74.3% | 72.5% | 71.5% |
-| Operating margin | — | Approximately 64% | Approximately 62% | Approximately 58% |
-| Net margin | — | Approximately 61% | 55% | 52% |
-| Net profit | Approximately 102 (estimated) | Approximately 246 | 352.7 | 271.0 |
-| EPS (USD) | — | Approximately 10.2 | 14.61 | 11.22 |
-| Free cash flow | — | Around 140 | Around 280 | Approximately 190 |
+| Operating revenue | approx. 203 (estimated) | 400.8 | 641.3 | 521.1 |
+| Year-on-year growth rate | — | approx. +97% | +60% | +30% |
+| Gross margin | approx. 73% | 74.3% | 72.5% | 71.5% |
+| Operating margin | — | approx. 64% | approx. 62% | approx. 58% |
+| Net margin | — | approx. 61% | 55% | 52% |
+| Net profit | approx. 102 (estimated) | approx. 246 | 352.7 | 271.0 |
+| EPS (USD) | — | approx. 10.2 | 14.61 | 11.22 |
+| Free cash flow | — | Around 140 | Around 280 | approx. 190 |
 
 > FY2027E revenue = Q1 81.615 + Q2 96.221 + Q3 guidance 108.0 + Q4E 115.0. FY2028E assumes +60% in our base case and +30% in the bear case, in line with management's "growth of about 70%" direction. Net margin 55%/52% (excluding investment income effects). FY2026A is a rough estimate back-solved from publicly disclosed YoY growth rates, not as originally reported. We estimate free cash flow by annualising H1 FY2027's 69.9 billion and adding H2 growth.
 
@@ -30,7 +30,7 @@ This report has 12 chapters. Financial data come from NVIDIA's FY2027Q2 earnings
 | Pessimistic | USD 11.22 | 15x | $168 | -24% |
 | Neutral | USD 14.61 | 17x | $248 | +12% |
 | Optimistic | USD 16.75 | 23x | $386 | +75% |
-| Sensitivity: FY2027 revenue of RMB 410.8bn (Q4 RMB 125.0bn) | USD 15.0 | 17x | $255 | +16% |
+| Sensitivity: FY2027 revenue of USD 410.8bn (Q4 USD 125.0bn) | USD 15.0 | 17x | $255 | +16% |
 
 > Share count 2.415 billion, excluding the roughly 1.5% annual buyback reduction (a conservative assumption; including it would add about 1.5% to the target price). Annualised dividend USD 1.00 (0.45% yield). Price USD 220.78 (close of August 31, 2026).
 
@@ -54,7 +54,7 @@ Profit distribution along the chain is highly uneven: upstream memory (Micron FY
 
 The cycle is in its third year of shortage (Hopper 2024, Blackwell 2025, Vera Rubin 2026), with company guidance pointing to shortages lasting at least through end-FY2028. Our view is "three years of buildout, two years of digestion"; 2027 is the peak, and growth falling below 20% in 2028 is normal.
 
-Changes in demand structure matter more than the total. Hyperscale cloud (RMB 48.71 billion, 55% of data centers) is the ballast; ACIE (RMB 40.31 billion, 45%) is the growth engine. ACIE includes sovereign AI (up more than 2x YoY), NeoCloud (installed capacity 3GW→8GW), and enterprise and AI-native companies. Buyers have gone from 5 to thousands—evidence that demand is broadening, and the reason payment terms are lengthening.
+Changes in demand structure matter more than the total. Hyperscale cloud (USD 48.71 billion, 55% of data centers) is the ballast; ACIE (USD 40.31 billion, 45%) is the growth engine. ACIE includes sovereign AI (up more than 2x YoY), NeoCloud (installed capacity 3GW→8GW), and enterprise and AI-native companies. Buyers have gone from 5 to thousands—evidence that demand is broadening, and the reason payment terms are lengthening.
 
 The industry's financing structure is the most fragile part of this cycle: NeoCloud expands on private credit and project finance, model companies use equity financing to pay compute bills, and Nvidia itself provides guarantees and a financing platform as backstop. All three parties add leverage, pulling demand from the next five years forward into 2026–2027. Railways, power, and telecom all did the same—the difference is that GPUs become obsolete in three years.
 
@@ -74,11 +74,11 @@ The other side of the business model is performance obligations. The USD 279 bil
 
 Read the three statements together and a counterintuitive conclusion emerges: the income statement is more optimistic than the cash flow statement, and the cash flow statement is more optimistic than the balance sheet.
 
-Income statement: FY2027Q2 revenue RMB 96.22 billion, gross margin 75.0%, operating margin 66.2%, net profit RMB 59.69 billion (including RMB 7.77 billion of investment income; net margin 55.3% excluding it). H1 revenue RMB 177.84 billion, net profit RMB 118.01 billion. Net margin of 62.0%, or 55.3% excluding the RMB 7.77 billion of investment income, remains top-tier.
+Income statement: FY2027Q2 revenue USD 96.22 billion, gross margin 75.0%, operating margin 66.2%, net profit USD 59.69 billion (including USD 7.77 billion of investment income; net margin 55.3% excluding it). H1 revenue USD 177.84 billion, net profit USD 118.01 billion. Net margin of 62.0%, or 55.3% excluding the USD 7.77 billion of investment income, remains top-tier.
 
-Cash flow statement: operating cash flow RMB 24.08 billion (40.3% of net profit, versus 58.1% a year earlier), capex RMB 2.68 billion, free cash flow RMB 21.34 billion (35.8%, versus 50.9% a year ago). The gap reflects a RMB 22.35 billion increase in receivables (payment terms 45 to 60 days), a RMB 5.78 billion inventory build, a RMB 5.50 billion rise in prepayments, and RMB 7.77 billion of investment income that never enters cash.
+Cash flow statement: operating cash flow USD 24.08 billion (40.3% of net profit, versus 58.1% a year earlier), capex USD 2.68 billion, free cash flow USD 21.34 billion (35.8%, versus 50.9% a year ago). The gap reflects a USD 22.35 billion increase in receivables (payment terms 45 to 60 days), a USD 5.78 billion inventory build, a USD 5.50 billion rise in prepayments, and USD 7.77 billion of investment income that never enters cash.
 
-Balance sheet: total assets RMB 320.27 billion, total liabilities RMB 91.29 billion, debt-to-asset ratio 28.5%, net cash RMB 23.22 billion. These look the most stable, but equity investments carry a book value of RMB 93.94 billion (29.3% of total assets, versus 16.3% at the start of the year), RMB 24.90 billion of new bonds were issued this quarter, and RMB 108.5 billion of guarantees sit off balance sheet. RMB 19.73 billion went on buybacks and RMB 6.05 billion on dividends, so returned capital exceeded free cash flow for the quarter.
+Balance sheet: total assets USD 320.27 billion, total liabilities USD 91.29 billion, debt-to-asset ratio 28.5%, net cash USD 23.22 billion. These look the most stable, but equity investments carry a book value of USD 93.94 billion (29.3% of total assets, versus 16.3% at the start of the year), USD 24.90 billion of new bonds were issued this quarter, and USD 108.5 billion of guarantees sit off balance sheet. USD 19.73 billion went on buybacks and USD 6.05 billion on dividends, so returned capital exceeded free cash flow for the quarter.
 
 Conclusion: the income statement is excellent, the cash flow statement is honest, and the balance sheet is deforming. A chip company is growing into a "chip + infrastructure investment" company.
 
@@ -126,7 +126,7 @@ The real share risk comes from inside customers: Google TPU seventh generation, 
 
 ## VIII. Risk factors
 
-①Off-balance-sheet credit risk: guarantee cap USD 108.5 billion, counterparties and trigger conditions undisclosed; roughly 1/4 of next year's revenue depends on the company's own balance sheet. ②Supply commitment risk: USD 279 billion of commitments (USD 92 billion remaining for FY2027) become inventory write-downs if demand weakens. ③Gross margin risk: Q4 guidance 71%–72% with memory price increases passing through; if FY2028 gross margin cannot return to 72%–73%, EPS cuts 4%–6%. ④Customer concentration: top three customers 44% and top five 70% of receivables. ⑤Cash conversion: 40.3%, receivables period 60 days. ⑥Governance: no succession plan. ⑦Policy: export controls, antitrust (RMB 500 billion platform + RMB 93.9 billion equity + RMB 108.5 billion guarantees). ⑧Valuation: the 15x FY2028 denominator rests on company guidance.
+①Off-balance-sheet credit risk: guarantee cap USD 108.5 billion, counterparties and trigger conditions undisclosed; roughly 1/4 of next year's revenue depends on the company's own balance sheet. ②Supply commitment risk: USD 279 billion of commitments (USD 92 billion remaining for FY2027) become inventory write-downs if demand weakens. ③Gross margin risk: Q4 guidance 71%–72% with memory price increases passing through; if FY2028 gross margin cannot return to 72%–73%, EPS cuts 4%–6%. ④Customer concentration: top three customers 44% and top five 70% of receivables. ⑤Cash conversion: 40.3%, receivables period 60 days. ⑥Governance: no succession plan. ⑦Policy: export controls, antitrust (USD 500 billion platform + USD 93.9 billion equity + USD 108.5 billion guarantees). ⑧Valuation: the 15x FY2028 denominator rests on company guidance.
 
 Of the eight risks, the first three are current-period and the last five structural. Current-period risks (off-balance-sheet credit, supply commitments, gross margin) will be answered in the next two quarters' earnings reports; structural risks (customer concentration, cash conversion, governance, policy, valuation) need two to three years to verify.
 
@@ -146,9 +146,9 @@ Three premises behind the forecast. First, Q4 revenue is estimated at 115 on +6.
 
 Two approaches. On net income, USD 220.78 equates to 28x TTM and 15.1x FY2028. On cash flow, FY2027 free cash flow of about USD 140 billion equates to 38x, and FY2028, if it doubles to USD 280 billion, to 19x.
 
-Cash flow is our primary approach; net income is secondary. Net income includes RMB 7.771 billion of investment gains, and cash conversion is only 36%. This yields a neutral target price of USD 248 (17x FY2028 EPS of 14.61). 17x equates to about 21x FY2028 free cash flow, a reasonable premium to TSMC (about 26x P/E).
+Cash flow is our primary approach; net income is secondary. Net income includes USD 7.771 billion of investment gains, and cash conversion is only 36%. This yields a neutral target price of USD 248 (17x FY2028 EPS of 14.61). 17x equates to about 21x FY2028 free cash flow, a reasonable premium to TSMC (about 26x P/E).
 
-Sensitivity: if FY2027 revenue reaches RMB 410.8 billion, FY2028 EPS is USD 15.0 and the target price is USD 255; if gross margin reaches only 71%, EPS is cut 5% and the target price falls to USD 236.
+Sensitivity: if FY2027 revenue reaches USD 410.8 billion, FY2028 EPS is USD 15.0 and the target price is USD 255; if gross margin reaches only 71%, EPS is cut 5% and the target price falls to USD 236.
 
 Why 17x rather than 20x or 15x? Three references. TSMC trades at about 26x P/E in 2026 with 36% growth, a PEG of 0.7. NVIDIA's FY2028 growth is 60% (neutral case), which at 17x implies a PEG of 0.28 and at 20x a PEG of 0.33. The reason for 17x is not PEG but cash conversion of only 36%: on a free cash flow basis, 17x net income equates to about 21x FCF, its true valuation level.
 
@@ -166,7 +166,7 @@ Not suitable for: investors unable to withstand a 40% drawdown. The reasonable v
 
 Actions by investor type. Long-term holders (five years or more): 5% at the current price, 8% below USD 180, trim to 5% above USD 386. Swing traders: stay out — three-month displacement of -0.9% and 20% amplitude will stop out trend strategies repeatedly. Conservative investors: do not participate; reasonable volatility band is ±40%.
 
-The nearest checkpoint is the FY2027Q3 report on 2026/11/17. Watch three numbers: whether revenue exceeds RMB 108 billion, whether gross margin lands at 74%, and whether receivables days hold at 65. If all three hold simultaneously, the rating moves up from Hold to the first tier of Buy; if receivables days breach 70, it moves down to Reduce.
+The nearest checkpoint is the FY2027Q3 report on 2026/11/17. Watch three numbers: whether revenue exceeds USD 108 billion, whether gross margin lands at 74%, and whether receivables days hold at 65. If all three hold simultaneously, the rating moves up from Hold to the first tier of Buy; if receivables days breach 70, it moves down to Reduce.
 
 ## XII. Appendix: Definitions and Data Sources
 

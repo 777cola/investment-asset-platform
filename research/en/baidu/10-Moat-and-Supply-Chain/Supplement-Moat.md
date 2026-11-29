@@ -2,7 +2,7 @@
 
 - Research date：2026/11/23
 - Price：63.55 HKD
-- Market cap：About HKD 168 billion (roughly USD 21.5 billion)
+- Market cap：approx. HKD 168 billion (roughly USD 21.5 billion)
 
 ## Notes
 
@@ -14,7 +14,7 @@ Scores are subjective ratings assigned in this report on a 0–10 scale. License
 |---|---|---|---|
 | Brand | 6 | Baidu, once synonymous with Chinese-language search, has been displaced in young users' minds by Doubao and Quark | Downside |
 | Cost | 3 | Cloud lacks scale: RMB 7.3 billion of quarterly capex generates RMB 8.2 billion of revenue, and in-house chips deliver only modest savings | In line |
-| Network effects | 5 | Search’s “more users—better data—more accurate results” loop weakens in the AI era, as models rely on pre-training | Downside |
+| Network effects | 5 | Search's 'more users—better data—more accurate results' loop weakens in the AI era, as models rely on pre-training | Downside |
 | Switching costs | 4 | Advertisers can switch platforms in a day, cloud customers can migrate batch by batch, and consumers face no switching costs. | Downside |
 | Licence/qualification | 7 | Class-A surveying and mapping licence, autonomous driving road-test and operating permits, and cloud and payment licences | Stable |
 | Total | 25/50 | Simple sum of the five items | Neutral to underweight |

@@ -46,7 +46,7 @@ Microsoft is the most dangerous, for three reasons. First, it is OpenAI's larges
 
 ## Pricing the Moat: Which Segment the Market Is Valuing
 
-A useful approach is to value Oracle as two separate companies. The software business — database, SaaS and support, generating roughly RMB 17 billion of revenue a quarter at 85% gross margin and almost zero capex — is worth about USD 300–350 billion at 18x EBIT. The remainder, OCI plus hardware services, with revenue of RMB 9.6 billion a quarter, 30% gross margin and RMB 90 billion of capex a year, is worth about USD 150 billion at 8x EBITDA — but only after deducting USD 100 billion of net debt.
+A useful approach is to value Oracle as two separate companies. The software business — database, SaaS and support, generating roughly USD 17 billion of revenue a quarter at 85% gross margin and almost zero capex — is worth about USD 300–350 billion at 18x EBIT. The remainder, OCI plus hardware services, with revenue of USD 9.6 billion a quarter, 30% gross margin and USD 90 billion of capex a year, is worth about USD 150 billion at 8x EBITDA — but only after deducting USD 100 billion of net debt.
 
 Together that is roughly USD 400–450 billion, about the same as the current USD 440 billion market cap.The conclusion is clear: the market has already given the software business a decent price and OCI a fair price, leaving no margin of safety. In other words, USD 144.79 reflects not "the moat is undervalued" but "both businesses are reasonably priced".
 
@@ -55,7 +55,7 @@ Together that is roughly USD 400–450 billion, about the same as the current US
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
 - Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Gelonghui, "Record USD 664 billion order book, yet cash flow swings to a USD 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
 - iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

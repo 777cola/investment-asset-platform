@@ -17,7 +17,7 @@ Dual-source principle: every key figure requires at least two independent source
 | FY26Q3 net profit | USD 28,240 million (GAAP) | USD 28.2 billion (21st Century Business Herald); Non-GAAP 28,860 | GAAP 0; 2.2% gap in basis | Present both metrics side by side; do not merge them |
 | FY26Q3 EPS | USD 25.11 (Non-GAAP) | USD 25.11 (consistent across broker research and Taiwanese media) | 0 | Adopt 25.11 |
 | DRAM revenue | USD 31,300 million (company filings) | USD 31.3 billion, 76% of revenue, +67% QoQ (CLSA) | 0 | Adopt 31,300 |
-| FY26Q4 revenue guidance | USD 49–51 billion (company guidance) | USD 43.1 billion (pre-earnings consensus) | +16% | Different scopes, not combined; consensus of RMB 50.8–51.4 billion shown separately |
+| FY26Q4 revenue guidance | USD 49–51 billion (company guidance) | USD 43.1 billion (pre-earnings consensus) | +16% | Different scopes, not combined; consensus of USD 50.8–51.4 billion shown separately |
 | Market cap | USD 1.22 trillion (1,082.28 × 1.13 billion shares) | 1.24 trillion (derived from 1.149 billion diluted shares) | 1.7% | Use 1.22 trillion, noting basic share capital |
 | HBM / DRAM share | HBM 18% (Counterpoint 2026Q2)  | DRAM 23.3% (TrendForce 2026Q2 revenue ranking) | Valuation not comparable across institutions given differing methodologies | Report separately; do not combine the figures |
 

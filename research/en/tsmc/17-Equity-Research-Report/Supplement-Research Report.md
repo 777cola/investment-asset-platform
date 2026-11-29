@@ -15,11 +15,11 @@ Data cut-off 2026/09/11; information after the report date is excluded. 2024A/20
 | Consolidated revenue | approx. 89,000 | approx. 105,000 | approx. 145,000 | approx. 171,000 |
 | Gross margin | 56.1% | 58.6% | 65%–66% | 60% |
 | Net profit after tax | approx. 36,500 | approx. 43,000 | approx. 27,500 | approx. 32,400 |
-| Earnings per share (RMB) | 45.25 | 66.25 | approx. 106 | approx. 125 |
+| Earnings per share (TWD) | 45.25 | 66.25 | approx. 106 | approx. 125 |
 | ROE | approx. 30% | approx. 30% | approx. 33% | approx. 30% |
-| Dividend per share (RMB) | 18 | 18 | 24 | 28 (estimated) |
+| Dividend per share (TWD) | 18 | 18 | 24 | 28 (estimated) |
 
-> 2024A/2025A use the company's annual report basis (disclosed 2025 EPS of RMB 66.25; other figures are rough calculations from disclosed ratios). 2026E/2027E are our estimates, not company guidance. 2026E net profit assumes EPS of RMB 106 × 25.93 billion shares = RMB 2.75 trillion; 2027E uses the scenario midpoint of RMB 125.
+> 2024A/2025A use the company's annual report basis (disclosed 2025 EPS of TWD 66.25; other figures are rough calculations from disclosed ratios). 2026E/2027E are our estimates, not company guidance. 2026E net profit assumes EPS of TWD 106 × 25.93 billion shares = TWD 2.75 trillion; 2027E uses the scenario midpoint of TWD 125.
 
 ## Chapter 1 Company Overview
 
@@ -57,11 +57,11 @@ Customer relationships are part of the model: TSMC engages at the chip definitio
 
 Profitability: 2026Q2 gross margin 67.7% (+9.1pct YoY), operating margin c.57%, net margin 55.6%, ROE c.33%. All three gross margin drivers — pricing (5–6pct), full utilisation (2–3pct) and product mix (1–2pct) — peak simultaneously in 2026.
 
-Cash flow: Q2 operating cash flow c.RMB 950 billion (rough calculation), capex USD 15.7 billion (c.RMB 495 billion), free cash flow c.RMB 455 billion and still positive. Full-year capex USD 60–64 billion, c.45% of revenue — the heaviest investment cycle in history.
+Cash flow: Q2 operating cash flow c.TWD 950 billion (rough calculation), capex USD 15.7 billion (c.TWD 495 billion), free cash flow c.TWD 455 billion and still positive. Full-year capex USD 60–64 billion, c.45% of revenue — the heaviest investment cycle in history.
 
-Balance sheet: cash c.RMB 3.5 trillion, interest-bearing debt c.RMB 1 trillion, net cash RMB 2.5 trillion. Interest coverage above 100x. Contract liabilities (customer prepayments) are rising, a leading indicator of demand intensity. Financial risk negligible.
+Balance sheet: cash c.TWD 3.5 trillion, interest-bearing debt c.TWD 1 trillion, net cash TWD 2.5 trillion. Interest coverage above 100x. Contract liabilities (customer prepayments) are rising, a leading indicator of demand intensity. Financial risk negligible.
 
-Cost side: R&D expense estimated at c.TWD 250 billion in 2026 (6%–7% of revenue), G&A c.RMB 120 billion, selling expense minimal (concentrated customer base, no promotion needed). Falling expense ratios reflect revenue dilution, not absolute cost savings — a dynamic that reverses immediately once revenue growth slows, one of the concerns for 2027.
+Cost side: R&D expense estimated at c.TWD 250 billion in 2026 (6%–7% of revenue), G&A c.TWD 120 billion, selling expense minimal (concentrated customer base, no promotion needed). Falling expense ratios reflect revenue dilution, not absolute cost savings — a dynamic that reverses immediately once revenue growth slows, one of the concerns for 2027.
 
 One easily overlooked metric: return on invested capital (ROIC). With 2026 NOPAT of c.TWD 2.3 trillion and invested capital (net debt + equity) of c.TWD 7 trillion, ROIC is c.33%, far above the weighted average cost of capital (estimated 8%–9%). Every yuan of new capital invested therefore creates value, and expanding capacity is the right call — the core test of whether an asset-heavy company should keep investing.
 
@@ -71,7 +71,7 @@ C.C. Wei (born 1952), Chairman and President, joined in 1998, became President i
 
 Dual COOs: Y.J. Mii (R&D, led 7/5/3/2nm) and Y.P. Chyn (manufacturing and global capacity), both promoted in 2024, alongside CFO Wendell Huang. The arrangement is transitional, part of the succession plan.
 
-Capital allocation has stayed half a step ahead of demand: 5nm in 2019–2021, 3nm and CoWoS in 2022–2024, raised to USD 60–64 billion in 2026. No large acquisitions; dividends raised year after year (RMB 24 in 2026, +33%); share count grew within 0.5% a year on average over five years.
+Capital allocation has stayed half a step ahead of demand: 5nm in 2019–2021, 3nm and CoWoS in 2022–2024, raised to USD 60–64 billion in 2026. No large acquisitions; dividends raised year after year (TWD 24 in 2026, +33%); share count grew within 0.5% a year on average over five years.
 
 Incentives and constraints: director and executive compensation is less than 0.1% of net profit; incentive intensity rests on industry reputation and long-term shareholding. This is a double-edged sword — no foolish moves for short-term bonuses, but also hard to lock in core process executives with equity. In 2021–2022 some executives were indeed poached by competitors, and the company subsequently increased the size of restricted stock grants.
 
@@ -99,7 +99,7 @@ One more underappreciated competitive front: customer in-house design. Apple, Nv
 
 Geopolitical risk: over 90% of advanced capacity sits in Taiwan, with an annualised 2%–5% probability and extreme impact. This is the only risk that could wipe out the investment entirely; no amount of research can eliminate it.
 
-Cyclical risk: if AI capex stalls in 2027, revenue growth slows to single digits, gross margin reverts to 55%–58% and EPS falls 15%, implying a 29% share-price decline (bear case: RMB 1,710).
+Cyclical risk: if AI capex stalls in 2027, revenue growth slows to single digits, gross margin reverts to 55%–58% and EPS falls 15%, implying a 29% share-price decline (bear case: TWD 1,710).
 
 Cost risk: overseas fabs dilute gross margin by 3–4pp (company guidance), with roughly USD 13 billion a year of incremental depreciation in 2027–2028. Customer concentration: the top two customers account for more than 40% of revenue.
 
@@ -145,7 +145,7 @@ Watch list, in chronological order: mid-October Q3 earnings call (actual gross m
 
 Primary sources: TSMC 2026Q2 earnings call presentation and press release (2026/07/16); August 2026 consolidated revenue announcement (2026/09/09); 2026Q1 financial report (2026/04/16); Q4 2025 financial report (2026/01/15).
 
-Secondary sources: Commercial Times, "TSMC August Revenue Rises Double Digits on Both Measures to RMB 514.806 billion, Fourth Consecutive Record" (2026/09/09); TrendForce 2026Q2 foundry share estimates; disclosed mass-production progress at each company.
+Secondary sources: Commercial Times, "TSMC August Revenue Rises Double Digits on Both Measures to TWD 514.806 billion, Fourth Consecutive Record" (2026/09/09); TrendForce 2026Q2 foundry share estimates; disclosed mass-production progress at each company.
 
 Basis of presentation: market cap of TWD 2,410 × 25.93 billion shares = TWD 62.5 trillion (about USD 1.95 trillion at the 32 exchange rate). P/E denominator: TTM net income of TWD 2.24 trillion (EPS TWD 86.3). 2025Q2 figures for each company are back-solved from YoY growth rates; cash flow and balance sheet line items are rough calculations. All derived values are labelled "rough calculation/derived/estimated."
 
@@ -157,5 +157,5 @@ Disclaimer: This report draws on public information only and contains no informa
 - TSMC August 2026 Consolidated Revenue Announcement (2026/09/09)
 - TSMC Q1 2026 Financial Report (2026/04/16)
 - TSMC Q4 2025 Results: Full-Year EPS of 66.25 (2026/01/15)
-- TSMC August revenue rose double digits on both measures to RMB 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
+- TSMC August revenue rose double digits on both measures to TWD 514.806 billion, the fourth straight record (Commercial Times, 2026/09/09).
 - TSMC (2330.TW) trades near the top of its 52-week range, per batchdata market data as of the September 11, 2026 close.

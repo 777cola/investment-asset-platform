@@ -6,7 +6,7 @@
 
 ## Notes
 
-Data sources: NVIDIA FY2027Q2 (2026/08/26), TSMC 2026Q2 (2026/07 earnings call), Micron FY26Q3 (2026/06), SK hynix 2026Q1, Zhongji Innolight 2026H1 and Hon Hai 2026Q2, all publicly disclosed before the report date. Cloud capex of RMB 800 billion / RMB 1.3 trillion, NeoCloud capacity of 3GW→8GW, a RMB 2 trillion backlog and RMB 400 billion of AI venture funding, 70% of it spent on compute, are as stated on NVIDIA's FY2027Q2 earnings call (2026/08/26). Chain gross margins use each company's overall gross margin only, with no segment adjustments.
+Data sources: NVIDIA FY2027Q2 (2026/08/26), TSMC 2026Q2 (2026/07 earnings call), Micron FY26Q3 (2026/06), SK hynix 2026Q1, Zhongji Innolight 2026H1 and Hon Hai 2026Q2, all publicly disclosed before the report date. Cloud capex of USD 800 billion / USD 1.3 trillion, NeoCloud capacity of 3GW→8GW, a USD 2 trillion backlog and USD 400 billion of AI venture funding, 70% of it spent on compute, are as stated on NVIDIA's FY2027Q2 earnings call (2026/08/26). Chain gross margins use each company's overall gross margin only, with no segment adjustments.
 
 ## Value distribution across the AI compute supply chain (August 2026)
 
@@ -19,7 +19,7 @@ Data sources: NVIDIA FY2027Q2 (2026/08/26), TSMC 2026Q2 (2026/07 earnings call),
 | Optical modules / networking | Zhongji Innolight, Eoptolink | 46.6% (2026H1 optical modules) | Customer concentration, rapid capacity expansion, annual price declines |
 | Server assembly | Hon Hai, Quanta, Wistron | Hon Hai 6.1% (2026Q2) | Weak: earns processing fees, trades scale for profit |
 | Cloud / compute leasing | Microsoft, Amazon, CoreWeave, Nebius | Not uniformly disclosed; NeoCloud relies heavily on debt | Divergence: strong cloud providers, weak NeoCloud |
-| Model / Application | OpenAI、Anthropic、xAI | Not disclosed; widespread losses | Weak: relying on financing to pay compute bills |
+| Model / Application | OpenAI, Anthropic, xAI | Not disclosed; widespread losses | Weak: relying on financing to pay compute bills |
 
 > Data source: the latest financial reports filed before each company's reporting date (2026/08/31) — Micron FY26Q3, TSMC 2026Q2, Zhongji Innolight 2026H1, Hon Hai 2026Q2, Nvidia FY27Q2. Cloud providers and model companies report on no uniform gross-margin basis, so we give only qualitative judgments, without figures.
 

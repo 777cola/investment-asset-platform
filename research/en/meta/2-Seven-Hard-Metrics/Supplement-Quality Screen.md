@@ -16,9 +16,9 @@ Sources: Meta 2026Q3 results and call; 2025Q4 results (2026/01/28, full-year cap
 | Gross margin | 79.3% | ≥40% | Passed |
 | Net margin | 15.3% | ≥10% | Through |
 | Net cash | Cash and securities of USD 82 billion; interest-bearing debt below cash | Net cash positive | Through |
-| Operating cash flow/net profit | 333% (RMB 32.79 billion / RMB 9.86 billion) | ≥100% | Through |
+| Operating cash flow/net profit | 333% (USD 32.79 billion / USD 9.86 billion) | ≥100% | Through |
 | Free cash flow | -USD 2.12 billion | Positive | Fails |
-| Capex/operating cash flow | 106% (RMB 34.91 billion / RMB 32.79 billion) | ≤50% | Does not pass |
+| Capex/operating cash flow | 106% (USD 34.91 billion / USD 32.79 billion) | ≤50% | Does not pass |
 
 > ROE is a rough calculation: market cap of USD 1.575 trillion divided by 21x TTM gives TTM net income of about USD 75 billion, divided by equity of about USD 225 billion. Net margin is net income of 9.86 billion / revenue of 64.60 billion; excluding the 9.89 billion litigation settlement it is 30.6%, but that is on an adjusted basis, and GAAP is used here. Capex includes finance lease principal.
 
@@ -44,7 +44,7 @@ Capex at 106% of operating cash flow is the cause. Full-year 2025 capex was USD 
 
 Are these two points fatal? No — but they turn Meta from "a company that can be valued on discounted free cash flow" into "a company that can only be valued on P/E". A DCF is only as good as its denominator, free cash flow, and that number is now negative; any DCF would have to rest on post-2029 assumptions, which is not valuation but faith.
 
-Only one condition is genuinely fatal: advertising growth falls below 10% while capex stays at the RMB 140 billion level. At that point revenue no longer covers depreciation, profit turns to negative growth for four consecutive quarters, and a 21x P/E instantly becomes 30x. That combination has not appeared yet — Q3 advertising still grew 26%, and Q2 grew 27%. So this is a watch item, not a reason to avoid the stock.
+Only one condition is genuinely fatal: advertising growth falls below 10% while capex stays at the USD 140 billion level. At that point revenue no longer covers depreciation, profit turns to negative growth for four consecutive quarters, and a 21x P/E instantly becomes 30x. That combination has not appeared yet — Q3 advertising still grew 26%, and Q2 grew 27%. So this is a watch item, not a reason to avoid the stock.
 
 ## Sources
 

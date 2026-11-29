@@ -2,7 +2,7 @@
 
 - Research date：2026/08/21
 - Price：29.02 HKD
-- Market cap：About HKD 747 billion
+- Market cap：approx. HKD 747 billion
 
 ## Notes
 
@@ -26,12 +26,12 @@ The scoring scale is 10 points, proprietary to this report, with six equally wei
 
 | The company | Main battlefield | Latest quarterly performance | Gross margin | Valuation characteristics |
 |---|---|---|---|---|
-| Xiaomi | Smartphone + IoT + automotive | Revenue -6.1%, vehicle deliveries +28.2% | 19.8% | 19.6x TTM，28x 2026E |
-| Apple | Premium handsets + services | Single-digit growth, services steady | Approximately 46% | 30x PE, a cash-flow machine |
+| Xiaomi | Smartphone + IoT + automotive | Revenue -6.1%, vehicle deliveries +28.2% | 19.8% | 19.6x TTM, 28x 2026E |
+| Apple | Premium handsets + services | Single-digit growth, services steady | approx. 46% | 30x PE, a cash-flow machine |
 | Huawei | Smartphones + HarmonyOS Intelligent Mobility | Phone share recovers, smart-driving label stands out | Not disclosed | Not listed |
-| BYD | New energy vehicles across all price bands | Volume growth, price war continues | Approximately 18% | Around 20x PE |
-| Li Auto | Above 300,000 RMB EREV/BEV | Deliveries under pressure, shifting to BEV | Approximately 19% | Around 18x PE |
-| Transsion | Emerging-market phones | Shipments decline, memory costs hit hard | About 20% | Around 12x PE |
+| BYD | New energy vehicles across all price bands | Volume growth, price war continues | approx. 18% | Around 20x PE |
+| Li Auto | Above 300,000 RMB EREV/BEV | Deliveries under pressure, shifting to BEV | approx. 19% | Around 18x PE |
+| Transsion | Emerging-market phones | Shipments decline, memory costs hit hard | approx. 20% | Around 12x PE |
 
 > Xiaomi is shown on its 2026Q2 reported basis; the remaining figures are rough market estimates, included for comparison only and not precise readings.
 

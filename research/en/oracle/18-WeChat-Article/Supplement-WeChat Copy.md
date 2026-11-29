@@ -10,7 +10,7 @@ All data in this report come from Oracle's FY2027Q1 earnings release and call (S
 
 ## Title options
 
-① RMB 664 billion of orders against negative RMB 5.4 billion free cash flow: what is Oracle betting on
+① USD 664 billion of orders against negative USD 5.4 billion free cash flow: what is Oracle betting on
 ② How a software company became a contractor in two quarters
 ③ Oracle down 41.7% — is it cheap
 
@@ -77,7 +77,7 @@ Suggested visuals: (1) chart comparing the four FY27Q1 line items that beat cons
 - Oracle FY2027Q1 results and call (released after the close on 2026/09/10)
 - Oracle FY2026 Annual Report and Q4 Results (2026/06/10)
 - Business Insider: Oracle holds capex guidance; cloud growth in focus (2026/09/09)
-- Gelonghui, "Record RMB 664 billion order book, yet cash flow swings to a RMB 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
+- Gelonghui, "Record USD 664 billion order book, yet cash flow swings to a USD 5.4 billion loss: what is Oracle betting on?" (September 10, 2026)
 - Pocket Classroom, "Oracle FY27Q1 Earnings Analysis" (2026/09/11)
 - iFast research report: "Oracle Downgraded to BBB-" (2026/07/29)
 - Share price vs 52-week range: batchdata market data, as of the September 14, 2026 close

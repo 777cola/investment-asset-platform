@@ -12,14 +12,14 @@ The share price series uses daily closes from 2026/06/02 to 2026/08/31; the 52-w
 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
-| 6/5 | Senator Warren has invited Jensen Huang to testify at a Senate hearing on chip export compliance, with testimony set for 6/11 | 218.66 → 205.10，−6.2% | Policy noise: no change to revenue, only to sentiment |
+| 6/5 | Senator Warren has invited Jensen Huang to testify at a Senate hearing on chip export compliance, with testimony set for 6/11 | 218.66 → 205.10, −6.2% | Policy noise: no change to revenue, only to sentiment |
 | 6/26–6/30 | The US has eased H20 licensing for China sales, and a China-specific B30 variant is reportedly planned | 192.53 → 200.09, +3.9% over two days | Noise: China revenue already outside guidance |
 | 7/27–7/29 | Chinese regulators have instructed local firms to halt H20 purchases, prompting Nvidia to ask its suppliers to suspend production | 206.84 → 190.01, −8.1%, quarterly low | <b>Signal</b>: China moves from growth to zero |
-| 8/17–8/18 | Gundlach warns AI chip financing echoes eve of 2007 subprime crisis | 225.01 → 219.74，−2.3% | Noise: opinion, not data |
-| 8/24 | AI sector pulls back as market revisits capex returns | 214.72 → 208.48，−2.9% | Sector beta |
-| 8/26–8/27 | FY2027Q2 results: revenue RMB 96.2 billion; Q3 guidance RMB 108 billion; FY2028 growth of about 70% | 209.66 → 227.98，+8.74% | <b>Signal</b>: Guidance now extends beyond one year for the first time |
-| 8/28 | Market digests Q4 gross margin guidance of 71%–72% and the RMB 108.5 billion guarantee | 227.98 → 217.55，−4.57% | <b>Signal</b>: Gross margin peak confirmed |
-| 8/31 | No new news; recouped part of the decline | 217.55 → 220.78，+1.48% | Noise |
+| 8/17–8/18 | Gundlach warns AI chip financing echoes eve of 2007 subprime crisis | 225.01 → 219.74, −2.3% | Noise: opinion, not data |
+| 8/24 | AI sector pulls back as market revisits capex returns | 214.72 → 208.48, −2.9% | Sector beta |
+| 8/26–8/27 | FY2027Q2 results: revenue USD 96.2 billion; Q3 guidance USD 108 billion; FY2028 growth of about 70% | 209.66 → 227.98, +8.74% | <b>Signal</b>: Guidance now extends beyond one year for the first time |
+| 8/28 | Market digests Q4 gross margin guidance of 71%–72% and the USD 108.5 billion guarantee | 227.98 → 217.55, −4.57% | <b>Signal</b>: Gross margin peak confirmed |
+| 8/31 | No new news; recouped part of the decline | 217.55 → 220.78, +1.48% | Noise |
 
 > Closing prices used. Data source: daily series (2026/06/02–2026/08/31). Event dates are taken from public reports: 6/5 hearing invitation, 6/26–27 lockup-expiry reports, 7/27 production-halt report, 8/18 Gundlach commentary, 8/26 earnings. Returns are calculated from adjacent closing prices.
 

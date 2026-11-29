@@ -2,7 +2,7 @@
 
 - Research date：2026/11/09
 - Price：1411.95 USD
-- Market cap：About USD 1.33 trillion
+- Market cap：approx. USD 1.33 trillion
 
 ## Notes
 
@@ -13,12 +13,12 @@ Verification method: company filings and press releases are source A and financi
 | Metric | Source A | Source B | Deviation | Processing |
 |---|---|---|---|---|
 | 2026Q3 revenue | Eli Lilly earnings release / company press release: USD 24.397 billion | Cailian Press, Zhitong Finance: USD 24.397 billion | 0.00% | Use USD 24,397 million |
-| 2025Q3 revenue base | Company financials and Securities Star: USD 17.601 billion | Working table: USD 17.552 billion | 0.28%（175.52 vs 176.01） | Adopted 17,601, revised YoY to +38.6% |
+| 2025Q3 revenue base | Company financials and Securities Star: USD 17.601 billion | Working table: USD 17.552 billion | 0.28% (175.52 vs 176.01)  | Adopted 17,601, revised YoY to +38.6% |
 | 2026Q3 net profit | Eli Lilly earnings: USD 6.451 billion | Jinwu Financial News: USD 6.451 billion | 0.00% | Using USD 6,451 million |
-| Tirzepatide Q3 total | Mounjaro 107.23 + Zepbound 53.52 = RMB 16.08 billion | Mounjaro RMB 10.72bn; Zepbound RMB 5.35bn; combined c.RMB 16.07bn | 0.03% | Use RMB 16.075 billion, 65.9% of revenue |
-| Tirzepatide first three quarters | USD 43.768 billion (sum of Q1–Q3) | Tencent Finance and East Money: USD 43.7 billion in the first three quarters | 0.16% | Adopt RMB 43.77 billion |
-| Foundayo（orforglipron）Q3 | Eli Lilly earnings: USD 184 million (US USD 124 million) | Jiemian News / Pojian Bio: USD 184 million, below the consensus of about USD 50 million | 0.00% | Use 184 million versus consensus of 229 million as the standalone expectation gap |
-| Full-year revenue guidance | Eli Lilly raised its 2026 revenue guidance to USD 91–92 billion, a USD 5.5 billion increase at the midpoint | Cailian Press, 21st Century Business Herald: RMB 91.0–92.0bn | 0.00% | Adopt RMB 91.0–92.0 billion |
+| Tirzepatide Q3 total | Mounjaro 107.23 + Zepbound 53.52 = USD 16.08 billion | Mounjaro USD 10.72bn; Zepbound USD 5.35bn; combined c.USD 16.07bn | 0.03% | Use USD 16.075 billion, 65.9% of revenue |
+| Tirzepatide first three quarters | USD 43.768 billion (sum of Q1–Q3) | Tencent Finance and East Money: USD 43.7 billion in the first three quarters | 0.16% | Adopt USD 43.77 billion |
+| Foundayo (orforglipron) Q3 | Eli Lilly earnings: USD 184 million (US USD 124 million) | Jiemian News / Pojian Bio: USD 184 million, below the consensus of about USD 50 million | 0.00% | Use 184 million versus consensus of 229 million as the standalone expectation gap |
+| Full-year revenue guidance | Eli Lilly raised its 2026 revenue guidance to USD 91–92 billion, a USD 5.5 billion increase at the midpoint | Cailian Press, 21st Century Business Herald: USD 91.0–92.0bn | 0.00% | Adopt USD 91.0–92.0 billion |
 | Full-year Non-GAAP EPS guidance | Eli Lilly (LLY)
 
 We raise our 2026E/2027E EPS to USD 35.00–36.00, including USD 4.57 for acquired IPR&D | Cailian Press: cut to 35.00–36.00 from 35.50–36.50 | 0.00% | Use 35.00–36.00, with a midpoint valuation of 35.50 |

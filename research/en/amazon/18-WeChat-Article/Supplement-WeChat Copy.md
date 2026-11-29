@@ -28,11 +28,11 @@ Fulfillment cost per unit fell for a fourth consecutive year—the hardest metri
 
 ## The cost, then: not enough money, so borrow
 
-Capex of RMB 77.26 billion consumed all operating cash flow and still fell short. Full-year 2026 guidance is RMB 220 billion, with management flagging a further "significant increase" in 2027. Ahead of the earnings release, UBS lifted its 2027 estimate from RMB 250 billion to over RMB 300 billion; Deutsche Bank sits at RMB 330 billion.
+Capex of USD 77.26 billion consumed all operating cash flow and still fell short. Full-year 2026 guidance is USD 220 billion, with management flagging a further "significant increase" in 2027. Ahead of the earnings release, UBS lifted its 2027 estimate from USD 250 billion to over USD 300 billion; Deutsche Bank sits at USD 330 billion.
 
-Borrowing funds the gap. Long-term debt rose from RMB 65.6 billion to RMB 173.1 billion within a year, and quarterly interest expense climbed from RMB 538 million to RMB 1.691 billion, up 214% YoY.
+Borrowing funds the gap. Long-term debt rose from USD 65.6 billion to USD 173.1 billion within a year, and quarterly interest expense climbed from USD 538 million to USD 1.691 billion, up 214% YoY.
 
-Negative free cash flow does not mean the business is deteriorating. Operating cash flow over the trailing twelve months was RMB 168.3 billion, up 28.7% YoY — the business is generating cash. Capex is what consumes it. That spending is almost entirely expansionary — data centers, chips, power — not patchwork maintenance, with capacity already booked by customers two years out.
+Negative free cash flow does not mean the business is deteriorating. Operating cash flow over the trailing twelve months was USD 168.3 billion, up 28.7% YoY — the business is generating cash. Capex is what consumes it. That spending is almost entirely expansionary — data centers, chips, power — not patchwork maintenance, with capacity already booked by customers two years out.
 
 Spending that can be stopped is not rigid spending. That is the most fundamental difference between this and "burning cash for growth."
 
@@ -58,9 +58,9 @@ Jassy said on the call that AWS growth will exceed 40% in both 2027 and 2028. If
 
 ## One more uncomfortable fact: AWS is no longer the fastest-growing cloud.
 
-All three major clouds reported in the same month: Google Cloud revenue RMB 30.7 billion, up 103% YoY; Microsoft Azure up 48%; AWS up 39.3%.
+All three major clouds reported in the same month: Google Cloud revenue USD 30.7 billion, up 103% YoY; Microsoft Azure up 48%; AWS up 39.3%.
 
-AWS remains the largest at RMB 46 billion a quarter, or RMB 184 billion annualised, but it is no longer the fastest. Six consecutive quarters of acceleration marks its best run in five years; within the industry, it is losing share.
+AWS remains the largest at USD 46 billion a quarter, or USD 184 billion annualised, but it is no longer the fastest. Six consecutive quarters of acceleration marks its best run in five years; within the industry, it is losing share.
 
 The reason is straightforward. From 2023 to 2025, cloud growth came from enterprises moving to the cloud — AWS's home turf. In 2026, growth comes from AI training and inference, where model partners matter. Microsoft has OpenAI, Google has Gemini and its own TPU, and Amazon is tied to both: it is a major shareholder in Anthropic and has signed a USD 50 billion partnership with OpenAI.
 

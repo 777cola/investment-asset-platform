@@ -12,7 +12,7 @@ Share-price reaction records only verifiable data: down 10% after the October 28
 
 | Date | Event | Share price reaction | Nature |
 |---|---|---|---|
-| 2026/10/28 | Q3 results: revenue RMB 127.58 billion (+25%, RMB 400 million below consensus); FCF -RMB 9.07 billion | Down as much as 10% after hours | Signal: cash-flow sign flips |
+| 2026/10/28 | Q3 results: revenue USD 127.58 billion (+25%, USD 400 million below consensus); FCF -USD 9.07 billion | Down as much as 10% after hours | Signal: cash-flow sign flips |
 | 2026/10/28 | Concurrent disclosures: USD 28.7 billion bond issuance; 36 million new shares for net proceeds of USD 12.4 billion; buyback cut to zero | Disclosed the same day; cannot be attributed separately | Signal: capital allocation shifts |
 | 2026/10/28 | Capex guidance raised to USD 195–205 billion, with a "significant increase" in 2027 | Deepened the after-hours decline | Signal: extended investment phase |
 | 2026/10/29 | Net profit fell 25% and free cash flow was negative for a second consecutive quarter | Closed lower (magnitude not separately obtained) | Noise: profit decline is an accounting effect |
@@ -43,13 +43,13 @@ The only regulatory event with structural meaning is the push to break up the ad
 
 Signal 1: Direction of capex guidance. Raised from 195 to 205 billion, with an explicit "significant increase" in 2027 — the strongest statement management has made on future demand, and the source of free cash flow pressure.
 
-Signal 2: Change in financing structure. RMB 28.7 billion in bond issuance, a 36 million share placement and a suspended buyback, all at once. The implicit guidance is that cash will keep being deployed over the next two to three years — more credible than any statement.
+Signal 2: Change in financing structure. USD 28.7 billion in bond issuance, a 36 million share placement and a suspended buyback, all at once. The implicit guidance is that cash will keep being deployed over the next two to three years — more credible than any statement.
 
 Signal 3: Cloud growth paired with cloud margin. +103% and 36.2% together show that spending is generating returns. This is the most important positive signal: capex upgrades alone, without cloud margin expansion, would be pure cash burn; together they make it investment.
 
 ## Catalysts over the next three months
 
-- February 2027 Q4 earnings: Where full-year capex lands within the RMB 195–205 billion range, the specific 2027 guidance figure, and whether cloud growth holds above 70%.
+- February 2027 Q4 earnings: Where full-year capex lands within the USD 195–205 billion range, the specific 2027 guidance figure, and whether cloud growth holds above 70%.
 
 - January 2027 CES and developer events: Pricing and customer count for Gemini Enterprise — the cleanest read on AI monetisation.
 
@@ -61,7 +61,7 @@ The likeliest driver of the stock over the next three months is not new news but
 
 ## Measuring the disconnect between share price and fundamentals
 
-How do you tell that "what is falling is the valuation, not the business"? Three ratios. ① Market cap/operating profit is down 30.5% from its high, while operating profit is up 30% YoY — the denominator rises as the numerator falls, so the multiple is compressing. ② Market cap/cloud revenue is down about 40% from its high, while cloud revenue is up 103% YoY — again multiple compression. ③ Market cap/trailing 12-month FCF = RMB 3.42 trillion/19.7 billion ≈ 174x — a number unimaginable in a bull market, showing the market is pricing off "future FCF."
+How do you tell that "what is falling is the valuation, not the business"? Three ratios. ① Market cap/operating profit is down 30.5% from its high, while operating profit is up 30% YoY — the denominator rises as the numerator falls, so the multiple is compressing. ② Market cap/cloud revenue is down about 40% from its high, while cloud revenue is up 103% YoY — again multiple compression. ③ Market cap/trailing 12-month FCF = USD 3.42 trillion/19.7 billion ≈ 174x — a number unimaginable in a bull market, showing the market is pricing off "future FCF."
 
 Of the three ratios, the first two support "valuation compression," and the third shows "the market no longer dares to price off current cash flow." That is both the risk (if FCF never turns positive, 174x cannot hold) and the opportunity (once FCF turns positive, the multiple will fall quickly).
 

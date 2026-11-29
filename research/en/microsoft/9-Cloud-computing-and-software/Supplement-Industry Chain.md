@@ -26,7 +26,7 @@ Data sources: Microsoft FY2026Q4 earnings release and call (2026/07/29); segment
 
 ## Microsoft is the largest buyer and holds the least bargaining power
 
-FY2026Q4 capex came in at RMB 41 billion, up 70% YoY, roughly two-thirds of it directed to short-lived assets such as CPUs and GPUs — about USD 27 billion flowed into the chip and server supply chain in a single quarter. Full-year cash capex was RMB 115.9 billion, with RMB 175 billion planned for FY2027.
+FY2026Q4 capex came in at USD 41 billion, up 70% YoY, roughly two-thirds of it directed to short-lived assets such as CPUs and GPUs — about USD 27 billion flowed into the chip and server supply chain in a single quarter. Full-year cash capex was USD 115.9 billion, with USD 175 billion planned for FY2027.
 
 That scale makes Microsoft one of Nvidia's largest customers, but it cannot alter the pricing dynamic: only one supplier can deliver the main training and inference chips at scale, so what Microsoft can negotiate is allocation and lead times, not price. Hence its in-house Maia, long-term power contracts, and the migration of part of its inference workload onto its own silicon — the goal of these moves is not leadership, but avoiding a chokehold.
 
@@ -48,7 +48,7 @@ The application layer collects steady rent: M365 gross margin above 80%, Salesfo
 
 ## Cycle position: mid-stage of the capex cycle
 
-Three signals tell us where we sit in the cycle: orders are still rising (RPO RMB 678 billion, +84%), pricing has held (cloud gross margin down only 1–2 points) and capacity is not yet in oversupply (management says demand still exceeds supply). All three point to mid-cycle, not a top.
+Three signals tell us where we sit in the cycle: orders are still rising (RPO USD 678 billion, +84%), pricing has held (cloud gross margin down only 1–2 points) and capacity is not yet in oversupply (management says demand still exceeds supply). All three point to mid-cycle, not a top.
 
 All four major North American cloud providers are raising 2026 capex; Microsoft plans USD 175 billion for FY2027, equal to 53% of FY2026 revenue. That ratio has never exceeded 40% historically, underscoring the unprecedented intensity of this investment round.A cycle top typically appears when order growth drops below 20% while capacity is still coming online; at the current pace, that is roughly 2028.
 

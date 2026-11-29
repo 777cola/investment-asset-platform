@@ -12,10 +12,10 @@ All financial data are sourced from Tesla's 2026Q2 earnings release, published a
 
 | Perspective | The subject being examined | Discover | Judgment |
 |---|---|---|---|
-| Duan Yongping | Revenue mix, unit economics | Services +50% is the sole bright spot, though disclosure remains opaque; the RMB 25 billion capex is hard to justify | If you don't understand it, don't invest |
-| Buffett | Owner earnings, moat | Owner earnings of roughly RMB 1.7 billion and free cash flow of -RMB 1.09 billion; the price the market pays for volume points to a thinning moat | No margin of safety |
-| Munger | Accounting quality, incentives | Other income RMB 590 million, alongside SBC reflexivity and warranty accrual. Incentives are shifting resources toward robotics | It defies common sense. |
-| Li Lu | Capital cycle, unit economics | Capex jumping from RMB 8.5 billion to RMB 25 billion marks a regime change; Robotaxi unit economics undisclosed | Right direction, too early on timing |
+| Duan Yongping | Revenue mix, unit economics | Services +50% is the sole bright spot, though disclosure remains opaque; the USD 25 billion capex is hard to justify | If you don't understand it, don't invest |
+| Buffett | Owner earnings, moat | Owner earnings of roughly USD 1.7 billion and free cash flow of -USD 1.09 billion; the price the market pays for volume points to a thinning moat | No margin of safety |
+| Munger | Accounting quality, incentives | Other income USD 590 million, alongside SBC reflexivity and warranty accrual. Incentives are shifting resources toward robotics | It defies common sense. |
+| Li Lu | Capital cycle, unit economics | Capex jumping from USD 8.5 billion to USD 25 billion marks a regime change; Robotaxi unit economics undisclosed | Right direction, too early on timing |
 
 > This table distils the key takeaways from four in-depth reports; detailed arguments are on the individual pages.
 

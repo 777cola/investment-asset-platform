@@ -21,7 +21,7 @@ The thresholds in the falsification conditions (40%, 20%, two quarters) are this
 | HBM share rises from 33% to 40% | HBM4 first to mass production; Q2 share up 12pct QoQ | Counterpoint quarterly share, HBM4E certification results | To be verified |
 | Cost advantages can protect profits through a downturn | DRAM share 39.4%, lowest unit cost, net cash | Does DS out-earn peers on operating margin through downturns? | Established |
 | Foundry business to turn profitable in 2027 | 2nm customer adoption, Taylor fab on track | DS internal structure (foundry and memory breakdown) | To be verified |
-| Shareholder returns improve alongside profit | Payout ratio ~4%; policy floor of RMB 9.8 trillion unchanged | 2027 new policy, buyback size | Not established |
+| Shareholder returns improve alongside profit | Payout ratio ~4%; policy floor of KRW 9.8 trillion unchanged | 2027 new policy, buyback size | Not established |
 
 > Status definitions: Confirmed = verifiable evidence exists; To be verified = preliminary evidence exists but key milestones are missing; Not confirmed = evidence contradicts the hypothesis. See module notes for evidence sources.
 

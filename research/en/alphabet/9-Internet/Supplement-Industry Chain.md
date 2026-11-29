@@ -27,11 +27,11 @@ The industry gross margin range is an industry estimate drawn from public source
 
 | Where it goes | Share | Corresponding segment | Who took the profits |
 |---|---|---|---|
-| Servers and network equipment | approx. 65% (about RMB 130 billion) | Chip design, foundry, memory, optical modules | NVIDIA (partial), Broadcom, TSMC, SK hynix, optical module makers |
-| Data centers and land | approx. 35% (about RMB 70 billion) | Power, construction, cooling, transformers | Power utilities, engineering contractors and cooling equipment suppliers |
+| Servers and network equipment | approx. 65% (about USD 130 billion) | Chip design, foundry, memory, optical modules | NVIDIA (partial), Broadcom, TSMC, SK hynix, optical module makers |
+| Data centers and land | approx. 35% (about USD 70 billion) | Power, construction, cooling, transformers | Power utilities, engineering contractors and cooling equipment suppliers |
 | The portion self-supplied by TPU | Not disclosed | Chip design (internalized) | Self (what you save is what you earn) |
 
-> The proportions reflect the Q3 capex structure as described by management on the earnings call. Absolute amounts are rough estimates derived from full-year guidance of RMB 200 billion, not a precise allocation. The company did not disclose the share of TPU self-supply.
+> The proportions reflect the Q3 capex structure as described by management on the earnings call. Absolute amounts are rough estimates derived from full-year guidance of USD 200 billion, not a precise allocation. The company did not disclose the share of TPU self-supply.
 
 ## Upstream is where the money is made, and Alphabet is the only buyer with bargaining power
 
@@ -61,7 +61,7 @@ Divergence signals have already appeared in the industry: CoreWeave has retreate
 
 In 2020, 80% of the profit in this chain sat at the monetisation end (advertising, e-commerce, subscriptions), while the compute end captured only equipment spend.By 2026 the compute end had begun taking the excess profit: Nvidia gross margins above 70%, HBM in short supply, TSMC advanced nodes at full utilisation.
 
-The shift cuts both ways for Alphabet.On the downside, costs are rising: of the RMB 200 billion in capex, chips and memory account for the bulk, and pricing power sits upstream.On the upside, Alphabet now occupies that position itself: selling TPU externally turns it from "the party paying" into "the party collecting," even if the scale is still small.
+The shift cuts both ways for Alphabet.On the downside, costs are rising: of the USD 200 billion in capex, chips and memory account for the bulk, and pricing power sits upstream.On the upside, Alphabet now occupies that position itself: selling TPU externally turns it from "the party paying" into "the party collecting," even if the scale is still small.
 
 To judge whether the shift persists, watch one metric: the growth rate of AI compute supply vs demand.Supply is constrained by TSMC capacity and power; demand is constrained by enterprise budgets. If supply catches up in 2027, profit will flow back from the compute end to the monetisation end — and Alphabet will be better off then.
 

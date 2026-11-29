@@ -14,13 +14,13 @@ Metric definitions: ROE = annualised H1 net profit of KRW 237.4 trillion ÷ net 
 |---|---|---|---|
 | ROE | approx. 24% (annualised net profit of 237.4 trillion ÷ net assets of roughly 996 trillion) | ≥15% | Through |
 | Gross margin | 69.6% (34.2% in Q2 2025) | ≥40% | Through |
-| Net margin | 41.8% (net profit RMB 7.162 trillion) | ≥10% | Passed |
+| Net margin | 41.8% (net profit KRW 7.162 trillion) | ≥10% | Passed |
 | Net debt/equity | Net cash (no net interest-bearing debt) | ≤0 | Through |
 | Operating cash flow/net profit | Above roughly 1.0x (adding back D&A; rough estimate) | ≥0.8 | Through |
 | Interest coverage | Not applicable: net interest income is positive | ≥8x | Through |
-| Profit stability | 2023Q2 semiconductors -RMB 4.36 trillion → 2026Q2 +RMB 89.2 trillion | Peak-to-valley ratio ≤5x | Fails to pass |
+| Profit stability | 2023Q2 semiconductors -KRW 4.36 trillion → 2026Q2 +KRW 89.2 trillion | Peak-to-valley ratio ≤5x | Fails to pass |
 
-> Basis: ROE uses annualised 1H net profit (118.7×2 = RMB 237.4trn) divided by net assets back-solved from 1.8x P/B. Operating cash flow is not separately disclosed in the quarterly flash report and is approximated as net profit plus depreciation and amortisation, marked "rough estimate". Interest coverage is not applicable given the company's net cash position.
+> Basis: ROE uses annualised 1H net profit (118.7×2 = KRW 237.4trn) divided by net assets back-solved from 1.8x P/B. Operating cash flow is not separately disclosed in the quarterly flash report and is approximated as net profit plus depreciation and amortisation, marked "rough estimate". Interest coverage is not applicable given the company's net cash position.
 
 ## What do the six approvals show
 
@@ -40,7 +40,7 @@ But this must be flagged because it changes the valuation method. Stable compani
 
 ## If only four had passed, the conclusion would be different.
 
-Run the reverse test: assume gross margin of only 45%, net margin of 12% and net debt of RMB 3 trillion. Even at a P/E of just 7.5x, you should not buy it, because it would be the first to die in a downturn. Samsung is not that case; its net cash and 39.4% share are proof that it "won't die."
+Run the reverse test: assume gross margin of only 45%, net margin of 12% and net debt of KRW 3 trillion. Even at a P/E of just 7.5x, you should not buy it, because it would be the first to die in a downturn. Samsung is not that case; its net cash and 39.4% share are proof that it "won't die."
 
 What truly warrants caution is a different combination: all seven criteria passed, but valuation at 20x P/E. At that point it is a "good company at an expensive price," carrying more risk than now. Now it is a "good company at a cyclical peak, at a discounted price." The sources of risk differ, and so does the handling: the former means waiting for a pullback; the latter means buying in tranches and controlling position size.
 
