@@ -1299,10 +1299,6 @@ body {
   input.addEventListener("input", run);
   input.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { input.value = ""; run(); input.blur(); }
-    if (e.key === "Enter") {
-      var first = cards.filter(function (c) { return !c.classList.contains("hide"); })[0];
-      if (first) location.href = first.getAttribute("href");
-    }
   });
   document.addEventListener("keydown", function (e) {
     if (e.key === "/" && document.activeElement !== input && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) {
