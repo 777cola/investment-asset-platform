@@ -1001,6 +1001,86 @@ tbody tr:hover { background: var(--surface-hover); }
 .alloc-mini-fill { height: 100%; border-radius: var(--r-full); background: linear-gradient(90deg, var(--blue-500), var(--orange-500)); transition: width 0.6s var(--ease); }
 .alloc-mini-label { font-size: 0.72rem; color: var(--text-secondary); white-space: nowrap; }
 
+/* ── 九宫格资产配置（演示账户） ── */
+.nine-card .card-header { align-items: center; }
+.nine-headline { text-align: right; flex-shrink: 0; }
+.nine-headline-label {
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--text-tertiary); text-transform: uppercase;
+}
+.nine-headline-value {
+  font-family: var(--font-mono); font-size: 1.45rem; font-weight: 800; line-height: 1.25;
+}
+.nine-grid {
+  display: grid;
+  grid-template-columns: 46px repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.nine-col-label {
+  text-align: center; font-size: 0.7rem; font-weight: 800;
+  letter-spacing: 0.22em; color: var(--text-secondary);
+  padding: 0 0 8px; text-indent: 0.22em;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+.nine-col-label::after {
+  content: ""; position: absolute; left: 50%; bottom: -1px;
+  width: 18px; height: 2px; margin-left: -9px;
+  background: var(--blue-300); border-radius: 2px;
+}
+.nine-row-label { display: flex; align-items: center; justify-content: center; }
+.nine-row-label span {
+  writing-mode: vertical-rl; font-size: 0.7rem; font-weight: 800;
+  letter-spacing: 0.3em; color: var(--text-secondary);
+  border-left: 2px solid var(--blue-300); padding: 2px 0 2px 7px;
+  text-indent: 0.3em;
+}
+.nine-cell {
+  border: 1px solid var(--border); border-radius: 12px;
+  padding: 16px 17px 14px; min-height: 100px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 9px;
+  transition: border-color var(--t-fast), box-shadow var(--t-fast), transform var(--t-fast);
+}
+.nine-col-1 { background: rgba(0, 82, 255, 0.03); }
+.nine-col-2 { background: rgba(34, 197, 94, 0.03); }
+.nine-col-3 { background: rgba(255, 125, 0, 0.04); }
+.nine-cell:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--border-blue); }
+.nine-cell-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.nine-name { font-size: 0.95rem; font-weight: 800; letter-spacing: 0.02em; }
+.nine-weight { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 600; color: var(--text-tertiary); }
+.nine-bench { font-size: 0.72rem; color: var(--text-tertiary); letter-spacing: 0.02em; margin-top: 3px; }
+.nine-cell-foot {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
+  padding-top: 8px; border-top: 1px solid var(--border);
+}
+.nine-value { font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-secondary); white-space: nowrap; }
+.nine-ret { font-family: var(--font-mono); font-size: 1.02rem; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; }
+.nine-foot {
+  margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--border);
+  font-size: 0.72rem; line-height: 1.7; color: var(--text-tertiary);
+}
+@media (max-width: 900px) {
+  .nine-grid { grid-template-columns: 30px repeat(3, minmax(0, 1fr)); gap: 9px; }
+  .nine-cell { padding: 13px 12px 12px; min-height: 94px; }
+  .nine-name { font-size: 0.87rem; }
+  .nine-ret { font-size: 0.9rem; }
+  .nine-bench { font-size: 0.66rem; }
+}
+@media (max-width: 560px) {
+  .nine-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .nine-row-label { display: none; }
+  .nine-corner { display: none; }
+  .nine-col-label { grid-row: 1; font-size: 0.64rem; letter-spacing: 0.1em; }
+  .nine-cell { padding: 11px 10px 10px; gap: 6px; border-radius: 10px; min-height: 0; }
+  .nine-cell-head { flex-direction: column; align-items: flex-start; gap: 1px; }
+  .nine-name { font-size: 0.8rem; }
+  .nine-bench { display: none; }
+  .nine-cell-foot { flex-direction: column; align-items: flex-start; gap: 3px; padding-top: 7px; }
+  .nine-value { font-size: 0.68rem; }
+  .nine-ret { font-size: 0.82rem; }
+  .nine-headline-value { font-size: 1.2rem; }
+}
+
 .alloc-detail-list { display: flex; flex-direction: column; gap: 12px; }
 .alloc-detail-item { padding: 12px; background: var(--bg-secondary); border-radius: var(--radius); }
 

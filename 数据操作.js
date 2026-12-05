@@ -258,6 +258,7 @@ async function normalizeData(d) {
     lastReview:  inv.lastReview ?? d.snapshotDate ?? "",
     fixedRate:   inv.fixedRate ?? null,
     rateUpdatedAt: inv.rateUpdatedAt ?? null,
+    demo:        inv.demo === true,
     allocations: Array.isArray(inv.allocations) ? inv.allocations.map(alloc => ({
       id:            alloc.id            ?? "",
       code:          alloc.code          ?? "",
@@ -285,6 +286,7 @@ async function normalizeData(d) {
       platform:    product.platform  ?? "",
       notes:       product.notes     ?? "",
       createdAt:   product.createdAt ?? d.snapshotDate ?? "",
+      demo:        product.demo === true,
       transactions: Array.isArray(product.transactions) ? product.transactions : [],
       valueHistory:  [...(Array.isArray(product.valueHistory) ? product.valueHistory : [])].sort((a, b) => a.date.localeCompare(b.date))
     })),

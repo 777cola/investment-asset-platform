@@ -1,9 +1,9 @@
 // 资产全览页面
 
-import { fmtCurrency, fmtCurrencyCompact, fmtPct, perfClass } from "./工具函数.js";
+import { fmtCurrency, fmtCurrencyCompact, fmtPct, perfClass, visibleProducts } from "./工具函数.js";
 
 export function renderAssetOverview(state, t) {
-  const products = state.data.products || [];
+  const products = visibleProducts(state.data.products);
   const summary = calculateAssetSummary(products);
   const profitSummary = calculateProfitSummary(state.data);
 
@@ -441,7 +441,7 @@ function mountAssetPieChart(state) {
   const canvas = document.querySelector("#asset-pie-chart");
   if (!canvas || !window.Chart) return;
 
-  const products = state.data.products || [];
+  const products = visibleProducts(state.data.products);
   const pieData = products.filter(p => p.name !== "现金").map(p => {
     let latestValue = 0;
     if (p.valueHistory && p.valueHistory.length > 0) {
@@ -519,7 +519,7 @@ function getFilteredHistory(history, phase, productName) {
 }
 
 function mountAssetProductTrendChart(state, phase = "phase2", t = key => key) {
-  const products = state.data.products || [];
+  const products = visibleProducts(state.data.products);
   const productData = products.filter(p => p.name !== "现金").map(p => {
     if (p.valueHistory && p.valueHistory.length > 0) {
       return {

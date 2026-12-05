@@ -1,9 +1,9 @@
 // 价值更新页面
 
-import { fmtCurrency, fmtPct, perfClass } from "./工具函数.js";
+import { fmtCurrency, fmtPct, perfClass, visibleProducts } from "./工具函数.js";
 
 export function renderValueUpdate(state, t) {
-  const products = state.data.products || [];
+  const products = visibleProducts(state.data.products);
   const profitRecords = state.data.profitRecords || [];
   const totalProfit = profitRecords.reduce((sum, r) => sum + (r.amount || 0), 0);
 

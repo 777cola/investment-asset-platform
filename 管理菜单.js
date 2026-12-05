@@ -1,9 +1,9 @@
 // 管理后台主菜单
 
-import { getPlatformSummary, fmtCurrencyCompact, fmtSignedPct, perfClass } from "./工具函数.js";
+import { getPlatformSummary, fmtCurrencyCompact, fmtSignedPct, perfClass, visibleProducts } from "./工具函数.js";
 
 export function renderAdminMenu(state, t) {
-  const summary = getPlatformSummary(state.data.investors, state.data.products);
+  const summary = getPlatformSummary(state.data.investors, visibleProducts(state.data.products));
 
   const modules = [
     { icon: "👥", key: "user-management", title: t("userManagement"), desc: t("userManagementDesc") },

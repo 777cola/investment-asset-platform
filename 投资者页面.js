@@ -17,10 +17,112 @@ function getNavAccounts(state, investor) {
     .filter(p => p && NAV_ACCOUNT_NAMES.includes(p.name));
 }
 
+// ── 九宫格资产配置（演示账户）──
+// 行 = 区域（境内 / 跨境 / 全球），列 = 类别（权益 / 债券 / 另类）
+// 九宫格资产与标的三语名（数据里存简体，展示时按语言取）
+const NINE_LABELS = {
+  "A股":     { en: "A-Shares",     hant: "A股",      bEn: "CSI 300",              bHant: "滬深300" },
+  "港股":    { en: "Hong Kong",    hant: "港股",      bEn: "Hang Seng",            bHant: "恒生指數" },
+  "美股":    { en: "US Equities",  hant: "美股",      bEn: "S&P 500",              bHant: "標普500" },
+  "中国债券": { en: "China Bonds",  hant: "中國債券",  bEn: "SSE Treasury Index",   bHant: "上證國債指數" },
+  "可转债":  { en: "Convertibles", hant: "可轉債",    bEn: "CSI Convertible Bond", bHant: "中證轉債" },
+  "美元债":  { en: "USD Bonds",    hant: "美元債",    bEn: "IEF 7-10Y Treasury",   bHant: "IEF 7-10年美債" },
+  "黄金":    { en: "Gold",         hant: "黃金",      bEn: "COMEX Gold",           bHant: "COMEX 黃金" },
+  "原油":    { en: "Crude Oil",    hant: "原油",      bEn: "NYMEX WTI",            bHant: "NYMEX WTI" },
+  "REITs":   { en: "REITs",        hant: "REITs",     bEn: "RWO Developed REITs",  bHant: "RWO 發達市場REITs" }
+};
+
+const NINE_GRID_ROWS = [
+  { key: "nineRowDomestic", names: ["A股", "中国债券", "黄金"] },
+  { key: "nineRowCross",    names: ["港股", "可转债", "原油"] },
+  { key: "nineRowGlobal",   names: ["美股", "美元债", "REITs"] }
+];
+
+function renderNineGrid(state, t, investor, summary) {
+  const products = state.data.products || [];
+  const lang = state.ui?.lang || "zh";
+  const assetName = (name) => {
+    const m = NINE_LABELS[name];
+    if (!m || lang === "zh") return name;
+    return lang === "en" ? m.en : m.hant;
+  };
+  const benchName = (name, fallback) => {
+    const m = NINE_LABELS[name];
+    if (!m || lang === "zh") return fallback;
+    return lang === "en" ? m.bEn : m.bHant;
+  };
+  const allocs = investor.allocations || [];
+  const investedTotal = allocs.reduce((sum, a) => sum + (a.amount || 0), 0);
+
+  const cell = (name, colIndex) => {
+    const alloc = allocs.find(a => a.name === name) || {};
+    const product = products.find(p => p.id === alloc.productId) || {};
+    const hist = product.valueHistory || [];
+    const first = hist.length ? hist[0].value : 0;
+    const last = hist.length ? hist[hist.length - 1].value : 0;
+    const ret = first ? last / first - 1 : 0;
+    const weight = investedTotal ? (alloc.amount || 0) / investedTotal * 100 : 0;
+    return `
+      <div class="nine-cell nine-col-${colIndex}">
+        <div class="nine-cell-head">
+          <span class="nine-name">${assetName(name)}</span>
+        </div>
+        <div class="nine-bench">${benchName(name, product.platform || "")}</div>
+        <div class="nine-cell-foot">
+          <span class="nine-value">${fmtCurrencyCompact(last)}</span>
+          <span class="nine-ret ${perfClass(ret)}">${fmtSignedPct(ret)}</span>
+        </div>
+      </div>`;
+  };
+
+  const cols = [t("nineColEquity"), t("nineColBond"), t("nineColAlt")];
+
+  return `
+    <div class="card fade-in-1 nine-card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">${t("nineGridTitle")}</div>
+          <div class="card-subtitle">${t("nineGridSubtitle")}</div>
+        </div>
+        <div class="nine-headline">
+          <div class="nine-headline-label">${t("nineGridPortfolio")}</div>
+          <div class="nine-headline-value ${perfClass(summary.returnRate)}">${fmtSignedPct(summary.returnRate)}</div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="nine-grid">
+          <div class="nine-corner"></div>
+          ${cols.map(c => `<div class="nine-col-label">${c}</div>`).join("")}
+          ${NINE_GRID_ROWS.map(row => `
+            <div class="nine-row-label"><span>${t(row.key)}</span></div>
+            ${row.names.map((n, i) => cell(n, i + 1)).join("")}
+          `).join("")}
+        </div>
+        <div class="nine-foot">${t("nineGridFoot")}</div>
+      </div>
+    </div>`;
+}
+
+// 演示账户的九宫格组合：九类资产市值按日加总，得到组合净值曲线
+function buildNineGridPortfolio(state, investor, t) {
+  const products = state.data.products || [];
+  const own = (investor.allocations || [])
+    .map(a => products.find(p => p.id === a.productId))
+    .filter(p => p && p.valueHistory && p.valueHistory.length > 0);
+  if (!own.length) return null;
+  const byDate = new Map();
+  own.forEach(p => p.valueHistory.forEach(h => byDate.set(h.date, (byDate.get(h.date) || 0) + h.value)));
+  const valueHistory = [...byDate.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .map(([date, value]) => ({ date, value }));
+  return { id: "__nine_grid__", name: t("nineGridPortfolio"), platform: "", valueHistory };
+}
+
 export function renderInvestorPage(state, t) {
   const investor = state.data.investors.find(i => i.id === state.session?.userId);
   if (!investor) return `<div class="empty-state"><p>${t("investorNotFound")}</p></div>`;
 
+  const isDemo = !!investor.demo;
   const summary = getInvestorSummary(investor, state.data.products);
 
   // 获取当前投资者的利息记录
@@ -219,7 +321,8 @@ export function renderInvestorPage(state, t) {
       </div>
     </div>
 
-    <!-- 固定利息信息 -->
+    <!-- 固定利息信息（演示账户不适用） -->
+    ${isDemo ? "" : `
     <div class="kpi-grid-3 fade-in-1">
       <div class="kpi-card">
         <div class="kpi-label">${t("fixedAnnualRate") || "固定年利率"}</div>
@@ -236,8 +339,9 @@ export function renderInvestorPage(state, t) {
         <div class="kpi-value text-green">${fmtCurrencyCompact(totalInterest)}</div>
         <div class="kpi-caption">${t("interestCount")} ${investorInterestRecords.length}</div>
       </div>
-    </div>
+    </div>`}
 
+    ${isDemo ? renderNineGrid(state, t, investor, summary) : `
     <!-- 投资分布饼状图 -->
     <div class="card fade-in-1">
       <div class="card-header"><div><div class="card-title">${t("fundDistribution")}</div><div class="card-subtitle">${t("portfolioAllocation")}</div></div></div>
@@ -246,7 +350,7 @@ export function renderInvestorPage(state, t) {
           <canvas id="allocation-pie-chart" style="max-height:300px"></canvas>
         ` : `<div class="empty-state"><p>${t("noInvestmentData")}</p></div>`}
       </div>
-    </div>
+    </div>`}
 
     <!-- 利息发放趋势 -->
     ${investorInterestRecords.length > 0 ? `
@@ -257,8 +361,8 @@ export function renderInvestorPage(state, t) {
       </div>
     </div>` : ''}
 
-    <!-- 产品波动曲线图 -->
-    ${productData.length > 0 ? `
+    <!-- 产品波动曲线图（演示账户用九宫格 + 组合曲线呈现） -->
+    ${isDemo ? "" : (productData.length > 0 ? `
     <div class="card fade-in-2">
       <div class="card-header"><div><div class="card-title">${t("productVolatility")}</div><div class="card-subtitle">${t("productValueTrend")}</div></div></div>
       <div class="card-body">
@@ -284,7 +388,7 @@ export function renderInvestorPage(state, t) {
         </div>
       </div>
     </div>
-    ` : `<div class="card fade-in-2"><div class="card-body"><div class="empty-state"><p>${t("noProductData")}</p></div></div></div>`}
+    ` : `<div class="card fade-in-2"><div class="card-body"><div class="empty-state"><p>${t("noProductData")}</p></div></div></div>`)}
 
     <!-- 净值对比图（账户 vs 中证1000） -->
     <div class="card fade-in-2">
@@ -316,10 +420,11 @@ export function renderInvestorPage(state, t) {
     </div>
 
     <!-- 投资表现概览 -->
+    ${isDemo ? "" : `
     <div class="card fade-in-2">
       <div class="card-header"><div><div class="card-title">${t("investmentPerformance")}</div><div class="card-subtitle">${t("productReturnAnalysis")}</div></div></div>
       <div class="card-body stack" style="gap:12px">${allocations}</div>
-    </div>
+    </div>`}
 
     <!-- 利息发放记录 -->
     ${investorInterestRecords.length > 0 ? `
@@ -783,9 +888,12 @@ function mountNavComparisonChart(state, accountName = "股票", t = key => key) 
   const investor = state.data.investors.find(i => i.id === state.session?.userId);
   if (!investor) return;
 
-  // 选定账户产品（找不到时回退到投资者持有的第一个账户）
+  // 选定账户产品（找不到时回退到投资者持有的第一个账户；演示账户看整个九宫格组合）
+  const isDemo = !!investor.demo;
   const navAccounts = getNavAccounts(state, investor);
-  const accountProduct = navAccounts.find(p => p.name === accountName) || navAccounts[0];
+  const accountProduct = isDemo
+    ? buildNineGridPortfolio(state, investor, t)
+    : (navAccounts.find(p => p.name === accountName) || navAccounts[0]);
   if (!accountProduct || !accountProduct.valueHistory || accountProduct.valueHistory.length === 0) return;
 
   // 账户日期 -> 价值映射
@@ -795,14 +903,16 @@ function mountNavComparisonChart(state, accountName = "股票", t = key => key) 
   });
 
   // 基准：期货账户沿用原图对私募CTA（只在CTA估值日取共同日期），其余账户对中证1000
-  const useCta = accountProduct.name === "期货";
-  const benchNavData = useCta ? (state.data.ctaNavData || []) : (state.data.csi1000Data || []);
+  const useCta = !isDemo && accountProduct.name === "期货";
+  // 演示账户以沪深300（九宫格中的 A股 标的）为基准，区间与组合一致
+  const hs300 = (state.data.products.find(p => p.id === "NINE-01") || {}).valueHistory || [];
+  const benchNavData = isDemo ? hs300 : (useCta ? (state.data.ctaNavData || []) : (state.data.csi1000Data || []));
   const benchMap = {};
   benchNavData.forEach(d => {
     benchMap[d.date] = d.value;
   });
   const benchDates = benchNavData.map(d => d.date).sort();
-  const benchLabel = (useCta ? t("ctaProduct") : t("csi1000")) || (useCta ? "私募CTA" : "中证1000");
+  const benchLabel = isDemo ? "沪深300" : ((useCta ? t("ctaProduct") : t("csi1000")) || (useCta ? "私募CTA" : "中证1000"));
 
   // 账户记录日常含非交易日：中证1000取"当日或之前最近一个交易日"收盘；CTA只在估值日有值
   const benchAt = (date) => {
@@ -841,7 +951,7 @@ function mountNavComparisonChart(state, accountName = "股票", t = key => key) 
   const legendBench = document.querySelector("#nav-legend-bench");
   if (legendBench) legendBench.textContent = benchLabel;
   const descEl = document.querySelector("#nav-comparison-desc");
-  if (descEl) descEl.textContent = `${accountProduct.name} vs ${benchLabel}`;
+  if (descEl) descEl.textContent = isDemo ? t("portfolioVsBench") : `${accountProduct.name} vs ${benchLabel}`;
 
   // 渲染图表
   const canvas = document.querySelector("#nav-comparison-chart");

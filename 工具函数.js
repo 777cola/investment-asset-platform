@@ -130,6 +130,10 @@ export function getInvestorSummary(investor, products = []) {
  * @param {Array} products - 产品列表
  * @returns {Object} 平台资产总览，包含投资者数量、总投入、总价值和总回报率
  */
+export function visibleProducts(products) {
+  return (products || []).filter(p => p && !p.demo);
+}
+
 export function getPlatformSummary(investors, products = []) {
   // 从产品的transactions计算总入金（管理本金）
   let totalDeposits = 0;

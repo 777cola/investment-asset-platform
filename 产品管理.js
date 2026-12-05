@@ -1,6 +1,6 @@
 // 产品管理模块
 
-import { fmtCurrency, fmtCurrencyCompact, fmtPct, perfClass } from "./工具函数.js";
+import { fmtCurrency, fmtCurrencyCompact, fmtPct, perfClass, visibleProducts } from "./工具函数.js";
 
 export function renderProductManagement(state, t) {
   const { productSubPage } = state.ui;
@@ -11,7 +11,7 @@ export function renderProductManagement(state, t) {
 }
 
 function renderProductList(state, t) {
-  const products = state.data.products || [];
+  const products = visibleProducts(state.data.products);
 
   return `
   <div class="content-inner stack">

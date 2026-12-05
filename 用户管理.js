@@ -1,6 +1,6 @@
 // 用户管理页面
 
-import { fmtCurrency, fmtCurrencyCompact, fmtPct, fmtSignedPct, perfClass } from "./工具函数.js";
+import { fmtCurrency, fmtCurrencyCompact, fmtPct, fmtSignedPct, perfClass, visibleProducts } from "./工具函数.js";
 
 // 计算累计应付利息（管理后台用）
 function calcAdminCumulativeInterest(investor) {
@@ -84,7 +84,7 @@ function renderUserList(state, t) {
     });
 
     // 从产品管理数据计算投资总额和资产价值（除去现金）
-    const nonCashProducts = (state.data.products || []).filter(p => p.name !== "现金");
+    const nonCashProducts = visibleProducts(state.data.products).filter(p => p.name !== "现金");
     
     // 当前投资总额（资产）= 所有非现金产品的总投入
     const totalInvested = nonCashProducts.reduce((sum, product) => {
@@ -305,7 +305,7 @@ function renderUserList(state, t) {
                 <div style="font-size:.8rem;color:var(--text-tertiary);margin-bottom:8px;font-weight:500;">${t("adjustInvestmentAllocation")}</div>
                 <div style="font-size:.75rem;color:var(--text-secondary);margin-bottom:12px;">${t("currentInvestmentTotal")}: <strong>${fmtCurrency(netInvested)}</strong></div>
                 <form id="alloc-form-${selectedInvestor.id}" style="display:flex;flex-direction:column;gap:8px;">
-                  ${(state.data.products || []).map(product => {
+                  ${visibleProducts(state.data.products).map(product => {
                     const currentAlloc = selectedInvestor.allocations?.find(a => a.productId === product.id);
                     const currentPct = currentAlloc?.percentage || 0;
                     const currentAmt = netInvested > 0 ? (netInvested * currentPct / 100) : 0;
@@ -439,7 +439,7 @@ function renderAddUser(state, t) {
     ? state.data.investors.find(i => i.id === state.ui.editingInvestorId)
     : null;
   const usernames = editing?.usernames || [];
-  const products = state.data.products || [];
+  const products = visibleProducts(state.data.products);
 
   return `
   <div class="content-inner stack">
