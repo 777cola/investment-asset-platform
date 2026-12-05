@@ -33,7 +33,8 @@ export function bindEvents(state, t, renderApp) {
       if (userIdInput) userIdInput.value = "演示";
       if (pwdInput) pwdInput.value = "123456";
       const form = document.querySelector("#login-form");
-      if (form) form.submit();
+      // requestSubmit 会触发 submit 事件（走 handleLogin），原生 submit() 会绕过监听器、把密码拼进 URL
+      if (form) form.requestSubmit();
       return;
     }
 
