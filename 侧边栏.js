@@ -16,7 +16,12 @@ export function renderSidebar(state, t) {
   const summary = getPlatformSummary(state.data.investors);
   const isAdmin = state.session?.role === "admin";
   const snapshotDate = state.data.snapshotDate || new Date().toISOString().slice(0, 10);
-  const formattedDate = snapshotDate.replace(/-/g, "/");
+  // 演示账户看的是九宫格演示组合，日期取该投资者的 lastReview，而不是真实产品快照 snapshotDate
+  const demoInvestor = state.session?.role === "investor"
+    ? state.data.investors?.find(i => i.id === state.session.userId)
+    : null;
+  const displaySnapshot = demoInvestor?.demo ? (demoInvestor.lastReview || snapshotDate) : snapshotDate;
+  const formattedDate = displaySnapshot.replace(/-/g, "/");
 
   const demoSection = state.session
     ? `<div class="sidebar-section">
