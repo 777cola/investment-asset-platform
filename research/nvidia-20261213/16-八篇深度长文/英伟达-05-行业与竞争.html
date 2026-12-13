@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⑤ 行业与竞争：训练归 GPU，推理分三层 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/16-八篇深度长文/英伟达-05-行业与竞争.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/16-八篇深度長文/輝達-八篇長文-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/16-Eight-Long-Essays/NVIDIA-Eight Essays-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>⑤ 行业与竞争：训练归 GPU，推理分三层 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 第五篇</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>AI 算力不是一个大市场，是两个。<b>训练市场赢者通吃，因为模型团队只认最快的卡。推理市场分层，因为不同场景对成本、延迟、精度的要求完全不同。</b> 英伟达在训练里有 90% 的份额，在推理里的份额没人说得清，这才是竞争真正开始的地方。</p></div><table class="dt"><caption>训练与推理的分工</caption><thead><tr><th>维度</th><th>训练</th><th>推理</th><th>对英伟达的含义</th></tr></thead><tbody><tr><td>算力需求</td><td>极致性能，不看成本</td><td>单位成本，看每 token 价格</td><td>训练守得住，推理要打</td></tr><tr><td>客户</td><td>模型公司、云厂</td><td>所有企业、消费应用</td><td>客户从 5 个变成 500 万个</td></tr><tr><td>替代方案</td><td>通用 GPU 几乎唯一</td><td>ASIC、GPU、CPU、边缘芯片都可</td><td>份额会被切分</td></tr><tr><td>价格敏感度</td><td>低</td><td>高</td><td>毛利率会被压</td></tr></tbody></table><div class="note">份额与价格敏感为本报告定性判断，公司未披露训练与推理的收入拆分。</div><div class="section"><div class="section-title">训练：赢者通吃的市场</div><p class='txt'>训练一个大模型，最怕的不是贵，是慢。同样的算力预算，用慢的卡训练三个月，用快的卡训练六周，六周的那家先发布，先拿到用户，先融到下一轮。<b>在训练市场里，速度是生死问题，成本是次要问题。</b></p><p class='txt'>这就解释了为什么训练市场几乎只有英伟达。客户不关心单价，关心的是“这一批卡能不能让我在两个月内训完”。CUDA 生态加机柜级系统加产能保证，这三条合起来才能承诺这个时间表。</p><p class='txt'>AMD 的 MI450 单卡性能已经接近，但在训练场景里，稳定性和生态成熟度比峰值性能更重要。一次训练崩了重跑，损失的是几百万美元和两周时间。</p></div><div class="section"><div class="section-title">推理：分层的市场</div><p class='txt'>推理不一样。推理是持续的、海量的、对成本敏感的。一个日请求十亿次的应用，每 token 成本差 10%，一年就是几亿美元的差别。</p><p class='txt'>推理市场至少分三层。第一层是超大规模云的通用推理，用 GPU 加自研 ASIC 混合。第二层是企业私有部署，看重易用性和生态，倾向 GPU。第三层是端侧与边缘，用专用芯片或者 CPU。</p><p class='txt'><b>英伟达在第一层会被切分，在第二层守得住，在第三层基本无缘。</b>三层的加权结果，就是它在推理市场的份额，目前没有可靠数字，暂缺。</p><p class='txt'>推理成本曲线是另一个变量。过去两年，每 token 的推理成本下降了十倍以上，靠的是芯片迭代、量化、蒸馏、以及调度优化。成本下降会带来两个相反的效果：一方面让更多应用跑得起，需求变大。另一方面让客户对硬件价格更敏感。</p><p class='txt'><b>这两个效果谁占上风，决定了推理市场是增量还是价格战。</b>目前看是增量占上风，因为需求增长快于成本下降。但只要增速放缓，价格战就会立刻开始，而价格战里最先受伤的永远是毛利率最高的那一方。</p></div><div class="section"><div class="section-title">ASIC 的经济学：为什么它抢不走全部</div><p class='txt'>定制 ASIC 的单位成本比通用 GPU 低 30% 到 50%，因为它去掉了一切用不上的功能。对一家有稳定负载的云厂来说，这个诱惑很大。</p><p class='txt'>但 ASIC 有三个隐性成本。第一，研发费用，一颗 3 纳米 ASIC 的流片加设计要五亿美元以上，只有超大规模客户摊得平。第二，灵活性，模型架构一变，芯片就得重做。第三，生态，软件要自己写，算子库要自己维护。</p><p class='txt'><b>所以 ASIC 抢的是“负载稳定且规模巨大”的那一块，抢不走“负载在快速变化”的那一块。</b>前者大概占推理市场的三分之一，后者占大头。</p></div><div class="section"><div class="section-title">竞争格局的三种结局</div><p class='txt'>第一种，英伟达守住训练、让出部分推理，收入增速从 100% 降到 30%，毛利率从 75% 降到 65%。这是最可能的结局。</p><p class='txt'>第二种，ASIC 在推理市场大获全胜，英伟达退化成训练专用供应商，收入增速掉到 15%，毛利率掉到 55%。这是悲观结局。</p><p class='txt'>第三种，推理需求爆发到连 ASIC 都供不上，英伟达通吃，增速维持 50% 以上。这是乐观结局。</p><p class='txt'><b>三种结局的概率，我给 60%、25%、15%。</b>中位数落在第一种，对应的估值是 12 到 15 倍，跟现在的 13.7 倍基本吻合。市场定价没有错。</p><p class='txt'>还有一个被低估的变量，是网络。机柜内部的 NVLink 和机柜之间的以太网，是英伟达把客户锁进系统的一部分。如果客户改用通用以太网方案，机柜级系统的溢价就会被削掉一块。<b>这一块的竞争者是博通和 Arista，不是 AMD。</b>网络丢了，芯片还在，但系统溢价没了。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>训练是赢者通吃的市场，推理是分层的市场。</b>英伟达在训练里几乎没有对手，在推理里会被 ASIC 切走三分之一。三种结局里最可能的一种是增速降到 30%、毛利率降到 65%，对应的合理估值就是 12 到 15 倍。<b>换句话说，13.7 倍已经把竞争的结果定价了，除非出现极端情况。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

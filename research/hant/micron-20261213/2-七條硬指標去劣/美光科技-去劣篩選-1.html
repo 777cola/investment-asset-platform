@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>去劣篩選 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/2-七条硬指标去劣/美光科技-去劣筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261213/2-七條硬指標去劣/美光科技-去劣篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/2-Seven-Hard-Metrics/Micron Technology-Quality Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>去劣篩選 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 去劣篩選</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $756.75（+6.62%，12/11 收盤） &nbsp;·&nbsp; 市值 約 8,588.6 億美元（11.35 億股） &nbsp;·&nbsp; PE(TTM) 約 10.2x（前瞻約 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261213/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>七條硬指標過五條，待驗證一條，不過一條。不過的那條是第七條的峰值盈利依賴度，<b>FY2026 淨利 849.69 億美元，是上一輪週期峰值（FY2018 約 141 億美元）的 6 倍</b>，這個比例在記憶體行業的歷史上只出現過一次，就是現在。</p><p class='txt'>前五條過得毫無懸念，毛利率 80.72%、淨利率 63.80%、ROE 61.2%（粗算）、幾乎零淨負債、營收同比 +256%。<b>但去劣篩選的目的是排掉壞公司，不是選出好時機。</b>五條全過的公司，在週期頂部照樣能跌 60%，2023 年就是例子。所以這份清單的價值在那條不過的指標上。</p></div><table class="dt"><caption>七條硬指標（去劣，不選優）</caption><thead><tr><th>指標</th><th>公司數值</th><th>門檻</th><th>判定</th></tr></thead><tbody><tr><td>ROE</td><td>61.2%（期末口徑，粗算）</td><td>≥15%</td><td>過</td></tr><tr><td>毛利率</td><td>80.72%（FY2026）</td><td>≥30% 且非一次性</td><td>過</td></tr><tr><td>淨利率</td><td>63.80%（FY2026）</td><td>≥10%</td><td>過</td></tr><tr><td>淨負債 / 權益</td><td>總債務 51.8 億元，淨現金，約 −0.4%</td><td>≤50%</td><td>過</td></tr><tr><td>營收增速</td><td>+256%（FY2026，約 1,332 億美元）</td><td>≥10%</td><td>過</td></tr><tr><td>現金轉化率（營業現金流 / 稅後淨利）</td><td>本批資料未含現金流量表</td><td>≥80%</td><td>待驗證</td></tr><tr><td>峰值盈利依賴度</td><td>FY2026 稅後淨利是上一輪峰值（FY2018 約 141 億）的 6.0 倍</td><td>≤2 倍</td><td>不過</td></tr></tbody></table><div class="note">ROE 以期末淨資產 1,388.7 億美元（122.35 美元 × 11.35 億股）計算，未做期初期末平均，實際會更高，屬粗算。淨負債 / 權益：總債務 51.8 億美元，公司稱幾乎無淨負債，以淨現金計約 −0.4%。峰值依賴度的歷史峰值取 FY2018 淨利約 141 億美元（公開財報），為上一輪 DRAM 上行的高點。現金轉化率一項因本批數據未含現金流量表，標待驗證，未按 0 處理。</div><div class="section"><div class="section-title">過去的那五條：數值是真的，含金量打折</div><p class='txt'>ROE 61.2% 這個數字，放在任何行業都是頂級。但它怎麼來的要看清：分子是 849.69 億美元淨利，分母是 1,388.7 億美元淨資產，<b>等於一年把淨資產賺回六成</b>。這個 ROE 不是靠週轉率或槓桿，是靠價格。同樣的產能，2023 年淨利率是負的，2026 年是 63.8%，ROE 從負到 61% 之間，產能沒變，只有售價變了。</p><p class='txt'>毛利率 80.72%、淨利率 63.80% 同理。這兩個數在 FY2026Q1 是 56.0% 和 38.4%，四個季度推上去 30 和 31 個百分點。<b>判斷一個製造業公司的毛利率能不能持續，看的不是水準，是來源。</b>降本來的毛利率會留下來，漲價來的會還回去。這一輪的來源寫在 DRAM 現貨價上，2026 年內同比漲幅接近 800%（媒體口徑）。</p><p class='txt'>淨負債這一條是真的硬。總債務 51.8 億美元，對比 1,388.7 億淨資產，債務權益比 3.7%。<b>這是七條裡唯一不隨週期變化的一條。</b>2018 年那輪頂部公司帶著債務擴產，2023 年下行時現金流緊到要削減資本支出，這一次不需要。資產負債表乾淨，意味著這輪下行不會出現償付危機，只會出現利潤下滑。這是個重要的區別，它決定了股價的底在哪。</p><p class='txt'>營收增速 +256% 是四季疊加的結果，Q1 同比 +56.65%，Q2 +196.29%，Q3 +345.72%，Q4 +379.27%。<b>增速在加速，這是週期中後段的典型形態</b>，不是早期。早期是量起來價還沒起來，中後段是價量齊飛，數字一年翻三倍。</p></div><div class="section"><div class="section-title">第六條待驗證：現金流是這輪週期唯一沒說清的事</div><p class='txt'>七條裡唯一沒法打分的是現金轉化率。淨利 849.69 億美元，營業現金流是多少，本批資料沒有。<b>這一條對記憶體公司特別關鍵，因為利潤可以在存貨和應收裡躺著。</b></p><p class='txt'>為什麼需要盯這個數。記憶體行業上行時，公司會做兩件事，一是把晶圓投片量拉滿，二是在價格還沒到頂時先把庫存建起來。兩件事都吃現金。如果淨利 850 億而營業現金流只有 500 億，說明利潤裡有 350 億變成了存貨和應收，那這部分利潤的品質要打折。反過來，如果營業現金流超過淨利，說明公司在預收貨款，<b>那這門生意的議價權比財報上看起來還強</b>。</p><p class='txt'>處理方式：不猜，標待驗證。翻 FY2026 年報（10-K），看三個數，營業現金流、資本支出、存貨餘額。<b>判據是營業現金流 / 淨利 ≥80%，資本支出 / 營業現金流 ≤50%。</b>兩條都過，第一條硬指標補上，七條變成六過一不過，結論不變但要上調倉位上限。</p></div><div class="section"><div class="section-title">第七條不過：這一條最致命，但它不改變公司，只改變價格</div><p class='txt'>峰值盈利依賴度不過，是七條裡唯一真正說話的。定義很簡單：當前淨利相對歷史正常水平的倍數。FY2026 淨利 849.69 億美元，上一輪週期峰值 FY2018 是約 141 億美元，<b>倍數 6.0</b>。門檻定在 2 倍，超過就是週期頂部特徵。</p><p class='txt'>這條為什麼不致命。它說的不是公司會倒，是利潤會回去。一家零淨負債、毛利率 80%、握 26 份長協的公司，不會因為利潤從 850 億掉到 200 億而破產。<b>但股價會，因為 10 倍 PE 的分子是 850 億。</b>利潤掉 76%，同樣的 10 倍 PE 就是 189 美元。這就是為什麼這條指標在記憶體股上比在消費股上重要十倍。</p><p class='txt'>反過來看，這條也是買點的來源。2023 年那一年，同樣一條指標是負的，淨利虧損，峰值依賴度算不出來，<b>那時候買的人拿到了 2026 年的 7 倍漲幅</b>。所以這條不是否決項，是時機項：峰值依賴度超過 4 倍不買入，掉到 1.5 倍以下開始看。現在的讀數是 6.0，<b>在禁買區，不在賣出區</b>，因為價格已經折了 37.6%。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>七條過五條，一條待驗證，一條不過。不過的那條是週期位置，不是公司品質。</b>動作：不新增，已有倉位不動。補驗證的動作明確，從 FY2026 年報（10-K，2026 年 10 月已披露）裡核經營現金流與資本支出兩個數，達標就把倉位上限從 4% 提到 8%。<b>第七條什麼時候翻過來：要麼淨利掉到 200 億美元以下（被動翻），要麼股價跌到 4 倍 PB 以下（1,388.7 億淨資產對應 489 美元）。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quality Screen — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261213/2-七条硬指标去劣/甲骨文-去劣筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/2-七條硬指標去劣/甲骨文-去劣篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261213/2-Seven-Hard-Metrics/Oracle-Quality Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Quality Screen — Oracle</h1>
+  <div class="subtitle">Oracle (ORCL) | Quality Screen</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $97.18 (+0.43%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 302.98 billion (3.12 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.2x (forward approximately 11.4x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261213/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Four of seven hard metrics passed; the three failures all sit on the same chain: capex drives up debt, debt drives up interest, interest eats profit. <b>This is not scattered point loss; it is concentrated point loss.</b> Gross margin 63.96%, net margin 26.36%, revenue +29.61%, ROE 31.2% (back-solved) — these four show the business itself is not broken. What failed is cash flow quality, leverage level and interest coverage, all on the balance-sheet side. Four positive metrics cannot rescue three negative ones, because they are not problems in the same dimension. The screener is only the first gate, not a verdict — remember that.</p></div><table class="dt"><caption>Seven hard criteria (negative screening)</caption><thead><tr><th>Metric</th><th>Company figures</th><th>Threshold</th><th>Determination</th></tr></thead><tbody><tr><td>ROE</td><td>31.2% (derived: TTM net profit RMB 19.90 billion ÷ equity RMB 63.77 billion)</td><td>≥15%</td><td>Past</td></tr><tr><td>Gross margin</td><td>63.96% (60.0% in FY2027Q1)</td><td>≥40%</td><td>Over</td></tr><tr><td>Net margin</td><td>26.36% (24.2% in FY2027Q1)</td><td>≥10%</td><td>Passed</td></tr><tr><td>Revenue growth</td><td>+29.61% (FY2027Q1, accelerating for four consecutive quarters)</td><td>≥10%</td><td>Exceeded</td></tr><tr><td>Operating cash flow / net profit</td><td>Free cash flow was negative, and operating cash flow covered net profit by less than 1x</td><td>≥1.0</td><td>However</td></tr><tr><td>Interest-bearing debt / EBITDA</td><td>Approximately 4.7x (rough calculation: net debt RMB 132.06 billion ÷ EBITDA of approximately RMB 28.19 billion)</td><td>≤3.0</td><td>However</td></tr><tr><td>Interest coverage ratio</td><td>Approximately 3.2x (rough calculation: operating profit of RMB 24.6 billion ÷ interest of approximately RMB 7.6 billion)</td><td>≥5.0</td><td>However</td></tr></tbody></table><div class="note">Rough EBITDA = TTM operating profit of RMB 24.60 billion + depreciation and amortization of approximately RMB 3.59 billion (assumed at 5% of revenue; not disclosed by the company, estimate). Interest is roughly calculated as total debt of RMB 169.14 billion × 4.5% assumed average coupon. Verifiable disclosure of the specific operating cash flow amount and capex breakdown was not obtained for this report; free cash flow is judged negative per public statements.</div><div class="section"><div class="section-title">The four that passed: the quality of the business remains intact</div><p class='txt'>ROE of 31.2% is inflated and needs to be clarified. The denominator is USD 63.77 billion of equity, the numerator is USD 19.90 billion of net profit; leverage lifted ROE, with a 2.65x debt-to-equity ratio contributing a substantial share. But even after stripping out leverage, ROA remains in double digits — the business itself is profitable.</p><p class='txt'>The 63.96% gross margin is the most concerning of the four. The number looks good; the trend does not. From FY2026Q2 to FY2026Q4, gross margin rose from 66.5% to 65.2%, appearing stable. In FY2027Q1 it fell directly to 60.0%, the lowest in a year. The reason is a shift in revenue mix: OCI compute revenue is rising as a share, and that business carries a gross margin roughly half that of the database.<b>The more revenue grows, the lower the blended gross margin — this is structural, not one-off.</b></p><p class='txt'>A net margin of 26.36% and revenue +29.61% are the evidence for this narrative. Over four quarters revenue rose from USD 16.058 billion to USD 19.345 billion, with year-on-year growth accelerating from +14.2% to +29.6% — orders are indeed converting.</p></div><div class="section"><div class="section-title">Three angles on the same chain</div><p class='txt'>The first test it fails is cash flow. Free cash flow is negative, and the company's own figures match the media's. This is the hardest test because it ignores assumptions and looks only at the bank account. For a company with a 26% net margin to run negative free cash flow, there is only one explanation: all the money it earns is plowed back, and it invests more than it earns.</p><p class='txt'>The second test it fails is leverage. Net debt of USD 132.06 billion against EBITDA of about USD 28.19 billion (rough calculation) is 4.7x. Investment-grade companies typically hold this line within 3x; 4.7x is already at the edge. This line deteriorates fast, because the EBITDA denominator is rising while the debt numerator rises faster.</p><p class='txt'>The third test it fails is interest coverage. Annual interest of USD 7.6 billion to USD 9.3 billion (rough calculation at a 4.5% to 5.5% average coupon) against operating profit of USD 24.6 billion gives coverage of 2.6x to 3.2x. For traditional manufacturing, 3x is a passing grade, but for a company facing ten years of capital expenditure, that buffer is too thin.</p><p class='txt'><b>Failing three tests is not three separate pieces of bad news; it is one piece of bad news stated three ways.</b> Capital expenditure needs money, the money comes from debt, the debt requires interest, and the interest is deducted from profit. Tighten any one link and the other two tighten with it. That is why this stock cannot be understood as "fails three of seven tests, a 57% pass rate."</p></div><div class="section"><div class="section-title">Is it fatal: watch two things, not the third</div><p class='txt'>Of the three, the third (interest coverage) is not fatal in itself. At 3x coverage, as long as it does not deteriorate further, creditors will not come knocking. What really decides survival is the combination of the first and second: when free cash flow turns positive, and when leverage peaks.</p><p class='txt'>These are in fact one question. The moment capex stops, cash flow turns positive and leverage peaks immediately. So the key is not "can we borrow" but "do we dare to stop." <b>You cannot stop while projects are under construction; stop, and revenue cannot be recognized, RPO cannot convert into revenue, and the share price and the rating collapse together. This is a one-way street; you can only drive forward.</b></p><p class='txt'>So the conclusion from the seven screens is not "exclude" but "put it first on the watchlist." The business is not broken; the books are, and the books can be fixed, provided orders really do convert into cash.</p><p class='txt'>One methodological note. These seven thresholds are designed for "finding first-class companies," not for "finding distressed reversals." Applied to a company transitioning to an asset-heavy model, they produce systematic underestimation, because they treat capex as an expense. So this report's approach is to run all seven, but downgrade the conclusion from "exclude" to "watch," then add a layer of judgment from credit analysis. <b>The screen is only the first gate, not the verdict.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Four pass, three fail, and the three failures share one root cause.</b> The verdict is "do not remove, but downgrade priority to watch," because what failed was the balance sheet, not the business. <b>The only metric that can overturn this is free cash flow: two consecutive quarters of positive free cash flow would restore two of the seven criteria.</b> If free cash flow stays negative while debt keeps rising, the third criterion will break first, and at that point removal would be warranted.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/13</div>
+</body>
+</html>

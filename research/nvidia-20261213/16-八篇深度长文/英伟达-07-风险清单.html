@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⑦ 风险清单：五个能算，一个不能算 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/16-八篇深度长文/英伟达-07-风险清单.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/16-八篇深度長文/輝達-八篇長文-7.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/16-Eight-Long-Essays/NVIDIA-Eight Essays-7.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>⑦ 风险清单：五个能算，一个不能算 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 第七篇</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>风险管理的第一步不是评估概率，是分清哪些能算、哪些不能算。<b>能算的用阈值，不能算的用仓位。</b> 英伟达有五条风险可以量化到具体数字，有一条只能靠控制暴露来应对。</p></div><table class="dt"><caption>六条风险的量化与阈值</caption><thead><tr><th>风险</th><th>量化</th><th>阈值</th><th>应对</th></tr></thead><tbody><tr><td>客户集中</td><td>前三大 44%，前五应收 70%</td><td>单一客户超 25%</td><td>跟踪客户资本开支指引</td></tr><tr><td>表外承诺</td><td>供应 2,790 亿、担保 1,085 亿</td><td>担保／净利超 1 倍</td><td>跟踪 10-Q 余额</td></tr><tr><td>披露可靠性</td><td>10-Q 延期，未给日期</td><td>出现重述或保留意见</td><td>事件止损，不看价格</td></tr><tr><td>政策管制</td><td>中国收入按零处理</td><td>扩至中东或欧洲</td><td>重估收入天花板</td></tr><tr><td>估值波动</td><td>Beta 2.32，52 周 -30.61%</td><td>跌破 125.53</td><td>仓位上限 8%</td></tr><tr><td>循环融资</td><td>据媒体约 1,020 亿美元</td><td>无法量化</td><td>只用仓位控制</td></tr></tbody></table><div class="note">表外承诺为 FY2027Q2 10-Q 口径，本季未披露。循环融资为媒体解读，公司未确认。</div><div class="section"><div class="section-title">能算的五条：给数字，给阈值</div><p class='txt'>客户集中可以算。前三大 44%，如果其中一家砍单 30%，收入影响约 4.4%。这是可以承受的。</p><p class='txt'>表外承诺可以算。担保上限 1,085 亿，一成违约是 108 亿，占净利 5%。三成违约是 325 亿，占 14%。<b>阈值设在这里，超过 14% 就得重画利润表。</b></p><p class='txt'>政策管制可以算。中国收入按零处理，已经计入了。扩到中东或欧洲，影响的是增量，不是存量。</p><p class='txt'>量化一下。如果管制扩大到中东，影响的是主权算力这一块，粗估占数据中心收入的 5% 到 10%。如果扩大到欧洲，影响翻倍。<b>这两个数字都可以承受，因为它们的基数小。真正不能承受的是管制扩大到云厂的海外节点，那等于把最大的客户切掉一块。</b></p><p class='txt'>估值波动、客户集中的第二层影响，都可以用敏感度算出来。<b>能算的风险都不可怕，因为可以提前定价。</b></p></div><div class="section"><div class="section-title">不能算的那一条：循环融资</div><p class='txt'>循环融资的规模据媒体解读约 1,020 亿美元，公司没有确认。这个数字之所以不能算，有三个原因。</p><p class='txt'>第一，分子不清楚，是承诺额还是实际发生额。第二，分母不清楚，是年度还是累计。第三，也是最关键的，你不知道这些协议里有多少是关联方，有多少是独立第三方。<b>关联方的收入在会计上要单独披露，独立第三方不需要。</b></p><p class='txt'>所以这一条只能用仓位控制。<b>算不清的东西不该赌，该限制暴露。</b>8% 的上限就是为这一条设的。</p><p class='txt'>换一个角度。循环融资的对立面不是造假，是风险转移。英伟达把设备卖给客户，客户用设备做抵押去融资，融资的钱再买设备。这个循环在需求上行时是加速器，在下行时是放大器。<b>它不改变某一年的利润，它改变利润的波动率。</b>波动率上升，估值就该下降，这是 13.7 倍的另一个解释。</p></div><div class="section"><div class="section-title">风险之间的相关性：会同时爆发</div><p class='txt'>六条风险不是独立的。客户集中和循环融资是同一条链的两端。政策管制会加速客户集中，因为中国客户退出后剩下的更少。披露可靠性一旦出问题，估值波动会被放大。</p><p class='txt'><b>真正的风险不是任何单一条，是它们同时发生。</b>2026 年 12 月 4 日到 5 日那两天，就同时发生了披露风险、估值波动、和客户信心动摇三件事。</p><p class='txt'>所以压力测试应该按组合做，不按单条做。假设 10-Q 出现重述，同时云厂下调资本开支，同时纳指回调 10%。三个同时发生时，股价会到哪里？<b>按悲观情景 80 美元算，比现价低 37%。这个数字要能承受，才谈建仓。</b></p></div><div class="section"><div class="section-title">清单的使用方法</div><p class='txt'>每月看一次，只看三项：10-Q 有没有交、担保余额有没有变、云厂资本开支指引有没有下调。</p><p class='txt'>三项都正常，不动。一项异常，减仓一半。两项异常，清仓。<b>规则写死，不临场判断，因为临场判断一定被情绪带走。</b></p><p class='txt'>这份清单的价值不在于预测风险，在于风险来的时候你不需要思考。<b>投资里最贵的成本是在恐慌中做决定。</b>这句话值一次熊市的学费。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>五条能算，一条不能算。</b>客户集中、表外承诺、政策、估值、波动都能量化到阈值，超过 14% 的担保减值就要重画利润表。循环融资算不清，只能用 8% 的仓位上限控制。<b>最该防的是六条同时爆发，压力测试按悲观 80 美元做，能承受再建仓。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

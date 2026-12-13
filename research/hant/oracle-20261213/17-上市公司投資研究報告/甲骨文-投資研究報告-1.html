@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>投資研究報告 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261213/17-上市公司投资研究报告/甲骨文-投资研究报告.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261213/17-上市公司投資研究報告/甲骨文-投資研究報告-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/17-Equity-Research-Report/Oracle-Research Report-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>投資研究報告 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 投資研究報告</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $97.18（+0.43%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3,029.8 億美元（31.2 億股） &nbsp;·&nbsp; PE(TTM) 約 15.2x（前瞻約 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261213/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>投資結論</h3><p class='txt'>甲骨文正在從一家高毛利軟體公司變成帶槓桿的 AI 基建承包商。收入在加速，FY2027Q1 營收 193.45 億、同比 +29.6%，但毛利率掉到 60.0%，自由現金流為負，總債務 1,691.4 億。<b>股價從 2025 年 9 月高點跌了約 70%，15.2 倍 TTM、11.4 倍前瞻，估值已經反映了一部分信用風險，但沒反映完。</b>評級為觀察，不建倉，等信用信號，目標價區間 64.8 到 138 美元。三個數字決定方向，評級、現金流、毛利率，其它都是解釋。</p></div><table class="dt"><caption>盈利預測（億美元）</caption><thead><tr><th>口徑</th><th>營收</th><th>同比</th><th>稅後淨利</th><th>淨利率</th><th>EPS</th><th>對應 PE</th></tr></thead><tbody><tr><td>TTM（至 FY2027Q1）</td><td>717.8</td><td>約 +22%（粗算）</td><td>187.4</td><td>26.1%</td><td>6.01</td><td>16.2x</td></tr><tr><td>FY2027E</td><td>820</td><td>+21.7%</td><td>180.4</td><td>22.0%</td><td>5.78</td><td>16.8x</td></tr><tr><td>FY2028E</td><td>1,050</td><td>+28.0%</td><td>262.5</td><td>25.0%</td><td>8.41</td><td>11.6x</td></tr></tbody></table><div class="note">FY2026 全年推算 673.6 億元 = 149.26（反推上年 Q1）+160.58+171.90+191.84。FY2027E 與 FY2028E 為本報告假設，非公司指引。EPS 按 31.2 億股計算。行情端前瞻 11.4 倍隱含 EPS 8.52，與本報告 FY2028E 的 8.41 差 1.3%。</div><table class="dt"><caption>三情境估值</caption><thead><tr><th>情境</th><th>核心假設</th><th>FY2028 EPS</th><th>目標 PE</th><th>目標價</th><th>相對現價</th></tr></thead><tbody><tr><td>悲觀</td><td>評級下調，訂單推遲一年，毛利率再降 2 個點</td><td>7.2 美元</td><td>9 倍</td><td>64.8 美元</td><td>-33.3%</td></tr><tr><td>中性</td><td>營收 +25% 上下，毛利率守住 60%，評級守住下限</td><td>8.5 美元</td><td>12 倍</td><td>102.0 美元</td><td>+5.0%</td></tr><tr><td>樂觀</td><td>訂單按計畫轉化，毛利率回 62%，資本支出 FY2028 見頂</td><td>9.2 美元</td><td>15 倍</td><td>138.0 美元</td><td>+42.0%</td></tr></tbody></table><div class="note">現價 97.18 美元（2026/12/11）。機率 25/50/25 加權目標價 101.7 美元。</div><div class="section"><div class="section-title">第一章 公司概況</div><p class='txt'>甲骨文 1977 年由賴瑞·艾里森創立，1986 年上市，總部在德州奧斯汀。三塊業務，資料庫與授權、OCI 雲端基礎設施、應用軟體（Fusion、NetSuite）。全球員工規模十幾萬人量級，客戶覆蓋幾乎所有大型企業與政府機構。</p><p class='txt'>市值 3,029.8 億美元，總股本 31.2 億股，收盤 97.18 美元。52 週區間 94.80 到 248.15 美元，距高點 -60.8%，距低點 +2.5%。Beta 1.81，派息率 31.36%，每股帳面價值 20.44 美元。</p><p class='txt'>這家公司的歷史可以分三段。1977 到 2012 年做資料庫，一家獨大。2013 到 2022 年轉雲，走得慢，被 AWS 搶了先機。2023 年之後押注 AI 算力，用 OCI 的裸金屬和 RDMA 網路接大單，兩年裡營收增速從個位數抬到接近三成。<b>四十九年三次轉型，每一次都是創辦人拍的板。</b></p></div><div class="section"><div class="section-title">第二章 行業格局</div><p class='txt'>雲端基礎設施是斷層市場。AWS、Azure、谷歌雲三家占大頭，OCI 在第四到第五的位置，份額個位數。資料庫市場反過來，Oracle 在第一梯隊，存量份額穩固，增量被開源和雲原生侵蝕。</p><p class='txt'>2025 到 2026 年出現了供給緊張窗口，AI 訓練訂單大到前三名接不完，第四名因此拿到超額訂單。這個窗口是 OCI 這輪增長的真實原因，不是技術突破。<b>窗口關上的時候，第四名會回到它本来的位置。</b></p><p class='txt'>資料庫市場的結構比雲市場穩定得多。關聯式資料庫是核心系統的標準配置，客戶一旦選定，十年不換。這塊市場增長慢，個位數，但毛利高、現金流穩。Oracle 在這裡的位置是防守方，守住了存量，守不住增量。</p><p class='txt'>兩塊市場拼在一起，就是一個「穩的守不住、快的不賺錢」的組合。這個組合的估值天花板，由快的那塊決定，因為市場按增長定價。</p><p class='txt'>供給側看電，需求側看融資。建一座千兆瓦級園區，最難的不是買 GPU，是拿電，併網排隊三到五年，變壓器交期兩年起。這個約束決定了供給擴張的速度，也決定了先拿到電和地的人有先發優勢。需求側的變化在 2026 年很清楚，越來越多的項目要靠項目融資和供應商信貸，說明自有現金不夠了。<b>電和錢，兩個瓶頸同時收緊，這是這輪週期最真實的樣子。</b></p></div><div class="section"><div class="section-title">第三章 商業模式</div><p class='txt'>三塊業務的現金流時序相反。資料庫預收，客戶先付年度支援費，現金領先利潤。OCI 預付，公司先建機房買 GPU，三到五年收回。應用按月訂閱，穩定可預測。</p><p class='txt'>這個結構決定了一件事，公司的現金流品質取決於三塊業務的占比。高毛利的資料庫占比下降，低毛利的 OCI 占比上升，綜合毛利率就會往下走。FY2027Q1 毛利率 60.0%，四季前是 66.5%，掉的就是這個結構差。</p><p class='txt'>單位經濟可以粗算。一座 AI 園區的投入裡，GPU 與網路占六到七成，土建與電力占三到四成。合約期五年，客戶付的錢要覆蓋設備折舊、電費、維運、資金成本，剩下的是毛利。設備五年後殘值接近零，所以合約的定價必須包含全週期成本。<b>定價低於「折舊加資金成本」，簽得越多虧得越多，而虧損藏在折舊裡，報表上看不出來。</b></p></div><div class="section"><div class="section-title">第四章 財務分析</div><p class='txt'>收入端沒問題。四個季度營收 160.58、171.90、191.84、193.45 億，同比 +14.2%、+21.7%、+20.6%、+29.6%，連續加速。淨利 46.79 億，淨利率 24.2%。TTM 營收 717.8 億，淨利 187.4 億。</p><p class='txt'>問題在現金流和資產負債表。自由現金流為負，總債務 1,691.4 億，現金 370.8 億，淨負債 1,320.6 億，淨債/EBITDA 約 4.7 倍（粗算），利息覆蓋 2.6 到 3.2 倍（粗算）。<b>這三個數字同時出現，說明擴張是靠債務撐的。</b></p><p class='txt'>再看利潤的品質。FY2026Q2 淨利 61.35 億高於營業利益 51.38 億，差額 9.97 億是非經營性收益，構成暫未披露。剔掉這筆，那一季的淨利率會從 38.2% 掉到 32.0%，和後面幾個季度可比。TTM 淨利 187.4 億裡含著這筆，用它算 PE 會偏低。</p><p class='txt'>費用端控制得不錯，營業利益率守在 34% 到 36% 之間，沒有隨收入擴張而惡化。這說明組織效率在提升。但費用省下來的錢補不回毛利率，因為毛利是分子，費用是一小塊分母。</p></div><div class="section"><div class="section-title">第五章 管理層與治理</div><p class='txt'>艾里森 82 歲，仍是董事長兼 CTO，持股約四成（公開口徑）。2025 年 9 月起實行雙 CEO，馬古伊爾克管 OCI，西西里亞管應用，卡茨轉任執行副董事長。這是一次有準備的交接。</p><p class='txt'>治理的弱點有三個。創始人話語權過大，董事會制衡弱。關聯交易需要持續跟蹤。激勵指標掛在營收和股價上，與債權人利益不一致。<b>資本配置的能力前二十年是 A，這兩年降到 C，分水嶺是 AI 訂單。</b></p><p class='txt'>資本配置的三段歷史值得對照。2014 到 2019 回購，股本一路減少，每股盈餘增厚，這段是 A。2020 到 2023 提高分紅，派息率穩定在三成，吸引收益型資金，這段是 B+。2024 至今舉債建 AI 資料中心，債務做到 1,691.4 億，自由現金流轉負，這段是 C。<b>同一個團隊，三段不同的成績，說明能力沒問題，約束變了。</b></p></div><div class="section"><div class="section-title">第六章 成長驅動</div><p class='txt'>三個驅動。第一，AI 訓練的算力需求，客戶排隊，產能決定收入。第二，企業上雲的存量遷移，資料庫客戶往 OCI 遷，交叉銷售。第三，AI 推理的長期需求，這塊還沒開始。</p><p class='txt'>第一個驅動的確定性最高，但天花板明確，因為模型公司就那麼幾家。第二個驅動穩定但慢。第三個驅動空間最大，但 Oracle 在這個市場沒有位置優勢。<b>三個驅動加起來的合理增速是 20% 到 30%，不是 50%。</b></p><p class='txt'>訂單的能見度是這輪增長的核心。RPO 的具體金額本報告未取得可核對披露，但媒體反覆提到的幾個大單，金額都在百億美元量級，合約期四到五年。把這些合約按年攤，能支撐未來兩三年的收入增長。問題在第三年之後，那時候要看續約和新簽。<b>所以這是一個「兩年可見、三年之後靠猜」的增長曲線。</b></p></div><div class="section"><div class="section-title">第七章 競爭分析</div><p class='txt'>最危險的對手是微軟，不是 AWS。理由是客戶重疊，微軟已經在 Oracle 的客戶機房裡跑著 Windows 和 Office，捆綁銷售很難拒絕。AWS 搶新客戶，微軟搶存量客戶，後者更致命。</p><p class='txt'>第二層威脅是開源資料庫。PostgreSQL 搶中低端市場，Oracle 守不住也不打算守，但份額會慢慢流失。第三層是 NeoCloud，同類公司搶同一批 AI 客戶，拼的是價格和交付速度。</p><p class='txt'>競爭的第二層是成本。OCI 的單位成本比 AWS 高，因為規模小、採購議價弱、機房利用率低。這個劣勢短期改不了，只能靠低價搶單。低價搶來的客戶，忠誠度低，價格一變就走。<b>所以 OCI 的客戶結構是「合約期內穩定、合約期外流動」，這跟資料庫的客戶結構完全不同。</b></p><p class='txt'>第三層是生態。AWS 有幾百個服務，Azure 有 Office 和企業軟體，OCI 的服務數量少，但夠用。對只需要算力的 AI 客戶，夠用就行。對企業客戶，不夠用就是硬傷。</p></div><div class="section"><div class="section-title">第八章 風險因素</div><p class='txt'>五條。評級下調，機率最高，已經在發生。客戶違約，機率不高但最致命。毛利率跌破 55%，中等機率。技術路線變化，低機率高殺傷。再融資失敗，低機率高殺傷。</p><p class='txt'>還有一條算不清的，債務到期結構。1,691.4 億美元裡，多少是三年內到期，平均票息多少，有沒有約束條款，公開資料沒有完整口徑。<b>這條不清楚，所有估值都帶一個未定價的尾部。</b></p><p class='txt'>風險要分近端和遠端。近端是評級，未來十二個月內可能發生，影響是融資成本和被動賣壓。遠端是技術路線和客戶結構，三到五年才顯現，影響是估值錨。</p><p class='txt'>近端風險可以量化，所以市場已經在定價。遠端風險不能量化，所以市場給了一個籠統的折價，15 倍而不是 25 倍。<b>這個折價是否足夠，取決於你怎麼看 AI 基建的十年。</b></p></div><div class="section"><div class="section-title">第九章 盈利預測</div><p class='txt'>FY2027E 營收 820 億，同比 +21.7%，淨利率 22.0%，淨利 180.4 億，EPS 5.78 美元。FY2028E 營收 1,050 億，同比 +28%，淨利率 25.0%，淨利 262.5 億，EPS 8.41 美元。</p><p class='txt'>這裡要說清一件事。行情端 11.4 倍前瞻對應 EPS 8.52 美元，反推淨利 265.9 億，這個數字對應的不是 FY2027，是 FY2028。<b>如果按 FY2027 的 180 億淨利算，當前 PE 是 16.8 倍，不是 11.4 倍。</b>兩套口徑差 5 倍市盈率，看報告時要注意。</p><p class='txt'>預測的三個關鍵假設。第一，營收增速從 29.6% 逐步回落到 20% 到 25%，因為基數變大。第二，毛利率在 60% 附近企穩，不再大幅下滑，因為 OCI 的規模效應開始出現。第三，利息支出隨債務增加而上升，一年增加 15 到 20 億美元。</p><p class='txt'>三個假設裡，第二個最不確定。如果毛利率繼續掉到 57%，FY2027 淨利會掉到 160 億以下，EPS 5.1 美元，當前 PE 變成 19 倍。<b>所以毛利率是這份預測的勝負手。</b></p></div><div class="section"><div class="section-title">第十章 估值</div><p class='txt'>三情境。悲觀 64.8 美元，對應 FY2028 EPS 7.2 美元、9 倍 PE，假設評級下調、訂單延遲。中性 102 美元，8.5 美元 EPS、12 倍。樂觀 138 美元，9.2 美元 EPS、15 倍。</p><p class='txt'>機率 25/50/25，加權目標價 101.7 美元，相對現價 +4.6%。賠率 42 比 33，1.3 比 1。<b>這個賠率對一家投資級邊緣的公司不夠，要 2 比 1 才值得動手。</b>2 比 1 對應的價格是 70 美元以下。</p><p class='txt'>估值的錨要分開定。資料庫業務按軟體給 20 到 25 倍，應用按 SaaS 給 15 到 20 倍，OCI 按基建給 8 到 12 倍。按收入占比加權，合理區間是 14 到 18 倍。現價 15.2 倍在這個區間下沿，說明市場沒有明顯錯價。</p><p class='txt'>要賺超額收益，得賭兩件事之一。一是 OCI 的估值錨從基建升到雲，那是份額和利潤率都改善的結果。二是資料庫的估值權重被市場低估，那是分拆或者獨立披露的結果。<b>兩件事都需要催化劑，現在都沒有。</b></p></div><div class="section"><div class="section-title">第十一章 投資建議</div><p class='txt'>評級觀察，不建倉。四條加倉線，90 美元以下試倉 1%，評級展望回穩加到 3%，自由現金流連續兩季轉正加到 5%，75 美元以下且無新增壞消息加到 7%。清倉線是任一家評級機構下調至投機級。</p><p class='txt'>這套規則的核心是不預測，只應對。價格到了執行，事件發生退出。<b>這檔股票現在需要的不是勇氣，是紀律。</b></p><p class='txt'>給三類投資者的建議不一樣。長線價值投資者，等 70 到 85 美元，等到信用訊號明確。趨勢交易者，等 FY2027Q2 財報的方向確認，財報後放量突破再跟。收益型投資者，2.06% 的股息率不夠補償風險，不如買投資級債券。<b>同一檔股票，三種人三種做法，前提是先認清自己是哪一種。</b></p></div><div class="section"><div class="section-title">第十二章 附錄：口徑與資料來源</div><p class='txt'>財務數據來自公司 FY2027Q1 及前三個季度披露，單位為百萬美元，正文換算為億美元。行情數據為 2026/12/11 收盤。市值 3,029.8 億美元，股本 31.2 億股由市值除以股價反算。PE 15.24 與前瞻 11.40 為行情端口徑。</p><p class='txt'>所有推算值標註反推或粗算。債務到期結構、平均票息、資本支出明細、分部收入、營業現金流絕對額均標註暫未披露，未做估算。</p><p class='txt'>本報告的局限要寫清楚。第一，分部收入沒有，所以毛利率下行的歸因只能到「結構變化」這一層，到不了具體業務。第二，債務明細沒有，所以信用分析只能做敏感性測算，做不了到期表。第三，客戶集中度沒有具體數字，所以客戶風險的量級只能定性。<b>三個缺口，都是下一份報告要補的。</b></p><p class='txt'>還有一條時間口徑。報告日 2026/12/13 是週日，價格取 12/11 收盤。FY2027Q2 財報在報告日後披露，未納入。所有判斷基於報告日及之前的信息，不含後見之明。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>觀察級，目標價區間 64.8 到 138 美元，加權 101.7 美元。</b>好生意被重資產拖住，價格反映了一半信用風險。三條觸發條件，評級展望回穩、自由現金流转正、債務/EBITDA 見頂，出現兩條上調評級。<b>任一家評級機構下調至投機級，直接放棄。</b></p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>財報精讀 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/7-财报精读/英伟达-财报精读.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/7-財報精讀/輝達-財報精讀-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/7-Earnings-Deep-Read/NVIDIA-Earnings Read-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>財報精讀 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 財報精讀</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>FY2027Q3 是三年來最漂亮的一份季報，也是最難讀的一份。營收 1,158.44 億美元、同比 +103.2%、環比 +20.4%，營業利益率升到 66.9%，稅後淨利率卻掉到 56.4%，原因是稅率從 6.3% 回到 15.8%。<b>損益表的每一行都在變好，唯一變壞的是稅後淨利率，而它跟經營無關。</b> 真正的疑點在附註裡，那份 10-Q 還沒有交出來。</p></div><table class="dt"><caption>損益表（百萬美元）</caption><thead><tr><th>項目</th><th>FY2027Q3</th><th>FY2027Q2</th><th>FY2027Q1</th><th>同比（Q3）</th></tr></thead><tbody><tr><td>營收</td><td>115,844</td><td>96,221</td><td>81,615</td><td>+103.2%</td></tr><tr><td>毛利</td><td>86,676</td><td>72,142</td><td>61,157</td><td>毛利率 74.8%</td></tr><tr><td>營業利益</td><td>77,520</td><td>63,734</td><td>53,536</td><td>+110%（粗估）</td></tr><tr><td>稅後淨利</td><td>65,287</td><td>59,688</td><td>58,321</td><td>+103%（粗估）</td></tr><tr><td>營業利益率</td><td>66.9%</td><td>66.2%</td><td>65.6%</td><td>連續三季上行</td></tr><tr><td>淨利率</td><td>56.4%</td><td>62.0%</td><td>71.5%</td><td>連續三季下行</td></tr></tbody></table><div class="note">營收同比為公司口徑 +103.21%。營業利益與淨利同比為粗算（按營收同比近似），季度表未給這兩項的同比。淨利率下滑源於稅率正常化，見下文。</div><table class="dt"><caption>資產負債與現金（百萬美元，期末口徑）</caption><thead><tr><th>專案</th><th>金額</th><th>含義</th></tr></thead><tbody><tr><td>現金及等價物</td><td>97,730</td><td>可覆蓋兩年以上的營運支出</td></tr><tr><td>總債務</td><td>38,710</td><td>債務／市值約 1.3%（粗算）</td></tr><tr><td>淨現金</td><td>約 59,000</td><td>行業裡罕見，擴產不靠借債</td></tr><tr><td>每股帳面價值</td><td>11.08 美元</td><td>P/B 約 11.5 倍（粗算）</td></tr><tr><td>ROE（TTM）</td><td>117.4%</td><td>高 ROE 來自薄權益，不是槓桿</td></tr></tbody></table><div class="note">本期營業現金流、資本支出、存貨與應收明細隨 10-Q 延期未披露，表中不含這些項目。資料來源 stockanalysis（2026/12/11）。</div><table class="dt"><caption>分部：資料中心一家獨大（百萬美元）</caption><thead><tr><th>分部</th><th>FY2027Q3</th><th>佔比</th><th>同比</th></tr></thead><tbody><tr><td>資料中心</td><td>107,600</td><td>92.9%</td><td>+110%</td></tr><tr><td>非資料中心（粗算）</td><td>8,244</td><td>7.1%</td><td>暫未披露</td></tr><tr><td>合計</td><td>115,844</td><td>100%</td><td>+103.2%</td></tr></tbody></table><div class="note">資料中心 1,076 億美元與同比 +110% 來自公司公告。非資料中心為粗算（1,158.44 減 1,076），其同比未單獨披露，環比 +14.5% 為粗算。</div><div class="section"><div class="section-title">第一層：收入結構，需求在變寬還是在變窄</div><p class='txt'>資料中心占 92.9%，比上一季的 92.5% 又高了一點。這個趨勢說明公司越來越依賴單一場景，但也說明 AI 基建的錢還在往這裡流。非資料中心 82.44 億美元，環比 +14.5%，遊戲、專業視覺化、汽車三條線都在恢復，但它們的體量已經不能影響總增速。</p><p class='txt'>真正的結構問題在客戶側。上季 10-Q 披露前三大客戶占收入 44%，前五應收占 70%。<b>客戶越集中，收入的確定性越高，可驗證性越低。</b>這是同一個硬幣的兩面。</p><p class='txt'>再看節奏。環比 +20.4%、+17.9%、+19.8%，三個季度的環比增速幾乎一模一樣。這種穩定性在一家營收千億美元的公司身上不常見，說明訂單是排產制，不是現貨制。排產制的好處是可見度高，壞處是一旦客戶砍單，收入會以同樣的節奏掉下來。</p></div><div class="section"><div class="section-title">第二層：毛利，74.8% 是這一輪的頂</div><p class='txt'>四個季度毛利率 75.0%、74.9%、75.0%、74.8%，波動不超過 0.2 個百分點。這個穩定性說明兩件事：成本端（HBM、CoWoS）的漲價被完整轉嫁，售價端沒有出現折扣。</p><p class='txt'>往上看，74.8% 已經很難再高。台積電 65.9%、博通 74.2%、美光 80.7%，輝達夾在中間。再往上走要靠軟體與服務占比提升，而這塊現在還沒成規模。<b>往下的風險更現實：如果 HBM 繼續漲價，或者機櫃級產品的組裝比例上升，毛利率會往 72% 走。</b></p><p class='txt'>成本端的具體壓力在 HBM。美光毛利率 80.7% 說明記憶體廠商現在有極強的議價權，上游漲價只能由中游吸收一部分。機櫃級產品的另一個特點是包含更多低毛利的組裝件，賣得越多，整體毛利率越容易被稀釋。這兩條是 74.8% 難以長期維持的結構原因。</p></div><div class="section"><div class="section-title">第三層：費用與利潤，營運槓桿已經用盡</div><p class='txt'>營業利益率從 65.6% 升到 66.9%，三個季度升了 1.3 個百分點。這個幅度說明費用增長慢於收入增長，營運槓桿還在釋放，但空間已經不大。一家公司的營業利益率到 66.9%，剩下的 33% 裡還要養研發、銷售、行政，再往上壓就是壓研發，那等於殺未來的護城河。</p><p class='txt'>淨利率的下跌值得單獨說。淨利低於營業利益 122.33 億美元，按 15.8% 的實際稅率算（粗算）。上一季這個差只有 40.46 億，稅率 6.3%。<b>稅率正常化吃掉了 6 個點的淨利率，這筆帳跟經營無關，但會影響所有用淨利算的估值。</b></p><p class='txt'>研發費用這一項沒有單獨披露，只能從營業利益率反推費用總額。營業利益 775.20 億美元，營收 1,158.44 億美元，費用加成本合計 382.72 億美元。毛利率 74.8% 意味著成本 291.68 億美元，剩下的 91.04 億美元就是全部營運費用（粗算）。<b>費用率 7.9%，這就是它能把營業利益率做到 66.9% 的原因。</b></p></div><div class="section"><div class="section-title">第四層：現金流與資產負債，這一層缺考</div><p class='txt'>現金 977.3 億美元，總債務 387.1 億美元，淨現金 590 億美元，債務占市值 1.3%。這一層是乾淨的，擴產不需要借錢，回購與分紅都有餘力。</p><p class='txt'>缺的是現金流量表。上一季淨利 596.88 億美元、營業現金流 241 億美元，比值 0.40。這一季的對應數字隨 10-Q 延期沒有披露。<b>沒有現金流數據，就無法判斷 653 億美元淨利裡有多少變成了現金，也就無法判斷 62.5% 的淨利率是真是假。</b></p><p class='txt'>這是四層裡唯一沒有答案的一層，也是最重要的一層。沒有它，前面三層的漂亮數字都只是半個證據。</p></div><div class="section"><div class="section-title">第五層：表外三行怎麼讀</div><p class='txt'>上季 10-Q 的三行數字：供應與產能承諾 2,790 億美元，資料中心信用擔保上限 1,085 億美元，雲端服務採購承諾 360 億美元。三個數加起來 4,235 億美元，相當於 TTM 營收的 1.17 倍。</p><p class='txt'>這三行的意思是：公司用合約把未來的產能和客戶都鎖住了。<b>鎖住的好處是收入可見，壞處是風險也鎖住了。</b>如果需求下滑，供應承諾變成存貨，信用擔保變成減值。</p><p class='txt'>本季這三行的餘額暫未披露。據媒體對 10-Q 口徑的解讀，雲端服務協議與尚未開始的資料中心租約合計約 1,020 億美元，這個數公司沒有確認，本報告不用於計算。</p><p class='txt'>怎麼給這三行定價？一個粗糙的方法是把它當成或有負債。假設供應承諾裡有一成最終賣不掉，按 74.8% 毛利率算，損失是 279 億美元的成本減記，相當於 TTM 淨利的 12%。假設信用擔保有一成違約，損失 108 億美元，占淨利 5%。<b>兩個一成同時發生，淨利要減 17%，13.7 倍就變成 16.5 倍。</b>這就是表外三行的定價方式。</p></div><div class="section"><div class="section-title">最該盯的三件事</div><p class='txt'>第一，10-Q 的提交時間與審計意見。這是唯一的硬門檻，其他都是軟資訊。</p><p class='txt'>第二，營業現金流／淨利。上一季 0.40，如果這一季回到 0.6 以上，利潤品質的問題基本解除，估值可以從 12 倍上調到 15 倍。</p><p class='txt'>第三，前五大客戶應收占比。上季 70% 量級，如果繼續上升，說明收入越來越依賴少數客戶的付款能力，這是循環融資風險的先行指標。</p><p class='txt'><b>三件事都在同一份文件裡。這也是為什麼這份報告反覆說同一句話：等 10-Q。</b></p><p class='txt'>補一個時間表。按上一季的節奏，10-Q 通常在季報後三到五週提交，本季原定 12 月上旬，現在延期且沒有新的日期。也就是說最早也要到 12 月下旬或者明年 1 月。這段時間裡，能改變判斷的新資訊只有兩條，監管審查的進展與公司給的補充說明。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>損益表是三年來最好的，現金流量表缺席。</b>營收 1,158.44 億美元同比 +103.2%，營業利益率 66.9%，毛利率 74.8%，三項都在歷史高位。淨利率掉到 56.4% 是稅率正常化，不是經營惡化。<b>判斷的關鍵只剩一件事：10-Q 裡的營業現金流、應收、存貨三項。三項健康，13.7 倍是錯殺。三項惡化，13.7 倍是合理價。中間沒有第三種答案。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

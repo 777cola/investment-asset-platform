@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>产业链全景 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/9-AI定制芯片/博通-产业链全景.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/9-AI客製化晶片/博通-產業鏈全景-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/9-AI-custom-chips/Broadcom-Industry Chain-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>产业链全景 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 产业链全景</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>AI 芯片这条链上，钱不是按投入分的，是按“换不掉的程度”分的。EDA 拿 80% 毛利，台积电拿 59%，HBM 拿 50%，设计公司拿 50% 到 75%，服务器组装拿 6%。<b>博通站在设计这一段，毛利率 74.15%，和英伟达的 74.9% 几乎一样，比下游客户自己造服务器高十倍。</b></p><p class='txt'>它的位置有个特殊性：不做通用产品，只做客户定制的芯片，所以它同时是上游代工的大客户、下游云厂的供应商。<b>两头都不是它的，但两头都绕不开它，这是链条上少见的站位。</b></p></div><table class="dt"><caption>AI 算力链的价值分布</caption><thead><tr><th>环节</th><th>代表公司</th><th>毛利率（约）</th><th>议价权</th><th>博通的位置</th></tr></thead><tbody><tr><td>EDA 与 IP</td><td>Synopsys、Cadence、Arm</td><td>80% 以上</td><td>极强，设计离不开</td><td>客户，年付授权费</td></tr><tr><td>晶圆代工</td><td>台积电、三星</td><td>59% 上下</td><td>强，先进制程只有两家</td><td>最大客户之一，3 纳米与 CoWoS 排产靠前</td></tr><tr><td>HBM 存储</td><td>SK 海力士、三星、美光</td><td>50% 上下</td><td>强，2026 年仍供不应求</td><td>客户，成本项</td></tr><tr><td>芯片设计（通用）</td><td>英伟达、AMD</td><td>74.9% / 50% 上下</td><td>极强，生态锁定</td><td>竞争关系</td></tr><tr><td>芯片设计（定制）</td><td>博通、Marvell</td><td>74.15% / 60% 上下</td><td>强，切换成本高</td><td>本报告标的</td></tr><tr><td>光模块与互联</td><td>中际旭创、Coherent</td><td>30% 上下</td><td>中，价格战常态化</td><td>客户兼合作方，联合开发光互联</td></tr><tr><td>电源与散热</td><td>台达、Vertiv</td><td>30% 上下</td><td>中</td><td>客户</td></tr><tr><td>服务器组装</td><td>鸿海、广达、纬创</td><td>6% 上下</td><td>弱，纯代工</td><td>不参与</td></tr><tr><td>云服务</td><td>谷歌、Meta、亚马逊、微软</td><td>运营利润率 30% 上下</td><td>极强，最终买单方</td><td>客户，也是最大风险源</td></tr></tbody></table><div class="note">毛利率为行业公开资料的约数，仅用于排序，不作精确引用。博通与英伟达为底稿精确值：74.15% 与 74.9%。</div><div class="section"><div class="section-title">上游：钱先被台积电和 HBM 拿走</div><p class='txt'>一颗定制 ASIC 的成本结构里，晶圆和封装占大头。3 纳米一片晶圆的价格是 5 纳米的两倍上下，CoWoS 先进封装的产能 2026 年还是紧的。HBM 更紧，2026 年初 DRAM 合约价涨了六到七成，HBM 的紧缺机构预计延续到 2027 年。</p><p class='txt'>这意味着博通的毛利率有一半是被上游决定的。它自己不做制造，晶圆涨价、封装涨价、HBM 涨价，都要往成本里塞，能不能转嫁给客户，看合同怎么签。<b>定制 ASIC 的合同通常是成本加成或者锁价，锁价的合同在上游涨价时最难受，这也是毛利率从 75.8% 掉到 72.0% 的一部分原因。</b></p><p class='txt'>上游里唯一稳赚的是 EDA。Synopsys 和 Cadence 卖的是设计工具的年费，不管芯片卖不卖得掉，钱照收。<b>这条链上最舒服的生意从来不是造芯片，是卖工具给造芯片的人。</b></p></div><div class="section"><div class="section-title">中游：博通站在哪一格</div><p class='txt'>中游分两类。一类卖通用产品，英伟达的 GPU、AMD 的 MI 系列，客户买的是现货，比的是性能和价格。另一类卖定制，博通和 Marvell，客户买的是“帮我做出来”，比的是谁能按时交付、谁的 IP 更全。</p><p class='txt'>博通在这一格里的位置很难被替代，因为它同时具备四样东西：高速 SerDes 的 IP、先进封装的设计能力、台积电的优先排产、以及二十年积累的客户关系。<b>四样凑齐的公司全球不超过两家，另一家是 Marvell，规模只有它的零头。</b></p><p class='txt'>但这一格的天花板是客户给的。定制芯片的定价权在客户手里，因为客户知道成本大概多少，也知道还有谁能做。<b>所以博通的 74% 毛利不是它自己定的，是客户算完成本之后愿意留的那部分。这是它和英伟达最大的区别。</b></p><p class='txt'>还有一个细节说明这条链的规则：博通自己不做光模块、不做电源、不做整机柜，只做芯片和设计服务。这不是能力不够，是刻意为之。<b>做得越窄，毛利越高，因为每一段都要养一支团队、一套库存、一套售后。它选择只拿走最肥的那一段，把重资产和低毛利的活留给别人。</b>这种“窄”是战略，不是局限。</p></div><div class="section"><div class="section-title">下游：客户为什么愿意付</div><p class='txt'>云厂算的账很简单。买英伟达的 GPU，一度电的算力成本是固定的，还要排队。自己做 ASIC，前期投入几亿美元，两年后量产，单位成本能降三到五成，而且不受供应限制。<b>当自研的量足够大，这笔账就算得过来，这是定制 ASIC 存在的全部理由。</b></p><p class='txt'>所以下游不是被动付钱，是主动选择。这也决定了博通的客户关系是“合作”而非“依附”，客户的议价能力天生比它强。2026 财年 Q4 的 AI 收入 223 亿美元里，绝大部分来自少数几个客户，这个集中度是链条位置带来的，不是经营失误。</p><p class='txt'>下游还有一个变化值得记。云厂的自研团队在扩，从“找博通做”到“自己主导、博通做后端”，这个分工在慢慢移动。<b>移动的速度决定博通毛利率下降的速度，这是未来三年最该盯的产业变量。</b></p></div><div class="section"><div class="section-title">周期位置：上行第三年，还没到顶</div><p class='txt'>AI 资本开支这轮从 2024 年算起，2026 年是第三年。北美四大云厂的资本开支还在上调，英伟达 FY2027Q3 营收 1,158 亿美元、同比 +103%，说明需求端没有减速的迹象。存储的超级周期也在同步，DRAM 与 NAND 的价格 2026 年都在涨。</p><p class='txt'>定制 ASIC 在这个周期里的位置更靠前一点。它的渗透率还在早期，今天 AI 算力里大部分还是通用 GPU，定制芯片占多少没有权威数字，但方向是明确的：每个大客户都想有一块自己的芯片。<b>渗透率早期加需求上行，这是最舒服的组合，也是市场愿意给 37.7 倍的原因。</b></p><p class='txt'>风险在周期的下一段。半导体没有软着陆，只有硬着陆和慢着陆。当云厂的资本开支增速从 50% 掉到 10%，定制 ASIC 的订单会先减，因为它是“可延后”的投入，GPU 是“必须买”的现货。<b>这个非对称性在估值上应该折价，现在市场给的是溢价。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>博通站在链条最肥的一段：设计环节 74.15% 的毛利率，只比英伟达低 0.7 个百分点，比代工高 15 个点，比组装高 68 个点。</b>但这个位置的议价权是客户让的，不是自己抢的。上游台积电和 HBM 在涨价，下游云厂在长本事，两头都在往中间挤。<b>周期还在上行第三年，2027 年大概率还没到顶，但增速的顶点会先于收入的顶点出现。看到 AI 订单增速掉到 30% 以下，就是该走的时候。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

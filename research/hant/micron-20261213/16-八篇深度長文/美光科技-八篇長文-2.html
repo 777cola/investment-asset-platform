@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>生意本質：賣的是資料搬運的速度 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/16-八篇深度长文/美光科技-02-生意本质.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261213/16-八篇深度長文/美光科技-八篇長文-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/16-Eight-Long-Essays/Micron Technology-Eight Essays-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>生意本質：賣的是資料搬運的速度 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 第二篇</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $756.75（+6.62%，12/11 收盤） &nbsp;·&nbsp; 市值 約 8,588.6 億美元（11.35 億股） &nbsp;·&nbsp; PE(TTM) 約 10.2x（前瞻約 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261213/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>很多人把美光理解成賣記憶體的，這個理解會誤導所有後續判斷。<b>它賣的是資料從儲存到運算單元的速度，速度用頻寬衡量，頻寬靠堆疊和距離實現。</b>HBM 之所以貴，是因為它把記憶體搬到了 GPU 旁邊。</p></div><div class="section"><div class="section-title">物理約束決定定價權</div><p class='txt'>一顆 GPU 的計算單元每秒能算多少次，早就不是瓶頸。瓶頸是資料能不能及時送到。<b>HBM 用矽通孔把八層、十二層 DRAM 垂直串起來，再用矽中介層直接連到 GPU，路徑只有幾毫米。</b>標準 DDR 走主機板，路徑幾十公分，延遲高一個數量級。</p><p class='txt'>這個物理差異決定了 HBM 不可替代。客戶不是為了效能參數買它，是為了讓昂貴的 GPU 不空轉。<b>一張加速卡缺了 HBM 就出不了貨，出不了貨的損失遠大於 HBM 漲價那部分成本。</b>這是定價權的物理基礎，比任何商業策略都硬。</p><p class='txt'>代價是它綁在 GPU 的出貨節奏上。GPU 賣得好，HBM 就缺，GPU 賣不動，HBM 就過剩。<b>所以美光的的需求曲線是輝達出貨量的函數，它自己的努力只影響份額，不影響總量。</b></p></div><div class="section"><div class="section-title">營業槓桿：營收漲 297%，利潤漲 613%</div><p class='txt'>重資產行業的成本結構是固定的。晶圓廠的折舊、廠務、人員，不管產能利用多少都要付。<b>所以收入一旦超過損益兩平點，多出來的每一塊錢幾乎全是利潤。</b></p><p class='txt'>FY2026 的數字把這個槓桿講得很清楚。營收從 Q1 的 136.43 億漲到 Q4 的 542.29 億，漲 297%。營業成本從 59.97 億漲到 71.82 億，只漲 19.8%。<b>營業利益從 61.36 億漲到 437.51 億，漲 613%。稅後淨利從 52.40 億漲到 377.01 億，漲 619%。</b></p><p class='txt'>這個槓桿是雙向的。收入下行時，成本不會跟著降，利潤掉得比收入快。<b>2023 年虧損 58 億美元，就是同一個槓桿反向運轉的結果。</b>所以這門生意的本質不是毛利率高，是毛利率的波動幅度大。</p><p class='txt'>理解了這一點，就不會問「86.8% 的毛利率能不能維持」這種問題。<b>正確的問題是「價格什麼時候轉」，因為價格一轉，槓桿會把毛利率從 86.8% 拉到 30% 以下，中間不需要任何過渡。</b></p></div><div class="section"><div class="section-title">賺來的錢存不下來</div><p class='txt'>這是記憶體產業最殘酷的一條。賺到的錢必須投回產能，不投就掉隊，投了就是下一輪過剩。<b>所以這個產業幾十年下來，累計利潤遠小於累計資本支出。</b></p><p class='txt'>FY2026 賺了 849.69 億美元，淨資產 1,388.7 億美元，派息率 0.81%。<b>錢基本都留在表內，下一步是建廠。</b>三星、SK 海力士也一樣，三家的資本支出在 2026 年都在歷史最高一檔。</p><p class='txt'>這個循環的後果是，產業永遠在過剩與短缺之間擺動，永遠不會穩定在高毛利。<b>所以對股東來說，記憶體股的正確持有方式是在週期裡做波段，而不是當成複利機器長期持有。</b></p><p class='txt'>唯一的變數是長約。如果 26 份長約真的鎖住了量和價，公司就能把一部分利潤變成可預測的現金流，那時候它才可能變成複利機器。<b>但鎖量比例沒披露，這個可能性現在只能標「待驗證」。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>這門生意賣的是速度，賺的是槓桿，存不下利潤。</b>三個特徵合起來，它是一張高賠率的週期期權，不是一台複利機器。<b>判斷它的關鍵不是毛利率多高，是價格什麼時候轉，而價格什麼時候轉取決於三家的產能決策，那是一個博弈問題，不是一個經營問題。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

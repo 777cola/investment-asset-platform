@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四大师研究 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/4-四大师深度研究/甲骨文-四大师研究.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/4-四大師深度研究/甲骨文-四大師研究-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/4-Four-Masters/Oracle-Four Masters-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>四大师研究 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 四大师研究</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>四大师合议</h3><p class='txt'>段永平会先问这门生意还是不是好生意，答案是变了。巴菲特会先说护城河，然后说杠杆，最后说看不清十年。芒格会反过来问这家公司怎么会死，答案有三条，都跟债务有关。李录会把视角拉到 AI 基建的三十年，然后指出需求真实不等于股东赚钱。<b>四个人给的结论不一样，但没人说现在是买入。</b>三情景摊开，上行 42%、下行 33%，赔率 1.3 比 1，正得不够多，中间地带最容易套人。</p></div><table class="dt"><caption>三情景估值（FY2027 口径）</caption><thead><tr><th>情景</th><th>核心假设</th><th>FY2027 EPS</th><th>目标 PE</th><th>目标价</th><th>相对现价</th></tr></thead><tbody><tr><td>悲观</td><td>评级下调一到两档，融资成本上升，AI 订单转化推迟一年，毛利率再降 2 个百分点</td><td>7.2 美元</td><td>9 倍</td><td>64.8 美元</td><td>-33.3%</td></tr><tr><td>中性</td><td>营收维持 +25% 上下，毛利率稳在 60%，利息支出吃掉一点利润，评级守住投资级下限</td><td>8.5 美元</td><td>12 倍</td><td>102.0 美元</td><td>+5.0%</td></tr><tr><td>乐观</td><td>RPO 按计划转化，毛利率回到 62%，资本开支在 FY2028 见顶，评级展望回稳</td><td>9.2 美元</td><td>15 倍</td><td>138.0 美元</td><td>+42.0%</td></tr></tbody></table><div class="note">现价 97.18 美元（2026/12/11 收盘）。前瞻 EPS 8.52 美元为行情端 11.40 倍前瞻 PE 反推，三情景 EPS 在此上下浮动。目标 PE 为报告自定，参照数据库软件 20 到 25 倍、云基建 10 到 15 倍、杠杆基建 8 到 10 倍的区间。概率假设悲观 25%、中性 50%、乐观 25%，加权目标价 101.7 美元。</div><div class="section"><div class="section-title">段永平：先问这是不是一门好生意</div><p class='txt'>段永平大概率不会从估值开始，他会先问一句，这门生意还是不是原来那门生意。数据库许可证是好生意，收租，续费率高，边际成本几乎为零，客户换不掉。这门生意他看得懂，也认。OCI 不是同一门生意，它卖的是电、机柜和交付能力，客户按小时比价，毛利被硬件和折旧压住，还要先垫几百亿美元资本开支。<b>同一家公司里装着两门生意，一门是茅台，一门是富士康，这就麻烦了。</b></p><p class='txt'>他会盯住负债。1,691 亿美元债务、1,320 亿净负债，一年利息 76 到 93 亿美元（粗算）。他的原话大意是，借钱这件事，顺的时候看不出问题，逆的时候一次就够。一家自由现金流为负还在分红 62 亿美元（粗算）的公司，在他眼里是「在做不对的事情」。他的规矩是停止做错的事，比做对的事重要。所以他会说，这公司现在最该做的不是回购也不是分红，是把资本开支的节奏放慢，先让现金流回正。</p><p class='txt'>结论上他大概会给一句「看不懂十年后的 OCI，但看得懂债务」，然后放进 too hard 那一堆。<b>不是否定公司，是否定在这个位置买入的理由。</b></p></div><div class="section"><div class="section-title">巴菲特：护城河还在，杠杆把它折价了</div><p class='txt'>巴菲特会先给护城河打分。数据库这块他认，因为他一辈子买的就是「客户换不掉」的生意，报纸、糖果、铁路、保险，本质都是这个。Oracle 的数据库装在全世界大企业的核心账务系统里，换一次要两年，这层壁垒比大多数科技公司的都硬。</p><p class='txt'>然后他会看负债，脸色会变。他一辈子反复讲同一句话，聪明人不需要杠杆，蠢人没资格用杠杆。1,691 亿美元债务对 637.7 亿权益，2.65 倍，这不是他习惯的资产负债表。他买过公用事业，BHE 的负债也很重，但那是监管保证回报的生意，现金流可预测。Oracle 的 OCI 现金流取决于几个 AI 实验室能不能付钱，这两件事不在一个风险等级上。</p><p class='txt'>他还会问一个能力圈问题：十年后 OCI 还在不在，在的话毛利是多少。这个问题现在没人答得上来。他 2011 年不买谷歌，2016 年不买亚马逊，理由都是这个。<b>他的结论大概率是「好公司，但我看不清它的资产负债表在三年后会是什么样子」，然后放下。</b></p></div><div class="section"><div class="section-title">芒格：反过来想，这家公司会怎么死</div><p class='txt'>芒格不猜涨跌，他做 inversion，先写死法。第一种，评级下调到投机级，债券利差跳 200 个基点，再融资成本从 5% 到 7%，一年利息多出 30 亿美元，净利直接砍掉一成，同时被动基金按规则卖出，股价和融资能力一起恶化。第二种，最大那个 AI 客户融资断了，RPO 还在账上，收入确认不了，资本开支已经花出去，折旧照提，毛利率和现金流双杀。第三种，技术路线变了，推理需求从超大集群转向边缘，OCI 的重资产模式变成包袱。</p><p class='txt'>三种死法有一个共同点，都是资产负债表先出问题，然后才是利润表。<b>芒格会说，这就是为什么这家公司的股价跌了 70% 还在跌，市场不是在看利润，是在看债。</b></p><p class='txt'>他还会骂一句激励机制。管理层薪酬如果挂在营收和 RPO 上，签单的人拿奖金，付钱的风险留给债权人。这种结构下，订单越多，风险越大，而签字的人不承担后果。这是他最讨厌的那类安排。</p></div><div class="section"><div class="section-title">李录：需求是真的，赢家不一定是它</div><p class='txt'>李录会把时间轴拉到三十年以上。AI 算力需求是不是真的，他的答案是真。人类历史上每一次通用技术的普及，都会带来一轮基础设施投资周期，铁路、电网、光纤，都是这么来的。这一轮的规模不比前几轮小，需求侧不用怀疑。</p><p class='txt'>但他会紧接着说第二句，基础设施周期的赢家很少是建设者。铁路修成之后，破产的铁路公司一大片，活下来的是拥有路权的少数。光纤铺完之后，Global Crossing 破产，赚钱的是后来用便宜带宽做应用的公司。<b>重资产建设期的股东回报，历史上一直不好看，因为资本开支的峰值总是出现在需求预期的峰值上，而需求落地总是慢半拍。</b></p><p class='txt'>他对 Oracle 的判断会落在两点。第一，数据库那块存量业务是真正的护城河，值钱。第二，OCI 这块是资本密集的承包商生意，值钱的是订单背后的客户信用，不是订单金额。所以他不会在信用风险出清前买，他会等，等到有人被迫卖，等到价格反映的是债而不是梦。这也是价值投资的老规矩，<b>不猜底，等确定性回来。</b></p></div><div class="section"><div class="section-title">赔率：1.3 比 1，正得不够多</div><p class='txt'>四个人的分歧不在事实，在权重。段永平和巴菲特把权重给了资产负债表，结论是不碰。芒格把权重给了死法，结论是现在买是在赌不死。李录把权重给了周期，结论是等。四个人合起来其实是一句话，<b>价格便宜了，但便宜的幅度还没有覆盖信用风险的尾部。</b></p><p class='txt'>把三情景摊开。悲观 64.8 美元，下行 33.3%。中性 102 美元，上行 5%。乐观 138 美元，上行 42%。概率按 25/50/25 加权，目标价 101.7 美元，相对现价 +4.6%。赔率是 42 比 33，1.3 比 1。</p><p class='txt'>1.3 比 1 的赔率，对一家投资级边缘、自由现金流为负、客户高度集中的公司来说，不够。要让我愿意接，赔率得做到 2 比 1 以上，也就是悲观情形得跌到 70 美元以下，或者乐观情形得看到 160 美元以上。<b>现在这个位置，是「不值钱也不贵」的中间地带，中间地带最容易套人。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>四大师合议：观察。段与巴不碰，芒格说别赌不死，李录说等出清。</b>加权目标价 101.7 美元，上行空间 4.6%，赔率 1.3 比 1，正但不够厚。<b>动作写死：70 美元以下进入击球区（赔率翻到 2 比 1 以上），或者等评级展望回稳且自由现金流转正，两者取其一。</b>在那之前，看，不动。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

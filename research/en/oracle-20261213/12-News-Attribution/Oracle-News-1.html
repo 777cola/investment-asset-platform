@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261213/12-新闻异动归因/甲骨文-新闻异动.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/12-新聞異動歸因/甲骨文-新聞異動-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261213/12-News-Attribution/Oracle-News-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>News — Oracle</h1>
+  <div class="subtitle">Oracle (ORCL) | News</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $97.18 (+0.43%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 302.98 billion (3.12 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.2x (forward approximately 11.4x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261213/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Over the past three months, news flow on this stock falls into two categories. One genuinely changes fundamentals: earnings, ratings, financing arrangements. The other is pure sentiment, headlines like "the AI bubble has burst." Separating the two makes the conclusion clear: <b>what is falling is not earnings — earnings are still accelerating — what is falling is credit pricing.</b> The share price tracks credit spreads, not profit. The financing news on 10 December drove the rebound; it addressed liquidity, not leverage. The next directional signal is the rating outlook and free cash flow, not headlines.</p></div><table class="dt"><caption>Events and share-price reactions over the past three months</caption><thead><tr><th>Time</th><th>Event</th><th>Share price reaction</th><th>Nature</th></tr></thead><tbody><tr><td>Late September</td><td>FY2027Q1 results: revenue RMB 19.35 billion, up 29.6% YoY; gross margin fell to 60.0%</td><td>Weak post-earnings</td><td>True, fundamental signal</td></tr><tr><td>October</td><td>Rating agencies flag leverage and capex concerns as the market begins pricing in credit risk</td><td>Persistent downtrend</td><td>True, credit pricing</td></tr><tr><td>November</td><td>AI infrastructure financing conditions tighten; peers correct in tandem; shares hit 52-week low of 94.80</td><td>Hits a new low</td><td>Genuine, industry-wide</td></tr><tr><td>Early December</td><td>The share price has rebounded slightly from its low of 94.80, up 2.5% from that low</td><td>Modest rebound</td><td>Sentiment recovery</td></tr><tr><td>12/10</td><td>CNBC reports Wall Street confidence recovering on roughly USD 22 billion infrastructure financing arrangement</td><td>Rebound</td><td>Solid; financing side</td></tr><tr><td>Persistent</td><td>"AI bubble" headlines recur; no direct link to the company</td><td>No consensus reaction</td><td>Noise</td></tr></tbody></table><div class="note">Daily price moves lack day-by-day data; the share-price reaction is marked only by direction and key levels. The 12/10 event is based on public reports published before the report date.</div><div class="section"><div class="section-title">The first real news: good earnings, but good in the wrong way</div><p class='txt'>FY2027Q1 in late September was the single most important event of the quarter. Revenue of RMB 19.35 billion, up 29.6% year on year, the fastest growth in four quarters — that part was good enough. But gross margin at 60.0%, down 5.2 percentage points from 65.2% the prior quarter, was the worst gross margin in four quarters.</p><p class='txt'>The market's choice at the time was to sell. The reason was not weak revenue but an unclear path for margins. <b>A combination of accelerating revenue and falling gross margin translates into "buying growth with price," and the quality of that growth deserves a discount.</b> That message was real, and it changed the market's expectations for profitability.</p></div><div class="section"><div class="section-title">Second real signal: ratings and leverage</div><p class='txt'>October's rating concerns were the main driver of this selloff. The market has begun pricing Oracle as a company with credit risk rather than one with an AI story. The tell is that its stock price has become more correlated with credit spreads and less correlated with the Nasdaq index.</p><p class='txt'>This shift matters a great deal. Oracle buyers once looked at RPO and orders; now they look at debt and interest coverage. Two languages, two valuation frameworks. <b>Under a credit-pricing framework, 15x PE is not cheap, because the denominator can be eaten away by interest at any time.</b></p></div><div class="section"><div class="section-title">The third genuine signal: financing arrangements are improving</div><p class='txt'>A December 10 CNBC report said Wall Street confidence has returned toward an infrastructure financing arrangement of about USD 22 billion, and the company is also advancing diversified funding sources. The news drove a rebound.</p><p class='txt'>Treat it calmly. The financing arrangement addresses liquidity, not leverage. Borrowing money does not mean less debt; it only defers near-term pressure. <b>The market read it as positive because the prior worry was "cannot borrow," and that worry is now removed.</b> But the next worry is "how will the borrowing be repaid," and that question remains unanswered.</p></div><div class="section"><div class="section-title">Noise: which headlines to ignore</div><p class='txt'>The first type of noise is the macro narrative of an "AI bubble." Articles of this kind appear every week and have nothing to do with Oracle's quarterly numbers; reading too many of them clouds judgment. The second type is analyst rating changes — target price cut from 200 to 120, then to 90. Such moves follow the stock price, they do not lead it.</p><p class='txt'>The third type is peer stock-price linkage. AMD falls, Nvidia falls, Oracle falls along with them — that is sector fund flow, not company fundamentals. <b>Distinguish "this stock is falling" from "this sector is falling"; the former carries far more information.</b></p><p class='txt'>One more way to look at it: volume. A high-volume decline on the day news breaks means someone is selling. A low-volume decline means no one is catching the falling knife. A high-volume rally means new money is coming in. A low-volume rebound is short covering. The past three months have looked more like the latter two, indicating wide disagreement and no consensus yet.</p></div><div class="section"><div class="section-title">Add a note: two peaks, two drawdowns</div><p class='txt'>One date-basis issue is easy to confuse and worth clarifying. The materials show both "-60.8% from the 52-week high" and "down about 70% from the September 2025 high." Both figures are correct; the reference points differ. The 52-week window runs from 2025/12/13 to 2026/12/11, with a high of USD 248.15 within the window. The September 2025 high falls outside the window; backing out from -70% implies roughly USD 324. <b>So the stock fell in one wave first, then fell in a second wave in 2026, and only the two combined produce the -70%.</b></p><p class='txt'>This distinction matters for judgment. Looking only at the 52 weeks, a 60% decline already looks deep. Looking at two years, it is clear this was a fifteen-month one-way decline with no meaningful rebound in between. The signature of such a move is that every rebound fails, with trapped positions stacking layer upon layer. <b>A bottom takes time to form and will not arrive in one step.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Three-month event attribution: fundamentals are fine; credit is being repriced.</b> Earnings were good and financing is improving, but leverage is unchanged and gross margin is falling. <b>The key next step is not the news flow but two numbers: the rating outlook and free cash flow.</b> News can only explain the past three months of volatility, not the direction of the next three.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/13</div>
+</body>
+</html>

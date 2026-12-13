@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第八篇：决策框架 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/16-八篇深度长文/博通-08-决策框架.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/16-八篇深度長文/博通-八篇長文-8.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/16-Eight-Long-Essays/Broadcom-Eight Essays-8.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>第八篇：决策框架 — 博通</h1>
+  <div class="subtitle">什么价格买，什么信号卖</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>前面七篇都在讲这家公司是什么，这一篇讲怎么办。答案分三块：什么价格买，什么信号卖，买多少。<b>三块都用可验证的数字写死，不留“看情况”这种余地。</b>因为到了真要下单的时候，模糊的判断一定被情绪替代。</p></div><div class="section"><div class="section-title">什么价格买</div><p class='txt'>三个价格锚。290 美元，对应 FY2027 中性 EPS 15.17 美元的 19 倍，也是 52 周低点 291.53 附近的位置。这个价格买，中性情形上行 36%，悲观情形下行 18%，赔率 1 比 2，可以做。</p><p class='txt'>310 到 340 美元，对应 20 到 22 倍，赔率大概 1 比 0.6，只能小仓位试。350.80 美元的现价，对应 23 倍，赔率 1 比 0.39，不值得动手。<b>三个价格锚之间没有模糊地带，每一档对应一个明确的仓位。</b></p><p class='txt'>还有一条非价格的路：FY2027 前两季验证通过，AI 收入 280 亿以上、毛利率 70% 以上，那时候即使股价没跌，也可以加仓，因为乐观情形变成了中性情形。<b>这条路比等价格更靠谱，因为它验证的是公司，不是市场情绪。</b></p></div><div class="section"><div class="section-title">什么信号卖</div><p class='txt'>卖出信号分两类，基本面和技术面。基本面三条：单季毛利率跌破 68%，AI 收入连续两季环比不增，有客户公开宣布分单。三条里任何一条触发，减仓一半，两条触发清仓。<b>这三条都不需要预测，财报出来就知道。</b></p><p class='txt'>技术面一条：跌破 260 美元。这个价格在 52 周低点下方 11%，是最后一道闸，只在基本面没坏但市场整体崩的时候用。<b>技术面止损的意义不是判断公司，是防止自己在恐慌里做决定。</b></p><p class='txt'>还有一条隐性的卖出理由：估值到了一个荒谬的位置。如果股价涨到 550 美元以上，对应 FY2027 中性 EPS 36 倍，那就是市场在给 2029 年的预期定价，那时候不管基本面多好，都该减。<b>好公司也会贵到不能持有，这不是矛盾。</b></p></div><div class="section"><div class="section-title">买多少：仓位与相关性</div><p class='txt'>仓位按价格分档：现价 0 到 2%，290 到 310 美元 3% 到 5%，250 到 290 美元 5% 到 7%，验证通过 7% 到 8%。<b>每一档都对应一个赔率，不是对应一个信心。</b></p><p class='txt'>相关性这一条容易被忽略。博通和英伟达的日收益率相关系数在 0.8 附近，同时持有等于同一个赌注下两次。所以两条腿合计不超过 15%，博通自己最多 8%。<b>如果组合里已经有 8% 的英伟达，博通就只配 4%。</b></p><p class='txt'>最后一条纪律。写下这份框架的日期是 2026 年 12 月 13 日，股价 350.80 美元。三个月后回头看，如果股价涨到 400，框架说不动手，那就不动手。如果跌到 270，框架说加到 5%，那就加。<b>框架的价值不在于它一定对，在于它在你慌的时候还在。</b></p></div><div class="section"><div class="section-title">框架什么时候失效</div><p class='txt'>任何决策框架都有失效条件，写清楚比装作没有更诚实。这套框架基于三个前提：AI 资本开支还在上行，博通仍是定制 ASIC 的主要供应商，估值中枢在 20 到 30 倍。</p><p class='txt'>第一个前提失效的信号是云厂资本开支指引下修。第二个前提失效的信号是客户公开分单或者博通丢掉一个大项目。第三个前提失效的信号是市场整体估值中枢上移或者下移，比如利率大幅下行，全市场的倍数都会抬升，那时候 30 倍可能变成便宜。<b>三个前提任何一个变了，框架里的价格锚都要重算。</b></p><p class='txt'>重算的方法不复杂：把 FY2027 EPS 的假设换掉，乘一个新的合理倍数。<b>真正难的不是算法，是在前提变化的时候承认自己错了，而不是调整参数让结论保持不动。</b>这是投资里最常见的一种自欺。</p><p class='txt'>所以这份框架的最后一条是：每季度财报后重读一遍，问三个问题。前提变了吗，价格锚变了吗，仓位该变吗。<b>三个问题里第一个最重要，因为它决定后两个。多数人只问第三个，所以永远在追涨杀跌。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>三个价格锚：290 美元对应 19 倍可以做，310 到 340 美元只能小仓试，350.80 美元不动手。</b>卖出三条基本面信号（毛利率 68%、AI 收入环比、客户分单）加一条技术闸（260 美元）。<b>仓位按价格分档，与英伟达合计不超过 15%。框架写死，是为了在情绪来的时候还有东西可依。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

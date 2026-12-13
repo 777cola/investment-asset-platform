@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 7: Risk checklist — Broadcom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/16-八篇深度长文/博通-07-风险清单.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/16-八篇深度長文/博通-八篇長文-7.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/broadcom-20261213/16-Eight-Long-Essays/Broadcom-Eight Essays-7.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Chapter 7: Risk checklist — Broadcom</h1>
+  <div class="subtitle">Five risks, only one of which takes effect today</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $350.80 (+8.72%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 1.67 trillion (4.76 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 37.7x (forward approximately 17.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/broadcom-20261213/00-Broadcom-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Risks must be ranked; an unranked list is no list at all. Of the five risks, customer concentration is the most likely to occur, gross margin decline the most certain to occur, leverage the least urgent, valuation the most expensive, and technology roadmap the most uncertain. <b>But only one is in effect today: valuation. The other four may only materialize over the next three to five years.</b></p></div><div class="section"><div class="section-title">Five risks, in chronological order</div><p class='txt'>Effective today: valuation. At 37.7x TTM, with growth set to fall from 97% to 40%, that combination is expensive in any market. The share price has already expressed this once with a -27.2% decline, and will express it again.</p><p class='txt'>Effective every quarter: gross margin. From 75.8% to 72.0%, the direction is clear. A drop to 70% is the floor from mix effects; a break below 68% is a pricing-power problem. This risk needs no waiting — the next earnings report will show it.</p><p class='txt'>Effective over three to five years: customer concentration and order splitting. Six tenths of revenue comes from a handful of customers, those customers' in-house teams are growing, and second suppliers are waiting for an opening. <b>This risk is the most likely to materialize and the hardest to observe, because it comes with no announcement.</b></p><p class='txt'>Event-dependent: leverage. USD 28.6 billion in net debt is not the problem; the size of the next acquisition is. If it is in the USD 100 billion range, net debt jumps to USD 80 billion and the valuation logic changes. The last item is the technology roadmap: should the architecture of AI compute change fundamentally, demand for custom ASICs would disappear. Low probability, largest impact.</p></div><div class="section"><div class="section-title">Why it is the most expensive of the valuation lines</div><p class='txt'>Taken together, the four business risks affect profit gradually. Gross margin falls from 72% to 68%, net profit drops by more than RMB 6 billion, and EPS falls by USD 1.3. Lose one customer and revenue drops by a tenth. None of this is fatal.</p><p class='txt'>Valuation risk is different: it is a cliff edge. From 37.7x to 20x, the share price falls 47%, and it happens within a year. No business deterioration is needed, only a change in one market assumption. <b>And market assumptions do change, especially when growth falls from 97% to 40%.</b></p><p class='txt'>So the way to use this risk list is: business risk determines whether to hold for the long term; valuation risk determines when to buy. <b>Handle the two separately, and you will not sell a good company when the share price falls, nor mistake expensive for cheap when it rises.</b></p></div><div class="section"><div class="section-title">Monitoring framework: three tracks</div><p class='txt'>The first line is earnings, once a quarter. Watch three numbers: AI semiconductor revenue, quarterly gross margin, operating expenses. <b>The threshold for AI revenue is USD 28 billion, the threshold for gross margin is 70%, and the threshold for expenses is USD 6.3 billion. All three numbers are in the quarterly report; no forecasting needed.</b></p><p class='txt'>The second line is the supply chain, once a month. Watch TSMC's advanced-node wafer scheduling, CoWoS capacity, and HBM pricing. These three determine whether Broadcom can deliver, and also determine its costs.</p><p class='txt'>The third line is customers, once a quarter. Watch cloud providers' capex guidance, the hiring scale of in-house chip teams, and any news of second suppliers. <b>This line is the blurriest but the earliest; it gives signals six to twelve months ahead of earnings.</b></p></div><div class="section"><div class="section-title">Article 6 risk: goodwill and accounting</div><p class='txt'>The first five risks are all business-level. One more sits at the accounting level and is easily overlooked. Six major acquisitions over twenty years have left goodwill and intangibles as a large share of the balance sheet; book net assets are only USD 112 billion (rough estimate), implying a P/B of 14.9x.</p><p class='txt'>Goodwill avoids impairment only so long as "the acquired business's cash flow meets expectations." CA and Symantec both met expectations, and VMware currently does too. But if VMware's customer churn accelerates, goodwill impairment would be triggered — a non-cash loss of several billion to over ten billion USD. <b>It does not affect cash flow, but it does affect reported profit and net assets, and therefore valuations anchored on P/B or ROE.</b></p><p class='txt'>This risk has a low probability, because goodwill impairment typically occurs three to five years after an acquisition; VMware was bought in 2023, putting the window at 2026 to 2028. The impact is moderate: a single impairment would not change the company's earning power, but it would make the reported results look ugly for a quarter. <b>For long-term investors this is noise; for short-term traders it is a signal.</b></p><p class='txt'>So the complete risk list has six items, not five. The first five are business-level; the sixth is accounting-level. Of the six, only one can truly wound the company — customer disaggregation; the other five are valuation-level fluctuations. <b>Distinguishing "damage to the business" from "damage to the share price" is the greatest value of this list.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Five risks; only valuation bites today.</b> Gross margin is visible quarterly, customer concentration plays out over three to five years, leverage hinges on the next acquisition, and the technology roadmap is low-probability, high-impact.<b> Track three lines: financials (AI revenue RMB 28 billion, gross margin 70%, expenses RMB 6.3 billion), supply chain (TSMC wafer starts and HBM pricing), customers (capex and hiring). Financials are the most accurate but the latest; customers are the earliest but the fuzziest.</b></p></div>
+</div>
+<div class="footer">Broadcom (AVGO) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>观点合成：四个人在同一份财报上看到了四件事 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261213/8-财报团队解读/美光科技-观点合成.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/8-財報團隊解讀/美光科技-財報團隊解讀-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/8-Earnings-Team-Read/Micron Technology-Earnings Team-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>观点合成：四个人在同一份财报上看到了四件事 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 四篇精读的交叉验证</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $756.75（+6.62%，12/11 收盘） &nbsp;·&nbsp; 市值 约 8,588.6 亿美元（11.35 亿股） &nbsp;·&nbsp; PE(TTM) 约 10.2x（前瞻约 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261213/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四个人读同一份财报，看到的东西不一样。段永平看到周期振幅，巴菲特看到资产负债表，芒格看到三处异常，李录看到产业传导。<b>四篇拼起来，正好覆盖一份财报能提供的全部信息，也暴露了它提供不了的那部分。</b></p></div><table class="dt"><caption>四篇精读的核心读数</caption><thead><tr><th>视角</th><th>最看重的一张表或一个数</th><th>结论</th><th>对 757 美元的态度</th></tr></thead><tbody><tr><td>段永平</td><td>好时候 850 亿 vs 坏时候亏 58 亿</td><td>生意及格，价格不对</td><td>等 500 美元以下</td></tr><tr><td>巴菲特</td><td>净资产 1,388.7 亿、PB 6.19x</td><td>好公司坏价格</td><td>等 PB 3 倍以下</td></tr><tr><td>芒格</td><td>毛利率 86.8% 无先例</td><td>周期顶的典型形态</td><td>不参与</td></tr><tr><td>李录</td><td>HBM 挤占产能的传导链</td><td>窗口两年，置信度七成</td><td>2%–3% 小仓位</td></tr></tbody></table><div class="note">本表为四篇精读的归纳，非新增分析。数据口径与前四页一致。</div><div class="section"><div class="section-title">共识：利润是真的，可持续性是假的</div><p class='txt'>四个人在一点上完全一致，这份财报的利润是真的。没有一次性项目，没有税务操纵，没有渠道压货，有效税率四季稳定，成本几乎没动。<b>850 亿美元净利是实打实的经营所得。</b></p><p class='txt'>四个人在第二点上也不约而同，这份利润不可持续。段永平用 2023 年的亏损做对照，巴菲特用正常化净利率 25% 到 30% 做折价，芒格用 86.8% 没有先例做判断，李录用两年窗口做限定。<b>四种方法，一个结论。</b></p><p class='txt'>所以真正的分歧不在利润真假，在给多少倍。<b>这个分歧的本质是，长协把周期熨平了多少。四个人都没有答案，因为锁量比例没披露。</b></p></div><div class="section"><div class="section-title">分歧：PB 和 PE 该信哪个</div><p class='txt'>巴菲特信 PB，6.19 倍太贵。段永平也信 PB，但他说等账面价值涨上来。芒格和李录信 PE，10.18 倍在合理区间。<b>这个分歧看起来是方法之争，其实是时间尺度之争。</b></p><p class='txt'>PB 是静态的，它用今天的账面价值衡量今天的股价，适合判断“如果明天周期结束，我亏多少”。<b>按这个口径，1,388.7 亿净资产撑 8,588.6 亿市值，跌到 3 倍 PB 就是 367 美元，下行 51%。</b></p><p class='txt'>PE 是动态的，它用明年的盈利衡量今天的股价，适合判断“如果好日子还有两年，我赚多少”。<b>按这个口径，2027 年净利如果还有 1,500 亿，EPS 132 美元，757 美元是 5.7 倍，上行 40%。</b></p><p class='txt'>两个口径都对，因为它们回答不同的问题。<b>我的处理是把两个口径都摆出来，让读者自己选时间尺度。持有两年看 PE，持有五年看 PB。这句话是这份合成的全部结论。</b></p></div><div class="section"><div class="section-title">还缺什么：三个数决定这份财报的最终评价</div><p class='txt'>第一，长协的锁量比例。公司说 2027 年 HBM 大部分供应已签约，大部分是 60% 还是 85%，差别巨大。<b>这个数决定 2027 年的收入底，也决定 8 倍还是 10 倍。</b></p><p class='txt'>第二，经营现金流。净利 850 亿，现金转化率是 80% 还是 40%，决定利润的成色。<b>这个数在 FY2026 年报里，十成会披露。</b></p><p class='txt'>第三，资本开支。2026 年投了多少，2027 年计划投多少，决定 2028 年的供给。<b>这个数在 10-K 的现金流量表里，也在管理层的指引里。</b></p><p class='txt'>三个数都不在季报里，都在年报里。<b>所以这份合成的最终建议是，等年报。年报出来之前，任何加减仓都是在赌三个未知数。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>四个人一个共识，利润真、不可持续。一个分歧，PB 说贵、PE 说便宜，本质是时间尺度。</b>三个未知数决定最终评价，长协锁量、经营现金流、资本开支，全在年报里。<b>结论，持有不加，等年报。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

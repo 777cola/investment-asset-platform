@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>风险分析：五条能算，一条算不清 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/5-四角色并行分析/甲骨文-风险分析.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/5-四角色並行分析/甲骨文-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/5-Four-Role-Analysis/Oracle-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>风险分析：五条能算，一条算不清 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 五条能算量级，一条算不清</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>风险要写成可以被证伪的句子，不然就是情绪。五条能算量级，一条算不清。算不清的那一条恰好最要命，就是债务到期结构和再融资条件。<b>这条不清楚，其他四条的量级都只能算参考。</b></p></div><table class="dt"><caption>风险清单</caption><thead><tr><th>风险</th><th>量级 / 触发条件</th><th>可观察指标</th></tr></thead><tbody><tr><td>信用评级下调</td><td>利息多 20 到 30 亿美元一年，被动资金卖出</td><td>评级展望、CDS 利差</td></tr><tr><td>客户集中</td><td>单一客户贡献过高，一家出问题全盘受影响</td><td>RPO 集中度、客户融资新闻</td></tr><tr><td>毛利率下滑</td><td>每掉 1 个百分点，年少赚约 7 亿美元（粗算）</td><td>季报毛利率</td></tr><tr><td>折旧拐点</td><td>资本开支转固后折旧上升，压利润</td><td>折旧占营收比</td></tr><tr><td>技术路线</td><td>推理分散化，重资产模式变包袱</td><td>推理负载的部署位置</td></tr><tr><td>到期结构（算不清）</td><td>短债集中到期，再融资成本翻倍</td><td>年报附注、发债公告</td></tr></tbody></table><div class="note">毛利率敏感性 = TTM 营收 717.77 亿 × 1%。信用利差影响为假设参数下的粗算。</div><div class="section"><div class="section-title">信用风险：这是主线</div><p class='txt'>1,691.4 亿美元债务，370.8 亿现金，净负债 1,320.6 亿。按 EBITDA 约 281.9 亿（粗算）算，4.7 倍。投资级公司的舒适区在 3 倍以内，4.7 倍已经在边缘线上站着。</p><p class='txt'>评级逼近垃圾级这件事，市场已经说了半年。真正的问题不是降不降，是降了以后会发生什么。指数基金按规则卖出，养老金按章程减持，融资成本从 5% 跳到 7%。<b>对一个每年要再融资几百亿的公司，200 个基点就是十几亿美元的真金白银。</b></p></div><div class="section"><div class="section-title">客户集中：一个名字的重量</div><p class='txt'>OCI 的 AI 订单集中在少数客户手里，媒体反复提的是 OpenAI 一类的大单。这种结构在上行期是优势，签一单顶十单。在下行期是死穴，一家客户的融资出问题，整条收入曲线就断。</p><p class='txt'>更麻烦的是信息不对称。上市公司要披露客户集中度，但不会披露客户的现金流。投资者能看到合同金额，看不到对手方账上有多少钱。<b>这是这份报告里唯一一条无法用公开数据量化的风险。</b></p></div><div class="section"><div class="section-title">被高估的风险：三条</div><p class='txt'>第一条，AI 需求见顶。这条被高估了，训练和推理的需求都还在涨，订单排期没有缩短。第二条，技术替代数据库。这条也被高估了，核心系统的替换周期以十年计。第三条，管理层能力。这条更被高估，交付执行力在过去八个季度里反复被证明。</p><p class='txt'>真正被低估的是资本配置的优先级。自由现金流为负还在分红，这件事的含义不是「对股东好」，是「不愿意承认扩张期该省着花」。<b>一家公司在最需要现金的时候选择把钱分出去，这是治理问题，不是财务问题。</b></p></div><div class="section"><div class="section-title">时间错配：四个尺度不一样长</div><p class='txt'>所有风险最后都指向一个词，错配。债务的期限是三到十年，GPU 的经济寿命是五到六年，客户合同是四到五年，收入确认是按月。四个时间尺度不一样长，任何一环断掉，后面的都要重算。</p><p class='txt'>最脆弱的那一刻不是现在，是第一批大合同到期的时候。合同到期前，客户有动力续，因为迁移成本高。合同到期那一刻，客户可以重新谈价，也可以走。那时候如果市场上算力过剩，续约价格会掉三成，而债务还在。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>风险判断：可控但不可测。可控是说量级都能算，最坏情况不是破产，是估值长期被压。<b>不可测是说 1,691 亿债务的到期结构没公开，这条不清楚，任何仓位都是在赌。</b></p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

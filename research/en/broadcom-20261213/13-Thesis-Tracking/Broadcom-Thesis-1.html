@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thesis — Broadcom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/13-持仓论文追踪/博通-论文追踪.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/13-持倉論文追蹤/博通-論文追蹤-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/broadcom-20261213/13-Thesis-Tracking/Broadcom-Thesis-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Thesis — Broadcom</h1>
+  <div class="subtitle">Broadcom (AVGO) | Thesis</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $350.80 (+8.72%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 1.67 trillion (4.76 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 37.7x (forward approximately 17.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/broadcom-20261213/00-Broadcom-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Six core assumptions: two hold, one is on the edge, and three lack data or have not improved. The firmest is that "AI demand exceeds supply" — the company itself raised its FY2027 target to USD 125 billion, and Hock Tan said customer compute demand still exceeds Broadcom's supply capacity. <b>The softest is that "customers will not split orders" — there is no public evidence for this, only observation.</b></p><p class='txt'>The purpose of this tracking table is not to reassure ourselves, but to write in advance "under what circumstances I am wrong." If any one of the four falsification conditions triggers, the thesis is void, regardless of the share price at the time.</p></div><table class="dt"><caption>Core Assumption Tracker (2026/12/13)</caption><thead><tr><th>Core assumptions</th><th>Current evidence</th><th>Validation metrics</th><th>Status</th></tr></thead><tbody><tr><td>AI custom chip demand exceeds supply</td><td>FY2027 AI target raised to USD 125 billion, 40% above the Q4 annualized USD 89.2 billion; CEO says demand exceeds supply capacity</td><td>Is quarterly AI semiconductor revenue ≥ USD 28 billion</td><td>Established, pending verification</td></tr><tr><td>Non-AI business no longer losing momentum</td><td>Q4 non-AI revenue was USD 13.142 billion, up 13.8% year on year — still growing, but only a fraction of AI's growth rate</td><td>Is non-AI revenue YoY ≥0</td><td>Established, on the weak side</td></tr><tr><td>Gross margin holds at 70%</td><td>Q4 alone 72.0%, full year 74.15%, declining across the four quarters from 75.8% to 72.0%</td><td>Is the single-quarter gross margin ≥70%</td><td>Edge, watch</td></tr><tr><td>VMware has stable cash flow</td><td>Software is a cash cow in the tens of USD billions, sustaining a 42.68% net margin, but no public data exists on customer retention</td><td>Software revenue growth and renewal rate</td><td>No data</td></tr><tr><td>Net debt declined</td><td>Net debt USD 28.6 billion, debt at 1.26x net profit, one-year dividend USD 14.06 billion (rough estimate)</td><td>Is the absolute amount of net debt declining quarter by quarter?</td><td>Not improved</td></tr><tr><td>Customers do not allocate orders to a second supplier</td><td>No public evidence yet; Marvell still taking on small projects</td><td>Customer in-house team size, second-supplier award news</td><td>No data available</td></tr></tbody></table><div class="note">Status is defined by this report and falls into four tiers: confirmed, marginal, not improved, no data. Monetary amounts are in USD.</div><div class="section"><div class="section-title">Why put AI demand first?</div><p class='txt'>The entire thesis rests on a single pillar: customers' custom-chip demand is still growing, and Broadcom is the only supplier that can absorb it. The FY2027 target of USD 125 billion is the quantified expression of this pillar. If it fails, the other five pillars do not matter, because AI semiconductors account for 62.9% of quarterly revenue; if that stops, the company's growth rate drops from 97% to below 10%.</p><p class='txt'>The evidence for this assumption is now sufficient. The December 9 earnings release raised the target from its prior level to USD 125 billion, with Q4 AI revenue of USD 22.3 billion, up 245% year on year, and no sign of customers cutting orders. Management said on the call that compute demand from frontier-model customers still exceeds Broadcom's supply capacity.<b>Insufficient supply and insufficient demand are two entirely different businesses: the former requires capacity expansion, the latter requires price cuts, and this is clearly the former.</b></p><p class='txt'>The verification method is fixed: in the March 2027 quarterly report, AI semiconductor revenue must reach at least USD 28 billion. USD 125 billion divided by four is USD 31.25 billion; accounting for the first-half/second-half ramp, Q1 needs USD 28 billion to be on track.<b>If Q1 comes in at only USD 24 billion, the full-year target would have to be made up in Q3 and Q4, and capacity ramps have physical limits, so the target should be cut at that point.</b></p></div><div class="section"><div class="section-title">Three assumptions that fall short: gross margin, software, leverage</div><p class='txt'>Gross margin is the line to watch most closely. The four quarters came in at 75.8%, 76.1%, 74.2% and 72.0% — a very straight trend. The cause is the AI custom chip mix rising from just over 30% to 62.9%; structural dilution is inevitable. At 72.0%, the margin sits only two points from 70%, and at the current slope it will reach that level within two quarters. <b>My call is that it settles at 70% to 71% in 2027, as scale effects and yield improvements offset part of the decline, but the probability of breaking below 70% is real.</b></p><p class='txt'>VMware is a "no data" item. The filings disclose only combined software revenue — no customer count, no renewal rate, no churn rate. Public reports include customer complaints about price increases, litigation and regulatory inquiries, but none are quantified. <b>This assumption cannot be verified and can only be substituted with indirect indicators: software revenue growth. If it falls from double digits to single digits, the growth bought by price increases has been exhausted.</b></p><p class='txt'>Leverage is "unimproved." Net debt of USD 28.6 billion against USD 45.466 billion of annual earnings could in theory be repaid in two years, but the company is simultaneously paying USD 14.06 billion in dividends and buybacks and has a habit of acquisitions. Net debt therefore will not fall quickly; it will sit between USD 20 billion and USD 30 billion for a long time. <b>This does not constitute a risk, but it limits the company's room to act in the next cycle.</b></p></div><div class="section"><div class="section-title">Falsification conditions and monitoring calendar</div><p class='txt'>Four falsification conditions; any one triggering means the thesis must be rewritten. First, AI semiconductor revenue fails to grow sequentially for two consecutive quarters — this matters more than year-on-year, which flatters on base effects. Second, quarterly gross margin falls below 68%, confirming structural deterioration. Third, a customer publicly announces the introduction of a second supplier, or takes design leadership back in-house. Fourth, net debt exceeds USD 35 billion while free cash flow declines, indicating debt is funding the dividend.</p><p class='txt'>The watch calendar follows fiscal quarters. March 2027: FY2027Q1, focus on AI revenue of 28 billion and gross margin of 70%. June 2027: Q2, focus on AI revenue of 32 billion and whether non-AI turns negative. September 2027: Q3, focus on progress toward the full-year 125 billion target. December 2027: Q4 and the FY2028 target — only then will it be clear whether this cycle is still intact. <b>Four windows, three months apart; in the gaps between them, watch the supply chain, not the share price.</b></p><p class='txt'>One final discipline: when a falsification condition triggers, do not ask "how much has it fallen" — ask only "does the thesis still hold." <b>Once these two questions blur together in your mind, you start finding reasons for your losses, and that is where large losses begin.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Six assumptions: one is the lifeline (AI demand exceeds supply), three are on the edge (gross margin, software, leverage), and one lacks data (customer allocation).</b> The thesis currently holds at roughly 70%, enough to support "Hold", not enough to support "Add". <b>The next decision point is FY2027Q1 in March 2027: AI revenue of USD 28 billion and gross margin of 70%. If both clear, upgrade to the Buy zone; if one clears, keep watching; if neither clears, trim.</b></p></div>
+</div>
+<div class="footer">Broadcom (AVGO) · 2026/12/13</div>
+</body>
+</html>

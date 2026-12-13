@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商业分析（段永平视角） — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261213/5-四角色并行分析/美光科技-商业分析-段永平.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/5-四角色並行分析/美光科技-四角色-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/5-Four-Role-Analysis/Micron Technology-Four Roles-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>商业分析（段永平视角） — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 谁付钱、为什么付、还能付多久</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $756.75（+6.62%，12/11 收盘） &nbsp;·&nbsp; 市值 约 8,588.6 亿美元（11.35 亿股） &nbsp;·&nbsp; PE(TTM) 约 10.2x（前瞻约 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261213/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这门生意的本质是卖带宽，不是卖容量。一颗 HBM 卖得比同面积的标准 DRAM 贵几倍，贵在它把数据搬到 GPU 门口的速度。付钱的人因此分成两个世界，<b>一个是被认证锁住的定制世界，一个是被现货价推着走的标准世界。</b>前者 2027 年的大部分量已经签掉了，后者正在经历接近 800% 的现货涨幅。</p></div><table class="dt"><caption>三类客户与议价能力</caption><thead><tr><th>客户圈</th><th>产品</th><th>定价机制</th><th>议价权</th><th>2027 可见度</th></tr></thead><tbody><tr><td>AI 加速卡厂（英伟达为主，AMD 次之）</td><td>HBM</td><td>联合认证 + 长协锁量锁价</td><td>强：认证一年半，换供应商要重排</td><td>高：2027 大部分供应已签约</td></tr><tr><td>服务器与手机 OEM、云厂</td><td>标准 DRAM、LPDDR5</td><td>季度合约 + 现货</td><td>中：三家寡头，但产品可互换</td><td>低：随行就市</td></tr><tr><td>SSD 与企业级存储客户</td><td>NAND</td><td>现货为主</td><td>弱：四家以上竞争，价格弹性大</td><td>低：最像大宗商品</td></tr></tbody></table><div class="note">客户圈划分为定性判断，公司未在本次披露中给出 HBM、DRAM、NAND 的分部收入与客户集中度。定价机制依据公司电话会议口径（26 份长协、2027 年 HBM 大部分供应已签约、价格同比大幅上涨）。</div><div class="section"><div class="section-title">谁付钱：两个世界，两套价格</div><p class='txt'>第一圈是 HBM。客户是英伟达、AMD、云厂自研芯片，买的是带宽。这个圈子的规矩是联合认证，从送样到量产要一年半，认证过了才有资格谈量。<b>一旦进了这个圈子，客户换供应商的成本不是钱，是重新排产线、重跑模型验证的时间。</b>公司说 2027 年 HBM 大部分供应已经签约，价格同比大幅上涨，这句话的含义是 2027 年的收入有相当部分已经锁住。</p><p class='txt'>第二圈是标准 DRAM 和 NAND。客户是服务器 ODM、手机厂、模组厂。这个圈子没有认证壁垒，只有交期和价格，三家谁便宜买谁。<b>2026 年这一圈的价格涨得最凶，DRAM 现货同比涨幅接近 800%（媒体口径），但涨得凶的原因是 HBM 挤占了产能，不是需求突然变好。</b></p><p class='txt'>两圈的关系是同一个产能池。晶圆厂总产能有限，做 HBM 的位元要牺牲三倍的标准 DRAM 位元。<b>所以 HBM 越旺，标准 DRAM 越缺，标准 DRAM 越缺，价格越涨，价格越涨，公司越赚钱。</b>这个链条在 2026 年跑得非常顺，2027 年能不能继续跑，取决于 HBM 的需求增速有没有超过产能转移的速度。</p></div><div class="section"><div class="section-title">为什么付：一颗 HBM 决定一张卡的吞吐</div><p class='txt'>AI 训练和推理的瓶颈已经从算力挪到内存。GPU 的计算单元再快，数据喂不进去就是空转。<b>HBM 的价值不在容量，在带宽和延迟，它把内存堆到 GPU 旁边，用硅中介层直连。</b>这个物理位置决定了它不可替代，标准 DDR 放在主板上，走的是另一个数量级的延迟。</p><p class='txt'>所以客户对 HBM 的价格不敏感，对能不能拿到货敏感。一块加速卡少了 HBM 就出不了货，出不了货的损失远大于 HBM 涨价的那部分成本。<b>这是议价权最真实的来源，不是技术领先，是客户的交付依赖你。</b></p><p class='txt'>公司管理层的口径是 AI 对内存容量与性能的要求持续提高，HBM 需求增速会持续跑赢传统 DRAM 直到 2028 年。<b>这句话如果成立，第一圈的高毛利至少还有两年。如果只是 2027 年一年，那 2026 年的 86.8% 毛利率就是这一轮的最高点。</b></p></div><div class="section"><div class="section-title">能付多久：长协锁住了 2027，锁不住 2028</div><p class='txt'>26 份长协是这门生意二十年来最重要的结构变化。它把现货价格换成合同价格，客户提前锁定量和价，公司提前锁定收入和产能规划。<b>对双方都有好处，客户拿到确定性，公司拿到可见度，代价是价格上行的收益被削掉一部分。</b></p><p class='txt'>问题在期限。公司只说 2027 年 HBM 大部分供应已签约，没说 2028 年，也没说锁量比例是多少，更没披露违约条款。<b>一份锁量 80%、违约罚 30% 的合同，和一份锁量 40%、可以随时减量的合同，是完全不同的东西。</b>这两种情况在财报上长得一样，在风险上差一倍。</p><p class='txt'>所以我的答案是，2027 年能付，2028 年不知道。<b>2027 年的现金流已经被合同写死了，这是可以下注的部分。2028 年要重新谈，那时候的价格取决于新增产能和 AI 资本开支，两个都是未知数。</b>这就是为什么市场给 10 倍 PE 而不是 20 倍，不是不信任 2027，是不敢给 2028 定价。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>这是一门两层的生意，上层被认证锁住，下层被现货推着走。</b>上层决定 2027 年的利润，下层决定 2028 年的拐点。<b>观察指标只有一个：HBM 占营收的比例。这个数公司没披露，只能从毛利率走势反推，毛利率还在往上，说明 HBM 的占比还在升。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

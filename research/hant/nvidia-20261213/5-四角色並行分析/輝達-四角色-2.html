@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>財務分析（巴菲特視角） — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/5-四角色并行分析/英伟达-财务分析-巴菲特.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/5-四角色並行分析/輝達-四角色-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/5-Four-Role-Analysis/NVIDIA-Four Roles-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>財務分析（巴菲特視角） — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 利潤表漂亮，現金流量表還沒交</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>三個季度看下來，損益表越來越漂亮，淨利率卻一路往下：71.5%、62.0%、56.4%。毛利率沒動，掉的是稅率，從 -8.9% 的淨非營業收益變成 15.8% 的實際稅率。<b>更關鍵的是上一季營業現金流只有淨利的 40%，本季數字隨 10-Q 延期沒有披露。利潤的品質，現在是一個開區間。</b></p></div><table class="dt"><caption>三個季度的利潤結構（百萬美元，除註明外）</caption><thead><tr><th>項目</th><th>FY2027Q1</th><th>FY2027Q2</th><th>FY2027Q3</th></tr></thead><tbody><tr><td>營收</td><td>81,615</td><td>96,221</td><td>115,844</td></tr><tr><td>毛利／毛利率</td><td>61,157 ／ 74.9%</td><td>72,142 ／ 75.0%</td><td>86,676 ／ 74.8%</td></tr><tr><td>營業利益／營業利益率</td><td>53,536 ／ 65.6%</td><td>63,734 ／ 66.2%</td><td>77,520 ／ 66.9%</td></tr><tr><td>稅後淨利／淨利率</td><td>58,321 ／ 71.5%</td><td>59,688 ／ 62.0%</td><td>65,287 ／ 56.4%</td></tr><tr><td>營業利益與稅後淨利之差（含稅項）</td><td>稅後淨利高於營業利益 4,785</td><td>稅後淨利低於營業利益 4,046</td><td>稅後淨利低於營業利益 12,233</td></tr></tbody></table><div class="note">資料來源 stockanalysis 季度表。淨利與營業利益之差包含稅項、利息與其他非營業項目，報告中按 15.8% 的實際稅率粗算，未區分單項。</div><div class="section"><div class="section-title">營收與毛利：四個季度沒有一次失手</div><p class='txt'>營收 816.15 億、962.21 億、1,158.44 億，環比 +17.9%、+20.4%，加速。毛利率 74.9%、75.0%、74.8%，穩得像一條直線。營業利益率 65.6%、66.2%、66.9%，還在往上走。</p><p class='txt'>這說明兩件事。第一，規模效應還在，費用沒有跟著收入同比膨脹。第二，漲價能力沒有削弱，成本端（HBM、CoWoS）的壓力被轉嫁出去了。<b>一家公司能在營收翻倍的同時把營業利益率做高，說明它在產業鏈上的位置是收租而不是打工。</b></p></div><div class="section"><div class="section-title">淨利率為什麼掉了 15 個點</div><p class='txt'>淨利率從 71.5% 掉到 56.4%，看著嚇人，其實跟經營沒關係。Q1 淨利高於營業利益 47.85 億美元，說明有非營業收益或者稅收優惠。Q2 淨利低於營業利益 40.46 億，實際稅率 6.3%。Q3 低於 122.33 億，實際稅率 15.8%。</p><p class='txt'><b>稅率從 6.3% 回到 15.8%，等於多交了 12 個點的稅。</b>這不是壞事，說明前幾個季度的低稅率是一次性的（可能是股權激勵的稅務處理或地區稅率結構），現在回到正常水平。真正要擔心的是：如果未來稅率繼續上行，TTM 淨利率 62.5% 這個數還要往下修。</p></div><div class="section"><div class="section-title">現金流：唯一看不到的一層</div><p class='txt'>上一季淨利 596.88 億美元，營業現金流 241 億美元，比值 0.40。差額去了應收、存貨、上游預付款。這一季的對應數字，因為 10-Q 延期，暫未披露。</p><p class='txt'>按巴菲特的算法，所有者收益是淨利加折舊攤銷減去維持性資本支出。這裡的資本支出主要不在自己身上（不建晶圓廠），所以理論上現金流應該貼近淨利。<b>實際只有四成，說明錢被營運資本吃掉了，而營運資本的膨脹通常是收入質量的領先指標。</b>一家公司如果連續兩年靠營運資本擴張來維持增長，最後一定會遇到現金流的天花板。這個天花板不是財務問題，是需求問題，因為客戶沒錢才會拖賬期。</p><p class='txt'>現金 977.3 億美元，總債務 387.1 億美元，淨現金 590 億美元，債務佔市值 1.3%。資產負債表本身沒有風險，風險在利潤表和現金流量表之間的那道縫。</p><p class='txt'>再補一個口徑。每股賬面價值 11.08 美元，乘 240.7 億股是 2,667 億美元權益，撐起 2,262.56 億美元 TTM 淨利，ROE 117%。這個數不是靠槓桿做出來的，淨現金是正的。<b>它靠的是權益本身太薄，利潤相對太大。</b>這類公司一旦盈利下滑，ROE 掉得比誰都難看，因為分母沒有緩衝。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>損益表滿分，現金流量表缺考。</b>營收連續三季加速，毛利率守住 74.8%，營業利益率升到 66.9%，這些都是真本事。稅後淨利率下滑來自稅率正常化，不是經營惡化。<b>但營業現金流／稅後淨利 0.40 這個數必須用 10-Q 核實。核實的結論決定估值給 12 倍還是 18 倍，這一步不能跳過。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

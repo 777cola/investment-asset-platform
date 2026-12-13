@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>去劣筛选 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/2-七条硬指标去劣/英伟达-去劣筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/2-七條硬指標去劣/輝達-去劣篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/2-Seven-Hard-Metrics/NVIDIA-Quality Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>去劣筛选 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 去劣筛选</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>七条硬指标过五条，不过的两条都在现金流这一侧。盈利质量的前四条几乎是教科书级别：ROE 117.4%、毛利率 74.9%、净利率 62.5%、营收同比 +103.2%，资产负债这一条也过得干净，净现金 590 亿美元。真正的问题在第五条：上一季经营现金流 241 亿美元，只有净利 597 亿美元的 40%，本季数字随 10-Q 延期还没有披露。<b>利润是真的，但收回来的现金只有四成，这就是 13.7 倍 PE 的全部由来。</b></p></div><table class="dt"><caption>七条硬指标（FY2027Q3，TTM 与单季混用已注明）</caption><thead><tr><th>指标</th><th>公司数值</th><th>门槛</th><th>判定</th></tr></thead><tbody><tr><td>ROE</td><td>117.4%（TTM，统计页口径）</td><td>&gt; 15%</td><td>通过</td></tr><tr><td>毛利率</td><td>74.9%（TTM）／74.8%（Q3 单季）</td><td>&gt; 40%</td><td>通过</td></tr><tr><td>净利率</td><td>62.5%（TTM）／56.4%（Q3 单季）</td><td>&gt; 10%</td><td>通过</td></tr><tr><td>营收增速</td><td>+103.2%（Q3 同比）</td><td>&gt; 10%</td><td>通过</td></tr><tr><td>经营现金流／净利</td><td>上季 0.40（241 亿／597 亿），本季暂未披露</td><td>&gt; 0.8</td><td>不过</td></tr><tr><td>资产负债</td><td>净现金 590 亿美元，总债务 387 亿美元</td><td>净负债不为负</td><td>通过</td></tr><tr><td>自由现金流</td><td>本季暂未披露（10-Q 延期）</td><td>&gt; 0</td><td>待验证</td></tr></tbody></table><div class="note">上季经营现金流 241 亿美元取自 FY2027Q2 10-Q 口径，本季数字因 10-Q 延期未披露，故第五条判定为不过、第七条判定为待验证。ROE 为 stockanalysis 统计页 TTM 口径（2026/12/11）。</div><div class="section"><div class="section-title">五条过得很轻松，轻松到不像硬件公司</div><p class='txt'>前四条一起看。ROE 117.4%，这个数字放在任何行业都是异常值，原因是权益薄：每股账面价值 11.08 美元，乘 240.7 亿股只有 2,667 亿美元权益，却支撑 2,262.56 亿美元的 TTM 净利。毛利率 74.9%、净利率 62.5%，两头都远超门槛。营收 +103.2%，第五条之外的增速类指标没有争议。</p><p class='txt'>资产负债这一条也干净。现金 977.3 亿美元、总债务 387.1 亿美元，净现金 590 亿美元，债务占市值 1.3%。<b>这是硬件公司里最不像硬件公司的资产负债表，没有杠杆，没有到期压力，也不需要靠融资维持扩产。</b></p><p class='txt'>所以七条里真正有信息量的只有第五、第七条。前五条通过是预期之内的事，市场从来没有怀疑过英伟达能赚钱。真正要回答的问题是：一家净利率 62.5% 的公司，为什么账上的现金只跟上一半。</p></div><div class="section"><div class="section-title">现金转化率：唯一真正难看的一条</div><p class='txt'>上一季的数字摆在这里：净利 596.88 亿美元，经营现金流 241 亿美元，比值 0.40，门槛是 0.8。差出来的 356 亿美元去了三个地方，应收账款、存货与在制、以及对上游产能的预付款。这三项在扩产期都会膨胀，可以解释，但不能当作不存在。</p><p class='txt'>为什么这一条最关键。<b>净利率 62.5% 是账面数，现金流是银行账户里的数。</b>一家公司如果连续四个季度利润翻倍、现金流只跟上一半，说明它在替客户垫资，或者在替上游垫资，两者都意味着增长的代价被别人拿走了。</p><p class='txt'>10-Q 延期让这条指标从“难看”变成了“看不到”。FY2027Q3 的应收、存货、经营现金流三项都要等报表，本报告只能写暂未披露。这也是评级停在“观察”而不是“买入”的技术原因，不是估值问题。</p></div><div class="section"><div class="section-title">不过是否致命：不死，但决定估值上限</div><p class='txt'>单看现金流转化率不过，不构成否决。台积电在扩产周期里也出现过现金流低于净利，亚马逊连续十年自由现金流薄。重资产上下游同时扩张时，现金被两头占用是常态。</p><p class='txt'>致命的组合是三条同时出现：现金流转化率长期低于 0.5、应收集中度继续上升、表外承诺继续膨胀。上季末供应与产能承诺 2,790 亿美元、信用担保上限 1,085 亿美元，这两个数已经是净利的 1.2 倍与 0.5 倍。本季余额暂未披露。</p><p class='txt'><b>换句话说，第七条不是财报问题，是商业模式问题：这家公司正在用自己的资产负债表，替客户把 AI 基建的钱先垫上。</b>这门生意还能做多久，取决于客户什么时候自己掏钱。</p><p class='txt'>把这条放到估值上看就更清楚了。市场给 13.7 倍，给的是一个“利润很真、现金很虚”的折价。如果现金流补上，这个折价应该收窄到 18 到 20 倍，如果补不上，13.7 倍就是合理价，不是便宜价。</p></div><div class="section"><div class="section-title">七条之外，我还看两个数</div><p class='txt'>第一个是 P/B 11.5 倍。127.53 美元除以每股账面价值 11.08 美元。一家公司用 2,667 亿美元净资产赚 2,262 亿美元，P/B 高是必然的，这个数只能横比不能竖比，参考意义有限。</p><p class='txt'>第二个是派息率 10.74%。按 TTM EPS 9.31 美元算，每股年度分红约 1.00 美元（粗算），股息率 0.78%（粗算）。这个回报率对股价没有支撑作用，公司把绝大部分利润留在表内做回购与产能承诺。<b>对股东来说，英伟达的回报从来不是分红，是它把利润再投出去以后能不能继续翻倍。</b>这一点在现金流吃紧的时候会变成硬约束。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>七条过五条，评级不受影响，仓位要受影响。</b>前四条和资产负债说明这是一门顶级生意，第五条和第七条说明这门生意的现金含量在下降，而 10-Q 延期让下降的幅度暂时看不见。<b>动作：已有仓位不动，新钱等 FY2027Q3 的 10-Q 把经营现金流、应收、存货三项补上再判断。如果经营现金流／净利回到 0.6 以上，这一关算过，估值可以给到 15 倍。如果继续低于 0.4，13.7 倍也不算便宜。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

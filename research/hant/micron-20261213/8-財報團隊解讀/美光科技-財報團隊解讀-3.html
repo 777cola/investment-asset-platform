@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>芒格精讀：財報裡三處不合常理的地方 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/8-财报团队解读/美光科技-大师精读-芒格.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261213/8-財報團隊解讀/美光科技-財報團隊解讀-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/8-Earnings-Team-Read/Micron Technology-Earnings Team-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>芒格精讀：財報裡三處不合常理的地方 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | FY2026Q4 財報</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $756.75（+6.62%，12/11 收盤） &nbsp;·&nbsp; 市值 約 8,588.6 億美元（11.35 億股） &nbsp;·&nbsp; PE(TTM) 約 10.2x（前瞻約 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261213/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>我看財報是為了找不合常理的地方。一家公司如果處處合常理，通常沒什麼機會，也沒什麼風險。<b>美光這份財報有三處不合常理，三處都指向同一個結論，這是週期頂。</b></p></div><table class="dt"><caption>三處不合常理</caption><thead><tr><th>異常項</th><th>數值</th><th>常理</th><th>含義</th></tr></thead><tbody><tr><td>毛利率</td><td>86.8%（Q4），四季漲 30.7pp</td><td>記憶體行業歷史峰值在 50%–60%</td><td>均值回歸的方向只有向下</td></tr><tr><td>營收同比</td><td>+379.27%（Q4）</td><td>千億美元級公司罕見三位數成長</td><td>基數極低，增速不可持續</td></tr><tr><td>費用環比</td><td>+89.6%（Q4 32.96 億元）</td><td>費用通常平滑增長</td><td>擴張前的前置投入，或激勵集中計提</td></tr></tbody></table><div class="note">記憶體行業歷史毛利率峰值為公開資料觀察值。費用為毛利減營業利益反算，Q4 32.96 億美元由 47,047 − 43,751 得出。</div><div class="section"><div class="section-title">第一處：86.8% 的毛利率沒有先例</div><p class='txt'>記憶體產業的毛利率歷史峰值大約在 50% 到 60%，那是 2018 年和 2021 年兩輪上行的高點。<b>2026 年 Q4 是 86.8%，比歷史峰值高出近 30 個百分點，這不是週期波動，這是重新定價。</b></p><p class='txt'>重新定價的原因能說清楚，HBM 把產能吸走了，標準 DRAM 供給被動收緊，價格暴漲。這個邏輯成立，但它成立的前提是 HBM 的需求增速一直高於產能轉移的速度。<b>一旦 HBM 的產能追上需求，標準 DRAM 的產能會回流，價格會掉，毛利率會掉得比漲的時候更快。</b></p><p class='txt'>我不預測什麼時候掉。我只說一件事，86.8% 不是一個可以外推的數字。<b>任何用 86.8% 做估值模型的報告，都在假設一個沒有先例的東西會持續。</b></p></div><div class="section"><div class="section-title">第二處：379% 的同比增速是數學，不是商業</div><p class='txt'>營收同比 +379.27%，這個數字很震撼，但它是基數效應。一年前那一季營收 113.2 億美元（54,229 ÷ 4.7927，反算），那是一個接近谷底的水平。<b>從谷底漲到峰值，漲幅自然驚人，這不說明生意變強了，說明週期從底走到了頂。</b></p><p class='txt'>環比更能說明問題。+74.9%、+73.8%、+30.8%，Q4 掉到三成。<b>三成環比年化是 3.9 倍，還是很高的增長，但方向已經變了。</b></p><p class='txt'>我的經驗是，週期股的同比增速最好看的時候，往往是最危險的時候，因為同比反映的是一年前，而價格反映的是現在。<b>等同比也掉下來，價格已經掉了兩個季度了。</b></p></div><div class="section"><div class="section-title">第三處：費用突然翻倍，管理層在準備什麼</div><p class='txt'>費用前三個季度是 15.10、16.20、17.38 億美元，Q4 是 32.96 億，環比 +89.6%。<b>一家公司的費用在一個季度裡翻倍，通常意味著它在為一件大事做準備。</b></p><p class='txt'>三種可能。研發，HBM4 的流片和驗證。激勵，利潤暴漲觸發高額計提。擴張，新廠和新產線的前置人員與認證費用。<b>公司沒有單獨說明。這三種可能指向同一個方向，管理層在為 2027 到 2028 年投入。</b></p><p class='txt'>投入本身不是壞事，問題在時點。在毛利率 86.8% 的時候投入，投產的時候可能是毛利率 40%。<b>這是記憶體行業最經典的錯誤，在頂部擴產。三家都這麼做，所以過剩是必然的，不是偶然的。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>三處不合常理，三處指向週期頂。</b>86.8% 的毛利率沒有先例，379% 的同比是基數效應，費用翻倍說明管理層在頂部擴產。<b>這份財報最好的讀法是當反面教材讀，它告訴你這一輪有多好，也告訴你為什麼下一輪一定會來。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>管理层：两个决定，一个没答的问题 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261213/16-八篇深度长文/美光科技-06-管理层.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/16-八篇深度長文/美光科技-八篇長文-6.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/16-Eight-Long-Essays/Micron Technology-Eight Essays-6.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>管理层：两个决定，一个没答的问题 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 第六篇</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $756.75（+6.62%，12/11 收盘） &nbsp;·&nbsp; 市值 约 8,588.6 亿美元（11.35 亿股） &nbsp;·&nbsp; PE(TTM) 约 10.2x（前瞻约 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261213/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>评价管理层不看他说什么，看他在关键时点做了什么。梅赫罗特拉九年里做了两个关键决定，<b>2023 年保 HBM 研发，2026 年不借钱扩产</b>。两个都对。还有一个问题他没答，接班。</p></div><div class="section"><div class="section-title">决定一：2023 年在谷底花钱</div><p class='txt'>2023 年全行业亏损，标准动作是砍资本开支、砍研发、保住现金。<b>他砍了前两样的一半，把 HBM 的研发和客户认证预算保住了。</b></p><p class='txt'>这个决定的难度在于时间错配。省下的钱当年就能看到，花出去的钱要两年后才见效。在亏损的季度里向董事会解释“我们要继续投一个还没有收入的产品”，需要的不是眼光，是扛压力的能力。<b>2024 年 HBM3E 通过英伟达认证，2026 年 2027 年的供应大部分签掉，因果链的起点在这里。</b></p><p class='txt'>这件事还有一个侧面，值得单独说。存储行业的管理层普遍有“周期思维”，亏钱时收缩，赚钱时扩张。他这一次反着做，说明他把 HBM 看成结构性机会，不是周期波动。<b>这个判断在 2023 年是对的，在 2026 年也还成立。</b></p></div><div class="section"><div class="section-title">决定二：2026 年在顶部不借钱</div><p class='txt'>总债务 51.8 亿美元，净资产 1,388.7 亿美元，债务权益比 3.7%。<b>这是存储行业历史上最干净的一轮周期顶。</b>对比 2018 年，那一轮顶部公司借钱扩产，2023 年下行时现金流紧到必须砍开支。</p><p class='txt'>不借钱的代价是扩产速度慢一些。三星有更多现金，海力士有更强的客户绑定，美光只能用内生现金流扩产。<b>这个选择牺牲了一部分份额，换来了下行的主动权。</b></p><p class='txt'>从股东的角度看，这笔交换是划算的。存储行业的破产不是因为价格跌，是因为价格跌的时候还不起债。<b>一家零净负债的公司在周期底部可以选择不减产，用现金扛过去，这会让价格跌得更久，但自己的份额不丢。</b></p><p class='txt'>唯一的问题是时点。在毛利率 86.8% 的时候不激进扩产，等于放弃了一部分顶部利润。<b>如果 2028 年周期回来，这个保守会被证明是对的。如果 2028 年需求继续超预期，这个保守会被证明是错的。我倾向前者，因为三家的扩产数据已经摆在那里。</b></p></div><div class="section"><div class="section-title">没答的问题：接班</div><p class='txt'>梅赫罗特拉 1958 年前后出生，接近 68 岁。公司没有公开接班时间表，没有设置 COO 层级，没有指定继承人。<b>这三件事放在一起，是一个治理层面的实质风险，不是形式问题。</b></p><p class='txt'>为什么重要。存储公司的 CEO 最重要的决策是产能，而产能决策的错误要两年后才显形。<b>如果在周期顶部换人，新管理层的第一个重大决定就是 2028 年的产能，那是一个信息最少、后果最大的决定。</b></p><p class='txt'>内部候选人有苏米特·萨达纳，首席商务官，26 份长协的主要推手，最接近 CEO 的画像。<b>外部候选人的可能性不能排除，这一轮之后美光在 AI 供应链里的位置比五年前重要，董事会可能倾向找一位有 AI 基础设施背景的人。</b></p><p class='txt'>观察指标很明确，下一次 10-K 或委托书里是否出现 COO 或总裁层级的设置。<b>出现，说明董事会在按计划走。不出现，说明在拖，那就是实质风险。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>两个决定都对，一个问题是空的。</b>2023 年保研发是这轮红利的起点，2026 年不借钱是下行时的保险。<b>接班没安排是唯一的治理风险，观察指标是 COO 层级的设置。评分 7 分，扣分不在能力，在时点与交接。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

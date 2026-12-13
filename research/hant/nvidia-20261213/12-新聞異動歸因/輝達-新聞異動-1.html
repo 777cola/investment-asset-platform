@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新聞異動 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/12-新闻异动归因/英伟达-新闻异动.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/12-新聞異動歸因/輝達-新聞異動-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/12-News-Attribution/NVIDIA-News-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>新聞異動 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 新聞異動</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>近三個月六個事件：11/17 季報、11 月下旬 AI 資產拋售、12/4 10-Q 延期、12/5 單日 -7.8%、12/10 賣方喊重估、12/11 收在 127.53 美元。<b>真正有資訊量的只有兩個：10-Q 延期和季報本身。其餘四個都是估值在找底，價格波動不改變任何數字。</b></p></div><table class="dt"><caption>近三個月事件與股價反應（2026/09–12）</caption><thead><tr><th>日期</th><th>事件</th><th>股價反應</th><th>性質</th></tr></thead><tbody><tr><td>11/17</td><td>FY2027Q3 季報：營收 1,158.44 億美元 +103.2%，資料中心 1,076 億美元 +110%</td><td>逐日資料未取到，季報後股價未止跌</td><td>基本面確認，正面</td></tr><tr><td>11 月下旬</td><td>AI 資產集體拋售，算力鏈同步回撤</td><td>股價從 239 美元區間跌到 130 附近</td><td>估值重估，中性</td></tr><tr><td>12/04</td><td>公告 10-Q 延期，董事會調查與出口管制審查未完成</td><td>公告次日大跌</td><td>揭露風險，負面</td></tr><tr><td>12/05</td><td>單日 -7.8%，納指 -2.37%</td><td>單日 -7.8%，為三個月最大單日跌幅</td><td>恐慌與流動性，負面</td></tr><tr><td>12/10</td><td>韓華證券觀點：PER 已從高位腰斬，若盈利與回報確認存在重估空間</td><td>12/11 收盤 +1.56%</td><td>賣方觀點，噪音</td></tr><tr><td>12/11</td><td>收 127.53 美元，距 52 週低點 125.53 僅 1.6%</td><td>52 週區間 125.53 到 239.24，距高點 -46.7%</td><td>技術面低位，中性</td></tr></tbody></table><div class="note">逐日行情僅取到 12/05 與 12/11 兩個交易日的明確數據，其餘以區間與收盤價描述，已標註未取到。52 週漲跌幅 -30.61%。</div><div class="section"><div class="section-title">訊號一：10-Q 延期，這是唯一真正的壞消息</div><p class='txt'>把六個事件按「是否改變數字」分類，只有 10-Q 延期改變了投資命題。它沒有改變營收、毛利率、淨現金，但它改變了這些數字可被驗證的程度。</p><p class='txt'><b>市場對無法驗證的東西，一律按最壞情況定價。</b>12/5 單日 -7.8%，一天蒸發兩千億美元市值，就是這個定價動作。注意跌幅遠大於納指的 -2.37%，說明這不是系統性風險，是公司特定風險。</p><p class='txt'>延期公告裡兩個理由，董事會調查與出口管制審查。前者是內部治理，後者是外部合規，兩件事都不受投資者控制，也都可能拖很久。</p><p class='txt'>補一個細節。公告說的是「等事項尚未完成」，沒有說「發現問題」。這兩句話的差別很大，前者是流程未完，後者是結論不利。<b>市場把它讀成後者，是因為這家公司過去三十年從沒發生過這種事，沒有歷史參照，只能按最壞情況想。</b>這就是為什麼一次技術性延期能打出 7.8% 的跌幅。</p></div><div class="section"><div class="section-title">訊號二：季報本身，好消息沒有被定價</div><p class='txt'>11/17 的季報是正面事件：營收 1,158.44 億美元、同比 +103.2%、環比 +20.4%，資料中心 1,076 億美元、同比 +110%。三個數字都落在公司此前給過的區間上沿或者超出。</p><p class='txt'>但股價沒有因為這個漲。這說明市場對「業績好」這件事已經脫敏，2023 年到 2025 年連續十幾個季度的超預期，把預期打得太滿。<b>當好消息不再推動股價，壞消息的殺傷力就會被放大。</b>這是所有高預期股票的共同特徵。</p><p class='txt'>這也是為什麼本報告不把「業績超預期」當作買入理由。它已經不是一個有效信號。</p></div><div class="section"><div class="section-title">雜音：三次異動，一次都不改數字</div><p class='txt'>11 月下旬的 AI 資產拋售，原因是估值太高、利率預期變化、以及一批 AI 項目的報酬率被質疑。這些理由對輝達的當期利潤沒有影響，只影響倍數。</p><p class='txt'>12/10 韓華證券的觀點值得單獨說。它的邏輯是 PER 已從高位腰斬，如果盈利增長與股東回報得到確認，存在重估空間。<b>這是典型的賣方說法：結論對，條件含糊。</b>「如果得到確認」這句話把判斷的責任推給了未來。</p><p class='txt'>12/11 的 +1.56% 更像技術性反彈。距 52 週低點只有 1.6%，這個位置有資金願意接，但接的是價格不是故事。</p><p class='txt'>噪音和信號的區別，可以用一個很土的标准來判斷：這個事件有沒有讓任何一個財務數字發生變化。季報讓營收從 962 億變成 1,158 億，那是信號。賣方觀點、指數波動、技術反彈，一個數字都沒變，那是噪音。<b>每天看盤的人最大的損失，是把噪音當信號反覆交易。</b></p></div><div class="section"><div class="section-title">從異動裡能學到的兩件事</div><p class='txt'>第一，股價對基本面的敏感度在下降，對披露品質的敏感度在上升。這是公司從成長股變成價值股的過程中必然發生的事。<b>投資人要調整的不是模型，是關注點。</b></p><p class='txt'>第二，單日 -7.8% 這種跌幅，在一家市值 3 兆美元的公司身上意味著兩千億美元的市值變化，這不是散戶能做出來的，是機構在調倉。機構調倉的理由往往不是估值，是合規，很多基金有內部規定，審計或披露異常的標的必須減倉。<b>這類賣壓不會因為價格便宜而停止，只會因為文件補齊而停止。</b></p><p class='txt'>換個角度說，這輪下跌裡最值得記的不是跌幅，是跌的方式。先是業績好但股價不漲，然後是公告一出單日暴跌，最後是在低點附近橫盤。這三個階段分別對應預期打滿、信任崩塌、籌碼換手。<b>現在處在第三個階段，特徵是成交量下降，壞消息的邊際殺傷力減弱。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>六個事件，兩個有資訊量。</b>10-Q 延期是唯一的實質性壞消息，季報是唯一被忽略的好消息，其餘四個都是估值與技術面的雜訊。<b>判斷：機構因合規減倉的賣壓，只有文件補齊才會停止。動作：不要用「跌了很多」當買入理由，用「10-Q 交出​​來了」當買入理由。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

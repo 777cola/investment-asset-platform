@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>六關篩選 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261213/1-六关快速筛选/甲骨文-六关筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261213/1-六關快速篩選/甲骨文-六關篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/1-Six-Gate-Screen/Oracle-Six-Gate Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>六關篩選 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 六關篩選</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $97.18（+0.43%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3,029.8 億美元（31.2 億股） &nbsp;·&nbsp; PE(TTM) 約 15.2x（前瞻約 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261213/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>六關打 40 分，扣分集中在兩處：這門生意的資產變重了，價格裡還留著一條信用風險的尾巴。收入端沒有問題，FY2027Q1 營收 193.45 億美元、同比 +29.6%，毛利率 64%、營業利益率 34%，骨架仍是軟體公司。<b>但 1,691 億美元債務、1,320 億淨負債、負自由現金流，已經把它從輕資產複利機器改造成帶槓桿的基建承包商。</b>15.2 倍 PE 看上去便宜，便宜的原因是市場先給信用定價，再給增長定價。六關裡唯一不過的是紀律，因為退出訊號寫不出來。</p></div><table class="dt"><caption>六關篩選（10 分制，綜合 60 分）</caption><thead><tr><th>關卡</th><th>判定</th><th>評分</th><th>依據</th></tr></thead><tbody><tr><td>第一關：能力圈</td><td>透過</td><td>9/10</td><td>三塊業務一句話說得清，難的是看清 OCI 大單另一頭是誰在付錢，客戶集中度高，扣 1 分</td></tr><tr><td>第二關：好生意</td><td>存疑</td><td>6/10</td><td>毛利率 63.96%、營業利益率 34.27% 仍是一流，但資本密度上來了，ROIC 粗算只有 9.9%</td></tr><tr><td>第三關：護城河</td><td>透過</td><td>8/10</td><td>資料庫遷移成本四十年未被攻破，OCI 側拼的是電、地、GPU，沒有同等級的護城河</td></tr><tr><td>第四關：管理層</td><td>存疑</td><td>6/10</td><td>交付執行力強，連續四季加速，扣分在自由現金流為負仍支付 62 億美元股息（粗算）</td></tr><tr><td>第五關：安全邊際</td><td>透過</td><td>7/10</td><td>15.2 倍 TTM、11.4 倍前瞻，距 52 週高點 -60.8%，但便宜的前提是評級不下調</td></tr><tr><td>第六關：紀律</td><td>不通過</td><td>4/10</td><td>債務到期結構與平均票息無公開口徑，退出訊號寫不出來，越跌越買等於把信用分析換成信仰</td></tr><tr><td>綜合</td><td>觀察，不買</td><td>40/60</td><td>等三個信號中的兩個：評級展望回穩、自由現金流轉正、債務/EBITDA 見頂</td></tr></tbody></table><div class="note">評分為本報告自訂口徑，與上表逐項一致（9+6+8+6+7+4=40）。資料來源：FY2027Q1 財報（2026 年 9 月披露）、行情終端（2026/12/11 收盤 97.18 美元）、公司債務與現金餘額（報告日前公開口徑）。</div><div class="section"><div class="section-title">前三關：生意還是好生意，資產變重了</div><p class='txt'>第一關能力圈給 9 分。三塊業務一句話講得清：賣資料庫授權與雲端服務、賣 OCI 算力、賣 Fusion 與 NetSuite 應用程式。難的不是看懂業務，是看懂 OCI 訂單的另一頭是誰在付錢。客戶集中度高，媒體反覆提的是 OpenAI 一類的大單，這類客戶的付款能力取決於它下一輪融資，不取決於它現在的收入。這一層看不清，能力圈就缺一個角，扣 1 分。</p><p class='txt'>第二關好生意給 6 分。毛利率 63.96%、營業利益率 34.27%、淨利率 26.36%，這三個數放在任何行業都是一流。問題在資本密度。FY2027Q1 毛利率降到 60.0%，比 TTM 低 4 個百分點，說明新增收入裡摻進了大量硬體與電力成本。<b>同一塊錢收入，現在要多花一塊錢資本支出才撐得住。</b>按 637.7 億美元股東權益（每股帳面 20.44 美元乘以 31.2 億股）加 1,320 億淨負債粗算，投入資本約 1,958 億，NOPAT 約 194 億，ROIC 約 9.9%。這是公用事業的報酬率，不是軟體公司的。</p><p class='txt'>第三關護城河給 8 分。資料庫這塊的遷移成本是真實的，一套核心帳務系統換供應商要兩年，中途出錯要掉腦袋，這層壁壘四十年沒被攻破。OCI 這塊沒有同等級的壁壘，拼的是電、地、GPU 和交付速度，客戶隨時可以拿別家報價來壓價。護城河護住了存量，護不住增量。</p><p class='txt'>把三塊業務分開看，估值錨其實有三套。資料庫與授權是一套，40 倍 PE 也有人認，因為續費率穩定、邊際成本接近零。應用軟體是一套，20 到 25 倍，成長慢但現金流可預期。OCI 是第三套，應該按基建給，10 到 15 倍，還要打折，因為它的客戶是幾個資本飢渴的 AI 實驗室。<b>現在市場給 15 倍，等於把三塊業務按最差的那套定價，同時又沒完全放棄前兩套的想像。</b>這種定價狀態不穩定，要麼信用風險出清後回到 20 倍以上，要麼訂單轉化失敗後跌到 8 倍。</p></div><div class="section"><div class="section-title">第四、五關：管理層在賭，價格反映了一半</div><p class='txt'>第四關管理層給 6 分。執行力挑不出毛病，營收增速從 FY2026Q2 的 +14.2% 一路加到 FY2027Q1 的 +29.6%，四個季度連續加速，這種交付能力放在超大項目上很少見。扣分在資本配置的優先級。自由現金流為負的同期還在付股息，按派息率 31.36% 和反向推算的 TTM 每股盈餘 6.38 美元算，一年現金分紅約 62 億美元（粗算）。錢不夠就發債，債越滾越大。<b>這是把股東回報建立在債權人容忍度上的做法。</b></p><p class='txt'>第五關安全邊際給 7 分。97.18 美元對應 15.2 倍 TTM、11.4 倍前瞻，距 52 週高點 248.15 美元回撤 60.8%，距 2025 年 9 月的高點回撤約 70%。估值確實進了合理區。11.4 倍前瞻隱含稅後淨利約 265.9 億美元，比 TTM 稅後淨利高 34%（反推），這個增速假設不算離譜，畢竟營收還在 +29.6%。扣 3 分的原因是便宜得有前提：一旦評級下調到投機級，被動資金按規則賣出，11.4 倍可以變成 8 倍，那時的便宜是結果，不是理由。</p></div><div class="section"><div class="section-title">第六關：紀律這一關過不了</div><p class='txt'>第六關給 4 分，是六關裡唯一不通過的。紀律要求兩件事，知道自己可能錯在哪裡，錯了以後怎麼退。這檔股票現在給不出退出訊號。跌 60% 之後的第一反應是補倉，但補倉的前提是信用風險有邊界，而 1,691.4 億美元債務的到期結構、平均票息、財務約束條款，公開資料裡沒有完整口徑，本報告統一標註暫未披露。</p><p class='txt'>用 4.5% 到 5.5% 的平均票息做敏感性粗算，年利息支出 76 億到 93 億美元，對 246 億美元營業利益的覆蓋是 2.6 到 3.2 倍。這個數字不致命，也不寬裕，毛利率再掉 3 個百分點就能把它壓到 2 倍附近。在這種結構下談越跌越買，是把信用分析換成了信仰。</p><p class='txt'>還有一層紀律問題：52 週低點 94.80 美元就在腳下，距低點只有 2.5%。技術面上這不是底部形態，是破位之後的橫盤。<b>低點附近的股票不需要預測，需要的是等它自己證明站得住。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>綜合 40/60，總評觀察，動作是不買。</b>三條觸發條件寫死：評級確認不下調且展望回穩、自由現金流轉正至少一個季度、債務/EBITDA 從 4.7 倍見頂回落。三條裡出現兩條，評級上調到試倉，倉位上限 2%。反向條件只有一條，任一家評級機構下調至投機級，直接放棄，不看價格。<b>這不是價格問題，是生意性質變了的問題。</b></p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

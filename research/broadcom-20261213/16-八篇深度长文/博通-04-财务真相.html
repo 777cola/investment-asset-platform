@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第四篇：财务真相 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/16-八篇深度长文/博通-04-财务真相.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/16-八篇深度長文/博通-八篇長文-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/16-Eight-Long-Essays/Broadcom-Eight Essays-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>第四篇：财务真相 — 博通</h1>
+  <div class="subtitle">三条线，一个真相</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这份财报有三条线。营收线陡峭向上，毛利率线缓慢向下，费用线水平不动。<b>三条线的组合就是全部的财务真相：用毛利率换规模，用规模摊薄费用，最后利润率还是升的。</b>这个交换能持续多久，是估值问题的核心。</p></div><div class="section"><div class="section-title">第一条线：营收</div><p class='txt'>193.11 亿、221.87 亿、295.91 亿、354.42 亿美元。同比 +29.5%、+47.9%、+85.5%、+96.7%。四个季度加速，全年 1,065.31 亿、+66.7%。</p><p class='txt'>加速的来源是 AI。Q4 的 174.27 亿增量里，AI 贡献 158.36 亿、占 90.9%。非 AI 只贡献 15.91 亿、占 9.1%。<b>这条线的形态不是“稳定增长”，是“单点爆发”，估值的时候要按爆发定价，不能按稳定增长定价。</b></p><p class='txt'>爆发型的营收曲线有个特点，它会在某个季度突然变平。不是慢慢减速，是突然。因为客户的项目有节奏，一个客户的项目结束、下一个还没开始，中间就会出现空档。<b>这个空档在第一年不会出现，因为客户多，第三年会出现，因为客户的项目周期错不开。</b></p></div><div class="section"><div class="section-title">第二条线：毛利率</div><p class='txt'>75.8%、76.1%、74.2%、72.0%。四个季度掉 3.8 个百分点，全年 74.15%。这条线的方向很清楚，没有争议。</p><p class='txt'>原因是结构，不是经营。AI 定制芯片的毛利率低于软件与老半导体，占比从三成多升到 62.9%，混合效应必然拉低整体。<b>这不是失误，是选择，管理层选了规模，接受了毛利的下移。</b></p><p class='txt'>问题是它在哪里停。按现在的斜率，两三个季度就到 70%。到了 70% 之后，如果还在掉，那就不是混合效应，是议价权。<b>混合效应有底，议价权没有底，这两件事的估值差一倍。所以 70% 这个数字，比任何一份指引都重要。</b></p></div><div class="section"><div class="section-title">第三条线：费用与利润</div><p class='txt'>59.53 亿、60.17 亿、58.97 亿、60.00 亿美元。四个季度几乎完全水平。这是这份财报最漂亮的一条线，它说明增长不需要等比例投入。</p><p class='txt'>结果就是营业利润率从 44.9% 升到 55.0%，净利率从 38.1% 升到 44.4%。<b>一条水平的费用线，配一条陡峭的营收线，得到一条向上的利润率线，这是规模效应最纯粹的形态。</b></p><p class='txt'>但这条线已经出现松动的迹象。Q3 的 58.97 亿到 Q4 的 60.00 亿，涨了 1.03 亿。幅度小，意义大，因为成本削减有极限。<b>2027 年如果费用跟着营收涨，营业利润率会停在 53% 到 55%，那时候估值要靠收入增长撑，不能靠利润率扩张撑。</b></p></div><div class="section"><div class="section-title">没披露的那一块：现金流</div><p class='txt'>这份财报最大的信息缺口是现金流量表。给定底稿里只有利润表和资产负债的三行数据，没有经营现金流、资本开支、自由现金流。<b>这意味着所有关于“利润有没有变成钱”的判断，只能靠间接证据。</b></p><p class='txt'>间接证据有两条。第一，一年分红 140.6 亿美元是真金白银付出去的，能连续付，说明现金流不差。第二，净负债 286 亿美元没有恶化到需要融资，说明经营现金流至少覆盖了分红加利息。<b>两条加起来，可以对现金流下一个“健康”的定性结论，但给不出具体数字。</b></p><p class='txt'>为什么这件事重要。因为估值的分母最终是现金流，不是利润。如果一家公司利润 454 亿但现金流只有 300 亿，它的真实估值比 PE 显示的贵 50%。<b>博通的情况大概率不是这样，因为它的费用里有大额无形资产摊销，那是非现金支出，会让现金流高于利润。</b></p><p class='txt'>所以这一块的结论是：现金流大概率好于利润，但缺具体数字。<b>投资者该做的不是猜，是在下一次财报里把现金流量表读一遍，重点看经营现金流对净利的比值，低于 0.9 就要警惕。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>三条线：营收爆发（+96.7%）、毛利率下移（75.8% 到 72.0%）、费用水平不动（60 亿美元）。</b>组合的结果是利润率上升到 55.0%，但这个组合有保质期。毛利率到 70% 就见底，费用到 2027 年开始涨，两个缓冲都用完之后，估值只能靠收入。<b>这就是为什么 2027 年第一份财报这么关键。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

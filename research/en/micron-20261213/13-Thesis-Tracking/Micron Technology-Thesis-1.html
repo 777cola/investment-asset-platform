@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thesis — Micron Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/13-持仓论文追踪/美光科技-论文追踪.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/13-持倉論文追蹤/美光科技-論文追蹤-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/micron-20261213/13-Thesis-Tracking/Micron Technology-Thesis-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Thesis — Micron Technology</h1>
+  <div class="subtitle">Micron Technology (MU) | Thesis</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $756.75 (+6.62%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 858.86 billion (1.135 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 10.2x (forward approximately 4.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/micron-20261213/00-Micron Technology-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Break the buy case into six testable assumptions: one has been falsified, one validated, one partially validated, and three pending. <b>The falsified one matters most — there is no valuation cushion.</b> A PB of 6.19x sits outside the historical range for memory stocks, so any notion that "it will find support on the way down" does not hold.</p><p class='txt'>Of the remaining five, the long-term agreement is the core of the entire thesis. If validated, 2027 earnings have a floor and 8x is too low. If not, the whole thesis falls back to "a cyclical stock at the top." <b>So the point of this tracking table is not scoring — it is waiting for one disclosure.</b></p></div><table class="dt"><caption>Core assumptions and status</caption><thead><tr><th>Assumptions</th><th>Current evidence</th><th>Validation indicators</th><th>Status</th></tr></thead><tbody><tr><td>HBM volume and pricing already locked in for 2027</td><td>26 long-term contracts; most 2027 supply already contracted, with prices up sharply year on year</td><td>Quarterly report discloses locked-volume ratio</td><td>Partially validated</td></tr><tr><td>Gross margin can stay above 80% for four quarters</td><td>FY26Q4 86.8%, Q3 84.6%</td><td>Quarterly gross margin, quarter over quarter</td><td>To be verified</td></tr><tr><td>Standard DRAM crowded out by HBM; no peak before the first half of 2027</td><td>Spot prices up nearly 800% year on year, capacity relocation continues</td><td>DRAM contract price month-on-month</td><td>In progress</td></tr><tr><td>The balance sheet poses no downside risk</td><td>Total debt USD 5.18 billion, debt-to-equity ratio 3.7%</td><td>Debt-to-equity ratio, net debt</td><td>Verified</td></tr><tr><td>Capex will not spiral into a 2028 glut</td><td>This batch of data does not include capital expenditure</td><td>Capex ÷ operating cash flow</td><td>Unverified</td></tr><tr><td>Valuation offers a margin of safety</td><td>PB 6.19x, PS 6.45x, both outside the historical range</td><td>PB fell below 3x</td><td>Disproven</td></tr></tbody></table><div class="note">Status definitions: Verified means the fact has been confirmed. Partially verified means the direction is confirmed but key figures have not been disclosed. In progress means it is under way but has not reached the verification point. Unverified means no data. Falsified means it contradicts the facts.</div><div class="section"><div class="section-title">The paper's core argument: long-term contracts change visibility, not the cycle</div><p class='txt'>The case for buying Micron is not that "AI will grow" — that reason is too coarse and applies to any company in the AI chain. <b>The real reason is that 26 long-term agreements turn 2027 revenue from "depends on the cycle" into "already locked in," which makes a peak PE of 8 to 10 times look low.</b></p><p class='txt'>The logic chain behind this reason is that locked volumes and prices reduce revenue volatility, lower revenue volatility reduces earnings volatility, lower earnings volatility reduces the risk premium, and a lower risk premium raises the justified multiple. <b>Four steps of transmission, each one valid, but the strength of the first step is unknown because the locked-volume ratio has not been disclosed.</b></p><p class='txt'>If locked volume is 80%, the 2027 revenue floor is very hard, a 10x PE is clearly low, and the target price should be raised. <b>If locked volume is 40%, the long-term agreements are better than nothing, 2027 still depends on spot pricing, and a 10x PE is fair.</b> One fact, two conclusions — the difference rests entirely on one undisclosed percentage.</p><p class='txt'>So the status of this assumption is partially verified. The direction is right; the strength is unknown. <b>The next step is not to find more materials, but to wait for the company to speak for itself.</b></p></div><div class="section"><div class="section-title">Falsification conditions: five in total; cut the position if any one is triggered</div><p class='txt'>First, quarterly gross margin falls more than 5 percentage points quarter on quarter. <b>A drop from 86.8% to below 81% signals that pricing is starting to loosen — the most sensitive signal.</b></p><p class='txt'>Second, DRAM contract prices turn negative quarter on quarter. <b>Spot prices lead contract prices by one quarter; a negative turn in contract prices marks the formal end of the upcycle.</b> This figure is available monthly from third-party sources, faster than financial reports.</p><p class='txt'>Third, the disclosed long-term agreement volume-lock ratio falls below 40%. <b>This shows long-term agreements are marketing rhetoric, not a structural change, and the premise of the entire thesis is gone.</b></p><p class='txt'>Fourth, Samsung passes HBM4 certification and starts using price to grab share. <b>With the three players' shares reshuffled, Micron's second-tier position will be squeezed and gross margin will decline faster than expected.</b></p><p class='txt'>Fifth, capital expenditure ÷ operating cash flow exceeds 60%. <b>This shows the company is expanding capacity at the top, planting the seeds of 2028 oversupply. This one must wait for the annual report figures.</b></p></div><div class="section"><div class="section-title">Watch calendar</div><p class='txt'>October 2026: the FY2026 annual report (10-K) is filed (per the company's historical cadence). <b>Watch three numbers: operating cash flow, capex, inventory balance.</b> This fills in the hard metric left unverified in m02.</p><p class='txt'>Mid-to-late December 2026: the FY2027Q1 results (FY2026Q1 was released in mid-December 2025; extrapolated from the same cadence, not a company announcement). <b>Watch three numbers: the share of volume locked under long-term agreements, quarterly gross margin, sequential revenue growth.</b> This is the most important disclosure.</p><p class='txt'>Early each month: DRAM spot and contract prices (third-party data). <b>This is the fastest thermometer, a quarter ahead of the financials.</b></p><p class='txt'>March to April 2027: Samsung and SK hynix quarterly results. <b>Watch two things: HBM4 qualification progress and both companies' capex guidance.</b> These two determine Micron's share and 2028 supply.</p><p class='txt'>June 2027: FY2027Q3 results. <b>If gross margin is still above 80% by then, the long-term agreement thesis largely holds and the rating can be upgraded from Hold to Buy.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Six assumptions: one falsified (no margin of safety), one validated (balance sheet), three pending verification, one in progress.</b> The thesis hinges entirely on the long-term contract. <b>Action: no move now; re-rate after the January 2027 quarterly report discloses the locked-volume ratio — upgrade if above 60%, exit if below 40%.</b></p></div>
+</div>
+<div class="footer">Micron Technology (MU) · 2026/12/13</div>
+</body>
+</html>

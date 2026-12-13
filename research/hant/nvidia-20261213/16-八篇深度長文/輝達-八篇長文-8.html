@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⑧ 決策框架：什麼價格買、什麼訊號賣、什麼情況不碰 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/16-八篇深度长文/英伟达-08-决策框架.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/16-八篇深度長文/輝達-八篇長文-8.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/16-Eight-Long-Essays/NVIDIA-Eight Essays-8.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>⑧ 決策框架：什麼價格買、什麼訊號賣、什麼情況不碰 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 第八篇</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>把前面七篇的結論壓成一張紙。<b>買的條件是報表乾淨，賣的條件是收入轉負，不碰的條件是出現重述。</b> 三個條件都不涉及股價，因為股價是結果不是原因。唯一用價格的地方是倉位，不是判斷。</p></div><table class="dt"><caption>決策框架的三個條件</caption><thead><tr><th>動作</th><th>條件</th><th>當前狀態</th><th>執行</th></tr></thead><tbody><tr><td>買</td><td>10-Q 無重述 + 營業現金流／稅後淨利 ≥ 0.6</td><td>未滿足（10-Q 未交）</td><td>滿足後建 3%，驗證後加到 8%</td></tr><tr><td>賣</td><td>資料中心收入首次較上季轉負，或擔保餘額超稅後淨利 60%</td><td>未觸發</td><td>減倉一半</td></tr><tr><td>不碰</td><td>出現重述、減值、審計保留意見</td><td>未觸發</td><td>清零，不看價格</td></tr></tbody></table><div class="note">條件為本報告自訂，觸發閾值基於歷史財務結構與風險承受度。</div><div class="section"><div class="section-title">買：兩個條件同時滿足</div><p class='txt'>第一個條件，10-Q 提交且無重述。這是硬門檻，沒有例外。理由很簡單，你買的是這家公司的利潤，利潤寫在報表上，報表沒交就沒法買。</p><p class='txt'>第二個條件，營業現金流／稅後淨利 ≥ 0.6。上一季 0.40，這一季沒交。0.6 這個門檻不是拍腦袋，是製造業的正常水準。<b>低於 0.6 說明利潤的現金含量不足，高於 0.8 說明品質優秀。</b></p><p class='txt'>兩個都滿足，建 3%。等下一個季度現金流繼續在 0.6 以上，加到 8%。<b>價格在這一步裡不參與決策，只在極端情況下參與，110 美元以下可以放寬到只滿足第一個條件。</b></p><p class='txt'>為什麼要分兩步？因為一次性建滿的人，遇到第二個季度的壞消息會慌。分兩步的人，第二步是他的選擇，不是他的被動。<b>倉位節奏影響心態，心態影響判斷，這是投資裡最容易被低估的因果關係。</b></p></div><div class="section"><div class="section-title">賣出：兩個訊號，不看價格</div><p class='txt'>第一個訊號是資料中心收入首次環比轉負。注意是環比，不是同比。同比會因為基期失真，環比才是真實的需求變化。上季 890 億、這季 1,076 億，環比 +20.9%，只要出現一次負數，需求拐點就到了。</p><p class='txt'>第二個訊號是信用擔保餘額超過淨利的 60%。現在是 48%，再漲 12 個點就到了。<b>這家公司如果開始替客戶承擔更多信用，說明客戶更缺錢。</b></p><p class='txt'>兩個訊號任一個觸發，減倉一半。兩個同時觸發，清倉。<b>不設價格停損，因為對一家淨現金 590 億、毛利率 74.8% 的公司，價格停損只會在最低點把你洗出去。</b></p></div><div class="section"><div class="section-title">不碰：一條紅線</div><p class='txt'>出現重述、計提減值、或審計保留意見，直接清零，不看價格。</p><p class='txt'>為什麼這麼狠？因為這類事件一旦發生，意味著過去四個季度的利潤都不可信，13.7 倍 PE 的分母要重算。更麻煩的是信任恢復需要時間，機構資金的合規規定會強制減倉。<b>這類事件的股價修復週期通常在兩年以上。</b></p><p class='txt'>歷史上有很多例子。2001 年的安隆、2002 年的世界通訊、2015 年的東芝，都是先從報表延期開始的。<b>我不認為輝達會走到那一步，但規則要在事情發生之前寫好。</b></p></div><div class="section"><div class="section-title">價格的角色：只定倉位，不定判斷</div><p class='txt'>三個價格錨。110 美元以下，是純估值買點，對應 FY2028 中性 EPS 的 7.6 倍。173 美元，是中性情景目標價，對應 12 倍。235 美元，是樂觀情景目標價，對應 14 倍。</p><p class='txt'><b>這三個數只影響買多少、什麼時候減，不影響買不買。</b>買不買由那兩個條件決定，因為條件是可驗證的，價格是不可預測的。</p><p class='txt'>時間維度也要寫進去。三個月的複核點是 10-Q 提交，六個月的複核點是 FY2027Q4 財報與 2027 年指引，十二個月的複核點是雲廠資本支出落地情況。<b>每個複核點只回答一個問題，不重複回答。</b>這樣就不會陷入天天看盤、天天改判斷的循環。</p><p class='txt'>框架的最後一句：<b>先用條件篩掉不該買的公司，再用價格決定買多少。</b>反過來做的人，最後都會在便宜的公司裡挑出一堆爛公司。</p><p class='txt'>最後一個提醒。框架最大的價值不是讓你賺得多，是讓你少犯錯。<b>一個人一輩子只要避開幾次大錯，剩下的時間自然會有複利。</b>這份框架的全部意義就在這裡。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>三個條件，一張紙就能寫完。</b>買要報表乾淨加現金流健康，賣要收入環比轉負或擔保超線，不碰要重述減值。<b>價格只決定倉位，不決定判斷。當前三個買入條件一個都沒滿足，所以動作是等，不是買，也不是賣。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

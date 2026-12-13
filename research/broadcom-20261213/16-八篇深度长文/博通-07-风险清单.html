@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第七篇：风险清单 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/16-八篇深度长文/博通-07-风险清单.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/16-八篇深度長文/博通-八篇長文-7.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/16-Eight-Long-Essays/Broadcom-Eight Essays-7.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>第七篇：风险清单 — 博通</h1>
+  <div class="subtitle">五条风险，只有一条今天生效</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>风险要排序，不排序的清单等于没有清单。五条风险里，客户集中最可能发生，毛利率下滑最确定发生，杠杆最不紧急，估值最贵，技术路线最不确定。<b>但只有一条今天就在生效，就是估值。其余四条都是未来三到五年才可能兑现的事。</b></p></div><div class="section"><div class="section-title">五条风险，按时间排</div><p class='txt'>今天就生效的：估值。37.7 倍 TTM，对应增速会从 97% 掉到 40%，这个组合在任何市场都偏贵。股价已经用 -27.2% 的跌幅表达过一次，还会再表达一次。</p><p class='txt'>每季度生效的：毛利率。75.8% 到 72.0%，方向明确。跌到 70% 是混合效应的底，跌破 68% 是议价权问题。这条风险不需要等，下一份财报就能看到。</p><p class='txt'>三到五年生效的：客户集中与分单。六成收入来自少数客户，客户的自研团队在长大，第二供应商在等机会。<b>这条风险最可能发生，也最难观察，因为它不发公告。</b></p><p class='txt'>取决于事件的：杠杆。286 亿美元净负债不是问题，问题是下一笔并购的规模。如果是一千亿美元级，净负债跳到 800 亿，估值逻辑就变了。最后一条是技术路线，万一 AI 算力的架构发生根本变化，定制 ASIC 的需求会消失，这条概率低，影响最大。</p></div><div class="section"><div class="section-title">为什么估值是最贵的那条</div><p class='txt'>四条业务风险加起来，对利润的影响是渐进的。毛利率从 72% 掉到 68%，净利少 60 多亿，EPS 少 1.3 美元。客户丢一个，收入少一成。这些都不致命。</p><p class='txt'>估值风险不一样，它是断崖式的。37.7 倍到 20 倍，股价跌 47%，一年就完成，不需要任何业务恶化，只需要市场改一个假设。<b>而市场的假设是会改的，尤其当增速从 97% 掉到 40% 的时候。</b></p><p class='txt'>所以这份风险清单的用法是：业务风险用来决定“要不要长期持有”，估值风险用来决定“什么时候买”。<b>两件事分开处理，才不会在股价跌的时候把好公司卖掉，也不会在股价涨的时候把贵的当便宜。</b></p></div><div class="section"><div class="section-title">监测体系：三条线</div><p class='txt'>第一条线是财报，每季度一次。看三个数：AI 半导体收入、单季毛利率、经营费用。<b>AI 收入的门槛是 280 亿美元，毛利率的门槛是 70%，费用的门槛是 63 亿。三个数都在季报里，不需要预测。</b></p><p class='txt'>第二条线是产业链，每月一次。看台积电的先进制程排产、CoWoS 的产能、HBM 的价格。这三件事决定博通能不能交货，也决定它的成本。</p><p class='txt'>第三条线是客户，每季度一次。看云厂的资本开支指引、自研团队的招聘规模、有没有第二供应商的消息。<b>这条线最模糊，但最早，它比财报早六到十二个月给出信号。</b></p></div><div class="section"><div class="section-title">第六条风险：商誉与会计</div><p class='txt'>前面五条风险都在业务层面，还有一条在会计层面，容易被忽略。二十年六笔大并购，商誉与无形资产在资产表上占大头，账面净资产只有 1,120 亿美元（粗算），P/B 14.9 倍。</p><p class='txt'>商誉不减值的前提是“被收购的业务现金流符合预期”。CA、Symantec 都符合，VMware 目前也符合。但如果 VMware 的客户流失加速，就会触发商誉减值，那是一次几十亿到上百亿美元的非现金损失。<b>它不影响现金流，但会影响账面利润和净资产，进而影响以 PB 或 ROE 为锚的估值。</b></p><p class='txt'>这条风险的概率不高，因为商誉减值通常发生在收购后的三到五年，VMware 是 2023 年买的，窗口在 2026 到 2028 年。影响是中等的，一次减值不会改变公司的赚钱能力，但会让报表难看一个季度。<b>对长期投资者，这是噪音，对短期交易者，这是信号。</b></p><p class='txt'>所以完整的风险清单是六条，不是五条。前五条在业务，第六条在会计。六条里真正能让公司伤筋动骨的只有一条，客户分单，其余五条都是估值层面的波动。<b>分清“伤生意”和“伤股价”，是这份清单最大的用处。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>五条风险，只有估值今天生效。</b>毛利率每季度可看，客户集中三到五年兑现，杠杆取决于下一笔并购，技术路线概率低影响大。<b>监测三条线：财报（AI 收入 280 亿、毛利率 70%、费用 63 亿）、产业链（台积电排产与 HBM 价格）、客户（资本开支与招聘）。财报最准但最晚，客户最早但最模糊。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

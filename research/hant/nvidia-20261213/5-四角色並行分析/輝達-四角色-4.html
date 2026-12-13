@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>風險評估（李錄視角） — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/5-四角色并行分析/英伟达-风险评估-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/5-四角色並行分析/輝達-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/5-Four-Role-Analysis/NVIDIA-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>風險評估（李錄視角） — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 五個能算的風險，一個算不清的風險</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>把風險拆開來看，五個能算：客戶集中度、表外承諾、政策管制、估值波動、競爭替代。一個算不清：循環融資的真實規模。<b>能算的五個都不足以否決這筆投資，算不清的那一個足以讓倉位打對折。</b> 10-Q 延期把第六個風險從「算不清」變成了「看不全」。</p></div><table class="dt"><caption>風險清單與量化</caption><thead><tr><th>風險</th><th>當前資料</th><th>觸發閾值</th><th>影響</th></tr></thead><tbody><tr><td>客戶集中</td><td>前三大客戶占收入 44%，前五應收占 70%（上季 10-Q）</td><td>單一客戶超過 25%</td><td>議價權反轉</td></tr><tr><td>表外承諾</td><td>供應承諾 2,790 億美元，信用擔保上限 1,085 億美元（上季末）</td><td>擔保／淨利 超過 1 倍</td><td>高：減值風險</td></tr><tr><td>揭露可靠性</td><td>10-Q 延後申報（2026/12/04），董事會調查尚未結案</td><td>出現重述或審計保留</td><td>極高：估值體系重構</td></tr><tr><td>政策管制</td><td>出口管制審查進行中，中國資料中心收入按零處理</td><td>管制擴大到中東或歐洲</td><td>收入缺口</td></tr><tr><td>估值波動</td><td>Beta 2.32，52 週 -30.61%，距高點 -46.7%</td><td>跌破 125.53（52 週低點）</td><td>低：情緒</td></tr><tr><td>循環融資</td><td>據媒體約 1,020 億美元（雲端服務協議＋未開工租約）</td><td>無法量化</td><td>未知：這是最大的那一個</td></tr></tbody></table><div class="note">表外承諾為上季末（FY2027Q2 10-Q）口徑，本季數據隨 10-Q 延期暫未披露。循環融資規模為媒體解讀口徑，公司未確認，本報告不用於計算。</div><div class="section"><div class="section-title">五個能算的：都不致命</div><p class='txt'>客戶集中是老問題。前三大客戶 44%、前五應收 70%，這個結構從 2024 年就存在，市場已經習慣了。議價權反轉的前提是這些客戶找到替代方案，而替代方案（自研 ASIC）的產出目前還撐不起他們的算力需求。</p><p class='txt'>表外承諾是真問題。供應承諾 2,790 億美元、信用擔保上限 1,085 億美元，後者相當於 TTM 淨利的 48%。如果其中一成發生違約，減值是 108 億美元，占淨利 5%，能扛。如果三成違約，就是 15%，利潤表要重畫。</p><p class='txt'>政策管制、估值波動、競爭替代三個都是慢變量。<b>慢變量的特點是不會讓你一夜之間虧錢，但會讓你在五年裡一直賺不到錢。</b></p><p class='txt'>政策這一條可以量化一部分。公司在上季電話會裡給的口徑是，中國資料中心收入按零處理。也就是說當前的 1,158 億美元營收裡，中國貢獻接近零。這既是壞消息（丟了市場），也是好消息（下行空間的估值已經出清）。管制如果擴到中東或歐洲，那是新增缺口，目前只看到審查，沒有看到擴大範圍。</p></div><div class="section"><div class="section-title">第六個：算不清的那個</div><p class='txt'>循環融資這個詞是 2026 年市場造出來的。意思是：輝達投錢給客戶，客戶拿這筆錢買輝達的卡，輝達再把這些收入記進報表。錢在圈裡轉了一圈，收入是真的，現金也是真的，但來源是公司自己。</p><p class='txt'>據媒體對 10-Q 口徑的解讀，雲端服務協議與尚未開始的資料中心租約合計約 1,020 億美元。這個數如果屬實，相當於 TTM 營收的 28%。公司沒有確認，10-Q 也沒有提交。</p><p class='txt'><b>這類結構的風險不在於它違規，而在於它把需求的真實性變成了一個無法獨立驗證的命題。</b>你能驗證的是收入，驗證不了的是收入背後那筆錢的最終來源。</p></div><div class="section"><div class="section-title">倉位怎麼定：按二元事件，不按機率</div><p class='txt'>如果按機率加權，中性 173 美元、悲觀 80 美元，期望值 165 美元，比現價高 29%，看上去該重倉。但第六個風險是二元的：要麼 10-Q 乾淨，要麼不乾淨。</p><p class='txt'>二元事件的處理辦法不是算期望，是控制單筆損失。規則寫死：單一持倉不超過組合 8%，本報告建議的初始倉位 3% 到 5%，只有在 10-Q 落地且無重述之後才允許加到 8%。</p><p class='txt'><b>這不是膽小，這是承認自己算不清。</b>算不清的東西不該用倉位去賭，該用時間來換。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>五個能算的風險都不致命，一個算不清的風險決定倉位。</b>客戶集中和表外承諾是慢性病，政策與競爭是慢變量，估值波動是噪音。<b>真正的風險是 10-Q 裡那份還沒公開的附註。動作：初始倉位 3% 到 5%，10-Q 乾淨後加到 8%，出現重述則清零。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

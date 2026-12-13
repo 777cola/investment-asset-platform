@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>编辑润色版：一份财报，三个数字 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/8-财报团队解读/甲骨文-06-编辑润色版.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/8-財報團隊解讀/甲骨文-財報團隊解讀-6.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/8-Earnings-Team-Read/Oracle-Earnings Team-6.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>编辑润色版：一份财报，三个数字 — 甲骨文</h1>
+  <div class="subtitle">去掉口水，只留能验证的</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这份财报真正重要的是三个数字，自由现金流为负、毛利率 60.0%、总债务 1,691.4 亿美元。其他的都是解释。<b>三个数字连起来是一句话，这家公司在借钱把增长买下来，而增长的含金量在下降。</b></p></div><table class="dt"><caption>三个数字</caption><thead><tr><th>数字</th><th>本期</th><th>看什么</th></tr></thead><tbody><tr><td>自由现金流</td><td>负</td><td>什么时候转正，转正之前所有估值都是假设</td></tr><tr><td>毛利率</td><td>60.0%（四季前 66.5%）</td><td>结构性能不能守住 60%</td></tr><tr><td>总债务</td><td>1,691.4 亿美元</td><td>到期结构与再融资成本</td></tr></tbody></table><div class="note">三个数字均来自公司披露或公开口径。</div><div class="section"><div class="section-title">第一个数字：自由现金流为负</div><p class='txt'>一家净利率 24% 的公司，现金是净流出的。这件事的含义不是「经营不善」，是「扩张太猛」。两者的区别很重要，前者是生意坏了，后者是节奏问题。节奏问题可以修，生意坏了修不了。</p><p class='txt'>修的办法只有一个，让资本开支停下来。但订单在排队，停下来收入确认不了，评级和股价一起完蛋。所以这是一条不能回头的路，只能往前开，开到订单变现的那一天。</p></div><div class="section"><div class="section-title">第二个数字：毛利率 60.0%</div><p class='txt'>四季前是 66.5%，掉了 6.5 个百分点。掉的不是效率，是结构。低毛利的 OCI 占比上升，高毛利的数据库占比下降。这个趋势不可逆，除非 OCI 的规模效应突然出现。</p><p class='txt'>60% 是一条心理线。守住，说明定价还有一点主动权。守不住，说明 OCI 已经变成纯价格战，那这门生意的估值锚要再往下移一档。</p></div><div class="section"><div class="section-title">第三个数字：1,691.4 亿美元</div><p class='txt'>这个数字本身不可怕，可怕的是它还在涨，而自由现金流还是负的。两个方向相反的曲线，交叉点就是风险爆发点。按现在的速度，交叉点不会太远。</p><p class='txt'>评级逼近垃圾级是市场给这个数字的定价。真要下调，融资成本跳 200 个基点，一年多付 20 到 30 亿美元利息，净利砍掉一成到一成五。<b>这不是预测，是算术。</b></p></div><div class="section"><div class="section-title">一句话版本</div><p class='txt'>如果只能留一句话，留这句。甲骨文用 1,691 亿美元的债，换来 29.6% 的收入增长和一张为负的现金流表，账面上赚了 187 亿，口袋里少了钱。<b>这不是好公司变坏，是好生意被新生意拖住了。</b></p><p class='txt'>最后提醒一句，这份财报的可信度是够的。收入、毛利、净利三个数互相咬合，环比同比没有打架，没有靠一次性收益撑数字。问题不在真假，在结构。看财报看到最后，看的是结构，不是真假。</p></div><div class="section"><div class="section-title">定价权：已经转到债券手里</div><p class='txt'>再补一句市场层面的观察。这只股票的定价权已经从股票投资者手里转到了债券投资者手里。证据是股价跟着信用利差走，不跟着盈利预期走。10 年期公司债利差每走阔 50 个基点，股价大概跌 8% 到 10%（媒体口径的观察，不是精确回归）。<b>在这种结构下看股票，要先看债。</b></p><p class='txt'>这也是为什么 12 月 10 日那条关于融资安排的消息能带来反弹。市场真正在意的不是订单，是钱从哪来。多元化资金来源这句话，翻译过来就是，不再只靠一家银行、一种工具、一个市场。<b>这句话能托住股价两三天，托不住三个月，因为融资安排解决的是流动性，解决不了杠杆。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>编辑版结论：三个数字，一句话。</b>增长真、利润真、现金假。三个数字里任何一个转向，故事就能继续，三个都不转，15 倍 PE 也不是底。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

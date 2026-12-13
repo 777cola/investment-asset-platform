@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>风险评估（李录视角） — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261213/5-四角色并行分析/美光科技-风险评估-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/5-四角色並行分析/美光科技-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/5-Four-Role-Analysis/Micron Technology-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>风险评估（李录视角） — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 三个能算的风险，一个算不清的</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $756.75（+6.62%，12/11 收盘） &nbsp;·&nbsp; 市值 约 8,588.6 亿美元（11.35 亿股） &nbsp;·&nbsp; PE(TTM) 约 10.2x（前瞻约 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261213/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>美光的风险清单不长，但排第一的那条没法精确量化。能算的是估值、客户集中、中国敞口。算不清的是价格拐点，因为它取决于三家排产和 AI 资本开支，这两个变量连公司自己都在猜。<b>投资里最贵的不是风险大，是风险不可测，而周期股的不可测性写在基因里。</b></p></div><table class="dt"><caption>风险清单与可测性</caption><thead><tr><th>风险</th><th>规模 / 事实</th><th>可测性</th><th>对估值的影响</th></tr></thead><tbody><tr><td>价格周期见顶</td><td>DRAM 现货 2026 年内同比近 +800%，毛利率 86.8% 无先例</td><td>低：只能看库存与合约价，拐点事后才确认</td><td>最大的下跌来源，可达 −50%</td></tr><tr><td>三家同时扩产</td><td>三家 2026 年扩产预算在历史最高一档</td><td>中：资本开支可跟踪，产能释放滞后 18 个月</td><td>决定 2028 年的盈利中枢</td></tr><tr><td>客户集中</td><td>英伟达为 HBM 主客户，具体占比未披露</td><td>中：可从产业链侧面验证</td><td>压制倍数，不改变方向</td></tr><tr><td>中国与替代</td><td>2023 年起关键信息基础设施禁用，数据中心业务基本清零</td><td>高：已发生</td><td>已在预期内，不再是变量</td></tr><tr><td>估值与波动</td><td>PB 6.19x，Beta 2.46，距高 −37.6%</td><td>高</td><td>决定持仓体验与止损位</td></tr></tbody></table><div class="note">Beta(5Y) 2.46 为行情终端口径。客户集中度公司未披露，标未披露。中国相关事实依据 2023/05 网信办审查结论。</div><div class="section"><div class="section-title">价格周期：唯一真正决定盈亏的那一条</div><p class='txt'>毛利率 86.8% 这个数放在任何行业都是异常值。异常的东不会长期存在，问题是它以什么方式回归。<b>三种路径，软着陆是每年掉 10 个百分点，三年回到 50%。硬着陆是一个季度掉 20 个百分点，跟 2019 年一样。</b></p><p class='txt'>软着陆的概率被长协抬高了。2027 年的量价提前锁掉一部分，收入端的下滑会被推迟。但成本端不会等你，新产能投产就开始计提折旧，折旧是固定的，收入一掉，毛利率掉得比收入快。<b>这是重资产行业的杠杆，上行时放大利润，下行时放大亏损。</b></p><p class='txt'>可跟踪的指标有三个。DRAM 现货价同比，这个最灵敏，但它领先合约价一个季度。合约价环比，这个决定财报。库存天数，这个决定拐点的时间。<b>三个指标里我最看重库存天数，因为它是唯一一个公司无法修饰的数。</b></p></div><div class="section"><div class="section-title">扩产与替代：慢变量，但决定终局</div><p class='txt'>三家 2026 年都在扩产，投入强度在历史最高一档。产能建设周期 18 到 24 个月，所以 2026 年投的钱，2028 年变成供给。<b>如果 2028 年的需求增速掉到 10% 以下而供给增速是 20%，价格战就是必然的，这不需要预测能力，只需要算术。</b></p><p class='txt'>中国替代是另一条线。长江存储在 NAND 上已经有规模，DRAM 在追，HBM 短期做不了。<b>它的影响不是抢走美光的客户，是压低标准品的价格天花板。</b>标准品价格上不去，HBM 的高毛利就成了唯一的利润来源，公司的盈利结构会变得更集中、更脆弱。</p><p class='txt'>客户集中这条要放在替代的框架里看。英伟达是 HBM 主客户，这个关系短期稳固，因为认证壁垒高。<b>但客户集中的风险从来不是客户不买，是客户开始自己造或者扶持第二供应商。</b>英伟达有强动机扶持海力士和三星来压价，这件事已经在发生，只是速度慢。</p></div><div class="section"><div class="section-title">估值与波动：2.46 的 Beta 意味着什么</div><p class='txt'>Beta(5Y) 2.46 是一个诚实的数字。它说的是这只股票的波动是大盘的两倍半，大盘跌 10%，它跌 25%。<b>这不是风险偏好问题，是仓位问题。</b>同样的 5% 仓位，在这只股票上承担的风险敞口等于别人 12.5% 的仓位。</p><p class='txt'>距 52 周高点 −37.6%，这个跌幅已经把一部分周期预期打进去了。但要注意，跌 37.6% 之后 PE 还有 10.18 倍，PB 还有 6.19 倍。<b>说明跌的是估值，不是盈利，盈利还在往上走。等盈利开始往下走的时候，估值和盈利会同时下行，那才是主跌段。</b></p><p class='txt'>所以止损位不能按百分比设。按基本面设，单季毛利率环比掉超过 5 个百分点，或者 DRAM 合约价环比转负，就减半仓。<b>按价格设也可以，跌破 400 美元（对应 3.3 倍 PB）清仓重新评估。两套规则选一套，不要混用。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>三个风险能算，一个不能算。</b>能算的三个最坏情况是股价跌 50%，不能算的那个也是跌 50%，两者叠加就是 2023 年的重演。<b>处理方式不是预测，是仓位，单一持仓不超过 4%，不加杠杆，跌破 400 美元清仓，基本面恶化就减半。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

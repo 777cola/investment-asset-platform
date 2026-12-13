@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>組合管理 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/14-组合管理建议/英伟达-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/14-組合管理建議/輝達-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/14-Portfolio-Action/NVIDIA-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>組合管理 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 組合管理</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>先定框架再看價格。這是一家 Beta 2.32、52 週跌 30.61% 的公司，波動是大盤的兩倍多，單一持倉上限 8%，當前建議 3% 到 5%。<b>現價 127.53 美元不加，因為 10-Q 沒交，110 美元以下才是純估值買點。</b> 加倉分兩步，10-Q 落地加一次，現金流驗證再加一次。</p></div><table class="dt"><caption>倉位建議（按情景）</caption><thead><tr><th>情境</th><th>觸發條件</th><th>目標倉位</th><th>理由</th></tr></thead><tbody><tr><td>當前</td><td>現價 127.53 美元，10-Q 未交</td><td>3% 到 5%</td><td>估值已在區間，報表未驗證，只能用觀察倉</td></tr><tr><td>10-Q 無保留意見</td><td>提交且無重述，審計意見標準</td><td>加到 5% 到 6%</td><td>二元風險解除，估值折價收窄</td></tr><tr><td>現金流驗證</td><td>營業現金流／稅後淨利回到 0.6 以上</td><td>加到 8%</td><td>利潤品質確認，可給 15 倍</td></tr><tr><td>出現重述或減值</td><td>公告重述、計提減值、審計保留</td><td>清零</td><td>論文作廢，不看價格</td></tr></tbody></table><div class="note">倉位上限 8% 為本報告自訂，依據是 Beta 2.32 與單一事件風險。現價為 2026/12/11 收盤。</div><div class="section"><div class="section-title">為什麼是 5%，不是 10%</div><p class='txt'>三個理由。第一，Beta 2.32，意味著它的波動是大盤的兩倍多，10% 的倉位等於 20% 以上的組合波動貢獻。第二，10-Q 是一個二元事件，要麼乾淨要麼不乾淨，中間狀態很少。第三，客戶的資產負債表風險還沒定價，這類風險的特點是爆發時不給你反應時間。</p><p class='txt'><b>一家公司再好，只要它有一個無法量化的尾部風險，倉位就該按「可能歸零」來設計，不是按「可能翻倍」。</b>這是凱利公式的常識，也是活下去的常識。</p><p class='txt'>換個算法。假設 10-Q 乾淨的勝率是 70%，乾淨之後目標價 173 美元，不乾淨的目標價 80 美元。按 127.53 美元的現價算，這個賭局的期望值是 145 美元，正收益 14%。<b>14% 的期望收益配 37% 的下行，凱利公式給出的最優倉位不到 3%。</b>這就是為什麼現在只能放觀察倉。</p></div><div class="section"><div class="section-title">已有持倉的人怎麼辦</div><p class='txt'>分成三種情況。</p><p class='txt'>浮虧在 20% 以內的，不動。這個位置的下跌主要是估值殺，生意的三條假設沒有壞，賣出的理由不成立。</p><p class='txt'>浮虧超過 40% 的，比如在 220 美元附近買的，也不動，但要接受一件事：回本需要股價翻倍，時間可能兩年以上。這個位置上割肉，等於把已經承擔的波動變成永久損失。<b>除非 10-Q 出現重述，否則不割。</b></p><p class='txt'>倉位超過 10% 的，減到 8%。不是為了止損，是為了留出加倉空間。10-Q 乾淨以後，你有子彈可以補，這比死守一個過大的倉位更有價值。</p></div><div class="section"><div class="section-title">加倉、減倉、不設止損</div><p class='txt'>加碼點兩個。第一個是 10-Q 提交且無重述，無論價格在哪個位置，都可以加 2%。第二個是 110 美元以下，這是純粹的價格條件，對應 FY2028 中性 EPS 14.44 美元的 7.6 倍，也是悲觀情景 80 美元的 1.4 倍位置。</p><p class='txt'>減碼點兩個。資料中心收入首次環比下滑，減一半。信用擔保餘額繼續擴大且超過淨利的 60%，減一半。</p><p class='txt'>不設價格停損。<b>對一家淨現金 590 億美元、毛利率 74.8% 的公司，價格停損只會讓你在最低點賣掉。</b>停損應該按事件設，不按價格設。</p></div><div class="section"><div class="section-title">與其他持倉的相關性：它是 AI beta 的最高倍數</div><p class='txt'>如果組合裡已經有台積電、博通、美光，那輝達的倉位要打折。這四家在同一輪資本支出週期裡同漲同跌，2026 年 11 月到 12 月的走勢就是證據。</p><p class='txt'>相關性上，輝達與博通的相關係數最高，因為都是 AI 晶片，與美光次之，因為它是上游。<b>持有三家 AI 晶片公司不等於分散，等於把同一個風險放大三倍。</b></p><p class='txt'>如果組合裡只有它一家 AI 算力標的，8% 的上限是合理的。如果已經有台積電，把輝達壓到 5% 以內，兩家加起來不超過 12%。</p><p class='txt'>相關性還體現在匯率和利率上。兩家都是美元資產，都受實際利率影響，2026 年 11 月那一輪下跌裡，聯準會官員的講話和 AI 資產的拋售同時發生，分不清哪個是因哪個是果。<b>這類相關性沒法用行業分散解決，只能用總倉位控制。</b></p><p class='txt'>還有一個容易忽略的相關性，就是客戶。輝達的客戶是雲廠，台積電的客戶是輝達和雲廠的自研晶片部門，博通的客戶是同一批雲廠。<b>三家公司的收入最終來自同一個錢包。</b>這個錢包縮水的時候，全部一起縮。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>框架：上限 8%，現價 3% 到 5%，不設價格停損，只設事件停損。</b>加倉分兩步，10-Q 乾淨加 2%，現金流驗證加到 8%。減倉條件兩個，資料中心收入環比轉負，或擔保餘額超過淨利 60%。<b>如果組合裡已有台積電或博通，輝達壓到 5% 以內，兩家合計不超過 12%。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

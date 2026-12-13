@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四大师研究 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/4-四大师深度研究/英伟达-四大师研究.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/4-四大師深度研究/輝達-四大師研究-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/4-Four-Masters/NVIDIA-Four Masters-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>四大师研究 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 四大师研究</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四个人的结论罕见地接近：生意是一流的，价格这次也进了合理区间，唯一让人不敢下手的是 12/4 那份 10-Q 延期公告。段永平会说这是"看得懂的好生意遇到看得懂的价格"，巴菲特会补一句"但我看不懂它的应收账款"，芒格会把问题翻译成"市场为什么会把一家利润翻倍的公司打到 13 倍"，李录会提醒收费站的收费标准写在附注里。<b>四个人都同意：先等 10-Q，再谈仓位。</b></p></div><table class="dt"><caption>三情景估值（FY2028 EPS 为基准，12 个月目标价）</caption><thead><tr><th>情景</th><th>核心假设</th><th>FY2028 EPS</th><th>目标 PE</th><th>目标价</th><th>相对现价</th></tr></thead><tbody><tr><td>悲观</td><td>客户资本开支 2027 年见顶，收入确认口径收紧，FY2028 营收下滑 10%</td><td>8.00 美元</td><td>10x</td><td>80 美元</td><td>-37%</td></tr><tr><td>中性</td><td>增速从 103% 降到 35%，毛利率守住 73%，10-Q 无重述</td><td>14.44 美元</td><td>12x</td><td>173 美元</td><td>+36%</td></tr><tr><td>乐观</td><td>FY2028 增速 50% 以上，机柜级产品放量，毛利率回到 75%</td><td>16.80 美元</td><td>14x</td><td>235 美元</td><td>+84%</td></tr></tbody></table><div class="note">FY2028 EPS 中性值 14.44 美元 = 127.53 ÷ 8.83（前瞻 PE 反推）。悲观与乐观为本报告假设，目标 PE 参考当前 13.7 倍 TTM 与 2025 年以来的估值区间下沿。现价 127.53 美元（2026/12/11）。</div><div class="section"><div class="section-title">段永平：看得懂的好生意，终于遇到看得懂的价格</div><p class='txt'>这门生意我看得懂。卖算力，客户排队，价格自己定，毛利率 74.9%，净利率 62.5%，账上净现金 590 亿美元，不用求人借钱。这种生意模式在我看过的公司里排得上前几名。十年前我说过，好生意就是傻子都能经营的公司，英伟达现在离这个标准差得远，它太依赖一个人和一代产品，但也够好了。</p><p class='txt'>价格呢？13.7 倍 TTM，8.8 倍前瞻，半年前是 28 倍。<b>同样的生意，价格打了对折，利润还翻了一倍，这种情况不常见。</b>按我的算法，如果它未来五年能保持 20% 的增长，现在这个价是便宜的，如果只能保持 10%，也就值这个价。</p><p class='txt'>很多人现在说这是十年一遇的机会，我不这么看。机会不在于跌了多少，在于你懂不懂它为什么跌。2000 年互联网泡沫的时候，很多公司跌了九成，后来又跌了一半，因为跌到便宜和真的便宜是两件事。</p><p class='txt'>但有一件事我没搞懂。<b>10-Q 为什么交不出来。</b>财报是公司的成绩单，成绩单晚交，只有两种可能，一种是流程问题，一种是内容有问题。我分不清是哪种，分不清就不下重手。我可以等，等一份完整的报表，等一个不需要我去猜的价格。不追跌，是因为跌本身不是买入理由。</p></div><div class="section"><div class="section-title">巴菲特：护城河没动，但我看不懂它的应收</div><p class='txt'>先看护城河。这家公司有定价权，毛利率 74.9% 维持了四个季度，营业利润率 66.9%，客户还得先付钱。这种生意我在 1972 年买喜诗糖果的时候见过一次，在 1988 年买可口可乐的时候见过一次。护城河是真的，而且比大多数科技公司深，因为它不在芯片上，在二十年积累的软件生态里。</p><p class='txt'>再看资本配置。净现金 590 亿美元，总债务 387 亿美元，派息率 10.74%，剩下的利润留在表内扩产。这个做法我认可，一家 ROE 117% 的公司不该把利润分掉。</p><p class='txt'>问题在资产的另一侧。<b>净利率 62.5%，上一季经营现金流只有净利的 40%，前五大客户的应收占到七成。</b>这三个数放在一起，说明它在替客户垫钱。我买过不少公司，凡是收入增长快于现金回收的，最后都要回答一个问题：这些应收最后收得回来吗。10-Q 延期让这个问题没有答案。我宁愿少赚一段，也不愿意在附注没读之前付钱。错过一次不丢人，看错一次很贵。</p></div><div class="section"><div class="section-title">芒格：跌一半的原因不是估值，是信任</div><p class='txt'>反过来想。一家营收翻倍、毛利率 75%、净现金 590 亿美元的公司，股价从 239 美元跌到 127 美元，跌了 46.7%。如果只是估值杀，从 28 倍杀到 13.7 倍，杀完了就该稳住。它没有稳住，因为杀的不是估值，是信任。</p><p class='txt'>信任这东西的定价方式很特别。<b>你不需要证明自己有问题，你只需要让人没法证明你没问题。</b>一份延期的 10-Q 就做到了这件事。市场里有几类钱，一类看增长，一类看现金流，一类看治理。前两类在 13.7 倍这里已经开始买了，第三类还没进场，第三类恰恰是持仓周期最长的那一类。</p><p class='txt'>再说激励。管理层把客户的算力需求变成了自己的收入，同时用供应承诺和信用担保把未来的产能锁住。这个做法在需求上行时是护城河，在下行时是绞索。<b>我不担心它的竞争力，我担心它在替整个行业的资产负债表兜底。</b>聪明人做傻事的时候，通常是因为别人都在做。</p><p class='txt'>还有一点值得说：这一轮下跌里最该看的是公司会不会用回购托价。如果它选择不托，说明管理层认为现金该留在表内，那对长期股东是好事，对短期股价不是。</p></div><div class="section"><div class="section-title">李录：收费站还在，收费标准写在附注里</div><p class='txt'>从文明演进的角度看，这一轮 AI 是过去两百年里少见的通用技术扩散，算力是它的基础设施。收费站的位置只有几个，英伟达是其中最显眼的一个，因为它同时掌握了芯片、机柜和网络三层的标准和产能。这种位置一旦形成，通常能维持十年以上，因为它不是靠一项专利，是靠一整个生态的惯性。</p><p class='txt'>估值上，13.7 倍 TTM 对一个还在翻倍增长的基础设施公司来说不贵。如果十年后全球算力支出比现在高五倍，而英伟达还能拿走其中的四成，今天的市值只是起点。<b>长期看，这类公司的回报不来自倍数扩张，来自利润的复利。</b></p><p class='txt'>但长期主义不等于忽略短期事实。收费站的问题是收费标准不能自己随便改，得写在附注里让人看得见。10-Q 现在看不见。我的做法是：先把这个位置放进入选名单，等报表补齐，再用三年期的视角算一次现金流折现。如果那时的价格还是 13 倍上下，这就是一个可以拿十年的仓位。如果用十年期算，现在最大的变量不是 AI 需求，是客户什么时候停止借债买卡。这件事 10-Q 会告诉我一半答案。</p></div><div class="section"><div class="section-title">四个人的交集与分歧</div><p class='txt'>交集有三条。第一，生意质量没有争议，毛利率、净利率、现金储备三项都在历史最好水平。第二，价格已经从“贵得没法谈”变成“可以谈”，13.7 倍配 103% 的增速，赔率站在买方。第三，10-Q 是唯一的拦路石，四个人都把它列为必要条件而不是参考条件。</p><p class='txt'>分歧只有一条，而且是程度上的：段永平和李录愿意等，等到报表出来再买，理由是机会不会只出现一次。巴菲特和芒格更保守，他们认为一家需要用自己资产负债表替客户融资的公司，商业模式已经变异，即便报表干净，估值也该打折。<b>换句话说，前两位在等价格，后两位在等模式。</b></p><p class='txt'>我的裁决偏向后者一半。等 10-Q 是对的，但不能把等待变成永远不买。给一个明确条件：10-Q 无重述 + 经营现金流／净利回到 0.6 以上，两条同时满足，就按中性情景 12 倍建仓。只有一条满足，只做小仓位。</p></div><div class="section"><div class="section-title">赔率判断：上行 36%，下行 37%，中间卡着一份 10-Q</div><p class='txt'>三情景摊开。悲观 80 美元，跌 37%，触发条件是客户资本开支见顶加上收入确认口径收紧。中性 173 美元，涨 36%，条件是增速从 103% 降到 35%，毛利率守住 73%。乐观 235 美元，涨 84%，条件是机柜级产品放量、毛利率回到 75%。</p><p class='txt'>按 25%、50%、25% 的概率加权，期望值 165.25 美元，比现价高 29%。<b>这个数字看着很吸引人，但它有一个陷阱：悲观情景不是一个平滑的 37%，它大概率以“重述”或“减值”的方式一次性发生。</b></p><p class='txt'>所以赔率不能按期望值算，要按事件的二元性算。10-Q 干净，你赚 36%。10-Q 有重述，你亏 37%，而且是在一天之内。这个赌局的胜率不由分析决定，由审计和董事会决定。</p><p class='txt'><b>结论：赔率站在买方，但下注的时点不在今天。</b>等 10-Q，等的是一个把二元风险变成一元风险的窗口。窗口打开那天，价格可能已经涨了 10%，那 10% 是买确定性付的钱，值得付。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>四个人三个同意一个保留：生意一流，价格合理，先等报表。</b>13.7 倍 TTM 配 103% 的营收增速，是这家公司上市以来少见的错配。中性情景 173 美元，比现价高 36%，悲观 80 美元，低 37%，概率加权期望 165 美元。<b>动作：10-Q 提交且无重述，同时经营现金流／净利回到 0.6 以上，按 5% 仓位建仓，目标价 173 美元。若出现重述或减值，取消全部买入计划，已有仓位减半。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

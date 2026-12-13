@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>论文追踪 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/13-持仓论文追踪/甲骨文-论文追踪.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/13-持倉論文追蹤/甲骨文-論文追蹤-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/13-Thesis-Tracking/Oracle-Thesis-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>论文追踪 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 论文追踪</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这份论文的核心是一句话，甲骨文能用数据库的现金流把 OCI 撑到规模效应出现。拆成六条可验证的假设，只有一条（订单在转化）已经成立，一条（毛利率）在临界点，剩下四条都没有。<b>论文没被证伪，也没被证实，它停在「等数据」的阶段。</b>这种状态最需要的是纪律，不是勇气。下一个检验点是 FY2027Q2 财报，毛利率和资本开支会给出答案。证伪条件已经写死，不需要临场判断，到了就执行。</p></div><table class="dt"><caption>核心假设与验证状态</caption><thead><tr><th>假设</th><th>证据</th><th>验证指标</th><th>状态</th></tr></thead><tbody><tr><td>AI 订单能转化为收入</td><td>营收同比 +29.6%，四季连续加速，环比 +0.8%</td><td>季度营收与同比增速</td><td>成立</td></tr><tr><td>毛利率能守住 60%</td><td>FY2027Q1 60.0%，四季最低，比上季 -5.2 个百分点</td><td>季度毛利率</td><td>临界</td></tr><tr><td>自由现金流一年内转正</td><td>目前为负，资本开支未披露</td><td>季度经营现金流减资本开支</td><td>未成立</td></tr><tr><td>评级守住投资级</td><td>评级逼近垃圾级（媒体口径）</td><td>评级与展望公告</td><td>未成立</td></tr><tr><td>债务/EBITDA 见顶回落</td><td>约 4.7 倍（粗算），债务仍在增加</td><td>季度总债务与 EBITDA</td><td>未成立</td></tr><tr><td>数据库现金牛不被侵蚀</td><td>TTM 毛利率 63.96%，仍高</td><td>分部收入与毛利</td><td>待验证</td></tr></tbody></table><div class="note">状态判定口径：成立=已有两个季度数据支持，临界=本期数据刚好在门槛上，未成立=没有数据支持或不支持，待验证=缺分部数据。</div><table class="dt"><caption>观察日历</caption><thead><tr><th>时间</th><th>事件</th><th>关键看什么</th></tr></thead><tbody><tr><td>2026 年 12 月中下旬</td><td>FY2027Q2 财报（预计）</td><td>毛利率是否守住 60%，资本开支是否超预期，全年 FCF 说法</td></tr><tr><td>2027 年 1 月至 2 月</td><td>评级窗口（财报后）</td><td>展望是否维持负面，有无下调</td></tr><tr><td>2027 年 3 月</td><td>FY2027Q3 财报</td><td>FCF 是否转正，债务是否见顶</td></tr><tr><td>2027 年 5 月至 6 月</td><td>FY2027 年报与 FY2028 指引</td><td>资本开支计划，折旧政策，到期结构披露</td></tr></tbody></table><div class="note">财报日期按往年节奏推测，具体以公司公告为准。</div><div class="section"><div class="section-title">已经成立的：订单确实在转化</div><p class='txt'>这一条不用怀疑。营收从 160.58 亿到 193.45 亿，四个季度加了 32.87 亿，同比增速从 +14.2% 抬到 +29.6%。这个数字没法造假，因为环比也在涨，虽然只涨了 0.8%。</p><p class='txt'>订单转化成收入的路径是清楚的。客户签长约，公司建产能，产能上线后按月确认。这条链条在过去四个季度一直有效。<b>假设一成立，意味着这门生意不是画饼，这一条要给它记上。</b></p></div><div class="section"><div class="section-title">临界的：毛利率这条线</div><p class='txt'>FY2027Q1 毛利率 60.0%，是四季最低，比 FY2026Q2 的 66.5% 掉了 6.5 个百分点。掉的速度是每季 1.6 个百分点，按这个速度，再两个季度就到 57% 以下。</p><p class='txt'>60% 是本报告设的心理线，不是公司指引。守住，说明定价还有主动权，OCI 的规模效应开始出现。守不住，说明纯粹的以价换量，那估值锚要下移。<b>这条假设的状态是临界，下一个季度的财报会给出答案。</b></p></div><div class="section"><div class="section-title">未成立的四条：都在资产负债表上</div><p class='txt'>第一条，自由现金流一年内转正。现在为负，资本开支还在扩，转正需要资本开支先见顶。没有迹象。</p><p class='txt'>第二条，评级守住投资级。媒体口径说逼近垃圾级，具体档位与机构名单暂未披露。这条不是公司能完全控制的，取决于市场对 AI 基建的整体风险偏好。</p><p class='txt'>第三条，债务/EBITDA 见顶。4.7 倍（粗算），债务还在增加，EBITDA 增速慢于债务增速，这条线还在往上走。</p><p class='txt'>第四条，数据库现金牛不被侵蚀。TTM 毛利率 63.96% 说明这块还在，但没有分部数据，无法判断它是稳还是在缩。<b>四条里三条在资产负债表上，一条在分部披露上，这就是为什么这份论文现在无法定论。</b></p></div><div class="section"><div class="section-title">证伪条件：写成三句话</div><p class='txt'>第一句，连续两个季度毛利率低于 58%，证伪「OCI 有规模效应」，论文的核心逻辑破了。第二句，评级被下调至投机级，证伪「融资能力足够撑到现金流拐点」，这是硬性证伪，不需要讨论。第三句，资本开支在 FY2028 继续扩张而自由现金流仍为负，证伪「这是一次有终点的投资」，说明这是一条没有尽头的路。</p><p class='txt'>三句话任何一句成立，论文作废，不管股价多便宜。<b>论文追踪的意义就在这里，事先写好什么情况下认错，比事后找理由强。</b></p><p class='txt'>把论文的原始表述也写下来，以后好对照。「甲骨文用数据库的高毛利现金流，撑过 OCI 的资本开支高峰，等到规模效应出现，云业务从拖累变成第二增长曲线，估值从基建的 10 倍回到软件的 20 倍。」这段话可以拆成三段，撑得过、等得到、回得去。现在只在第一段的中途，第二段没有开始。<b>任何一段不成立，整段话作废。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>六条假设，一成立、一临界、四未成立，论文状态为「待验证」。</b>这种状态下的正确动作是观察，不是建仓。<b>下一个检验点是 FY2027Q2 财报，毛利率和资本开支两个数会决定论文是继续还是作废。</b>证伪条件已经写死，不需要临场判断。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

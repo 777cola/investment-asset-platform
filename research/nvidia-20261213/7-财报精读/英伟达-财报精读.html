@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财报精读 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/7-财报精读/英伟达-财报精读.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/7-財報精讀/輝達-財報精讀-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/7-Earnings-Deep-Read/NVIDIA-Earnings Read-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财报精读 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 财报精读</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>FY2027Q3 是三年来最漂亮的一份季报，也是最难读的一份。营收 1,158.44 亿美元、同比 +103.2%、环比 +20.4%，营业利润率升到 66.9%，净利率却掉到 56.4%，原因是税率从 6.3% 回到 15.8%。<b>利润表的每一行都在变好，唯一变坏的是净利率，而它跟经营无关。</b> 真正的疑点在附注里，那份 10-Q 还没有交出来。</p></div><table class="dt"><caption>利润表（百万美元）</caption><thead><tr><th>项目</th><th>FY2027Q3</th><th>FY2027Q2</th><th>FY2027Q1</th><th>同比（Q3）</th></tr></thead><tbody><tr><td>营收</td><td>115,844</td><td>96,221</td><td>81,615</td><td>+103.2%</td></tr><tr><td>毛利</td><td>86,676</td><td>72,142</td><td>61,157</td><td>毛利率 74.8%</td></tr><tr><td>营业利润</td><td>77,520</td><td>63,734</td><td>53,536</td><td>+110%（粗算）</td></tr><tr><td>净利</td><td>65,287</td><td>59,688</td><td>58,321</td><td>+103%（粗算）</td></tr><tr><td>营业利润率</td><td>66.9%</td><td>66.2%</td><td>65.6%</td><td>连续三季上行</td></tr><tr><td>净利率</td><td>56.4%</td><td>62.0%</td><td>71.5%</td><td>连续三季下行</td></tr></tbody></table><div class="note">营收同比为公司口径 +103.21%。营业利润与净利同比为粗算（按营收同比近似），季度表未给这两项的同比。净利率下滑源于税率正常化，见下文。</div><table class="dt"><caption>资产负债与现金（百万美元，期末口径）</caption><thead><tr><th>项目</th><th>金额</th><th>含义</th></tr></thead><tbody><tr><td>现金及等价物</td><td>97,730</td><td>可覆盖两年以上的运营支出</td></tr><tr><td>总债务</td><td>38,710</td><td>债务／市值约 1.3%（粗算）</td></tr><tr><td>净现金</td><td>约 59,000</td><td>行业里罕见，扩产不靠借债</td></tr><tr><td>每股账面价值</td><td>11.08 美元</td><td>P/B 约 11.5 倍（粗算）</td></tr><tr><td>ROE（TTM）</td><td>117.4%</td><td>高 ROE 来自薄权益，不是杠杆</td></tr></tbody></table><div class="note">本期经营现金流、资本开支、存货与应收明细随 10-Q 延期未披露，表中不含这些项目。数据来源 stockanalysis（2026/12/11）。</div><table class="dt"><caption>分部：数据中心一家独大（百万美元）</caption><thead><tr><th>分部</th><th>FY2027Q3</th><th>占比</th><th>同比</th></tr></thead><tbody><tr><td>数据中心</td><td>107,600</td><td>92.9%</td><td>+110%</td></tr><tr><td>非数据中心（粗算）</td><td>8,244</td><td>7.1%</td><td>暂未披露</td></tr><tr><td>合计</td><td>115,844</td><td>100%</td><td>+103.2%</td></tr></tbody></table><div class="note">数据中心 1,076 亿美元与同比 +110% 来自公司公告。非数据中心为粗算（1,158.44 减 1,076），其同比未单独披露，环比 +14.5% 为粗算。</div><div class="section"><div class="section-title">第一层：收入结构，需求在变宽还是在变窄</div><p class='txt'>数据中心占 92.9%，比上一季的 92.5% 又高了一点。这个趋势说明公司越来越依赖单一场景，但也说明 AI 基建的钱还在往这里流。非数据中心 82.44 亿美元，环比 +14.5%，游戏、专业可视化、汽车三条线都在恢复，但它们的体量已经不能影响总增速。</p><p class='txt'>真正的结构问题在客户侧。上季 10-Q 披露前三大客户占收入 44%，前五应收占 70%。<b>客户越集中，收入的确定性越高，可验证性越低。</b>这是同一个硬币的两面。</p><p class='txt'>再看节奏。环比 +20.4%、+17.9%、+19.8%，三个季度的环比增速几乎一模一样。这种稳定性在一家营收千亿美元的公司身上不常见，说明订单是排产制，不是现货制。排产制的好处是可见度高，坏处是一旦客户砍单，收入会以同样的节奏掉下来。</p></div><div class="section"><div class="section-title">第二层：毛利，74.8% 是这一轮的顶</div><p class='txt'>四个季度毛利率 75.0%、74.9%、75.0%、74.8%，波动不超过 0.2 个百分点。这个稳定性说明两件事：成本端（HBM、CoWoS）的涨价被完整转嫁，售价端没有出现折扣。</p><p class='txt'>往上看，74.8% 已经很难再高。台积电 65.9%、博通 74.2%、美光 80.7%，英伟达夹在中间。再往上走要靠软件与服务占比提升，而这块现在还没成规模。<b>往下的风险更现实：如果 HBM 继续涨价，或者机柜级产品的组装比例上升，毛利率会往 72% 走。</b></p><p class='txt'>成本端的具体压力在 HBM。美光毛利率 80.7% 说明存储厂商现在有极强的议价权，上游涨价只能由中游吸收一部分。机柜级产品的另一个特点是包含更多低毛利的组装件，卖得越多，整体毛利率越容易被稀释。这两条是 74.8% 难以长期维持的结构原因。</p></div><div class="section"><div class="section-title">第三层：费用与利润，运营杠杆已经用尽</div><p class='txt'>营业利润率从 65.6% 升到 66.9%，三个季度升了 1.3 个百分点。这个幅度说明费用增长慢于收入增长，运营杠杆还在释放，但空间已经不大。一家公司的营业利润率到 66.9%，剩下的 33% 里还要养研发、销售、行政，再往上压就是压研发，那等于杀未来的护城河。</p><p class='txt'>净利率的下跌值得单独说。净利低于营业利润 122.33 亿美元，按 15.8% 的实际税率算（粗算）。上一季这个差只有 40.46 亿，税率 6.3%。<b>税率正常化吃掉了 6 个点的净利率，这笔账跟经营无关，但会影响所有用净利算的估值。</b></p><p class='txt'>研发费用这一项没有单独披露，只能从营业利润率反推费用总额。营业利润 775.20 亿美元，营收 1,158.44 亿美元，费用加成本合计 382.72 亿美元。毛利率 74.8% 意味着成本 291.68 亿美元，剩下的 91.04 亿美元就是全部运营费用（粗算）。<b>费用率 7.9%，这就是它能把营业利润率做到 66.9% 的原因。</b></p></div><div class="section"><div class="section-title">第四层：现金流与资产负债，这一层缺考</div><p class='txt'>现金 977.3 亿美元，总债务 387.1 亿美元，净现金 590 亿美元，债务占市值 1.3%。这一层是干净的，扩产不需要借钱，回购与分红都有余力。</p><p class='txt'>缺的是现金流量表。上一季净利 596.88 亿美元、经营现金流 241 亿美元，比值 0.40。这一季的对应数字随 10-Q 延期没有披露。<b>没有现金流数据，就无法判断 653 亿美元净利里有多少变成了现金，也就无法判断 62.5% 的净利率是真是假。</b></p><p class='txt'>这是四层里唯一没有答案的一层，也是最重要的一层。没有它，前面三层的漂亮数字都只是半个证据。</p></div><div class="section"><div class="section-title">第五层：表外三行怎么读</div><p class='txt'>上季 10-Q 的三行数字：供应与产能承诺 2,790 亿美元，数据中心信用担保上限 1,085 亿美元，云服务采购承诺 360 亿美元。三个数加起来 4,235 亿美元，相当于 TTM 营收的 1.17 倍。</p><p class='txt'>这三行的意思是：公司用合同把未来的产能和客户都锁住了。<b>锁住的好处是收入可见，坏处是风险也锁住了。</b>如果需求下滑，供应承诺变成库存，信用担保变成减值。</p><p class='txt'>本季这三行的余额暂未披露。据媒体对 10-Q 口径的解读，云服务协议与尚未开始的数据中心租约合计约 1,020 亿美元，这个数公司没有确认，本报告不用于计算。</p><p class='txt'>怎么给这三行定价？一个粗糙的方法是把它当成或有负债。假设供应承诺里有一成最终卖不掉，按 74.8% 毛利率算，损失是 279 亿美元的成本减记，相当于 TTM 净利的 12%。假设信用担保有一成违约，损失 108 亿美元，占净利 5%。<b>两个一成同时发生，净利要减 17%，13.7 倍就变成 16.5 倍。</b>这就是表外三行的定价方式。</p></div><div class="section"><div class="section-title">最该盯的三件事</div><p class='txt'>第一，10-Q 的提交时间与审计意见。这是唯一的硬门槛，其他都是软信息。</p><p class='txt'>第二，经营现金流／净利。上一季 0.40，如果这一季回到 0.6 以上，利润质量的问题基本解除，估值可以从 12 倍上调到 15 倍。</p><p class='txt'>第三，前五大客户应收占比。上季 70% 量级，如果继续上升，说明收入越来越依赖少数客户的付款能力，这是循环融资风险的先行指标。</p><p class='txt'><b>三件事都在同一份文件里。这也是为什么这份报告反复说同一句话：等 10-Q。</b></p><p class='txt'>补一个时间表。按上一季的节奏，10-Q 通常在季报后三到五周提交，本季原定 12 月上旬，现在延期且没有新的日期。也就是说最早也要到 12 月下旬或者明年 1 月。这段时间里，能改变判断的新信息只有两条，监管审查的进展与公司给的补充说明。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>利润表是三年来最好的，现金流量表缺席。</b>营收 1,158.44 亿美元同比 +103.2%，营业利润率 66.9%，毛利率 74.8%，三项都在历史高位。净利率掉到 56.4% 是税率正常化，不是经营恶化。<b>判断的关键只剩一件事：10-Q 里的经营现金流、应收、存货三项。三项健康，13.7 倍是错杀。三项恶化，13.7 倍是合理价。中间没有第三种答案。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

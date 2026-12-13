@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>去劣筛选 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/2-七条硬指标去劣/甲骨文-去劣筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/2-七條硬指標去劣/甲骨文-去劣篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/2-Seven-Hard-Metrics/Oracle-Quality Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>去劣筛选 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 去劣筛选</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>七条硬指标过了四条，挂的三条全在同一根链条上：资本开支推高负债，负债推高利息，利息吃掉利润。<b>这不是分散失分，是集中失分。</b>毛利率 63.96%、净利率 26.36%、营收 +29.61%、ROE 31.2%（反推），这四项说明生意本身没坏。挂掉的是现金流质量、杠杆水平、利息覆盖，全在资产负债表那一侧。四条正的指标救不了三条负的，因为它们不是同一个维度的问题。筛选器只是第一道门，不是判决书，这一点要记住。</p></div><table class="dt"><caption>七条硬指标（去劣筛选）</caption><thead><tr><th>指标</th><th>公司数值</th><th>门槛</th><th>判定</th></tr></thead><tbody><tr><td>ROE</td><td>31.2%（反推：TTM 净利 199.0 亿 ÷ 权益 637.7 亿）</td><td>≥15%</td><td>过</td></tr><tr><td>毛利率</td><td>63.96%（FY2027Q1 为 60.0%）</td><td>≥40%</td><td>过</td></tr><tr><td>净利率</td><td>26.36%（FY2027Q1 为 24.2%）</td><td>≥10%</td><td>过</td></tr><tr><td>营收增速</td><td>+29.61%（FY2027Q1，连续四季加速）</td><td>≥10%</td><td>过</td></tr><tr><td>经营现金流 / 净利</td><td>自由现金流为负，经营现金流对净利的覆盖不足 1 倍</td><td>≥1.0</td><td>不过</td></tr><tr><td>有息负债 / EBITDA</td><td>约 4.7 倍（粗算：净债 1,320.6 亿 ÷ EBITDA 约 281.9 亿）</td><td>≤3.0</td><td>不过</td></tr><tr><td>利息保障倍数</td><td>约 3.2 倍（粗算：营业利润 246 亿 ÷ 利息约 76 亿）</td><td>≥5.0</td><td>不过</td></tr></tbody></table><div class="note">EBITDA 粗算 = TTM 营业利润 246.0 亿 + 折旧摊销约 35.9 亿（按营收 5% 假设，公司未披露，属估算）。利息按总债务 1,691.4 亿 × 4.5% 平均票息假设粗算。经营现金流具体金额与资本开支明细本报告未取得可核对披露，按自由现金流为负的公开口径判定。</div><div class="section"><div class="section-title">过的四条：生意的质量还在</div><p class='txt'>ROE 31.2%，这个数字有水分，得说清楚。分母是 637.7 亿美元权益，分子是 199.0 亿净利，杠杆把 ROE 抬起来了，2.65 倍的债务权益比贡献了其中相当一部分。但就算把杠杆还原，ROA 仍有两位数，生意本身赚钱没问题。</p><p class='txt'>毛利率 63.96% 是四条里最值得警惕的一条。这个数好看，趋势不好看。FY2026Q2 到 FY2026Q4，毛利率从 66.5% 升到 65.2%，看着稳。FY2027Q1 直接掉到 60.0%，一年里最低。原因是收入结构在换，OCI 的算力收入占比往上走，那块业务的毛利率大概只有数据库的一半。<b>收入越增长，综合毛利率越低，这是结构性的，不是一次性的。</b></p><p class='txt'>净利率 26.36%、营收 +29.61%，这两条是这轮叙事的证据。四个季度营收从 160.58 亿加到 193.45 亿，同比增速从 +14.2% 抬到 +29.6%，订单确实在转化。</p></div><div class="section"><div class="section-title">挂的三条：同一根链条上的三个切面</div><p class='txt'>第一条不过的是现金流。自由现金流为负，公司口径与媒体口径一致。这一条最硬，因为它不看假设，只看银行账户。一家净利率 26% 的公司自由现金流为负，只有一种解释，赚到的钱又全部投回去了，投的比赚的多。</p><p class='txt'>第二条不过的是杠杆。净负债 1,320.6 亿美元，EBITDA 约 281.9 亿（粗算），4.7 倍。投资级公司通常把这条线守在 3 倍以内，4.7 倍已经在边缘。这条线恶化得很快，因为 EBITDA 的分母在涨，债务的分子涨得更快。</p><p class='txt'>第三条不过的是利息覆盖。年利息 76 亿到 93 亿美元（按 4.5% 到 5.5% 平均票息粗算），营业利润 246 亿，覆盖 2.6 到 3.2 倍。传统制造业 3 倍算及格，但对一家要做十年资本开支的公司，这个缓冲太薄。</p><p class='txt'><b>三条挂掉不是三个独立的坏消息，是一个坏消息的三种说法。</b>资本开支要钱，钱从债来，债要付息，息从利润里扣。任何一环收紧，另外两环跟着紧。这就是为什么这只股票不能按「七条里挂三条、及格率 57%」来理解。</p></div><div class="section"><div class="section-title">致命吗：看两件事，不看第三条</div><p class='txt'>三条里，第三条（利息覆盖）本身不致命。3 倍覆盖，只要不再恶化，债主不会敲门。真正决定生死的是第一条和第二条的组合：自由现金流什么时候转正，杠杆什么时候见顶。</p><p class='txt'>这两件事其实是一个问题。资本开支只要停下来，现金流立刻转正，杠杆立刻见顶。所以关键不是「能不能借到钱」，是「敢不敢停」。<b>项目在建的时候不能停，停了收入确认不了，RPO 变不成营收，股价和评级一起完蛋。这是一条单行道，只能往前开。</b></p><p class='txt'>所以七条筛选给出的结论不是「剔除」，是「放在观察名单的第一位」。生意没坏，账本坏了，而账本可以修，前提是订单真的能变成现金。</p><p class='txt'>补一句方法论。这七条门槛是为「找一流公司」设计的，不是为「找困境反转」设计的。用在一家正在转型重资产的公司身上，会出现系统性低估，因为它把资本开支当成费用看。所以本报告的做法是，七条照打，但把结论从「剔除」下调到「观察」，再用信用分析补一层判断。<b>筛选器只是第一道门，不是判决书。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>四条过、三条不过，不过的三条同源。</b>判定为「不剔除，但优先级降到观察」，因为挂掉的是资产负债表而不是生意。<b>翻案的唯一指标是自由现金流，连续两个季度转正，七条里就能补回两条。</b>如果自由现金流继续为负而债务还在增加，第三条会先崩，那时候就真该剔除了。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

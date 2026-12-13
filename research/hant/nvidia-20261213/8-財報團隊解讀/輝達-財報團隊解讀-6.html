@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>編輯潤色版：一家利潤翻倍的公司，為什麼交不出報表 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/8-财报团队解读/英伟达-编辑润色版.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/8-財報團隊解讀/輝達-財報團隊解讀-6.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/8-Earnings-Team-Read/NVIDIA-Earnings Team-6.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>編輯潤色版：一家利潤翻倍的公司，為什麼交不出報表 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 可發布稿</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>這篇文章只講一件事：輝達的季報好得不像話，但它的 10-Q 交不出來。<b>好業績和好報表是兩件事，市場這次在給第二件事定價。</b></p></div><div class="section"><div class="section-title">先說好消息，一個季度賺了 653 億美元</div><p class='txt'>11 月 17 日，輝達交出 FY2027Q3 的成績單。營收 1,158.44 億美元，同比 +103.2%，環比 +20.4%。資料中心 1,076 億美元，同比 +110%，佔總收入 92.9%。毛利 866.76 億美元，毛利率 74.8%。營業利益 775.20 億美元，營業利益率 66.9%，比上一季還高。</p><p class='txt'>這些數字放在任何行業都是頂配。一家賣硬體的公司，毛利率 74.8%，淨現金 590 億美元，ROE 117%。<b>過去四個季度，它的營收從 681 億美元一路走到 1,158 億美元，每個季度都在加速。</b></p><p class='txt'>如果只看這份季報，結論很簡單：這是一台還在加速的印鈔機。</p></div><div class="section"><div class="section-title">接著看壞消息，10-Q 沒有交</div><p class='txt'>12 月 4 日，公司公告 10-Q 延期提交，理由是董事會調查與出口管制審查等事項尚未完成。市場當天的反應是第二天單日 -7.8%，納指 -2.37%。</p><p class='txt'>為什麼一份附註能讓 3 萬億美元的公司一天蒸發兩千億美元市值？因為季報的新聞稿只有三條彙總數，10-Q 才有附註。附註裡寫著供應承諾、信用擔保、關聯方、收入確認細節。<b>新聞稿告訴你賺了多少，10-Q 告訴你這些錢是怎麼賺的。</b></p><p class='txt'>一家公司可以業績很好但報表很髒，歷史上這種例子不少。市場現在做的，就是給這種可能性定價。</p></div><div class="section"><div class="section-title">三件過去沒做過的事</div><p class='txt'>第一，供應與產能承諾從 1,190 億美元漲到 2,790 億美元，用現金把未來兩年的 HBM 與先進封裝產能買斷。</p><p class='txt'>第二，為資料中心項目提供信用擔保，最大總敞口 1,085 億美元。設備商開始承擔客戶的信用風險。</p><p class='txt'>第三，承諾採購未來雲端服務 360 億美元。據媒體對 10-Q 口徑的解讀，雲端服務協議與尚未開始的資料中心租約合計約 1,020 億美元，公司未確認。</p><p class='txt'><b>三件事合起來，這家公司已經從賣設備走到了替客戶融資。</b>這不是財務造假，這是商業模式的變化。</p></div><div class="section"><div class="section-title">從 28 倍 PE 到 13.7 倍，市場改了什么</div><p class='txt'>半年前，輝達是 28 倍 TTM。今天 13.7 倍 TTM、8.8 倍前瞻。同期營收同比從 +106% 到 +103%，幾乎沒有變。</p><p class='txt'>變的不是成長，是標籤。市場把它從「成長股」改判成「週期股」。<b>同一個生意，兩種定價，差的不是 DCF 模型，是信任折價。</b></p><p class='txt'>這個折價值不值 13.7 倍，就是現在要回答的問題。</p></div><div class="section"><div class="section-title">那現在能不能買</div><p class='txt'>先算賠率。悲觀 80 美元，跌 37%，中性 173 美元，漲 36%，樂觀 235 美元，漲 84%。機率加權 165 美元，比現價高 29%。</p><p class='txt'>再算風險。悲觀情境不是平滑下跌，它大概率以「重述」或「減值」的方式一天發生。<b>這是一個二元賭局，勝率不由分析決定，由審計和董事會決定。</b></p><p class='txt'>所以答案是：現在不買，等 10-Q。等到那份文件交出來，如果現金流健康，13.7 倍就是錯殺，該買。如果現金流不健康，13.7 倍就是合理價，看著便宜而已。</p><p class='txt'><b>便宜不是買入理由，看得懂才是。</b></p><p class='txt'>最後補一個數字。52 週區間 125.53 到 239.24 美元，現在的 127.53 美元離低點只有 1.6%。這個位置說明過去一年買入的人幾乎全部浮虧，任何一條壞消息都會被放大。對長期投資者來說，這種籌碼結構反而是好事，因為恐慌會把價格打到低於價值的地方。前提是你能分清恐慌和事實。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>好業績，壞報表，市場在給後者定價。</b>1,158 億美元營收、74.8% 毛利率、590 億美元淨現金，這些都沒有爭議。<b>爭議全在 10-Q 那幾頁附註裡。等它交出來，再決定 13.7 倍是錯殺還是合理。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

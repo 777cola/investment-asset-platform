@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行业漏斗 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/11-行业漏斗对比/英伟达-行业漏斗.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/11-行業漏斗對比/輝達-行業漏斗-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/11-Industry-Funnel/NVIDIA-Industry Funnel-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>行业漏斗 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 行业漏斗</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>把 AI 算力链条上的六家公司摆在一起，市值、增速、毛利率、PE、ROE 五项对齐，结论很反直觉。<b>增速 103% 的那家 PE 最低，13.7 倍，而增速 97% 的那家 37.7 倍，增速 41% 的那家 22.5 倍。</b> 市场没有算错，市场是在给报表可信度定价。六家里值得继续跟的只剩英伟达与台积电，一个最便宜，一个最稳。</p></div><table class="dt"><caption>AI 算力六家横向对比（2026/12/11 收盘口径）</caption><thead><tr><th>公司</th><th>市值</th><th>最新季营收增速</th><th>毛利率</th><th>PE(TTM)</th><th>前瞻 PE</th><th>ROE</th><th>定位</th></tr></thead><tbody><tr><td>英伟达</td><td>3.07 万亿美元</td><td>+103.2%</td><td>74.9%</td><td>13.7x</td><td>8.8x</td><td>117.4%</td><td>通用算力与机柜级系统</td></tr><tr><td>博通</td><td>1.67 万亿美元</td><td>+96.7%</td><td>74.2%</td><td>37.7x</td><td>17.8x</td><td>46.9%</td><td>定制 ASIC 与交换芯片</td></tr><tr><td>台积电</td><td>1.58 万亿美元</td><td>+41.2%</td><td>65.9%</td><td>22.5x</td><td>16.0x</td><td>41.9%</td><td>先进制程与 CoWoS</td></tr><tr><td>美光</td><td>8,589 亿美元</td><td>+379.3%</td><td>80.7%</td><td>10.2x</td><td>4.3x</td><td>88.3%</td><td>HBM 与 DRAM</td></tr><tr><td>AMD</td><td>6,961 亿美元</td><td>数据中心 +97%</td><td>56.0%</td><td>91.1x</td><td>27.9x</td><td>12.0%</td><td>通用 GPU 挑战者</td></tr><tr><td>甲骨文</td><td>3,030 亿美元</td><td>+29.6%</td><td>64.0%</td><td>15.2x</td><td>11.4x</td><td>41.2%</td><td>下游云与算力买家</td></tr></tbody></table><div class="note">增速为各公司最新已披露季度营收同比（英伟达 FY2027Q3、博通 FY2026Q4、台积电 2026Q3 美元口径 +41.2%、美光 FY2026Q4、甲骨文 FY2027Q1、AMD 为数据中心分部 +97% 而总营收增速未取到同一口径）。毛利率、PE、ROE 为 stockanalysis 统计页 TTM 口径，2026/12/11。</div><div class="section"><div class="section-title">粗筛：三条淘汰线</div><p class='txt'>第一条线，市值低于 1,000 亿美元的直接出局。这一轮 AI 基建的赢家已经集中在少数几家，小公司分享不到定价权，只能吃剩下的边角料。这一条淘汰了所有二线供应商与大多数设备商。</p><p class='txt'>第二条线，PE 超过 40 倍且增速低于 50% 的，出局。这条线淘汰 AMD，91.1 倍 PE，数据中心增速 97% 但总营收增速远低于此，生态短板又被反复验证。</p><p class='txt'>第三条线，处在下游买方位置、负债过高的，出局。这条线淘汰甲骨文，债务 1,691 亿美元、自由现金流为负，它是这轮周期的需求方，不是供给方。</p></div><div class="section"><div class="section-title">剩下的三家：博通、台积电、美光、英伟达</div><p class='txt'>博通是好公司，37.7 倍 PE、17.8 倍前瞻、AI 收入同比 +245%，但它的问题在集中度。定制 ASIC 的客户只有几家超大规模云，任何一家的项目延期都会打到它的报表上。<b>37.7 倍的价格，买的是一个客户名单。</b></p><p class='txt'>美光更特殊。10.2 倍 PE、4.3 倍前瞻、80.7% 毛利率，看着最便宜，但它是纯周期品。周期股的 PE 在顶部最低，因为市场知道这一季的利润不可持续。<b>用 PE 买周期股，等于在最贵的时候觉得最便宜。</b></p><p class='txt'>台积电最稳，65.9% 毛利率、41.9% ROE、22.5 倍 PE，增速 +41.2%。它是整条链的地基，谁都绕不开，缺点是缺少弹性。</p><p class='txt'>英伟达是唯一同时满足高增速与低估值的：+103.2% 增速、13.7 倍 PE、74.9% 毛利率。三项放在一起，在六家里是唯一的组合，也是这份名单里唯一值得当主仓处理的一个。这也解释了为什么市场对它这么苛刻，因为它已经没有对标物，只能自己跟自己比。</p></div><div class="section"><div class="section-title">组合层面：六家里怎么配</div><p class='txt'>如果不用单选题的思维，六家里真正能进组合的只有两家。台积电当地基，估值 22.5 倍不便宜但确定性最高，适合放 5% 到 6%。英伟达当弹性，13.7 倍配 103% 增速，适合放 3% 到 8%，视 10-Q 结果而定。</p><p class='txt'>其余四家不是不能买，是不适合现在买。博通 37.7 倍，需要它的定制 ASIC 订单继续超预期才能撑住。美光 10.2 倍，是周期顶部的读数，买它等于赌周期还能走一年。AMD 91.1 倍，赌的是生态追赶，胜率不高。甲骨文 15.2 倍看着便宜，但债务 1,691 亿美元压在上面。</p><p class='txt'><b>一个组合里同时放英伟达和台积电是有意义的，前者赚倍数修复，后者赚产能稀缺。两家相关性高，但驱动因素不同。</b></p></div><div class="section"><div class="section-title">为什么是它：三个不可复制的组合</div><p class='txt'>第一个组合是增速与估值的错配。六家里只有它的增速在 100% 以上，同时 PE 在 15 倍以下。博通增速接近但 PE 是它的三倍，美光 PE 更低但增速来自周期。</p><p class='txt'>第二个组合是毛利率与增速的并存。一家公司要么高增长低毛利（AMD 56.0%），要么高毛利低增长（台积电 65.9% 配 41.2%），很少两者兼得。英伟达 74.9% 配 103.2%，这个组合在过去十年里没有出现过第二次。</p><p class='txt'>第三个组合是现金与回报率。净现金 590 亿美元，ROE 117.4%，账上不缺钱还能维持 100% 增长，这在半导体历史上没有第二个样本。<b>这意味着它的增长不需要股东再掏钱，也不需要债权人相信故事。</b></p><p class='txt'>三个组合加起来，13.7 倍的价格就是市场对报表的折价，不是对生意的折价。</p><p class='txt'>把时间拉长看更清楚。2023 年底它的 PE 是 65 倍，2025 年是 40 倍，2026 年初是 28 倍，现在是 13.7 倍。四次下台阶，每一次都不是因为增速掉了，是因为市场对它能维持多久的信心掉了。<b>倍数下台阶的过程还没结束，但空间已经不大了。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>六家筛完只剩英伟达与台积电。</b>台积电最稳，英伟达最便宜，其余四家各有硬伤：博通太贵且集中，美光是周期顶读数，AMD 估值与生态双短板，甲骨文是买方且负债过重。<b>动作：英伟达作为主仓候选，等 10-Q，台积电作为对照仓，22.5 倍 PE 不便宜但确定性最高。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

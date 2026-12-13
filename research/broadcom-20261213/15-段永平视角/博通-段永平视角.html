@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>段永平视角 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/15-段永平视角/博通-段永平视角.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/15-段永平視角/博通-段永平視角-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/15-Duan-Yongping-View/Broadcom-Duan Yongping-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>段永平视角 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 段永平视角</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>用段永平的方式问六个问题。这门生意是给大客户做定制芯片，说白了就是“别人懒得自己干的那部分活，你替他干，还得干得比他好”。生意是好生意，毛利 74.15% 摆在那。<b>但好生意的价格经常不好，37.7 倍 TTM 就是不好。</b></p><p class='txt'>他的答案大概率是三句话：看得懂，值得放观察名单，不到 290 美元不动手。<b>这不是看空，这是不给自己的钱找麻烦。</b></p></div><table class="dt"><caption>六个问题的答案</caption><thead><tr><th>问题</th><th>一句话答案</th><th>依据</th></tr></thead><tbody><tr><td>这门生意好吗</td><td>好，但不是那种躺着赚的好</td><td>毛利率 74.15%、净利率 42.68%，靠的是客户换不掉，不是品牌</td></tr><tr><td>你看得懂吗</td><td>生意看得懂，节奏看不懂</td><td>帮客户做 ASIC 一句话能说清，但哪个客户什么时候砍单，外人永远后知后觉</td></tr><tr><td>十年后它还在吗</td><td>在，但赚的钱会少一些</td><td>AI 算力需求在，客户的自研能力也在长，议价权会慢慢往客户那边移</td></tr><tr><td>37 倍贵不贵</td><td>贵</td><td>TTM 37.7 倍，前瞻 17.8 倍隐含 EPS 19.75 美元，比乐观情形还高 10%</td></tr><tr><td>最怕什么</td><td>客户把设计收回去自己做</td><td>AI 收入靠少数几个客户，任何一家把订单分给第二供应商，报表立刻变形</td></tr><tr><td>什么价格买</td><td>290 美元以下</td><td>对应 FY2027 中性 EPS 15.17 美元的 19 倍，或悲观 EPS 的 27 倍</td></tr></tbody></table><div class="note">问答为本报告按段永平公开表达方式模拟，不是他的原话，也不代表他的实际持仓。</div><div class="section"><div class="section-title">问：这门生意好吗</div><p class='txt'>好。你看它的数字，毛利率 74.15%，净利率 42.68%，一年赚 454.66 亿美元，还不用自己建厂。这种生意在制造业里少见，大部分硬件公司毛利三四十就到顶。<b>它凭什么？凭客户换不掉它。</b></p><p class='txt'>一颗 3 纳米的自研芯片，从画图纸到量产要 18 到 24 个月，中间要过设计验证、流片、封测、良率爬坡。客户中途换人，前面两年白干，几亿美元打水漂。所以客户不会为了省 5% 的报价去换供应商。这不是品牌溢价，是切换成本。<b>我一直说，最好的护城河是客户不想换、不敢换、换不起，博通占了两条。</b></p><p class='txt'>但我不会说这是“躺着赚”的生意。躺着赚的意思是客户求着你，这里不是。这里的客户是谷歌、Meta、字节，每一个都比博通有钱，它们的采购部门一句话就能让报价重谈。所以这门生意的本质是共生，不是依附。<b>共生是好事，共生也意味着你的利润里有一部分是客户暂时让给你的。</b></p></div><div class="section"><div class="section-title">问：你看得懂吗</div><p class='txt'>生意看得懂。一句话，别人要做自己的芯片，懒得从零搭团队，就找你，你出设计、出方案、找台积电代工，收一笔设计费加一笔芯片钱。这个逻辑跟开工厂帮人代工没本质区别，只是技术门槛高一些。</p><p class='txt'>看不懂的是节奏。这个季度 AI 收入 223 亿美元、同比 +245%，下个季度是 280 亿还是 180 亿，我从财报里看不出来，从新闻里更看不出来。因为客户不下单你永远不知道，它下完单你才知道。<b>看不懂节奏的生意，只能靠价格保护自己。</b></p><p class='txt'>还有一层看不懂，软件那块。VMware 转订阅之后收入很好看，但客户到底跑了多少，财报里不写。这种看不见的流失最麻烦，它不会在某个季度爆掉，它会慢慢把现金牛啃薄。<b>所以我对这块给的估值是打折的，不给软件公司那种倍数。</b></p></div><div class="section"><div class="section-title">问：十年后它还在吗</div><p class='txt'>在。十年后 AI 算力需求一定比现在大，这一点我信。芯片总得有人设计、有人制造，博通站在这个位置上，不会消失。</p><p class='txt'>但它赚的钱会少一些。原因是客户在长大。今天谷歌、Meta 的自研团队已经不小了，十年后它们的能力只会更强。到那时候，博通卖的东西从“帮你从零做”变成“帮你做最难的那一段”，价值量还在，毛利率会下来。<b>从 74% 掉到 60%，在我看来是正常演化，不是衰退。</b></p><p class='txt'>这个判断对估值很关键。如果十年后毛利率 60%、增速 15%，那它就不该拿 37 倍，该拿 18 到 20 倍。市场现在的定价假设是“高毛利加高增长”能维持五年以上，我不这么看。<b>我做投资从来不为最好的情况付钱，我为最差情况下还划算付钱。</b></p></div><div class="section"><div class="section-title">问：37 倍贵不贵</div><p class='txt'>贵。TTM 37.7 倍，听起来还能接受，因为增速 97%。问题是这个增速明年就没了。Q4 单季 +96.7%，全年 +66.7%，FY2027 公司自己的目标对应 +40% 左右。增速从 97% 掉到 40%，倍数却还按 97% 给，这就是贵的地方。</p><p class='txt'>前瞻 17.8 倍看起来便宜，我第一次看也愣了一下。后来算了一下，17.8 倍隐含的 EPS 是 19.75 美元，比我按最乐观情形算的 17.90 美元还高 10%。<b>也就是说，市场已经把 FY2027 的目标当成既成事实，还额外给了一点。这不叫便宜，这叫提前付完。</b></p><p class='txt'>毛估估一下，中性情形 FY2027 EPS 15.17 美元，现价对应 23 倍。一家增速 40% 到 50% 的半导体公司，23 倍不算离谱，但也谈不上便宜。真正的问题是下行，如果 AI 目标只完成七成，EPS 10.86 美元，现价就是 32 倍，那时候 239 美元才合理。<b>上行 12%、下行 32%，这个赔率我不做。</b></p></div><div class="section"><div class="section-title">问：最怕什么</div><p class='txt'>最怕客户把设计收回去。这件事不需要公告，它会在某一天变成“下季度指引低于预期”，然后股价一天跌 15%，你连反应的时间都没有。</p><p class='txt'>第二怕的是第二供应商。Marvell 这类公司一直在等这个机会，只要有一个大客户愿意分单，价格战就开始了。定制芯片这行没有标准接口，客户分单的成本不低，但也没有高到不能分。<b>分单一旦开始，毛利率就会从 74% 一格一格往下走，这个趋势一旦形成很难逆转。</b></p><p class='txt'>第三怕的是杠杆遇上坏年份。286 亿美元净负债不算高，一年赚 454 亿，两年就还完了。但如果同时遇上 AI 订单下滑和利率上行，一边要还息一边要分红 140 亿，就得砍资本开支或者停回购。<b>我不喜欢借钱的公司，但我也不会因为借了钱就否定它，关键看它借钱干什么。买能生钱的公司，这个借钱我认。</b></p></div><div class="section"><div class="section-title">问：什么价格你会买</div><p class='txt'>290 美元以下我会开始看。这个价格对应 FY2027 中性 EPS 15.17 美元的 19 倍，对应悲观 EPS 10.86 美元的 27 倍。19 倍买一家增速 40% 的龙头，赔率就顺过来了。而且 291.53 是 52 周低点，这个位置有心理支撑，虽然我不看技术面，但人多的地方便宜货少。</p><p class='txt'>如果跌不到呢。那就不买。我常说，错过一家好公司不丢人，买贵了才丢人。<b>我现在把博通放在观察名单第一页，价格到了就动手，价格不到就看它的财报，一年看四次，不着急。</b></p><p class='txt'>还有一件事要说清楚。我不是说 350.80 美元买博通一定会亏钱。我是说这个价格买它，赚的是“目标超预期”的钱，不是“公司成长”的钱。前一种钱要靠别人比你更乐观，后一种钱只需要公司正常经营。<b>我做了三十年生意，只赚后一种。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>看得懂，是好生意，十年后还在，但 37 倍是贵的。</b>这门生意的定价权来自客户换不掉的切换成本，不是品牌，所以它的毛利有上限，会随客户成熟而下降。FY2027 目标 1,250 亿美元对应 +40% 的增速，市场却按 +60% 在付钱。<b>动作很简单：放进观察名单，290 美元以下动手，跌不到就不买，一年看四次财报。</b>错过不丢人，买贵才丢人。</p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>段永平視角 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/15-段永平视角/美光科技-段永平视角.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261213/15-段永平視角/美光科技-段永平視角-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/15-Duan-Yongping-View/Micron Technology-Duan Yongping-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>段永平視角 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 段永平視角</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $756.75（+6.62%，12/11 收盤） &nbsp;·&nbsp; 市值 約 8,588.6 億美元（11.35 億股） &nbsp;·&nbsp; PE(TTM) 約 10.2x（前瞻約 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261213/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>用段永平的方法問自己五個問題。第一個答得上，生意看得懂。第二個答半截，十年後還在不在。第三個答不上，價格什麼時候轉。第四個答得上，現在不該買。第五個答得上，最怕的是三家一起擴產。<b>五個問題四個有明確答案，結論是不碰，等。</b></p><p class='txt'>這套問法的好處是它不給你模糊空間。「看得懂但算不清價格」這種狀態，在他的體系裡等於不買，因為價格是買入動作的必要條件，不是加分項。<b>美光正好卡在這個位置，生意好，價格不明，所以放在觀察名單上。</b></p></div><div class="section"><div class="section-title">問一：這門生意好嗎</div><p class='txt'>答，不算好。它沒有差異化。同樣是 DDR5 顆粒，三星、SK 海力士、美光做出來的東西可以互換，客戶只比價格和交期。沒有差異化就只能拚成本，拚成本的結果是大家都不賺錢，2023 年三家一起虧就是這樣。</p><p class='txt'>但要說清楚一件事，它也不是爛生意。三家寡頭，建一座廠百億美元起，新玩家進不來，所以它不會像面板那樣長期虧損。<b>它的形態是週期性的高盈利加週期性的虧損，中間隔兩三年。</b>這種生意能賺錢，但賺的是辛苦錢，不是躺著賺的錢。</p><p class='txt'>段永平的標準裡，好生意是「傻子都能管好」的生意。美光不是，它的 CEO 要在谷底做反人性的決定，做錯一個就是三年白幹。<b>所以這門生意的分數是及格，不是優秀。</b></p></div><div class="section"><div class="section-title">問二：十年後它還在嗎</div><p class='txt'>答，在，但賺多少不知道。記憶體是運算的基礎部件，只要還有人用電腦、開伺服器、訓模型，就需要 DRAM 和 NAND。這個需求十年內不會消失，這一層能看得很清楚。</p><p class='txt'>看不清的是十年後賺多少錢。DRAM 每四年一個循環，2026 年在頂上，2028 年可能在底下，2030 年又上來。<b>十年就是兩個半循環，等於算兩次都算不準。</b>我算不出十年後它的稅後淨利是 200 億還是 800 億，這個區間等於沒有預測。</p><p class='txt'>我的處理方式是承認這一點。段永平說知道自己不知道什麼，比知道自己知道什麼重要。美光這條我能給的是「它還在，它還是三家之一」，再往後就是猜。<b>猜的東西不能下重注。</b></p></div><div class="section"><div class="section-title">問三：你看得懂嗎</div><p class='txt'>答，生意看得懂，價格看不懂。這是兩件事，很多人混在一起。</p><p class='txt'>生意看得懂的部分，矽片進去，顆粒出來，毛利率 86.8%，費用率 13.2%，剩下的都是利潤。報表乾淨，沒有複雜的金融資產，沒有表外擔保，負債 51.8 億。<b>這個簡單的程度，在我看過的公司裡算上等。</b></p><p class='txt'>價格看不懂的部分，DRAM 現貨價 2026 年同比漲了近 800%，2027 年是繼續漲還是掉頭，取決於三家怎麼排產、雲廠怎麼備貨、HBM 擠佔多少標準 DRAM 產能。<b>這三個變數我一個都算不出來，公司自己也算不出來，所以它只能給長協，不能給指引。</b></p><p class='txt'>段永平的方法在這裡有明確答案，看不懂的那部分不構成買入理由，只構成不買的理由。<b>我不因為「AI 要發展」就買一家我看不懂價格的公司。</b></p></div><div class="section"><div class="section-title">問四：什麼價格買</div><p class='txt'>答，500 美元以下開始看，400 美元以下可以下手。現在的 756.75 美元不動。</p><p class='txt'>這個價格怎麼來的。我不用 PE，因為記憶體的 E 是假的。我用 PB。記憶體股的歷史區間是 1 倍到 3 倍，中間 2 倍。<b>現在 6.19 倍，是歷史最貴的一檔，靠的是 E 漲得比 B 快。</b>E 會掉回去，B 會留下來，所以 PB 才是錨。</p><p class='txt'>按 1,388.7 億美元淨資產算，2 倍 PB 是 245 美元，3 倍是 367 美元。<b>500 美元對應 4.1 倍 PB，已經是「這次不一樣」的價了。</b>我說 500 以下開始看，是因為如果長約真的把週期熨平了，4 倍 PB 可能成為新常態，那時候 500 美元是合理的。400 美元以下下手，是因為那個位置不需要相信任何新故事。</p><p class='txt'>這裡有個矛盾要說清楚，等到 500 美元可能等不到。這檔股票一年漲了 187%，距高點只跌了 37.6%，說明有人在 1,200 美元買。<b>等不到就不買，這是紀律。錯過一家公司的代價，比買錯一家公司的代價小。</b></p></div><div class="section"><div class="section-title">問五：最怕什麼</div><p class='txt'>答，最怕三家一起擴產，其次怕中國替代，最後怕自己手癢。</p><p class='txt'>擴產這件事是結構性的。三家都在賺錢的時候，三家都會擴產，擴產的錢在一兩年後變成產能，產能變成過剩。<b>2018 年那一輪就是這麼結束的，2026 年的擴產預算在歷史最高一檔，2028 年大概率要還這筆帳。</b>這不是我的判斷，是行業規律，猜它會不會重演的勝率很高。</p><p class='txt'>中國替代是慢變量。長江存儲在做 NAND，DRAM 也在追，短期進不了 HBM，長期會壓制標準品的價格天花板。<b>2023 年網信辦那次審查之後，美光在中國的資料中心業務基本清零，這個損失已經發生了，不會再損失一次。</b>但如果中國廠商在標準 DRAM 上做到規模，全球價格的中樞會往下移一格。</p><p class='txt'>最後怕自己手癢。一家公司利潤一年漲 379%，股價一年漲 187%，看著別人賺錢是最難熬的。<b>段永平說過一句話，大意是投資最難的不是分析，是坐著不動。</b>美光現在就是這個考驗，看著它漲，不買。<b>能不能做到，是這套方法裡唯一真正難的部分，其他都是算術。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>五個問題答完，結論是不碰，等。</b>生意及格，不是優秀。十年後還在，賺多少算不出。價格看不懂，但 6.19 倍 PB 在歷史上是最貴的一檔。<b>買點寫在 500 美元以下開始看、400 美元以下下手，等不到就算了。</b>最怕三件事，擴產、替代、手癢，前兩件是行業規律，第三件是自己的問題。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

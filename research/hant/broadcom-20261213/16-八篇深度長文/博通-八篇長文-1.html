@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第一篇：認知重設 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/16-八篇深度长文/博通-01-认知重置.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/16-八篇深度長文/博通-八篇長文-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/16-Eight-Long-Essays/Broadcom-Eight Essays-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>第一篇：認知重設 — 博通</h1>
+  <div class="subtitle">把博通從「半導體公司」裡拿出來</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>大多數人把博通當半導體公司看，用半導體的週期框架去估值，漲的時候說景氣，跌的時候說去庫存。<b>這個框架在 2026 年已經失效了。</b>博通今天做的是「替客戶營運晶片部門」，收入按專案走，週期按客戶的戰略走，估值該按專案型服務公司算，不是按週期股算。</p></div><div class="section"><div class="section-title">三個流行的誤讀</div><p class='txt'>第一個誤讀，說它是「小輝達」。兩家都在 AI 算力上，但生意完全不同。輝達賣現貨，客戶下單就能拿貨，價格由市場供需決定。博通賣專案，客戶簽下來就是三到五年，價格由合約決定。<b>現貨生意的彈性大，專案生意的可見度高，兩者的估值方法不該一樣。</b></p><p class='txt'>第二個誤讀，說它是「併購拼裝公司」。這個說法在 2018 年到 2023 年是對的，CA、Symantec、VMware 都是買來的現金流。但 2026 財年 Q4，AI 半導體 223 億美元占了當季營收的 62.9%，成長 90.9% 來自這塊。<b>它已經從金融工程變成產業公司，用併購的框架看它會低估它的技術含量。</b></p><p class='txt'>第三個誤讀，說它是「週期股」。半導體的週期框架是庫存與價格，博通的收入裡沒有庫存週期，它的訂單是客戶的資本支出決定的，客戶是幾家現金充沛的雲廠。<b>它會跟著 AI 資本支出波動，但不會跟著記憶體價格波動，這是兩種不同的週期。</b></p></div><div class="section"><div class="section-title">正確的框架：客戶的晶片部門</div><p class='txt'>把博理想成「外包的晶片部門」，很多事就說得通了。雲廠需要有晶片，但不想養三千人的後端團隊，於是把這件事外包。外包的價格不是按成本加成，是按「省下的時間值多少錢」定。</p><p class='txt'>這個框架解釋了毛利率。74.15% 的毛利率在製造業裡不可思議，在「專業服務」裡很正常，麥肯錫的毛利率也在 70% 以上。區別是博通的交付物是矽晶圓，不是 PPT，所以它還有製造的成本，只是製造外包給台積電了。</p><p class='txt'>這個框架也解釋了客戶關係。外包關係的本質是「我信任你能按時交付」，所以轉換成本高，但議價權在甲方。客戶不會因為貴 5% 就走，但會在下一代引入第二供應商。<b>這就是為什麼它的護城河深而窄：掉進去出不來，繞過去不難。</b></p></div><div class="section"><div class="section-title">在這個框架下，估值該怎麼算</div><p class='txt'>如果它是專案型服務公司，估值該看兩件事：在手專案的能見度，和專案的續約率。博通的能見度很高，FY2027 AI 目標 1,250 億美元已經給出，客戶的專案週期三到五年。續約率沒有披露，這是最大的資訊缺口。</p><p class='txt'>用這個框架算，給多少倍合理。專案型服務公司的中樞在 20 到 25 倍，成長期可以到 30 倍，成熟期回到 15 倍。博通現在增速 +96.7%，落在成長期，30 倍不算離譜。<b>但 37.7 倍是成長期的上限之外，多出來的部分是「AI 敘事溢價」。</b></p><p class='txt'>所以認知重構的結論是：把它當專案型服務公司看，30 倍是合理上限，37.7 倍偏貴 25%。這個結論和用半導體框架算出來的差不多，但理由不同。<b>理由不同很重要，因為它決定了你在什麼情況下會改變判斷。半導體框架下看庫存，專案框架下看在手訂單與續約率。</b></p><p class='txt'>還有一個容易被忽略的細節：專案型生意的收入認列是按交付節點走的，不是按簽約走。這意味著 FY2027 的 1,250 億美元目標，真正的約束不是客戶簽不簽，是台積電的產能與封裝的排產。<b>所以看這家公司的訂單，要看它給台積電的預付款和產能承諾，不看新聞稿。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>三個誤讀要清掉：它不是小輝達，不是併購拼圖，不是週期股。</b>正確的框架是「客戶外包的晶片部門」，收入按專案走，價格由省下的時間決定，議價權在甲方。<b>這個框架下 30 倍是合理上限，37.7 倍偏貴 25%，看點在在手專案與續約率，不在庫存與價格。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

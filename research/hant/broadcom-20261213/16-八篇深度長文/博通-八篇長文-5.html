@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第五篇：產業與競爭 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/16-八篇深度长文/博通-05-行业与竞争.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/16-八篇深度長文/博通-八篇長文-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/16-Eight-Long-Essays/Broadcom-Eight Essays-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>第五篇：產業與競爭 — 博通</h1>
+  <div class="subtitle">三家分完，權力在第四家手裡</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>算力晶片的供給被切成三段：通用 GPU、客製化 ASIC、代工，一家吃一段，三年沒打過架，看起來很穩。<b>但真正的權力不在三家手裡，在第四家，就是那幾家買單的雲端廠商。</b>這一點決定了這個行業的利潤分配會慢慢往買方傾斜。</p></div><div class="section"><div class="section-title">三家分完的格局</div><p class='txt'>輝達賣的是通用算力，客戶買現貨，比的是效能與價格。博通賣的是客製化算力，客戶買專案，比的是交付與信任。台積電賣的是製造，客戶買產能，比的是製程與良率。<b>三段生意，三種護城河，彼此之間不衝突。</b></p><p class='txt'>這種格局在產業史上很少見。通常一個行業裡會有兩家在同一個環節打價格戰，這裡是三家各占一段，因為每一段的門檻都是二十年累積。顯示卡的門檻是生態，客製化的門檻是 IP，代工的門檻是資本支出。</p><p class='txt'>穩定不代表安全。門檻低的那個環節最危險。輝達的門檻是 CUDA，二十年沒人能撼動。台積電的門檻是幾百億美元的設備，沒人願意砸。博通的門檻是 IP 與客戶關係，客戶自己投入五年就能繞過去。<b>三家之中，博通那一段的門檻最低。</b></p></div><div class="section"><div class="section-title">ASIC 與 GPU 的市佔之爭</div><p class='txt'>今天的 AI 算力裡，大部分還是通用 GPU。客製化 ASIC 占多少，沒有權威數字，但方向明確，每個大客戶都想有一塊自己的晶片。理由是成本和供應，自研的單位成本能低三到五成，而且不受排產限制。</p><p class='txt'>這條份額轉移的路有多長。樂觀的看法是客製化能占到一半，悲觀的看法是客製化只能做特定負載，通用 GPU 仍然吃掉大部分。<b>無論哪種，博通都是受益者，因為它是客製化這條路上唯一的規模玩家。</b></p><p class='txt'>但受益者不等於贏家。份額轉移的過程中，價格會被打下來。客戶引入第二供應商、自己建團隊，都會壓低客製化晶片的毛利率。第一季 75.8% 的毛利率、第四季 72.0%，這個下滑就是份額轉移的代價。<b>份額上升與利潤率下降同時發生，這是產業轉移的常態。</b></p></div><div class="section"><div class="section-title">買方的權力</div><p class='txt'>這個行業最特殊的地方，是買方比賣方大。谷歌、Meta、亞馬遜、微軟，每一家的市值都比博通大，每年的資本支出比博通的營收高。它們不是被動接受報價，是在設計整個供應鏈。</p><p class='txt'>買方的權力體現在三件事上：定價、分單、換架構。定價是每年談一次價，分單是引入第二供應商，換架構是回到輝達的方案。<b>三件事裡任何一件發生，博通的議價權就少一分，合起來發生，護城河就沒了。</b></p><p class='txt'>所以這個行業的利潤分配，長期看會往買方傾斜。今天博通拿 74.15% 的毛利率，是買方還離不開它的階段。五年後可能只有 65%，十年後 60%。<b>這不是衰退，是產業成熟，但對估值的含義很明確：不要用今天的高毛利去推永續。</b></p></div><div class="section"><div class="section-title">產業史的對照：定製晶片的三次嘗試</div><p class='txt'>客製化晶片不是新事物，歷史上出現過三次。第一次是 2000 年代的通訊設備 ASIC，摩托羅拉與朗訊自己做，最後因為成本失控全部外包。第二次是手機 SoC，蘋果自研 A 系列成功，其他廠商跟進失敗。第三次是今天的 AI 加速器。</p><p class='txt'>三次的規律一樣：客製化只在「量大且需求穩定」的場景成立。蘋果的手機一年賣兩億台，需求穩定，自研值得。AI 加速器的需求量級在千億美元，也夠大，但需求本身在快速變化，模型架構一年一變，這給客製化帶來一個新風險，做出來的晶片可能兩年就過時。</p><p class='txt'>這個風險對博通是雙刃。一方面客戶為了跟上模型變化，會更依賴博通的設計能力。另一方面客戶會縮短晶片的迭代週期，從三年一代變成兩年一代，研發投入的分攤變薄。<b>迭代加速對設計服務商是好事也是壞事，收入成長快，毛利率被壓。</b></p><p class='txt'>對照歷史，客製化晶片這行的終局通常是「兩家供應商 + 客戶自建核心團隊」。今天的博通在「兩家供應商」裡的第一位，位置是好的。但歷史也告訴我們，這個位置的平均毛利率是 50% 到 60%，不是 74%。<b>74% 是稀缺階段的紅利，不是終局水準。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>三家分完的格局穩定，但博通那段門檻最低。</b>ASIC 份額會上升，博通是受益者，但份額上升伴隨毛利率下降，75.8% 到 72.0% 就是代價。買方的權力體現在定價、分單、換架構三件事上，長期利潤分配往買方傾斜。<b>結論：行業地位真實，但不是永續的高毛利，估值不能用 74% 推永續。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

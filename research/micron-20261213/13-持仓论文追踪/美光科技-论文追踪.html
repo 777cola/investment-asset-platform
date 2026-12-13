@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>论文追踪 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261213/13-持仓论文追踪/美光科技-论文追踪.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/13-持倉論文追蹤/美光科技-論文追蹤-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/13-Thesis-Tracking/Micron Technology-Thesis-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>论文追踪 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 论文追踪</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $756.75（+6.62%，12/11 收盘） &nbsp;·&nbsp; 市值 约 8,588.6 亿美元（11.35 亿股） &nbsp;·&nbsp; PE(TTM) 约 10.2x（前瞻约 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261213/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>把买入理由拆成六条可验证的假设，一条已经证伪，一条已验证，一条部分验证，三条待验证。<b>已证伪的那条最要命，估值没有安全垫。</b>PB 6.19 倍在存储股的历史区间之外，任何“跌下来就有支撑”的想法都不成立。</p><p class='txt'>剩下五条里，长协那一条是全部的核心。它验证了，2027 年的利润就有底，8 倍给低了。它没验证，整篇论文就退回“周期股在顶部”。<b>所以这份追踪表的重点不是打分，是等一个披露。</b></p></div><table class="dt"><caption>核心假设与状态</caption><thead><tr><th>假设</th><th>当前证据</th><th>验证指标</th><th>状态</th></tr></thead><tbody><tr><td>2027 年 HBM 量价已锁定</td><td>26 份长协，2027 年大部分供应已签约，价格同比大幅上涨</td><td>季报披露锁量比例</td><td>部分验证</td></tr><tr><td>毛利率能维持 80% 以上四个季度</td><td>FY26Q4 86.8%，Q3 84.6%</td><td>单季毛利率环比</td><td>待验证</td></tr><tr><td>标准 DRAM 被 HBM 挤占，2027 上半年不见顶</td><td>现货同比近 +800%，产能转移持续</td><td>DRAM 合约价环比</td><td>进行中</td></tr><tr><td>资产负债表不构成下行风险</td><td>总债务 51.8 亿美元，债务权益比 3.7%</td><td>债务权益比、净负债</td><td>已验证</td></tr><tr><td>资本开支不会失控到 2028 年过剩</td><td>本批数据未含资本开支</td><td>资本开支 ÷ 经营现金流</td><td>未验证</td></tr><tr><td>估值有安全垫</td><td>PB 6.19x、PS 6.45x，均在历史区间外</td><td>PB 回落至 3x 以下</td><td>已证伪</td></tr></tbody></table><div class="note">状态定义：已验证指事实已确认。部分验证指方向确认但关键数字未披露。进行中指正在发生但未到验证时点。未验证指无数据。已证伪指与事实相反。</div><div class="section"><div class="section-title">论文的核心：长协改变的是可见度，不是周期</div><p class='txt'>买入美光的理由不是“AI 会发展”，那个理由太粗，任何一家 AI 链上的公司都能用。<b>真正的理由是，26 份长协把 2027 年的收入从“要看周期”变成“已经锁住”，这让 8 到 10 倍的峰值 PE 显得偏低。</b></p><p class='txt'>这个理由的逻辑链是，锁量锁价降低收入波动，收入波动降低盈利波动，盈利波动降低风险溢价，风险溢价降低提高合理倍数。<b>四步传导，每一步都成立，但第一步的强度未知，因为锁量比例没披露。</b></p><p class='txt'>如果锁量是 80%，2027 年的收入底很硬，10 倍 PE 明显偏低，目标价该往上调。<b>如果锁量是 40%，长协只是聊胜于无，2027 年还是要看现货，10 倍 PE 就是合理。</b>同一个事实，两个结论，差别全在一个没披露的百分比上。</p><p class='txt'>所以这条假设的状态是部分验证。方向对，强度不知道。<b>下一步不是找更多资料，是等公司自己说。</b></p></div><div class="section"><div class="section-title">证伪条件：五条，任何一条触发就减仓</div><p class='txt'>第一条，单季毛利率环比掉超过 5 个百分点。<b>86.8% 掉到 81% 以下，说明价格开始松动，这是最灵敏的信号。</b></p><p class='txt'>第二条，DRAM 合约价环比转负。<b>现货价领先合约价一个季度，合约价转负说明涨价周期正式结束。</b>这个数每月可以从第三方机构拿到，比财报快。</p><p class='txt'>第三条，长协锁量比例披露后低于 40%。<b>这说明长协是营销话术，不是结构性变化，整篇论文的前提没了。</b></p><p class='txt'>第四条，三星 HBM4 认证通过并开始用价格抢份额。<b>三家份额重排，美光的第二梯队位置会被挤压，毛利率下行速度会快于预期。</b></p><p class='txt'>第五条，资本开支 ÷ 经营现金流超过 60%。<b>这说明公司在顶部扩产，2028 年的过剩自己埋下了。这一条要等年报的数。</b></p></div><div class="section"><div class="section-title">观察日历</div><p class='txt'>2026 年 10 月，FY2026 年报（10-K）已披露（按公司历史节奏）。<b>看三个数，经营现金流、资本开支、存货余额。</b>补上 m02 里待验证的那条硬指标。</p><p class='txt'>2026 年 12 月中下旬，FY2027Q1 财报（FY2026Q1 于 2025 年 12 月中旬公布，按同一节奏推算，非公司公告）。<b>看三个数，长协锁量比例、单季毛利率、营收环比。</b>这是最重要的一次披露。</p><p class='txt'>每月月初，DRAM 现货价与合约价（第三方机构口径）。<b>这是最快的温度计，比财报早一个季度。</b></p><p class='txt'>2027 年 3 月到 4 月，三星与 SK 海力士的季报。<b>看两件事，HBM4 的认证进度、两家的资本开支指引。</b>这两件事决定美光的份额和 2028 年的供给。</p><p class='txt'>2027 年 6 月，FY2027Q3 财报。<b>如果那时毛利率还在 80% 以上，长协的逻辑基本成立，可以把评级从持有上调到买入。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>六条假设，一条已证伪（没有安全垫），一条已验证（资产负债表），三条待验证，一条进行中。</b>论文的成败全在长协那条。<b>动作：现在不动，2027 年 1 月季报披露锁量比例后重新评级，超过 60% 上调，低于 40% 清仓。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

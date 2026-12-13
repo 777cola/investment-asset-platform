@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>競爭壁壘 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/10-供应链与竞争壁垒/博通-竞争壁垒.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/10-供應鏈與競爭壁壘/博通-競爭壁壘-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/10-Moat-and-Supply-Chain/Broadcom-Moat-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>競爭壁壘 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 競爭壁壘</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>護城河拆成五項打分：轉換成本 9 分，IP 與製程 8 分，規模 8 分，成本 7 分，品牌 6 分，網路效應 4 分。<b>唯一接近滿分的是轉換成本，一顆客製化晶片做進去就是三到五年，這是博通所有利潤的來源。</b></p><p class='txt'>最危險的對手不是 Marvell，是客戶的採購部門。Marvell 只能在價格上搶，客戶的採購部可以讓博通從「獨家」變成「兩家之一」，這一步不需要技術突破，只需要一紙決定。</p></div><table class="dt"><caption>護城河逐項評分（10 分制）</caption><thead><tr><th>維度</th><th>評分</th><th>依據</th><th>趨勢</th></tr></thead><tbody><tr><td>轉換成本</td><td>9/10</td><td>一顆 3 奈米 ASIC 從定義到量產 18 到 24 個月，中途換人要重做驗證，幾億美元流片費打水漂</td><td>穩定</td></tr><tr><td>IP 與製程</td><td>8/10</td><td>高速 SerDes 從 112G 到 224G 逐代自研，先進封裝設計能力只有兩家具備</td><td>變寬</td></tr><tr><td>規模</td><td>8/10</td><td>年營收 1,065 億美元，研發攤銷到單一專案上比對手低，台積電排產靠前</td><td>變寬</td></tr><tr><td>成本</td><td>7/10</td><td>不建晶圓廠，資本支出輕，但上游漲價要自己扛一部分</td><td>變窄</td></tr><tr><td>品牌</td><td>6/10</td><td>客戶買的是能力和交期，不是牌子，博通這個名字在採購決策裡權重不高</td><td>穩定</td></tr><tr><td>網路效應</td><td>4/10</td><td>沒有開發者生態，不像 CUDA 那樣越用越強，客戶之間不互相增強</td><td>穩定</td></tr><tr><td>綜合</td><td>7.0/10</td><td>一條極強的護城河（轉換成本），三條中等，一條弱（網路效應）</td><td>—</td></tr></tbody></table><div class="note">評分為本報告自訂。趨勢判斷依據：AI 收入占比從三成多升至 62.9%，規模效應在增強，但毛利率從 75.8% 降至 72.0%，成本端在轉弱。</div><table class="dt"><caption>競品對比（2026/12）</caption><thead><tr><th>公司</th><th>定位</th><th>與博通的關係</th><th>優勢</th><th>劣勢</th></tr></thead><tbody><tr><td>輝達 NVDA</td><td>通用 GPU 加機櫃級系統</td><td>最大競爭者，也是最大客戶之外的另一種選擇</td><td>生態 CUDA，效能領先，交付整機櫃</td><td>估值已被打到 13.7 倍，市場對治理有疑慮</td></tr><tr><td>Marvell MRVL</td><td>客製化 ASIC 第二供應商</td><td>直接競爭，搶單主力</td><td>報價靈活，願意接小項目</td><td>規模小，IP 覆蓋不如博通，先進封裝經驗少</td></tr><tr><td>AMD</td><td>通用 GPU 追趕者</td><td>間接競爭</td><td>性價比路線，客戶想壓低輝達價格時採用</td><td>軟體生態弱，客製化能力有限</td></tr><tr><td>Arista</td><td>乙太網路交換器</td><td>網路層的競爭者，也是博通晶片的客戶</td><td>整機與軟體整合好</td><td>晶片依賴博通，議價權在博通手裡</td></tr><tr><td>華為海思</td><td>中國自研方案</td><td>中國市場替代者</td><td>本地化與政策支持</td><td>先進製程受限，海外客戶拿不到</td></tr></tbody></table><div class="note">除輝達外，競品的規模與財務為公開資料量級描述，未取精確數。輝達數據取自同批次底稿：市值 3.07 萬億美元、PE 13.7 倍、毛利率 74.9%。</div><div class="section"><div class="section-title">產業鏈位置：兩頭都不屬於它，兩頭都繞不開</div><p class='txt'>往上看，博通是台積電的大客戶，3 奈米產能與 CoWoS 封裝要靠排產。往下看，它是谷歌、Meta 這類雲廠的供應商，晶片打客戶的牌子。它自己不擁有晶圓廠，也不擁有最終客戶。<b>它擁有的是中間那一段：把需求翻譯成矽片的能力。</b></p><p class='txt'>這一段的價值在 74.15% 的毛利率裡。上游代工 59%，下游雲廠營業利益率 30% 上下，中間的設計環節拿七成四。<b>鏈條的微笑曲線在這裡是倒過來的，中間最肥，兩頭次之，最底下組裝只有 6%。</b></p><p class='txt'>但這個位置的穩定性取決於一件事：客戶自己能不能把這一段做了。能做，博通就退回成「後端服務商」，不能做，它繼續拿七成四。今天客戶還做不了最難的 SerDes 與封裝，所以這段還有護城河。</p></div><div class="section"><div class="section-title">護城河評分：一條滿分，一條空白</div><p class='txt'>轉換成本 9 分，不需要解釋。一位客戶如果想把下一代晶片換給 Marvell，要重走定義、驗證、流片、良率爬坡全流程，時間成本 18 到 24 個月，金錢成本幾億美元。<b>在 AI 這場競賽裡，晚 18 個月等於出局，所以客戶不敢換。這是博通最硬的一條。</b></p><p class='txt'>IP 與製程 8 分。高速 SerDes 是這條鏈上的稀缺資源，112G 到 224G 每一代都要重新設計、重新驗證，博通做了二十年。先進封裝的設計能力也是稀缺的，能做 2.5D 與 3D 封裝方案的團隊全球不多。<b>這兩項加起來，構成了「給錢也買不到」的門檻。</b></p><p class='txt'>品牌 6 分，網路效應 4 分。這兩項低不是缺點，是這門生意的性質。客製化晶片沒有消費者品牌，也沒有開發者生態，客戶不會因為「用博通」而獲得什麼，只會因為「用博通能按時交貨」而選擇它。<b>所以它的護城河不能靠口碑守，只能靠一代一代把最難的部分做對。</b></p><p class='txt'>把五項加起來看結構，會發現它的護城河是「縱向深、橫向窄」。縱向深的意思是客戶一旦選它，往下走三代產品都不會換。橫向窄的意思是它守不住一個客戶的全部需求，客戶總會留一部分給第二供應商做備份。<b>深而窄的護城河，對應的估值不該是平台型公司的倍數，這一點市場現在沒有區分。</b></p></div><div class="section"><div class="section-title">競品：Marvell 搶價格，輝達搶架構</div><p class='txt'>Marvell 是唯一在客製化 ASIC 上能和博通正面交鋒的公司。它的打法是接博通不願意接的小專案，用更低的報價換入場券，等客戶長大再漲價。這條路它走了五年，規模還是博通的零頭。<b>原因是客製化晶片不是拼報價，是拼「第一次就做對」，客戶不敢把主力產品交給一個沒做過 3 奈米大晶片的團隊。</b></p><p class='txt'>輝達的威脅在另一個層面。它不搶博通的客製訂單，它搶的是「客戶要不要自研」這個決定。當輝達的機櫃級方案夠好、夠便宜、夠快，客戶自研的動力就下降。<b>所以輝達的每一次降價和每一次架構升級，都在替博通減少一個潛在客戶。</b></p><p class='txt'>Arista 這類網路設備商看著像競爭者，其實更像客戶。它的交換器裡裝的是博通的交換晶片，博通漲價它就得跟著漲。<b>這條鏈上真正的競爭只發生在兩個地方：誰能做出下一代 SerDes，誰能拿到台積電的產能。</b></p></div><div class="section"><div class="section-title">最危險的對手：客戶的採購部</div><p class='txt'>Marvell 需要技術突破才能搶走訂單，客戶的採購部只需要做一個決定。定製晶片這行有個特點，客戶分單的成本不低，但也沒有高到不能分，尤其是在客戶已經跑過一代產品、知道流程之後。</p><p class='txt'>分單一旦發生，影響不是丟一個客戶，是毛利率的結構性下移。今天 74.15%，分單之後 68%，再下一代 62%。<b>這個過程不會發公告，它會在某一次財報電話會上以「競爭環境變化」的形式出現，那時候股價已經反應完了。</b></p><p class='txt'>所以觀察指標不是「Marvell 拿了多少訂單」，是「客戶的自研團隊規模」和「博通 AI 收入的客戶集中度是否下降」。<b>集中度下降聽起來是好事，實際是壞事，它意味著單一大客戶不再是獨家。</b>這兩個指標都能從公開報導和招聘資訊裡拼出來，不需要等財報。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>綜合 7.0 分：轉換成本 9 分是全部利潤的來源，IP 與規模 8 分撐著它的交付能力，品牌和網路效應是空的。</b>這不是一條寬護城河，是一條深而窄的護城河，掉進去出不來，但繞過去不難。<b>最危險的對手是客戶的採購部，分單一旦開始，毛利率會從 74% 一格一格往下走。觀察指標：客戶自研團隊規模、AI 收入的客戶集中度、毛利率能否守住 70%。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

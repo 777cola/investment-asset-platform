@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财报精读 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/7-财报精读/博通-财报精读.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/7-財報精讀/博通-財報精讀-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/7-Earnings-Deep-Read/Broadcom-Earnings Read-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财报精读 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 财报精读</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这份财报只有一个故事：营收四个季度从 193.11 亿美元冲到 354.42 亿美元，涨了 83.5%，而经营费用几乎没动，每季都在 60 亿美元上下。营业利润率从 44.9% 一路升到 55.0%。<b>这就是为什么营收 +96.7% 的季度，净利能到 157.19 亿美元、净利率 44.4%。</b></p><p class='txt'>另一边是毛利率在往下走，从 Q1 的 75.8% 掉到 Q4 的 72.0%，AI 定制芯片的结构在吃掉毛利。两条线一升一降，营业利润率还是升的。<b>读这份财报的关键，是分清哪条线是趋势，哪条线是规模效应用完就会停的。</b></p></div><table class="dt"><caption>利润表：四个季度（百万美元）</caption><thead><tr><th>财季</th><th>期末</th><th>营收</th><th>同比</th><th>毛利</th><th>毛利率</th><th>营业利润</th><th>营业利润率</th><th>净利</th></tr></thead><tbody><tr><td>FY2026Q1</td><td>2026/02/01</td><td>19,311</td><td>+29.5%</td><td>14,632</td><td>75.8%</td><td>8,679</td><td>44.9%</td><td>7,349</td></tr><tr><td>FY2026Q2</td><td>2026/05/03</td><td>22,187</td><td>+47.9%</td><td>16,886</td><td>76.1%</td><td>10,869</td><td>49.0%</td><td>9,310</td></tr><tr><td>FY2026Q3</td><td>2026/08/02</td><td>29,591</td><td>+85.5%</td><td>21,967</td><td>74.2%</td><td>16,070</td><td>54.3%</td><td>13,088</td></tr><tr><td>FY2026Q4</td><td>2026/11/01</td><td>35,442</td><td>+96.7%</td><td>25,504</td><td>72.0%</td><td>19,504</td><td>55.0%</td><td>15,719</td></tr><tr><td>FY2026 全年</td><td>—</td><td>106,531</td><td>+66.7%</td><td>78,989</td><td>74.15%</td><td>55,122</td><td>51.74%</td><td>45,466</td></tr></tbody></table><div class="note">全年为四季加总。营业利润率 = 营业利润 ÷ 营收。Q4 净利率 44.4%，全年净利率 42.68%。</div><table class="dt"><caption>增量分解：Q4 多出来的 174 亿美元是谁贡献的</caption><thead><tr><th>项目</th><th>FY2026Q4</th><th>FY2025Q4（反推）</th><th>同比</th><th>占营收增量</th></tr></thead><tbody><tr><td>AI 半导体</td><td>22,300</td><td>6,464</td><td>+245%</td><td>90.9%</td></tr><tr><td>非 AI 半导体与软件</td><td>13,142</td><td>11,551</td><td>+13.8%</td><td>9.1%</td></tr><tr><td>合计</td><td>35,442</td><td>18,015</td><td>+96.7%</td><td>100%</td></tr></tbody></table><div class="note">FY2025Q4 为反推：35,442 ÷ 1.9674 = 18,015。AI 去年同期 = 22,300 ÷ 3.45 = 6,464。非 AI 为两者相减，不依赖软件与非 AI 的拆分。</div><table class="dt"><caption>费用、现金与股东回报（亿美元）</caption><thead><tr><th>项目</th><th>数值</th><th>口径</th></tr></thead><tbody><tr><td>经营费用（Q1 到 Q4）</td><td>59.5 / 60.2 / 59.0 / 60.0</td><td>毛利减营业利润，四季几乎持平</td></tr><tr><td>费用率</td><td>30.8% → 27.1% → 19.9% → 16.9%</td><td>同一条费用线被增长的营收摊薄</td></tr><tr><td>现金及等价物</td><td>286.2</td><td>期末余额</td></tr><tr><td>总债务</td><td>572.2</td><td>含债券与定期贷款</td></tr><tr><td>净负债</td><td>286.0</td><td>债务减现金</td></tr><tr><td>每股账面价值</td><td>23.54 美元</td><td>净资产约 1,120 亿美元（粗算）</td></tr><tr><td>派息率</td><td>30.93%</td><td>年分红约 140.6 亿美元（粗算）</td></tr></tbody></table><div class="note">费用绝对额为推算：各季毛利减营业利润。现金与债务为期末余额。分红 = 454.66 × 30.93%。</div><div class="section"><div class="section-title">第一层：收入结构，97% 的增速里 AI 占九成</div><p class='txt'>Q4 营收 354.42 亿美元，同比 +96.7%。拆开看只有两块：AI 半导体 223 亿，其余 131.42 亿。去年同期这两块分别是 64.64 亿和 115.51 亿（反推）。<b>AI 一年涨了 3.45 倍，非 AI 只涨了 13.8%。</b></p><p class='txt'>增量分解更直接：Q4 同比多出来的 174.27 亿美元里，AI 贡献 158.36 亿，占 90.9%，非 AI 与软件合计贡献 15.91 亿，占 9.1%。<b>所谓“97% 的增长”，本质是一家公司的一块新业务从零冲到 223 亿美元，老业务只是没拖后腿。</b></p><p class='txt'>这个结构决定了两件事。好消息是 AI 这块的天花板还看不到，Q4 年化 892 亿美元，公司 FY2027 的目标是 1,250 亿，还需要再涨 40%，陈福阳在电话会上说客户的计算需求仍超过博通的供应能力。坏消息是整家公司现在只有一个引擎，这个引擎一咳嗽，全公司感冒。</p><p class='txt'>客户结构这一块，财报里不披露具体名字，只能从公开报道看：长期合作的是谷歌的 TPU 系列，Meta 的 MTIA 是另一条线，字节等中国客户也在这条链上。这些项目有一个共同点，一代芯片的生命周期三到五年，定了就不会换。<b>所以 AI 收入的可预测性其实比外界想的强，只要项目在，收入就在，问题只在下一代会不会继续给你。</b></p></div><div class="section"><div class="section-title">第二层：毛利，74% 的天花板在往下压</div><p class='txt'>毛利率从 Q1 的 75.8%、Q2 的 76.1%，掉到 Q3 的 74.2%、Q4 的 72.0%，全年 74.15%。四个季度掉了 3.8 个百分点，趋势很干净，不是汇率或一次性因素。</p><p class='txt'>原因不复杂。定制 ASIC 的毛利低于软件，也低于老的高端半导体产品，AI 收入占比从 Q1 的三成多升到 Q4 的 62.9%，结构性稀释就出现了。<b>这是用毛利率换收入规模的选择，管理层很清楚，电话会上也没打算否认。</b></p><p class='txt'>要盯的不是这个季度，是底线在哪。72% 对一家做定制芯片的公司仍然是极高的水平，台积电做代工也就 59% 上下。真正的警戒线在 70%，跌破 70% 意味着两件事之一：客户议价权变强，或者为了抢单在降价。<b>无论哪一件，都足以让 26 倍的估值变成 20 倍。</b></p></div><div class="section"><div class="section-title">第三层：费用，四季不动的那 60 亿美元</div><p class='txt'>这一层是全文最该看的地方。Q1 毛利 146.32 亿减营业利润 86.79 亿，费用 59.53 亿。Q2 是 60.17 亿。Q3 是 58.97 亿。Q4 是 60.00 亿。<b>四个季度营收涨了 83.5%，费用一分没涨。</b></p><p class='txt'>结果就是营业利润率从 44.9% 一路升到 55.0%，费用率从 30.8% 压到 16.9%。这里面有三块原因：一是并购后砍成本的惯性，CA、Symantec、VMware 买进来都做过一轮裁员和预算砍半。二是 VMware 的无形资产摊销是固定金额，营收涨它就被摊薄。三是定制 ASIC 的研发费用由客户项目分摊，不是自己从零砸。<b>三块里前两块会用完，第三块能长期存在。</b></p><p class='txt'>所以 55.0% 的营业利润率不能线性外推。费用绝对额已经开始回升，Q3 的 58.97 亿到 Q4 的 60.00 亿，涨了 1.03 亿。<b>如果 2027 年费用跟着营收涨，营业利润率会停在 53% 到 55% 这一带，这已经是很好的水平，但别再指望它继续往上跳。</b></p></div><div class="section"><div class="section-title">第四层：现金流与资产负债，286 亿净负债不是问题</div><p class='txt'>现金 286.2 亿美元，总债务 572.2 亿美元，净负债 286.0 亿美元。这个数字要放在利润旁边看，一年净利 454.66 亿，净负债相当于 7.5 个月的利润。<b>按债务对利润算 1.26 倍，按净负债对 EBITDA 算 0.4 倍（EBITDA 约 701 亿，含 D&A 粗估 150 亿），在投资级里算轻的。</b></p><p class='txt'>现金流的形态也好。公司不建晶圆厂，资本开支相对营收极低，赚的钱大部分能留下来。一年分红约 140.6 亿美元（粗算），占净利 30.93%，剩下的还债和回购。<b>这套结构的稳定性不取决于增长，取决于 AI 收入的绝对规模不掉，因为费用是固定的 60 亿美元，收入一掉，利润率会掉得比收入快。</b></p><p class='txt'>有一点必须提醒。这家公司的现金流里有一块是并购带来的“低成本收入”，也就是提价和砍成本释放出来的，不是客户新增需求买来的。这类现金流很稳，但也有限，VMware 能提的价提得差不多了。<b>下一阶段的现金流增长，只能靠 AI 芯片的真实出货，没有第二条路。</b></p><p class='txt'>股东回报这一侧，数字是这样的：派息率 30.93%，一年分掉约 140.6 亿美元，股息率按现价算只有 0.84%，很低。公司不是靠股息吸引人的，它的回报方式是股价加上回购。P/B 14.9 倍，意味着回购在账面上不便宜，但公司过去几年一直在做，因为回购的逻辑是“用便宜的钱换贵的股权”，只要 ROE 高于债务成本就划算。<b>这条逻辑在利率低的时候成立，在利率高的时候要重新算。</b></p></div><div class="section"><div class="section-title">第五层：这条曲线还能走多远</div><p class='txt'>把四个季度连起来看，营收的环比增量是 28.76 亿、74.04 亿、58.51 亿美元。Q3 的环比增量最大，Q4 反而小了一点，原因是 Q3 是从 221.87 亿跳到 295.91 亿，基数低。<b>看同比更清楚：29.5%、47.9%、85.5%、96.7%，四个季度一路加速，这是典型的“客户开始大规模下单”的形态。</b></p><p class='txt'>这种加速不会持续。数学上很简单，Q4 已经是 354 亿美元的季度基数，FY2027 要做到 1,250 亿 AI 收入，四个季度得平均 312 亿美元，比现在多 40%。如果 Q1 只做到 260 亿，全年目标就要靠下半年补，而半导体行业的产能爬坡是有物理上限的。<b>所以 2027 年 3 月的第一份季报，是整个论文的第一个验证点，不是年终总结。</b></p><p class='txt'>再看利润的弹性。假设 FY2027 营收 1,605 亿美元（中性），毛利率 71%、费用率 17%，营业利润约 866 亿美元，净利率 45% 对应净利 722 亿。这个模型里最敏感的变量不是收入，是毛利率，毛利率每掉 1 个百分点，净利少约 16 亿美元、EPS 少 0.34 美元。<b>所以盯毛利率比盯收入更有用。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>读这份财报只要记住两组数：费用四个季度卡在 60 亿美元不动，营收涨了 83.5%，所以营业利润率从 44.9% 升到 55.0%。而毛利率从 75.8% 掉到 72.0%，是 AI 结构的必然稀释。</b>两条线一升一降，2027 年会收敛：费用开始涨，毛利率继续掉，营业利润率停在 53% 到 55%。<b>下一份财报只要看两个数：AI 半导体是否站上 280 亿美元，毛利率是否守住 70%。这两个数决定 26 倍还是 20 倍。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

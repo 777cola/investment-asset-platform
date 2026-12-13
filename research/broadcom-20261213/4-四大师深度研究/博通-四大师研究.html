@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四大师研究 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/4-四大师深度研究/博通-四大师研究.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/4-四大師深度研究/博通-四大師研究-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/4-Four-Masters/Broadcom-Four Masters-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>四大师研究 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 四大师研究</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四位大师分开看同一家公司，结论罕见地接近：生意一流，价格不对。段永平问的是“客户为什么非它不可”，答案在 SerDes 和 18 个月的流片周期里，不在品牌里。巴菲特看的是 ROE 40.6% 和订阅收入，芒格看的是客户集中这把刀，李录看的是十年后这门生意还剩多少毛利。<b>四个人的交集：350.80 美元这个价，把 FY2027 的路线图提前付完了。</b></p></div><table class="dt"><caption>三情景估值（FY2027，股价 350.80 美元）</caption><thead><tr><th>情景</th><th>FY2027 营收</th><th>净利率</th><th>净利 / EPS</th><th>给多少倍</th><th>目标价</th><th>相对现价</th></tr></thead><tbody><tr><td>悲观</td><td>1,230 亿美元（+15.5%）</td><td>42%</td><td>517 亿 / 10.86 美元</td><td>22x</td><td>239 美元</td><td>−31.9%</td></tr><tr><td>中性</td><td>1,605 亿美元（+50.7%）</td><td>45%</td><td>722 亿 / 15.17 美元</td><td>26x</td><td>394 美元</td><td>+12.4%</td></tr><tr><td>乐观</td><td>1,775 亿美元（+66.6%）</td><td>48%</td><td>852 亿 / 17.90 美元</td><td>30x</td><td>537 美元</td><td>+53.1%</td></tr><tr><td>市场隐含</td><td>约 1,675 亿美元</td><td>56%</td><td>940 亿 / 19.75 美元</td><td>17.8x</td><td>350.80 美元</td><td>0%</td></tr></tbody></table><div class="note">情景营收 = AI 半导体 + 基础设施软件 + 非 AI 半导体。中性假设 AI 1,250 亿（公司 FY2027 目标）、软件 285 亿、非 AI 70 亿。悲观假设 AI 只做到 880 亿。乐观假设 AI 1,400 亿。市场隐含值由 350.80 ÷ 17.76 反推 EPS 19.75 美元。</div><div class="section"><div class="section-title">段永平：客户为什么非它不可</div><p class='txt'>先问最朴素的问题，这门生意到底在卖什么。答案不是芯片，是“帮客户把自研的想法变成能大规模量产的硅片”。客户是谷歌、Meta、字节这类公司，它们有模型、有需求、有钱，但没有耐心从零养一支三千人的后端设计团队。<b>博通卖的是时间，客户买的是“晚两年上线”这件事的替代品。</b></p><p class='txt'>这个定位决定了定价权在哪。一颗 3 纳米 ASIC 从定义到量产 18 到 24 个月，中途换供应商等于把两年的时间和几亿美元流片费扔掉，所以客户不会因为报价贵 5% 就走。这就是 74.15% 毛利率的来源，不是品牌，是切换成本。<b>但反过来看，客户只有几个，每一个都是万亿市值的公司，它们的采购部门比博通的销售部门强势得多。</b></p><p class='txt'>段永平会在这里停一下。他会说，一门生意如果只有五个客户，而每个客户的体量都比你大，那你的毛利是客户暂时愿意给的，不是你能守住的。他不会否认这是好生意，但他会问：十年后这几个客户还在让你做吗。<b>我的判断是，短期在，长期议价权往客户那边移，这也是为什么给 26 倍而不是 35 倍。</b></p><p class='txt'>还有一个段永平式的问法：如果明天股市关门五年，你还愿意拿着吗。对博通的答案取决于一件很具体的事，就是那几个客户五年后还让不让它做下一代芯片。这个问题没法从财报里查，只能从产业行为看：客户一边扩大自研团队，一边把最难的 SerDes 与封装留给博通，说明分工还在。<b>愿意拿，但要在这个价格上愿意拿，是两回事。</b></p></div><div class="section"><div class="section-title">巴菲特：40% 的 ROE 是怎么来的</div><p class='txt'>巴菲特先看数字。ROE 40.6%，毛利率 74.15%，净利率 42.68%，不建晶圆厂，软件收入是订阅制。<b>这几乎是他喜欢的全部要素叠在一起：轻资产、高回报、可重复收费。</b>他会把博通和苹果放在一起看，两家都是“客户离不开但说不清为什么”的生意。</p><p class='txt'>然后他会看这个 ROE 的成分。净资产只有 1,120 亿美元（粗算），净利 454.66 亿，40.6% 的回报率里有一半来自“净资产被压薄”，商誉和回购把账面权益做小了。这不是财务造假，是并购型公司的正常形态，但它意味着 ROE 这个数字不能直接和一家净资产厚实的公司比。<b>真实的资本回报率要用投入资本算，把 572.2 亿美元债务加回去，回报率会降到 20% 出头（粗算），依旧优秀，但不是 40%。</b></p><p class='txt'>巴菲特还会盯两件事。一是客户集中，AI 收入靠少数几家，任何一家砍单都会让季度报表变形。二是资本配置，一年分掉约 140 亿美元（粗算），同时背着 286 亿净负债，这个组合在利率上行时不舒服。<b>他的结论大概率是：想拥有，但不会在 37.7 倍买。</b></p></div><div class="section"><div class="section-title">芒格：反过来想，什么会让它崩</div><p class='txt'>芒格不问它为什么好，问它怎么会死。第一个答案，客户把设计收回自己做。这件事已经在发生，云厂的自研团队规模一年比一年大，博通今天做的是“帮客户省时间”，等客户自己的团队成熟，省时间这件事就不值那么多钱了。<b>第二个答案，ASIC 变成标准化商品，Marvell 这类第二供应商用低价切进来，毛利率从 74% 掉到 60%。</b></p><p class='txt'>第三个答案在产能。博通的芯片要台积电的 3 纳米和 CoWoS，而英伟达在同一批产线上是更大的客户。产能紧张的时候，谁先拿到排产不是看关系，是看订单量。<b>第四个答案在 VMware，提价换来的订阅收入很甜，代价是客户开始评估迁移，这条路走到底会把软件这块现金牛啃薄。</b></p><p class='txt'>四条里任何一条单独发生都不致命，两条同时发生就是估值杀。芒格会补一句他常说的话：一家公司如果只有一个叙事，那这个叙事被质疑的那天，股价不是跌 20%，是跌一半。<b>博通现在只有一个叙事，就是定制 ASIC。</b>所以他给的态度是“看懂它怎么死，才知道该付多少钱”，答案是不是 37 倍。</p></div><div class="section"><div class="section-title">李录：十年后这门生意剩多少毛利</div><p class='txt'>李录的视角是十年。十年后 AI 算力还在，这一点几乎不用怀疑，问题是价值怎么在链条上分。今天的格局是英伟达拿走通用算力的超额利润，博通拿走定制算力的稳定利润，台积电拿走制造的稳定利润。<b>定制算力的份额会上升，因为每个大客户都想摆脱单一供应商，但份额上升不等于利润率上升。</b></p><p class='txt'>他会注意到一个结构变化：博通的 AI 收入从 2025 财年 Q4 的 64.6 亿美元（反推）涨到 2026 财年 Q4 的 223 亿，一年 3.45 倍。这种速度只有在“客户从零到一”的阶段才出现，进入“一到三”的阶段，增速会掉到 30% 到 50%。<b>公司的 FY2027 目标 1,250 亿美元对应的正是 +40% 的减速，这个数字是诚实的，市场却按 +60% 在定价。</b></p><p class='txt'>李录的结论框架是“好公司 + 合理价格 = 复利”。他会说，博通是一家能在十年里持续复利的公司，因为它站在客户资本开支的必经之路上。但 37.7 倍 TTM 已经把未来三年的复利提前兑现，现在的持有者赚的是“目标超预期”的钱，不是“公司成长”的钱。<b>这两件事看起来一样，风险完全不同。</b></p><p class='txt'>还有一个容易被忽略的事实：博通 2026 财年的资本开支极低，营收 1,065 亿美元却不需要建厂，这是它能把 42.68% 的净利率保住的结构原因。李录会把这叫做“站在别人资本开支上的生意”，台积电替它承担了重资产，它只承担设计风险。<b>这类生意的估值天然该比代工高，问题是高多少。</b></p></div><div class="section"><div class="section-title">赔率判断：上行 12%，下行 32%</div><p class='txt'>三情景摊开看。悲观情形 AI 只做到 880 亿美元，营收 1,230 亿、EPS 10.86 美元，给 22 倍，239 美元，跌 31.9%。中性情形 AI 完成 1,250 亿目标，营收 1,605 亿、EPS 15.17 美元，给 26 倍，394 美元，涨 12.4%。乐观情形 AI 做到 1,400 亿，EPS 17.90 美元，给 30 倍，537 美元，涨 53.1%。</p><p class='txt'>中性对悲观，赔率 1 比 0.39。这个数字不好看，但它是按“目标兑现”算的中性，已经偏向乐观。<b>市场当前隐含的 EPS 是 19.75 美元，比我的乐观情形还高 10%，也就是说，现价不是中性定价，是乐观定价。</b></p><p class='txt'>赔率要转正，只有两条路：股价跌到 290 美元以下，把中性情形的空间打开到 36%。或者 AI 收入真的跑到 1,400 亿以上，让乐观情形变成中性。<b>两条路都不需要预测，只需要等数据。这是本报告给“持有观察”而不是“买入”的全部理由。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>四票里三票反对在现价买入，一票（李录）说公司值得长期拥有但价格已经付完未来的复利。</b>三情景赔率 1 比 0.39，市场隐含 EPS 19.75 美元高于乐观情形。动作：已有仓位持有，新钱等 290 美元以下或 FY2027 前两季 AI 收入连续站上 280 亿美元。<b>如果股价先跌到 290 而基本面没坏，那是这份报告里唯一值得动手的位置。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

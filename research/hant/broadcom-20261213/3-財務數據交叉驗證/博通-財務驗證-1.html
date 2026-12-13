@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>財務驗證 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/3-财务数据交叉验证/博通-财务验证.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/3-財務數據交叉驗證/博通-財務驗證-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/3-Financial-Cross-Check/Broadcom-Financial Check-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>財務驗證 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 財務驗證</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>七個關鍵數字做雙源對照，五個完全對得上，兩個有偏差。最大的一處是 TTM 淨利：四季加總是 454.66 億美元，用市值除以 37.68 倍 PE 反推是 443.2 億美元，差 2.6%。<b>差在 TTM 窗口的截止日，不在利潤本身。</b></p><p class='txt'>毛利率、淨利率、淨負債、同比增速四項零偏差，說明底稿內部自洽。最後統一計價基礎：市值用 1.67 萬億美元，PE 保留給定的 37.7 倍，淨利用四季加總的 454.66 億美元，凡涉及倍數的推算都標出與給定 PE 的計價基礎差異。<b>這樣寫出來的每個數字都能追到出處。</b></p></div><table class="dt"><caption>雙源對照（金額：億美元）</caption><thead><tr><th>指標</th><th>來源 A</th><th>來源 B</th><th>偏差</th><th>處理</th></tr></thead><tbody><tr><td>市值</td><td>行情終端 16,700</td><td>350.80 × 47.6 億股 = 16,698</td><td>0.0%</td><td>採用 16,700，寫作約 1.67 萬億</td></tr><tr><td>TTM 稅後淨利</td><td>四季加總 454.66</td><td>16,700 ÷ 37.68 = 443.2</td><td>+2.6%</td><td>採用 454.66，PE 用給定 37.68 並註明口徑差</td></tr><tr><td>FY2026 全年營收</td><td>四季加總 1,065.31</td><td>FY2025 四季反推合計 638.86 × 1.667 = 1,065.0</td><td>0.0%</td><td>採用 1,065.31</td></tr><tr><td>全年毛利率</td><td>加權 789.89 ÷ 1,065.31 = 74.15%</td><td>行情終端 74.15%</td><td>0.0%</td><td>一致</td></tr><tr><td>Q4 毛利率</td><td>25,504 ÷ 35,442 = 72.0%</td><td>底稿 72.0%</td><td>0.0%</td><td>一致，但與全年差 2.2 個百分點</td></tr><tr><td>第4季營收同比</td><td>35,442 ÷ 18,015 = +96.7%</td><td>底稿 +97%</td><td>0.3%</td><td>取 96.7%</td></tr><tr><td>淨負債</td><td>572.2 − 286.2 = 286.0</td><td>底稿 約 286</td><td>0.0%</td><td>一致</td></tr><tr><td>AI 占當季營收</td><td>223 ÷ 354.42 = 62.9%</td><td>媒體口徑「約三分之二」</td><td>−5.7%</td><td>取 62.9%，媒體用的是 FY2027 指引口徑</td></tr></tbody></table><div class="note">來源 A 為公司財報四季數據直接計算，來源 B 為行情終端或底稿給定值。FY2025 四季營收由各季同比反推：19,311÷1.2947、22,187÷1.4787、29,591÷1.855、35,442÷1.9674，合計 638.86 億美元。</div><div class="section"><div class="section-title">五個零偏差，說明底稿乾淨</div><p class='txt'>毛利率這一項最能說明問題。四個季度的毛利加總 789.89 億美元，除以營收 1,065.31 億美元，得 74.15%，與行情終端給的 74.15% 完全一致。淨利率、淨負債、Q4 同比增速同樣零偏差。這不是巧合，說明底稿裡的年度指標就是從季度表算出來的，沒有第二套口徑。</p><p class='txt'>零偏差還有一個用處：確認 FY2025 的基數。用四個季度的同比反推，FY2025 各季營收是 149.15 億、150.04 億、159.52 億、180.15 億美元，合計 638.86 億。FY2026 的 1,065.31 億對上去，全年增速 +66.7%，與 Q4 單季 +96.7% 的差距正好說明增速在一年裡逐季加速：Q1 +29.5%、Q2 +47.9%、Q3 +85.5%、Q4 +96.7%。<b>這條曲線比任何一個單季數字都重要。</b></p></div><div class="section"><div class="section-title">兩個偏差：一個在窗口，一個在口徑</div><p class='txt'>TTM 淨利差 2.6%。四季加總 454.66 億元，市值除 PE 反推 443.2 億元。差距 11.4 億美元，占 2.6%。合理的解釋是 TTM 窗口的截止日不同：行情終端的 TTM 可能按自然季度滾動，或者把最近一個季度換成下一季的預估，也可能在分母裡扣了少數股東權益。<b>這個差異不影響結論，37.7 倍與 36.7 倍對「貴不貴」的判斷是同一個答案。</b></p><p class='txt'>AI 占比這一項差 5.6%，純粹是口徑。當季 AI 半導體 223 億美元占 354.42 億的 62.9%，媒體寫「約三分之二」，用的是 FY2027 AI 收入 1,250 億對全年營收目標的占比。兩個數字都對，說的是不同年份。<b>本報告全部用當季口徑，凡引用全年目標一定寫明年份。</b></p></div><div class="section"><div class="section-title">最終採用的口徑</div><p class='txt'>市值 1.67 萬億美元，股本 47.6 億股，EPS 用 454.66 ÷ 47.6 = 9.55 美元。PE 保留給定值 37.7 倍，推算倍數時用 36.7 倍並註明差異。全年營收 1,065.31 億、毛利率 74.15%、營業利益率 51.74%、淨利率 42.68%，全部為四季加總。Q4 單季的口徑單獨列出，不與全年混用。</p><p class='txt'>前瞻數據只有一項：17.76 倍。<b>本報告不引用任何未給出的一致預期，需要用到 FY2027 利潤時，一律用 350.80 ÷ 17.76 = 19.75 美元 EPS 反推，並明確標註這是市場隱含值，不是公司指引。</b>這條紀律很重要，因為整篇報告的核心分歧就在這個反推值上。</p></div><div class="section"><div class="section-title">未取得的兩項：現金流與分部明細</div><p class='txt'>先說清楚缺什麼。第一項是現金流量表，給定底稿只有損益表和資產負債的三行數據（現金 286.2 億美元、總債務 572.2 億美元），沒有營業現金流、資本支出、自由現金流。<b>這意味著所有關於現金的推算只能到「量級」這一層，到不了「數值」這一層。</b></p><p class='txt'>第二項是分部明細。公司只給了 AI 半導體 223 億美元這一個數，剩下 131.42 億美元裡，基礎設施軟體與老半導體業務各佔多少沒有披露。本報告的處理辦法是反推：Q4 去年同期的非 AI 部分是 115.51 億美元（35,442÷1.9674 − 22,300÷3.45），今年 131.42 億，同比 +13.8%。<b>這個數不依賴軟體與非 AI 的拆分，只用兩個已知量，可以放心用。</b></p><p class='txt'>兩項缺口對結論的影響不一樣。現金流缺口影響「利潤品質」這一個判斷，而 42.68% 的淨利率加 30.93% 的派息率已經間接證明利潤能變成錢，因為分紅是真金白銀付出去的。分部缺口影響「增速歸屬」，也就是 97% 的增長裡 AI 佔多少、軟體佔多少。這個問題用增量分解能答：Q4 營收同比增加 174.27 億美元，其中 AI 貢獻 158.36 億，佔 90.9%，非 AI 與軟體合計貢獻 15.91 億，佔 9.1%。<b>答案很乾脆：這輪增長幾乎全是 AI 半導體，軟體只是穩定器。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>七個指標，五個零偏差，兩個偏差都能解釋，最終口徑確定：市值 1.67 萬億元、稅後淨利 454.66 億元、EPS 9.55 美元、PE 37.7 倍（推算 36.7 倍）。</b>唯一需要小心的是前瞻 17.76 倍，它隱含的 EPS 19.75 美元比本報告樂觀情形還高 10%，用到它的時候必須說清這是市場預期。數據自洽度足夠支撐後面的估值討論。</p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

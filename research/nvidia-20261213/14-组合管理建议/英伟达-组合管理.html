@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>组合管理 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/14-组合管理建议/英伟达-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/14-組合管理建議/輝達-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/14-Portfolio-Action/NVIDIA-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>组合管理 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 组合管理</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>先定框架再看价格。这是一家 Beta 2.32、52 周跌 30.61% 的公司，波动是大盘的两倍多，单一持仓上限 8%，当前建议 3% 到 5%。<b>现价 127.53 美元不加，因为 10-Q 没交，110 美元以下才是纯估值买点。</b> 加仓分两步，10-Q 落地加一次，现金流验证再加一次。</p></div><table class="dt"><caption>仓位建议（按情景）</caption><thead><tr><th>情景</th><th>触发条件</th><th>目标仓位</th><th>理由</th></tr></thead><tbody><tr><td>当前</td><td>现价 127.53 美元，10-Q 未交</td><td>3% 到 5%</td><td>估值已在区间，报表未验证，只能用观察仓</td></tr><tr><td>10-Q 干净</td><td>提交且无重述，审计意见标准</td><td>加到 5% 到 6%</td><td>二元风险解除，估值折价收窄</td></tr><tr><td>现金流验证</td><td>经营现金流／净利回到 0.6 以上</td><td>加到 8%</td><td>利润质量确认，可给 15 倍</td></tr><tr><td>出现重述或减值</td><td>公告重述、计提减值、审计保留</td><td>清零</td><td>论文作废，不看价格</td></tr></tbody></table><div class="note">仓位上限 8% 为本报告自定，依据是 Beta 2.32 与单一事件风险。现价为 2026/12/11 收盘。</div><div class="section"><div class="section-title">为什么是 5%，不是 10%</div><p class='txt'>三个理由。第一，Beta 2.32，意味着它的波动是大盘的两倍多，10% 的仓位等于 20% 以上的组合波动贡献。第二，10-Q 是一个二元事件，要么干净要么不干净，中间状态很少。第三，客户的资产负债表风险还没定价，这类风险的特点是爆发时不给你反应时间。</p><p class='txt'><b>一家公司再好，只要它有一个无法量化的尾部风险，仓位就该按“可能归零”来设计，不是按“可能翻倍”。</b>这是凯利公式的常识，也是活下去的常识。</p><p class='txt'>换个算法。假设 10-Q 干净的胜率是 70%，干净之后目标价 173 美元，不干净的目标价 80 美元。按 127.53 美元的现价算，这个赌局的期望值是 145 美元，正收益 14%。<b>14% 的期望收益配 37% 的下行，凯利公式给出的最优仓位不到 3%。</b>这就是为什么现在只能放观察仓。</p></div><div class="section"><div class="section-title">已有持仓的人怎么办</div><p class='txt'>分成三种情况。</p><p class='txt'>浮亏在 20% 以内的，不动。这个位置的下跌主要是估值杀，生意的三条假设没有坏，卖出的理由不成立。</p><p class='txt'>浮亏超过 40% 的，比如在 220 美元附近买的，也不动，但要接受一件事：回本需要股价翻倍，时间可能两年以上。这个位置上割肉，等于把已经承担的波动变成永久损失。<b>除非 10-Q 出现重述，否则不割。</b></p><p class='txt'>仓位超过 10% 的，减到 8%。不是为了止损，是为了留出加仓空间。10-Q 干净以后，你有子弹可以补，这比死守一个过大的仓位更有价值。</p></div><div class="section"><div class="section-title">加仓、减仓、不设止损</div><p class='txt'>加仓点两个。第一个是 10-Q 提交且无重述，无论价格在哪个位置，都可以加 2%。第二个是 110 美元以下，这是纯粹的价格条件，对应 FY2028 中性 EPS 14.44 美元的 7.6 倍，也是悲观情景 80 美元的 1.4 倍位置。</p><p class='txt'>减仓点两个。数据中心收入首次环比下滑，减一半。信用担保余额继续扩大且超过净利的 60%，减一半。</p><p class='txt'>不设价格止损。<b>对一家净现金 590 亿美元、毛利率 74.8% 的公司，价格止损只会让你在最低点卖掉。</b>止损应该按事件设，不按价格设。</p></div><div class="section"><div class="section-title">与其他持仓的相关性：它是 AI beta 的最高倍数</div><p class='txt'>如果组合里已经有台积电、博通、美光，那英伟达的仓位要打折。这四家在同一轮资本开支周期里同涨同跌，2026 年 11 月到 12 月的走势就是证据。</p><p class='txt'>相关性上，英伟达与博通的相关系数最高，因为都是 AI 芯片，与美光次之，因为它是上游。<b>持有三家 AI 芯片公司不等于分散，等于把同一个风险放大三倍。</b></p><p class='txt'>如果组合里只有它一家 AI 算力标的，8% 的上限是合理的。如果已经有台积电，把英伟达压到 5% 以内，两家加起来不超过 12%。</p><p class='txt'>相关性还体现在汇率和利率上。两家都是美元资产，都受实际利率影响，2026 年 11 月那一轮下跌里，美联储官员的讲话和 AI 资产的抛售同时发生，分不清哪个是因哪个是果。<b>这类相关性没法用行业分散解决，只能用总仓位控制。</b></p><p class='txt'>还有一个容易忽略的相关性，就是客户。英伟达的客户是云厂，台积电的客户是英伟达和云厂的自研芯片部门，博通的客户是同一批云厂。<b>三家公司的收入最终来自同一个钱包。</b>这个钱包缩水的时候，全部一起缩。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>框架：上限 8%，现价 3% 到 5%，不设价格止损，只设事件止损。</b>加仓分两步，10-Q 干净加 2%，现金流验证加到 8%。减仓条件两个，数据中心收入环比转负，或担保余额超过净利 60%。<b>如果组合里已有台积电或博通，英伟达压到 5% 以内，两家合计不超过 12%。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

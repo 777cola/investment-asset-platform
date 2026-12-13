@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Li Lu's Close Reading: Financials Are the Outcome, Industry Is the Cause — Micron Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/8-财报团队解读/美光科技-大师精读-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/8-財報團隊解讀/美光科技-財報團隊解讀-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/micron-20261213/8-Earnings-Team-Read/Micron Technology-Earnings Team-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Li Lu's Close Reading: Financials Are the Outcome, Industry Is the Cause — Micron Technology</h1>
+  <div class="subtitle">Micron Technology (MU) | FY2026Q4 results</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $756.75 (+6.62%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 858.86 billion (1.135 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 10.2x (forward approximately 4.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/micron-20261213/00-Micron Technology-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>I do not start with the financial statements; I start with the industry. The financials are the result; the industry is the cause. <b>To make sense of Micron's USD 54.2 billion quarterly report, one question must be answered first: why did the world's memory supply suddenly run short in 2026?</b></p></div><table class="dt"><caption>Transmission from industry to financials</caption><thead><tr><th>Industry facts</th><th>Flows through to the financials</th><th>Digital</th></tr></thead><tbody><tr><td>HBM crowds out DRAM capacity (several times lower bit output per unit area)</td><td>Standard DRAM supply contraction</td><td>DRAM spot prices up nearly +800% year on year in 2026</td></tr><tr><td>AI accelerator card shipments ramp up</td><td>HBM demand exceeds production capacity</td><td>Most HBM supply for 2027 is already under contract</td></tr><tr><td>Customers are asking for volume and price locks</td><td>Rising revenue visibility</td><td>26 long-term agreements</td></tr><tr><td>Capacity utilization is maxed out</td><td>Unit costs were diluted</td><td>Cost of sales rose only 19.8% in Q4</td></tr></tbody></table><div class="note">The bit-output ratio of HBM to standard DRAM is an estimate from public industry discussion; this report addresses it only qualitatively. Spot price increases are as reported in the media.</div><div class="section"><div class="section-title">Why memory: the physical bottleneck is in memory, not compute</div><p class='txt'>From 2023 to 2025, the AI bottleneck was the GPU. In 2026, the bottleneck shifts to memory. <b>No matter how fast a GPU's compute units are, data that cannot be fed in leaves them idling, and the speed at which data is fed is determined by HBM bandwidth.</b> This is a physical constraint, not a commercial choice.</p><p class='txt'>The physical location of that bandwidth makes it irreplaceable. HBM is stacked on a silicon interposer next to the GPU, taking the shortest path. <b>Standard DDR sits on the motherboard with an order of magnitude higher latency; using it for training amounts to making the GPU wait on memory.</b> Every high-end accelerator card must therefore carry HBM — this is rigid demand.</p><p class='txt'>Capacity is rising in tandem. Larger models require more memory, pushing single-card HBM stack counts from 8 layers toward 12 and 16. <b>More layers mean the same wafer yields fewer dies, tightening supply further. This is the structural reason this cycle is tighter than the 2018 cycle.</b></p></div><div class="section"><div class="section-title">What the earnings confirmed and what they did not</div><p class='txt'>The earnings validate three things. First, price increases passed through successfully, with gross margin rising from 56.0% to 86.8%. Second, demand is real: revenue hit record highs for four consecutive quarters, with no sign of channel inventory buildup. Third, the balance sheet is healthy, with a debt-to-equity ratio of 3.7%. <b>Taken together, these three things show this cycle is real, not financial speculation.</b></p><p class='txt'>What the earnings do not validate is durability. The 26 long-term agreements cover only 2027, not 2028. HBM demand outpacing DRAM is stated only through 2028 — and after that? <b>These two "after thats" are the core question for long-term investors, and the earnings cannot answer them.</b></p><p class='txt'>I will fill in part of the picture using industry logic. HBM capacity is constrained by advanced packaging through 2027, with expansion slower than demand — that window is certain. After 2028, all three players' packaging capacity will be online and supply-demand will rebalance. <b>So the high-margin window for this business is roughly two years, not five.</b></p></div><div class="section"><div class="section-title">So how should the valuation be set?</div><p class='txt'>If the high-margin window lasts two years, the valuation cannot rest on a perpetuity assumption. Two years of high profit plus normal profit thereafter, discounted back, yields a multiple between a cyclical and a growth stock. <b>My approach assigns 8 to 10x peak earnings, a multiple that already embeds the long-term contract premium.</b></p><p class='txt'>At 10.18x TTM, the stock sits squarely in that range. <b>This shows the market has not erred; its price is exactly the price of "two good years plus reversion thereafter."</b> Anyone who calls it cheap must first prove the good years last more than two.</p><p class='txt'>This is why I cap the position at 2% to 3%. In judgment I am willing to believe memory is one of the bottlenecks of the AI era, with 70% confidence. In position sizing I must assume a 30% chance of being wrong, because the downside on this kind of company is on the order of 50%. <b>Separating judgment from position sizing is the only way to survive over the long run.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Earnings are the result, the industry is the cause, and the window is two years.</b> The authenticity of this cycle is not in question; durability is. <b>10.18x TTM is the market's fair pricing of "two good years," not undervaluation.</b> 70% confidence, 2%–3% position size — the only way to hold it.</p></div>
+</div>
+<div class="footer">Micron Technology (MU) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Broadcom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/14-组合管理建议/博通-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/14-組合管理建議/博通-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/broadcom-20261213/14-Portfolio-Action/Broadcom-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Portfolio — Broadcom</h1>
+  <div class="subtitle">Broadcom (AVGO) | Portfolio</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $350.80 (+8.72%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 1.67 trillion (4.76 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 37.7x (forward approximately 17.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/broadcom-20261213/00-Broadcom-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>This stock has a clear role in the portfolio: the "custom" leg of AI compute, paired with Nvidia's "general-purpose" leg, with the two legs combined not exceeding 15%. <b>At the current price of USD 350.80, it only merits an observation position of 0 to 2%; the add-on zone is below USD 290. The reason is not a bearish view, but that the risk-reward is unattractive.</b></p><p class='txt'>Stop-loss is two-tiered: a price stop at USD 260, and a fundamental stop if gross margin falls below 68% or AI revenue fails to grow sequentially for two consecutive quarters. If the fundamental trigger hits first, exit first without waiting for the price.</p></div><table class="dt"><caption>Positioning recommendations (by price and scenario)</caption><thead><tr><th>Scenario</th><th>Price range</th><th>Recommended position</th><th>Rationale</th></tr></thead><tbody><tr><td>Current price</td><td>USD 350.80</td><td>0 to 2%</td><td>Corresponds to 23x FY2027 neutral EPS and 32x pessimistic EPS, a risk-reward ratio of 1 to 0.39</td></tr><tr><td>Pull back one notch</td><td>USD 310 to 340</td><td>2% to 3%</td><td>That corresponds to 20-22x neutral EPS, leaving an insufficient margin of safety</td></tr><tr><td>Pull back to the second tier</td><td>USD 290 to 310</td><td>3% to 5%</td><td>Corresponding to 19-20x neutral EPS, close to the 52-week low of 291.53</td></tr><tr><td>Deep pullback</td><td>USD 250 to 290</td><td>5% to 7%</td><td>That corresponds to a pessimistic 23x to 27x EPS; even assuming only 70% of the AI target is achieved, there is no loss.</td></tr><tr><td>After fundamental validation</td><td>No price limit</td><td>Raise to 7% to 8%</td><td>AI revenue above RMB 28 billion with gross margin above 70% in the first two quarters of FY2027</td></tr></tbody></table><div class="note">Position size is the share of a single stock in the equity portfolio, provided the portfolio already holds Nvidia or TSMC, with the two combined not exceeding 15%.</div><table class="dt"><caption>Trigger conditions and actions</caption><thead><tr><th>Conditions</th><th>Action</th><th>Execution price level</th></tr></thead><tbody><tr><td>Falls below USD 290 with fundamentals intact</td><td>Increase position to 3% to 5%</td><td>Scale in batches from 290 to 310</td></tr><tr><td>Quarterly gross margin falls below 68%</td><td>Cut position by half</td><td>Price disparity</td></tr><tr><td>AI revenue flat quarter over quarter for two consecutive quarters</td><td>Liquidate the position</td><td>Not waiting for the price</td></tr><tr><td>The stock fell below USD 260</td><td>Stop-loss the remaining position per discipline</td><td>260</td></tr><tr><td>FY2027 two quarters of validation passed</td><td>Raise it to 7% to 8%</td><td>Scale in batches; do not chase single-day gains</td></tr></tbody></table><div class="note">Fundamental triggers take precedence over price triggers. USD 260 sits about 11% below the 52-week low of 291.53, serving as the final price gate.</div><div class="section"><div class="section-title">Why does the current price imply only 0 to 2%</div><p class='txt'>Position size is a function of the odds, not of how much you like the stock. At the current price of USD 350.80, the base case is USD 394, upside 12.4%. The bear case is USD 239, downside 31.9%. <b>Odds of 1 to 0.39 mean the expected value of this trade sits on the loss side, unless you believe the bear case will not happen.</b></p><p class='txt'>If you believe the AI targets will certainly be met, the 12.4% base case still does not compensate for a year of risk. <b>A 0 to 2% tracking position is not for making money; it is to force yourself to read the company's filings properly — people only truly read filings when they hold a position.</b></p><p class='txt'>The alternative is to wait. Wait for below USD 290, where the base-case upside opens to 36% and the odds become 1 to 1.1; only then does a 3% to 5% position make sense.</p><p class='txt'>One more thing needs saying: a single-day +8.72% move after earnings is historically not the best add point. <b>People who buy after a big bullish candle are not buying the company; they are buying other people's mood that day.</b> If you really want in, wait for two weeks of sideways trading to shake out the chase buyers, then add a tranche between 310 and 320 — better than chasing this candle.</p></div><div class="section"><div class="section-title">Fundamental stop-loss takes precedence over price stop-loss</div><p class='txt'>The stock has high price volatility, with a Beta of 1.50, a 52-week range of 291.53 to 481.57, and a 65% amplitude. A price-based stop would be knocked out by noise. <b>So I set two layers: a price gate at USD 260, used only when fundamentals are intact but the overall market crashes. A fundamental gate on gross margin and orders — once triggered, I exit the same day without waiting for price.</b></p><p class='txt'>The 68% gross margin figure is not arbitrary. Four quarters of 75.8% to 72.0% imply a slope of roughly 1.3 percentage points per quarter; 68% is where three more quarters lands, and reaching it would confirm structural deterioration rather than volatility. <b>AI revenue failing to grow sequentially for two consecutive quarters is more direct — it means the target has failed, and at that point 37x would instantly become 20x.</b></p></div><div class="section"><div class="section-title">Correlation: moves in tandem with Nvidia</div><p class='txt'>Broadcom and Nvidia are highly correlated; both are proxies for AI capex and belong to the same factor. Based on public market correlation data, the daily return correlation coefficient among semiconductor leaders typically ranges from 0.7 to 0.9, with Broadcom and Nvidia near 0.8. This means holding both offers no diversification benefit — it is simply placing the same bet twice.</p><p class='txt'>Correlation with Micron is medium-to-high, since memory is also part of the AI cycle, but Micron carries an additional memory price cycle, so the two do not move in perfect sync. Correlation with software stocks (Microsoft, Oracle) is low, because the market values Broadcom as a semiconductor company and does not assign it a software multiple. <b>This point is critical: it means Broadcom's valuation anchor is semiconductors, not software, so its multiple ceiling is set by semiconductors.</b></p><p class='txt'>Negatively correlated with bond prices, due to USD 28.6 billion in net debt. <b>When rates rise, Broadcom faces both valuation compression and higher financing costs — this is the biggest difference between it and net-cash companies.</b> If the portfolio holds long-duration bonds, Broadcom is not a hedge; both sides will suffer together.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Current price: 0-2% observation position; add to 3-5% below USD 290; add to 7-8% after fundamental validation.</b> Two stop-loss layers: price gate at USD 260, fundamental gate at 68% gross margin and AI orders QoQ, with the latter taking priority. <b>Correlation with Nvidia is 0.8; combined exposure across both legs capped at 15%. The role of this stock in the portfolio is "AI custom compute" exposure, not a diversification tool.</b></p></div>
+</div>
+<div class="footer">Broadcom (AVGO) · 2026/12/13</div>
+</body>
+</html>

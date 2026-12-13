@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>論文追蹤 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/13-持仓论文追踪/博通-论文追踪.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/13-持倉論文追蹤/博通-論文追蹤-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/13-Thesis-Tracking/Broadcom-Thesis-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>論文追蹤 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 論文追蹤</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>六條核心假設，兩條成立、一條踩邊緣、三條沒有數據或未改善。最硬的一條是「AI 需求超過供給」，公司自己把 FY2027 目標上調到 1,250 億美元，陳福陽說客戶的計算需求仍超過博通的供應能力。<b>最軟的一條是「客戶不會分單」，這條沒有任何公開證據，只能靠觀察。</b></p><p class='txt'>這份追蹤表的用處不是安慰自己，是提前寫好「什麼情況下我錯了」。四條證偽條件裡任何一條觸發，論文就作廢，不管股價當時是多少。</p></div><table class="dt"><caption>核心假設追蹤（2026/12/13）</caption><thead><tr><th>核心假設</th><th>目前證據</th><th>驗證指標</th><th>狀態</th></tr></thead><tbody><tr><td>AI 客製化晶片需求超過供給</td><td>FY2027 AI 目標上調至 1,250 億美元，比 Q4 年化 892 億高 40%，CEO 稱需求超過供應能力</td><td>季度 AI 半導體收入是否 ≥280 億美元</td><td>成立，待驗證</td></tr><tr><td>非 AI 業務不再失速</td><td>第4季非人工智慧收入131.42億美元、同比+13.8%，仍在成長但僅為人工智慧增速的一小部分</td><td>非 AI 收入同比是否 ≥0</td><td>成立，偏弱</td></tr><tr><td>毛利率守住 70%</td><td>第4季單季 72.0%，全年 74.15%，四季從 75.8% 降到 72.0%</td><td>單季毛利率是否 ≥70%</td><td>邊緣，觀察</td></tr><tr><td>VMware 現金流穩定</td><td>軟體是幾百億美元量級的現金牛，撐住 42.68% 的淨利率，但客戶留存無公開資料</td><td>軟體收入增速與續費率</td><td>無資料</td></tr><tr><td>淨負債下降</td><td>淨負債 286 億美元，債務對淨利 1.26 倍，一年分紅 140.6 億美元（粗算）</td><td>淨負債絕對額是否逐季下降</td><td>未改善</td></tr><tr><td>客戶不把訂單分給第二供應商</td><td>暫無公開證據，Marvell 仍在接小專案</td><td>客戶自研團隊規模、二供中標消息</td><td>暫無資料</td></tr></tbody></table><div class="note">狀態為本報告自訂，分四檔：成立、邊緣、未改善、暫無數據。金額單位美元。</div><div class="section"><div class="section-title">為什麼把 AI 需求放在第一條</div><p class='txt'>整篇論文只有一根支柱：客戶的自研需求還在成長，而博通是唯一能接住的供應商。FY2027 目標 1,250 億美元是這根支柱的量化表達。如果這條倒了，其餘五條都不重要，因為 AI 半導體占了當季營收的 62.9%，它一停，公司的增速從 97% 掉到 10% 以下。</p><p class='txt'>這條假設現在的證據是充分的。12 月 9 日的財報把目標從原來的水平上調到 1,250 億，Q4 單季 AI 收入 223 億美元、同比 +245%，客戶沒有砍單的跡象。管理層在電話會上的原話是前沿模型客戶的計算需求仍超過博通的供應能力。<b>供應不足和需求不足是兩種完全不同的生意，前者要擴產，後者要降價，現在明顯是前者。</b></p><p class='txt'>驗證方式寫死：2027 年 3 月的季報，AI 半導體收入必須到 280 億美元以上。1,250 億除以四是 312.5 億，考慮上下半年爬坡，Q1 到 280 億才算在軌道上。<b>如果 Q1 只有 240 億，全年目標就要靠 Q3 和 Q4 補，而產能爬坡有物理上限，那時候目標就該下調了。</b></p></div><div class="section"><div class="section-title">三條不到位的假設：毛利、軟體、槓桿</div><p class='txt'>毛利率這條最值得盯。四季 75.8%、76.1%、74.2%、72.0%，趨勢很直。原因是 AI 客製化晶片占比從三成多升到 62.9%，結構稀釋是必然的。72.0% 離 70% 只有兩個點，按現在的斜率，兩個季度就會碰到。<b>我的判斷是 2027 年會停在 70% 到 71%，因為規模效應和良率提升能抵一部分，但跌破 70% 的可能性真實存在。</b></p><p class='txt'>VMware 這條是「無數據」。財報只披露軟體合併收入，不給客戶數、不給續費率、不給流失率。公開報導裡有客戶抱怨漲價、有訴訟、有監管問詢，但都沒有量化。<b>這條假設沒法驗證，只能用間接指標替代：軟體收入的同比增速，如果從兩位數掉到個位數，說明提價換來的增長已經用完了。</b></p><p class='txt'>槓桿這條是「未改善」。286 億美元淨負債，一年賺 454.66 億，理論上兩年能還完，但公司同時在做 140.6 億美元的分紅和回購，還有併購習慣。所以淨負債不會快速下降，它會在 200 到 300 億之間待很久。<b>這不構成風險，但它限制了公司在下一輪週期裡的動作空間。</b></p></div><div class="section"><div class="section-title">證偽條件與觀察日曆</div><p class='txt'>四條證偽條件，任何一條觸發就重寫論文。第一，AI 半導體收入連續兩個季度環比不增，這比同比更重要，同比會被基數美化。第二，單季毛利率跌破 68%，這是結構性惡化的確認。第三，有客戶公開宣布引入第二供應商，或者把設計主導權收回自研團隊。第四，淨負債突破 350 億美元同時自由現金流下降，說明在用債撐分紅。</p><p class='txt'>觀察日曆按財季排。2027 年 3 月看 FY2027Q1，重點 AI 收入 280 億、毛利率 70%。2027 年 6 月看 Q2，重點 AI 收入 320 億、非 AI 是否轉負。2027 年 9 月看 Q3，重點全年 1,250 億目標的完成度。2027 年 12 月看 Q4 與 FY2028 目標，那時候才知道這輪週期還在不在。<b>四次機會，每次間隔三個月，中間的空窗期不看股價，看產業鏈。</b></p><p class='txt'>最後一條紀律：證偽條件觸發時，不問「跌了多少」，只問「假設還成立嗎」。<b>這兩件事在腦子裡混在一起的時候，人就會開始給虧損找理由，那是虧大錢的起點。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>六條假設，一條是命脈（AI 需求超過供給），三條踩邊緣（毛利、軟體、槓桿），一條沒有數據（客戶分單）。</b>論文目前的成立度大約七成，撐得住「持有」，撐不住「加倉」。<b>下一個決策點是 2027 年 3 月的 FY2027Q1：AI 收入 280 億美元、毛利率 70%，兩個數都過就上調到買入區，一個不過就繼續看，兩個都不過就減倉。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

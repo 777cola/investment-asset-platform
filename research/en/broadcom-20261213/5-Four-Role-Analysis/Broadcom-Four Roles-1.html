@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business analysis (Duan Yongping's perspective) — Broadcom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/5-四角色并行分析/博通-商业分析-段永平.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/5-四角色並行分析/博通-四角色-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/broadcom-20261213/5-Four-Role-Analysis/Broadcom-Four Roles-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Business analysis (Duan Yongping's perspective) — Broadcom</h1>
+  <div class="subtitle">Broadcom (AVGO) | Who pays, why they pay, and for how long</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $350.80 (+8.72%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 1.67 trillion (4.76 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 37.7x (forward approximately 17.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/broadcom-20261213/00-Broadcom-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>The essence of this business is selling "the ability to turn ideas into silicon." Customers have models, demand and money, but no patience to build a 3,000-person back-end design team, so they outsource the hardest stretch to Broadcom. <b>Broadcom sells time; customers buy a substitute for "launching two years later."</b> The premise of this business is that customers cannot do it themselves, not merely that doing it themselves is expensive.</p></div><table class="dt"><caption>Where the money comes from (FY2026Q4)</caption><thead><tr><th>Customer type</th><th>Revenue</th><th>Year on year</th><th>Payment capacity</th></tr></thead><tbody><tr><td>AI custom chips (cloud providers and model companies)</td><td>USD 22.3 billion</td><td>+245%</td><td>Strong, abundant cash, expanding capital expenditure</td></tr><tr><td>Non-AI semiconductors and infrastructure software</td><td>USD 13.14 billion</td><td>+13.8%</td><td>Strong, subscription-based, stable renewals</td></tr><tr><td>Total</td><td>USD 35.442 billion</td><td>+96.7%</td><td>—</td></tr></tbody></table><div class="note">Non-AI is derived by subtraction: 354.42 − 223. YoY is calculated from the derived base.</div><div class="section"><div class="section-title">Who pays: two customers account for 60% of revenue</div><p class='txt'>Of FY2026Q4's USD 35.442 billion, USD 22.3 billion came from custom AI chips, 62.9% of the total. That USD 22.3 billion was not sold to a hundred customers; according to public reports, it came mainly from Google's TPU series, Meta's MTIA program, and Chinese customers such as ByteDance. A handful of customers contributed more than 60% of revenue — the most basic fact of this business.</p><p class='txt'>The common thread among these customers is clear: market caps of hundreds of billions to trillions of dollars, annual capex larger than Broadcom's entire annual revenue, procurement departments with more leverage than Broadcom's sales organization. They are not forced to pay; they actively chose to buy rather than build everything in-house. <b>So the relationship is partnership, not dependence — but the scales tilt toward the customers.</b></p><p class='txt'>The non-AI USD 13.142 billion has a different structure: infrastructure software (VMware, CA, Symantec subscriptions) plus legacy semiconductor businesses (wireless connectivity, storage controllers, industrial chips). These customers are fragmented, unit prices low, renewals stable — a cash cow, but up only 13.8%. <b>Two legs, one running and one walking, and the running leg accounts for 60%.</b></p></div><div class="section"><div class="section-title">Why pay: what you save is time, not money</div><p class='txt'>The customer's calculation is not that Broadcom's quote is cheaper than doing it in-house, but that doing it in-house means arriving two years late. A 3nm ASIC takes 18 to 24 months from definition to volume production, passing through architecture definition, RTL design, physical implementation, tape-out, packaging and testing, and yield ramp. An error at any point in this chain means a three-month delay.</p><p class='txt'>In the AI race, arriving 18 months late means the model is a generation behind, and a generation behind means customer churn. <b>So what the customer pays is not a design fee but an insurance premium. This is also why Broadcom has sustained a 74.15% gross margin for two decades: customers know it is expensive, but they know switching away is more expensive.</b></p><p class='txt'>There is another layer: Broadcom's IP reuse. The same SerDes module is used across ten customers' projects, spreading R&D cost ten times thinner, and what the customer gets is a solution someone else has already validated. Building the same module from scratch would cost ten times the engineering hours. <b>Scale economies here are not a cost advantage but a time advantage, and time is exactly what customers lack most.</b></p></div><div class="section"><div class="section-title">How long can it pay: the day the customer grows up</div><p class='txt'>The ceiling on this business is not demand; it is customer maturity. Today, the in-house teams at Google and Meta can already lead architecture definition and hand off back-end implementation to Broadcom. In five years they may be able to handle the back end too, and on that day Broadcom's value shifts from "doing it for you" to "doing the hardest part for you." <b>The value content remains, but gross margin will come down; 74% to 60% is a normal evolution.</b></p><p class='txt'>The other variable is the second supplier. To push down pricing, customers typically bring in a backup supplier at the second-generation product. Marvell has been waiting for this opportunity, taking small projects and quoting low prices, waiting for the customer to say "you do part of the next chip too." <b>Once order splitting happens, Broadcom loses pricing power, and what remains is cost-plus.</b></p><p class='txt'>So the answer to "how long can they pay" splits into two phases. Within three to five years, customers still cannot do without it, because only two companies can do the hardest SerDes and advanced packaging. In five to ten years, customers' in-house capabilities will grow enough to split orders, and Broadcom goes from sole source to one of two. <b>This timeline determines whether the valuation should be 26x or 35x, not whether to hold.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>A good business with powerful payers and a five-to-ten-year window.</b> USD 22.3 billion of AI revenue comes from a handful of trillion-dollar market-cap customers; they pay because Broadcom saves them 18 to 24 months, not because it is cheap. <b>That rationale holds for five to ten years, after which customers will be large enough to split orders. The 26x multiple rather than 37x discounts the gross-margin step-down after that window.</b></p></div>
+</div>
+<div class="footer">Broadcom (AVGO) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TeamLead summary: disagreements and rulings across the four perspectives — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/5-四角色并行分析/英伟达-TeamLead-汇总.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/5-四角色並行分析/輝達-四角色-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261213/5-Four-Role-Analysis/NVIDIA-Four Roles-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>TeamLead summary: disagreements and rulings across the four perspectives — NVIDIA</h1>
+  <div class="subtitle">NVIDIA (NVDA) | Consensus on the business, divergence on the financials</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $127.53 (+1.56%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 3.07 trillion (24.07 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 13.7x (forward approximately 8.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261213/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Four perspectives complete, and the consensus is broader than expected: first-class business, reasonable price, questionable financials. Disagreement clusters in three places: whether the 10-Q delay is a process issue or a content issue, whether 13.7x is a mispricing or fair pricing, and whether to build the position before or after the financials. <b>The verdict is to build after the financials, with an initial 3% to 5%, on the grounds that binary risk cannot be hedged with probabilities.</b></p></div><table class="dt"><caption>Divergence and resolution across four perspectives</caption><thead><tr><th>Points of divergence</th><th>Pro side</th><th>Bear case</th><th>Ruling</th></tr></thead><tbody><tr><td>Nature of the 10-Q delay</td><td>Business perspective: process issue, quarterly figures already confirmed</td><td>Risk perspective: content issues, but the notes are what matter</td><td>Treat as a content issue; wait for the report</td></tr><tr><td>Is 13.7x expensive or cheap?</td><td>Financial perspective: opaque cash flow warrants a discount</td><td>Industry view: chain position worth 18x to 20x</td><td>Neutral rating at 12x, target price USD 173</td></tr><tr><td>Entry timing</td><td>Business perspective: price has reached the target; build a base position first</td><td>Risk view: binary event, wait for resolution</td><td>Wait for the 10-Q, then build the position to 5% in one go once it lands</td></tr><tr><td>Position limit</td><td>Industry view: deep moat, 10% achievable</td><td>Risk perspective: single-event risk, capped at 8%</td><td>8% cap</td></tr></tbody></table><div class="note">The divergence was compiled from independent analyses across four perspectives; the adjudication constitutes this report's conclusion and does not represent any single party.</div><div class="section"><div class="section-title">Consensus: three people on the same page</div><p class='txt'>From a business perspective, this is an understandable, good business: 92.9% of revenue comes from data centers, and a 74.8% gross margin shows pricing power remains intact. From a financial perspective, the income statement is flawless: operating margin rose to 66.9%, and net cash stands at USD 59 billion. From an industry perspective, its position in the chain is excellent: the three upstream players take 70% of profits, and it is the only toll-collecting point in the midstream.</p><p class='txt'>All three perspectives agree on three things: the quality of the business is not in dispute, the price has entered a reasonable range, and the 10-Q is a threshold that must be crossed. <b>Such consistency across four independent perspectives is uncommon and usually means the conclusion itself is not difficult—what is difficult is execution discipline.</b></p></div><div class="section"><div class="section-title">Disagreement 1: Is the 10-Q delay procedural or substantive?</div><p class='txt'>The commercial perspective leans toward a process issue, on the grounds that all three figures in the November 17 quarterly report fell within the guidance range; if there were problems with the content, the company would have had no reason to release the numbers first. The risk perspective leans toward a content issue, on the grounds that the press release gave only summary figures, whereas the 10-Q requires footnotes, and only the footnotes contain off-balance-sheet commitments, related parties and revenue recognition details. The combination of a board investigation and an export-control review indicates this is not a purely technical delay.</p><p class='txt'>The verdict is to treat it as a content issue. <b>The reasoning is simple: if it were merely process, the company would give a definite filing date. It gave no date, which means it does not itself know when it can file.</b></p></div><div class="section"><div class="section-title">Disagreement two: is 13.7x a mispricing or justified</div><p class='txt'>The financial view says it should trade at a discount, because operating cash flow/net profit is only 0.40, the cash content of earnings is low, and 13.7x is a fair price for that quality. The industry view says it should trade at a premium, because its position in the chain is scarce, historically companies like this at 18 to 20x were not expensive, and 13.7x is a clear mispricing.</p><p class='txt'>The verdict splits the difference: the base case applies 12x to FY2028 EPS of USD 14.44, for a target price of USD 173.<b>12x is not arbitrary; it prices earnings that are credible but whose cash content is yet to be verified.</b>If the 10-Q confirms healthy cash flow, the multiple can rise to 15x, for a target price of USD 217. If it confirms unhealthy cash flow, the multiple should fall to 9x, for a target price of USD 130, roughly in line with the current price.</p></div><div class="section"><div class="section-title">Divergence 3: Build positions before or after earnings</div><p class='txt'>The business view argues for a 2% starter position because the price already discounts a pessimistic outcome, and waiting is expensive. The risk view argues for waiting for the filing, because in a binary event the option value of waiting exceeds the carrying cost.</p><p class='txt'>The ruling: wait for the filing. Run the arithmetic. One quarter of waiting might cost 10% of upside if the 10-Q comes back clean, but a restatement would take far more than that. Position sizing should reflect the asymmetry, not the impatience.</p></div><div class="section"><div class="section-title">Ruling and enforcement plan</div><p class='txt'>Three points for the final plan. First, leave existing positions unchanged: neither add at USD 127 nor trim at this level. Second, deploy new money in two steps: once the 10-Q is filed with no restatement, build a 3% position; when operating cash flow/net income returns above 0.6, add to 5% to 8%. Third, if a restatement, impairment or audit qualification appears, halve existing positions; no price stop-loss, event-driven stop-loss only.</p><p class='txt'>Five items on the watchlist: the 10-Q filing date, supply commitments and credit guarantee balances, receivables concentration from the top five customers, Q4 gross margin, and cloud vendors' 2027 capex guidance.<b>The first two determine whether to buy; the last three determine how much.</b></p><p class='txt'>One final judgment beyond positioning. The current price already discounts "slowing growth" but not "financial restatement." The former is a probability, the latter an event.<b>Probability can be diversified through position sizing; events can only be avoided through time.</b>That is why the conclusions from all four perspectives converge on the same action.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><p class='txt'><b>Verdict: Hold and watch, do not chase the decline, wait for the 10-Q before deciding to add.</b> The four perspectives show no disagreement on the business or the price; the disagreement is entirely over the credibility of the financial statements. Treat it as a content issue; neutral target price USD 173 (12x FY2028 EPS of USD 14.44).<b>Execution: leave existing positions unchanged, hold new money until the 10-Q, start at 3% once it lands, add to 5% to 8% after cash flow is verified, and exit to zero outright if a restatement appears.</b></p></p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Industry Research (Munger's Lens) — Broadcom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/5-四角色并行分析/博通-行业研究-芒格.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/5-四角色並行分析/博通-四角色-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/broadcom-20261213/5-Four-Role-Analysis/Broadcom-Four Roles-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Industry Research (Munger's Lens) — Broadcom</h1>
+  <div class="subtitle">Broadcom (AVGO) | Who can make it uncomfortable</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $350.80 (+8.72%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 1.67 trillion (4.76 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 37.7x (forward approximately 17.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/broadcom-20261213/00-Broadcom-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Munger does not ask why it is good; he asks who can make it uncomfortable. The answer has three layers: customers take the design back in-house, a second supplier cuts in, TSMC gives the capacity to someone else. <b>Of the three, the first is the most likely, because it requires no technological breakthrough, only a customer's decision.</b> The industry structure looks favorable to Broadcom, but the balance of power actually sits with the customers.</p></div><table class="dt"><caption>Competitive landscape (2026/12)</caption><thead><tr><th>Role</th><th>Relationship with Broadcom</th><th>Its chips</th><th>Threat level</th></tr></thead><tbody><tr><td>Google, Meta, ByteDance</td><td>Customers, and potential leaders of in-house development</td><td>Order allocation authority, in-house R&amp;D team size</td><td>High</td></tr><tr><td>Marvell</td><td>Custom ASIC second supplier</td><td>Low prices, willingness to take on small projects</td><td>Mid</td></tr><tr><td>NVIDIA</td><td>Alternative solutions to general-purpose GPUs</td><td>Rack-level solutions, ecosystem, delivery speed</td><td>Mid</td></tr><tr><td>TSMC</td><td>Foundry and advanced packaging</td><td>Capacity allocation</td><td>Mid</td></tr><tr><td>Arista</td><td>Network equipment vendors, Broadcom's customers</td><td>System integration capability</td><td>Low</td></tr></tbody></table><div class="note">Threat levels are defined by this report. The client list is based on public reports.</div><div class="section"><div class="section-title">The rival is not Marvell; it is the customer's resolve</div><p class='txt'>Marvell has chased custom ASIC for five years and its scale remains a fraction of Broadcom's. The reason is that this business is not about undercutting on price but about getting it right the first time. A failed tape-out on a large 3nm chip costs hundreds of millions of dollars plus six months, and customers will not entrust their flagship products to a team that has never done it. <b>So Marvell can only take small projects and wait for customers to grow.</b></p><p class='txt'>The real threat to Broadcom is the customers themselves. Cloud providers' in-house teams grow larger every year, and the boundary between architecture definition and back-end implementation is shifting. Today customers do the front end and Broadcom does the back end; in five years customers may do the back end too and buy only the hardest IP. <b>This shift requires no technological breakthrough, only hiring and time.</b></p><p class='txt'>Nvidia's threat lies in another dimension. It does not compete for custom orders; it competes for the decision of whether to develop in-house at all. When rack-level solutions are good enough and fast enough, customers' incentive to build their own declines. <b>Every time Nvidia cuts prices, Broadcom loses a potential customer — a transmission chain more subtle than direct competition.</b></p></div><div class="section"><div class="section-title">Industry structure: split three ways, with no fourth player</div><p class='txt'>AI compute supply has only three players: Nvidia makes general-purpose GPUs, Broadcom makes custom ASICs, TSMC does foundry. Each occupies one segment, and none enters another's territory. This structure is stable in industrial history, because each player's barrier is twenty years in the making.</p><p class='txt'>Stable does not mean comfortable. Broadcom's barrier is IP and customer relationships, lower than TSMC's capex barrier and lower than Nvidia's ecosystem barrier. <b>A low barrier means that as long as customers are willing to invest, bypassing it is easier than bypassing the other two.</b></p><p class='txt'>So the industry-structure call is: in the short term the three divide the market, but over the long term Broadcom's segment is the most vulnerable to erosion. Munger would say that if a company's moat is "customers don't want to do it themselves for now," that moat will dry up.</p></div><div class="section"><div class="section-title">Cycle: third year of the upswing, and the slope is what matters most</div><p class='txt'>Counting from 2024, 2026 is the third year of AI capital expenditure. Capex at the four major North American cloud providers is still being revised upward; NVIDIA's FY2027Q3 revenue was USD 115.8 billion, up 103% year on year, with no slowdown on the demand side. Memory is likewise in a super-cycle over the same period, with Micron's FY2026Q4 revenue up 379% year on year.</p><p class='txt'>Custom ASICs sit earlier in this cycle, and penetration is still at an early stage. Most AI compute today is still general-purpose GPU, and there is no authoritative figure for the share of custom chips, but the direction is clear. <b>Early-stage penetration plus rising demand is why the market is willing to pay 37.7x, and it is also the riskiest position, because the market has already priced in the best case.</b></p><p class='txt'>The cycle will not turn in the form of "falling revenue" but in the form of "falling growth". Revenue growth going from 97% to 50% and then to 30% will trigger a valuation de-rating at every step. <b>Looking at absolute revenue lags by three quarters; looking at order growth is the leading indicator.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>A stable three-way split, but Broadcom's segment has the lowest barrier.</b> Marvell can only compete on price, customer resolve can change the structure, Nvidia can change customer decisions, and TSMC controls capacity. <b>Industry view: no rivals near term, most easily eroded long term, and the cycle is in its third up year but the slope will roll over first. That is the reason for 26x rather than 37x.</b></p></div>
+</div>
+<div class="footer">Broadcom (AVGO) · 2026/12/13</div>
+</body>
+</html>

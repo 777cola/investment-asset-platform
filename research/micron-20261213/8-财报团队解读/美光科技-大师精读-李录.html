@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>李录精读：财报是结果，产业是原因 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261213/8-财报团队解读/美光科技-大师精读-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/8-財報團隊解讀/美光科技-財報團隊解讀-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/8-Earnings-Team-Read/Micron Technology-Earnings Team-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>李录精读：财报是结果，产业是原因 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | FY2026Q4 财报</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $756.75（+6.62%，12/11 收盘） &nbsp;·&nbsp; 市值 约 8,588.6 亿美元（11.35 亿股） &nbsp;·&nbsp; PE(TTM) 约 10.2x（前瞻约 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261213/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>我不从财报开始，我从产业开始。财报是结果，产业是原因。<b>要看懂美光这份 542 亿美元的季报，得先回答一个问题，为什么 2026 年全世界的存储突然不够用了。</b></p></div><table class="dt"><caption>从产业到财报的传导</caption><thead><tr><th>产业事实</th><th>传导到财报</th><th>数字</th></tr></thead><tbody><tr><td>HBM 挤占 DRAM 产能（同面积位元产出低数倍）</td><td>标准 DRAM 供给收缩</td><td>DRAM 现货 2026 年内同比近 +800%</td></tr><tr><td>AI 加速卡出货放量</td><td>HBM 需求超过产能</td><td>2027 年大部分 HBM 供应已签约</td></tr><tr><td>客户要求锁量锁价</td><td>收入可见度上升</td><td>26 份长期协议</td></tr><tr><td>产能利用率打满</td><td>单位成本被摊薄</td><td>营业成本四季只涨 19.8%</td></tr></tbody></table><div class="note">HBM 与标准 DRAM 的位元产出比例为行业公开讨论的估算，本报告只作定性表述。现货价涨幅为媒体口径。</div><div class="section"><div class="section-title">为什么是存储：物理瓶颈在内存不在算力</div><p class='txt'>2023 年到 2025 年，AI 的瓶颈是 GPU。2026 年，瓶颈挪到了内存。<b>一颗 GPU 的计算单元再快，数据喂不进去就是空转，而喂数据的速度由 HBM 的带宽决定。</b>这是物理约束，不是商业选择。</p><p class='txt'>带宽的物理位置决定了它不可替代。HBM 用硅中介层堆在 GPU 旁边，走的是最短的路径。<b>标准 DDR 放在主板上，延迟高一个数量级，用它做训练等于让 GPU 等内存。</b>所以每一块高端加速卡都必须配 HBM，这是刚性需求。</p><p class='txt'>容量也跟着涨。模型越大，需要的内存越多，单卡的 HBM 堆叠层数从 8 层往 12 层、16 层走。<b>层数增加意味着同样的晶圆要产出更少的颗粒，供给进一步收紧。这是这一轮比 2018 年那一轮更紧的结构性原因。</b></p></div><div class="section"><div class="section-title">财报验证了什么，没有验证什么</div><p class='txt'>财报验证了三件事。第一，涨价传导成功，毛利率从 56.0% 到 86.8%。第二，需求真实，营收四季连续创新高，没有渠道积压的迹象。第三，资产负债表健康，债务权益比 3.7%。<b>三件事加起来，说明这一轮周期是真的，不是金融炒作。</b></p><p class='txt'>财报没有验证的是持续性。26 份长协只说了 2027 年，没说 2028 年。HBM 需求跑赢 DRAM 只说到 2028 年，之后呢。<b>这两个“之后”才是长期投资者的核心问题，而财报回答不了。</b></p><p class='txt'>我用产业逻辑补一部分。HBM 的产能在 2027 年之前受限于先进封装，扩产速度慢于需求，这个窗口是确定的。2028 年之后，三家的封装产能都上来了，供需会重新平衡。<b>所以这门生意的高毛利窗口大概是两年，不是五年。</b></p></div><div class="section"><div class="section-title">所以估值该怎么给</div><p class='txt'>如果高毛利窗口是两年，估值就不能用永续假设。两年的高利润加后面的正常利润，折现回来，得到一个介于周期股和成长股之间的倍数。<b>我的算法是给 8 到 10 倍峰值盈利，这个倍数已经包含了长协的溢价。</b></p><p class='txt'>10.18 倍 TTM 正好在这个区间里。<b>这说明市场没有犯错，它给的价就是“两年好日子加后面回归”的价。</b>认为便宜的人，必须先证明好日子不止两年。</p><p class='txt'>这就是我为什么只给 2% 到 3% 的仓位。判断上我愿意相信存储是 AI 时代的瓶颈之一，置信度七成。仓位上我必须按三成错误来配置，因为这类公司的下行是 50% 级别。<b>判断和仓位分开，是长期活下来的唯一方法。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>财报是结果，产业是原因，窗口是两年。</b>这一轮的真实性没有问题，问题在持续性。<b>10.18 倍 TTM 是市场给“两年好日子”的合理定价，不是低估。</b>置信度七成，仓位 2%–3%，这是唯一能拿住的方式。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

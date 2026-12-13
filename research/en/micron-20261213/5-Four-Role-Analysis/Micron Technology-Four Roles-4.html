@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risk Assessment (Li Lu's perspective) — Micron Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/5-四角色并行分析/美光科技-风险评估-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/5-四角色並行分析/美光科技-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/micron-20261213/5-Four-Role-Analysis/Micron Technology-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Risk Assessment (Li Lu's perspective) — Micron Technology</h1>
+  <div class="subtitle">Micron Technology (MU) | Three calculable risks, one that cannot be calculated</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $756.75 (+6.62%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 858.86 billion (1.135 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 10.2x (forward approximately 4.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/micron-20261213/00-Micron Technology-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Micron's risk list is short, but the item at the top cannot be precisely quantified. What can be calculated is valuation, customer concentration and China exposure. What cannot be calculated is the price inflection point, because it depends on the production schedules of three players and AI capex—two variables even the company itself is guessing at. <b>The most expensive thing in investing is not large risk, but unmeasurable risk, and unmeasurability is written into the DNA of cyclical stocks.</b></p></div><table class="dt"><caption>Risk checklist and measurability</caption><thead><tr><th>Risk</th><th>Scale / facts</th><th>Measurability</th><th>Impact on valuation</th></tr></thead><tbody><tr><td>Price cycle peaks</td><td>DRAM spot prices up nearly +800% YoY in 2026, with an 86.8% gross margin that has no precedent</td><td>Low: only inventory and contract prices are observable; the inflection point is confirmed only in hindsight</td><td>The largest source of downside, potentially −50%</td></tr><tr><td>All three are expanding capacity simultaneously</td><td>All three have 2026 capacity-expansion budgets at the top of their historical range</td><td>Capex is trackable; capacity comes online with an 18-month lag</td><td>Determining the 2028 earnings center</td></tr><tr><td>Customer concentration</td><td>NVIDIA is the main HBM customer; exact share not disclosed</td><td>Can be verified from the industry chain side</td><td>Suppress the multiple without changing direction</td></tr><tr><td>China and alternatives</td><td>Ban on critical information infrastructure from 2023 effectively wiped out the data center business</td><td>High: has occurred</td><td>Already priced in; no longer a variable</td></tr><tr><td>Valuation and volatility</td><td>PB 6.19x, Beta 2.46, −37.6% from high</td><td>High</td><td>Determines holding experience and stop-loss level</td></tr></tbody></table><div class="note">Beta (5Y) 2.46 is on the market-terminal basis. Customer concentration was not disclosed by the company; the metric is not disclosed. China-related facts are based on the May 2023 CAC review conclusion.</div><div class="section"><div class="section-title">Price cycle: the one variable that truly determines profit and loss</div><p class='txt'>A gross margin of 86.8% is an outlier in any industry. Outliers do not persist; the question is how it reverts. <b>Three paths. A soft landing means shedding 10 percentage points a year, back to 50% in three years. A hard landing means shedding 20 percentage points in a single quarter, as in 2019.</b></p><p class='txt'>Long-term agreements raise the odds of a soft landing. Part of 2027 volume and price is locked in early, so the revenue decline gets pushed out. But costs will not wait: new capacity starts depreciating the moment it comes online, depreciation is fixed, and once revenue falls, gross margin falls faster than revenue. <b>That is the leverage of a capital-intensive industry: it magnifies profit on the way up and magnifies losses on the way down.</b></p><p class='txt'>Three trackable indicators. DRAM spot price year on year, the most sensitive, but it leads contract prices by a quarter. Contract price quarter on quarter, which determines the reported results. Inventory days, which determines the timing of the inflection. <b>Of the three I weight inventory days most, because it is the only number a company cannot dress up.</b></p></div><div class="section"><div class="section-title">Capacity expansion and substitution: slow variables, but they decide the endgame</div><p class='txt'>All three are expanding capacity in 2026, with investment intensity at the highest level on record. Capacity build cycles run 18 to 24 months, so money spent in 2026 becomes supply in 2028. <b>If demand growth falls below 10% in 2028 while supply growth runs at 20%, a price war is inevitable — that requires no forecasting ability, only arithmetic.</b></p><p class='txt'>Chinese substitution is the other thread. YMTC already has scale in NAND, is catching up in DRAM, and cannot do HBM in the near term. <b>Its impact is not taking customers from Micron but capping the price ceiling on commodity products.</b> If commodity prices cannot rise, HBM's high gross margin becomes the sole source of profit, and the company's earnings structure becomes more concentrated and more fragile.</p><p class='txt'>Customer concentration must be viewed within the substitution framework. Nvidia is the main HBM customer, and the relationship is stable near term because certification barriers are high. <b>But the risk of customer concentration is never that the customer stops buying — it is that the customer starts building its own or cultivates a second supplier.</b> Nvidia has strong incentive to cultivate SK hynix and Samsung to push down prices; this is already happening, just slowly.</p></div><div class="section"><div class="section-title">Valuation and volatility: what a beta of 2.46 means</div><p class='txt'>Beta(5Y) 2.46 is an honest number. It says this stock's volatility is two and a half times the market: if the market falls 10%, it falls 25%. <b>This is not a risk-appetite issue, it is a position-sizing issue.</b> The same 5% position in this stock carries the same risk exposure as someone else's 12.5% position.</p><p class='txt'>Down −37.6% from its 52-week high, that decline has already priced in some of the cyclical expectations. But note that after a 37.6% fall, PE is still 10.18x and PB is still 6.19x. <b>That shows what has fallen is the valuation, not earnings; earnings are still moving up. When earnings start to roll over, valuation and earnings will decline together, and that is the main downleg.</b></p><p class='txt'>So the stop-loss cannot be set as a percentage. Set it on fundamentals: if single-quarter gross margin falls more than 5 percentage points quarter-on-quarter, or DRAM contract prices turn negative quarter-on-quarter, halve the position. <b>A price-based rule also works: exit and reassess on a break below USD 400 (equivalent to 3.3x PB). Pick one of the two rule sets, do not mix them.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Three risks can be quantified; one cannot.</b> The three quantifiable worst cases are a 50% share-price decline; the unquantifiable one is also a 50% decline, and the two together would repeat 2023. <b>The response is not forecasting but position sizing: no single holding above 4%, no leverage, exit below USD 400, halve the position if fundamentals deteriorate.</b></p></div>
+</div>
+<div class="footer">Micron Technology (MU) · 2026/12/13</div>
+</body>
+</html>

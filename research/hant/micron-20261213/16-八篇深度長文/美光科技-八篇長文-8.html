@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>決策框架：四個價格帶，四個訊號，一張樹 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/16-八篇深度长文/美光科技-08-决策框架.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261213/16-八篇深度長文/美光科技-八篇長文-8.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/16-Eight-Long-Essays/Micron Technology-Eight Essays-8.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>決策框架：四個價格帶，四個訊號，一張樹 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 第八篇</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $756.75（+6.62%，12/11 收盤） &nbsp;·&nbsp; 市值 約 8,588.6 億美元（11.35 億股） &nbsp;·&nbsp; PE(TTM) 約 10.2x（前瞻約 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261213/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>把前面七篇的結論壓成一個可執行的東西。<b>四個價格帶決定倉位，四個信號決定加減，一張樹決定遇到意外時怎麼辦。</b>框架的價值不在於精確，在於它讓你在情緒最激烈的時候還有一個東西可以對照。</p></div><table class="dt"><caption>四個價格帶（以 PB 與中性價值 735 美元為錨）</caption><thead><tr><th>價格帶</th><th>對應 PB</th><th>動作</th><th>理由</th></tr></thead><tbody><tr><td>500 美元以下</td><td>4.1x 以下</td><td>建倉，目標 4%</td><td>賠率轉正，長約溢價可以給</td></tr><tr><td>500–650 美元</td><td>4.1–5.3x</td><td>分批，2%–3%</td><td>中性價值折價 12%–32%</td></tr><tr><td>650–850 美元</td><td>5.3–6.9x</td><td>持有，不加</td><td>現價 756.75 在這裡，賠率 1.25 : 1</td></tr><tr><td>850 美元以上</td><td>6.9x 以上</td><td>減倉</td><td>需要樂觀情景支撐，機率 30%</td></tr></tbody></table><div class="note">PB = 價格 ÷ 122.35。中性價值 735 美元來自 m04 三情景估值。價格帶為參考區間，非精確點位。</div><div class="section"><div class="section-title">四個訊號：只看能核對的</div><p class='txt'>訊號一，單季毛利率環比。這是最快的溫度計，財報當天就能看到。<b>環比掉 5 個百分點以上，說明價格開始鬆動，減半倉。</b></p><p class='txt'>訊號二，DRAM 合約價環比。這個每月可以從第三方機構拿到，比財報早一個季度。<b>連續兩季轉負，清倉。這一條是價格崩的確認。</b></p><p class='txt'>訊號三，長協鎖量比例。這是 2027 年論文的核心，只在季報和年報裡披露。<b>超過 60%，倍數從 8 倍提到 9 倍，倉位上限從 4% 提到 6%。低於 40%，論文證偽，清倉。</b></p><p class='txt'>訊號四，資本開支 ÷ 經營現金流。這是 2028 年過剩的先行指標，年報裡能看到。<b>超過 60%，說明在頂部擴產，估值該往下調一檔。</b></p></div><div class="section"><div class="section-title">一張決策樹</div><p class='txt'>第一問，現價落在哪個價格帶。在 500 以下，進第二問。在 650 到 850，持有不加，等訊號。在 850 以上，減倉。</p><p class='txt'>第二問，四個訊號裡有幾個是負面的。零個，建倉 4%。一個，建倉 2%。兩個以上，不建倉，等。<b>這一問的目的是防止在壞消息已經出現時因為價格便宜而買入，便宜和變壞是兩件事。</b></p><p class='txt'>第三問，組合裡 AI 鏈的敞口有多大。超過 25%，把美光的倉位上限壓到 2%。<b>這一問的目的是防止在同一個變數上過度集中，AI 資本支出的下行是同步的，分散不了。</b></p><p class='txt'>三問走完，動作就定死了。剩下的事情只有一件，等價格或等訊號，不做預測。<b>這套框架的最大優點是它不需要你判斷週期什麼時候轉，只需要你按規則執行。</b></p></div><div class="section"><div class="section-title">框架之外：三件不要做的事</div><p class='txt'>第一，不要用前瞻 PE 做決策。4.32 倍的分母是 EPS 175.17 美元，隱含淨利 1,988 億美元，是 FY2026 的 2.3 倍。<b>這個假設比任何樂觀情景都激進，用它算出來的便宜是假的。</b></p><p class='txt'>第二，不要用同比增速判斷趨勢。Q4 同比 +379.27%，環比只有 +30.8%。<b>同比看的是去年，環比看的是現在，週期股要看現在。</b></p><p class='txt'>第三，不要因為「AI 是長期趨勢」而忽略價格。趨勢決定十年後這家公司還在不在，價格決定這筆錢賺不賺。<b>兩件事不能互相替代，很多人用前者掩蓋後者的不確定性。</b></p><p class='txt'>最後一條要提醒的是，框架不是用來預測的。它只回答一個問題，在這個價格、這個訊號組合下，我該拿多少。<b>至於週期什麼時候轉，那是另一個問題，沒有人能穩定答對，包括公司自己。</b>所以框架的價值在於讓你在資訊不全時也能行動，而不是讓你看得更遠。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>四個價格帶，500 以下建倉，650 到 850 持有不加，850 以上減倉。四個訊號，毛利率、合約價、長約鎖量、資本支出。</b>三問決策樹，價格帶、訊號數、組合敞口。<b>框架不需要預測，只需要執行。現價 756.75 在持有帶，動作是不動。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

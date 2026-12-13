@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Part One: Cognitive Reset — Broadcom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/16-八篇深度长文/博通-01-认知重置.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/16-八篇深度長文/博通-八篇長文-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/broadcom-20261213/16-Eight-Long-Essays/Broadcom-Eight Essays-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Part One: Cognitive Reset — Broadcom</h1>
+  <div class="subtitle">Take Broadcom out of the "semiconductor company" bucket</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $350.80 (+8.72%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 1.67 trillion (4.76 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 37.7x (forward approximately 17.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/broadcom-20261213/00-Broadcom-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Most people view Broadcom as a semiconductor company and value it on a semiconductor cycle framework: when it rises they call it a boom, when it falls they call it destocking. <b>That framework stopped working in 2026.</b> What Broadcom does today is "run the chip division for its customers": revenue follows projects, the cycle follows customer strategy, and the valuation should be that of a project-based services company, not a cyclical stock.</p></div><div class="section"><div class="section-title">Three popular misreadings</div><p class='txt'>The first misreading calls it a "small Nvidia." Both sit in AI compute, but their businesses are entirely different. Nvidia sells spot goods: customers place an order and take delivery, with prices set by market supply and demand. Broadcom sells projects: once a customer signs, the commitment runs three to five years, with prices set by contract. <b>Spot businesses carry high elasticity; project businesses offer high visibility — the two should not be valued the same way.</b></p><p class='txt'>The second misreading calls it a "roll-up." That was true from 2018 to 2023 — CA, Symantec and VMware were all purchased cash flow. But in fiscal 2026 Q4, AI semiconductors at USD 22.3 billion accounted for 62.9% of quarterly revenue, with 90.9% growth coming from this segment. <b>It has shifted from financial engineering to an industrial company; viewing it through a roll-up framework understates its technological content.</b></p><p class='txt'>The third misreading calls it a "cyclical stock." The semiconductor cycle framework is built on inventory and price; Broadcom's revenue contains no inventory cycle — its orders are determined by customer capex, and its customers are a handful of cash-rich cloud players. <b>It will swing with AI capex, but not with memory prices — these are two different cycles.</b></p></div><div class="section"><div class="section-title">The right framework: the customer's chip unit</div><p class='txt'>Think of Broadcom as an "outsourced chip department" and much of this makes sense. Cloud providers need chips but do not want to carry a 3,000-person back-end team, so they outsource the work. The price of that outsourcing is not set on a cost-plus basis but on "how much the time saved is worth."</p><p class='txt'>This framework explains the gross margin. A 74.15% gross margin is implausible in manufacturing but normal in "professional services" — McKinsey's gross margin is also above 70%. The difference is that Broadcom's deliverable is silicon, not PowerPoint, so it still carries manufacturing cost, only outsourced to TSMC.</p><p class='txt'>This framework also explains customer relationships. An outsourcing relationship is fundamentally "I trust you to deliver on time," so switching costs are high, but bargaining power sits with the buyer. Customers will not leave over a 5% price premium, but they will bring in a second supplier for the next generation. <b>That is why its moat is deep but narrow: fall in and you cannot get out, but it is not hard to go around.</b></p></div><div class="section"><div class="section-title">Under this framework, how should valuation be calculated?</div><p class='txt'>If it is a project-based services company, valuation should hinge on two things: the visibility of its backlog and its project renewal rate. Broadcom's visibility is high — it has already given an FY2027 AI target of USD 125 billion, and customer project cycles run three to five years. The renewal rate is not disclosed, and that is the biggest information gap.</p><p class='txt'>Using this framework, what multiple is reasonable? The midpoint for project-based services companies is 20 to 25 times, growth-stage companies can reach 30 times, and mature-stage companies fall back to 15 times. Broadcom's current growth rate is +96.7%, placing it in the growth stage, so 30 times is not unreasonable.<b>But 37.7 times is beyond the upper bound of the growth stage; the excess is an "AI narrative premium."</b></p><p class='txt'>So the conclusion of the cognitive reset is: viewed as a project-based services company, 30 times is a reasonable upper bound, and 37.7 times is 25% expensive. This conclusion is roughly the same as the one derived from the semiconductor framework, but the reasoning differs.<b>The differing reasoning matters, because it determines the conditions under which you would change your judgment. Under the semiconductor framework you watch inventory; under the project framework you watch backlog and renewal rate.</b></p><p class='txt'>There is another easily overlooked detail: revenue recognition in a project-based business follows delivery milestones, not contract signing. This means the real constraint on the FY2027 USD 125 billion target is not whether customers sign, but TSMC's capacity and packaging scheduling.<b>So to read this company's orders, look at its prepayments and capacity commitments to TSMC, not at press releases.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Three misreadings to clear up: it is not a mini Nvidia, not an M&A patchwork, not a cyclical stock.</b> The correct framework is "the chip division outsourced by its customers": revenue follows projects, price is set by the time saved, and bargaining power sits with the client.<b>Under this framework 30x is a reasonable ceiling; 37.7x is about 25% expensive. The story is in the project backlog and renewal rate, not inventory and pricing.</b></p></div>
+</div>
+<div class="footer">Broadcom (AVGO) · 2026/12/13</div>
+</body>
+</html>

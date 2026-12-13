@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Industry Research (Munger's Lens) — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/5-四角色并行分析/英伟达-行业研究-芒格.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/5-四角色並行分析/輝達-四角色-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261213/5-Four-Role-Analysis/NVIDIA-Four Roles-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Industry Research (Munger's Lens) — NVIDIA</h1>
+  <div class="subtitle">NVIDIA (NVDA) | At the top of the chain, and in the most crowded position</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $127.53 (+1.56%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 3.07 trillion (24.07 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 13.7x (forward approximately 8.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261213/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Along the AI compute chain, Nvidia takes a 74.8% gross margin, TSMC 65.9%, Micron 80.7%, Broadcom 74.2%, and the downstream cloud providers and model companies split what remains. <b>Value distribution along this chain is extremely concentrated upstream, and the most concentrated position is usually also the one with the strongest appetite for substitution.</b> The cycle is in its third year; the most expensive money has already been spent, and the hardest comparisons have just begun.</p></div><table class="dt"><caption>Competitive landscape of the AI compute chain (December 2026)</caption><thead><tr><th>Players</th><th>Route</th><th>Latest quarterly revenue</th><th>Year-on-year</th><th>Threat level</th></tr></thead><tbody><tr><td>NVIDIA</td><td>General-purpose GPU + rack-scale system + networking</td><td>USD 115.844 billion</td><td>+103%</td><td>Incumbent</td></tr><tr><td>Broadcom</td><td>Custom ASIC (XPU) + switch chips</td><td>USD 35.442 billion</td><td>+97%</td><td>High: competing for hyperscaler in-house budgets</td></tr><tr><td>AMD</td><td>General-purpose GPU (MI450 series) + EPYC</td><td>USD 13.4 billion (Q3 2026)</td><td>Data center +97%</td><td>The ecosystem is a weak spot</td></tr><tr><td>TSMC</td><td>Advanced process nodes and CoWoS foundry services</td><td>USD 46.72 billion (USD basis)</td><td>+41%</td><td>Low: it is the upstream, not a competitor</td></tr><tr><td>Cloud providers' in-house chips</td><td>TPU, Trainium, MTIA</td><td>Not separately disclosed</td><td>Not yet disclosed</td><td>Medium-high: long-term substitution pressure</td></tr></tbody></table><div class="note">NVIDIA, Broadcom, AMD and TSMC figures are from their latest quarterly reports (2026/11/17, 2026/12/09, 2026/11/03, 2026/10/15). Cloud providers do not disclose revenue for their in-house chips separately.</div><div class="section"><div class="section-title">Value distribution: three toll points along one chain</div><p class='txt'>Two upstream bottlenecks. TSMC's advanced process and CoWoS packaging, with a gross margin of 65.9%, which only TSMC can do worldwide. The three HBM giants (SK hynix, Samsung, Micron), with Micron at an 80.7% gross margin, higher than Nvidia's, because memory is now the tightest material.</p><p class='txt'>Midstream is Nvidia, at a 74.8% gross margin, selling GPUs, CPUs, networking and racks as a bundle. Downstream are the cloud providers and model companies — Microsoft, Amazon, Google, Meta plus a batch of AI labs — with gross margins between 30% and 60%, but capex at a record share of revenue.</p><p class='txt'><b>The chain's defining feature: the further upstream, the more you earn; the further downstream, the more you borrow.</b> The three upstream players (TSMC, memory, Nvidia) take more than 70% of the entire chain's profit, and downstream can only add leverage to avoid falling behind. This structure pays everyone while demand rises; when demand peaks, it kills downstream first, then midstream.</p></div><div class="section"><div class="section-title">Cycle position: year three, the most expensive year</div><p class='txt'>Counting from 2023, this AI infrastructure cycle has run three years. Year one bought training cards, year two bought inference cards, year three buys racks and power. The purchase rationale differs each year, but growth has stayed near 100% every year, which shows demand has not yet entered a replacement-of-installed-base phase.</p><p class='txt'>The question Munger would ask is this: <b>what could turn this chain around within a year?</b> Three answers. Power and land permits fail to come through, the model companies' funding window closes, or inference costs fall so fast that compute becomes oversupplied. The first two are exogenous variables; the third is endogenous, and it is already happening.</p><p class='txt'>So the cycle-position call is: still trending up, but the steepest stretch of the slope is behind us. Growth from here must come from enterprise inference and sovereign compute, both of which carry low unit prices, slow decision cycles and thin gross margins.</p><p class='txt'>One reference point is Micron. Its FY2026Q4 revenue rose 379% year on year, with an 80.7% gross margin and a 63.8% net margin, stronger even than Nvidia. Memory is the tightest material in this cycle and also the most typical cyclical commodity. <b>When upstream cyclical commodities earn more than terminal chips, it signals that this shortage cycle is nearing its end, because everyone is expanding capacity.</b></p></div><div class="section"><div class="section-title">Who dies first: not Nvidia, but those fronting the money for it</div><p class='txt'>If AI capex reverses, Nvidia is not the first to crack. With a 74.8% gross margin and USD 59 billion in net cash, it can absorb two years of falling demand. The first to crack are AI clouds that buy chips with project finance, and the second wave of sovereign projects that followed.</p><p class='txt'>This is also the structure Munger disliked most: <b>upstream shifts risk downstream, downstream absorbs it with leverage, and then upstream guarantees downstream.</b> Once the loop forms, a credit event anywhere in the chain transmits back.</p><p class='txt'>Nvidia's position now: it is both the rent collector and the guarantor. The rent-collecting part is worth 13.7x; at what discount the guarantee should be valued, the market has not yet priced.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><p class='txt'><b>Excellent position in the chain, not a bad point in the cycle, structural risk keeps recurring.</b> The three upstream players take 70% of profits; Nvidia is the only toll point in the midstream. The cycle is still rising, but the steepest stretch is over. <b>The thing to watch is not AMD's share, but when downstream leverage breaks. When the downstream breaks, Nvidia's gross margin holds, but revenue will fall faster than the market expects.</b></p></p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/13</div>
+</body>
+</html>

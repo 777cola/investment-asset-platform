@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⑦ Risk checklist: five quantifiable, one not — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/16-八篇深度长文/英伟达-07-风险清单.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/16-八篇深度長文/輝達-八篇長文-7.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261213/16-Eight-Long-Essays/NVIDIA-Eight Essays-7.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>⑦ Risk checklist: five quantifiable, one not — NVIDIA</h1>
+  <div class="subtitle">NVIDIA (NVDA) | Part Seven</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $127.53 (+1.56%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 3.07 trillion (24.07 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 13.7x (forward approximately 8.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261213/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>The first step in risk management is not estimating probabilities; it is separating what can be calculated from what cannot.<b>Use thresholds for what can be calculated; use position sizing for what cannot.</b> Five Nvidia risks can be quantified to specific numbers; one can only be handled by controlling exposure.</p></div><table class="dt"><caption>Quantifying the six risks and their thresholds</caption><thead><tr><th>Risk</th><th>Quantitative</th><th>Threshold</th><th>Respond</th></tr></thead><tbody><tr><td>Customer concentration</td><td>Top three 44%, top five receivables 70%</td><td>Single customer above 25%</td><td>Track customer capex guidance</td></tr><tr><td>Off-balance-sheet commitments</td><td>Supply RMB 279.0 billion, guarantees RMB 108.5 billion</td><td>Guarantee / net profit exceeds 1x</td><td>Tracking the 10-Q balance</td></tr><tr><td>Disclosure reliability</td><td>10-Q delayed, no date given</td><td>Restatement or qualified opinion</td><td>Event stop-loss, not price-based</td></tr><tr><td>Policy regulation</td><td>Treat China revenue as zero</td><td>Expand into the Middle East or Europe</td><td>Re-rating the revenue ceiling</td></tr><tr><td>Valuation volatility</td><td>Beta 2.32, 52-week -30.61%</td><td>Falls below 125.53</td><td>Position cap 8%</td></tr><tr><td>Circular financing</td><td>According to media reports, approximately USD 102 billion</td><td>Cannot be quantified</td><td>Position sizing only</td></tr></tbody></table><div class="note">Off-balance-sheet commitments are on the FY2027Q2 10-Q basis and were not disclosed this quarter. The circular financing is a media interpretation and has not been confirmed by the company.</div><div class="section"><div class="section-title">Five things that can be quantified: give the numbers, give the thresholds</div><p class='txt'>Customer concentration can be quantified. The top three account for 44%; if one of them cuts orders by 30%, the revenue impact is about 4.4%. That is bearable.</p><p class='txt'>Off-balance-sheet commitments can be quantified. The guarantee ceiling is RMB 108.5 billion; a 10% default is RMB 10.8 billion, or 5% of net profit. A 30% default is RMB 32.5 billion, or 14%. <b>Set the threshold here: above 14% and the income statement has to be redrawn.</b></p><p class='txt'>Policy controls can be quantified. China revenue is treated as zero and already reflected. An expansion to the Middle East or Europe affects the increment, not the existing base.</p><p class='txt'>Quantify it. If controls extend to the Middle East, the impact falls on sovereign computing, roughly 5% to 10% of data center revenue. If they extend to Europe, the impact doubles. <b>Both numbers are bearable because their base is small. What is truly unbearable is controls extending to cloud providers' overseas nodes, which would carve a chunk out of the largest customer.</b></p><p class='txt'>Valuation swings and the second-order effects of customer concentration can all be derived through sensitivity analysis. <b>Quantifiable risks are not frightening, because they can be priced in advance.</b></p></div><div class="section"><div class="section-title">The one that cannot be counted: circular financing</div><p class='txt'>Media reports put the scale of circular financing at about USD 102 billion; the company has not confirmed it. That number cannot be used for three reasons.</p><p class='txt'>First, the numerator is unclear: is it committed amount or actual amount incurred. Second, the denominator is unclear: annual or cumulative. Third, and most critically, you do not know how much of these agreements involves related parties and how much involves independent third parties. <b>Related-party revenue must be disclosed separately under accounting rules; independent third-party revenue need not be.</b></p><p class='txt'>So the only response is position sizing. <b>Do not bet on what you cannot calculate; limit exposure.</b> The 8% cap exists for this reason.</p><p class='txt'>Look at it another way. The opposite of circular financing is not fraud; it is risk transfer. Nvidia sells equipment to customers, customers pledge the equipment to raise financing, and the proceeds are used to buy more equipment. This loop is an accelerator when demand is rising and an amplifier when it is falling. <b>It does not change any single year's profit; it changes the volatility of profit.</b> Higher volatility should mean a lower valuation, which is another explanation for the 13.7x.</p></div><div class="section"><div class="section-title">Correlation among risks: they erupt simultaneously</div><p class='txt'>The six risks are not independent. Customer concentration and circular financing are two ends of the same chain. Policy controls accelerate customer concentration, because fewer customers remain once Chinese clients exit. Once disclosure reliability becomes a problem, valuation volatility is amplified.</p><p class='txt'><b>The real risk is not any single one of them, but all of them happening at once.</b> On December 4 and 5, 2026, three things happened simultaneously: disclosure risk, valuation volatility and eroding customer confidence.</p><p class='txt'>So the stress test should be run on a portfolio basis, not on individual risks. Assume a 10-Q restatement, cloud providers cutting capex and a 10% Nasdaq pullback all at the same time. Where does the share price go when all three hit together?<b>On the bear case of USD 80, that is 37% below the current price. Only if you can stomach that number should you even discuss building a position.</b></p></div><div class="section"><div class="section-title">How to use the checklist</div><p class='txt'>Review once a month, checking only three items: whether the 10-Q was filed, whether the guarantee balance changed, and whether cloud vendors' capex guidance was cut.</p><p class='txt'>If all three are normal, do nothing. If one is abnormal, cut the position by half. If two are abnormal, exit entirely. <b>Set the rules in stone and do not judge on the spot, because on-the-spot judgment will inevitably be carried away by emotion.</b></p><p class='txt'>The value of this checklist lies not in predicting risk, but in ensuring you do not need to think when risk arrives. <b>The most expensive cost in investing is making decisions in a panic.</b> That sentence is worth the tuition of one bear market.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><p class='txt'><b>Five can be quantified; one cannot.</b> Customer concentration, off-balance-sheet commitments, policy, valuation and volatility can all be quantified to thresholds; guarantee impairment above 14% would require redrawing the income statement. Circular financing cannot be calculated, so it can only be controlled with an 8% position cap. <b>The biggest risk is all six erupting at once; run the stress test at a pessimistic USD 80, and build the position only if that is bearable.</b></p></p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/13</div>
+</body>
+</html>

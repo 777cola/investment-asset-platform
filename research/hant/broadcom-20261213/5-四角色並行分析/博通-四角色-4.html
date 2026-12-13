@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>風險評估（李錄視角） — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/5-四角色并行分析/博通-风险评估-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/5-四角色並行分析/博通-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/5-Four-Role-Analysis/Broadcom-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>風險評估（李錄視角） — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 哪條風險最貴</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>風險不是列清單，是排序。四條風險裡，客戶集中最可能發生，毛利率下滑最確定發生，槓桿最不緊急，估值最貴。<b>放在時間軸上：客戶集中是三到五年的事，毛利率是每季度的事，槓桿取決於下一筆併購，估值是今天就生效的事。</b>所以最貴的風險不是業務，是價格。</p></div><table class="dt"><caption>風險清單</caption><thead><tr><th>風險</th><th>機率</th><th>影響</th><th>監測指標</th></tr></thead><tbody><tr><td>客戶把設計收回或分單</td><td>中</td><td>高，AI 收入佔 62.9%，丟一個大客戶就是兩位數百分比的收入</td><td>客戶自研團隊規模、二供中標消息</td></tr><tr><td>毛利率結構性下移</td><td>高</td><td>其中，每下降 1 個百分點，稅後淨利減少約 16 億美元</td><td>單季毛利率是否跌破 70%</td></tr><tr><td>槓桿遇上壞年份</td><td>低</td><td>中，286 億美元淨負債，利息覆蓋 24 倍</td><td>淨負債是否突破 350 億</td></tr><tr><td>估值收縮</td><td>已發生</td><td>高，37.7 倍到 20 倍就是 -47%</td><td>與輝達的估值差是否收斂</td></tr><tr><td>台積電產能被優先分配</td><td>低</td><td>其中，拿不到 3 奈米與 CoWoS 就交不了貨</td><td>先進製程排產與 CoWoS 供給</td></tr></tbody></table><div class="note">機率與影響為本報告自訂。淨利敏感性：毛利率每 1 個百分點約等於營收 1,065 億乘 1% 再乘稅率調整，約 16 億美元，EPS 0.34 美元。</div><div class="section"><div class="section-title">風險一：客戶集中，最可能發生的那條</div><p class='txt'>AI 半導體 223 億美元占當季營收 62.9%，這些收入來自少數幾個客戶。任何一家把訂單減半，季度收入就少 5% 到 10%，任何一家完全轉向，收入少兩成。這種集中度不是經營失誤，是這門生意的結構，能做 3 奈米客製化晶片的客戶全球不超過十家。</p><p class='txt'>集中度本身不是問題，問題在於客戶知道自己集中。當客戶知道你六成收入來自它，談判的天平就徹底傾斜。<b>這不是陰謀，是商業常識，採購部門會用這個資訊。</b></p><p class='txt'>監測方式很土但有效，看客戶的招聘資訊。如果一家雲端廠在招大量後端實體設計工程師，說明它想把博通現在做的事拿回去自己做。這條資訊比財報早六到十二個月。</p></div><div class="section"><div class="section-title">風險二：毛利率下滑，最確定會發生的那一條</div><p class='txt'>四季 75.8%、76.1%、74.2%、72.0%，掉了 3.8 個百分點。原因清楚，AI 客製晶片占比從三成多升到 62.9%，這塊的毛利率低於軟體。這不是意外，是結構選擇的必然結果。</p><p class='txt'>要區分兩種下滑。一種是結構性的，收入往低毛利業務傾斜，這種下滑有底，因為低毛利業務的毛利也有 60% 到 70%。另一種是議價權下滑，同樣的業務毛利在降，這種沒有底。<b>現在發生的是第一種，需要警惕的是第二種。</b></p><p class='txt'>區分方法看絕對額，不看比率。如果 AI 收入漲了 30% 而 AI 這塊的毛利額沒漲，那是第二種。如果 AI 收入漲 30%、毛利額漲 25%，那只是混合效應。<b>財報不給分部毛利，只能用總毛利額和 AI 收入增速對照著估。</b></p></div><div class="section"><div class="section-title">風險三與四：槓桿不緊急，估值最貴</div><p class='txt'>槓桿這條現在最輕。淨負債 286 億美元，債務對淨利 1.26 倍，利息覆蓋 24 倍。危險不在今天，在下一筆併購，如果規模是千億美元級，淨負債會跳到 800 億以上。<b>機率低，影響中，不用天天盯。</b></p><p class='txt'>估值這條已經發生過一次。股價從 481.57 美元跌到 291.53 美元，本益比從高點的五倍多壓到現在 37.7 倍。這一段跌幅不是業績殺，是估值殺。<b>它還會再發生一次，因為 37.7 倍對一個增速會從 97% 掉到 40% 的公司來說，仍然偏高。</b></p><p class='txt'>所以排序是：估值最貴（今天就生效），客戶集中最可能（三到五年），毛利率最確定（每季度），槓桿最不緊急。<b>四條裡三條是慢變量，只有估值是快變量，快變量決定買入時點，慢變量決定持有長度。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>四條風險，最貴的是估值，最可能的是客戶集中，最確定的是毛利率下滑。</b>槓桿現在不是問題，但下一筆併購會改變它。<b>風險不是要不要持有的理由，因為生意本身沒壞，風險是給多少倍的理由。四條加在一起，答案是 26 倍，不是 37 倍。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

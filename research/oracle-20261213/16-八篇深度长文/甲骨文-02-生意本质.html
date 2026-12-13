@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>② 生意本质：三块业务，三种现金流时序 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/16-八篇深度长文/甲骨文-02-生意本质.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/16-八篇深度長文/甲骨文-八篇長文-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/16-Eight-Long-Essays/Oracle-Eight Essays-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>② 生意本质：三块业务，三种现金流时序 — 甲骨文</h1>
+  <div class="subtitle">八篇长文之二 | 同一张报表里装着三门不同的生意</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>看这家公司最容易犯的错，是把三块业务当成一块看。数据库是预收，客户先付钱，OCI 是预付，公司先花钱，应用是订阅，按月收。<b>三种现金流的时序完全相反，混在一起看，什么都看不出来。</b>拆开看，每一块的生意质量差得很远。</p></div><table class="dt"><caption>三块业务的现金流时序</caption><thead><tr><th>业务</th><th>谁先付钱</th><th>回收周期</th><th>生意质量</th></tr></thead><tbody><tr><td>数据库与许可证</td><td>客户先付（年度支持费预收）</td><td>当期即回</td><td>优，现金领先利润</td></tr><tr><td>OCI 云基础设施</td><td>公司先付（建机房买卡）</td><td>三到五年</td><td>中偏差，现金落后利润</td></tr><tr><td>应用 SaaS</td><td>客户按月付</td><td>当期即回</td><td>良，稳定可预测</td></tr></tbody></table><div class="note">时序为商业模式判断，不含分部金额。</div><div class="section"><div class="section-title">第一块：数据库，一台印钞机</div><p class='txt'>数据库的生意模型很简单。客户买许可证，付一笔钱。之后每年付支持费，费率大概是许可证的 20% 到 22%。这笔钱覆盖升级、补丁、电话支持。对公司来说，支持费的边际成本很低，主要是人力。</p><p class='txt'>这门生意的现金流特征是好得不能再好。客户年初付钱，公司年内按月确认收入，现金永远领先利润。客户不续费的概率很低，因为换供应商的成本高于续费成本。<b>这就是为什么这块业务能撑起 60% 以上的集团毛利率。</b></p><p class='txt'>它的天花板也很清楚。存量客户不会因为 AI 多买许可证，新增客户都在往云原生走。所以这块业务是一个稳定的现金牛，增长个位数，但现金流极稳。</p></div><div class="section"><div class="section-title">第二块：OCI，一台需要预热的机器</div><p class='txt'>OCI 的生意模型反过来。公司先花钱建园区、买 GPU、接电，建成之后客户按用量或按合同最低承诺付钱。从花钱到收钱，中间隔着两到三年的建设期。</p><p class='txt'>这个模式的问题是资本效率低。一笔 100 亿美元的投入，分五年收回，年化回报要看合同价格和利用率。如果利用率只有六成，回报率就掉到个位数。<b>而利用率取决于客户的需求能不能兑现，这一点公司控制不了。</b></p><p class='txt'>好处是合同锁定。签了三到五年的最低承诺，收入的可预测性比传统 IDC 高。坏处是合同到期那一刻，一切归零，要重新谈。所以 OCI 的价值等于现有合同的现值，加上续约概率的期权价值。</p></div><div class="section"><div class="section-title">第三块：应用，被低估的稳定器</div><p class='txt'>Fusion 和 NetSuite 是 SaaS，按月收订阅费，客户是企业的财务、HR、供应链部门。这块业务规模不如前两块，但质量不差，毛利率高，续费率稳定，增长中个位数。</p><p class='txt'>它的战略意义在于粘性。一家公司用了 Fusion 做财务，数据库大概率也是 Oracle，云也倾向用 OCI。三块业务之间有交叉销售的关系，这是它相对纯云厂商的优势。<b>但这条优势在 AI 时代变弱了，因为 AI 客户买的只是算力，不买 ERP。</b></p></div><div class="section"><div class="section-title">三块合成：一个估值难题</div><p class='txt'>把三块放在一起，估值就变成一个加权问题。数据库值 20 到 25 倍，应用值 15 到 20 倍，OCI 值 8 到 12 倍。按收入占比加权，合理估值大概在 14 到 18 倍之间。</p><p class='txt'>现在市场给 15.2 倍，正好在这个区间的下沿。<b>这说明市场没有错误定价，它只是把 OCI 的权重算得比较重，把数据库的权重算得比较轻。</b>要赚这个钱，得赌市场算错了权重，而不是赌市场算错了价格。</p><p class='txt'>补一个视角，看客户怎么选。一家公司买数据库，看的是稳定性、合规、有没有人负责。买算力，看的是价格、交期、能不能马上拿到卡。前者是十年决策，后者是季度决策。<b>决策周期不一样，商业关系的深度也不一样，这就是为什么两块业务的护城河差这么远。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>三块业务，三种时序，一个加权估值。</b>数据库是现金的来源，OCI 是现金的去处，应用是稳定器。看懂这个结构，就知道这家公司所有的问题都不是收入问题，是现金的去向问题。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

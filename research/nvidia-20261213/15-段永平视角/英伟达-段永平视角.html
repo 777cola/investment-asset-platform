@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>段永平视角 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/15-段永平视角/英伟达-段永平视角.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/15-段永平視角/輝達-段永平視角-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/15-Duan-Yongping-View/NVIDIA-Duan Yongping-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>段永平视角 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 段永平视角</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>有人问我英伟达能不能买，我说先别急。这家公司的生意我看得懂，卖算力，客户排队，毛利率 74.8%，不用借钱，这种生意不多。价格也不贵了，13.7 倍，半年前是 28 倍。<b>但报表看不懂，我就不买。</b> 不是它不好，是我不知道它好不好，这两件事差很远。</p></div><table class="dt"><caption>六个问题的答案</caption><thead><tr><th>问题</th><th>答案</th><th>一句话理由</th></tr></thead><tbody><tr><td>这门生意好吗</td><td>好，是我见过最好的几门之一</td><td>客户排队，毛利率 74.8%，不用借钱</td></tr><tr><td>十年后它还在吗</td><td>在，但不会像今天这么赚钱</td><td>算力需求长期在，垄断位置不一定在</td></tr><tr><td>看得懂吗</td><td>生意看得懂，报表看不懂</td><td>10-Q 交不出来这件事，超出我的经验</td></tr><tr><td>什么价格买</td><td>13 倍上下可以谈，10 倍是好价格</td><td>按 103% 的增速，13 倍已经是折价</td></tr><tr><td>最怕什么</td><td>最怕客户没钱，其次怕自己看错</td><td>应收账款七成在五个人手里</td></tr><tr><td>那现在怎么办</td><td>等</td><td>等一份能看懂的报表</td></tr></tbody></table><div class="note">回答为本报告按段永平公开表达的投资原则推演，非本人发言。</div><div class="section"><div class="section-title">问：这门生意好吗？</div><p class='txt'>好。好在哪？客户排队等货，价格自己定，毛利率 74.8%，净利率 62.5%，账上还有 590 亿美元净现金。这种生意我见得不多，上一次见到是茅台。</p><p class='txt'>生意好的标准其实很简单，就是别人抢不走你的客户，你还不用求人。英伟达现在两条都占。客户换芯片要重写代码，一换就是一年，这一年里模型落后一个版本，没人愿意承担这个损失。<b>这叫差异化，差异化的本质是客户离不开你。</b></p><p class='txt'>不过话说回来，生意好不等于投资好。好生意买贵了照样亏钱，这个道理我讲过很多次。240 美元附近买的人，今天亏了 47%，公司这一年赚的钱比任何时候都多。这就是买贵了的代价。</p></div><div class="section"><div class="section-title">问：十年后它还在吗？</div><p class='txt'>在。十年后 AI 算力肯定比今天多得多，这一点我不怀疑，因为算力现在像电一样，是基础设施。基础设施的生意不会消失。</p><p class='txt'>但它会不会还像今天这么赚钱，我没把握。<b>垄断的位置通常维持不了十年，不是因为对手强，是因为客户不想让你一直赚这么多。</b>云厂自研芯片、博通做定制 ASIC、AMD 追性能，这些事十年前就在做，只是那时候没人当真。</p><p class='txt'>我的判断是十年后它还在，但毛利率可能从 75% 掉到 50% 多。那时候它就是个好公司，不是印钞机。<b>投资要看的是这十年里利润怎么走，不是十年后它叫什么名字。</b>这两件事经常被搞混。</p></div><div class="section"><div class="section-title">问：看得懂吗？</div><p class='txt'>生意看得懂，报表看不懂。这两件事要分开说。</p><p class='txt'>生意我看得懂，就是卖算力，客户是谁、为什么买、为什么离不开，我都能讲清楚。报表我看不懂，10-Q 为什么交不出来，董事会调查查的是什么，那 1,020 亿美元的口径怎么算，我一个都答不上来。</p><p class='txt'><b>看不懂的东西不碰，这是我给自己定的规矩，三十年没破过，不是谦虚。</b>有人觉得等报表出来价格就涨上去了，那也没关系，错过一次机会不丢人，看错一次很贵。我做企业的时候也是这样，看不懂的生意不做，哪怕别人赚得比我多。</p></div><div class="section"><div class="section-title">问：什么价格买？</div><p class='txt'>13 倍上下可以谈，10 倍是好价格。</p><p class='txt'>怎么算的？我不用 DCF，太复杂，算出来的东西自己都不信。我用一个笨办法：假设它未来五年平均增长 25%，五年后净利大概翻三倍，那时候给它 15 倍，市值是现在的 3.3 倍，年化 27%。这个回报可以接受，前提是 25% 的增长能实现。</p><p class='txt'>如果只增长 10%，五年后净利是现在的 1.6 倍，给 12 倍，市值是现在的 1.4 倍，年化 7%。<b>所以价格不是关键，增长能不能持续才是关键。</b>13.7 倍这个价格，已经把“增长会放缓”打进去了一大半。剩下那一小半，要看 10-Q 才知道该不该打。</p></div><div class="section"><div class="section-title">问：最怕什么？</div><p class='txt'>最怕客户没钱。这是我最担心的一件事，比竞争担心得多。</p><p class='txt'>你看，应收账款七成在五个客户手里。这五个人是谁，市场上都猜得到，都是大公司，不会赖账。但他们买卡的钱是借来的，借来的钱要还利息，利息高了就买不动。<b>一家公司的命运握在客户的资产负债表上，这不是好结构。</b></p><p class='txt'>第二怕自己看错。我看到的是毛利率 74.8%，看不到的是那 1,020 亿美元到底怎么算的。看错一次不可怕，可怕的是一直以为自己看对了。</p><p class='txt'>这两怕其实是一件事：我不知道它到底有多少收入是真的、多少是转了一圈回来的。这个不知道，比任何竞争都让我不安。</p></div><div class="section"><div class="section-title">问：那现在怎么办？</div><p class='txt'>等。</p><p class='txt'>不追跌，是因为跌不是买入理由。半年前 220 美元有人抢，现在 127 美元没人要，同一家公司，价格差 42%，生意没变。<b>变的是信心，不是价值。</b>信心这东西来得快去得也快，等它回来的时候，价格就回去了。</p><p class='txt'>等什么？等 10-Q。这份报表交出来，如果现金流是健康的，13 倍就是错杀，我买。如果现金流不健康，13 倍就是合理价，我不买，也不后悔。</p><p class='txt'><b>做对的事，把事情做对。对我来说，不碰看不懂的东西就是做对的事。</b>至于别人在 127 美元抄底赚了多少，那跟我没关系。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>好生意，好价格，看不懂的报表。</b>营收 1,158 亿美元、毛利率 74.8%、净现金 590 亿美元，这三条说明生意是我看得懂的那一类。13.7 倍的价格已经把增长放缓打进去了。<b>动作只有一个字：等。等 10-Q，报表能看懂的那天再决定买不买，这比在 127 美元猜要有意义得多。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

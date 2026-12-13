@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行业漏斗 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/11-行业漏斗对比/甲骨文-行业漏斗.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/11-行業漏斗對比/甲骨文-行業漏斗-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/11-Industry-Funnel/Oracle-Industry Funnel-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>行业漏斗 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 行业漏斗</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>把云与数据库的六家公司放在一张表上，Oracle 的 PE 最低，15.2 倍，同行中位数 35 倍。营收增速最高，+29.6%，同行中位数 +12%。这两个数字放在一起，看着像捡钱。<b>但它的杠杆最高、现金流最差、评级最弱，三个最字解释了那个 15 倍。</b>便宜不是错价，是定价。换到 EV/EBITDA 口径，它的便宜就没了，杠杆把股权的折价抵消掉了。三个口径合起来看，它只在 PE 上显得便宜，EV 口径上不便宜。</p></div><table class="dt"><caption>同行对比（报告日前公开数据的量级参考）</caption><thead><tr><th>公司</th><th>市值（约）</th><th>营收增速（约）</th><th>毛利率（约）</th><th>PE（约）</th><th>ROE（约）</th></tr></thead><tbody><tr><td>甲骨文 ORCL</td><td>3,030 亿美元</td><td>+29.6%（最新季）</td><td>64%</td><td>15.2x</td><td>31%</td></tr><tr><td>微软 MSFT</td><td>3.6 万亿美元</td><td>+14%</td><td>69%</td><td>35x</td><td>33%</td></tr><tr><td>亚马逊 AMZN</td><td>2.4 万亿美元</td><td>+12%</td><td>48%</td><td>35x</td><td>22%</td></tr><tr><td>谷歌 GOOGL</td><td>2.9 万亿美元</td><td>+13%</td><td>58%</td><td>24x</td><td>30%</td></tr><tr><td>SAP</td><td>3,000 亿美元</td><td>+9%</td><td>72%</td><td>38x</td><td>12%</td></tr><tr><td>Salesforce CRM</td><td>2,500 亿美元</td><td>+9%</td><td>77%</td><td>42x</td><td>10%</td></tr><tr><td>MongoDB MDB</td><td>250 亿美元</td><td>+18%</td><td>73%</td><td>亏损</td><td>负</td></tr></tbody></table><div class="note">同行数据为报告日前公开市场数据的量级参考，未逐项复核，只用于横向排序，不作为估值依据。甲骨文数据为本报告口径（2026/12/11 收盘）。</div><table class="dt"><caption>漏斗：从全市场到一家</caption><thead><tr><th>层级</th><th>范围</th><th>剩下</th><th>剔除理由</th></tr></thead><tbody><tr><td>第一层</td><td>美股全部上市公司</td><td>约 20 家</td><td>只留企业软件与云基础设施</td></tr><tr><td>第二层</td><td>20 家</td><td>6 家</td><td>剔除市值过小、增长停滞、商业模式不可比</td></tr><tr><td>第三层</td><td>6 家</td><td>3 家</td><td>剔除估值过高且增速不匹配的（CRM、MDB、SAP 部分）</td></tr><tr><td>第四层</td><td>3 家</td><td>1 家</td><td>在质量与价格之间取平衡</td></tr></tbody></table><div class="note">漏斗为分析框架，数量为示意，非严格筛选结果。</div><div class="section"><div class="section-title">第一层淘汰：只留同一门生意</div><p class='txt'>第一层先划边界。跟 Oracle 可比的，必须同时做企业软件和云基础设施，或者至少在企业 IT 预算里占一个大位置。按这个标准，芯片公司、消费互联网、纯 SaaS 都不进来。</p><p class='txt'>留下来的六家，微软、亚马逊、谷歌是超大规模云，SAP、Salesforce 是企业应用，MongoDB 是数据库新势力。这六家加上 Oracle，构成了一个可以横向看的组。<b>这一层的意义不是选股，是确认 Oracle 的估值锚应该比谁。</b></p></div><div class="section"><div class="section-title">第二层与第三层：剔掉贵的和不匹配的</div><p class='txt'>第二层剔掉小的和慢的。市值 250 亿的 MongoDB 增长快但还在亏损，商业模式不可比。Salesforce 增速 9%，PE 42 倍，贵得没有道理，但它的毛利率 77% 说明生意质量高，剔掉是因为价格不合适，不是因为公司差。</p><p class='txt'>第三层在剩下的三家里选。微软质量最好，35 倍 PE 对应 14% 增速，PEG 2.5，不便宜。亚马逊 35 倍对应 12% 增速，PEG 2.9，也不便宜。谷歌 24 倍对应 13%，PEG 1.8，相对合理。<b>Oracle 15.2 倍对应 29.6%，PEG 0.5，表上看是最划算的。</b></p><p class='txt'>但 PEG 这个指标对 Oracle 失效，因为它的 E 里有杠杆成分，而且现金流是负的。用 PEG 选出来的便宜，往往是陷阱。</p></div><div class="section"><div class="section-title">为什么是它，为什么不是它</div><p class='txt'>如果只能买一家，答案不是 Oracle。微软的生意质量、现金流、资产负债表全面胜出，贵有贵的道理。谷歌的估值合理，AI 有自己的模型和芯片，护城河在搜索。亚马逊的 AWS 是行业标准，规模和成本优势短期无人能撼动。</p><p class='txt'>Oracle 的独特性在两点。第一，它是这七家里唯一一个「用高毛利存量业务补贴低毛利增量业务」的结构，这种结构在上行期弹性最大，在下行期风险也最大。第二，它的估值已经反映了最坏的预期，15 倍对应的是「信用风险+增长放缓」的双重折价。<b>买它的人买的不是生意，是折价的修复。</b></p><p class='txt'>所以我们回到漏斗的第四层。这一层不是选「最好的公司」，是选「赔率最好的标的」。在这个意义上，Oracle 值得放在观察名单的第一位，前提是你能接受它的资产负债表。<b>不能接受，就去买微软，多付一倍价钱，少操一半心。</b></p></div><div class="section"><div class="section-title">补一段：换个口径，便宜就没了</div><p class='txt'>换几个估值口径再看一遍，结论会更清楚。市销率，Oracle 3,029.8 亿市值除以 TTM 营收 717.77 亿，4.2 倍。微软大约 12 倍，谷歌 7 倍，SAP 6 倍。Oracle 的 PS 最低，因为它的收入里有一大块是低毛利的算力，市场不给这块收入估值。<b>PS 低不一定是便宜，可能只是收入的质量差。</b></p><p class='txt'>再看自由现金流收益率。Oracle 的自由现金流是负的，这个指标算不出来，直接给零。微软大约 2.5%，谷歌 3%，SAP 3.5%。<b>一家公司连这个指标都算不出来，任何倍数估值都没有意义。</b>这是它和其他六家最本质的区别，不是估值高低，是能不能用估值。</p><p class='txt'>第三个口径是 EV/EBITDA。Oracle 企业价值等于市值 3,029.8 亿加净债 1,320.6 亿，4,350.4 亿，除以 EBITDA 约 281.9 亿，15.4 倍。微软大约 22 倍，谷歌 15 倍，SAP 20 倍。这个口径下 Oracle 和谷歌差不多，说明杠杆把股权的便宜抵消掉了。<b>三个口径合起来看，Oracle 只在 PE 上便宜，在 EV 口径上不便宜。这就是杠杆的数学。</b></p></div><div class="section"><div class="section-title">价格与估值的对照</div><p class='txt'>把价格摆进来。现价 97.18 美元、市值 3,029.8 亿美元，对应 15.2 倍 TTM 与 11.4 倍前瞻。同组的微软 35 倍、谷歌 24 倍、SAP 38 倍。这个折价不是市场看不见它的增速，是市场给它的增速打了信用折扣。<b>折价要修复，靠的不是增速再高一点，是评级和现金流。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>横向比完，Oracle 是这批公司里最便宜的，也是最脆弱的。</b>15.2 倍 PE 对应 29.6% 增速，表面 PEG 0.5，实际因为杠杆和负现金流要打折。<b>结论不是「买它」，是「它值得盯，但不值得现在买」。</b>同样的钱放在微软或谷歌，睡得着觉，这是实话。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

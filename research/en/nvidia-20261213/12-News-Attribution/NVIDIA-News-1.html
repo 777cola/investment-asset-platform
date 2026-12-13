@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/12-新闻异动归因/英伟达-新闻异动.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/12-新聞異動歸因/輝達-新聞異動-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261213/12-News-Attribution/NVIDIA-News-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>News — NVIDIA</h1>
+  <div class="subtitle">NVIDIA (NVDA) | News</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $127.53 (+1.56%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 3.07 trillion (24.07 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 13.7x (forward approximately 8.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261213/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Six events in the past three months: the November 17 quarterly report, the late-November AI asset selloff, the December 4 10-Q delay, the December 5 single-day -7.8% drop, the December 10 sell-side call for a re-rating, and the December 11 close at USD 127.53. <b>Only two carry real information: the 10-Q delay and the quarterly report itself. The other four are valuation searching for a bottom; price swings change no numbers.</b></p></div><table class="dt"><caption>Events and share-price reactions over the past three months (September–December 2026, 12.0)</caption><thead><tr><th>Date</th><th>Event</th><th>Share price reaction</th><th>Nature</th></tr></thead><tbody><tr><td>11/17</td><td>FY2027Q3 results: revenue USD 115.844 billion, +103.2%; data center USD 107.6 billion, +110%</td><td>Daily data unavailable; share price has not stopped falling since the quarterly report</td><td>Fundamentals confirmed, positive</td></tr><tr><td>Late November</td><td>AI assets sold off across the board; computing power chain retreats in tandem</td><td>The share price fell from the USD 239 range to around 130.</td><td>Valuation re-rating, Neutral</td></tr><tr><td>12/04</td><td>10-Q filing delayed; board investigation and export-control review incomplete</td><td>Sharp drop the day after the announcement</td><td>Disclosure risk, negative</td></tr><tr><td>12/05</td><td>Down 7.8% in a single day; Nasdaq -2.37%</td><td>Down 7.8% in a single day, the largest one-day drop in three months</td><td>Panic and liquidity, negative</td></tr><tr><td>12/10</td><td>Hanwha Securities view: PER has halved from its peak; re-rating room exists if earnings and returns are confirmed</td><td>December 11 close +1.56%</td><td>Sell-side view, noise</td></tr><tr><td>12/11</td><td>Closed at USD 127.53, just 1.6% above the 52-week low of 125.53</td><td>52-week range 125.53 to 239.24, -46.7% from high</td><td>Technicals at low levels, neutral</td></tr></tbody></table><div class="note">Intraday data is available only for the two trading days of 12/05 and 12/11; the rest is described by range and closing price, with unavailable data flagged. 52-week change: -30.61%.</div><div class="section"><div class="section-title">Signal one: the 10-Q delay, the only genuinely bad news</div><p class='txt'>Classify the six events by whether they change the numbers: only the 10-Q delay altered the investment thesis. It did not change revenue, gross margin or net cash, but it changed the verifiability of those numbers.</p><p class='txt'><b>The market prices anything unverifiable at worst case.</b> The 7.8% single-day drop on 12/5, wiping USD 200 billion of market cap in one day, was exactly that pricing action. Note the decline far exceeded the Nasdaq's -2.37%, indicating this was company-specific risk, not systemic risk.</p><p class='txt'>The delay announcement cited two reasons: a board investigation and an export-control review. The former is internal governance, the latter external compliance; investors control neither, and both could drag on.</p><p class='txt'>One detail to add. The announcement said "matters including the following remain incomplete"; it did not say "problems were found." The difference between the two statements is large: the former means the process is unfinished, the latter means the conclusion is adverse. <b>The market read it as the latter because the company has not seen anything like this in thirty years, leaving no historical reference and only the worst case to go on.</b> That is why a technical delay could produce a 7.8% drop.</p></div><div class="section"><div class="section-title">Signal two: the quarterly report itself — good news was not priced in</div><p class='txt'>The November 17 quarterly report was a positive event: revenue of USD 115.844 billion, up 103.2% year on year and 20.4% quarter on quarter, with data center revenue of USD 107.6 billion, up 110% year on year. All three figures landed at the top end of or above the ranges the company had previously guided.</p><p class='txt'>But the stock did not rise on it. That shows the market has become desensitized to "good results"; more than a dozen consecutive quarters of beats from 2023 through 2025 have set expectations too high. <b>When good news no longer moves the stock, bad news does outsized damage.</b> This is a common trait of all high-expectation stocks.</p><p class='txt'>That is also why this report does not treat "earnings beat" as a reason to buy. It is no longer an effective signal.</p></div><div class="section"><div class="section-title">Noise: three unusual moves, not one prompting a change to the numbers</div><p class='txt'>The late-November AI asset selloff stemmed from stretched valuations, shifting rate expectations, and doubts over the returns on a batch of AI projects. None of these reasons affect Nvidia's current earnings — only its multiple.</p><p class='txt'>The December 10 view from Hanwha Securities deserves separate mention. Its logic: the PER has already halved from its peak, and if earnings growth and shareholder returns are confirmed, there is room for a re-rating. <b>This is classic sell-side framing: the conclusion is right, the conditions are vague.</b> The phrase "if confirmed" pushes the burden of judgment onto the future.</p><p class='txt'>The +1.56% on December 11 looks more like a technical rebound. Just 1.6% above the 52-week low, there is money willing to step in at this level — but it is buying the price, not the story.</p><p class='txt'>The difference between noise and signal can be judged by a crude standard: did the event change any single financial figure? The quarterly report moved revenue from RMB 96.2 billion to RMB 115.8 billion — that is signal. Sell-side views, index swings, technical rebounds — not one number changed — that is noise. <b>The biggest loss for anyone who watches the market every day is trading repeatedly on noise mistaken for signal.</b></p></div><div class="section"><div class="section-title">Two things to learn from unusual moves</div><p class='txt'>First, share-price sensitivity to fundamentals is falling while sensitivity to disclosure quality is rising. This is inevitable as a company transitions from a growth stock to a value stock. <b>What investors need to adjust is not the model but their focus.</b></p><p class='txt'>Second, a single-day drop of -7.8% at a company with a USD 3 trillion market cap means a USD 200 billion change in market value. Retail investors cannot produce that; it is institutions repositioning. Institutions rarely reposition because of valuation — it is compliance. Many funds have internal rules requiring them to cut positions in names with audit or disclosure irregularities. <b>This kind of selling pressure will not stop because the price is cheap; it will stop only when the paperwork is complete.</b></p><p class='txt'>Put another way, what is most worth remembering about this decline is not the magnitude but the manner. First, strong results failed to lift the stock; then a single announcement triggered a one-day plunge; finally, the stock moved sideways near the low. These three stages correspond to expectations fully priced in, trust collapsing, and chips changing hands. <b>We are now in the third stage, characterized by falling volume and diminishing marginal damage from bad news.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><p class='txt'><b>Six events, two informative.</b> The 10-Q delay is the only substantive bad news; the quarterly report is the only good news being ignored; the other four are valuation and technical noise. <b>View: institutional selling driven by compliance-related position cuts will stop only when the filing is completed. Action: do not use "it has fallen a lot" as the reason to buy; use "the 10-Q has been filed" as the reason to buy.</b></p></p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/13</div>
+</body>
+</html>

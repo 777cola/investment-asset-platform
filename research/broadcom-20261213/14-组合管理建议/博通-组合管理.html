@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>组合管理 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/14-组合管理建议/博通-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/14-組合管理建議/博通-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/14-Portfolio-Action/Broadcom-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>组合管理 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 组合管理</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这只股票在组合里的角色很明确：AI 算力的“定制”腿，和英伟达的“通用”腿配对，两条腿合计不超过 15%。<b>现价 350.80 美元只配观察仓 0 到 2%，加仓区间在 290 美元以下，理由不是看空，是赔率不划算。</b></p><p class='txt'>止损分两层：价格止损 260 美元，基本面止损是毛利率跌破 68% 或 AI 收入连续两季环比不增。基本面的那条先触发，就先走，不等价格。</p></div><table class="dt"><caption>仓位建议（按价格与情景）</caption><thead><tr><th>情景</th><th>价格区间</th><th>建议仓位</th><th>理由</th></tr></thead><tbody><tr><td>现价</td><td>350.80 美元</td><td>0 到 2%</td><td>对应 FY2027 中性 EPS 23 倍、悲观 EPS 32 倍，赔率 1 比 0.39</td></tr><tr><td>回调一档</td><td>310 到 340 美元</td><td>2% 到 3%</td><td>对应中性 EPS 20 到 22 倍，安全边际仍不足</td></tr><tr><td>回调二档</td><td>290 到 310 美元</td><td>3% 到 5%</td><td>对应中性 EPS 19 到 20 倍，接近 52 周低点 291.53</td></tr><tr><td>深度回调</td><td>250 到 290 美元</td><td>5% 到 7%</td><td>对应悲观 EPS 23 到 27 倍，假设 AI 目标只完成七成也不亏</td></tr><tr><td>基本面验证后</td><td>不限价格</td><td>加到 7% 到 8%</td><td>FY2027 前两季 AI 收入 280 亿以上且毛利率 70% 以上</td></tr></tbody></table><div class="note">仓位为单只股票占权益组合的比例，前提是组合里已有英伟达或台积电，两者合计不超过 15%。</div><table class="dt"><caption>触发条件与操作</caption><thead><tr><th>条件</th><th>动作</th><th>执行价位</th></tr></thead><tbody><tr><td>跌到 290 美元以下且基本面未坏</td><td>加仓到 3% 到 5%</td><td>290 到 310 分批</td></tr><tr><td>单季毛利率跌破 68%</td><td>减仓一半</td><td>不等价格</td></tr><tr><td>AI 收入连续两季环比不增</td><td>清仓</td><td>不等价格</td></tr><tr><td>股价跌破 260 美元</td><td>按纪律止损剩余仓位</td><td>260</td></tr><tr><td>FY2027 两季验证通过</td><td>加到 7% 到 8%</td><td>分批，不追单日涨幅</td></tr></tbody></table><div class="note">基本面触发优先于价格触发。260 美元为 52 周低点 291.53 下方约 11% 的位置，作为最后一道价格闸。</div><div class="section"><div class="section-title">为什么现价只给 0 到 2%</div><p class='txt'>仓位是赔率的函数，不是喜欢程度的函数。现价 350.80 美元，中性情形 394 美元，上行 12.4%。悲观情形 239 美元，下行 31.9%。<b>赔率 1 比 0.39 的意思是，这笔交易的数学期望在亏损一侧，除非你认为悲观情形不会发生。</b></p><p class='txt'>如果你认为 AI 目标一定兑现，那中性情形的 12.4% 也不够一年的风险补偿。<b>0 到 2% 的观察仓不是为了赚钱，是为了让自己认真看这家公司的财报，人只有拿着仓位才会真读财报。</b></p><p class='txt'>另一种做法是等。等 290 美元以下，中性情形的空间打开到 36%，赔率变成 1 比 1.1，那时候 3% 到 5% 的仓位才说得过去。</p><p class='txt'>还要说清楚一件事：财报后单日 +8.72% 这种位置，历史上不是最好的加仓点。<b>一根大阳线之后买入的人，买的不是公司，是当天别人的情绪。</b>真要做，等它横盘两周把追高的人洗掉，再在 310 到 320 之间上一档，比追这根线强。</p></div><div class="section"><div class="section-title">基本面止损优先于价格止损</div><p class='txt'>这只股票的价格波动率很高，Beta 1.50，52 周区间从 291.53 到 481.57，振幅 65%。用价格止损会被噪音打掉。<b>所以我设两层：价格闸在 260 美元，只在基本面没坏但市场整体崩的时候用。基本面闸在毛利率和订单，只要触发，不等价格，当天就走。</b></p><p class='txt'>毛利率 68% 这个数字不是拍脑袋。四季 75.8% 到 72.0%，斜率大约每季 1.3 个百分点，68% 是再走三季的位置，到那里说明结构恶化已经确认，不是波动。<b>AI 收入连续两季环比不增更直接，它意味着目标失效，那时候 37 倍会瞬间变成 20 倍。</b></p></div><div class="section"><div class="section-title">相关性：和英伟达同涨同跌</div><p class='txt'>博通和英伟达的相关性很高，两只都是 AI 资本开支的代理，同属一个因子。据公开的行情相关性数据，半导体龙头的日收益率相关系数通常在 0.7 到 0.9 之间，博通与英伟达在 0.8 附近。这意味着同时持有没有分散效果，只是把同一个赌注下两次。</p><p class='txt'>和美光的相关性中高，因为存储也是 AI 周期的一部分，但美光多一层存储价格周期，两者的节奏不完全同步。和软件股（微软、甲骨文）的相关性低，因为市场把博通当半导体估值，不给软件倍数。<b>这一点很关键，它意味着博通的估值锚是半导体，不是软件，所以它的倍数天花板是半导体给的。</b></p><p class='txt'>和债券价格负相关，原因是 286 亿美元净负债。<b>利率上行的时候，博通要同时承受估值压缩和财务成本上升，这是它和净现金公司最大的区别。</b>组合里如果有长期债券，博通不算对冲，两边会一起难受。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>现价 0 到 2% 观察仓，290 美元以下加到 3% 到 5%，基本面验证后加到 7% 到 8%。</b>止损两层：价格闸 260 美元，基本面闸毛利率 68% 与 AI 订单环比，后者优先。<b>与英伟达相关系数 0.8，两条腿合计不超过 15%。这只股票在组合里的角色是“AI 定制算力”的敞口，不是分散工具。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

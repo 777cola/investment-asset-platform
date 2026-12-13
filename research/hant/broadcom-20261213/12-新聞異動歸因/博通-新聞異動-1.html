@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新聞異動 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/12-新闻异动归因/博通-新闻异动.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/12-新聞異動歸因/博通-新聞異動-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/12-News-Attribution/Broadcom-News-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>新聞異動 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 新聞異動</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>三個月裡博通跌了 15.05%，距 52 週高點 27.2%，然後在一份 +97% 的財報後單日漲 8.72%。<b>這段曲線說明一件事：市場殺的是估值，不是業績。業績一直在超預期，估值一直在往下走。</b></p><p class='txt'>真正有資訊量的只有三件事：AI 訂單有沒有減速、毛利率有沒有失守、客戶有沒有分單。其餘四個都是噪音，包括那場讓輝達單日跌 14% 的科技股拋售。</p></div><table class="dt"><caption>近三個月七個事件（2026/09 到 2026/12）</caption><thead><tr><th>日期</th><th>事件</th><th>股價反應</th><th>性質</th></tr></thead><tbody><tr><td>9/30</td><td>美光 FY2026Q4 營收超 500 億美元、同比 +379%，記憶體鏈集體大漲</td><td>板塊上行，博通跟漲（幅度未取數）</td><td>行業驗證，正面</td></tr><tr><td>10 月</td><td>據公開報導，大客戶新一代自研加速器進入量產推進階段，博通為設計合作方</td><td>溫和上行（幅度未取數）</td><td>訂單訊號，正面</td></tr><tr><td>11/17</td><td>輝達 FY2027Q3 營收 1,158 億美元、同比 +103%，市場開始質疑循環融資</td><td>AI 板塊承壓，博通跟跌（幅度未取數）</td><td>板塊系統性，中性偏負</td></tr><tr><td>11/20</td><td>全球科技股暴跌，輝達單日 -14%</td><td>博通同步下跌（幅度未取數）</td><td>流動性衝擊，噪音</td></tr><tr><td>11/23</td><td>輝達單日 +31% 反彈</td><td>博通跟漲（幅度未取數）</td><td>情緒修復，噪音</td></tr><tr><td>12/9</td><td>博通 FY2026Q4：營收 354.42 億美元 +96.7%，AI 半導體 223 億 +245%，FY2027 AI 目標上調至 1,250 億，宣布季度股息</td><td>盤後跳升，次日放量</td><td>基本面確認，正面</td></tr><tr><td>12/11</td><td>收盤 350.80 美元，當日 +8.72%</td><td>+8.72%</td><td>財報確認，正面</td></tr></tbody></table><div class="note">個股單日漲跌幅僅 12/11 的 +8.72% 與 52 週累計 -15.05% 為底稿數據，其餘事件標註板塊方向，不虛構個股幅度。</div><div class="section"><div class="section-title">三個月：先殺估值，再修復</div><p class='txt'>把時間拉長一點看。52 週區間 291.53 到 481.57 美元，現在 350.80 美元，距高點 -27.2%，距低點 +20.3%，52 週累計 -15.05%。<b>這是一隻從高位掉下來、在底部區域反覆震盪的股票，不是一隻趨勢向上的股票。</b></p><p class='txt'>但業績的方向完全相反。四個季度營收同比 +29.5%、+47.9%、+85.5%、+96.7%，一路加速。EPS 從 Q1 的 1.54 美元（7,349÷47.6）漲到 Q4 的 3.30 美元。<b>業績在往上，股價在往下，中間的差額就是估值的收縮，從高點時的倍數算下來，壓縮了將近四成。</b></p><p class='txt'>這個組合有一個明確含義：現在的 37.7 倍不是牛市的 37.7 倍，是從更高倍數掉下來的 37.7 倍。換句話說，市場已經殺過一輪了，但還沒殺到便宜。<b>這就是為什麼財報後能漲 8.72%，卻不能回到 481 美元。</b></p></div><div class="section"><div class="section-title">三個信號：訂單、毛利、分單</div><p class='txt'>第一個訊號是訂單。12 月 9 日公司把 FY2027 AI 收入目標上調到 1,250 億美元，陳福陽在電話會上說前沿模型客戶的運算需求仍超過博通的供應能力。<b>這是三個月裡最重要的一句話，它把「需求見頂」的擔憂暫時按住了。</b>要驗證它，看 2027 年 3 月那份季報的 AI 收入是否到 280 億美元。</p><p class='txt'>第二個訊號是毛利率。全年 74.15%，Q4 單季 72.0%，四個季度從 75.8% 一路降到 72.0%。<b>這條線是客製化 ASIC 結構的體溫計，跌破 70% 就意味著客戶議價權在變強。</b>三個月裡沒有跌破，但方向是往下的。</p><p class='txt'>第三個訊號是客戶分單，三個月裡沒有公開證據，屬於「暫無數據」。這條最危險，也最難觀察，只能從客戶的招聘資訊和供應鏈傳聞裡拼。<b>三個訊號裡兩個正面、一個待觀察，這是股價能在財報後漲 8.72% 的真實原因。</b></p></div><div class="section"><div class="section-title">四個噪音：為什麼可以忽略</div><p class='txt'>11 月 20 日那場科技股拋售，輝達單日 -14%，博通跟著跌。這件事跟博通的生意沒有任何關係，它是市場對 AI 交易整體倉位的調整。<b>三天後輝達 +31%，說明砸下去的不是基本面，是槓桿。</b>這類波動對長期持有的判斷沒有資訊量。</p><p class='txt'>「循環融資」的質疑也屬於噪音，但性質不同。它針對的是輝達替客戶提供信用支持的商業模式，博通沒有這種安排，它的客戶是現金充沛的雲廠。<b>所以這個質疑對博通是相對利多，錢會從輝達流向博通，這一點在 2.75 倍的估值差裡能看到。</b></p><p class='txt'>剩下兩個是宏觀和資金面：降息預期的反覆、AI 主題基金的申贖。這兩件事影響的是倍數，不是利潤。<b>對一家靠 FY2027 目標定價的公司，倍數的波動就是價格的全部波動，所以它們看起來像訊號，其實是噪音。真正的訊號只有三個，都在財報裡。</b></p></div><div class="section"><div class="section-title">歸因：+97% 的財報為什麼只換來 8.72%</div><p class='txt'>這是三個月裡最值得想的問題。一份營收 +96.7%、AI 收入 +245%、還把全年目標上調了 40% 的財報，股價只漲了 8.72%，市值增加約 1,340 億美元（粗算：16,698 − 15,359）。換成 2024 年的市場，這樣的財報能漲 20%。</p><p class='txt'>第一個解釋是預期已經很高。財報前市場預期營收 349 億美元，實際 354.42 億，超了 1.5%。<b>超預期不等於驚喜，1.5% 的超幅在一個 37 倍的股票上是不夠的。</b></p><p class='txt'>第二個解釋是目標本身帶著問題。FY2027 AI 收入 1,250 億，比 Q4 年化 892 億高 40%，這個數字很漂亮，但它是一個目標，不是訂單。市場見過太多「上調目標然後下修」的劇本，尤其是半導體行業。<b>所以股價的反應是「給你一點，但不多」。</b></p><p class='txt'>第三個解釋是籌碼。52 週累計 -15.05%，距高點 -27.2%，說明持倉者大多在虧損或持平，任何一次反彈都會遇到解套盤。<b>8.72% 這個幅度，正好是「業績確認 + 解套盤出貨」兩股力量平衡的結果。</b>要突破 400 美元，需要下一份財報把 AI 收入跑到 280 億美元。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>三個月淨值 -15.05%，財報後單日 +8.72%，這組數字的含義是估值殺過一輪但還沒殺到便宜。</b>七個事件裡三個有資訊量：FY2027 AI 目標上調到 1,250 億（訂單）、毛利率 72.0% 未破 70%（結構）、客戶分單暫無證據（風險未顯）。四個是噪音：板塊拋售、循環融資質疑、降息預期、資金申贖。<b>下一步只看 2027 年 3 月的季報，AI 收入是否站上 280 億美元，毛利率是否守住 70%。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

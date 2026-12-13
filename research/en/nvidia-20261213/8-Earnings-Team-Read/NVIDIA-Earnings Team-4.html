@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Earnings Deep Dive (Li Lu) — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/8-财报团队解读/英伟达-大师精读-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/8-財報團隊解讀/輝達-財報團隊解讀-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261213/8-Earnings-Team-Read/NVIDIA-Earnings Team-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Earnings Deep Dive (Li Lu) — NVIDIA</h1>
+  <div class="subtitle">NVIDIA (NVDA) | Where this quarter sits in a decade</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $127.53 (+1.56%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 3.07 trillion (24.07 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 13.7x (forward approximately 8.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261213/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Viewed across a decade, this quarterly report records not a single quarter's profit but the third year of an infrastructure buildout. <b>Revenue of USD 115.8 billion and data center revenue of USD 107.6 billion matter because they show that compute has become a general-purpose input like electricity, not the capital expenditure of one industry.</b></p></div><div class="section"><div class="section-title">A ten-year view: from equipment to infrastructure</div><p class='txt'>In 2016, Nvidia's full-year revenue was USD 6.9 billion, with data center at under USD 1 billion. In 2026, a single quarter came in at USD 115.8 billion, with data center at USD 107.6 billion. Over ten years, the data center business has scaled more than 100x.</p><p class='txt'>This curve does not look like a semiconductor cycle; it looks more like the build-out curves of railways, power grids and fiber optics in their respective eras. <b>The defining feature of a build-out phase is that demand is driven by new construction, price is set by the bottleneck, and profit is set by position.</b> Nvidia today occupies both the bottleneck and the position.</p></div><div class="section"><div class="section-title">The most important thing in this quarterly report is not profit</div><p class='txt'>Profit of USD 65.287 billion is striking, but it is an outcome. What matters are three structural numbers.</p><p class='txt'>Data centers at 92.9% show it is now a pure AI infrastructure company. An operating margin of 66.9% shows its share of the value chain is still rising. Net cash of USD 59 billion shows it has enough ammunition to ride out any demand downturn.</p><p class='txt'><b>Together, these three show it can see this cycle through rather than be displaced mid-cycle.</b> For long-term investors, that matters far more than a single quarter's profit.</p></div><div class="section"><div class="section-title">The limits of long-termism: current-period facts cannot be ignored</div><p class='txt'>I believe in the long term, but the long term does not mean ignoring the present. The 10-Q delay is a current-period fact; it does not affect compute demand ten years out, but it does affect whether today's report can serve as the starting point for valuation.</p><p class='txt'>The approach is simple. Put this company on the ten-year candidate list, discount compute spending for 2028 to 2030, and derive an approximate intrinsic value range. <b>Then calibrate that range using the cash flow data in the 10-Q.</b> Before calibration, do not build a position. After calibration, if the price is still around 13x, it is worth holding for ten years.</p><p class='txt'>One more reference point. Today's market cap is USD 3.07 trillion, TTM net profit USD 226.2 billion. If compute spending ten years from now is five times today's level and its margin is halved by competition, net profit would be roughly two and a half times today's, implying a return of around 9% annualized. <b>That return is not spectacular, but it is steady. The real question is whether a moment will arise in the intervening years that makes the market lose confidence entirely.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><p class='txt'><b>Over ten years, this is a company that has turned compute into infrastructure, and it is superbly positioned.</b> Its data-center business has grown a hundredfold over the decade, operating margin has risen to 66.9%, and it holds USD 59 billion in net cash — all three support a long-term holding.<b> But the long-term case rests on the credibility of current-period data. Action: run a ten-year DCF first, then calibrate against the 10-Q; until that calibration is done, watch only, do not build a position.</b></p></p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第二篇：生意本质 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/16-八篇深度长文/博通-02-生意本质.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/16-八篇深度長文/博通-八篇長文-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/16-Eight-Long-Essays/Broadcom-Eight Essays-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>第二篇：生意本质 — 博通</h1>
+  <div class="subtitle">卖的是时间，不是芯片</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这门生意最容易被误读的地方，是以为它在卖芯片。芯片只是交付物，真正卖的是时间。<b>客户买的不是一颗更便宜的芯片，是“提前 18 个月上线”这件事。</b>理解这一点，才能理解为什么毛利率 74.15% 能维持二十年。</p></div><div class="section"><div class="section-title">客户到底在买什么</div><p class='txt'>一颗 3 纳米定制芯片，从定义到量产 18 到 24 个月。这段流程里有架构定义、RTL 设计、物理实现、流片、封测、良率爬坡，每一环都可能出问题。客户自己做，最乐观也要两年半，中间还要招人、建流程、踩坑。</p><p class='txt'>交给博通，客户拿到的是“已经验证过的方案”。同样的 SerDes 模块，博通在十个客户的项目上用过，良率数据、硅后验证、封装方案都是现成的。<b>客户省下的不是钱，是试错的时间，而时间在 AI 竞赛里就是市场份额。</b></p><p class='txt'>所以定价的逻辑不是成本加成，是价值定价。客户算的是“早上线一年能多赚多少”，博通算的是“我的 IP 值多少”。两边一谈，落在 74% 的毛利率上。<b>这个毛利率不是博通要来的，是客户算完成本之后愿意给的。</b></p></div><div class="section"><div class="section-title">成本结构：60 亿美元的固定底盘</div><p class='txt'>看四个季度的费用：59.53 亿、60.17 亿、58.97 亿、60.00 亿美元。营收从 193.11 亿涨到 354.42 亿，费用一分没涨。<b>这 60 亿美元就是这门生意的固定底盘，研发、销售、管理全在里面。</b></p><p class='txt'>固定成本加变动成本的结构，决定了利润的弹性。营收每多 100 亿美元，扣掉晶圆与封装的变动成本（大约 28%），剩下的 72 亿几乎全是毛利，扣掉税就是净利。<b>这就是为什么营收 +96.7% 的时候，净利能到 157.19 亿美元、净利率 44.4%。</b></p><p class='txt'>但这个结构有个反面。营收往下掉的时候，60 亿美元的固定成本不会跟着掉，利润率会掉得比收入快。假设营收掉 30%，毛利少 30%，费用不变，营业利润会掉一半以上。<b>固定成本结构是双向的杠杆，涨的时候帮它，跌的时候杀它。</b></p></div><div class="section"><div class="section-title">收入结构：一条腿的复利</div><p class='txt'>223 亿美元的 AI 半导体，131.42 亿的非 AI。前者 +245%，后者 +13.8%。这条腿的粗细差得太多，导致整家公司的增速几乎等于 AI 的增速。</p><p class='txt'>一条腿的结构好不好。好的时候很好，因为这条腿的市场足够大，AI 算力是个万亿美元级的资本开支池。不好的时候很不好，因为这条腿的客户只有几个，任何一个打喷嚏，全公司感冒。<b>一条腿的复利，前提是这条腿一直在长。</b></p><p class='txt'>另一条腿（软件与老半导体）的作用不是增长，是稳定。订阅收入每年续费，现金流可预测，用来支撑分红和还债。它像是一个压舱石，让公司在 AI 订单波动的时候不至于翻船。<b>131.42 亿美元、+13.8%，这个速度不好看，但它的存在让 74% 的毛利率有一个稳定的底座。</b></p></div><div class="section"><div class="section-title">第四层：这个结构最怕什么</div><p class='txt'>固定成本 60 亿美元、变动成本 26% 的结构，最怕的不是收入下降，是收入结构变化。假设 AI 占比从 62.9% 继续升到 80%，毛利率会从 72% 掉到 68% 附近，因为 AI 这块的毛利率更低。<b>收入在涨，利润率先跌，这是最反直觉的一种组合。</b></p><p class='txt'>第二个怕的是客户把项目拆小。今天一个客户给一个大项目，博通的固定成本被摊得薄。如果客户把项目拆成三个小项目、分别给三家做，博通的营收可能没少，但每个项目的研发摊销变重，毛利率会掉。<b>这就是“分单”的财务形态，它不会表现为收入下降，会表现为毛利率下降。</b></p><p class='txt'>第三个怕的是产能涨价。台积电的 3 纳米报价、CoWoS 的封装费用、HBM 的采购成本，这三项都在涨。合同锁价的项目，涨价要自己扛。<b>2026 年毛利率掉 3.8 个百分点，结构稀释是主因，上游涨价是次因，两者都在，分不清比例。</b></p><p class='txt'>所以这门生意的本质可以浓缩成一句话：用固定成本赌客户的订单规模。赌对了，利润率 55%。赌错了，利润率 40% 以下。<b>今天赌对了，明天不确定，这就是 37.7 倍和 26 倍的全部区别。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>这门生意卖的是时间，价格由客户算的“早上线值多少”决定，所以毛利率能到 74.15%。</b>成本结构是 60 亿美元的固定费用加 28% 的变动成本，营收涨利润暴涨，营收跌利润暴跌。收入结构是一条腿的复利，AI 占 62.9%，另一条腿只负责稳定。<b>理解这三件事，就理解了这家公司的全部财务特征。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

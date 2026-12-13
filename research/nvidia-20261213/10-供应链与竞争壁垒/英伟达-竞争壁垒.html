@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>竞争壁垒 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/10-供应链与竞争壁垒/英伟达-竞争壁垒.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/10-供應鏈與競爭壁壘/輝達-競爭壁壘-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/10-Moat-and-Supply-Chain/NVIDIA-Moat-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>竞争壁垒 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 竞争壁垒</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>五项护城河逐项打分，品牌 9、成本 7、网络效应 10、切换成本 10、牌照 6，加权 8.6 分。这套体系过去五年没有被攻破，因为攻破它需要的不是更好的芯片，是一整套软件生态加系统集成能力。<b>但护城河挡得住竞争对手，挡不住客户没钱。</b> 真正的威胁来自付款方，不来自 AMD 或博通。</p></div><table class="dt"><caption>护城河逐项打分（10 分制）</caption><thead><tr><th>维度</th><th>评分</th><th>依据</th><th>边界</th></tr></thead><tbody><tr><td>品牌</td><td>9/10</td><td>AI 训练默认选英伟达，采购清单上写的是它的名字</td><td>品牌在推理侧弱于训练侧</td></tr><tr><td>成本</td><td>7/10</td><td>规模带来单位成本优势，但 HBM 与 CoWoS 涨价由它承担一部分</td><td>毛利率已在高位，成本再降空间小</td></tr><tr><td>网络效应</td><td>10/10</td><td>CUDA 开发者、框架、算子库、论文复现路径全部围绕它</td><td>几乎无法复制，只能绕开</td></tr><tr><td>切换成本</td><td>10/10</td><td>换芯片等于重写代码、重调集群、重训模型</td><td>推理场景的切换成本低于训练</td></tr><tr><td>牌照</td><td>6/10</td><td>出口管制是负向牌照，中国市场按零处理</td><td>管制范围决定收入天花板</td></tr><tr><td>产能优先权（加项）</td><td>9/10</td><td>供应与产能承诺 2,790 亿美元，把未来两年产能买断</td><td>本季余额暂未披露</td></tr></tbody></table><div class="note">评分为本报告自定，依据为公开信息与财务数据。产能优先权为附加维度，不计入五项加权分。五项加权（品牌、成本、网络、切换、牌照各占 20%）为 8.4 分。</div><table class="dt"><caption>竞品对比（2026/12）</caption><thead><tr><th>玩家</th><th>路线</th><th>最新季度营收</th><th>毛利率</th><th>威胁度</th></tr></thead><tbody><tr><td>AMD</td><td>通用 GPU（MI450）+ EPYC</td><td>134 亿美元</td><td>56.0%</td><td>中：硬件接近，生态差距大</td></tr><tr><td>博通</td><td>定制 ASIC + 交换芯片</td><td>354.42 亿美元</td><td>74.2%</td><td>高：抢超大规模云自研预算</td></tr><tr><td>云厂自研</td><td>TPU、Trainium、MTIA</td><td>未单独披露</td><td>不适用</td><td>中高：长期替代压力</td></tr><tr><td>台积电</td><td>代工与封装</td><td>467.2 亿美元</td><td>65.9%</td><td>低：上游合作方</td></tr><tr><td>华为昇腾</td><td>自研加速卡 + 国产链</td><td>未披露</td><td>不适用</td><td>中：中国市场替代</td></tr></tbody></table><div class="note">英伟达毛利率 74.8% 为 FY2027Q3 单季。AMD、博通、台积电为各自最新季报口径。云厂自研与华为不单独披露收入。</div><div class="section"><div class="section-title">产业链位置：三张牌加一张新牌</div><p class='txt'>第一张牌是芯片本身。Blackwell 之后的每一代都在提升每瓦算力，迭代节奏一年一代，从没跳票。</p><p class='txt'>第二张牌是机柜级系统。卖的不是一个 GPU，是 CPU、GPU、NVLink、交换机、整机的组合。竞争对手要打赢它，得先造出一整套系统，这道门槛把大部分玩家挡在外面。</p><p class='txt'>第三张牌是网络。NVLink 与 Spectrum 交换机让它把机柜内部的互联也吃下来，客户买它的东西，连布线都不用想。</p><p class='txt'><b>第四张牌是新的：产能优先权。</b>2,790 亿美元的供应承诺，等于用现金把未来两年的 HBM 与先进封装买断。对手想扩产，先得排队。</p><p class='txt'>这四张牌的关系不是并列，是互相加固。芯片强，客户才愿意写它的算子库。算子库多，机柜级系统才有生态支撑。系统卖得多，网络设备跟着出货。出货量大，才有资格去锁上游产能。<b>任何一张牌单独看都不算无解，四张叠在一起就成了路径依赖。</b></p></div><div class="section"><div class="section-title">为什么这四条难破：一个具体的对比</div><p class='txt'>先说成本这一项为什么只给 7 分。规模确实带来单位成本优势，但它面对的供应商同样处于垄断位置。台积电 65.9% 的毛利率、美光 80.7% 的毛利率，说明上下游都在收租，它只能把一部分转给客户。<b>一家公司如果对上游没有议价权，自己的成本优势就不是真的。</b>但客户换过去要付出什么？重写算子库、重调通信库、重新验证训练稳定性，一套流程走下来六个月到一年。<b>对一家模型公司来说，一年等于一个世代。</b></p><p class='txt'>看博通。定制 ASIC 的性能功耗比可以做得更好，因为它是为单一模型定制的。但定制意味着只能干一件事，模型架构一变，芯片就得重做。云厂愿意为确定性付这个钱，代价是灵活性。</p><p class='txt'>看云厂自研。TPU、Trainium、MTIA 都在推进，成本优势明显，但只服务自家负载，不对外卖。它们会吃掉一部分增量，吃不掉通用市场。</p><p class='txt'>华为昇腾是另一类威胁。它不靠性能取胜，靠的是不可替代的本地市场与政策保护。中国市场按零处理的口径，已经把这部分风险提前计入了。真正要防的是它跟着中国客户的海外项目一起出海。</p><p class='txt'>三代产品的迭代节奏是另一个证据。Hopper 到 Blackwell 到 Vera Rubin，每一代都在爬坡最快的季度宣布量产，没有一次延期。<b>这种执行力本身就是护城河的一部分，因为对手就算设计出同等性能的芯片，也追不上这个节奏。</b>博通的定制 ASIC 能追一代，追不了三代。</p></div><div class="section"><div class="section-title">最危险的对手：不是 AMD，是客户的资产负债表</div><p class='txt'>把所有竞争对手列一遍，你会发现没有一家能在两年内动摇它的位置。真正能伤到它的，是客户买不起。</p><p class='txt'>三个信号。第一，甲骨文毛利率 64.0%、债务 1,691 亿美元、自由现金流为负，这类客户已经在极限上。第二，AI 云的融资成本，利率上行一个点，一批项目的回本周期往后推一年。第三，英伟达自己提供的 1,085 亿美元信用担保，本质是在替客户兜底，兜底规模越大，说明客户越缺钱。</p><p class='txt'><b>一个卖铲子的人开始替淘金者垫钱，说明淘金者没钱了。</b>这不是英伟达的问题，是整条链的问题，只是它站在最前面，最先感受到。它挡得住 AMD 的 MI450，挡不住客户的资本开支表。</p><p class='txt'>再补一层。客户没钱的表现不会一步到位，通常分三步。先是延长账期，应收上升。然后是要求供应商提供融资或者担保。最后是砍单。<b>应收占比 70% 说明第一步已经在走，1,085 亿美元担保说明第二步也开始了。</b>第三步什么时候来，取决于融资窗口什么时候关。</p><p class='txt'>这也是为什么护城河打 9 分而不是 10 分。挡得住竞争对手的墙，挡不住客户没钱这件事，而后者正在发生。一家公司的护城河再深，收入还是得有人付钱。这是护城河评分之外的第六分，也是这次只给 9 分的原因。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>护城河 8.4 分（五项加权），边界 6 分。</b>网络效应与切换成本都是满分，品牌 9 分，这三项构成了几乎无法正面攻破的壁垒。牌照 6 分是负向的，出口管制把中国市场变成零。<b>最危险的对手不是 AMD 也不是博通，是客户的资产负债表。动作：盯云厂资本开支指引、AI 云融资成本、信用担保余额三条，任一条恶化到阈值就减仓。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

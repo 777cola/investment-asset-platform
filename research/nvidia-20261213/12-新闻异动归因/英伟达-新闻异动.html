@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新闻异动 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/12-新闻异动归因/英伟达-新闻异动.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/12-新聞異動歸因/輝達-新聞異動-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/12-News-Attribution/NVIDIA-News-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>新闻异动 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 新闻异动</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>近三个月六个事件：11/17 季报、11 月下旬 AI 资产抛售、12/4 10-Q 延期、12/5 单日 -7.8%、12/10 卖方喊重估、12/11 收在 127.53 美元。<b>真正有信息量的只有两个：10-Q 延期和季报本身。其余四个都是估值在找底，价格波动不改变任何数字。</b></p></div><table class="dt"><caption>近三个月事件与股价反应（2026/09–12）</caption><thead><tr><th>日期</th><th>事件</th><th>股价反应</th><th>性质</th></tr></thead><tbody><tr><td>11/17</td><td>FY2027Q3 季报：营收 1,158.44 亿美元 +103.2%，数据中心 1,076 亿美元 +110%</td><td>逐日数据未取到，季报后股价未止跌</td><td>基本面确认，正面</td></tr><tr><td>11 月下旬</td><td>AI 资产集体抛售，算力链同步回撤</td><td>股价从 239 美元区间跌到 130 附近</td><td>估值重估，中性</td></tr><tr><td>12/04</td><td>公告 10-Q 延期，董事会调查与出口管制审查未完成</td><td>公告次日大跌</td><td>披露风险，负面</td></tr><tr><td>12/05</td><td>单日 -7.8%，纳指 -2.37%</td><td>单日 -7.8%，为三个月最大单日跌幅</td><td>恐慌与流动性，负面</td></tr><tr><td>12/10</td><td>韩华证券观点：PER 已从高位腰斩，若盈利与回报确认存在重估空间</td><td>12/11 收盘 +1.56%</td><td>卖方观点，噪音</td></tr><tr><td>12/11</td><td>收 127.53 美元，距 52 周低点 125.53 仅 1.6%</td><td>52 周区间 125.53 到 239.24，距高点 -46.7%</td><td>技术面低位，中性</td></tr></tbody></table><div class="note">逐日行情仅取到 12/05 与 12/11 两个交易日的明确数据，其余以区间与收盘价描述，已标注未取到。52 周涨跌幅 -30.61%。</div><div class="section"><div class="section-title">信号一：10-Q 延期，这是唯一真正的坏消息</div><p class='txt'>把六个事件按“是否改变数字”分类，只有 10-Q 延期改变了投资命题。它没有改变营收、毛利率、净现金，但它改变了这些数字的可验证性。</p><p class='txt'><b>市场对不可验证的东西，一律按最坏情况定价。</b>12/5 单日 -7.8%，一天蒸发两千亿美元市值，就是这个定价动作。注意跌幅远大于纳指的 -2.37%，说明这不是系统性风险，是公司特定风险。</p><p class='txt'>延期公告里两个理由，董事会调查与出口管制审查。前者是内部治理，后者是外部合规，两件事都不受投资者控制，也都可能拖很久。</p><p class='txt'>补一个细节。公告说的是“等事项尚未完成”，没有说“发现问题”。这两句话的差别很大，前者是流程未完，后者是结论不利。<b>市场把它读成后者，是因为这家公司过去三十年从没发生过这种事，没有历史参照，只能按最坏情况想。</b>这就是为什么一次技术性延期能打出 7.8% 的跌幅。</p></div><div class="section"><div class="section-title">信号二：季报本身，好消息没有被定价</div><p class='txt'>11/17 的季报是正面事件：营收 1,158.44 亿美元、同比 +103.2%、环比 +20.4%，数据中心 1,076 亿美元、同比 +110%。三个数字都落在公司此前给过的区间上沿或者超出。</p><p class='txt'>但股价没有因为这个涨。这说明市场对“业绩好”这件事已经脱敏，2023 年到 2025 年连续十几个季度的超预期，把预期打得太满。<b>当好消息不再推动股价，坏消息的杀伤力就会被放大。</b>这是所有高预期股票的共同特征。</p><p class='txt'>这也是为什么本报告不把“业绩超预期”当作买入理由。它已经不是一个有效信号。</p></div><div class="section"><div class="section-title">噪音：三次异动，一次都不改数字</div><p class='txt'>11 月下旬的 AI 资产抛售，原因是估值太高、利率预期变化、以及一批 AI 项目的回报率被质疑。这些理由对英伟达的当期利润没有影响，只影响倍数。</p><p class='txt'>12/10 韩华证券的观点值得单独说。它的逻辑是 PER 已从高位腰斩，如果盈利增长与股东回报得到确认，存在重估空间。<b>这是典型的卖方说法：结论对，条件含糊。</b>“如果得到确认”这句话把判断的责任推给了未来。</p><p class='txt'>12/11 的 +1.56% 更像技术性反弹。距 52 周低点只有 1.6%，这个位置有资金愿意接，但接的是价格不是故事。</p><p class='txt'>噪音和信号的区别，可以用一个很土的标准来判断：这个事件有没有让任何一个财务数字发生变化。季报让营收从 962 亿变成 1,158 亿，那是信号。卖方观点、指数波动、技术反弹，一个数字都没变，那是噪音。<b>每天看盘的人最大的损失，是把噪音当信号反复交易。</b></p></div><div class="section"><div class="section-title">从异动里能学到的两件事</div><p class='txt'>第一，股价对基本面的敏感度在下降，对披露质量的敏感度在上升。这是公司从成长股变成价值股的过程中必然发生的事。<b>投资者要调整的不是模型，是关注点。</b></p><p class='txt'>第二，单日 -7.8% 这种跌幅，在一家市值 3 万亿美元的公司身上意味着两千亿美元的市值变化，这不是散户能做出来的，是机构在调仓。机构调仓的理由往往不是估值，是合规，很多基金有内部规定，审计或披露异常的标的必须减仓。<b>这类卖压不会因为价格便宜而停止，只会因为文件补齐而停止。</b></p><p class='txt'>换个角度说，这轮下跌里最值得记的不是跌幅，是跌的方式。先是业绩好但股价不涨，然后是公告一出单日暴跌，最后是在低点附近横盘。这三个阶段分别对应预期打满、信任崩塌、筹码换手。<b>现在处在第三个阶段，特征是成交量下降，坏消息的边际杀伤力减弱。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>六个事件，两个有信息量。</b>10-Q 延期是唯一的实质性坏消息，季报是唯一被忽略的好消息，其余四个都是估值与技术面的噪音。<b>判断：机构因合规减仓的卖压，只有文件补齐才会停止。动作：不要用"跌了很多"当买入理由，用"10-Q 交出来了"当买入理由。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

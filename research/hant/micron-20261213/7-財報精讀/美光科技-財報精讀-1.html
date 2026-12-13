@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>財報精讀 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/7-财报精读/美光科技-财报精读.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261213/7-財報精讀/美光科技-財報精讀-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/7-Earnings-Deep-Read/Micron Technology-Earnings Read-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>財報精讀 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 財報精讀</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $756.75（+6.62%，12/11 收盤） &nbsp;·&nbsp; 市值 約 8,588.6 億美元（11.35 億股） &nbsp;·&nbsp; PE(TTM) 約 10.2x（前瞻約 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261213/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>把四個季度拆開來看，最硬的一個數字不是 86.8% 的毛利率，是<b>增量毛利率 93.9%</b>。Q3 到 Q4，營收多 127.73 億美元，毛利多 119.91 億美元，新增收入裡 94% 直接變成毛利。這個數字說明成本幾乎沒動，全靠漲價。</p><p class='txt'>第二個數字是環比。Q1 到 Q4 環比 +74.9%、+73.8%、+30.8%，<b>Q4 環比掉了一半，這是拐點的第一個訊號</b>，雖然同比還是 +379.27%。同比看趨勢，環比看拐點，兩個方向同時讀才對。</p></div><table class="dt"><caption>損益表與結構（百萬美元）</caption><thead><tr><th>項目</th><th>FY2026Q1</th><th>FY2026Q2</th><th>FY2026Q3</th><th>FY2026Q4</th><th>第4季同比</th></tr></thead><tbody><tr><td>營業收入</td><td>13,643</td><td>23,860</td><td>41,456</td><td>54,229</td><td>+379.27%</td></tr><tr><td>環比增速</td><td>—</td><td>+74.9%</td><td>+73.8%</td><td>+30.8%</td><td>—</td></tr><tr><td>營業成本</td><td>5,997</td><td>6,105</td><td>6,400</td><td>7,182</td><td>+19.8%（四季累計）</td></tr><tr><td>毛利</td><td>7,646</td><td>17,755</td><td>35,056</td><td>47,047</td><td>—</td></tr><tr><td>毛利率</td><td>56.0%</td><td>74.4%</td><td>84.6%</td><td>86.8%</td><td>+30.7pp（四季）</td></tr><tr><td>營業費用</td><td>1,510</td><td>1,620</td><td>1,738</td><td>3,296</td><td>+90%（環比）</td></tr><tr><td>營業利益</td><td>6,136</td><td>16,135</td><td>33,318</td><td>43,751</td><td>—</td></tr><tr><td>稅後淨利</td><td>5,240</td><td>13,785</td><td>28,243</td><td>37,701</td><td>—</td></tr><tr><td>每股盈餘（美元，粗估）</td><td>4.62</td><td>12.15</td><td>24.88</td><td>33.21</td><td>—</td></tr></tbody></table><div class="note">營業成本 = 營收 − 毛利。營業費用 = 毛利 − 營業利益。EPS = 稅後淨利 ÷ 11.35 億股，為粗算，未用稀釋股本。Q4 營業費用季增 +89.6%，是本季唯一異常項。</div><table class="dt"><caption>每 100 美元收入流向何處（FY2026Q4）</caption><thead><tr><th>去處</th><th>金額（美元）</th><th>佔比</th><th>讀法</th></tr></thead><tbody><tr><td>營業成本</td><td>13.24</td><td>13.2%</td><td>折舊與材料，重資產裡極低</td></tr><tr><td>營業費用</td><td>6.08</td><td>6.1%</td><td>研發與銷售，環比翻倍</td></tr><tr><td>稅前與稅</td><td>11.16</td><td>11.2%</td><td>有效稅率 13.83%</td></tr><tr><td>稅後淨利</td><td>69.52</td><td>69.5%</td><td>每 100 美元收入留下 69.5 美元</td></tr></tbody></table><div class="note">四項相加 100 美元。有效稅率 = (43,751 − 37,701) ÷ 43,751 = 13.83%。公司幾乎無淨負債，Q4 利息費用可忽略。</div><table class="dt"><caption>產品線結構（公司未披露分部收入，權重暫缺）</caption><thead><tr><th>產品線</th><th>需求驅動</th><th>定價機制</th><th>2026 年狀態</th><th>2027 年能見度</th></tr></thead><tbody><tr><td>HBM</td><td>AI 加速卡頻寬</td><td>長約鎖量鎖價</td><td>供不應求，2027 大部分供應已簽約</td><td>高</td></tr><tr><td>標準 DRAM</td><td>伺服器出貨與換機週期</td><td>季度合約 + 現貨</td><td>被 HBM 擠佔產能，現貨同比近 +800%</td><td>低</td></tr><tr><td>NAND</td><td>SSD 與企業級儲存</td><td>以現貨為主</td><td>跟隨漲價，彈性最大</td><td>低</td></tr></tbody></table><div class="note">公司未在本批資料中給出 HBM、DRAM、NAND 的分部收入與佔比，故不填權重。定價機制與 2026 年狀態依據公司電話會議口徑與媒體對現貨價的報導。</div><div class="section"><div class="section-title">第一層 收入：環比在減速，同比在加速</div><p class='txt'>四個季度的營收是 136.43、238.60、414.56、542.29 億美元。環比依次 +74.9%、+73.8%、+30.8%。<b>Q4 環比掉到 30.8%，比 Q3 的一半還低，這是四季裡第一次明顯減速。</b></p><p class='txt'>同比方向完全相反。Q1 +56.65%、Q2 +196.29%、Q3 +345.72%、Q4 +379.27%，一路加速。<b>兩個數不矛盾，因為同比的分母是一年前的低基期，環比的分母是上一個季度。</b>週期股到了中後段，同比會越來越好看，環比會越來越難看，這是數學必然。</p><p class='txt'>所以讀這份財報的第一條紀律，不要用同比判斷趨勢。Q4 環比 30.8% 年化是 3.9 倍，絕對水準還是極高，但趨勢方向已經明確，<b>從翻倍成長掉到三成成長，這是拐點的第一個腳印，雖然離真正的下滑還有一個季度到兩個季度。</b></p></div><div class="section"><div class="section-title">第二層 毛利：增量毛利率 93.9%</div><p class='txt'>營業成本四個季度是 59.97、61.05、64.00、71.82 億美元，累計漲 19.8%。同期營收漲 297.4%。<b>成本幾乎是一條平線，收入是一條陡線，兩條線之間的空間全部是毛利。</b></p><p class='txt'>算增量更清楚。Q3 到 Q4，營收多 127.73 億，毛利多 119.91 億，增量毛利率 93.9%。<b>這意味著新增的每一塊收入裡，只有 6 美分是成本，94 美分是毛利。</b>這個數在製造業裡幾乎見不到，它只有一個解釋，漲價。</p><p class='txt'>漲價的幅度可以從現貨價側面看。DRAM 現貨 2026 年內同比漲幅接近 800%（媒體口徑）。<b>公司的合約價跟不上現貨，所以毛利率還有往上走的空間，Q4 的 86.8% 可能不是這一輪的最高點。</b>但這也是最有風險的地方，合約價追上現貨的那一天，就是毛利率見頂的那一天。</p><p class='txt'>成本端還有一個隱藏變數，折舊。新產能投產就開始計提，折舊是固定的，不管產能用不用。現在成本低是因為老產能已經折完，新產能還沒投產。<b>2027 年下半年新廠投產，折舊會重新把成本線抬起來，那時候即使價格不掉，毛利率也會掉。</b></p></div><div class="section"><div class="section-title">第三層 費用與利潤：Q4 費用環比翻倍，唯一異常項</div><p class='txt'>費用四個季度是 15.10、16.20、17.38、32.96 億美元。前三個季度幾乎不動，Q4 突然翻倍，環比 +89.6%。<b>這是這份財報裡唯一一個說不通的數。</b></p><p class='txt'>三種解釋。一是研發計提，HBM4 的流片與驗證費用在 Q4 集中確認。二是業績激勵，利潤暴漲觸發高額獎金計提。三是 HBM 擴產的前置費用，包括人員、認證、試產。<b>公司沒有單獨說明，三種都可能，加起來最多影響 16 億美元，相對 542 億營收是 3 個百分點，不改變結論。</b></p><p class='txt'>但成本與費用的方向要記住。營業成本率從 43.96% 降到 13.24%，營業費用率從 11.07% 降到 6.08%，兩個下行都是收入漲出來的，不是省出來的。<b>收入一旦停止增長，費用率會立刻反彈，因為費用的絕對額是剛性的，研發和人員不會因為價格下跌而減少。</b></p><p class='txt'>稅後淨利 377.01 億美元，淨利率 69.52%。有效稅率 13.83%，比美國法定 21% 低，原因是研發抵免與境外低稅率產能。<b>稅率穩定在 13.8% 到 15.2% 之間，四季沒波動，說明淨利裡沒有一次性稅務收益。</b></p></div><div class="section"><div class="section-title">第四層 現金流與資產負債：一半是空白，一半是鐵證</div><p class='txt'>現金流這一層是空白。本批數據沒有現金流量表，營業現金流、資本支出、存貨餘額三個數都缺。<b>這一塊本批底稿沒有收錄，標暫缺，FY2026 年報（10-K）的現金流量表裡可以核對。</b></p><p class='txt'>資產負債這一層是鐵證。每股帳面價值 122.35 美元，乘 11.35 億股，淨資產 1,388.7 億美元。總債務 51.8 億美元，債務權益比 3.7%。<b>一家重資產公司在週期頂保持這個負債結構，是這一輪最值得記的事。</b></p><p class='txt'>淨資產的變化速度也能反推一些東西。FY2026 淨利 849.69 億美元，相對期末淨資產 1,388.7 億是 61.2%。<b>如果分紅和回購很少（派息率 0.81% 支持這個判斷），那麼這一年淨資產增加額接近淨利，明年這個時候帳面價值可能翻倍到 240 美元上下（粗算）。</b></p><p class='txt'>這就是 PB 6.19 倍會自己降下來的原因。股價不動，帳面價值翻倍，PB 就掉到 3.1 倍。<b>所以週期股的 PB 貴不貴，要看的是分母會不會漲，而不是今天的分子。這是這門生意最反直覺的一點。</b></p></div><div class="section"><div class="section-title">補記：三個還沒有答案的問題</div><p class='txt'>第一個，存貨。本批數據沒有存貨餘額，所以無法判斷公司是在去庫存還是建庫存。<b>如果存貨同比增速超過營收增速，說明貨壓在通路裡，下一季的收入會打折。如果存貨增速低於營收，說明供不應求，價格還能撐。</b>這個數在 FY2026 年報裡，是最該先看的一項。</p><p class='txt'>第二個，應收帳款。收入漲 297%，應收不可能不漲。<b>要看的不是絕對額，是週轉天數。天數拉長說明公司在放寬帳期換收入，那是需求轉弱的早期訊號。</b></p><p class='txt'>第三個，資本支出的節奏。<b>2026 年投多少，2027 年計劃投多少，這兩個數決定 2028 年的供給。</b>在毛利率 86.8% 的時候投下的錢，投產時面對的是另一個價格，這是所有記憶體公司的共同命運。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>四層拆完，結論是利潤真實、成色極高、持續性未知。</b>收入環比減速是第一信號，增量毛利率 93.9% 說明利潤全靠漲價，Q4 費用翻倍是唯一的雜音，現金流是唯一的空白。<b>下一個觀察點：FY2027Q1 的環比增速。如果還是 30% 上下，說明長約在托底。如果掉到 10% 以下，拐點確認。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

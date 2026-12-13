@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Industry Funnel — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/11-行业漏斗对比/英伟达-行业漏斗.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/11-行業漏斗對比/輝達-行業漏斗-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261213/11-Industry-Funnel/NVIDIA-Industry Funnel-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Industry Funnel — NVIDIA</h1>
+  <div class="subtitle">NVIDIA (NVDA) | Industry Funnel</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $127.53 (+1.56%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 3.07 trillion (24.07 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 13.7x (forward approximately 8.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261213/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Line up six companies across the AI compute chain and compare them on five metrics — market cap, growth, gross margin, PE and ROE — and the conclusion is counterintuitive. <b>The one growing 103% has the lowest PE at 13.7x, while the one growing 97% trades at 37.7x and the one growing 41% at 22.5x.</b> The market is not miscalculating; it is pricing the credibility of the financials. Of the six, only Nvidia and TSMC are worth continuing to track — one is the cheapest, the other the most stable.</p></div><table class="dt"><caption>AI compute: six-company side-by-side comparison (as of the December 11, 2026 close)</caption><thead><tr><th>Company</th><th>Market cap</th><th>Latest quarterly revenue growth</th><th>Gross margin</th><th>PE(TTM)</th><th>Forward PE</th><th>ROE</th><th>Positioning</th></tr></thead><tbody><tr><td>NVIDIA</td><td>USD 3.07 trillion</td><td>+103.2%</td><td>74.9%</td><td>13.7x</td><td>8.8x</td><td>117.4%</td><td>General-purpose compute and rack-scale systems</td></tr><tr><td>Broadcom</td><td>USD 1.67 trillion</td><td>+96.7%</td><td>74.2%</td><td>37.7x</td><td>17.8x</td><td>46.9%</td><td>Custom ASICs and switch chips</td></tr><tr><td>TSMC</td><td>USD 1.58 trillion</td><td>+41.2%</td><td>65.9%</td><td>22.5x</td><td>16.0x</td><td>41.9%</td><td>Advanced process nodes and CoWoS</td></tr><tr><td>Micron</td><td>USD 858.9 billion</td><td>+379.3%</td><td>80.7%</td><td>10.2x</td><td>4.3x</td><td>88.3%</td><td>HBM and DRAM</td></tr><tr><td>AMD</td><td>USD 696.1 billion</td><td>Data center +97%</td><td>56.0%</td><td>91.1x</td><td>27.9x</td><td>12.0%</td><td>General-purpose GPU challenger</td></tr><tr><td>Oracle</td><td>USD 303 billion</td><td>+29.6%</td><td>64.0%</td><td>15.2x</td><td>11.4x</td><td>41.2%</td><td>Downstream cloud and compute buyers</td></tr></tbody></table><div class="note">Growth rates are the latest reported quarterly revenue year-over-year for each company (NVIDIA FY2027Q3, Broadcom FY2026Q4, TSMC 2026Q3 USD basis +41.2%, Micron FY2026Q4, Oracle FY2027Q1, AMD data center segment +97% while total revenue growth was not available on the same basis). Gross margin, PE and ROE are on a TTM basis from the stockanalysis statistics page, 2026/12/11.</div><div class="section"><div class="section-title">Coarse screening: three elimination criteria</div><p class='txt'>Rule one: any company with a market cap below USD 100 billion is out. The winners of this AI infrastructure cycle have already concentrated among a handful of players; smaller companies cannot capture pricing power and are left with scraps. This rule eliminates all second-tier suppliers and most equipment makers.</p><p class='txt'>Rule two: any company with a PE above 40x and growth below 50% is out. This rule eliminates AMD — 91.1x PE, data center growth of 97% but total revenue growth far below that, and its ecosystem gap has been repeatedly borne out.</p><p class='txt'>Rule three: any company sitting on the downstream buyer side with excessive leverage is out. This rule eliminates Oracle — USD 169.1 billion of debt, negative free cash flow; it is a source of demand in this cycle, not a supplier.</p></div><div class="section"><div class="section-title">The remaining three: Broadcom, TSMC, Micron, Nvidia</div><p class='txt'>Broadcom is a good company: 37.7x PE, 17.8x forward, AI revenue +245% YoY. Its problem is concentration. Custom ASIC customers number only a handful of hyperscalers, and a project delay at any one of them hits its reported results. <b>At 37.7x, you are buying a customer list.</b></p><p class='txt'>Micron is more peculiar. 10.2x PE, 4.3x forward, 80.7% gross margin — it looks the cheapest, but it is a pure cyclical. Cyclical stocks carry their lowest PE at the top, because the market knows this quarter's profit is unsustainable. <b>Buying a cyclical on PE means feeling you got the cheapest price at the most expensive moment.</b></p><p class='txt'>TSMC is the steadiest: 65.9% gross margin, 41.9% ROE, 22.5x PE, growth +41.2%. It is the foundation of the entire chain and no one can route around it; the drawback is a lack of upside torque.</p><p class='txt'>Nvidia is the only one that combines high growth with a low valuation: +103.2% growth, 13.7x PE, 74.9% gross margin. Those three together are a combination none of the other five offer, and the only name on this list worth treating as a core position. That also explains why the market is so harsh on it: it has no peer left, only itself to be measured against.</p></div><div class="section"><div class="section-title">Portfolio level: how to allocate across the six</div><p class='txt'>Without single-choice thinking, only two of the six truly belong in the portfolio. TSMC is the foundation: at 22.5x it is not cheap, but it offers the highest certainty, suitable for a 5% to 6% position. Nvidia is the upside: 13.7x with 103% growth, suitable for 3% to 8%, depending on the 10-Q results.</p><p class='txt'>The other four are not unbuyable, just not buyable now. Broadcom at 37.7x needs its custom ASIC orders to keep beating expectations to hold up. Micron at 10.2x is a cycle-top reading; buying it means betting the cycle runs another year. AMD at 91.1x is a bet on the ecosystem catching up, with a low hit rate. Oracle at 15.2x looks cheap, but USD 169.1 billion of debt sits on top of it.</p><p class='txt'><b>Holding Nvidia and TSMC in the same portfolio makes sense: the former earns multiple repair, the latter earns capacity scarcity. The two are highly correlated, but their drivers differ.</b></p></div><div class="section"><div class="section-title">Why it: three combinations that cannot be replicated</div><p class='txt'>The first combination is a growth-valuation mismatch. Of the six, only this one has growth above 100% while trading below 15x PE. Broadcom's growth is close but its PE is three times higher; Micron's PE is lower but its growth comes from the cycle.</p><p class='txt'>The second combination is gross margin and growth together. A company typically has either high growth with low gross margin (AMD at 56.0%) or high gross margin with low growth (TSMC at 65.9% with 41.2%); rarely both. Nvidia pairs 74.9% with 103.2%, a combination that has not appeared a second time in the past decade.</p><p class='txt'>The third combination is cash and returns. Net cash of USD 59 billion, ROE of 117.4%, sustaining 100% growth without needing cash on hand — there is no second example in semiconductor history. <b>This means its growth requires no further shareholder capital and no creditor faith in a story.</b></p><p class='txt'>Taken together, the 13.7x price is the market's discount on the financials, not on the business.</p><p class='txt'>A longer view makes it clearer. At end-2023 its PE was 65x, 40x in 2025, 28x in early 2026, and 13.7x now. Four step-downs, none driven by falling growth, all driven by fading confidence in how long it can last. <b>The de-rating is not over, but the room left is limited.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><p class='txt'><b>After screening six, only Nvidia and TSMC remain.</b> TSMC is the steadiest, Nvidia the cheapest; the other four each carry hard flaws: Broadcom is too expensive and too concentrated, Micron is a cyclical-peak reading, AMD is short on both valuation and ecosystem, Oracle is a buyer and over-levered. <b>Action: Nvidia as the core-position candidate, pending the 10-Q; TSMC as the reference position — 22.5x PE is not cheap but offers the highest certainty.</b></p></p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/13</div>
+</body>
+</html>

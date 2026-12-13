@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TeamLead 汇总：四个视角的分歧与裁决 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/5-四角色并行分析/英伟达-TeamLead-汇总.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/5-四角色並行分析/輝達-四角色-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/5-Four-Role-Analysis/NVIDIA-Four Roles-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>TeamLead 汇总：四个视角的分歧与裁决 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 共识在生意，分歧在报表</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四个视角跑完，共识比预想的多：生意一流、价格合理、报表存疑。分歧集中在三处：10-Q 延期是流程问题还是内容问题，13.7 倍是错杀还是合理定价，仓位该在报表前建还是报表后建。<b>裁决是报表后建，初始 3% 到 5%，理由是二元风险不能用概率对冲。</b></p></div><table class="dt"><caption>四个视角的分歧与裁决</caption><thead><tr><th>分歧点</th><th>正方</th><th>反方</th><th>裁决</th></tr></thead><tbody><tr><td>10-Q 延期性质</td><td>商业视角：流程问题，季报数已确认</td><td>风险视角：内容问题，附注才是关键</td><td>按内容问题处理，等报表</td></tr><tr><td>13.7 倍是贵还是便宜</td><td>财务视角：现金流不透明，该打折</td><td>行业视角：链条位置值 18 到 20 倍</td><td>中性给 12 倍，目标价 173 美元</td></tr><tr><td>建仓时点</td><td>商业视角：价格已到位，先建底仓</td><td>风险视角：二元事件，等落地</td><td>等 10-Q，落地后一次性建到 5%</td></tr><tr><td>仓位上限</td><td>行业视角：护城河深，可到 10%</td><td>风险视角：单一事件风险，8% 封顶</td><td>8% 封顶</td></tr></tbody></table><div class="note">分歧由四个视角的独立分析汇总，裁决为本报告结论，不代表任何一方。</div><div class="section"><div class="section-title">共识：三个人在同一页上</div><p class='txt'>商业视角说这是看得懂的好生意，92.9% 收入来自数据中心，74.8% 毛利率说明定价权没丢。财务视角说利润表满分，营业利润率升到 66.9%，净现金 590 亿美元。行业视角说链条位置极好，上游三家拿走七成利润，它是中游唯一收租点。</p><p class='txt'>三个视角在三件事上完全一致：生意质量没有争议，价格已经进入合理区间，10-Q 是必须跨过的门槛。<b>这种一致性在四个独立视角里不常见，通常意味着结论本身不难，难的是执行纪律。</b></p></div><div class="section"><div class="section-title">分歧一：10-Q 延期是流程还是内容</div><p class='txt'>商业视角倾向流程问题，理由是 11/17 的季报三条数都落在指引区间内，如果内容有问题，公司没必要先把数发出来。风险视角倾向内容问题，理由是新闻稿只给汇总数，10-Q 要给附注，附注里才有表外承诺、关联方、收入确认细节。董事会调查与出口管制审查两项叠加，说明不是单纯的技术性延误。</p><p class='txt'>裁决按内容问题处理。<b>理由很朴素：如果只是流程，公司会给一个明确的提交日期。没有给日期，说明它自己也不知道什么时候能交。</b></p></div><div class="section"><div class="section-title">分歧二：13.7 倍是错杀还是合理</div><p class='txt'>财务视角认为该打折，因为经营现金流／净利只有 0.40，利润的现金含量低，13.7 倍对这种质量是合理价。行业视角认为该溢价，因为链条位置稀缺，历史上这类公司给 18 到 20 倍不算贵，13.7 倍是明显的错杀。</p><p class='txt'>裁决取中间：中性情景给 12 倍 FY2028 EPS 14.44 美元，目标价 173 美元。<b>12 倍不是拍脑袋，它对应的是“利润可信但现金含量待验证”的定价。</b>如果 10-Q 证明现金流健康，倍数可以上调到 15 倍，目标价 217 美元。如果证明不健康，倍数该降到 9 倍，目标价 130 美元，跟现价差不多。</p></div><div class="section"><div class="section-title">分歧三：报表前建仓还是报表后建仓</div><p class='txt'>商业视角主张先建 2% 底仓，理由是价格已经反映悲观预期，错过成本高。风险视角主张等报表，理由是二元事件里，等待的期权价值大于持有的时间成本。</p><p class='txt'>裁决等报表。算一笔账：等一个季度，如果 10-Q 干净，价格可能已经涨 10%，你少赚 10%。如果不干净，价格可能跌 30%，你少亏 30%。<b>按 50% 对 50% 的概率，等待的期望收益是正的 10%。</b>这道算术题没有争议。</p></div><div class="section"><div class="section-title">裁决与执行方案</div><p class='txt'>最终方案三条。第一，已有仓位不动，不在 127 美元加仓也不在这个位置减。第二，新钱分两步，10-Q 提交且无重述，先建 3%，经营现金流／净利回到 0.6 以上，加到 5% 到 8%。第三，出现重述、减值或审计保留，已有仓位减半，不设价格止损，按事件止损。</p><p class='txt'>观察清单五条：10-Q 提交日期、供应承诺与信用担保余额、前五大客户应收占比、Q4 毛利率、云厂 2027 年资本开支指引。<b>前两条决定能不能买，后三条决定买多少。</b></p><p class='txt'>最后说一句仓位之外的判断。这家公司当前的价格已经把“增长放缓”打进去了，但没有把“报表重述”打进去。前者是概率，后者是事件。<b>概率可以用仓位分散，事件只能用时间规避。</b>这就是为什么四个视角的结论最后落在同一个动作上。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>裁决：持有观察，不追跌，等 10-Q 再决定加仓。</b>四个视角在生意与价格上没有分歧，分歧全在报表可信度。按内容问题处理，中性目标价 173 美元（12 倍 FY2028 EPS 14.44 美元）。<b>执行：已有仓位不动，新钱等 10-Q，落地后 3% 起，现金流验证后加到 5% 至 8%，出现重述直接清零。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

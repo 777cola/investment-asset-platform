@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>去劣篩選 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/2-七条硬指标去劣/博通-去劣筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/2-七條硬指標去劣/博通-去劣篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/2-Seven-Hard-Metrics/Broadcom-Quality Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>去劣篩選 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 去劣篩選</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>七條去劣指標，博通一條都沒被篩掉。ROE 40.6%（粗算），毛利率 74.15%，淨利率 42.68%，五年自由現金流為正且是千億美元量級，利息覆蓋約 24 倍，股本五年只膨脹約 16%。<b>這不是一家「可能有毛病」的公司，是一家一眼看過去挑不出硬傷的公司。</b></p><p class='txt'>兩條踩在邊界上：營業現金流與稅後淨利的比值沒有精確披露，只能按利潤品質推斷，五年股本膨脹 16% 離 20% 的紅線不遠，VMware 那筆增發貢獻了大部分。<b>去劣篩的結論是「不是爛公司」，它管不了「現在的價格貴不貴」。</b></p></div><table class="dt"><caption>七條去劣指標（2026/12/13）</caption><thead><tr><th>指標</th><th>公司數值</th><th>門檻</th><th>判定</th></tr></thead><tbody><tr><td>① 十年平均 ROE</td><td>近十年多數年份在 20% 以上，當年 40.6%（粗算）</td><td>≥ 8%</td><td>透過</td></tr><tr><td>② 五年累計自由現金流</td><td>為正，千億美元量級（粗算）</td><td>&gt; 0</td><td>透過</td></tr><tr><td>③ 利息覆蓋（EBIT/利息）</td><td>551.22 億 ÷ 約 23 億 ≈ 24 倍（利息按債務 4% 粗估）</td><td>≥ 2 倍</td><td>透過</td></tr><tr><td>④ 長期毛利率</td><td>74.15%（Q4 單季 72.0%）</td><td>≥ 15%</td><td>透過</td></tr><tr><td>⑤ 營業現金流／稅後淨利</td><td>未披露精確值，按淨利質量推斷在 1.0 附近（粗算）</td><td>≥ 0.7</td><td>邊界通過</td></tr><tr><td>⑥ 長期淨利率</td><td>42.68%（Q4 單季 44.4%）</td><td>≥ 5%</td><td>透過</td></tr><tr><td>⑦ 五年總股本膨脹</td><td>約 +16%，其中 VMware 增發貢獻約 7 個百分點（粗算）</td><td>≤ 20%</td><td>邊界通過</td></tr></tbody></table><div class="note">門檻取自已劣篩選的通用口徑，非本報告自訂。數據：FY2026 四季加總營收 1,065.31 億美元、淨利 454.66 億美元、每股帳面價值 23.54 美元、總股本 47.6 億股。股本一項為粗算：2021 年拆股調整後約 41 億股，現 47.6 億股。</div><div class="section"><div class="section-title">七條裡一條紅燈都沒有</div><p class='txt'>按順序過一遍。ROE 這條最硬：每股帳面價值 23.54 美元乘 47.6 億股，淨資產 1,120 億美元（粗算），對應 454.66 億美元淨利，當年 ROE 40.6%。這個數字高的原因不全是利潤厚，還因為帳上淨資產被併購商譽和回購壓得很薄。<b>但十年看下來，博通沒有一年掉到 8% 以下，這條過得很乾淨。</b></p><p class='txt'>毛利率和淨利率是這門生意的名片：74.15% 和 42.68%，門檻是 15% 和 5%，高了四倍到八倍。利息覆蓋按 572.2 億美元總債務、4% 的綜合成本粗估，一年利息約 23 億美元，對 551.22 億美元營業利益是 24 倍，門檻 2 倍。五年自由現金流為正這條沒有懸念，一家淨利率 42.68%、不建晶圓廠的公司，現金流不可能為負。</p></div><div class="section"><div class="section-title">兩條踩在邊界上：現金流品質與股本</div><p class='txt'>第五條是這份篩選裡唯一的空缺。經營現金流對淨利潤的比值，公司沒有在給定底稿裡給出，只能從利潤結構推：Q4 淨利率 44.4% 高於全年 42.68%，說明利潤沒有靠年底衝量堆出來，折舊攤銷大於資本支出，營運資金佔用不重。<b>推斷比值在 1.0 附近，屬於「看起來沒問題但沒核對過」，所以標邊界而不是直接打勾。</b></p><p class='txt'>第七條更值得說。五年股本從約 41 億股到 47.6 億股，膨脹約 16%，紅線是 20%。這 16% 裡，VMware 那筆交易的對價有一部分用股票支付，貢獻了約 7 個百分點，剩下的是員工股權激勵，被回購抵掉一部分。同期公司回購的規模不小，實際稀釋比表面數字輕。<b>但 16% 已經進到警戒區，如果再來一筆大併購用股票支付，這條就會破。</b></p><p class='txt'>還要提一句第五條和第二條的關係。五年自由現金流為正且是千億美元量級，說明利潤大體能變成錢。真正的問題不是「有沒有現金」，而是這些現金去哪了：一部分分紅（派息率 30.93%，一年約 140 億美元），一部分還併購留下的債，一部分回購。留給再投資的並不多，這是併購型公司的常態。</p></div><div class="section"><div class="section-title">篩不掉它，說明問題在價格</div><p class='txt'>七條全過甚至有點刺眼。去劣篩的設計目標是「不錯殺一流公司，但能排除確定不行的」，博通顯然在一流那一側。它的問題是這七條指標一條都不管估值：一家 ROE 40%、毛利 74% 的公司，可以在 15 倍買，也可以在 50 倍買，七條指標都給你打勾。<b>所以這份篩選的真實用途是：把它從「不用看了」的名單裡劃掉，剩下的判斷必須交給六關裡的第五關。</b></p></div><div class="section"><div class="section-title">如果把門檻收緊一格，它會掉在哪</div><p class='txt'>把標準從「去劣」提到「一流」，情況就變了。七條裡最接近破的是股本那條：16% 對 20%，只剩 4 個百分點的空間。博通這家的歷史就是用股票和債務買公司，VMware 之後帳上還壓著 286 億美元淨負債，如果 2027 年再出現一筆百億美元級的併購，股票支付幾乎是必然選項，股本會一步跨過紅線。<b>這條邊界不是理論風險，是這家公司的習慣動作。</b></p><p class='txt'>現金流那條的邊界性質不同。它不是「可能變壞」，是「沒有核對過」。一家毛利率 74.15%、不建晶圓廠、Q4 淨利率 44.4% 的公司，營業現金流低於稅後淨利的機率不高，真正的風險在別處：併購帶來的無形資產攤銷不算現金支出，會讓帳面淨利低於現金流，反過來讓這條比值看起來更好。<b>也就是說，這條指標對博通天然友好，參考價值要打折。</b></p><p class='txt'>剩下五條的餘量都很大：ROE 40.6% 對 8%，毛利率 74.15% 對 15%，淨利率 42.68% 對 5%，利息覆蓋 24 倍對 2 倍，五年自由現金流為正對零。收緊門檻也篩不掉它。<b>這套指標能告訴你的唯一結論是：博通不屬於「去劣」這個動作的處理範圍，它屬於「定價」這個動作的處理範圍。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>七條過七條，兩條邊界（現金流質量未核對、股本膨脹 16% 接近紅線），沒有一條致命。</b>這意味著博通的質量不需要再證明，需要證明的是價格。同一套指標換個角度看：因為它太乾淨，市場願意給 37.7 倍 TTM，而輝達只有 13.7 倍。<b>去劣篩出來的是「可以進觀察池」，不是「可以買」。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

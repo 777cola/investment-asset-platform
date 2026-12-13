@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>产业链全景 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/9-云计算/甲骨文-产业链全景.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/9-雲端運算/甲骨文-產業鏈全景-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/9-Cloud-computing/Oracle-Industry Chain-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>产业链全景 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 产业链全景</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>AI 基建这条链条上，钱集中在两头，一头是 GPU 和 HBM，一头是模型和应用。中间的云基础设施和建设环节，投入最大、毛利最薄、周期最长。<b>Oracle 站在中间偏下的位置，干的是最重的活。</b>它用数据库的现金流去补贴 OCI，短期换来增速，长期要看能不能爬到链条上游。上游被卡、下游被压、中间被资本开支卡住，三个方向都没有定价权。投资这只股票，赌的是数据库的现金流能撑多久。</p></div><table class="dt"><caption>AI 基建链条的价值分布</caption><thead><tr><th>环节</th><th>代表公司</th><th>毛利率量级</th><th>议价能力</th><th>Oracle 是否在场</th></tr></thead><tbody><tr><td>GPU / ASIC</td><td>英伟达、AMD、博通、各大厂自研</td><td>60% 至 75%</td><td>极强，产能决定分配</td><td>否，是买方</td></tr><tr><td>HBM / 存储</td><td>SK 海力士、三星、美光</td><td>35% 至 55%</td><td>强，供不应求</td><td>否</td></tr><tr><td>光模块 / 网络</td><td>中际旭创、Coherent、Arista</td><td>25% 至 40%</td><td>中偏强</td><td>否</td></tr><tr><td>服务器代工</td><td>鸿海、戴尔、超微</td><td>5% 至 12%</td><td>弱</td><td>否，是买方</td></tr><tr><td>电力设备 / 变压器</td><td>施耐德、伊顿、日立能源</td><td>25% 至 35%</td><td>强，交期长</td><td>否，是买方</td></tr><tr><td>数据中心建设</td><td>Bechtel 等工程商、REITs</td><td>10% 至 20%</td><td>中</td><td>部分自建</td></tr><tr><td>云基础设施</td><td>AWS、Azure、谷歌云、OCI、CoreWeave</td><td>30% 至 45%</td><td>中，规模决定成本</td><td>是，核心战场</td></tr><tr><td>数据库 / 中间件</td><td>Oracle、SAP、微软</td><td>65% 至 80%</td><td>极强，迁移成本高</td><td>是，现金牛</td></tr><tr><td>模型 / 应用</td><td>OpenAI、Anthropic、企业软件</td><td>分化极大</td><td>看产品</td><td>否，是客户</td></tr></tbody></table><div class="note">毛利率为行业量级区间，非单家公司精确值。Oracle 在场判断按业务归属，不按法人实体。</div><div class="section"><div class="section-title">上游：钱在这里，Oracle 是买方</div><p class='txt'>链条最上游是 GPU 和 HBM。英伟达的毛利率 60% 到 75%，SK 海力士的 HBM 毛利 50% 上下，这两家拿走了 AI 基建增量价值的一大半。原因是供给稀缺，产能排期决定分配，买方没有议价权。</p><p class='txt'>Oracle 在这个位置是纯买方。它要建 OCI 的 AI 集群，就得按英伟达的排期拿卡，按市价买 HBM，按交期等变压器。<b>它没有能力把成本转嫁出去，因为下游客户按小时比价。</b>这一头一尾的挤压，就是 OCI 毛利率上不去的原因。</p><p class='txt'>再往下一点是光模块和网络设备，毛利率 25% 到 40%，议价能力中等偏强。这一层 Oracle 也是买方，但金额占比小，影响不大。</p></div><div class="section"><div class="section-title">中游：Oracle 的位置，投入最大的一段</div><p class='txt'>中游是云基础设施，也是这条链上资本最密集的一段。建一座千兆瓦级园区，投入在百亿美元量级，建设周期两到三年，收入按合同分五到十年确认。这一段的特点是，先花钱，后收钱，中间靠融资撑。</p><p class='txt'>参与者分两类。一类是 AWS、Azure、谷歌云，用自己的现金流建，规模大、单位成本低。一类是 OCI 和 CoreWeave，靠合同融资建，规模小、单位成本高。<b>两类玩家在同一个市场上报价，前者的成本线是后者的七折，这就是价格战的底气。</b></p><p class='txt'>Oracle 的特殊之处是它同时在上游有一块高毛利的数据库业务。这块业务一年贡献几百亿现金流，被拿来补贴 OCI。这是它的优势，也是它的风险，因为补贴的钱不是无限的，而 OCI 的资本开支是无限的。</p></div><div class="section"><div class="section-title">下游：客户在变，从企业变成实验室</div><p class='txt'>传统云计算的客户是企业，需求稳定，付款准时，合同一年一签。AI 云的客户是模型公司和算力租赁商，需求爆发式，付款取决于融资，合同三到五年。</p><p class='txt'>这个变化对 Oracle 是双刃剑。好处是订单大，一签就是几十亿，收入曲线陡。坏处是集中度高，一家客户出问题，整条曲线断。<b>传统企业客户不会一夜之间消失，AI 实验室会。</b></p><p class='txt'>下游再往下是模型与应用，这一层毛利分化极大，OpenAI 一类公司还在亏损，靠融资活着。整个链条的现金流，最终要由这一层的收入来还。这一层不赚钱，上面所有的投入都是悬空的。</p></div><div class="section"><div class="section-title">周期位置：建设高峰的中后段</div><p class='txt'>按铁路、电网、光纤三轮基建周期的经验，现在相当于铺轨阶段的中后段。特征是资本开支的绝对额还在涨，增速开始放缓，融资条件从宽松转向挑剔，参与者的资产负债表开始分化。</p><p class='txt'>这个阶段的市场表现有规律。龙头先跌，因为预期最满。二线后跌，因为订单还在。等到资本开支见顶的信号明确，全行业一起跌，然后现金流好的先反弹。<b>Oracle 现在处在「订单还在、融资变贵」的夹层里。</b></p><p class='txt'>这个夹层能持续多久，取决于两个变量。一是 AI 应用的收入什么时候起来，二是利率什么时候往下走。前者决定需求的天花板，后者决定融资的成本。两个都不在 Oracle 手里。</p></div><div class="section"><div class="section-title">补一段：一条链上的钱怎么分</div><p class='txt'>把一条链上的钱粗算一遍有助于理解。一座千兆瓦级 AI 园区，总投资约 300 到 400 亿美元（行业量级粗算），其中 GPU 与网络占一半以上，电力与土建占三成，服务器与存储占两成。这笔钱一次性付给上游，收入要靠五到十年的算力租金慢慢收回来。<b>上游拿走的是现金，中游拿到的是一张长期合同，两者的确定性完全不同。</b></p><p class='txt'>这也解释了为什么英伟达的市盈率能给到三十倍以上，而 OCI 这类业务只能给十几倍。市场不是不给增长定价，是不给「先垫钱后收钱」的增长定价。<b>现金流的方向决定估值的方向，这条规律在每一轮基建周期里都成立。</b></p></div><div class="section"><div class="section-title">价格与估值的对照</div><p class='txt'>把估值放进来对照就更清楚。股价 97.18 美元、市值 3,029.8 亿美元，这个价格大致等于「数据库按软件给 20 倍、OCI 按基建给 10 倍」的加权结果。市场没有把 OCI 当云看，也没有把数据库当老古董甩卖。<b>要赚超额收益，得赌这个权重会变。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>产业链判断：Oracle 站在中游，赚的是规模钱不是稀缺钱。</b>上游被 GPU 和 HBM 卡着，下游被客户集中度卡着，中间被资本开支卡着。三个方向都没有定价权。<b>唯一的例外是数据库那块，那是真正的稀缺资产。</b>投资这只股票，本质是赌数据库的现金流能撑到 OCI 变成规模生意的那一天。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

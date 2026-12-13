@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商業分析（段永平視角） — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/5-四角色并行分析/博通-商业分析-段永平.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/5-四角色並行分析/博通-四角色-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/5-Four-Role-Analysis/Broadcom-Four Roles-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>商業分析（段永平視角） — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 誰付錢、為什麼付、能付多久</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>這門生意的本質是賣「把想法變成矽晶片的能力」。客戶有模型、有需求、有錢，但沒有耐心養一支三千人的後端設計團隊，於是把最難的那一段外包給博通。<b>博通賣的是時間，客戶買的是「晚兩年上線」這件事的替代品。</b>這門生意成立的前提是客戶自己幹不了，而不只是幹得貴。</p></div><table class="dt"><caption>錢從哪來（FY2026Q4）</caption><thead><tr><th>客戶類型</th><th>收入</th><th>同比</th><th>付款能力</th></tr></thead><tbody><tr><td>AI 客製化晶片（雲端業者與模型公司）</td><td>223 億美元</td><td>+245%</td><td>強，現金充沛，資本支出在擴張</td></tr><tr><td>非 AI 半導體與基礎設施軟體</td><td>131.42 億美元</td><td>+13.8%</td><td>強，訂閱制，續費穩定</td></tr><tr><td>合計</td><td>354.42 億美元</td><td>+96.7%</td><td>—</td></tr></tbody></table><div class="note">非 AI 為反推：354.42 − 223。同比為反推基數計算。</div><div class="section"><div class="section-title">誰付錢：兩個客戶撐起六成收入</div><p class='txt'>FY2026Q4 的 354.42 億美元裡，223 億來自 AI 客製化晶片，占 62.9%。這 223 億不是賣給一百個客戶的，據公開報導，主要來自谷歌的 TPU 系列、Meta 的 MTIA 專案，以及字節等中國客戶。少數幾個客戶貢獻了六成以上的收入，這是這門生意最基本的事實。</p><p class='txt'>這些客戶的共同點很清楚：市值幾千億美元到幾萬億美元，一年的資本支出比博通全年的營收還大，採購部門比博通的銷售部門強勢。它們不是被迫付錢，是主動選擇了「買」而不是「自己做全部」。<b>所以這層關係是合作，不是依附，但天平往客戶那邊斜。</b></p><p class='txt'>非 AI 那 131.42 億的結構不一樣。裡面是基礎設施軟體（VMware、CA、Symantec 的訂閱）加老半導體業務（無線連接、儲存控制器、工業晶片）。這部分客戶分散、單價低、續費穩定，是現金牛，但只漲了 13.8%。<b>兩條腿，一條在跑，一條在走，跑的那條占了六成。</b></p></div><div class="section"><div class="section-title">為什麼付：省的不是錢，是時間</div><p class='txt'>客戶算的帳不是「博通報價比自己做便宜」，是「自己做要晚兩年」。一顆 3 奈米 ASIC 從定義到量產 18 到 24 個月，中間要過架構定義、RTL 設計、實體實現、流片、封測、良率爬坡。這串流程裡任何一環出錯，就是三個月的延誤。</p><p class='txt'>在 AI 這場競賽裡，晚 18 個月意味著模型落後一代，落後一代意味著客戶流失。<b>所以客戶付的不是設計費，是保險費。這也是為什麼博通能在 74.15% 的毛利率上待二十年，客戶不是不知道它貴，是知道換它更貴。</b></p><p class='txt'>還有一層：博通的 IP 複用。同一個 SerDes 模組用在十個客戶的專案上，研發成本被攤薄十次，客戶拿到的是「別人已經驗證過的方案」。客戶自己從零做，同樣的模組要花十倍的工程師時間。<b>規模效應在這裡不是成本優勢，是時間優勢，而時間正是客戶最缺的東西。</b></p></div><div class="section"><div class="section-title">能付多久：客戶長大那天</div><p class='txt'>這門生意的天花板不在需求，在客戶的成熟度。今天谷歌、Meta 的自研團隊已經能主導架構定義，把後端實現交給博通。五年後它們可能連後端也能做，到那天博通的價值就從「幫你做」變成「幫你做最難的一段」。<b>價值量還在，毛利率會下來，從 74% 到 60% 是正常演化。</b></p><p class='txt'>另一個變數是第二供應商。客戶為了壓價，通常會在第二代產品引入備份供應商。Marvell 一直在等這個機會，它接小專案、報低價，等的就是客戶說「下一顆你也來做一部分」。<b>分單一旦發生，博通的報價權就沒了，剩下的只是成本加成。</b></p><p class='txt'>所以「能付多久」的答案分兩段。三到五年內，客戶還離不開它，因為最難的 SerDes 與先進封裝只有兩家能做。五到十年，客戶的自研能力會長到能分單，博通從獨家變成兩家之一。<b>這個時間表決定了估值該給 26 倍還是 35 倍，不是決定要不要持有。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>好生意，付款方強勢，時間窗口五到十年。</b>223 億美元的 AI 收入來自少數幾個兆元市值的客戶，它們付錢是因為博通能省下 18 到 24 個月，不是因為便宜。<b>這個理由在五到十年內有效，之後客戶會長大到能分單。給 26 倍而不是 37 倍，扣的就是這段窗口之後的毛利率下移。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

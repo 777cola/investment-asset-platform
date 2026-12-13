@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财务验证 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/3-财务数据交叉验证/甲骨文-财务验证.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/3-財務數據交叉驗證/甲骨文-財務驗證-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/3-Financial-Cross-Check/Oracle-Financial Check-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财务验证 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 财务验证</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>把七个关键数字用两条独立路径各算一遍，六个偏差在 0.1% 以内，可以放心用。唯一对不上的是 TTM 市盈率：行情端 15.24 倍反推净利 199.0 亿美元，四个已披露季度合计只有 187.4 亿，差 6.1%。<b>差异不伤结论，但必须写清楚用哪个口径。</b>本报告统一用 15.2 倍引用行情口径，净利用四季合计，推算类指标一律标注反推或粗算。分部收入这一块仍然缺失，是下一个要补的洞。口径已经定稿，四条规则写在正文里，读数字之前先读口径。</p></div><table class="dt"><caption>双源对照（同一数字两条路径）</caption><thead><tr><th>指标</th><th>路径 A</th><th>路径 B</th><th>偏差</th><th>处理</th></tr></thead><tbody><tr><td>FY2027Q1 营收</td><td>公司披露 193.45 亿美元</td><td>同比 +29.61% 反推上年同期 149.26 亿</td><td>—</td><td>采用 193.45 亿</td></tr><tr><td>FY2027Q1 毛利率</td><td>公司口径 60.0%</td><td>11,612 ÷ 19,345 = 60.03%</td><td>+0.03 个百分点</td><td>采用 60.0%</td></tr><tr><td>FY2027Q1 净利率</td><td>公司口径 24.2%</td><td>4,679 ÷ 19,345 = 24.19%</td><td>+0.01 个百分点</td><td>采用 24.2%</td></tr><tr><td>FY2027Q1 营业利润率</td><td>6,893 ÷ 19,345 = 35.63%</td><td>TTM 口径 34.27%</td><td>+1.36 个百分点</td><td>单季用 35.6%，TTM 用 34.27%，不混用</td></tr><tr><td>TTM 净利</td><td>四季合计 187.36 亿美元</td><td>PE 15.24 倍反推 198.8 亿</td><td>-6.1%</td><td>两口径并列，正文注明</td></tr><tr><td>总股本</td><td>给定 31.2 亿股</td><td>3,029.8 亿 ÷ 97.18 = 31.18 亿</td><td>-0.06%</td><td>采用 31.2 亿</td></tr><tr><td>净负债</td><td>给定 1,320 亿美元</td><td>1,691.4 减 370.8 = 1,320.6 亿</td><td>+0.05%</td><td>采用 1,320.6 亿</td></tr></tbody></table><div class="note">路径 A 为披露值或行情端值，路径 B 为四则运算反算。偏差按绝对值计算，单位除注明外为百分比。</div><div class="section"><div class="section-title">六个对得上的：结构自洽</div><p class='txt'>营收这一条最稳。193.45 亿除以 1.2961 得 149.26 亿，是上年同期数，这个反推值和公司披露的增速完全咬合，说明 29.61% 不是约数。毛利率 11,612 ÷ 19,345 = 60.03%，和公司给的 60.0% 差 3 个基点，属于四舍五入。净利率同理，4,679 ÷ 19,345 得 24.19%。</p><p class='txt'>股本和市值这一组也对得上。3,029.8 亿市值除以 97.18 美元收盘价，得 31.177 亿股，取一位小数是 31.2 亿股，反过来乘回去是 3,032.0 亿，和给定市值差 2.2 亿，0.07%。这个级别的差来自股本取整，不影响每股指标。</p><p class='txt'>净负债同理，1,691.4 减 370.8 等于 1,320.6 亿，给定口径写 1,320 亿，四舍五入一致。</p></div><div class="section"><div class="section-title">对不上的那一个：PE 口径差 6%</div><p class='txt'>四个已披露季度净利相加，4,679 + 4,223 + 3,699 + 6,135 = 18,736 百万美元，也就是 187.36 亿。用 3,029.8 亿市值去除，得 16.17 倍。行情端给的 15.24 倍对应净利 198.8 亿，比四季合计多 11.4 亿，差 6.1%。</p><p class='txt'>差的来源有两个可能。一是 TTM 窗口不同，数据商可能用了含 FY2026Q1 的四个季度，而 FY2026Q1 的数字本报告没有取得。二是 FY2026Q2 有一笔 9.97 亿的非经营性收益（净利 61.35 亿高于营业利润 51.38 亿），不同数据商对这笔收益的处理方式不一致。<b>两个原因都不改变判断，但会改变「贵不贵」的小数点。</b></p><p class='txt'>处理办法：正文引用 PE 时写 15.2 倍并标注行情端口径，做估值推算时用已披露四季合计的 187.36 亿，所有反推值都写明「反推」。<b>不把两个口径混着用，是这份报告最基本的纪律。</b></p><p class='txt'>再看一个能自查的交叉点。TTM 营业利润率 34.27% 乘以 TTM 营收 717.77 亿，得营业利润 246.0 亿。四个季度营业利润相加是 68.93 + 69.45 + 56.17 + 51.38 = 245.93 亿。两个路径差 0.07 亿，0.03%。<b>这说明 34.27% 这个 TTM 比率是从这四个季度算出来的，不是另一套数据。</b>同理，TTM 毛利率 63.96% 对应的毛利 459.1 亿，四个季度毛利相加 11,612 + 12,513 + 11,098 + 10,684 = 459.07 亿，吻合。这种「比率乘回去等于绝对额」的检验，比看两个来源的文字描述可靠得多。</p></div><div class="section"><div class="section-title">口径定稿：这份报告用哪套数</div><p class='txt'>最终口径四条。一，营收与利润用公司披露的季度值，不做调整。二，TTM 指标用四个已披露季度合计，营收 717.77 亿、净利 187.36 亿、营业利润 246.0 亿。三，PE 引用行情端 15.24 倍与前瞻 11.40 倍，标注来源。四，任何由比率反推的绝对值（EPS、利息、分红、EBITDA）都写「反推」或「粗算」，不进入主表。</p><p class='txt'>还有一条没解决：分部收入。数据库、OCI、应用三块的季度收入，本报告没有取得可核对的数字，所有涉及分部的表述都停在定性层面，标注暂未披露。这一条会直接影响对毛利率趋势的判断，属于下一份报告必须补上的缺口。</p><p class='txt'>最后补一条时间口径。所有季度数字对应的是财季，不是自然季。FY2027Q1 覆盖 2026 年 6 月到 8 月，9 月披露。FY2027Q2 覆盖 9 月到 11 月，报告日前尚未披露，本报告未纳入。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>七个数字，六个吻合，一个差 6.1%。</b>差异来自 TTM 窗口与一次性收益，不影响结论方向，影响的是估值的小数位。<b>报告采用双口径并列：引用 PE 用 15.2 倍，算净利用 187.36 亿，反推值全部标注。</b>下一步要补的是分部收入，缺了它，毛利率下行的归因只能停在推断。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

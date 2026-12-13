@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Financial Check — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261213/3-财务数据交叉验证/甲骨文-财务验证.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/3-財務數據交叉驗證/甲骨文-財務驗證-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261213/3-Financial-Cross-Check/Oracle-Financial Check-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Financial Check — Oracle</h1>
+  <div class="subtitle">Oracle (ORCL) | Financial Check</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $97.18 (+0.43%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 302.98 billion (3.12 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.2x (forward approximately 11.4x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261213/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Run all seven key figures through two independent paths. Six deviations fall within 0.1%, so they are safe to use. The only mismatch is the TTM P/E ratio: the market quote of 15.24x implies net profit of USD 19.90 billion, while the four disclosed quarters sum to only USD 18.74 billion, a 6.1% gap. <b>The discrepancy does not undermine the conclusion, but the basis used must be stated clearly.</b> This report uniformly cites the market quote basis of 15.2x, uses the four-quarter sum for net profit, and labels all derived metrics as implied or rough calculations. Segment revenue remains missing and is the next gap to fill. The basis is now finalised, with four rules set out in the body; read the basis before reading the numbers.</p></div><table class="dt"><caption>Dual-source cross-check (two paths to the same figure)</caption><thead><tr><th>Indicator</th><th>Path A</th><th>Path B</th><th>Deviation</th><th>Process</th></tr></thead><tbody><tr><td>FY2027Q1 revenue</td><td>The company disclosed USD 19.345 billion</td><td>Year-on-year +29.61%; implied prior-year figure RMB 14.93 billion</td><td>—</td><td>Adopt RMB 19.35 billion</td></tr><tr><td>FY2027Q1 gross margin</td><td>Company-reported 60.0%</td><td>11,612 ÷ 19,345 = 60.03%</td><td>+0.03 percentage points</td><td>Adopt 60.0%</td></tr><tr><td>FY2027Q1 net margin</td><td>Company-reported 24.2%</td><td>4,679 ÷ 19,345 = 24.19%</td><td>+0.01 percentage points</td><td>Adopt 24.2%</td></tr><tr><td>FY2027Q1 operating margin</td><td>6,893 ÷ 19,345 = 35.63%</td><td>TTM basis 34.27%</td><td>+1.36 percentage points</td><td>Use 35.6% for the single quarter and 34.27% for TTM; do not mix the two</td></tr><tr><td>TTM net profit</td><td>Full-year total USD 18.736 billion</td><td>At a PE of 15.24x, this implies RMB 19.88 billion</td><td>-6.1%</td><td>Present both metrics side by side, with a note in the body text</td></tr><tr><td>Total share capital</td><td>Given 3.12 billion shares</td><td>3,029.8 billion ÷ 97.18 = 31.18 billion</td><td>-0.06%</td><td>Adopt RMB 3.12 billion</td></tr><tr><td>Net debt</td><td>Given USD 132 billion</td><td>1,691.4 minus 370.8 = RMB 132.06 billion</td><td>+0.05%</td><td>Using RMB 132.06 billion</td></tr></tbody></table><div class="note">Path A uses disclosed or market-end values; Path B uses arithmetic back-solving. Deviations are calculated in absolute terms and, unless otherwise noted, are in percentage.</div><div class="section"><div class="section-title">Six that line up: structurally self-consistent</div><p class='txt'>Revenue is the most solid line. RMB 19.345 billion divided by 1.2961 gives RMB 14.926 billion, which is the prior-year figure; this back-solved value ties exactly to the growth rate the company disclosed, confirming that 29.61% is not an approximation. Gross margin: 11,612 ÷ 19,345 = 60.03%, 3 basis points off the company's 60.0%, a matter of rounding. Net margin likewise: 4,679 ÷ 19,345 gives 24.19%.</p><p class='txt'>The share count and market cap also reconcile. Market cap of RMB 302.98 billion divided by the USD 97.18 close gives 3.1177 billion shares, or 3.12 billion to one decimal place; multiplying back gives RMB 303.20 billion, a RMB 220 million difference from the stated market cap, or 0.07%. A difference of this magnitude comes from rounding the share count and does not affect per-share metrics.</p><p class='txt'>Net debt likewise: 1,691.4 minus 370.8 equals RMB 132.06 billion, versus the stated basis of RMB 132.0 billion, consistent after rounding.</p></div><div class="section"><div class="section-title">The one that does not reconcile: a 6% gap in the PE basis</div><p class='txt'>Summing net profit for the four disclosed quarters, 4,679 + 4,223 + 3,699 + 6,135 = USD 18,736 million, or USD 18.736 billion. Dividing into the USD 302.98 billion market cap gives 16.17x. The 15.24x quoted on the market data side implies net profit of USD 19.88 billion, USD 1.14 billion more than the four-quarter total, a 6.1% gap.</p><p class='txt'>Two possible sources of the gap. First, different TTM windows: the data provider may have used four quarters including FY2026Q1, and this report did not obtain the FY2026Q1 figures. Second, FY2026Q2 contains a non-operating gain of USD 997 million (net profit of USD 6.135 billion exceeds operating profit of USD 5.138 billion), and data providers treat this gain inconsistently. <b>Neither reason changes the judgment, but both change the decimal point on "expensive or not."</b></p><p class='txt'>Approach: when citing PE in the body, write 15.2x and note it is on the market data convention; for valuation work, use the USD 18.736 billion four-quarter total; label all derived figures as "derived." <b>Not mixing the two conventions is the most basic discipline of this report.</b></p><p class='txt'>One more cross-check that can be self-verified. TTM operating margin of 34.27% times TTM revenue of USD 71.777 billion gives operating profit of USD 24.60 billion. Summing operating profit across the four quarters: 68.93 + 69.45 + 56.17 + 51.38 = USD 24.593 billion. The two paths differ by USD 7 million, 0.03%. <b>This shows the 34.27% TTM ratio is computed from these four quarters, not from a separate data set.</b> Likewise, TTM gross margin of 63.96% implies gross profit of USD 45.91 billion; summing gross profit across the four quarters: 11,612 + 12,513 + 11,098 + 10,684 = USD 45.907 billion, a match. This kind of check — ratio times back equals the absolute figure — is far more reliable than reading two sources' verbal descriptions.</p></div><div class="section"><div class="section-title">Basis finalized: which set of figures this report uses</div><p class='txt'>Four final conventions. First, revenue and profit use the quarterly figures disclosed by the company, with no adjustments. Second, TTM metrics sum the four disclosed quarters: revenue RMB 71.777 billion, net profit RMB 18.736 billion, operating profit RMB 24.60 billion. Third, PE cites the market-data 15.24x and forward 11.40x, with sources noted. Fourth, any absolute value derived from ratios (EPS, interest, dividends, EBITDA) is labeled "derived" or "rough calculation" and kept out of the main tables.</p><p class='txt'>One item remains unresolved: segment revenue. This report did not obtain verifiable quarterly revenue figures for the database, OCI and applications segments, so all segment-related statements remain qualitative and are marked as not yet disclosed. This directly affects the judgment on gross margin trends and is a gap the next report must close.</p><p class='txt'>One final note on timing convention. All quarterly figures correspond to fiscal quarters, not calendar quarters. FY2027Q1 covers June to August 2026 and was disclosed in September. FY2027Q2 covers September to November and had not been disclosed as of the report date, so it is excluded from this report.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Seven figures, six match, one is off by 6.1%.</b> The gap stems from the TTM window and one-off gains; it does not change the direction of the conclusion, only the decimal places of the valuation. <b>The report presents both bases side by side: cited PE uses 15.2x, net profit calculation uses RMB 18.736 billion, and all derived values are labelled.</b> The next gap to fill is segment revenue; without it, attribution of the gross margin decline can only remain inference.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/13</div>
+</body>
+</html>

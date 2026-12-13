@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⑤ 產業與競爭：訓練歸 GPU，推理分三層 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/16-八篇深度长文/英伟达-05-行业与竞争.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/16-八篇深度長文/輝達-八篇長文-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/16-Eight-Long-Essays/NVIDIA-Eight Essays-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>⑤ 產業與競爭：訓練歸 GPU，推理分三層 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 第五篇</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>AI 算力不是一個大市場，是兩個。<b>訓練市場贏者通吃，因為模型團隊只認最快的卡。推理市場分層，因為不同場景對成本、延遲、精度的要求完全不同。</b> 輝達在訓練裡有 90% 的份額，在推理裡的份額沒人說得清，這才是競爭真正開始的地方。</p></div><table class="dt"><caption>訓練與推理的分工</caption><thead><tr><th>維度</th><th>訓練</th><th>推理</th><th>對輝達的含義</th></tr></thead><tbody><tr><td>算力需求</td><td>極致效能，不計成本</td><td>單位成本，看每 token 價格</td><td>訓練守得住，推理要打</td></tr><tr><td>客戶</td><td>模型公司、雲端廠商</td><td>所有企業、消費應用程式</td><td>客戶從 5 個變成 500 萬個</td></tr><tr><td>替代方案</td><td>通用 GPU 幾乎唯一</td><td>ASIC、GPU、CPU、邊緣晶片皆可</td><td>市佔率會被切分</td></tr><tr><td>價格敏感度</td><td>低</td><td>高</td><td>毛利率會被壓</td></tr></tbody></table><div class="note">市占率與價格敏感度為本報告的定性判斷，公司未披露訓練與推論的收入拆分。</div><div class="section"><div class="section-title">訓練：贏者通吃的市場</div><p class='txt'>訓練一個大模型，最怕的不是貴，是慢。同樣的算力預算，用慢的卡訓練三個月，用快的卡訓練六週，六週的那家先發布，先拿到用戶，先融到下一輪。<b>在訓練市場裡，速度是生死問題，成本是次要問題。</b></p><p class='txt'>這就解釋了為什麼訓練市場幾乎只有輝達。客戶不關心單價，關心的是「這一批卡能不能讓我在兩個月內訓完」。CUDA 生態加機櫃級系統加產能保證，這三條合起來才能承諾這個時間表。</p><p class='txt'>AMD 的 MI450 單卡效能已經接近，但在訓練場景裡，穩定性和生態成熟度比峰值效能更重要。一次訓練崩了重跑，損失的是幾百萬美元和兩週時間。</p></div><div class="section"><div class="section-title">推理：分層的市場</div><p class='txt'>推理不一樣。推理是持續的、海量的、對成本敏感的。一個日請求十億次的應用，每 token 成本差 10%，一年就是幾億美元的差別。</p><p class='txt'>推理市場至少分三層。第一層是超大規模雲的通用推理，用 GPU 加自研 ASIC 混合。第二層是企業私有部署，看重易用性和生態，傾向 GPU。第三層是端側與邊緣，用專用晶片或者 CPU。</p><p class='txt'><b>輝達在第一層會被切分，在第二層守得住，在第三層基本無緣。</b>三層的加權結果，就是它在推理市場的份額，目前沒有可靠數字，暫缺。</p><p class='txt'>推理成本曲線是另一個變數。過去兩年，每 token 的推理成本下降了十倍以上，靠的是晶片迭代、量化、蒸餾、以及調度優化。成本下降會帶來兩個相反的效果：一方面讓更多應用跑得起，需求變大。另一方面讓客戶對硬體價格更敏感。</p><p class='txt'><b>這兩個效果誰佔上風，決定了推理市場是增量還是價格戰。</b>目前看是增量佔上風，因為需求增長快於成本下降。但只要增速放緩，價格戰就會立刻開始，而價格戰裡最先受傷的永遠是毛利率最高的那一方。</p></div><div class="section"><div class="section-title">ASIC 的經濟學：為什麼它搶不走全部</div><p class='txt'>客製化 ASIC 的單位成本比通用 GPU 低 30% 到 50%，因為它去掉了一切用不上的功能。對一家有穩定負載的雲端廠商來說，這個誘惑很大。</p><p class='txt'>但 ASIC 有三個隱性成本。第一，研發費用，一顆 3 奈米 ASIC 的流片加設計要五億美元以上，只有超大規模客戶攤得平。第二，靈活性，模型架構一變，晶片就得重做。第三，生態，軟體要自己寫，算子庫要自己維護。</p><p class='txt'><b>所以 ASIC 搶的是「負載穩定且規模巨大」的那一塊，搶不走「負載在快速變化」的那一塊。</b>前者大概占推理市場的三分之一，後者占大頭。</p></div><div class="section"><div class="section-title">競爭格局的三種結局</div><p class='txt'>第一種，輝達守住訓練、讓出部分推理，收入增速從 100% 降到 30%，毛利率從 75% 降到 65%。這是最可能的結局。</p><p class='txt'>第二種，ASIC 在推理市場大獲全勝，輝達退化成訓練專用供應商，收入增速掉到 15%，毛利率掉到 55%。這是悲觀結局。</p><p class='txt'>第三種，推理需求爆發到連 ASIC 都供不上，輝達通吃，增速維持 50% 以上。這是樂觀結局。</p><p class='txt'><b>三種結局的機率，我給 60%、25%、15%。</b>中位數落在第一種，對應的估值是 12 到 15 倍，跟現在的 13.7 倍基本吻合。市場定價沒有錯。</p><p class='txt'>還有一個被低估的變數，是網路。機櫃內部的 NVLink 和機櫃之間的乙太網路，是輝達把客戶鎖進系統的一部分。如果客戶改用通用乙太網路方案，機櫃級系統的溢價就會被削掉一塊。<b>這一塊的競爭者是博通和 Arista，不是 AMD。</b>網路丟了，晶片還在，但系統溢價沒了。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>訓練是贏者通吃的市場，推理是分層的市場。</b>輝達在訓練裡幾乎沒有對手，在推理裡會被 ASIC 切走三分之一。三種結局裡最可能的一種是增速降到 30%、毛利率降到 65%，對應的合理估值就是 12 到 15 倍。<b>換句話說，13.7 倍已經把競爭的結果定價了，除非出現極端情況。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

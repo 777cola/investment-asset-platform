@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Duan Yongping — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261213/15-段永平视角/甲骨文-段永平视角.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/15-段永平視角/甲骨文-段永平視角-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261213/15-Duan-Yongping-View/Oracle-Duan Yongping-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Duan Yongping — Oracle</h1>
+  <div class="subtitle">Oracle (ORCL) | Duan Yongping</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $97.18 (+0.43%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 302.98 billion (3.12 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.2x (forward approximately 11.4x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261213/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>What would Duan Yongping think?</h3><p class='txt'>Look at this company the way Duan Yongping would: the question is not how much it has fallen, but whether this is still the same business it used to be, and whether the borrowing is acceptable. His judgments on both are blunt. <b>The business has changed, there is too much debt, and the price is not in the strike zone, so he does not buy.</b> Not because the company is bad, but because it is not his moment to act. If you can understand the debt but not the cloud business ten years out, put it in the too-hard pile and wait until you can understand it. Missing out is not risk; buying wrong is — those are his words.</p></div><div class="section"><div class="section-title">Q: It has fallen 70% — would you take a look?</div><p class='txt'>I look, but I do not look simply because it has fallen a lot. A big fall only shows it used to be expensive; it does not show it is cheap now. I often say, something worth one yuan falling to fifty cents is cheap; something worth fifty yuan falling to fifteen yuan is still expensive. So the first step is not to look at the size of the decline, but at what it is worth.</p><p class='txt'>I roughly know this company: the database is an old business and very profitable. The cloud is a new business and burns a lot of cash. With both inside one company, valuation is hard to work out. <b>The 70% fall is not in itself a reason to buy — at most a reminder to take a look.</b></p></div><div class="section"><div class="section-title">Q: Do you understand this business?</div><p class='txt'>Half of it I understand, half I don't. The database part I understand: once customers install it, they can't switch out, and they pay a service fee every year. That's a toll-collecting business, a good business. The cloud part I don't quite understand, because I don't know what compute will cost in five years, and I don't know whether those few big customers will still be alive.</p><p class='txt'>Companies I only half understand, I generally let go. <b>Investing is not an exam; you don't have to answer every question.</b> If you don't understand it, don't do it. That's the simplest rule, and the hardest to follow, because watching others make money makes your hands itch.</p></div><div class="section"><div class="section-title">Q: What is your view on the USD 169.1 billion of debt?</div><p class='txt'>I don't like this number. Borrowing looks fine in good times; in bad times, one hit is enough. A company owes RMB 169.1 billion, pays RMB 7–8 billion a year in interest, must keep reinvesting its earnings into building data centers, runs negative cash flow, and is still paying dividends. Put these together and I cannot understand its priorities.</p><p class='txt'>I have always said: do the right things, and do things right. Doing the right things means knowing what not to do. Paying dividends while free cash flow is negative is, in my view, doing the wrong thing. The dividend is not wrong; the sequence is wrong. <b>Pay off the debt first, then talk about returning capital to shareholders — the same logic as running a small shop.</b></p><p class='txt'>Of course, if its orders really convert into cash, the debt is serviceable. The problem is that the other end of those orders is a handful of AI companies still burning cash, and that is beyond what I can judge.</p></div><div class="section"><div class="section-title">Q: Is 15x PE cheap?</div><p class='txt'>With PE, you have to look at what the numerator is. The numerator is accounting profit, not cash. A company earns RMB 18.7 billion in profit but has negative cash; a 15x PE means the market is pricing it at RMB 300 billion, and that price does not account for how much it will still have to spend in the future.</p><p class='txt'>I generally don't use PE; I use rough estimation. What a company is worth roughly equals what its database business is worth plus what its cloud business is worth, minus debt. The database piece earns RMB 10–20 billion a year; at 20x that is RMB 200–300 billion. The cloud piece is still burning cash, so leave it out for now, or discount it to the cost invested. Subtract RMB 132 billion of net debt. <b>By this math, a RMB 300 billion market cap is not absurd, but it is not cheap enough to make me want to buy.</b></p></div><div class="section"><div class="section-title">Q: At what price would you buy?</div><p class='txt'>I cannot name an exact price, but I can name the conditions under which I would want to buy. First, its cash flow must turn positive, so I can calculate how much it actually earns in a year. Second, it must start repaying debt, not keep adding to it. Third, the price must be low enough that I can make money without forecasting the future.</p><p class='txt'>In the current situation, I would probably start looking seriously below 70.<b>It is not that the number 70 has any magic; it is that at that level, even if the cloud business is worth nothing, the database alone is enough to cover the cost.</b>That is the margin of safety: not a discount, but something that adds up.</p></div><div class="section"><div class="section-title">Q: If I buy, when should I sell?</div><p class='txt'>When I buy a stock, I generally don't think about selling. At purchase I work out whether this business will still be around in ten years, and if it will be, why would I sell. So there are only three reasons to sell: the business deteriorates, the price becomes absurdly expensive, or I find something better.</p><p class='txt'>If I actually bought this company, the reason to sell would probably be the first. If its debt structure keeps deteriorating, or the cloud business becomes a bottomless pit, then the business has deteriorated, regardless of price.<b>Sell when the business deteriorates; that decision doesn't require watching the tape.</b></p><p class='txt'>One last thing: I'm not telling you to follow this. Everyone's circle of competence differs; my too hard may be your opportunity. But one thing is universal: don't do what you don't understand, be careful with borrowed money, and don't mistake luck for skill.</p></div><div class="section"><div class="section-title">Price: how far is the current price from my target price</div><p class='txt'>It is at USD 97.18 now. I ran the numbers, and that is roughly 1.4 times what I am willing to pay. The gap is not outrageous, so I will not call it expensive; I will only say it is above my price.<b> If it is above my price, I do not buy — that has nothing to do with whether I like the company.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Duan Yongping's verdict in three lines: only half the business is understandable, too much debt, and the price is not in the strike zone.</b> The conclusion is not to buy, but this is not a rejection of the company — it is a rejection of the reasons for buying at this level.<b>His move is to put it in the too-hard pile, wait for cash flow and debt to give an answer, then come back.</b></p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/13</div>
+</body>
+</html>

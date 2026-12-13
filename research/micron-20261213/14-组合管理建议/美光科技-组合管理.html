@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>组合管理 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261213/14-组合管理建议/美光科技-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/14-組合管理建議/美光科技-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/14-Portfolio-Action/Micron Technology-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>组合管理 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 组合管理</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $756.75（+6.62%，12/11 收盘） &nbsp;·&nbsp; 市值 约 8,588.6 亿美元（11.35 亿股） &nbsp;·&nbsp; PE(TTM) 约 10.2x（前瞻约 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261213/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这只股票的问题不在公司，在组合。Beta 2.46，与英伟达、与整个 AI 资本开支链高度同向。<b>如果组合里已经有 NVDA，再买美光的分散效果接近于零，只是把同一个风险放大一倍。</b></p><p class='txt'>所以仓位建议是 0% 到 2%，上限 4%。这个数字不是对公司的评价，是对相关性的定价。<b>一只 Beta 2.46 的股票，2% 仓位承担的风险敞口等于普通股票 5%。</b></p></div><table class="dt"><caption>仓位建议（按情景）</caption><thead><tr><th>情景</th><th>触发价 / 条件</th><th>目标仓位</th><th>理由</th></tr></thead><tbody><tr><td>当前（756.75 美元）</td><td>—</td><td>0%–2%</td><td>赔率 1.25 : 1，不够</td></tr><tr><td>回落</td><td>650 美元以下</td><td>2%–3%</td><td>对应中性 735 美元的 12% 折价，PB 5.3x</td></tr><tr><td>深度回落</td><td>500 美元以下</td><td>4%</td><td>PB 4.1x，赔率转正，长协溢价可以给</td></tr><tr><td>结构改善</td><td>长协锁量 &gt;60% 且毛利率 ≥80%</td><td>3%</td><td>倍数可从 8x 提到 9x</td></tr><tr><td>论文证伪</td><td>单季毛利率环比 −5pp</td><td>0%</td><td>论文前提消失，不等价格</td></tr></tbody></table><div class="note">上限 4% 为本报告自定，考虑 Beta 2.46 与组合已有 AI 链敞口。触发价为参考，非精确点位。PB 由对应股价 ÷ 122.35 计算。</div><div class="section"><div class="section-title">加减仓与止损：两套规则，选一套</div><p class='txt'>价格规则简单。跌破 400 美元清仓，对应 PB 3.3 倍、从现价跌 47.1%。这个位置低于建仓线 500 美元，含义是市场已经在按周期底部定价，说明出现了我还没看到的东西。<b>这套规则的好处是不用判断，坏处是可能被噪音打掉。</b></p><p class='txt'>基本面规则更符合这只股票的性质。单季毛利率环比掉超过 5 个百分点减半，DRAM 合约价环比转负清仓。<b>这套规则的好处是抓的是真信号，坏处是滞后，等财报出来股价已经跌了一截。</b></p><p class='txt'>我的建议是用基本面规则，因为这只股票的波动太大，价格止损容易被洗出去。2026 年它从 1,213.56 跌到 756.75，中间必然有多次 10% 以上的单日波动，<b>用价格止损会在半路被清掉，然后看着它涨回去。</b></p><p class='txt'>两套规则不能混用。混用的结果是，价格跌了用基本面安慰自己，基本面坏了用价格等反弹，最后两边都错过。<b>选一套，写下来，执行。</b></p></div><div class="section"><div class="section-title">相关性：为什么它不能当分散工具</div><p class='txt'>Beta 2.46 是一个平均概念，真正的相关性要看跟谁。跟英伟达，高正相关，因为两家在同一条 AI 资本开支链上，云厂砍单会同时打到两家。<b>跟 SOXX（半导体指数），高正相关，因为它是权重股之一。</b></p><p class='txt'>跟三星、SK 海力士，极高正相关，因为三家的产品价格是同一个价格。<b>这意味着持有美光不能分散存储周期的风险，只能放大它。</b></p><p class='txt'>跟美债利率，负相关，因为高 Beta 成长股对折现率敏感。<b>2026 年如果利率上行，美光的估值压力会比大盘大。</b></p><p class='txt'>唯一的分散价值在时间维度。如果组合里的 AI 敞口集中在算力（英伟达），加一点存储可以提高对“内存墙”这个变量的暴露。<b>但这是主题内的微调，不是资产配置层面的分散。</b></p></div><div class="section"><div class="section-title">组合层面的三条纪律</div><p class='txt'>第一条，单一持仓不超过 4%。<b>理由是 Beta 2.46，4% 仓位等于普通股票 10% 的风险敞口。</b></p><p class='txt'>第二条，AI 链总敞口不超过 25%。<b>如果已经持有英伟达、台积电、中际旭创，再加上美光，实际是在赌同一个变量，AI 资本开支。</b>这个变量的下行是同步的，分散不了。</p><p class='txt'>第三条，不加杠杆。<b>一只一年涨 187%、距高跌 37.6% 的股票，杠杆会把波动变成永久损失。</b>2026 年这种波动幅度，两倍杠杆会在 11 月那波回撤里被强平。</p><p class='txt'>三条纪律加起来的含义是，这只股票在组合里的角色是卫星，不是核心。<b>它提供的是周期弹性，不是稳定回报。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>仓位 0%–2%，上限 4%，用基本面止损不用价格止损，不加杠杆。</b>核心限制不是公司质量，是相关性，与英伟达、与半导体指数、与三星海力士全部高度同向。<b>触发条件：跌到 500 美元加到 4%，长协锁量披露超 60% 加到 3%，毛利率环比掉 5 个百分点清仓。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

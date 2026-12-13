@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TeamLead 汇总：四个视角的分歧与裁决 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261213/5-四角色并行分析/美光科技-TeamLead-汇总.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/5-四角色並行分析/美光科技-四角色-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/5-Four-Role-Analysis/Micron Technology-Four Roles-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>TeamLead 汇总：四个视角的分歧与裁决 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 共识在周期，分歧在长协值多少钱</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $756.75（+6.62%，12/11 收盘） &nbsp;·&nbsp; 市值 约 8,588.6 亿美元（11.35 亿股） &nbsp;·&nbsp; PE(TTM) 约 10.2x（前瞻约 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261213/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四个视角跑完，共识比预想的强，四个人都承认这是一轮真实的超级周期，四个人都不建议在 757 美元建仓。分歧集中在两个问题上，<b>10 倍 PE 到底是便宜还是贵，26 份长协到底改变了多少生意性质。</b>裁决是持有不加，仓位上限 4%，建仓线 500 美元。</p></div><table class="dt"><caption>四视角结论对照</caption><thead><tr><th>视角</th><th>对生意的判断</th><th>对结构的判断</th><th>建议</th></tr></thead><tbody><tr><td>商业（段永平）</td><td>6/10：标准品，无差异化，两层结构</td><td>HBM 被认证锁住，标准 DRAM 被现货推着</td><td>看得懂，价格不对</td></tr><tr><td>财务（巴菲特）</td><td>8/10：毛利 86.8%，负债表干净</td><td>现金流空白，等 10-K</td><td>好公司，坏价格</td></tr><tr><td>行业（芒格）</td><td>7/10：三家寡头，周期中后段</td><td>扩产预算是下一轮过剩的种子</td><td>位置第三，毛利第一</td></tr><tr><td>风险（李录）</td><td>7/10：AI 的物理瓶颈之一</td><td>价格拐点不可测，Beta 2.46</td><td>小仓位，不重仓</td></tr></tbody></table><div class="note">评分为本报告自定，用于横向比较四个视角的侧重，不代表正式评级。数据来源：FY2026 四季报、FY2026Q4 电话会议、日线收盘 2026/12/11。</div><div class="section"><div class="section-title">共识：这一轮是真的，利润也是真的</div><p class='txt'>四个人在三点上一致。第一，需求是真的。营收四季 136.43、238.60、414.56、542.29 亿美元，连续四季创新高，同比 +379.27%，这个增速不可能靠渠道压货做出来，因为下游是 AI 数据中心，买回去就要装机。</p><p class='txt'>第二，供给是真紧。HBM 挤占标准 DRAM 产能，DRAM 现货同比涨近 800%，这是产能转移的算术结果，不是炒作。<b>公司说 2027 年 HBM 大部分供应已签约，说明客户已经把 2027 年的产能抢完了。</b></p><p class='txt'>第三，资产负债表是真的干净。总债务 51.8 亿美元，净资产 1,388.7 亿美元，债务权益比 3.7%。<b>这一条让这轮下行的形态跟 2023 年完全不同，那一年是被迫减产，这一年可以主动选择。</b></p></div><div class="section"><div class="section-title">分歧一：10 倍 PE 是便宜还是贵</div><p class='txt'>财务视角的算法是 10.18 倍 TTM、4.32 倍前瞻，对标 379% 的增速，便宜到不合理。行业视角的反驳是存储股在周期顶就该给 6 到 12 倍，10 倍是区间中值，一点都不便宜。</p><p class='txt'>裁决：<b>按峰值盈利算，10 倍是正常价。按正常化盈利算，现价对应 17 倍。</b>算法是 849.69 亿净利打到正常化的 500 亿，8,588.6 亿市值除以 500 亿就是 17.2 倍。存储股的正常化 PE 区间是 12 到 18 倍，17 倍在上沿。</p><p class='txt'>所以这个分歧的答案是两边都对，看用哪个分母。<b>市场没有犯错，它给的 10 倍就是“我知道这是峰值盈利”的定价。认为市场犯错的人，必须先证明盈利不是峰值。</b></p></div><div class="section"><div class="section-title">分歧二：26 份长协改变了多少</div><p class='txt'>商业视角认为这是二十年里最重要的结构变化，把现货生意变成合同生意，波动率下降，合理倍数该上升。风险视角认为没披露锁量比例和违约条款，不能为看不见的东西付钱。</p><p class='txt'>裁决：<b>方向上升，幅度打折。给 7 成置信度认为长协实质降低了 2027 年的波动，给 3 成留给定金条款不明。</b>具体的处理是把中性情景的倍数从 7 倍提到 8 倍，目标价从 640 提到 735。这个 8 倍就是长协的价值，多一分不给。</p><p class='txt'>验证的方式很明确。FY2027Q1 季报如果披露长协的锁量比例，超过 60% 就把倍数提到 9 倍，低于 40% 就退回 7 倍。<b>在没有这个数之前，所有关于长协的讨论都是定性的。</b></p></div><div class="section"><div class="section-title">执行方案</div><p class='txt'><b>评级：持有不加。仓位上限 4%，当前建议 0%–2%。</b></p><p class='txt'><b>建仓条件（满足一个）：</b>股价 500 美元以下，对应 4.1 倍 PB、6.7 倍 TTM PE。或 FY2027Q1 季报披露长协锁量比例超过 60% 且单季毛利率不低于 80%，此时可在 650 美元以下建仓。</p><p class='txt'><b>减仓条件（满足一个）：</b>单季毛利率环比掉超过 5 个百分点。DRAM 合约价环比转负。三家合计资本开支增速超过 50%，这是 2028 年过剩的先行指标。中国出台新的采购限制。</p><p class='txt'><b>不动的条件：</b>股价单日跌 10% 以内、毛利率在 80% 到 87% 之间波动、分析师上下调目标价、AI 资本开支预期小幅修正。<b>这些都是噪音，周期股每天都有这些声音。</b></p><p class='txt'>最后说方法。这次四个视角的分歧不在生意，全在长协值多少钱。<b>这个分歧有个特点，它不需要判断力，只需要等一份披露。所以在披露出来之前，正确的动作不是选边，是空仓等。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>四视角汇总：共识是超级周期真实，分歧是长协折价多少，裁决是持有不加。</b>仓位上限 4%、建仓线 500 美元、减仓看毛利率环比与合约价。<b>这套方案的核心不是预测周期什么时候转，是承认拐点不可测，然后用估值和仓位把不可测的部分扛过去。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

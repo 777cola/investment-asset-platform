@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四大師研究 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/4-四大师深度研究/美光科技-四大师研究.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261213/4-四大師深度研究/美光科技-四大師研究-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/4-Four-Masters/Micron Technology-Four Masters-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>四大師研究 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 四大師研究</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $756.75（+6.62%，12/11 收盤） &nbsp;·&nbsp; 市值 約 8,588.6 億美元（11.35 億股） &nbsp;·&nbsp; PE(TTM) 約 10.2x（前瞻約 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261213/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>四個人給的答案不一樣，分歧全在同一個地方：這門生意的利潤該按週期算還是按成長算。段永平說這不是好生意，因為沒差異化。巴菲特說好公司壞價格，6.19 倍 PB 他不出手。芒格說這是「在好時候看起來像好生意的生意」。李錄說記憶體是 AI 的物理瓶頸，值得 2%–3% 的倉位。</p><p class='txt'>把四種立場壓成一張三情景表，加權價值 771 美元，現價 756.75 美元，<b>期望收益 +1.9%，賠率 1.25 比 1</b>。這個賠率不夠，不是因為它悲觀，是因為中性情景跟現價重合。<b>市場已經把「2027 年高位橫盤」這件事定價進去了。</b></p></div><table class="dt"><caption>三情境估值（FY2028 口徑，股本 11.35 億股）</caption><thead><tr><th>情境</th><th>關鍵假設</th><th>FY2028 稅後淨利</th><th>EPS</th><th>倍數</th><th>目標價</th><th>隱含 PB</th><th>機率</th></tr></thead><tbody><tr><td>悲觀</td><td>2027 下半年 DRAM 轉向，價格回落約 40%，淨利率 22%</td><td>420 億元</td><td>37.0</td><td>10x</td><td>370</td><td>1.4x</td><td>25%</td></tr><tr><td>中性</td><td>2027 高檔盤整，2028 溫和回落，淨利率 40%</td><td>1,040 億元</td><td>91.6</td><td>8x</td><td>735</td><td>2.2x</td><td>45%</td></tr><tr><td>樂觀</td><td>長約鎖價生效，HBM4 份額守住，淨利率 50%</td><td>1,650 億元</td><td>145.4</td><td>8x</td><td>1,160</td><td>2.8x</td><td>30%</td></tr><tr><td>加權</td><td>—</td><td>—</td><td>—</td><td>—</td><td>771</td><td>—</td><td>100%</td></tr></tbody></table><div class="note">倍數為本報告自訂。週期股的慣例是峰值盈利給低倍數、谷底盈利給高倍數，所以悲觀情景給 10 倍（對谷底 EPS），中性樂觀給 8 倍（對高位 EPS）。隱含 PB 用 FY2028 每股帳面價值粗算：悲觀約 260 美元、中性約 340 美元、樂觀約 416 美元，三個 PB 都落在記憶體股 1.0–3.0 倍的歷史區間內，與 PE 口徑互相印證。</div><table class="dt"><caption>賠率拆解</caption><thead><tr><th>專案</th><th>數值</th><th>說明</th></tr></thead><tbody><tr><td>現價</td><td>756.75 美元</td><td>2026/12/11 收盤</td></tr><tr><td>樂觀空間</td><td>+53.3%（1,160 美元）</td><td>耗時約兩年，年化約 24%</td></tr><tr><td>中性空間</td><td>−2.9%（735 美元）</td><td>基本等於現價，沒有回報</td></tr><tr><td>悲觀空間</td><td>−51.1%（370 美元）</td><td>回到 2026 年初的價格帶</td></tr><tr><td>期望收益</td><td>+1.9%</td><td>0.25×370 + 0.45×735 + 0.30×1,160</td></tr><tr><td>賠率</td><td>1.25 : 1</td><td>上行 403×30% ÷ 下行 387×25%</td></tr></tbody></table><div class="note">賠率 = 機率加權上行幅度 ÷ 機率加權下行幅度。單一股票可接受的賠率門檻，本報告定在 2 : 1，低於此不建倉。機率為主观赋值，依據是長約鎖價、HBM4 份額、DRAM 供給彈性三個條件同時成立的可能性。</div><div class="section"><div class="section-title">段永平：沒有差異化的生意，只能拚成本</div><p class='txt'>段永平看公司只問三句，這是不是一門好生意，我能不能看懂，價格對不對。記憶體第一條就打折。<b>它不是差異化生意，同樣是 16Gb DDR5，三家做出來的東西可以互換，客戶只比價格和交期。</b>他反覆講過，差異化是護城河的根，沒有差異化的行業只能拼成本，拼成本的結果是大家一起不賺錢。2023 年三家同時虧損，就是這條邏輯的實證，不需要理論推導。</p><p class='txt'>第二條他會給高分。生意的物理過程簡單，矽片進去，顆粒出來，賣給誰、賣什麼價，財報上看得見。<b>他看不懂的是價格什麼時候轉，這一點他會直接承認，然後選擇不預測。</b>段永平的方法是不預測自己算不出的東西，只在自己能算清的地方下注。記憶體的價格他算不清，所以他把注意力放在資產負債表和成本曲線上，這兩個他能算。</p><p class='txt'>第三條是全部的關鍵。他買公司有個習慣，先問如果股市關五年，我拿得住嗎。美光現在這個位置，答案是拿不住。<b>不是因為公司會出事，是因為五年裡必然有一輪下行，而下行的深度決定這筆錢是賺是虧。</b>他的口頭禪是寧可錯過不可做錯，這句話在這裡的含義很具體：等一個不需要預測週期也能賺錢的價格。</p></div><div class="section"><div class="section-title">巴菲特：好公司，壞價格</div><p class='txt'>巴菲特對這類公司有一個明確的分類，商品型生意。判斷標準只有一條，有沒有定價權。喜詩糖果能年年提價不掉量，美光不能，它的價格由三家產能和下游庫存決定。<b>所以他會先看 ROE 的穩定性，而不是當前值。</b>61.2% 的 ROE 他很喜歡，但翻歷史會發現 2023 年虧損、2019 年淨利掉到個位數億美元，這個 ROE 要歸到週期項，不能算能力項。</p><p class='txt'>他會注意到一件新事，26 份長期協議。這是記憶體行業二十年裡最重要的結構變化，把現貨價格換成合約價格，性質上從賣大宗商品往賣容量挪了一步。<b>利潤波動率下降，合理倍數就該上升。但鎖量比例沒有披露，他不會為沒披露的東西付錢。</b>這是他跟追熱點的資金最本質的差別。</p><p class='txt'>PB 6.19 倍是他會直接否掉的地方。他一輩子買的公司裡，PB 超過 5 倍的極少，而且都是輕資產高 ROE 的消費或金融。一家需要不斷建晶圓廠的重資產公司，帳面 1,388.7 億美元，市值 8,588.6 億美元，這個價他不會給。<b>他的結論會是好公司壞價格，等。等到 PB 3 倍以下，也就是股價 367 美元，或者等到帳面價值自己漲上來。</b></p></div><div class="section"><div class="section-title">芒格：反過來想，三條虧錢的路</div><p class='txt'>芒格的方法是反過來想，什麼會讓這筆投資虧錢。第一條，價格回落。<b>DRAM 現貨價 2026 年內同比漲幅接近 800%（媒體口徑），這是有記錄以來最陡的一段，漲幅越陡，回撤的斜率也越陡。</b>三家同時把產能轉向 HBM，標準 DRAM 供給被動收緊，這個邏輯在上行時是利好，在下行時是災難，因為產能轉回去只需要一個季度。</p><p class='txt'>第二條，寡頭結構的詛咒。三家都賺錢的時候，三家都會擴產，擴產的錢在一兩年後變成產能，產能變成過剩。<b>2018 年就是這樣，2026 年正在重演，區別是這次的擴產預算在歷史最高一檔。</b>寡頭結構能防止價格跌到現金成本以下，不能防止價格跌到讓 80% 毛利率變成 20%。</p><p class='txt'>第三條，資本支出失控。記憶體是唯一一個不投就死、投了就過剩的行業。這一輪三家都在建新廠，HBM 還要配套先進封裝產線，投入強度比上一輪高一個層級。<b>他的總結會很難聽：這不是一門好生意，是一門在好時候看起來像好生意的生意。</b>他會承認管理層的執行力，但不會為執行力付 6 倍 PB。</p></div><div class="section"><div class="section-title">李錄：文明級的瓶頸，但這不等於消費股</div><p class='txt'>李錄的框架是文明級變化。他的問題是十年後算力需求裡有多少落在記憶體上。<b>這一輪 AI 的物理瓶頸從算力轉到記憶體，HBM 的頻寬決定 GPU 能餵多快，容量決定模型能放多大。</b>公司自己的口徑是 HBM 需求增速會持續跑贏傳統 DRAM 直到 2028 年。這個判斷如果成立，儲存就從週期品往算力基礎設施的關鍵部件挪了一格。</p><p class='txt'>他會立刻加一個限定，挪一格不等於變成消費股。基礎設施也有週期，鐵路、電力、光纖都經歷過產能過剩。<b>真正的判斷不是需求會不會漲，是供給會不會超。</b>HBM 的供給受限於先進封裝和良率，彈性比標準 DRAM 小，這是它最硬的支撐。但標準 DRAM 佔公司收入的相當部分，那部分沒有這個保護。</p><p class='txt'>他的做法是把倉位和判斷分開。判斷上他願意給「儲存是 AI 時代的瓶頸之一」七成置信度。倉位上限制在 2%–3%，因為這類公司的下行是 50% 級別的，只有小倉位才拿得住。<b>他有一句話用在這裡剛好，投資的本質是對未來的判斷，活下來的前提是對自己判斷錯誤的容忍度。美光的容錯率低，因為估值沒有安全邊際。</b></p></div><div class="section"><div class="section-title">賠率：為什麼 1.25 比 1 不值得下注</div><p class='txt'>把三個情景按機率加權，370×25% + 735×45% + 1,160×30% = 771 美元。現價 756.75，期望收益 +1.9%。<b>賠率算法是機率加權上行除以下行，403×30% ÷ 387×25% = 1.25。</b>單一股票的可接受門檻是 2 比 1，因為判斷會錯，錯了要留餘量。</p><p class='txt'>這個賠率之所以差，不是因為悲觀情景太悲觀，是因為中性情景跟現價重合。<b>市場已經把 2027 年高位橫盤定價進去了。</b>要賺錢只能靠樂觀情景，而樂觀情景需要三件事同時成立，長約鎖住價格、HBM4 份額不丟、DRAM 不出現 2019 年式的崩塌。三件事的聯合機率不超過 30%，這就是 30% 的由來。</p><p class='txt'>反過來推買入價。要在 2 比 1 的賠率下值得買，加權價值需要到 900 美元以上，或者價格跌到 500 美元以下。<b>500 美元對應 4.1 倍 PB、6.7 倍 TTM PE、14.5 倍峰值折價後 PE。</b>這個位置在 2026 年 3 月出現過，不是幻想。等它，比現在買更划算，代價是可能等不到。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>四個人四個價，加權 771 美元，賠率 1.25 比 1，結論是不下注。</b>分歧集中在一點，利潤按週期算還是按成長算。按週期算，10 倍 PE 是峰值盈利的正常倍數，一點都不便宜。按成長算，26 份長約確實改變了生意性質，8 倍給低了。<b>我的裁決是七成按週期、三成按成長，因為長約的鎖量比例沒披露，不能給滿分。</b>觸發條件：股價 500 美元以下買入，或 FY2027Q1 披露長約鎖量超過 60% 則上調至 650 美元以下建倉。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

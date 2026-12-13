@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2. Business essence: three customer types, three cash-flow streams, one valuation challenge — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/16-八篇深度长文/英伟达-02-生意本质.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/16-八篇深度長文/輝達-八篇長文-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261213/16-Eight-Long-Essays/NVIDIA-Eight Essays-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>2. Business essence: three customer types, three cash-flow streams, one valuation challenge — NVIDIA</h1>
+  <div class="subtitle">NVIDIA (NVDA) | Part Two</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $127.53 (+1.56%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 3.07 trillion (24.07 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 13.7x (forward approximately 8.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261213/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Segmenting customers by the source of the money is far more useful than segmenting by industry. <b>Hyperscalers buy chips with operating cash flow, AI clouds buy chips with debt, enterprises buy chips with budgets.</b> The three kinds of money differ entirely in quality, and Nvidia's revenue blends all three together — this is the root of the valuation problem.</p></div><table class="dt"><caption>Three client types and three kinds of money</caption><thead><tr><th>Customer type</th><th>Where the money comes from</th><th>Payment quality</th><th>Share</th></tr></thead><tbody><tr><td>Hyperscale cloud</td><td>Operating cash flow</td><td>High: capex funded by profit</td><td>Roughly half within the data center (rough estimate)</td></tr><tr><td>AI cloud and sovereign customers</td><td>Project finance, debt, government budgets</td><td>Mid-to-low: reliant on financing windows</td><td>Fastest-growing segment within the data center</td></tr><tr><td>Enterprises and AI-native companies</td><td>Operating budget, venture capital</td><td>Small in scale but fragmented</td><td>Lowest share</td></tr></tbody></table><div class="note">The share is not disclosed by customer type; this is a rough estimate, used only to illustrate structure, not for calculation.</div><div class="section"><div class="section-title">First customer category: those who buy cards with profits</div><p class='txt'>Microsoft, Amazon, Google, Meta, plus Oracle. What these companies share is that their capex is funded by operating cash flow, not external financing. In 2026 their combined capex is on the order of USD 800 billion, a substantial portion of which flows to compute.</p><p class='txt'>These customers are characterized by slow decisions, large orders and on-time payment. Their procurement budgets are set annually and are hard to cut once fixed, because cutting would amount to admitting they misjudged the direction. <b>These customers form the base of Nvidia's revenue and underpin its confidence in making a USD 279 billion supply commitment.</b></p><p class='txt'>One more detail bears watching. These customers plan procurement over multiple years; once a project is approved, the money is locked in. Their orders are therefore highly predictable, and Nvidia dares to lock capacity against those orders. <b>In other words, the USD 279 billion supply commitment is essentially a discounting of these customers' multi-year budgets into the present.</b></p></div><div class="section"><div class="section-title">Second type of customer: those who buy cards with debt</div><p class='txt'>These neoclouds — CoreWeave, Nebius — plus sovereign compute projects in the Middle East, Japan and Europe. Their money comes from project finance, corporate bonds and government budgets.</p><p class='txt'>This customer group is growing fastest, on a small base and urgent demand. But their ability to pay depends on the financing environment; a one-point rise in rates pushes each project's payback period out by a year.<b>NVIDIA's USD 108.5 billion credit backstop is essentially credit enhancement for this cohort's financing.</b></p><p class='txt'>That creates a loop. NVIDIA sells them cards; they pledge the cards to raise financing; the proceeds buy more cards. The revenue is real and the cash is real, but the money originates in NVIDIA's own credit.</p><p class='txt'>Another trait of this cohort: insensitive to price, acutely sensitive to delivery timelines. They have no legacy base and are racing a window — launch a quarter late and customers go elsewhere.<b>That explains why their orders cluster in large batches with short lead times, and why their payment terms are the hardest to negotiate.</b></p></div><div class="section"><div class="section-title">Third type of customer: those who buy cards with a budget</div><p class='txt'>Enterprise customers — healthcare, financial services, manufacturing, logistics — buy cards for inference, not for training large models. Individual orders are small and decision cycles are long, but payment is the most reliable because it comes out of annual IT budgets.</p><p class='txt'>This segment currently has the lowest share but the highest-quality growth. Its demand is not driven by the AI narrative but by concrete cost savings, such as customer-service replacement, automated quality inspection and drug screening.<b>This demand will not disappear when a wave of financing recedes, because it is already making money.</b></p><p class='txt'>If this segment's share reaches 20% in three years, Nvidia's revenue mix will be far healthier. Right now it is not there.</p><p class='txt'>The gross-margin structure of this segment is also different. Enterprise customers buy a full solution — software, services, operations and maintenance — which carries a higher gross margin than selling bare cards, but also higher sales costs.<b>If this segment scales, Nvidia's gross-margin structure will shift from "hardware premium" to "integrated hardware and software"; at that point 74.8% will be the floor, not the ceiling.</b></p></div><div class="section"><div class="section-title">Valuation puzzle: commingled revenue</div><p class='txt'>Revenue from three types of customers is a single number in the financials. Investors see USD 115.8 billion in revenue, but cannot see how much comes from operating cash flow, how much from debt, and how much from budgets.</p><p class='txt'>On the most conservative assumption, if half of revenue comes from financing-driven customers, then a two-point rise in interest rates would cut growth in that half from 100% to 20%. <b>Overall growth would fall from 103% to around 60%.</b> This sensitivity has never been disclosed separately, nor can it be derived from the financial statements.</p><p class='txt'>That is why 13.7x: the market does not know how to price a blended revenue mix, so it simply prices it at the worst half. <b>There is only one way to resolve this problem, and that is for the company to disclose its customer structure itself. It may be in the 10-Q, and it may not.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><p class='txt'><b>Three customer types, three kinds of money, one revenue line that blends them together.</b> Those who buy cards out of profit underpin the base; those who buy on debt drive growth; those who buy out of budget represent the future. <b>The valuation problem is that the financials do not separate these three, so the market prices the stock on the worst half. If the 10-Q discloses the customer mix, the 13.7x multiple has a basis for re-rating.</b></p></p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/13</div>
+</body>
+</html>

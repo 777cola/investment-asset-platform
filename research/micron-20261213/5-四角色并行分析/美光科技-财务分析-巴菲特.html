@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财务分析（巴菲特视角） — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261213/5-四角色并行分析/美光科技-财务分析-巴菲特.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/5-四角色並行分析/美光科技-四角色-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/5-Four-Role-Analysis/Micron Technology-Four Roles-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财务分析（巴菲特视角） — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 利润表是奇迹，资产负债表是证据</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $756.75（+6.62%，12/11 收盘） &nbsp;·&nbsp; 市值 约 8,588.6 亿美元（11.35 亿股） &nbsp;·&nbsp; PE(TTM) 约 10.2x（前瞻约 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261213/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四个季度的利润表能讲清这一轮的全部故事。营收从 136.43 亿涨到 542.29 亿，毛利率从 56.0% 涨到 86.8%，净利从 52.40 亿涨到 377.01 亿。<b>同一条产线，同样的设备，四个季度利润率垂直起飞，唯一变的是价格。</b>资产负债表给了另一半证据，总债务只有 51.8 亿美元。</p></div><table class="dt"><caption>四季利润表（百万美元）</caption><thead><tr><th>项目</th><th>FY2026Q1</th><th>FY2026Q2</th><th>FY2026Q3</th><th>FY2026Q4</th></tr></thead><tbody><tr><td>营业收入</td><td>13,643</td><td>23,860</td><td>41,456</td><td>54,229</td></tr><tr><td>营业成本（反算）</td><td>5,997</td><td>6,105</td><td>6,400</td><td>7,182</td></tr><tr><td>毛利</td><td>7,646</td><td>17,755</td><td>35,056</td><td>47,047</td></tr><tr><td>毛利率</td><td>56.0%</td><td>74.4%</td><td>84.6%</td><td>86.8%</td></tr><tr><td>营业利润</td><td>6,136</td><td>16,135</td><td>33,318</td><td>43,751</td></tr><tr><td>营业利润率</td><td>45.0%</td><td>67.6%</td><td>80.4%</td><td>80.7%</td></tr><tr><td>净利</td><td>5,240</td><td>13,785</td><td>28,243</td><td>37,701</td></tr><tr><td>净利率</td><td>38.4%</td><td>57.8%</td><td>68.1%</td><td>69.5%</td></tr><tr><td>有效税率</td><td>14.6%</td><td>14.6%</td><td>15.2%</td><td>13.8%</td></tr></tbody></table><div class="note">营业成本 = 营收 − 毛利，由毛利倒推。有效税率 = (营业利润 − 净利) ÷ 营业利润，为粗算，未考虑营业外收支与少数股东权益。数据来源：美光 FY2026Q1–Q4 季报。</div><table class="dt"><caption>资产负债与回报（FY2026 末）</caption><thead><tr><th>项目</th><th>数值</th><th>读法</th></tr></thead><tbody><tr><td>总债务</td><td>51.8 亿美元</td><td>几乎无净负债</td></tr><tr><td>净资产</td><td>1,388.7 亿美元</td><td>每股账面价值 122.35 美元 × 11.35 亿股</td></tr><tr><td>债务 / 权益</td><td>3.7%</td><td>存储行业周期顶最干净的一次</td></tr><tr><td>FY2026 净利 / 期末净资产</td><td>61.2%</td><td>粗算，未取平均，实际更高</td></tr><tr><td>PB</td><td>6.19x</td><td>股价 756.75 ÷ 122.35</td></tr><tr><td>派息率</td><td>0.81%</td><td>股息率不到 1%</td></tr></tbody></table><div class="note">净资产为市值口径反算，非财报原始权益总额，含商誉与无形资产的会计差异未调整。ROE 用期末净资产，未做期初期末平均。</div><div class="section"><div class="section-title">利润表：涨的是价格，不是效率</div><p class='txt'>看四个季度的营业成本：5,997、6,105、6,400、7,182。营收涨了 297%，成本只涨了 19.8%。<b>这是最干净的证据，成本几乎没动，收入翻了近四倍，差额全部落到毛利里。</b>制造业的规模效应做不到这个程度，只有涨价能做到。</p><p class='txt'>费用端是另一回事。四季营业费用 15.10、16.20、17.38、32.96 亿美元，费用率 11.07%、6.79%、4.19%、6.08%。前三个季度在压缩，Q4 反弹到 6.08%，因为那 32.96 亿里有一次性计提。<b>整体看费用没有失控，Q4 的反弹是唯一需要问的异常项。</b>这一点值得肯定，说明管理层没有在景气时乱花钱。</p><p class='txt'>有效税率 13.8% 到 15.2%，四季稳定。这个税率比美国法定 21% 低，原因是研发抵免与境外低税率地区产能。<b>税率稳定说明利润里没有一次性税务收益，850 亿净利是干净的经营所得。</b>巴菲特会先确认这件事，再做后面的判断。</p></div><div class="section"><div class="section-title">资产负债表：这轮周期顶唯一让人安心的地方</div><p class='txt'>总债务 51.8 亿美元，净资产 1,388.7 亿美元，债务权益比 3.7%。公司口径几乎是零净负债。<b>把这句话放进历史里看才有分量：存储行业过去的周期顶大多伴随债务扩张，2018 年是，2026 年不是。</b></p><p class='txt'>干净的负债表改变了下行的形态。同样是一次价格崩塌，有债的公司要卖资产、砍研发、停分红，现金流撑不住就是偿付危机。<b>零净负债的公司只是利润下滑，研发可以继续，产能可以等，客户关系不会断。</b>这就是为什么这轮下行大概不会出现 2023 年那种被迫减产的被动局面。</p><p class='txt'>代价在分红。派息率 0.81%，股息率不到 1%，钱全部留在产能上。<b>这个选择在扩张期是对的，在周期顶就有争议，因为顶部投的产能，投产时正好赶上价格下行。</b>我倾向于认可这个克制，因为存储的竞争本质是产能竞赛，不投就掉队。</p></div><div class="section"><div class="section-title">现金流量表：这一块是空白，必须标出来</div><p class='txt'>本批数据没有现金流量表，经营现金流、资本开支、存货余额三个关键数字都缺。<b>这是这份分析的第一个缺口，不能拿净利当现金用。</b></p><p class='txt'>可以用三种情形推演。如果现金转化率 80%，经营现金流 679.8 亿美元。如果 60%，509.8 亿。如果 40%，339.9 亿。<b>三条路的含义完全不同，80% 说明公司靠预收款在经营，议价权比报表更强，40% 说明 850 亿利润里有一半变成了存货和应收，利润质量要打折。</b></p><p class='txt'>补这个缺口的动作很明确，翻 FY2026 年报（10-K），三个数都在现金流量表里。看三个数，经营现金流、资本开支、存货。判据是现金转化率不低于 80%，资本开支不超过经营现金流的一半。<b>两个数达标，这门生意的成色确认，不达标，所有关于 2027 年的乐观判断都要打个折。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>利润表讲的是价格，资产负债表讲的是纪律，现金流量表还没讲。</b>三张表里两张极好，一张空白。<b>巴菲特的结论会很直接，这是一家在最好的时候把负债表修干净的公司，值得放进名单，但 6.19 倍 PB 不是他会付的价。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

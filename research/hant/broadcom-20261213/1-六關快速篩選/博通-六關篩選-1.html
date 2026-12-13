@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>六關篩選 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/1-六关快速筛选/博通-六关筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/1-六關快速篩選/博通-六關篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/1-Six-Gate-Screen/Broadcom-Six-Gate Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>六關篩選 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 六關篩選</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>六關打 40 分，扣分全在第四到第六關：管理層邊界、價格、紀律。前三關接近滿分。<b>FY2026Q4 營收 354.42 億美元、同比 +96.7%，AI 半導體 223 億美元、同比 +245%，毛利率 72.0%、淨利率 44.4%。</b>這是把客戶的晶片部門整包接過來的生意，客戶越自研，它越受益。</p><p class='txt'>問題出在價格。12/11 收盤 350.80 美元，市值 1.67 萬億美元，TTM 市盈率 37.7 倍，前瞻 17.8 倍。財報後單日 +8.72%，股價還是比 52 週高點低 27.2%。<b>好生意、好位置、貴價格，動作只能是持有觀察，不是追這根大陽線。</b></p></div><table class="dt"><caption>六關篩選（10 分制，綜合 60 分）</caption><thead><tr><th>關卡</th><th>判定</th><th>評分</th><th>依據</th></tr></thead><tbody><tr><td>第一關：能力圈</td><td>透過</td><td>8/10</td><td>替雲廠把自研晶片從圖紙做到量產，按晶圓出貨收錢，再疊一層 VMware 訂閱費，一句話說得清</td></tr><tr><td>第二關：好生意</td><td>透過</td><td>9/10</td><td>毛利率 74.15%、營業利益率 51.74%、稅後淨利率 42.68%，無晶圓廠，資本支出輕</td></tr><tr><td>第三關：護城河</td><td>透過</td><td>8/10</td><td>SerDes 與 IP 複用二十年，客製專案 18 到 24 個月一輪，客戶中途換人須重做驗證，扣分在客戶集中</td></tr><tr><td>第四關：管理層</td><td>存疑</td><td>7/10</td><td>陳福陽併購整合紀錄罕見，但 286 億美元淨負債、VMware 提價換來的客戶怨氣、接班人未定</td></tr><tr><td>第五關：安全邊際</td><td>不通過</td><td>3/10</td><td>37.7 倍 TTM，17.8 倍前瞻隱含 EPS 19.75 美元，比本報告樂觀情形還高 10%</td></tr><tr><td>第六關：紀律</td><td>存疑</td><td>5/10</td><td>買入前提能寫清，驗證點卻在 2027 年 3 月，中間四個月沒有資料可看</td></tr><tr><td>綜合</td><td>持有觀察</td><td>40/60</td><td>已有倉位不動，新錢等 290 美元以下，或 FY2027 前兩季 AI 收入跑到 280 億美元/季</td></tr></tbody></table><div class="note">評分口徑為本報告自訂，六項加總 8+9+8+7+3+5=40。資料來源：博通 FY2026Q4 財報（2026/12/09 美股盤後）、日線收盤（2026/12/11，350.80 美元）。</div><div class="section"><div class="section-title">前三關：客戶把晶片部門外包給了它</div><p class='txt'>先看這門生意。一家雲廠想省錢，不想買通用 GPU，就把自己的模型需求交給博通：博通出 SerDes、出封裝方案、出後端設計，台積電出產能，晶片打上客戶的牌子。客戶拿到的是比通用 GPU 便宜、比自己從零做快的專用晶片，博通拿到的是設計費加晶圓轉售的毛利。<b>FY2026Q4 營收 354.42 億美元、同比 +96.7%，其中 AI 半導體 223 億美元、同比 +245%，一塊業務就頂當季營收的 62.9%。</b></p><p class='txt'>這門生意的財務形態好得不像是製造業。全年毛利率 74.15%、營業利益率 51.74%、淨利率 42.68%，Q4 單季淨利 157.19 億美元。公司不建晶圓廠，資本支出相對營收很低，賺到的錢大部分能變成現金。第二關給 9 分，扣的那 1 分是毛利率正在被 ASIC 結構往下拉：Q4 單季 72.0%，比全年 74.15% 低 2.2 個百分點。</p><p class='txt'>第三關給 8 分。護城河不是專利數量，是三件事疊在一起：一是 SerDes 與類比 IP 的複用，速率從 112G 到 224G 每一代都要重新驗證，後來者要從頭攢。二是定製專案的週期，一顆 3 奈米 ASIC 從定義到量產 18 到 24 個月，客戶做到一半想換人，等於把兩年時間和幾億美元流片費扔掉。三是產能位置，博通在台積電的 3 奈米與 CoWoS 排產裡排得靠前。<b>扣分在客戶集中，AI 收入靠少數幾個大客戶撐著，任何一家調低自研預算，報表立刻見顏色。</b></p></div><div class="section"><div class="section-title">第四關：併購機器的帳還沒還完</div><p class='txt'>陳福陽 2006 年起執掌 Avago，2015 年買下老博通，2016 年買 Brocade，2018 年買 CA，2019 年買 Symantec 企業安全，2023 年 11 月以約 690 億美元完成 VMware。這套打法的模板二十年沒變：用債務買下現金流穩定的老公司，砍成本，把永久授權改成訂閱，提價，再用現金流還債和分紅。</p><p class='txt'>成績單擺在那：VMware 從永久授權轉訂閱後，軟體這塊從零頭變成每年幾百億美元的現金牛。代價也擺在那：總債務 572.2 億美元，現金 286.2 億美元，淨負債 286 億美元，每年光利息就是二十多億美元的量級。派息率 30.93%，一年分出去約 140 億美元（粗算），一邊分紅一邊背著 286 億淨負債。<b>這不是危險信號，是這家公司的常態：用便宜的債換貴的股權，只要現金流不斷，槓桿就是工具。</b></p><p class='txt'>扣 3 分的地方有三處。一是接班人，陳福陽 1952 年生，2026 年 74 歲，公司沒有公開的接班安排，半導體解決方案總裁 Charlie Kawwas 是市場默認的人選，但沒被驗證過。二是 VMware 提價換來的客戶關係，據公開報導，部分大客戶在評估遷移，歐洲與英國的監管也盯過這筆交易。三是這套打法依賴一件事：永遠能找到下一塊便宜的資產。VMware 之後，市場上這個體量的標的已經不多了。</p></div><div class="section"><div class="section-title">第五關：37 倍 TTM 對 17.8 倍前瞻</div><p class='txt'>350.80 美元、47.6 億股，市值 1.67 萬億美元。TTM 淨利 454.66 億美元，EPS 9.55 美元，市盈率 36.7 倍，給定的 PE 是 37.7 倍，差 2.6%，原因見交叉驗證模組。前瞻 17.8 倍，反推市場給的 FY2027 EPS 是 19.75 美元，對應淨利約 940 億美元。<b>我的樂觀情形是 EPS 17.90 美元、淨利 852 億美元，市場的預期比我的樂觀還高 10%。</b></p><p class='txt'>這個落差不是算術問題，是口徑問題。17.8 倍的分母不是已實現的利潤，是 FY2027 AI 收入 1,250 億美元這個目標全部兌現之後的利潤。目標本身是公司 12 月 9 日上調的，比 Q4 年化 892 億美元高 40%。換句話說，你付 17.8 倍，買的是管理層的一張路線圖。第五關給 3 分，理由很簡單：<b>如果目標是 100% 兌現，現價公道。如果只兌現七成，現價是 32 倍，貴了。</b></p><p class='txt'>第六關 5 分。買入前提能寫進 200 字：AI 收入按季度 280 到 310 億美元推進、毛利率守住 70%、非 AI 業務不再失速、淨負債兩年內降到 150 億美元以下。四條都能在季報裡核對，問題是驗證節奏，下一次財報在 2027 年 3 月，中間四個月只有產業鏈傳聞可看。對一個剛漲了 8.72% 的標的，這個等待期本身就是成本。</p></div><div class="section"><div class="section-title">否決項與待驗證項</div><p class='txt'>硬否決一條都沒觸發：賺錢方式說得清，五年自由現金流為正，管理層沒有誠信污點，競爭優勢沒被不可逆侵蝕。這決定了它進的是「觀察池」，不是「迴避池」。</p><p class='txt'>軟否決有一條：<b>如果買入理由變成「FY2027 AI 目標 1,250 億美元」，那就是在為一個尚未發生的目標付錢，和博傻只隔一層窗戶紙。</b>本報告不接受把公司目標當作業績。</p><p class='txt'>待驗證清單四條，按時間排：一，2027 年 3 月 FY2027Q1，AI 半導體收入是否到 280 億美元以上，這是 1,250 億目標的季度門檻。二，同一份財報裡的毛利率，跌到 70% 以下說明 ASIC 結構在吃掉定價權。三，非 AI 業務增速，Q4 只有 +13.8%，若轉負說明老業務在給新業務輸血。四，淨負債從 286 億美元往哪走，每年 140 億美元分紅加併購習慣，這條很難快速下降。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>40/60，持有觀察。</b>前三關說的是生意，後三關說的是價格和人。生意沒有壞，護城河在變寬，但 37.7 倍 TTM、17.8 倍前瞻已經把 FY2027 的目標提前折進了股價。<b>觸發條件寫死：股價回到 290 美元以下（對應 FY2027 中性 EPS 約 19 倍），或 FY2027Q1、Q2 連續兩季 AI 收入站上 280 億美元且毛利率不低於 70%。</b>兩者出現一個，評級上調到買入，都不出現就繼續持有，不追。</p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

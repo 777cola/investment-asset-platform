@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business analysis (Duan Yongping's perspective) — Micron Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/5-四角色并行分析/美光科技-商业分析-段永平.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261213/5-四角色並行分析/美光科技-四角色-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/micron-20261213/5-Four-Role-Analysis/Micron Technology-Four Roles-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Business analysis (Duan Yongping's perspective) — Micron Technology</h1>
+  <div class="subtitle">Micron Technology (MU) | Who pays, why they pay, and how long they can keep paying</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $756.75 (+6.62%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 858.86 billion (1.135 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 10.2x (forward approximately 4.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/micron-20261213/00-Micron Technology-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>The essence of this business is selling bandwidth, not capacity. An HBM chip sells for several times the price of standard DRAM of the same area, and the premium lies in the speed at which it moves data to the GPU's doorstep. Buyers therefore split into two worlds: <b>a custom world locked in by qualification, and a standard world driven by spot prices.</b> Most of the former's 2027 volume is already contracted, while the latter is seeing spot price gains of nearly 800%.</p></div><table class="dt"><caption>Three customer types and bargaining power</caption><thead><tr><th>Customer base</th><th>Product</th><th>Pricing mechanism</th><th>Bargaining power</th><th>2027 visibility</th></tr></thead><tbody><tr><td>AI accelerator card makers (NVIDIA dominant, AMD second)</td><td>HBM</td><td>Joint certification + long-term agreements locking in volume and price</td><td>Strong: 18 months of certification; switching suppliers requires requalification</td><td>High: most 2027 supply already contracted</td></tr><tr><td>Server and smartphone OEMs, cloud providers</td><td>Standard DRAM, LPDDR5</td><td>Quarterly contracts + spot</td><td>Three oligopolists, but with interchangeable products</td><td>Low: market-following pricing</td></tr><tr><td>SSD and enterprise storage customers</td><td>NAND</td><td>Predominantly spot</td><td>Weak: four or more competitors, high price elasticity</td><td>Low: most like a commodity</td></tr></tbody></table><div class="note">Customer circles are treated as a qualitative judgment; the company did not disclose segment revenue or customer concentration for HBM, DRAM and NAND in this release. The pricing mechanism is based on the company's earnings-call commentary (26 long-term agreements, most 2027 HBM supply already contracted, prices up sharply year on year).</div><div class="section"><div class="section-title">Who pays: two worlds, two price sets</div><p class='txt'>The first circle is HBM. The customers are Nvidia, AMD and cloud companies' in-house chips, and what they buy is bandwidth. The rule of this circle is joint qualification: from sample submission to mass production takes a year and a half, and only after qualification is there any right to discuss volume. <b>Once inside this circle, the customer's cost of switching suppliers is not money but the time to re-schedule production lines and re-run model validation.</b> The company says most of its 2027 HBM supply is already contracted, with prices up sharply year on year; what that means is that a substantial portion of 2027 revenue is already locked in.</p><p class='txt'>The second circle is standard DRAM and NAND. The customers are server ODMs, handset makers and module makers. This circle has no qualification barrier, only lead times and prices; buyers go with whichever of the three is cheapest. <b>In 2026 prices in this circle rose the most violently, with DRAM spot prices up nearly 800% year on year (media figure), but the reason for the surge was HBM crowding out capacity, not a sudden improvement in demand.</b></p><p class='txt'>The relationship between the two circles is a single capacity pool. Fab capacity is finite, and each bit of HBM made sacrifices three bits of standard DRAM. <b>So the stronger HBM is, the tighter standard DRAM is; the tighter standard DRAM is, the more prices rise; and the more prices rise, the more money the company makes.</b> This chain ran very smoothly in 2026. Whether it keeps running in 2027 depends on whether HBM demand growth outpaces the speed of capacity transfer.</p></div><div class="section"><div class="section-title">Why pay: one HBM die determines a card's throughput</div><p class='txt'>The bottleneck in AI training and inference has shifted from compute to memory. No matter how fast a GPU's compute units are, data that cannot be fed in leaves them idling. <b>HBM's value lies not in capacity but in bandwidth and latency; it stacks memory next to the GPU and connects directly via a silicon interposer.</b> That physical placement makes it irreplaceable. Standard DDR sits on the motherboard and incurs latency of a different order of magnitude.</p><p class='txt'>Customers are therefore insensitive to HBM pricing but sensitive to whether they can secure supply. An accelerator card cannot ship without HBM, and the cost of failing to ship far exceeds the cost of HBM price increases. <b>This is the truest source of pricing power: not technological leadership, but customers' delivery dependence on you.</b></p><p class='txt'>Management's line is that AI's demands on memory capacity and performance keep rising, and HBM demand growth will outpace conventional DRAM through 2028. <b>If that holds, the first circle's high gross margin has at least two more years to run. If it is only 2027, then the 86.8% gross margin in 2026 marks the peak of this cycle.</b></p></div><div class="section"><div class="section-title">How long can it pay: long-term contracts lock in 2027, not 2028</div><p class='txt'>The 26 long-term agreements are the most important structural change in this business in two decades. They replace spot prices with contract prices: customers lock in volume and price ahead of time, and the company locks in revenue and capacity planning ahead of time. <b>Both sides benefit — customers get certainty, the company gets visibility — at the cost of giving up part of the upside from higher prices.</b></p><p class='txt'>The problem is duration. The company only said that most HBM supply for 2027 is already contracted; it did not mention 2028, did not say what proportion of volume is locked, and did not disclose penalty clauses. <b>A contract locking 80% of volume with a 30% penalty for breach is a completely different thing from a contract locking 40% of volume that can be cut at any time.</b> The two look identical in the financial statements but differ twofold in risk.</p><p class='txt'>So my answer is: 2027 is payable, 2028 is unknown. <b>2027 cash flow is already fixed by contract — that is the part you can bet on. 2028 will be renegotiated, and the price then depends on new capacity and AI capex, both unknowns.</b> That is why the market gives it a 10x PE rather than 20x: not because it distrusts 2027, but because it dares not price 2028.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>This is a two-layer business: the top layer is locked in by qualification, the bottom layer is driven by spot pricing.</b> The top layer determines 2027 profit; the bottom layer determines the 2028 inflection.<b>There is only one metric to watch: HBM as a share of revenue. The company does not disclose this figure, so it can only be inferred from the gross margin trend; gross margin is still rising, which means the HBM share is still climbing.</b></p></div>
+</div>
+<div class="footer">Micron Technology (MU) · 2026/12/13</div>
+</body>
+</html>

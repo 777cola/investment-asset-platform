@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⑧ 决策框架：什么价格买、什么信号卖、什么情况不碰 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/16-八篇深度长文/甲骨文-08-决策框架.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/16-八篇深度長文/甲骨文-八篇長文-8.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/16-Eight-Long-Essays/Oracle-Eight Essays-8.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>⑧ 决策框架：什么价格买、什么信号卖、什么情况不碰 — 甲骨文</h1>
+  <div class="subtitle">八篇长文之八 | 把判断变成可以执行的规则</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>前面七篇讲的是怎么看，这篇讲的是怎么做。规则要简单到不需要临场判断，价格到了就执行，信号出现就退出。<b>投资最难的不是分析，是在该动的时候动，在该等的时候等。</b></p></div><table class="dt"><caption>三情景与动作</caption><thead><tr><th>情景</th><th>目标价</th><th>相对现价</th><th>动作</th></tr></thead><tbody><tr><td>悲观</td><td>64.8 美元</td><td>-33.3%</td><td>不碰，等更低</td></tr><tr><td>中性</td><td>102.0 美元</td><td>+5.0%</td><td>观察，不建仓</td></tr><tr><td>乐观</td><td>138.0 美元</td><td>+42.0%</td><td>确认信号后建仓 3% 至 5%</td></tr></tbody></table><div class="note">三情景假设见 m04 估值表。目标价为报告自定，不构成预测。</div><div class="section"><div class="section-title">第一步：先判断自己是谁</div><p class='txt'>同一只股票，不同的人该有不同动作。如果你已经有 AI 算力敞口，这只股票加的是杠杆，不是分散，仓位应该更低。如果你的组合里全是消费和医药，它提供的是一块低相关的资产，可以稍微多一点。</p><p class='txt'>如果你是做三个月的交易，看的是催化剂和情绪，FY2027Q2 财报是最近的节点。如果你是做三年的投资，看的是现金流拐点，那要等到 2027 年。<b>先想清楚自己是哪一种，再谈价格。</b></p></div><div class="section"><div class="section-title">第二步：把便宜定义清楚</div><p class='txt'>便宜不是一个绝对的数字，是一个相对的条件。对这家公司，我的定义是三个条件同时满足。前瞻 PE 低于 10 倍，也就是 85 美元以下。评级展望不是负面。自由现金流有转正的迹象。</p><p class='txt'>三个条件同时满足，才叫便宜。只满足一个，叫跌得多。只满足两个，叫有吸引力但不确定。<b>市场最喜欢在「只满足一个」的时候给人错觉，因为价格跌了，人会本能地觉得便宜。</b></p></div><div class="section"><div class="section-title">第三步：把卖出信号写死</div><p class='txt'>卖出信号三条。评级下调至投机级，无条件卖。最大客户出现融资违约或重组，无条件卖。连续两个季度毛利率低于 58%，减半。三条都是事件，不是价格，因为价格波动太大，用价格止损会被反复打掉。</p><p class='txt'>还有一条软性信号。如果管理层在财报会上开始用「调整后」这个词解释现金流，说明真实数字不好看，这是一个预警。<b>管理层语言的变化，往往领先财务数字两个季度。</b></p></div><div class="section"><div class="section-title">第四步：时间表</div><p class='txt'>最近的节点是 FY2027Q2 财报，预计 12 月中下旬。这份财报看三个数，毛利率、资本开支、全年现金流指引。第二个节点是明年 3 月的 Q3 财报，那是第一个完整反映融资环境变化的季度。第三个节点是明年 6 月的年报，会披露债务到期结构和折旧政策。</p><p class='txt'>三个节点走完，这只股票的轮廓就清楚了。在那之前，任何仓位都是对未披露信息的赌。<b>耐心不是美德，是策略。</b></p><p class='txt'>加一条关于仓位大小的数学。这只股票的 Beta 是 1.81，波动是市场的一点八倍。同样金额的仓位，它贡献的风险是别人的近两倍，所以「5% 仓位」在这只股票上等于别人的 9%。<b>按风险预算算，它的仓位上限应该比同市值的公司低一半。</b></p><p class='txt'>再补一条关于机会成本。这笔钱放在微软或者谷歌，年化预期回报大概 8% 到 10%，波动小得多。买甲骨文赌的是修复，修复到位能赚四成，但要等两年，年化不到两成。<b>多出来的那几个百分点，值不值得承担评级下调的尾部，是每个人自己要回答的问题。</b></p><p class='txt'>最后一句话关于纪律。规则写下来容易，执行难。跌到 88 美元的时候人会想再等 85，涨回 110 的时候人会想早知道 90 就买了。<b>这些想法不产生收益，只消耗判断力。规则定了就执行，这是唯一能对抗情绪的办法。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>决策框架四句话：先判断自己是谁，把便宜定义成三个条件，卖出信号写成事件，时间表按财报排。</b>四句话执行下来，最难的不是分析，是忍住。<b>这只股票现在需要的不是勇气，是纪律。</b></p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

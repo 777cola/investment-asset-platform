@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第六篇：管理层 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/16-八篇深度长文/博通-06-管理层.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/16-八篇深度長文/博通-八篇長文-6.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/16-Eight-Long-Essays/Broadcom-Eight Essays-6.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>第六篇：管理层 — 博通</h1>
+  <div class="subtitle">一台跑了二十年的并购机器</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>陈福阳管这家公司二十年，只做一件事：用债务买现金流稳定的老公司，砍成本，转订阅，提价，还债，再买下一家。<b>LSI、老博通、Brocade、CA、Symantec、VMware，六笔并购，一套模板，没有一次失手。</b>这是科技行业里最稀缺的能力，也是最难交接的能力。</p></div><div class="section"><div class="section-title">模板的六个动作</div><p class='txt'>第一步选标的，标准是产品老化、客户稳定、增长停滞、现金流好。第二步融资，用债务加少量股票，尽量不稀释。第三步砍成本，管理费用砍三分之一，研发只留核心。第四步改模式，永久授权变订阅，客户要么续费要么搬家。第五步提价，因为客户迁移成本高，涨 30% 也得付。第六步回收现金，还债、分红、回购，然后重复。</p><p class='txt'>这套模板在软件公司身上最有效，因为软件的成本是人力，砍完就没了，收入却是订阅的，可以年年涨。VMware 是这套模板的极致版本，约 690 亿美元买下来，改订阅，收入量级跃升。</p><p class='txt'>模板的边界在哪。它需要三个条件：便宜的资产、可砍的成本、能提价的客户。VMware 之后，第一个条件变得困难，市场上这个体量的软件公司不多了，半导体的标的更贵。<b>所以公司转向内生，把资源压在 AI 定制芯片上，这个转向不是战略选择，是弹药打光。</b></p></div><div class="section"><div class="section-title">资本配置的成绩单</div><p class='txt'>二十年六笔大并购，没有一笔失败到需要减值。这在并购史上罕见，大部分公司的并购成功率不到三成。博通的成功率接近百分百，原因是它不买增长，只买现金流，而且买完就砍成本，不指望协同。</p><p class='txt'>成绩单的具体数字：营收从 2013 年的几十亿美元到 2026 年的 1,065.31 亿，净利率 42.68%，ROE 40.6%。股价二十年涨了几十倍。<b>这些数字背后是一个很朴素的逻辑：用便宜的钱买贵的现金流，然后不搞花样。</b></p><p class='txt'>代价是杠杆。总债务 572.2 亿美元，净负债 286 亿美元，一年利息二十多亿美元。这个杠杆不算高，但它是常态，不是过渡状态。公司习惯了背着债过日子，也习惯了每年分红 140.6 亿美元。<b>这套结构在利率低的时候舒服，在利率高的时候是负担。</b></p></div><div class="section"><div class="section-title">接班与治理的缺口</div><p class='txt'>陈福阳 1952 年生，2026 年 74 岁。公司没有公开的接班时间表。这不是八卦，是估值问题，因为这套并购打法高度依赖一个人的判断，买什么、出什么价、什么时候停手，都是他的决定。</p><p class='txt'>候选人有两位。半导体解决方案集团总裁 Charlie Kawwas 管着增长最快的 ASIC 与网络业务，是技术侧的人选。软件集团 CEO Tom Krause 管着 VMware 与订阅化改造，是运营侧的人选。<b>两个人代表两条路，继续押 AI 硬件，还是回到软件现金牛，这个选择会决定公司未来十年的形态。</b></p><p class='txt'>治理这一块，公司是干净的。二十年没有财务重述，没有审计保留意见，没有会计处理被处罚的记录。同期英伟达因为 10-Q 延期把披露可靠性推上台面，博通这边没有这类噪音。<b>唯一的争议是 VMware 提价带来的客户关系代价，那是商业选择，不是治理问题。</b></p></div><div class="section"><div class="section-title">薪酬与利益：职业经理人的激励结构</div><p class='txt'>陈福阳的持股低于 1%，这在创始人主导的科技公司里很少见。他的财富来自每年的股权授予，不是创业时的原始股。这个结构决定了他的行为方式：把利润和股价做上去，因为这两件事直接决定他的报酬。</p><p class='txt'>这个激励结构对股东是好事，因为它对齐了短期目标。它也有盲点，因为长期投入（比如自建晶圆厂、培育第二增长曲线）不产生当期利润，在股权激励的框架里会被低估。<b>博通二十年没有做过重资产的长期投入，这与激励结构有关，不完全是行业选择。</b></p><p class='txt'>董事会的构成也值得一看。主席 Henry Samueli 是 1991 年创立老博通的人，技术出身，持股约 2% 量级，是公司里唯一有创始人身份的人。他的存在让董事会不至于完全被财务导向主导。<b>但他也是 1950 年代生人，年龄结构上和 CEO 是同一代人，接班问题在董事会层面同样没有答案。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>并购模板跑了二十年，六笔大并购没有一笔失败，这是科技行业最稀缺的资本配置能力。</b>代价是 286 亿美元净负债的常态，以及一个悬着的问题：74 岁的 CEO 之后是谁。治理干净，没有污点，接班安排空白。<b>估值上扣 4 个点的倍数，扣的就是接班这一项，不是能力。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

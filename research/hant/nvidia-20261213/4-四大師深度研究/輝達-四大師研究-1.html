@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四大師研究 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/4-四大师深度研究/英伟达-四大师研究.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/4-四大師深度研究/輝達-四大師研究-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/4-Four-Masters/NVIDIA-Four Masters-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>四大師研究 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 四大師研究</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>四個人的結論罕見地接近：生意是一流的，價格這次也進了合理區間，唯一讓人不敢下手的是 12/4 那份 10-Q 延期公告。段永平會說這是「看得懂的好生意遇到看得懂的價格」，巴菲特會補一句「但我看不懂它的應收帳款」，蒙格會把問題翻譯成「市場為什麼會把一家利潤翻倍的公司打到 13 倍」，李錄會提醒收費站的收費標準寫在附註裡。<b>四個人都同意：先等 10-Q，再談倉位。</b></p></div><table class="dt"><caption>三情境估值（以 FY2028 EPS 為基準，12 個月目標價）</caption><thead><tr><th>情境</th><th>核心假設</th><th>FY2028 EPS</th><th>目標 PE</th><th>目標價</th><th>相對現價</th></tr></thead><tbody><tr><td>悲觀</td><td>客戶資本支出 2027 年見頂，收入認列口徑收緊，FY2028 營收下滑 10%</td><td>8.00 美元</td><td>10x</td><td>80 美元</td><td>-37%</td></tr><tr><td>中性</td><td>增速從 103% 降到 35%，毛利率守住 73%，10-Q 無重述</td><td>14.44 美元</td><td>12x</td><td>173 美元</td><td>+36%</td></tr><tr><td>樂觀</td><td>FY2028 增速 50% 以上，機櫃級產品放量，毛利率回到 75%</td><td>16.80 美元</td><td>14x</td><td>235 美元</td><td>+84%</td></tr></tbody></table><div class="note">FY2028 EPS 中性值 14.44 美元 = 127.53 ÷ 8.83（前瞻 PE 反推）。悲觀與樂觀為本報告假設，目標 PE 參考當前 13.7 倍 TTM 與 2025 年以來的估值區間下沿。現價 127.53 美元（2026/12/11）。</div><div class="section"><div class="section-title">段永平：看得懂的好生意，終於遇到看得懂的價格</div><p class='txt'>這門生意我看得懂。賣算力，客戶排隊，價格自己定，毛利率 74.9%，淨利率 62.5%，帳上淨現金 590 億美元，不用求人借錢。這種生意模式在我看過的公司裡排得上前幾名。十年前我說過，好生意就是傻子都能經營的公司，輝達現在離這個標準差得遠，它太依賴一個人和一代產品，但也夠好了。</p><p class='txt'>價格呢？13.7 倍 TTM，8.8 倍前瞻，半年前是 28 倍。<b>同樣的生意，價格打了對折，利潤還翻了一倍，這種情況不常見。</b>按我的算法，如果它未來五年能保持 20% 的成長，現在這個價是便宜的，如果只能保持 10%，也就值這個價。</p><p class='txt'>很多人現在說這是十年一遇的機會，我不這麼看。機會不在於跌了多少，在於你懂不懂它為什麼跌。2000 年網路泡沫的時候，很多公司跌了九成，後來又跌了一半，因為跌到便宜和真的便宜是兩件事。</p><p class='txt'>但有一件事我沒搞懂。<b>10-Q 為什麼交不出來。</b>財報是公司的成績單，成績單晚交，只有兩種可能，一種是流程問題，一種是內容有問題。我分不清是哪種，分不清就不下重手。我可以等，等一份完整的報表，等一個不需要我去猜的價格。不追跌，是因為跌本身不是買入理由。</p></div><div class="section"><div class="section-title">巴菲特：護城河沒動，但我看不懂它的應收</div><p class='txt'>先看護城河。這家公司有定價權，毛利率 74.9% 維持了四個季度，營業利益率 66.9%，客戶還得先付錢。這種生意我在 1972 年買喜詩糖果的時候見過一次，在 1988 年買可口可樂的時候見過一次。護城河是真的，而且比大多數科技公司深，因為它不在晶片上，在二十年積累的軟體生態裡。</p><p class='txt'>再看資本配置。淨現金 590 億美元，總債務 387 億美元，派息率 10.74%，剩下的利潤留在表內擴產。這個做法我認可，一家 ROE 117% 的公司不該把利潤分掉。</p><p class='txt'>問題在資產的另一側。<b>淨利率 62.5%，上一季營業現金流只有淨利的 40%，前五大客戶的應收占到七成。</b>這三個數放在一起，說明它在替客戶墊錢。我買過不少公司，凡是收入增長快於現金回收的，最後都要回答一個問題：這些應收最後收得回來嗎。10-Q 延期讓這個問題沒有答案。我寧願少賺一段，也不願意在附註沒讀之前付錢。錯過一次不丟人，看錯一次很貴。</p></div><div class="section"><div class="section-title">芒格：跌一半的原因不是估值，是信任</div><p class='txt'>反過來想。一家營收翻倍、毛利率 75%、淨現金 590 億美元的公司，股價從 239 美元跌到 127 美元，跌了 46.7%。如果只是估值殺，從 28 倍殺到 13.7 倍，殺完了就該穩住。它沒有穩住，因為殺的不是估值，是信任。</p><p class='txt'>信任這東西的定價方式很特別。<b>你不需要證明自己有問題，你只需要讓人沒法證明你沒問題。</b>一份延期的 10-Q 就做到了這件事。市場裡有幾類錢，一類看成長，一類看現金流，一類看治理。前兩類在 13.7 倍這裡已經開始買了，第三類還沒進場，第三類恰恰是持倉週期最長的那一類。</p><p class='txt'>再說激勵。管理層把客戶的算力需求變成了自己的收入，同時用供應承諾和信用擔保把未來的產能鎖住。這個做法在需求上行時是護城河，在下行時是絞索。<b>我不擔心它的競爭力，我擔心它在替整個行業的資產負債表兜底。</b>聰明人做傻事的時候，通常是因為別人都在做。</p><p class='txt'>還有一點值得說：這一輪下跌裡最該看的是公司會不會用回購托價。如果它選擇不托，說明管理層認為現金該留在表內，那對長期股東是好事，對短期股價不是。</p></div><div class="section"><div class="section-title">李錄：收費站還在，收費標準寫在附註裡</div><p class='txt'>從文明演進的角度看，這一輪 AI 是過去兩百年裡少見的通用技術擴散，算力是它的基礎設施。收費站的位置只有幾個，輝達是其中最顯眼的一個，因為它同時掌握了晶片、機櫃和網路三層的標準和產能。這種位置一旦形成，通常能維持十年以上，因為它不是靠一項專利，是靠一整個生態的慣性。</p><p class='txt'>估值上，13.7 倍 TTM 對一個還在翻倍增長的基礎設施公司來說不貴。如果十年後全球算力支出比現在高五倍，而輝達還能拿走其中的四成，今天的市值只是起點。<b>長期看，這類公司的回報不來自倍數擴張，來自利潤的複利。</b></p><p class='txt'>但長期主義不等於忽略短期事實。收費站的問題是收費標準不能自己隨便改，得寫在附註裡讓人看得見。10-Q 現在看不見。我的做法是：先把這個位置放進入選名單，等報表補齊，再用三年期的視角算一次現金流折現。如果那時的價格還是 13 倍上下，這就是一個可以拿十年的倉位。如果用十年期算，現在最大的變數不是 AI 需求，是客戶什麼時候停止借債買卡。這件事 10-Q 會告訴我一半答案。</p></div><div class="section"><div class="section-title">四個人的交集與分歧</div><p class='txt'>交集有三條。第一，生意品質沒有爭議，毛利率、淨利率、現金儲備三項都在歷史最好水準。第二，價格已經從「貴得沒法談」變成「可以談」，13.7 倍配 103% 的增速，賠率站在買方。第三，10-Q 是唯一的攔路石，四個人都把它列為必要條件而不是參考條件。</p><p class='txt'>分歧只有一條，而且是程度上的：段永平和李錄願意等，等到報表出來再買，理由是機會不會只出現一次。巴菲特和芒格更保守，他們認為一家需要用自己資產負債表替客戶融資的公司，商業模式已經變異，即便報表乾淨，估值也該打折。<b>換句話說，前兩位在等價格，後兩位在等模式。</b></p><p class='txt'>我的裁決偏向後者一半。等 10-Q 是對的，但不能把等待變成永遠不買。給一個明確條件：10-Q 無重述 + 營業現金流／淨利回到 0.6 以上，兩條同時滿足，就按中性情景 12 倍建倉。只有一條滿足，只做小倉位。</p></div><div class="section"><div class="section-title">賠率判斷：上行 36%，下行 37%，中間卡著一份 10-Q</div><p class='txt'>三情境攤開。悲觀 80 美元，跌 37%，觸發條件是客戶資本支出見頂加上收入認列口徑收緊。中性 173 美元，漲 36%，條件是增速從 103% 降到 35%，毛利率守住 73%。樂觀 235 美元，漲 84%，條件是機櫃級產品放量、毛利率回到 75%。</p><p class='txt'>按 25%、50%、25% 的機率加權，期望值 165.25 美元，比現價高 29%。<b>這個數字看著很吸引人，但它有一個陷阱：悲觀情境不是一個平滑的 37%，它大概率以「重述」或「減值」的方式一次性發生。</b></p><p class='txt'>所以賠率不能按期望值算，要按事件的二元性算。10-Q 乾淨，你賺 36%。10-Q 有重述，你虧 37%，而且是在一天之內。這個賭局的勝率不由分析決定，由審計和董事會決定。</p><p class='txt'><b>結論：賠率站在買方，但下注的時點不在今天。</b>等 10-Q，等的是一個把二元風險變成一元風險的窗口。窗口打開那天，價格可能已經漲了 10%，那 10% 是買確定性付的錢，值得付。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>四個人三個同意一個保留：生意一流，價格合理，先等報表。</b>13.7 倍 TTM 配 103% 的營收增速，是這家公司上市以來少見的錯配。中性情景 173 美元，比現價高 36%，悲觀 80 美元，低 37%，機率加權期望 165 美元。<b>動作：10-Q 提交且無重述，同時營業現金流／稅後淨利回到 0.6 以上，按 5% 倉位建倉，目標價 173 美元。若出現重述或減值，取消全部買入計劃，已有倉位減半。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

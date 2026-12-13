@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行業研究（蒙格視角） — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/5-四角色并行分析/博通-行业研究-芒格.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/5-四角色並行分析/博通-四角色-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/5-Four-Role-Analysis/Broadcom-Four Roles-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>行業研究（蒙格視角） — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 誰能讓它不舒服</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>芒格不問它為什麼好，問誰能讓它不舒服。答案有三層：客戶把設計收回去，第二供應商切進來，台積電把產能給別人。<b>三層裡最可能發生的是第一層，因為它不需要技術突破，只需要客戶下一個決心。</b>行業格局看起來對博通有利，實際上權力的天平在客戶那邊。</p></div><table class="dt"><caption>競爭格局（2026/12）</caption><thead><tr><th>角色</th><th>與博通的關係</th><th>它的籌碼</th><th>威脅等級</th></tr></thead><tbody><tr><td>谷歌、Meta、字節</td><td>客戶，也是潛在的自研主導者</td><td>訂單分配權、自研團隊規模</td><td>高</td></tr><tr><td>Marvell</td><td>客製化 ASIC 第二供應商</td><td>低價、願意接小專案</td><td>中</td></tr><tr><td>輝達</td><td>通用 GPU 的替代方案</td><td>機櫃級方案、生態、交付速度</td><td>中</td></tr><tr><td>台積電</td><td>代工與先進封裝</td><td>產能分配</td><td>中</td></tr><tr><td>Arista</td><td>網路設備商，博通的客戶</td><td>整機整合能力</td><td>低</td></tr></tbody></table><div class="note">威脅等級為本報告自訂。客戶名單據公開報導。</div><div class="section"><div class="section-title">對手不是 Marvell，是客戶的決心</div><p class='txt'>Marvell 在客製化 ASIC 上跟了五年，規模還是博通的零頭。原因是這行不是拼報價，是拼「第一次就做對」。一顆 3 奈米大晶片流片失敗，損失幾億美元加六個月，客戶不敢把主力產品交給一個沒做過的團隊。<b>所以 Marvell 只能接小專案，等客戶長大。</b></p><p class='txt'>真正能動博通的是客戶自己。雲廠的自研團隊一年比一年大，從架構定義到後端實現的邊界在移動。今天客戶做前端、博通做後端，五年後客戶可能連後端也自己做，只把最難的 IP 買走。<b>這個移動不需要任何技術突破，只需要招人和時間。</b></p><p class='txt'>輝達的威脅在另一個維度。它不搶客製訂單，它搶「要不要自研」這個決定。當機櫃級方案夠好夠快，客戶自研的動力就下降。<b>輝達每降一次價，博通就少一個潛在客戶，這條傳導鏈比直接競爭更隱蔽。</b></p></div><div class="section"><div class="section-title">行業格局：三家分完，沒有第四家</div><p class='txt'>AI 算力的供給端只有三家：輝達做通用 GPU，博通做定製 ASIC，台積電做代工。三家各佔一段，誰也不進誰的地盤。這種格局在產業史上是穩定的，因為每家的門檻都是二十年積累。</p><p class='txt'>穩定不等於舒服。博通這段門檻是 IP 與客戶關係，比台積電的資本支出門檻低，比輝達的生態門檻也低。<b>門檻低的意思是，只要客戶願意投入，繞過它比繞過另外兩家容易。</b></p><p class='txt'>所以行業格局的判斷是：短期三家分完，長期博通這一段最容易被侵蝕。蒙格會說，一家公司如果護城河是「客戶暫時不想自己做」，那這條河會乾。</p></div><div class="section"><div class="section-title">週期：上行第三年，最危險的是斜率</div><p class='txt'>AI 資本支出從 2024 年算起，2026 年是第三年。北美四大雲廠的資本支出還在調升，輝達 FY2027Q3 營收 1,158 億美元、同比 +103%，需求端沒有減速。記憶體同期也在超級週期裡，美光 FY2026Q4 營收同比 +379%。</p><p class='txt'>客製化 ASIC 在這輪週期裡的位置更靠前，滲透率還在早期。今天 AI 算力裡大部分還是通用 GPU，客製化晶片的占比沒有權威數字，方向是明確的。<b>滲透率早期加需求上行，這是市場願意給 37.7 倍的原因，也是風險最大的位置，因為市場已經把最好的情況定價了。</b></p><p class='txt'>週期的拐點不會以「收入下降」的形式出現，會以「增速下降」的形式出現。營收同比從 97% 掉到 50% 再到 30%，每一檔都會殺一次估值。<b>看收入絕對值會晚三個季度，看訂單增速才是領先指標。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>三家分完的穩定格局，但博通那一段的門檻最低。</b>Marvell 只能搶價格，客戶的決心能改結構，輝達能改客戶的決策，台積電握產能。<b>行業判斷：短期無對手，長期最容易被侵蝕，週期還在向上第三年但斜率會先掉。這就是給 26 倍而不是 37 倍的理由。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

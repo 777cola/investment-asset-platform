@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>段永平視角 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/15-段永平视角/英伟达-段永平视角.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/15-段永平視角/輝達-段永平視角-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/15-Duan-Yongping-View/NVIDIA-Duan Yongping-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>段永平視角 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 段永平視角</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>有人問我輝達能不能買，我說先別急。這家公司的生意我看得懂，賣算力，客戶排隊，毛利率 74.8%，不用借錢，這種生意不多。價格也不貴了，13.7 倍，半年前是 28 倍。<b>但報表看不懂，我就不買。</b> 不是它不好，是我不知道它好不好，這兩件事差很遠。</p></div><table class="dt"><caption>六個問題的答案</caption><thead><tr><th>問題</th><th>答案</th><th>一句話理由</th></tr></thead><tbody><tr><td>這門生意好嗎</td><td>好，是我見過最好的幾門之一</td><td>客戶排隊，毛利率 74.8%，不用借錢</td></tr><tr><td>十年後它還在嗎</td><td>在，但不會像今天這麼賺錢</td><td>算力需求長期存在，壟斷地位不一定存在</td></tr><tr><td>看得懂嗎</td><td>生意看得懂，報表看不懂</td><td>10-Q 交不出來這件事，超出我的經驗</td></tr><tr><td>什麼價格買</td><td>13 倍上下可以談，10 倍是好價格</td><td>按 103% 的增速，13 倍已經是折價</td></tr><tr><td>最怕什麼</td><td>最怕客戶沒錢，其次怕自己看錯</td><td>應收帳款七成在五個人手裡</td></tr><tr><td>那現在怎麼辦</td><td>等</td><td>等一份能看懂的報表</td></tr></tbody></table><div class="note">以下為本報告按段永平公開表達的投資原則推演，非本人發言。</div><div class="section"><div class="section-title">問：這門生意好嗎？</div><p class='txt'>好。好在哪？客戶排隊等貨，價格自己定，毛利率 74.8%，淨利率 62.5%，帳上還有 590 億美元淨現金。這種生意我見得不多，上一次見到是茅台。</p><p class='txt'>生意好的標準其實很簡單，就是別人搶不走你的客戶，你還不用求人。輝達現在兩條都占。客戶換晶片要重寫程式，一換就是一年，這一年裡模型落後一個版本，沒人願意承擔這個損失。<b>這叫差異化，差異化的本質是客戶離不開你。</b></p><p class='txt'>不過話說回來，生意好不等於投資好。好生意買貴了照樣虧錢，這個道理我講過很多次。240 美元附近買的人，今天虧了 47%，公司這一年賺的錢比任何時候都多。這就是買貴了的代價。</p></div><div class="section"><div class="section-title">問：十年後它還在嗎？</div><p class='txt'>在。十年後 AI 算力肯定比今天多得多，這一點我不懷疑，因為算力現在像電一樣，是基礎設施。基礎設施的生意不會消失。</p><p class='txt'>但它會不會還像今天這麼賺錢，我沒把握。<b>壟斷的位置通常維持不了十年，不是因為對手強，是因為客戶不想讓你一直賺這麼多。</b>雲廠自研晶片、博通做定製 ASIC、AMD 追效能，這些事十年前就在做，只是那時候沒人當真。</p><p class='txt'>我的判斷是十年後它還在，但毛利率可能從 75% 掉到 50% 多。那時候它就是個好公司，不是印鈔機。<b>投資要看的是這十年裡利潤怎麼走，不是十年後它叫什麼名字。</b>這兩件事經常被搞混。</p></div><div class="section"><div class="section-title">問：看得懂嗎？</div><p class='txt'>生意看得懂，報表看不懂。這兩件事要分開說。</p><p class='txt'>生意我看得懂，就是賣算力，客戶是誰、為什麼買、為什麼離不開，我都能講清楚。報表我看不懂，10-Q 為什麼交不出來，董事會調查查的是什麼，那 1,020 億美元的口徑怎麼算，我一個都答不上來。</p><p class='txt'><b>看不懂的東西不碰，這是我給自己定的規矩，三十年沒破過，不是謙虛。</b>有人覺得等報表出來價格就漲上去了，那也沒關係，錯過一次機會不丟人，看錯一次很貴。我做企業的時候也是這樣，看不懂的生意不做，哪怕別人賺得比我多。</p></div><div class="section"><div class="section-title">問：什麼價格買？</div><p class='txt'>13 倍上下可以談，10 倍是好價格。</p><p class='txt'>怎麼算的？我不用 DCF，太複雜，算出來的東西自己都不信。我用一個笨辦法：假設它未來五年平均成長 25%，五年後淨利大概翻三倍，那時候給它 15 倍，市值是現在的 3.3 倍，年化 27%。這個回報可以接受，前提是 25% 的成長能實現。</p><p class='txt'>如果只成長 10%，五年後淨利是現在的 1.6 倍，給 12 倍，市值是現在的 1.4 倍，年化 7%。<b>所以價格不是關鍵，成長能不能持續才是關鍵。</b>13.7 倍這個價格，已經把「成長會放緩」打進去了一大半。剩下那一小半，要看 10-Q 才知道該不該打。</p></div><div class="section"><div class="section-title">問：最怕什麼？</div><p class='txt'>最怕客戶沒錢。這是我最擔心的一件事，比競爭擔心得多。</p><p class='txt'>你看，應收帳款七成在五個客戶手裡。這五個人是誰，市場上都猜得到，都是大公司，不會賴帳。但他們買卡的錢是借來的，借來的錢要還利息，利息高了就買不動。<b>一家公司的命運握在客戶的資產負債表上，這不是好結構。</b></p><p class='txt'>第二怕自己看錯。我看到的是毛利率 74.8%，看不到的是那 1,020 億美元到底怎麼算的。看錯一次不可怕，可怕的是一直以為自己看對了。</p><p class='txt'>這兩怕其實是一件事：我不知道它到底有多少收入是真的、多少是轉了一圈回來的。這個不知道，比任何競爭都讓我不安。</p></div><div class="section"><div class="section-title">問：那現在怎麼辦？</div><p class='txt'>等。</p><p class='txt'>不追跌，是因為跌不是買入理由。半年前 220 美元有人搶，現在 127 美元沒人要，同一家公司，價格差 42%，生意沒變。<b>變的是信心，不是價值。</b>信心這東西來得快去得也快，等它回來的時候，價格就回去了。</p><p class='txt'>等什麼？等 10-Q。這份報表交出來，如果現金流是健康的，13 倍就是錯殺，我買。如果現金流不健康，13 倍就是合理價，我不買，也不後悔。</p><p class='txt'><b>做對的事，把事情做對。對我來說，不碰看不懂的東西就是做對的事。</b>至於別人在 127 美元抄底賺了多少，那跟我沒關係。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>好生意，好價格，看不懂的報表。</b>營收 1,158 億美元、毛利率 74.8%、淨現金 590 億美元，這三條說明生意是我看得懂的那一類。13.7 倍的價格已經把成長放緩打進去了。<b>動作只有一個字：等。等 10-Q，報表能看懂的那天再決定買不買，這比在 127 美元猜要有意義得多。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

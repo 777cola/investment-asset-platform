@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>④ Financial reality: four misread numbers and one overlooked number — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/16-八篇深度长文/英伟达-04-财务真相.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/16-八篇深度長文/輝達-八篇長文-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261213/16-Eight-Long-Essays/NVIDIA-Eight Essays-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>④ Financial reality: four misread numbers and one overlooked number — NVIDIA</h1>
+  <div class="subtitle">NVIDIA (NVDA) | Part Four</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $127.53 (+1.56%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 3.07 trillion (24.07 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 13.7x (forward approximately 8.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261213/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>The same earnings report can yield opposite conclusions because four figures are routinely conflated. <b>The 62.5% net margin is TTM; the single quarter was only 56.4%. The 74.9% gross margin is TTM; the single quarter was 74.8%. The USD 65.287 billion net profit includes a tax-rate change. The USD 3.07 trillion market cap uses 24.07 billion shares.</b> Sort out these four bases before discussing valuation.</p></div><table class="dt"><caption>Four commonly misread figures</caption><thead><tr><th>Digital</th><th>Common Misreadings</th><th>Correct methodology</th><th>Impact</th></tr></thead><tbody><tr><td>Net margin 62.5%</td><td>Thinking it was also 62.5% for the single quarter</td><td>TTM 62.5%, Q3 single-quarter 56.4%</td><td>Overstates quarterly profitability by 6 percentage points</td></tr><tr><td>Gross margin 74.9%</td><td>Thinking gross margin is improving</td><td>Gross margin held flat at 74.8% to 75.0% across the four quarters</td><td>Gross margin is not a source of growth</td></tr><tr><td>Net profit RMB 65.29 billion</td><td>Believed the year-on-year doubling was entirely driven by operations</td><td>Impact of the tax-inclusive rate reverting from 6.3% to 15.8%</td><td>Operating improvement partly offset by tax rate</td></tr><tr><td>Market cap RMB 3.07 trillion</td><td>Because the share capital changed</td><td>24.07 billion shares × USD 127.53</td><td>Share count unchanged; price is what moved</td></tr></tbody></table><div class="note">Source basis: stockanalysis quarterly tables and statistics page (2026/12/11), FY2027Q3 results announcement.</div><div class="section"><div class="section-title">Misreading 1: What exactly is the net margin?</div><p class='txt'>TTM net margin is 62.5%, a figure that appears on almost every market data platform. But it is a four-quarter average; the latest single quarter is only 56.4%.</p><p class='txt'>Where does the difference come from? Tax rate. Q3's effective tax rate was 15.8%, Q2 was 6.3%, and Q1 was negative (non-operating gains). Averaging the three quarters yields the inflated 62.5%. <b>Using 62.5% to project next quarter's net profit overstates it by 6 percentage points.</b></p><p class='txt'>Correct usage: use 62.5% for TTM valuation, and 56% to 57% for next quarter's EPS.</p><p class='txt'>This difference matters enormously when calculating a target price. Projecting FY2028 with 62.5% overstates net profit by 6%, pushing the target price 6% too high. The gap between 13.7x and 14.5x is often the dividing line between a buy and a sell decision. <b>Get the basis wrong and the conclusion follows, and the error is well hidden.</b></p></div><div class="section"><div class="section-title">Misreading 2: Is gross margin improving?</div><p class='txt'>No. Across the four quarters: 75.00%, 74.93%, 74.98%, 74.82% — a flat line, slightly down at the end.</p><p class='txt'>The market sometimes reads "gross margin 74.9%, above 74.8% in the year-ago period" as improvement. That is a rounding illusion. <b>What is actually improving is the operating margin, from 65.6% to 66.2% to 66.9%, because the expense ratio is falling.</b></p><p class='txt'>The distinction matters for the call. Flat gross margin with a rising operating margin means no deterioration on the cost side and operating leverage on the expense side. That is the profile of a mature company, not one still in breakout mode.</p><p class='txt'>One layer deeper. A flat gross margin means selling price and unit cost move in proportion — the company cannot fully pass through upstream price increases and can only hold the ratio steady. A rising operating margin means expenses are growing slower than revenue, so operating leverage remains. <b>Together, the two say profitability has reached a steady state: future profit growth must come from revenue growth, not margin expansion.</b></p></div><div class="section"><div class="section-title">The number that gets ignored: RMB 12.2 billion</div><p class='txt'>Operating profit USD 77.52 billion, net profit USD 65.287 billion — a gap of USD 12.233 billion. That gap is the sum of taxes and other non-operating items.</p><p class='txt'>Why does it matter? Because it tells you how much of profit is pre-tax. In Q2 the gap was only USD 4.046 billion; in Q3 it widened to USD 12.233 billion, with the extra USD 8.2 billion mostly taxes. <b>If the gap keeps widening, the tax rate is still climbing and net margin has further to fall.</b></p><p class='txt'>Conversely, if the gap returns to USD 6–7 billion in Q4, net margin recovers to around 60% and market worries about "peak profit" ease somewhat. This is a better leading indicator than revenue.</p></div><div class="section"><div class="section-title">The real earnings problem is not in these numbers</div><p class='txt'>All four misreadings can be corrected by reconciling the definitions, and once corrected you will find the income statement is clean. The real problem lies outside the statements: operating cash flow is only 40% of net income, and the 10-Q cannot be filed.</p><p class='txt'><b>When a company has a clean income statement but no cash flow statement, the right move is not to trust the income statement but to wait for the cash flow statement.</b> The income statement can be adjusted through accounting policy; the cash flow statement cannot.</p><p class='txt'>So the conclusion of this piece is: do not spend time splitting hairs over decimals; wait for that document. Once it is out, every debate is settled at once.</p><p class='txt'>A note on how to use that 0.40 cash flow ratio. If it returns to 0.6 next quarter, the gap was a timing issue and receivables are being collected. If it stays at 0.4, the gap is structural and revenue is financing customers. <b>The same number, two interpretations, pointing in completely opposite directions. That is why you must wait for the statements rather than rely on inference.</b> Inference gives you a range; the statements give you an answer. Investing needs the latter.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><p class='txt'><b>Four numbers were misread, one was ignored, and the real problem lies outside the statements.</b> The 62.5% is TTM, not a single quarter; gross margin is flat, not rising; net profit includes a tax-rate change; market cap uses 24.07 billion shares.<b> What was ignored is the USD 12.2 billion between operating profit and net profit, which shows the tax rate is normalizing. But these are minor issues — the big one is that the 10-Q was not filed.</b></p></p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/13</div>
+</body>
+</html>

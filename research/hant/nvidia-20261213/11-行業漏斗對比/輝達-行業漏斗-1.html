@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行業漏斗 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261213/11-行业漏斗对比/英伟达-行业漏斗.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261213/11-行業漏斗對比/輝達-行業漏斗-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/11-Industry-Funnel/NVIDIA-Industry Funnel-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>行業漏斗 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 行業漏斗</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $127.53（+1.56%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3.07 萬億美元（240.7 億股） &nbsp;·&nbsp; PE(TTM) 約 13.7x（前瞻約 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>把 AI 算力鏈條上的六家公司擺在一起，市值、增速、毛利率、PE、ROE 五項對齊，結論很反直覺。<b>增速 103% 的那家 PE 最低，13.7 倍，而增速 97% 的那家 37.7 倍，增速 41% 的那家 22.5 倍。</b> 市場沒有算錯，市場是在給報表可信度定價。六家裡值得繼續跟的只剩輝達與台積電，一個最便宜，一個最穩。</p></div><table class="dt"><caption>AI 算力六家橫向對比（2026/12/11 收盤口徑）</caption><thead><tr><th>公司</th><th>市值</th><th>最新季營收增速</th><th>毛利率</th><th>PE(TTM)</th><th>前瞻 PE</th><th>ROE</th><th>定位</th></tr></thead><tbody><tr><td>輝達</td><td>3.07 萬億美元</td><td>+103.2%</td><td>74.9%</td><td>13.7x</td><td>8.8x</td><td>117.4%</td><td>通用算力與機櫃級系統</td></tr><tr><td>博通</td><td>1.67 萬億美元</td><td>+96.7%</td><td>74.2%</td><td>37.7x</td><td>17.8x</td><td>46.9%</td><td>客製化 ASIC 與交換器晶片</td></tr><tr><td>台積電</td><td>1.58 萬億美元</td><td>+41.2%</td><td>65.9%</td><td>22.5x</td><td>16.0x</td><td>41.9%</td><td>先進製程與 CoWoS</td></tr><tr><td>美光</td><td>8,589 億美元</td><td>+379.3%</td><td>80.7%</td><td>10.2x</td><td>4.3x</td><td>88.3%</td><td>HBM 與 DRAM</td></tr><tr><td>AMD</td><td>6,961 億美元</td><td>資料中心 +97%</td><td>56.0%</td><td>91.1x</td><td>27.9x</td><td>12.0%</td><td>通用 GPU 挑戰者</td></tr><tr><td>甲骨文</td><td>3,030 億美元</td><td>+29.6%</td><td>64.0%</td><td>15.2x</td><td>11.4x</td><td>41.2%</td><td>下游雲端與算力買家</td></tr></tbody></table><div class="note">增速為各公司最新已披露季度營收同比（輝達 FY2027Q3、博通 FY2026Q4、台積電 2026Q3 美元口徑 +41.2%、美光 FY2026Q4、甲骨文 FY2027Q1、AMD 為資料中心分部 +97% 而總營收增速未取到同一口徑）。毛利率、PE、ROE 為 stockanalysis 統計頁 TTM 口徑，2026/12/11。</div><div class="section"><div class="section-title">粗篩：三條淘汰線</div><p class='txt'>第一條線，市值低於 1,000 億美元的直接出局。這一輪 AI 基建的贏家已經集中在少數幾家，小公司分享不到定價權，只能吃剩下的邊角料。這一條淘汰了所有二線供應商與大多數設備商。</p><p class='txt'>第二條線，PE 超過 40 倍且增速低於 50% 的，出局。這條線淘汰 AMD，91.1 倍 PE，資料中心增速 97% 但總營收增速遠低於此，生態短板又被反覆驗證。</p><p class='txt'>第三條線，處在下游買方位置、負債過高的，出局。這條線淘汰甲骨文，債務 1,691 億美元、自由現金流為負，它是這輪週期的需求方，不是供給方。</p></div><div class="section"><div class="section-title">剩下的三家：博通、台積電、美光、輝達</div><p class='txt'>博通是好公司，37.7 倍 PE、17.8 倍前瞻、AI 收入同比 +245%，但它的問題在集中度。客製化 ASIC 的客戶只有幾家超大規模雲，任何一家的專案延期都會打到它的報表上。<b>37.7 倍的價格，買的是一個客戶名單。</b></p><p class='txt'>美光更特殊。10.2 倍 PE、4.3 倍前瞻、80.7% 毛利率，看著最便宜，但它是純週期品。週期股的 PE 在頂部最低，因為市場知道這一季的利潤不可持續。<b>用 PE 買週期股，等於在最貴的時候覺得最便宜。</b></p><p class='txt'>台積電最穩，65.9% 毛利率、41.9% ROE、22.5 倍 PE，增速 +41.2%。它是整條鏈的地基，誰都繞不開，缺點是缺少彈性。</p><p class='txt'>輝達是唯一同時滿足高增速與低估值的：+103.2% 增速、13.7 倍 PE、74.9% 毛利率。三項放在一起，在六家裡是唯一的組合，也是這份名單裡唯一值得當主倉處理的一個。這也解釋了為什麼市場對它這麼苛刻，因為它已經沒有對標物，只能自己跟自己比。</p></div><div class="section"><div class="section-title">組合層面：六家裡怎麼配</div><p class='txt'>如果不用單選題的思維，六家裡真正能進組合的只有兩家。台積電當地基，估值 22.5 倍不便宜但確定性最高，適合放 5% 到 6%。輝達當彈性，13.7 倍配 103% 增速，適合放 3% 到 8%，視 10-Q 結果而定。</p><p class='txt'>其餘四家不是不能買，是不適合現在買。博通 37.7 倍，需要它的定製 ASIC 訂單繼續超預期才能撐住。美光 10.2 倍，是週期頂部的讀數，買它等於賭週期還能走一年。AMD 91.1 倍，賭的是生態追趕，勝率不高。甲骨文 15.2 倍看著便宜，但債務 1,691 億美元壓在上面。</p><p class='txt'><b>一個組合裡同時放輝達和台積電是有意義的，前者賺倍數修復，後者賺產能稀缺。兩家相關性高，但驅動因素不同。</b></p></div><div class="section"><div class="section-title">為什麼是它：三個不可複製的組合</div><p class='txt'>第一個組合是增速與估值的錯配。六家裡只有它的增速在 100% 以上，同時 PE 在 15 倍以下。博通增速接近但 PE 是它的三倍，美光 PE 更低但增速來自週期。</p><p class='txt'>第二個組合是毛利率與增速的並存。一家公司要麼高成長低毛利（AMD 56.0%），要麼高毛利低成長（台積電 65.9% 配 41.2%），很少兩者兼得。輝達 74.9% 配 103.2%，這個組合在過去十年裡沒有出現過第二次。</p><p class='txt'>第三個組合是現金與回報率。淨現金 590 億美元，ROE 117.4%，帳上不缺錢還能維持 100% 成長，這在半導體歷史上沒有第二個樣本。<b>這意味著它的成長不需要股東再掏錢，也不需要債權人相信故事。</b></p><p class='txt'>三個組合加起來，13.7 倍的價格就是市場對報表的折價，不是對生意的折價。</p><p class='txt'>把時間拉長看更清楚。2023 年底它的 PE 是 65 倍，2025 年是 40 倍，2026 年初是 28 倍，現在是 13.7 倍。四次下台階，每一次都不是因為增速掉了，是因為市場對它能維持多久的信心掉了。<b>倍數下台階的過程還沒結束，但空間已經不大了。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><p class='txt'><b>六家篩完只剩輝達與台積電。</b>台積電最穩，輝達最便宜，其餘四家各有硬傷：博通太貴且集中，美光是週期頂讀數，AMD 估值與生態雙短板，甲骨文是買方且負債過重。<b>動作：輝達作為主倉候選，等 10-Q，台積電作為對照倉，22.5 倍 PE 不便宜但確定性最高。</b></p></p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/13</div>
+</body>
+</html>

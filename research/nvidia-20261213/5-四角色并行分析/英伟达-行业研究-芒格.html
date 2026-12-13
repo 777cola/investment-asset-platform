@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行业研究（芒格视角） — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/5-四角色并行分析/英伟达-行业研究-芒格.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/5-四角色並行分析/輝達-四角色-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/5-Four-Role-Analysis/NVIDIA-Four Roles-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>行业研究（芒格视角） — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 站在链条最高处，也站在最拥挤的位置</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>AI 算力这条链条上，英伟达拿走 74.8% 的毛利率，台积电 65.9%，美光 80.7%，博通 74.2%，下游云厂和模型公司分剩下的。<b>这条链的价值分配极度向上游集中，而集中度最高的位置，通常也是被替代意愿最强的位置。</b> 周期处在第三年，最贵的钱已经花完，最难的比较刚开始。</p></div><table class="dt"><caption>AI 算力链条的竞争格局（2026/12）</caption><thead><tr><th>玩家</th><th>路线</th><th>最新季度营收</th><th>同比</th><th>威胁度</th></tr></thead><tbody><tr><td>英伟达</td><td>通用 GPU + 机柜级系统 + 网络</td><td>1,158.44 亿美元</td><td>+103%</td><td>在位者</td></tr><tr><td>博通</td><td>定制 ASIC（XPU）+ 交换芯片</td><td>354.42 亿美元</td><td>+97%</td><td>高：抢的是超大规模云自研预算</td></tr><tr><td>AMD</td><td>通用 GPU（MI450 系列）+ EPYC</td><td>134 亿美元（Q3 2026）</td><td>数据中心 +97%</td><td>中：生态是短板</td></tr><tr><td>台积电</td><td>先进制程与 CoWoS 代工</td><td>467.2 亿美元（美元口径）</td><td>+41%</td><td>低：是上游而非对手</td></tr><tr><td>云厂自研</td><td>TPU、Trainium、MTIA</td><td>未单独披露</td><td>暂未披露</td><td>中高：长期替代压力</td></tr></tbody></table><div class="note">英伟达、博通、AMD、台积电数据为各自最新季报（2026/11/17、2026/12/09、2026/11/03、2026/10/15）。云厂自研芯片不单独披露收入。</div><div class="section"><div class="section-title">价值分配：一条链上三个收租点</div><p class='txt'>上游两个卡点。台积电的先进制程与 CoWoS 封装，毛利率 65.9%，全世界只有它能做。HBM 三巨头（SK 海力士、三星、美光），美光毛利率 80.7%，比英伟达还高，因为存储现在是最紧的物料。</p><p class='txt'>中游是英伟达，74.8% 毛利率，把 GPU、CPU、网络、机柜打包卖。下游是云厂与模型公司，微软、亚马逊、谷歌、Meta 加上一批 AI 实验室，他们的毛利在 30% 到 60% 之间，但资本开支占收入的比例是历史最高。</p><p class='txt'><b>这条链的特征是：越上游越赚，越下游越借。</b>上游三家（台积电、存储、英伟达）拿走整条链七成以上的利润，下游为了不掉队只能加杠杆。这种结构在需求上行时人人赚钱，在需求见顶时会先杀下游，再杀中游。</p></div><div class="section"><div class="section-title">周期位置：第三年，最贵的一年</div><p class='txt'>从 2023 年算起，这一轮 AI 基建已经走了三年。第一年买训练卡，第二年买推理卡，第三年买机柜和电。每一年的采购理由都不一样，但每一年的增速都在 100% 附近，这说明需求还没有进入存量替换阶段。</p><p class='txt'>芒格会问的问题是这个：<b>什么东西会让这条链在一年内掉头？</b>三个答案。电力和土地拿不到批文，模型公司的融资窗口关上，或者推理成本下降太快导致算力过剩。前两个是外生变量，第三个是内生变量，而且已经在发生。</p><p class='txt'>所以周期位置判断是：还在上行，但斜率最陡的一段过去了。接下来的增长要靠企业推理和主权算力，这两块的单价低、决策慢、毛利薄。</p><p class='txt'>一个可以对照的坐标是美光。它 FY2026Q4 营收同比 +379%，毛利率 80.7%，净利率 63.8%，比英伟达还猛。存储是这一轮最紧的物料，也是最典型的周期品。<b>当上游的周期品比终端芯片还赚钱的时候，说明这一轮短缺已经到了尾声，因为所有人都在扩产。</b></p></div><div class="section"><div class="section-title">谁会先死：不是英伟达，是替它垫钱的人</div><p class='txt'>如果 AI 资本开支掉头，最先出问题的不是英伟达。它的毛利率 74.8%、净现金 590 亿美元，能扛两年需求下滑。最先出问题的是靠项目融资买卡的 AI 云，和第二批跟进的主权项目。</p><p class='txt'>这也是芒格最不喜欢的一类结构：<b>上游把风险转移给了下游，下游用杠杆接住，然后上游再给下游做担保。</b>循环一旦形成，链条上任何一个环节的信用事件都会传导回来。</p><p class='txt'>英伟达现在的处境是：它既是收租的人，也是担保的人。收租的部分值 13.7 倍，担保的部分该打几折，市场还没有定价。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>链条位置极好，周期位置不坏，结构性风险在循环。</b>上游三家拿走七成利润，英伟达是中游唯一的收租点。周期还在上行，但最陡的一段过去了。<b>要盯的不是 AMD 的份额，是下游杠杆什么时候断。下游断的时候，英伟达的毛利率还在，收入会掉得比市场预期快。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

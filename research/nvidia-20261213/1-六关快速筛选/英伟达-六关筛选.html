@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>六关筛选 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/1-六关快速筛选/英伟达-六关筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/1-六關快速篩選/輝達-六關篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/1-Six-Gate-Screen/NVIDIA-Six-Gate Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>六关筛选 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 六关筛选</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>六关打 45 分，扣分的位置和半年前完全反了过来。生意那三关接近满分，FY2027Q3 营收 1,158.44 亿美元、同比 +103%，毛利率 74.8%、营业利润率 66.9%，净现金 590 亿美元。第五关这次过了：127.53 美元对应 13.7 倍 TTM、8.8 倍前瞻，距 52 周高点 -46.7%，估值从“最贵的确定性”变成了“打折的确定性”。<b>掉分全在第四关和第六关，10-Q 因董事会调查与出口管制审查延期提交，披露可靠性成了这一轮真正的风险项。</b></p></div><table class="dt"><caption>六关筛选（10 分制，综合 60 分）</caption><thead><tr><th>关卡</th><th>判定</th><th>评分</th><th>依据</th></tr></thead><tbody><tr><td>第一关：能力圈</td><td>通过</td><td>8/10</td><td>卖 GPU、卖机柜、卖网络，一句话说得清，扣 2 分在客户的钱从哪来，NeoCloud 与 AI 实验室的付款能力看不透</td></tr><tr><td>第二关：好生意</td><td>通过</td><td>10/10</td><td>毛利率 74.8%、营业利润率 66.9%、TTM 净利率 62.5%，净现金 590 亿美元，客户先付钱后拿货</td></tr><tr><td>第三关：护城河</td><td>通过</td><td>9/10</td><td>CUDA 生态、机柜级系统、对 CoWoS 与 HBM 产能的优先锁定，扣 1 分给 ASIC 与云厂自研芯片的份额侵蚀</td></tr><tr><td>第四关：管理层</td><td>不通过</td><td>5/10</td><td>执行力二十年没失手，但 12/4 公告 10-Q 延期，董事会调查与出口管制审查未结，披露可靠性打折</td></tr><tr><td>第五关：安全边际</td><td>通过</td><td>7/10</td><td>13.7 倍 TTM、8.8 倍前瞻、距 52 周高点 -46.7%，扣 3 分因为分母这张利润表本身在接受调查</td></tr><tr><td>第六关：纪律</td><td>存疑</td><td>6/10</td><td>买入前提能写清：10-Q 提交且无重述。等待期不确定，期间没有新的安全垫</td></tr><tr><td>综合</td><td>持有观察</td><td>45/60</td><td>已有仓位不动，新钱等 10-Q 落地，或股价回到 110 美元以下</td></tr></tbody></table><div class="note">评分口径为本报告自定，合计 8+10+9+5+7+6=45。价格与行情为 2026/12/11 收盘，财务为 FY2027Q3（截至 2026/10/25）。</div><div class="section"><div class="section-title">前三关：生意没变，数字还在翻倍</div><p class='txt'>先看基本面有没有坏。FY2027Q3 营收 1,158.44 亿美元，同比 +103.21%，环比 +20.4%，连续第三个季度环比加速。数据中心 1,076 亿美元，同比 +110%，占收入 92.9%。非数据中心部分 82.44 亿美元（粗算，1,158.44 减 1,076），环比 +14.5%，游戏与汽车没有拖后腿。</p><p class='txt'>利润表还是那台机器。毛利 866.76 亿美元、毛利率 74.8%，营业利润 775.20 亿美元、营业利润率 66.9%，比上一季的 66.2% 还高一点。TTM 净利 2,262.56 亿美元，净利率 62.5%。现金 977.3 亿美元、总债务 387.1 亿美元，净现金 590 亿美元，ROE 117%。</p><p class='txt'>需求这一侧也没有看到裂缝。数据中心 1,076 亿美元里，超大规模云、AI 云与主权客户、企业三块都在增长，英伟达自己给的下一季指引没有下调。真正的分歧不在需求，在需求背后的钱：如果客户靠发债和循环协议买卡，需求就在提前透支未来两年的预算。</p><p class='txt'>这三关给满分不是因为数字好看，是因为这门生意的结构没变：客户要排队，产能被提前买光，公司自己不用建晶圆厂。<b>一家公司连续四个季度同比翻倍，毛利率还稳在 75%，这在制造业里没有第二个样本。</b></p></div><div class="section"><div class="section-title">第四关：10-Q 交不出来，这一关只能扣分</div><p class='txt'>第四关从半年前的 7 分掉到 5 分，掉分的原因不是能力。11/17 的季报本身没有问题，1,158 亿美元营收、数据中心 +110%，都落在了公司自己给过的区间里。问题出在 12/4：公司公告 10-Q 延期提交，理由是董事会调查与出口管制审查等事项尚未完成。</p><p class='txt'>一份季报的新闻稿和一份 10-Q 的差别在哪？新闻稿是三条汇总数，10-Q 是附注、关联方、承诺、或有负债、收入确认细节。<b>延期提交等于告诉市场：这三条数我敢发，但底下那张明细表我还没准备好。</b>对一家市值 3 万亿美元、应收账款高度集中的公司，这句话的杀伤力比任何一次财报不及预期都大。</p><p class='txt'>12/5 那天的反应很直接，单日 -7.8%，纳指 -2.37%。跌的不是业绩，是“这份报表能不能信”。管理层这一关评的是可信度，不是经营水平，所以只能扣分。</p></div><div class="section"><div class="section-title">第五、六关：13.7 倍不是便宜，是市场在打折报表</div><p class='txt'>第五关这次通过了，7 分。127.53 美元、240.7 亿股，市值 3.07 万亿美元，TTM 净利 2,262.56 亿美元，PE 13.70 倍，前瞻 8.83 倍。半年前同一家公司是 28 倍 TTM，市场把它当成长股。今天 13.7 倍，市场把它当周期股。<b>同一个生意，两种定价，差别不在增长率，在信任。</b></p><p class='txt'>扣 3 分的原因很明确：便宜的分母正在被调查。如果利润表经得起核对，13.7 倍配 103% 的增速是明显的错杀。如果附注里那 1,020 亿美元口径的云服务协议与租约需要重述（据媒体解读，公司未确认），那么 62.5% 的净利率就要打折，13.7 倍也就没那么便宜了。两种情况的价差能到 40%。</p><p class='txt'>拿同行做个坐标。博通 37.7 倍 TTM、台积电 22.5 倍、AMD 91.1 倍、美光 10.2 倍。英伟达 13.7 倍，只比周期属性最强的存储高一档，比做定制 ASIC 的博通便宜一半多。市场给它贴的标签已经从“AI 龙头”换成“卖铲子的周期股”，这个标签对不对，就是这份报告要回答的问题。</p><p class='txt'>第六关给 6 分。买入前提可以写死：10-Q 提交、无重述、审计意见干净。这三个条件都可以核对，但时间不由投资者定。<b>在 10-Q 落地之前买入，买的不是估值，是对一份还没写完的附注的信任。</b></p></div><div class="section"><div class="section-title">否决项与待验证项</div><p class='txt'>否决项只有一条，写在这里：如果 10-Q 最终披露存在收入确认口径调整、或对关联方与客户融资安排计提减值，本报告评级直接降到回避，不看价格。</p><p class='txt'>待验证项三条。第一，FY2027Q3 的供应承诺与信用担保余额，上季末是 2,790 亿美元与 1,085 亿美元，本季数据随 10-Q 一起延期，暂未披露，这项决定表外风险有没有继续膨胀。第二，Q4 指引与毛利率，上季电话会给的 Q4 毛利率指引区间在 71% 到 72% 一带，本季实际 74.8%，说明成本压力比预期轻，需要下一季确认。第三，10-Q 里前五大客户的应收占比，上季是 70% 量级，这个数字如果继续上升，收入的现金含量就在下降。</p><p class='txt'>还有一件容易被忽略的事，报告日 12/13 是周日，价格停在 12/11 的 127.53 美元，距 52 周低点 125.53 只有 1.6%。这个位置意味着过去一年买入的人几乎全部浮亏，筹码结构很差，任何一条坏消息都会被放大。</p><p class='txt'>三条里第一条最硬。<b>表外承诺是这家公司唯一能自己制造、也能自己藏起来的风险。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>45/60，持有观察，不追跌。</b>生意三关满分，说明基本面没有坏。第四关不通过，说明报表的可信度出了问题。第五关通过，说明价格已经把坏消息打进去一部分。三个结论合起来只有一个动作：已有仓位拿着，不在 127 美元这个位置加，也不在这个位置割。<b>触发条件写死：10-Q 提交且无重述，评级上调到“逢回调买入”，若出现重述或减值，直接降为回避。价格条件放第二位，110 美元以下才有纯粹的估值买点。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

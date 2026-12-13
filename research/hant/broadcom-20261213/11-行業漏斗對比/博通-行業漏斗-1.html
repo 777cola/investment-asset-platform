@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行業漏斗 — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/11-行业漏斗对比/博通-行业漏斗.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/11-行業漏斗對比/博通-行業漏斗-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/11-Industry-Funnel/Broadcom-Industry Funnel-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>行業漏斗 — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 行業漏斗</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>六家 AI 晶片公司放在一張表上，結論有點反直覺：最便宜的是美光（10.2 倍 PE、毛利 80.7%、增速 +379%），最貴的除了 AMD 就是博通（37.7 倍、毛利 74.15%、增速 +96.7%）。<b>市場不是在為成長付錢，是在為「成長的持續性」付錢。</b></p><p class='txt'>漏斗篩下來只剩兩家值得深挖：博通和輝達。一家賣客製化，一家賣通用，加起來是 AI 算力的全部供給。<b>但篩出來不等於可以買，這一層篩的是「值不值得研究」，不是「值不值得下手」。</b></p></div><table class="dt"><caption>AI 晶片六家橫向對比（2026/12/11 口徑）</caption><thead><tr><th>公司</th><th>市值</th><th>最新季營收增速</th><th>毛利率</th><th>PE(TTM)</th><th>ROE</th><th>一句話定位</th></tr></thead><tbody><tr><td>博通 AVGO</td><td>1.67 萬億美元</td><td>+96.7%</td><td>74.15%</td><td>37.7x</td><td>40.6%</td><td>客製化 ASIC 唯一規模玩家，最貴</td></tr><tr><td>輝達 NVDA</td><td>3.07 萬億美元</td><td>+103.2%</td><td>74.92%</td><td>13.7x</td><td>約 85%（粗算）</td><td>通用 GPU 收費站，便宜但有治理疑雲</td></tr><tr><td>美光 MU</td><td>8,588.6 億美元</td><td>+379.3%</td><td>80.72%</td><td>10.2x</td><td>約 61%（粗算）</td><td>記憶體週期頂，最便宜也最危險</td></tr><tr><td>台積電 TSM</td><td>約 1.4 萬億美元</td><td>約 +30%</td><td>約 59%</td><td>約 20x</td><td>約 30%</td><td>賣水人，所有方案的必經之路</td></tr><tr><td>AMD</td><td>約 4,000 億美元</td><td>約 +35%</td><td>約 50%</td><td>約 45x</td><td>約 8%</td><td>GPU 追趕者，生態是短板</td></tr><tr><td>Marvell MRVL</td><td>約 900 億美元</td><td>約 +20%</td><td>約 60%</td><td>約 35x</td><td>約 12%</td><td>客製化 ASIC 第二供應商，規模小</td></tr></tbody></table><div class="note">博通、輝達、美光為同批次底稿精確值（2026/12/11 收盤）。台積電、AMD、Marvell 的市值、增速、毛利率、PE、ROE 為報告日前公開資料的約數，僅用於量級排序，不作精確引用。ROE 粗算：稅後淨利 TTM ÷（每股帳面價值 × 股本）。</div><div class="section"><div class="section-title">粗篩：三條淘汰線</div><p class='txt'>六家裡先淘汰三家。AMD 的問題是位置，它做通用 GPU，效能追趕，生態是短板，增速 35% 卻要 45 倍 PE，這個組合不划算。Marvell 的問題是規模，它是客製化 ASIC 的第二供應商，技術夠，但拿不到最難的 3 奈米大專案，20% 的增速撐不起 35 倍。台積電不淘汰，但也不深挖，它是所有人的供應商，買它等於買整條鏈，彈性和博通不一樣。</p><p class='txt'>剩下的三家各有各的問題。美光最便宜，10.2 倍 PE、80.72% 毛利率、+379% 的增速，看起來是全場最佳。但它是週期股，2023 年虧錢、2026 年淨利率 63.8% 的同一家公司，10 倍 PE 是市場在說「這是頂部盈利」。<b>週期股用峰值盈利算 PE，永遠顯得便宜，這是陷阱不是機會。</b></p><p class='txt'>輝達和博通留下。兩家毛利率幾乎一樣，74.92% 對 74.15%，增速也接近，+103.2% 對 +96.7%，但 PE 差 2.75 倍。這個差異是這次篩選裡最值得搞清楚的一件事。</p></div><div class="section"><div class="section-title">六家的位置：為什麼最貴的那家最像贏家</div><p class='txt'>先解釋 2.75 倍的估值差。輝達的問題是治理，2026 年 12 月 10-Q 延期，把「財務披露可靠性」推上檯面，市場用殺估值的方式表達不信任，股價距 52 週高點 -46.7%。博通沒有這個問題，二十年沒有財務重述，於是成了 AI 交易裡的避風港。<b>錢從「不確定的確定性」流向「確定的不確定」，這是這一輪資金遷徙的全部邏輯。</b></p><p class='txt'>再解釋業務差異。輝達賣的是現貨，客戶下單就能拿貨，收入確認快，但客戶隨時可以比價。博通賣的是專案，一個客戶簽下來就是三到五年的收入，可預測性更強。<b>在市場厭惡不確定的時候，可預測性本身就會被溢價，哪怕這個溢價已經貴到 37.7 倍。</b></p><p class='txt'>最後解釋為什麼博通「最像贏家」。AI 算力這塊蛋糕，通用 GPU 的份額會下降，客製化 ASIC 的份額會上升，因為每個大客戶都想有第二選擇。博通是這條路上唯一有規模的公司，Marvell 只能接小專案。<b>份額轉移的方向加唯一規模玩家，這個組合在產業史上通常意味著超額收益，問題只在於價格已經反映了多少。</b></p></div><div class="section"><div class="section-title">為什麼是它：客製化 ASIC 沒有第二個人</div><p class='txt'>把六家按「不可替代性」排一遍。台積電最強，所有先進製程都離不開它。輝達次之，CUDA 生態二十年。博通第三，但在客製化這個細分裡它是唯一的。美光的 HBM 有三星和 SK 海力士競爭，AMD 有輝達壓著，Marvell 有博通壓著。</p><p class='txt'>這個排序決定了估值該給誰。市場給博通 37.7 倍，其實給的是「細分壟斷」的價，不是「半導體公司」的價。這個定價在邏輯上說得通，因為客製化 ASIC 的門檻確實高：SerDes 的 IP、先進封裝的設計、台積電的排產，三樣湊齊的公司在全球只有兩家。<b>但細分壟斷也有天花板，天花板是客戶願意讓你壟斷多久。</b></p><p class='txt'>所以終選是博通，理由不是它便宜，是它值得研究。它的每一份財報都能回答「AI 資本支出還在不在」這個問題，而且答案比輝達更乾淨，因為輝達的收入裡混著中國市場的政策變數，博通的收入裡混著的是客戶的自研決心。</p></div><div class="section"><div class="section-title">但漏斗的終點不是買入</div><p class='txt'>這一層篩選的產出是一份觀察名單，不是一個買入決定。博通 37.7 倍 TTM、17.8 倍前瞻，前者貴，後者的分母是公司自己的 FY2027 目標。<b>篩出來的是「這家公司值得每年看四次財報」，不是「今天可以下單」。</b></p><p class='txt'>對照一下另外兩家的價格：輝達 13.7 倍，美光 10.2 倍。同樣是 AI 鏈上的核心資產，博通要付 2.75 倍輝達的價。如果你相信 AI 資本支出還在上升，為什麼不買更便宜的？答案只有一個：博通的成長更可預測。<b>這個答案對，但它值不值 2.75 倍的價差，是這份報告要回答的全部問題。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>六家淘汰三家（AMD 位置差、Marvell 規模小、台積電是買整條鏈），週期股美光留作參照，終選博通與輝達。</b>博通的獨特價值是客製化 ASIC 裡的唯一規模玩家，稀缺性真實存在。但它 37.7 倍的 PE 是輝達的 2.75 倍，而增速更低、毛利率更低。<b>結論：值得放進觀察名單第一頁，不值得在 350.80 美元買入。觀察指標是它與輝達的估值差，如果縮到 1.5 倍以內，性價比就出來了。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>观点合成：四个人的交集与分歧 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/8-财报团队解读/英伟达-观点合成.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/8-財報團隊解讀/輝達-財報團隊解讀-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/8-Earnings-Team-Read/NVIDIA-Earnings Team-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>观点合成：四个人的交集与分歧 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 三个交集，一个分歧</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四个人读同一份季报，读出了三个交集和一个分歧。交集是毛利率可信、利润没有一次性水分、生意位置极好。分歧是现金流这一项到底算不算致命。<b>三个交集让这笔投资值得研究，一个分歧决定现在能不能买。</b></p></div><table class="dt"><caption>四个人的判断对照</caption><thead><tr><th>视角</th><th>对利润表的判断</th><th>对现金流的判断</th><th>动作</th></tr></thead><tbody><tr><td>段永平</td><td>营收与毛利率满分</td><td>看不到就是不知道</td><td>等 10-Q 再谈</td></tr><tr><td>巴菲特</td><td>利润干净，费用率极低</td><td>所有者收益算不出来</td><td>只放观察名单</td></tr><tr><td>芒格</td><td>三条反证成立</td><td>七成应收集中在五个客户</td><td>不指控也不相信</td></tr><tr><td>李录</td><td>十年基建曲线的第三年</td><td>需要用现金流校准折现</td><td>校准前不建仓</td></tr></tbody></table><div class="note">判断为本报告按各方法论推演，非本人公开发言。</div><div class="section"><div class="section-title">交集一：毛利率是真的</div><p class='txt'>四个人都认可 74.8% 这个数。理由各不一样，段永平看的是定价权，巴菲特看的是费用率，芒格看的是四个季度的稳定性，李录看的是链条位置。</p><p class='txt'>四条路径得出同一个结论，这个结论的可信度比任何单独一条都高。<b>毛利率是这份财报里最不需要怀疑的一项。</b></p></div><div class="section"><div class="section-title">交集二：利润里没有一次性水分</div><p class='txt'>Q3 净利低于营业利润 122.33 亿，说明非营业项目是拖累而不是贡献。这一点四个人都注意到了，因为它排除了最常见的一种美化手法。</p><p class='txt'><b>一家公司如果靠卖资产、靠投资收益、靠税收优惠把利润做上去，净利会高于营业利润。</b>这一季没有，反过来净利比营业利润少了 122 亿美元，说明税正常交了。税率从 6.3% 回到 15.8% 反而是“少赚了”，这种“少赚”通常意味着会计更保守。</p></div><div class="section"><div class="section-title">交集三：位置极好，需求还在</div><p class='txt'>数据中心 1,076 亿美元、同比 +110%，占收入 92.9%。四个人对这条的判断一致，AI 基建还在铺设期，英伟达是链条上位置最好的公司。</p><p class='txt'>分歧不在需求，在需求的付款方。这一点四个人都提到了，只是权重不同。</p><p class='txt'>补一个数字上的观察。数据中心收入同比 +110%，总营收同比 +103.2%，前者跑得更快，说明结构在往 AI 集中。非数据中心 82.44 亿美元环比 +14.5%，游戏和汽车在恢复，但体量太小，改变不了总盘子。<b>这意味着未来两年，英伟达的命运就是 AI 资本开支的命运。</b></p></div><div class="section"><div class="section-title">分歧：现金流算不算致命</div><p class='txt'>段永平认为算，因为看不懂的东西不碰。巴菲特认为算，因为所有者收益算不出来就不能估值。芒格认为不算致命，但必须搞清楚。李录认为不算致命，只要长期折现能覆盖。</p><p class='txt'><b>裁决：算半个致命。</b>它不改变生意质量，但改变买入价格。同样一家公司，现金流健康的 13.7 倍和现金流可疑的 13.7 倍，是两个不同的东西。前者该买，后者该等。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>三个交集给信心，一个分歧给纪律。</b>毛利率、利润构成、生意位置三项没有争议，现金流一项四人分裂。<b>合成结论：按“半个致命”处理，即不否决这门生意，但否决今天的买入。等 10-Q 把现金流补上，再决定是 12 倍买还是 18 倍买。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

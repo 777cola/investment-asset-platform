@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>六關篩選 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261213/1-六关快速筛选/美光科技-六关筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261213/1-六關快速篩選/美光科技-六關篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261213/1-Six-Gate-Screen/Micron Technology-Six-Gate Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>六關篩選 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 六關篩選</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $756.75（+6.62%，12/11 收盤） &nbsp;·&nbsp; 市值 約 8,588.6 億美元（11.35 億股） &nbsp;·&nbsp; PE(TTM) 約 10.2x（前瞻約 4.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261213/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>六關打 39 分，扣分不在生意，在價格和週期位置。前三關兩過一存疑：FY2026Q4 營收 542.29 億美元、同比 +379%，毛利率 86.8%、淨利率 69.5%，<b>這是記憶體行業幾十年裡最賺錢的一個季度。</b>護城河只給 5 分，產品同質，2019 年淨利從 141 億掉到 63 億，2023 年直接虧損。</p><p class='txt'>第五關 5 分。10.2 倍 PE 看著便宜，6.2 倍 PB 是歷史最貴一檔，兩個口徑指向相反的方向，說明利潤已經高得脫離帳面。正常化之後，<b>771 美元的中性價值跟現價 756.75 美元幾乎重合。</b>結論：已有倉位拿住，新錢不動。</p></div><table class="dt"><caption>六關篩選（10 分制，綜合 60 分）</caption><thead><tr><th>關卡</th><th>判定</th><th>評分</th><th>依據</th></tr></thead><tbody><tr><td>第一關：能力圈</td><td>透過</td><td>7/10</td><td>賣 DRAM、NAND、HBM，標準品生意。看不懂的不是技術，是價格</td></tr><tr><td>第二關：好生意</td><td>透過</td><td>8/10</td><td>第4季毛利率 86.8%、稅後淨利率 69.5%、營業成本率 13.2%。扣 2 分，形態不可持續</td></tr><tr><td>第三關：護城河</td><td>存疑</td><td>5/10</td><td>三巨頭寡占、建廠資本門檻、HBM 聯合認證。扣分在無品牌溢價、底部會虧</td></tr><tr><td>第四關：管理層</td><td>透過</td><td>7/10</td><td>2023 年谷底削減資本支出、保住 HBM 研發，2026 年吃下整輪紅利</td></tr><tr><td>第五關：安全邊際</td><td>存疑</td><td>5/10</td><td>本益比 10.2 倍便宜，股價淨值比 6.2 倍屬最貴一檔，正常化後 771 美元約等於現價</td></tr><tr><td>第六關：紀律</td><td>透過</td><td>7/10</td><td>四個能核對的指標：長約鎖量、HBM 合約價、DRAM 現貨價、庫存天數</td></tr><tr><td>綜合</td><td>持有不加</td><td>39/60</td><td>倉位 0%–4%，新錢等 FY2027Q1 長約執行數據，或股價回到 650 美元以下</td></tr></tbody></table><div class="note">評分口徑為本報告自訂（7+8+5+7+5+7=39）。資料來源：美光 FY2026Q1–Q4 季報（9/30 公布 Q4）、日線收盤 2026/12/11（756.75 美元）、公司電話會議口徑（26 份長約、2027 年 HBM 大部分已簽約）。</div><div class="section"><div class="section-title">第一關到第三關：一門好生意，但不是一門穩生意</div><p class='txt'>能力圈這關給 7 分，不給滿分，因為看得懂產品看不懂價格。公司的活是造顆粒：DRAM 賣給伺服器和手機，NAND 賣給 SSD，HBM 堆在輝達的加速卡上。製程、良率、產能這些東西能學，<b>價格不能算</b>。同樣一條產線，2023 年賣出虧損價，2026 年賣出 86.8% 的毛利率，中間沒有技術進步，只有供需翻轉。能力圈的本質是知道自己算不出什麼，這一點公司自己也不否認。</p><p class='txt'>好生意這關給 8 分，給的是當前形態。Q4 營收 542.29 億美元，營業成本 71.82 億美元，毛利 470.47 億美元，費用 32.96 億美元，營業利益 437.51 億美元。每賣 100 美元貨，86.8 美元是毛利，80.7 美元是營業利益，69.5 美元是稅後淨利。<b>營業成本率只有 13.2%、營業費用率 6.1%，這是重資產製造業裡看不到的數字</b>，晶圓廠的折舊早就攤在成本裡了，收入一漲，利潤率就垂直起飛。</p><p class='txt'>扣的 2 分在這裡：這條曲線是四個季度漲出來的。FY2026Q1 毛利率 56.0%，Q2 74.4%，Q3 84.6%，Q4 86.8%。同期營收從 136.43 億漲到 542.29 億，漲了 3 倍。漲價貢獻了絕大部分。<b>一門靠漲價把毛利率推高 30 個百分點的生意，不能按穩態生意的標準打分。</b></p><p class='txt'>護城河 5 分，正好一半。硬的部分是真的：全球 DRAM 只有三星、SK 海力士、美光三家能做，建一座 12 吋廠百億美元起，HBM 還要過 GPU 廠的聯合認證，輝達那一關要一年半。軟的部分是空的：顆粒沒有品牌，客戶買哪家只看價格和交期，替代成本接近零。2019 年稅後淨利從 141 億掉到 63 億，2023 年直接虧損，就是這條護城河的底線測試。<b>寡頭結構能保證三家都不至於死，不能保證某一家一直賺錢。</b></p></div><div class="section"><div class="section-title">第四關、第五關：管理層的分給歷史，安全邊際的分給價格</div><p class='txt'>管理層 7 分。桑傑·梅赫羅特拉 2017 年從閃迪過來，做了九年。真正的考卷是 2023 年：那一年行業虧損，他做了三件事，砍資本支出、砍晶圓開工率、把 HBM 研發預算保住。第三件事最反人性，因為前兩件是省錢，第三件是花錢。<b>結果是 2024 年 HBM3E 通過輝達認證，2026 年整輪 AI 記憶體紅利落到手裡。</b>扣的 3 分給兩件事，2018 年在週期高位授權大額回購，以及 2023 年被中國網信辦點名、關鍵資訊基礎設施禁用的應對偏慢。</p><p class='txt'>安全邊際 5 分，這是全表最糾結的一關。三個口徑各說各話：PE(TTM) 10.18 倍，按 Q4 單季年化算是 5.7 倍，前瞻 4.32 倍，<b>三個數都在喊便宜</b>。PB 6.19 倍，每股帳面價值 122.35 美元，股價是帳面的 6 倍多，<b>這個數在喊貴</b>。PS 6.45 倍，對一家賣顆粒的製造業公司來說，這是軟體公司的估值。</p><p class='txt'>分歧的根源是分母。PE 的分母 E 是剛被打到 849.69 億美元的年度淨利，PB 的分母 B 是 1,388.7 億美元淨資產，E/B 等於 61%，<b>這個 ROE 本身就是異常值</b>。當 ROE 是 61% 的時候，PE 和 PB 必然打架，一個在算當期，一個在算歷史積累。</p><p class='txt'>我的處理方式是回到正常化。按三種情景攤開算，悲觀 370 美元、中性 735 美元、樂觀 1,160 美元，機率 25/45/30，加權 771 美元。現價 756.75 美元，<b>距離加權價值只有 1.9% 的空間。</b>這就是 5 分的理由：不貴，也不便宜，一分錢的安全墊都沒有。</p></div><div class="section"><div class="section-title">第六關與待驗證項：四個能核對的數</div><p class='txt'>紀律這關給 7 分，因為驗證路徑清楚，不需要信任何人。四個數：<b>26 份長約的鎖量鎖價比例、HBM 合約價環比、DRAM 現貨價同比、庫存天數</b>。前兩個決定 2027 年的利潤能不能延續，後兩個決定週期什麼時候拐頭。這四個數每個季度都會更新，公司不說，產業鏈也會說。</p><p class='txt'>否決項：一條都不觸發。看不懂？看得懂。造假？沒有跡象，收入增長跟 DRAM 現貨價、HBM 產能擴張能對上。槓桿失控？總債務 51.8 億美元，淨資產 1,388.7 億美元，幾乎無淨負債，<b>這是記憶體行業歷史上資產負債表最乾淨的一輪週期頂</b>，跟 2018 年那次借錢擴產完全不同。</p><p class='txt'>待驗證的有四條，都寫在明面上：<b>第一，26 份長約的鎖量比例與違約條款沒有披露</b>，只說 2027 年 HBM 大部分供應已簽約、價格同比大幅上漲，具體百分比暫缺。第二，2027 年 HBM 的份額暫缺，公司沒給位元或金額口徑。第三，本批數據沒有資本支出明細，擴產強度只能定性判斷。第四，客戶集中度未披露，輝達是主客戶這件事是市場共識，不是財報口徑。</p><p class='txt'>這四條不影響打分，影響的是倉位。任何一條被證偽，第五關的分數要往下調，<b>因為 10 倍 PE 的全部前提就是 2027 年的價格已經鎖住。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>39/60，總評持有不加。</b>三關的分數說明生意在最好的時候，兩關的分數說明價格已經把這份好算進去了。動作分三檔：已有倉位拿住，不加不減，因為需求側沒有任何走弱的證據。新錢等兩個信號之一，一是 FY2027Q1 季報披露長協鎖量比例超過 60%，二是股價回到 650 美元以下（對應中性情景 735 美元的 12% 折價）。<b>減倉的觸發條件只有一個：單季毛利率環比掉超過 5 個百分點且 DRAM 現貨價同比轉負。</b></p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/13</div>
+</body>
+</html>

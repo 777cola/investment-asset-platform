@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risk Assessment (Li Lu's perspective) — Broadcom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/5-四角色并行分析/博通-风险评估-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/5-四角色並行分析/博通-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/broadcom-20261213/5-Four-Role-Analysis/Broadcom-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Risk Assessment (Li Lu's perspective) — Broadcom</h1>
+  <div class="subtitle">Broadcom (AVGO) | Which risk is the most expensive</div>
+  <div class="meta">Research date 2026/12/13 &nbsp;·&nbsp; Price $350.80 (+8.72%, 12/11 close) &nbsp;·&nbsp; Market cap Approximately USD 1.67 trillion (4.76 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 37.7x (forward approximately 17.8x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/broadcom-20261213/00-Broadcom-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Risk is not a checklist; it is a ranking. Of the four risks, customer concentration is the most likely to materialize, gross margin decline the most certain to materialize, leverage the least urgent, and valuation the most expensive. <b>Placed on a timeline: customer concentration is a three-to-five-year matter, gross margin a quarterly matter, leverage depends on the next acquisition, and valuation takes effect today.</b> So the most expensive risk is not the business, but the price.</p></div><table class="dt"><caption>Risk list</caption><thead><tr><th>Risk</th><th>Probability</th><th>Impact</th><th>Monitoring indicators</th></tr></thead><tbody><tr><td>Customers taking design back in-house or splitting orders</td><td>Mid</td><td>High; AI revenue accounts for 62.9%, so losing one major customer means a double-digit percentage hit to revenue</td><td>Customer in-house team size; second-supplier award news</td></tr><tr><td>Structural downward shift in gross margin</td><td>High</td><td>A 1 percentage point decline cuts net profit by about USD 1.6 billion</td><td>Did quarterly gross margin fall below 70%</td></tr><tr><td>Leverage Meets a Bad Year</td><td>Low</td><td>Mid, USD 2.86 billion net debt, 24x interest coverage</td><td>Did net debt exceed RMB 35 billion?</td></tr><tr><td>Valuation de-rating</td><td>Already occurred</td><td>High; 37.7x to 20x is -47%</td><td>Will the valuation gap with Nvidia narrow?</td></tr><tr><td>TSMC capacity receives priority allocation</td><td>Low</td><td>China: without 3nm and CoWoS, shipments cannot be delivered</td><td>Advanced-node production scheduling and CoWoS supply</td></tr></tbody></table><div class="note">Probabilities and impacts are the report's own. Net income sensitivity: each 1 percentage point of gross margin equals revenue of RMB 106.5 billion times 1%, adjusted for tax rate, or about USD 1.6 billion, EPS USD 0.34.</div><div class="section"><div class="section-title">Risk 1: customer concentration, the most likely risk to materialize</div><p class='txt'>AI semiconductors at USD 22.3 billion were 62.9% of quarterly revenue, and that revenue comes from a handful of customers. Halve any one customer's orders and quarterly revenue drops 5% to 10%; lose any one entirely and revenue falls by a fifth. This concentration is not an operating misstep but the structure of the business — no more than ten customers worldwide can do 3nm custom chips.</p><p class='txt'>Concentration itself is not the problem; the problem is that customers know they are concentrated. When a customer knows 60% of your revenue comes from it, the negotiating balance tilts completely.<b>This is not a conspiracy but business common sense — procurement departments will use this information.</b></p><p class='txt'>The monitoring method is crude but effective: watch customer job postings. If a cloud provider is hiring large numbers of back-end physical design engineers, it wants to bring what Broadcom does today in-house. That signal arrives six to twelve months ahead of the financials.</p></div><div class="section"><div class="section-title">Risk 2: Gross margin decline — the most certain of the risks</div><p class='txt'>Gross margin across the four quarters was 75.8%, 76.1%, 74.2% and 72.0%, down 3.8 percentage points. The reason is clear: AI custom chips rose from just over 30% of revenue to 62.9%, and this segment carries lower gross margin than software. This is no accident but the inevitable result of a structural choice.</p><p class='txt'>Two kinds of decline must be distinguished. One is structural, where revenue tilts toward lower-margin businesses; such a decline has a floor, because even the low-margin business earns 60% to 70% gross margin. The other is a decline in pricing power, where margin falls on the same business; that has no floor. <b>What is happening now is the first; what warrants vigilance is the second.</b></p><p class='txt'>The way to tell them apart is to look at absolute amounts, not ratios. If AI revenue rises 30% while AI gross profit does not rise, that is the second kind. If AI revenue rises 30% and gross profit rises 25%, that is merely mix effect. <b>Financial reports do not disclose segment gross profit, so the only option is to estimate by comparing total gross profit with AI revenue growth.</b></p></div><div class="section"><div class="section-title">Risks three and four: leverage is not urgent; valuation is the most expensive</div><p class='txt'>Leverage is the lightest item right now. Net debt USD 28.6 billion, debt to net income 1.26x, interest coverage 24x. The danger is not today but the next acquisition; if it is in the USD 100 billion range, net debt would jump above USD 80 billion. <b>Low probability, medium impact, no need to watch daily.</b></p><p class='txt'>Valuation has already played out once. The stock fell from USD 481.57 to USD 291.53, and the P/E compressed from over fifty times at the peak to 37.7x now. That decline was not an earnings kill but a valuation kill. <b>It will happen again, because 37.7x is still high for a company whose growth will fall from 97% to 40%.</b></p><p class='txt'>So the ranking is: valuation most expensive (effective today), customer concentration most likely (three to five years), gross margin most certain (every quarter), leverage least urgent. <b>Three of the four are slow variables; only valuation is a fast variable. Fast variables determine entry timing, slow variables determine holding period.</b></p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'><b>Four risks: valuation is the most expensive, customer concentration the most likely, gross margin decline the most certain.</b> Leverage is not a problem now, but the next acquisition will change that. <b>Risk is not a reason to decide whether to hold, because the business itself is not broken; risk is a reason to decide what multiple to pay. Add the four together and the answer is 26x, not 37x.</b></p></div>
+</div>
+<div class="footer">Broadcom (AVGO) · 2026/12/13</div>
+</body>
+</html>

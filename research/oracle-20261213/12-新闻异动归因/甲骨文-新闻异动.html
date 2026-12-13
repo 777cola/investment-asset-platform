@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新闻异动 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261213/12-新闻异动归因/甲骨文-新闻异动.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261213/12-新聞異動歸因/甲骨文-新聞異動-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/12-News-Attribution/Oracle-News-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>新闻异动 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 新闻异动</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $97.18（+0.43%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3,029.8 亿美元（31.2 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.2x（前瞻约 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261213/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>近三个月这只股票的消息面可以分成两类。一类是真的改变了基本面，比如财报、评级、融资安排。一类只是情绪，比如「AI 泡沫破了」这种标题。分开看之后结论很清楚，<b>跌的不是业绩，业绩还在加速，跌的是信用定价。</b>股价跟着信用利差走，不跟着利润走。12 月 10 日那条融资消息带来反弹，解决的是流动性，不是杠杆。下一个方向看评级展望和自由现金流，不看新闻标题。</p></div><table class="dt"><caption>近三个月事件与股价反应</caption><thead><tr><th>时间</th><th>事件</th><th>股价反应</th><th>性质</th></tr></thead><tbody><tr><td>9 月下旬</td><td>FY2027Q1 财报，营收 193.45 亿、同比 +29.6%，毛利率降至 60.0%</td><td>财报后走弱</td><td>真，基本面信号</td></tr><tr><td>10 月</td><td>评级机构对杠杆与资本开支表达担忧，市场开始按信用风险定价</td><td>持续下行</td><td>真，信用定价</td></tr><tr><td>11 月</td><td>AI 基建融资环境收紧，同类公司同步回调，股价触及 52 周低点 94.80</td><td>创新低</td><td>真，行业性</td></tr><tr><td>12 月上旬</td><td>股价从 94.80 低点小幅反弹，距低点 +2.5%</td><td>小幅反弹</td><td>情绪修复</td></tr><tr><td>12/10</td><td>CNBC 报道华尔街对约 220 亿美元基础设施融资安排信心回升</td><td>反弹</td><td>真，融资面</td></tr><tr><td>持续</td><td>「AI 泡沫」类标题反复出现，与本公司无直接关联</td><td>无一致反应</td><td>噪音</td></tr></tbody></table><div class="note">单日涨跌幅未取得逐日数据，股价反应只标方向与关键价位。12/10 事件为报告日前公开报道。</div><div class="section"><div class="section-title">第一条真消息：财报好，但好得不对味</div><p class='txt'>9 月下旬的 FY2027Q1 是这三个月最重要的一件事。营收 193.45 亿、同比 +29.6%，是四季里最快的增速，这一条够好。但毛利率 60.0%，比上季 65.2% 掉了 5.2 个百分点，这是四季里最差的毛利率。</p><p class='txt'>市场当时的选择是卖出。理由不是收入不行，是利润率的路径不清楚。<b>一个收入加速、毛利率下滑的组合，翻译过来就是「用价格换增长」，这种增长的质量要打折。</b>这条消息是真的，它改变了市场对盈利能力的预期。</p></div><div class="section"><div class="section-title">第二条真消息：评级与杠杆</div><p class='txt'>10 月的评级担忧是这轮下跌的主因。市场开始把 Oracle 当成一家有信用风险的公司来定价，而不是一家有 AI 故事的公司。标志是股价和信用利差的相关性上升，和纳斯达克指数的相关性下降。</p><p class='txt'>这个转变的意义很大。以前买 Oracle 的人看的是 RPO 和订单，现在看的是债务和利息覆盖。两套语言，两个估值体系。<b>信用定价体系里，15 倍 PE 不便宜，因为分母随时可能被利息吃掉。</b></p></div><div class="section"><div class="section-title">第三条真消息：融资安排在改善</div><p class='txt'>12 月 10 日 CNBC 的报道说，华尔街对约 220 亿美元的基础设施融资安排信心回升，公司也在推进多元化资金来源。这条消息带来了一波反弹。</p><p class='txt'>要冷静看待。融资安排解决的是流动性，不是杠杆。借到钱不等于债务变少，只是把短期压力推后。<b>市场把它读成利好，是因为之前担心的是「借不到钱」，现在这个担心解除了。</b>但下一个担心是「借了怎么还」，这个问题没有被回答。</p></div><div class="section"><div class="section-title">噪音：哪些消息不用管</div><p class='txt'>第一类噪音是「AI 泡沫」的宏观叙事。这类文章每周都有，跟 Oracle 的季度数字没有关系，看多了会影响判断。第二类是分析师的评级调整，目标价从 200 调到 120，再调到 90，这类动作是跟随股价的，不是领先股价的。</p><p class='txt'>第三类是同行的股价联动。AMD 跌、英伟达跌，Oracle 跟着跌，这是板块资金流，不是公司基本面。<b>要分清「这只股票跌」和「这个板块跌」，前者的信息量大得多。</b></p><p class='txt'>还有一个观察方法，看成交量。消息出来当天放量下跌，是有人在卖。缩量下跌，是没人接。放量上涨，是有新钱进来。缩量反弹，是空头回补。这三个月更接近后两种，说明市场分歧大，共识没形成。</p></div><div class="section"><div class="section-title">补一段：两个高点，两个跌幅</div><p class='txt'>有一个日期口径容易被搞混，值得说清楚。资料里同时出现「距 52 周高点 -60.8%」和「从 2025 年 9 月高点跌约 70%」，两个数都对，参照点不同。52 周窗口是 2025/12/13 到 2026/12/11，窗口内最高 248.15 美元。2025 年 9 月那个高点在窗口之外，按 -70% 反推大约 324 美元。<b>所以这只股票是先跌了一波，再在 2026 年跌了第二波，两波加起来才是 -70%。</b></p><p class='txt'>这个区别对判断有用。如果只看 52 周，会觉得跌了 60% 已经很深。如果看两年，会知道这是一次持续十五个月的单边下行，中间没有像样的反弹。这种走势的特征是每次反弹都失败，套牢盘一层压一层。<b>底部的形成需要时间，不会一次到位。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>三个月的事件归因：业绩没问题，信用在重定价。</b>财报是好的，融资在改善，但杠杆没变，毛利率在降。<b>下一步的关键不是看新闻，是看两个数，评级展望和自由现金流。</b>新闻只能解释过去三个月的波动，解释不了未来三个月的方向。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

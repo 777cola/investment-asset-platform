@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>② 生意本质：三类客户、三种现金流、一个估值难题 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261213/16-八篇深度长文/英伟达-02-生意本质.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261213/16-八篇深度長文/輝達-八篇長文-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261213/16-Eight-Long-Essays/NVIDIA-Eight Essays-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>② 生意本质：三类客户、三种现金流、一个估值难题 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 第二篇</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $127.53（+1.56%，12/11 收盘） &nbsp;·&nbsp; 市值 约 3.07 万亿美元（240.7 亿股） &nbsp;·&nbsp; PE(TTM) 约 13.7x（前瞻约 8.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261213/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>把客户按钱的来源分类，比按行业分类有用得多。<b>超大规模云用经营现金流买卡，AI 云用债务买卡，企业用预算买卡。</b> 三种钱的质量完全不同，而英伟达的收入把三者混在一起，这就是估值难题的根源。</p></div><table class="dt"><caption>三类客户与三种钱</caption><thead><tr><th>客户类型</th><th>钱从哪来</th><th>付款质量</th><th>占比</th></tr></thead><tbody><tr><td>超大规模云</td><td>经营现金流</td><td>高：资本开支由利润支撑</td><td>数据中心内约一半（粗估）</td></tr><tr><td>AI 云与主权客户</td><td>项目融资、债务、政府预算</td><td>中低：依赖融资窗口</td><td>数据中心内增速最快</td></tr><tr><td>企业与 AI 原生公司</td><td>经营预算、风险投资</td><td>中：体量小但分散</td><td>占比最低</td></tr></tbody></table><div class="note">占比为公司未按客户类型披露，此处为粗估，仅用于说明结构，不用于计算。</div><div class="section"><div class="section-title">第一类客户：用利润买卡的人</div><p class='txt'>微软、亚马逊、谷歌、Meta，加上甲骨文。这几家的共同点是资本开支由经营现金流支撑，不靠外部融资。2026 年这几家的资本开支合计在 8,000 亿美元量级，其中相当一部分流向算力。</p><p class='txt'>这类客户的特点是决策慢、订单大、付款准时。他们的采购预算是年度制的，一旦确定就很难砍，因为砍了等于承认自己看错了方向。<b>这类客户构成英伟达收入的底座，也是它敢做 2,790 亿美元供应承诺的底气。</b></p><p class='txt'>还有一个细节值得注意。这类客户的采购是多年规划，一旦立项，钱就锁定了。所以他们的订单可预测性极强，英伟达敢按他们的订单去锁产能。<b>换句话说，2,790 亿美元的供应承诺，本质是把这几家客户的多年预算提前贴现。</b></p></div><div class="section"><div class="section-title">第二类客户：用债务买卡的人</div><p class='txt'>CoreWeave、Nebius 这些新云，以及中东、日本、欧洲的主权算力项目。他们的钱来自项目融资、公司债、政府预算。</p><p class='txt'>这类客户增速最快，因为基数小、需求急。但他们的付款能力取决于融资环境，利率上行一个点，项目的回本周期就往后推一年。<b>英伟达给他们提供 1,085 亿美元的信用担保，本质是在替这类客户的融资做增信。</b></p><p class='txt'>这就带出一个循环。英伟达卖卡给他们，他们拿卡去融资，融到的钱再买卡。收入是真的，现金也是真的，但钱的源头是英伟达自己的信用。</p><p class='txt'>这类客户的另一个特点是对价格不敏感，对交期极敏感。他们没有历史积累，抢的是时间窗口，晚一个季度上线，客户就被别人抢走。<b>这解释了为什么他们的订单集中在大批次、短交期，也解释了为什么他们的付款条件最难谈。</b></p></div><div class="section"><div class="section-title">第三类客户：用预算买卡的人</div><p class='txt'>企业客户，医疗、金融、制造、物流，买卡是为了做推理，不是为了训练大模型。单个订单小，决策周期长，但付款最扎实，因为走的是年度 IT 预算。</p><p class='txt'>这一块目前占比最低，但增长质量最好。它的需求不由 AI 叙事驱动，由具体的成本节约驱动，比如客服替代、质检自动化、药物筛选。<b>这类需求不会因为一波融资退潮而消失，因为它已经在赚钱。</b></p><p class='txt'>如果三年后这一块的占比能到 20%，英伟达的收入结构会健康很多。现在还没有。</p><p class='txt'>这一块的毛利率结构也不同。企业客户买的是整套方案，包含软件、服务、运维，毛利率比卖裸卡高，但销售成本也高。<b>如果这一块做起来，英伟达的毛利率结构会从“硬件溢价”变成“软硬一体”，那时候 74.8% 就不是天花板，地板。</b></p></div><div class="section"><div class="section-title">估值难题：混在一起的收入</div><p class='txt'>三类客户的收入在报表里是一个数字。投资者看到的是 1,158 亿美元营收，看不到里面有多少来自经营现金流，多少来自债务，多少来自预算。</p><p class='txt'>按最保守的假设，如果一半收入来自融资驱动的客户，那么利率上行两个点，这一半收入的增速就会从 100% 掉到 20%。<b>整体增速会从 103% 掉到 60% 左右。</b>这个敏感度从来没有被单独披露过，也没法从财报里推出来。</p><p class='txt'>这就是为什么 13.7 倍：市场不知道该怎么给混合收入定价，索性按最坏的那一半定价。<b>要解决这个难题，只有一条路，就是公司自己披露客户结构。10-Q 里可能有，也可能没有。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><p class='txt'><b>三类客户，三种钱，一个被混在一起的收入。</b>用利润买卡的人撑住底座，用债务买卡的人贡献增速，用预算买卡的人代表未来。<b>估值难题在于报表不区分这三类，所以市场按最坏的那一半定价。10-Q 如果披露客户结构，13.7 倍就有重估的基础。</b></p></p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/13</div>
+</body>
+</html>

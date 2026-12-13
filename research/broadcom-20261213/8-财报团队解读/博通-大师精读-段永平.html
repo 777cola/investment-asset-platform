@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大师精读（段永平视角） — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/broadcom-20261213/8-财报团队解读/博通-大师精读-段永平.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/broadcom-20261213/8-財報團隊解讀/博通-財報團隊解讀-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/8-Earnings-Team-Read/Broadcom-Earnings Team-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>大师精读（段永平视角） — 博通</h1>
+  <div class="subtitle">FY2026Q4 财报 | 97% 的增长是买来的还是挣来的</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股价 $350.80（+8.72%，12/11 收盘） &nbsp;·&nbsp; 市值 约 1.67 万亿美元（47.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 37.7x（前瞻约 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/broadcom-20261213/00-博通研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>看财报先看一件事：增长是客户主动找上门，还是自己花钱买来的。博通这一季营收 354.42 亿美元、同比 +96.7%，AI 半导体 223 亿、同比 +245%，销售费用没有同步暴涨，应收账款没有失控。<b>这个增长是挣来的，不是买来的。</b></p></div><div class="section"><div class="section-title">收入的质地</div><p class='txt'>四个季度营收 193.11 亿、221.87 亿、295.91 亿、354.42 亿美元，每个季度都在加速。这种加速在制造业里只有一种解释，客户在集中下单，而不是公司在铺渠道。</p><p class='txt'>看 AI 那块更清楚。Q4 是 223 亿美元，去年同期 64.64 亿（反推），一年 3.45 倍。增量 158.36 亿，占整个公司营收增量的 90.9%。<b>换句话说，除了 AI，这家公司几乎没长。老业务 131.42 亿美元、同比 +13.8%，一个成熟业务的正常速度。</b></p><p class='txt'>这个结构好不好。好的一面是抓到了一条真正的大鱼，坏的一面是所有的增长都压在一个客户群上。我不喜欢只有一条腿的公司，但如果这条腿足够粗，也可以接受。</p></div><div class="section"><div class="section-title">费用的纪律</div><p class='txt'>毛利减营业利润，得到每季的经营费用：59.53 亿、60.17 亿、58.97 亿、60.00 亿美元。四个季度营收涨了 83.5%，费用一分没涨。</p><p class='txt'>这是我在财报里最愿意看到的数字。它说明公司的增长不需要等比例投钱，收入多出来的部分几乎全部落到利润里。<b>营业利润率从 44.9% 升到 55.0%，不是因为提价，是因为费用被摊薄了。</b></p><p class='txt'>但我要提醒一句，费用不可能永远不动。Q3 的 58.97 亿到 Q4 的 60.00 亿，已经涨了 1.03 亿。这条线开始动了，明年利润率就不会再这样跳。看财报要看的不是它现在多好，是它什么时候开始变。</p></div><div class="section"><div class="section-title">毛利率那句话怎么读</div><p class='txt'>毛利率从 75.8% 掉到 72.0%，四个季度掉 3.8 个百分点。管理层没有正面解释这件事，重点全放在 AI 增长上。<b>这是财报里唯一需要警惕的地方，因为它不是一次性的，是结构性的。</b></p><p class='txt'>我算过，毛利率每掉 1 个百分点，按 1,065 亿美元的年营收，净利少 16 亿美元左右，EPS 少 0.34 美元。从 74.15% 掉到 70%，EPS 少 1.4 美元，占 TTM EPS 9.55 美元的 15%。</p><p class='txt'>所以这份财报的正确读法是：一半是好消息，AI 收入在超预期。一半是需要观察的坏消息，毛利率在往下走。<b>好公司也会遇到毛利率下滑，关键看它是有底的下滑，还是没底的下滑。现在的证据支持前者，70% 是那条线。</b></p></div><div class="summary-box"><h3>结论</h3><p class='txt'><b>这是一份挣来的增长，不是买来的。</b>营收 +96.7%、AI +245%、费用四季不动、营业利润率升到 55.0%，质地是好的。唯一要盯的是毛利率从 75.8% 掉到 72.0%，每掉 1 个点 EPS 少 0.34 美元。<b>70% 是我的底线，破了这条线，好财报就变成需要重新评估的财报。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>組合管理 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261213/14-组合管理建议/甲骨文-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261213/14-組合管理建議/甲骨文-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261213/14-Portfolio-Action/Oracle-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>組合管理 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 組合管理</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $97.18（+0.43%，12/11 收盤） &nbsp;·&nbsp; 市值 約 3,029.8 億美元（31.2 億股） &nbsp;·&nbsp; PE(TTM) 約 15.2x（前瞻約 11.4x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261213/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>這檔股票現在的正確部位是 0。理由不是看空，是賠率不夠，1.3 比 1 的賠率撐不起一間投資級邊緣、自由現金流為負的公司。<b>部位規則寫成四條加碼線和一條清倉線，價格與信用訊號各佔一半權重。</b>不加情緒，不加「跌這麼多了」這種理由。事件停損代替價格停損，因為 Beta 1.81，價格停損會被反覆打掉。規則定了就執行，不預測，只應對，這是唯一能對抗情緒的辦法。</p></div><table class="dt"><caption>持倉表</caption><thead><tr><th>情境</th><th>觸發條件</th><th>倉位</th><th>理由</th></tr></thead><tbody><tr><td>現在</td><td>97.18 美元，評級展望負面，自由現金流為負</td><td>0%</td><td>賠率 1.3 比 1，尾部未定價</td></tr><tr><td>試倉</td><td>股價 90 美元以下（前瞻約 10.6 倍）</td><td>1%</td><td>賠率升到 1.6 比 1，用小倉位換觀察權</td></tr><tr><td>加倉一</td><td>評級展望由負面回到穩定</td><td>3%</td><td>信用風險的核心變數解除一半</td></tr><tr><td>加倉二</td><td>自由現金流連續兩個季度轉正</td><td>5%</td><td>論文的核心假設被驗證</td></tr><tr><td>加倉三</td><td>股價 75 美元以下且無新增壞消息</td><td>7%</td><td>賠率 2 比 1 以上，進入擊球區</td></tr><tr><td>清倉</td><td>任一家評級機構下調至投機級</td><td>0%</td><td>融資成本跳升，資本支出被迫收縮，邏輯反轉</td></tr></tbody></table><div class="note">倉位為佔組合的比例，假設組合為分散的股票組合。價格觸發與信用觸發需同時滿足才執行加倉一與加倉二。</div><div class="section"><div class="section-title">為什麼現在是 0，而不是 1%</div><p class='txt'>很多人會說，跌了 70%，先買 1% 放著，反正不多。這個做法的問題在於，1% 的倉位不會讓你賺錢，只會讓你天天看它。真正的作用是心理上的「我在場」，而不是財務上的。</p><p class='txt'>更實際的理由是，這檔股票的催化劑在未來兩週，FY2027Q2 財報。財報前建倉等於賭財報，賭財報不是投資。<b>等財報出來，毛利率和資本支出兩個數會把不確定性砍掉一半，那時候再決定，成本只是可能錯過 5% 的反彈。</b></p></div><div class="section"><div class="section-title">加減倉的節奏：價格與信用各佔一半</div><p class='txt'>四條加倉線裡，兩條是價格，兩條是信用。這個設計是有意的。純價格加倉會在下跌趨勢裡越買越多，純信用加倉會錯過價格機會。兩條線交叉，才能保證每一次加倉都有兩個理由。</p><p class='txt'>具體執行上，90 美元以下試倉 1%，這一條只看價格，因為 1% 的倉位不需要信用確認。3% 和 5% 兩條必須看信用，因為倉位大了，評級下調的殺傷力也就大了。<b>7% 是上限，不管多便宜都不超過，因為這家公司的尾部風險無法量化。</b></p></div><div class="section"><div class="section-title">停損：不是價格，是事件</div><p class='txt'>這檔股票不適合用價格停損。原因是波動太大，Beta 1.81，跌 15% 是常態，價格停損會被反覆觸發。適合的是事件停損，三個事件觸發就走。</p><p class='txt'>第一個，評級下調至投機級。第二個，最大客戶出現融資違約或重組。第三個，公司宣布資本支出計畫縮減但收入指引同時下調，這說明訂單在退。<b>三個事件任意一個發生，清倉，不問價格。</b></p><p class='txt'>還有一條軟性停損，建倉後兩個季度論文沒有進展（毛利率沒穩、FCF 沒轉正），減半。這條是給自己留退路，不是給公司判死刑。</p></div><div class="section"><div class="section-title">相關性：它其實是一隻什麼股票</div><p class='txt'>表面上它是軟體股，實際相關性更像「AI 資本支出 + 信用風險」的混合體。跟輝達、AMD、超微這些算力鏈公司正相關，跟長端利率負相關，跟信用利差負相關。三條相關性裡，後兩條在 2026 年佔了主導。</p><p class='txt'>這意味著它在組合裡的角色不是「科技成長」，是「高槓桿基建」。如果你的組合裡已經有很多 AI 算力敞口，再加 Oracle 不會分散風險，只會加槓桿。<b>配置之前先看組合裡已經有多少 AI 資本支出的 beta。</b></p><p class='txt'>補一句時間成本。這隻股票的修復週期不會短，因為要等兩件事同時發生，資本支出見頂和評級回穩，兩件事都是以季度為單位變化的。按最樂觀的路徑，也要到 2027 年下半年。<b>一筆錢壓在這裡兩年，機會成本要算進去。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>倉位 0，試倉線 90 美元，加倉看評級與現金流，清倉線是評級下調至投機級。</b>四條加倉線、一條清倉線、一條軟性停損，全部寫死。<b>這套規則的核心是不預測，只應對。</b>價格到了就執行，事件發生了就退出，中間不需要判斷。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/13</div>
+</body>
+</html>

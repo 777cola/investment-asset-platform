@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>財務分析（巴菲特視角） — 博通</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/broadcom-20261213/5-四角色并行分析/博通-财务分析-巴菲特.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/broadcom-20261213/5-四角色並行分析/博通-四角色-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/broadcom-20261213/5-Four-Role-Analysis/Broadcom-Four Roles-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>財務分析（巴菲特視角） — 博通</h1>
+  <div class="subtitle">博通 (AVGO) | 40% 的 ROE 裡有多少是真的</div>
+  <div class="meta">研究日期 2026/12/13 &nbsp;·&nbsp; 股價 $350.80（+8.72%，12/11 收盤） &nbsp;·&nbsp; 市值 約 1.67 萬億美元（47.6 億股） &nbsp;·&nbsp; PE(TTM) 約 37.7x（前瞻約 17.8x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/broadcom-20261213/00-博通研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>先看數字。毛利率 74.15%、營業利益率 51.74%、稅後淨利率 42.68%、ROE 40.6%，不建晶圓廠，軟體是訂閱制。<b>這是巴菲特會喜歡的那一類：輕資產、高回報、可重複收費。</b>但要拆開看，40.6% 的 ROE 裡有一半來自淨資產被併購和回購壓薄，不是純粹的資本效率。</p></div><table class="dt"><caption>回報與槓桿（FY2026）</caption><thead><tr><th>專案</th><th>數值</th><th>含義</th></tr></thead><tbody><tr><td>稅後淨利</td><td>454.66 億美元</td><td>四季加總</td></tr><tr><td>淨資產</td><td>約 1,120 億美元</td><td>23.54 美元 × 47.6 億股（粗算）</td></tr><tr><td>ROE</td><td>40.6%</td><td>稅後淨利 ÷ 淨資產（粗算）</td></tr><tr><td>投入資本回報（粗算）</td><td>約 28%</td><td>稅後淨利加稅後利息 ÷（淨資產 + 債務）</td></tr><tr><td>淨負債</td><td>286.0 億美元</td><td>572.2 − 286.2</td></tr><tr><td>債務/淨利</td><td>1.26 倍</td><td>一年多的利潤能還完</td></tr><tr><td>年度分紅</td><td>約 140.6 億美元</td><td>454.66 × 30.93%（粗算）</td></tr></tbody></table><div class="note">ROE 與投入資本回報為粗算。淨資產用每股帳面價值乘股本，未扣少數股東權益。</div><div class="section"><div class="section-title">利潤是怎麼來的</div><p class='txt'>四個季度的營收 193.11 億、221.87 億、295.91 億、354.42 億美元，一條陡峭的上升線。毛利 146.32 億、168.86 億、219.67 億、255.04 億。<b>重點在費用：59.53 億、60.17 億、58.97 億、60.00 億美元，四個季度幾乎沒動。</b></p><p class='txt'>營收漲了 83.5%，費用一分沒漲，於是營業利益率從 44.9% 升到 55.0%。這不是經營改善的功勞，是規模效應加上併購後的成本紀律。<b>巴菲特會喜歡這個，因為這說明公司有定價權，收入增長不需要等比例投錢。</b></p><p class='txt'>但毛利率在往下走，75.8% 到 72.0%，四個季度掉了 3.8 個百分點。原因 AI 客製化晶片占比升到 62.9%，這塊的毛利率低於軟體。<b>兩條線一升一降，最後營業利益率還是升的，因為費用那條線壓得更狠。</b></p></div><div class="section"><div class="section-title">現金去哪了</div><p class='txt'>一家淨利率 42.68%、不建廠的公司，現金不會少。問題是錢怎麼分配。一年分紅約 140.6 億美元，占淨利 30.93%。剩下的還債、回購、留作併購彈藥。<b>股息率按 350.80 美元算只有 0.84%，很低，說明它不是靠分紅吸引人的股票。</b></p><p class='txt'>回購這件事要算清楚。P/B 是 14.9 倍，用 350.80 美元買回 23.54 美元的帳面價值，帳面上不划算。但回購的邏輯不是買資產，是買未來利潤，只要 ROE 高於債務成本，用債回購就是增值的。<b>這條邏輯在利率低的時候成立，在利率高的時候要重新算，這是巴菲特會盯的地方。</b></p><p class='txt'>還有一塊錢要提：併購。這家公司的歷史就是把自由現金流變成併購，再變成更多現金流。VMware 花了約 690 億美元，其中一部分是股票。這套循環能不能繼續，取決於市場上還有沒有便宜的資產。<b>VMware 之後，這個答案變得不確定了。</b></p></div><div class="section"><div class="section-title">槓桿：286 億不是問題，習慣才是</div><p class='txt'>淨負債 286 億美元，債務對淨利 1.26 倍，淨負債對 EBITDA 約 0.4 倍（EBITDA 約 701 億美元，粗估）。這個槓桿在投資級裡算輕的，利息覆蓋 24 倍。<b>單看數字，沒有任何危險。</b></p><p class='txt'>但巴菲特會看習慣。一家連續二十年用債務買公司的管理層，不會因為槓桿輕就停下來。286 億是今天的狀態，不是上限。<b>真正的風險是下一次併購，如果規模在千億美元級，淨負債會跳到 800 億以上，利息覆蓋從 24 倍掉到 8 倍，那時候估值邏輯就變了。</b></p><p class='txt'>所以槓桿這一項的評價是：現在的數字沒問題，行為模式有隱患。觀察指標不是淨負債的絕對值，是「下一次併購的規模與融資方式」。<b>用現金買，可以接受。用債加股票買，股本膨脹和槓桿會同時惡化。</b></p></div><div class="summary-box"><h3>結論</h3><p class='txt'><b>好公司，好數字，ROE 40.6% 裡有一半是帳面結構造成的，真實投入資本回報約 28%，依舊優秀。</b>費用四季不動是這份財報最漂亮的地方，說明增長不需要等比例投入。槓桿現在很輕，但這家公司會用債買公司，這個習慣是唯一的隱患。<b>結論：想擁有，不會在 37.7 倍買。</b></p></div>
+</div>
+<div class="footer">博通 (AVGO) · 2026/12/13</div>
+</body>
+</html>
