@@ -16,7 +16,7 @@ Comparison table basis: Broadcom figures are FY26Q3 reported (revenue USD 29,591
 | Broadcom | XPU + networking + software | USD 29.591 billion/quarter | 75% (Non-GAAP)  | 18x (FY27)  | approx. 60% | Final selection |
 | AMD | GPU + CPU | USD 10 billion-plus per quarter | Around 50% | Around 25x | Mid | Broadcom: limited AI accelerator share and a weak software ecosystem |
 | Marvell | Custom ASIC + optical interconnect | USD 2–2.5 billion per quarter | Around 60% | Around 25x | Mid | Eliminated: one tier behind on scale and IP depth |
-| MediaTek | Smartphone SoC + TPU second supplier | NTD hundred-billion level/quarter | Around 45% | Around 15x | Mid-to-high | Eliminated: small AI exposure, second-supplier status |
+| MediaTek | Smartphone SoC + TPU second supplier | TWD hundred-billion level/quarter | Around 45% | Around 15x | Mid-to-high | Eliminated: small AI exposure, second-supplier status |
 | Alchip | Design services | USD 500 million per quarter | Around 30% | Around 30x | The middle | Eliminated: project-based, no moat |
 
 > Broadcom figures are on an FY26Q3 reported and underlying-workpaper basis: revenue of USD 29,591 million, gross margin of 75%, 18x FY27 P/E and ROE of roughly 60%. Peer revenue scale, gross margin, P/E and ROE are approximate, drawn from public reports and industry estimates; they serve only for cross-sectional ranking and have not been individually re-verified against the latest fiscal quarter.

@@ -10,7 +10,7 @@ This speculative Q&A on Hon Hai applies the thinking framework Duan Yongping has
 
 ## Q: Is this a good business?
 
-Not good. A good business is one where "you make money without trying too hard"; Hon Hai has to try very hard to earn just a little. Revenue of NTD 2 trillion 525.9 billion, and only 59.97 billion is left at the end — 2.37%. Think about it: the customer gives you the most expensive components, has you assemble them, and pays you a small processing fee — that money is earned solidly, but the margin is thin.
+Not good. A good business is one where "you make money without trying too hard"; Hon Hai has to try very hard to earn just a little. Revenue of TWD 2 trillion 525.9 billion, and only 59.97 billion is left at the end — 2.37%. Think about it: the customer gives you the most expensive components, has you assemble them, and pays you a small processing fee — that money is earned solidly, but the margin is thin.
 
 I don't deny it does well. Among the six, it has the highest gross margin at 6.12%, 1 point above second place. But with a 6% gross margin, one upstream price increase eats half of it. I'm generally reluctant to hold this kind of business long term, because you're always worrying about the next price increase. When the increase actually comes, you don't even have the standing to say "no" — the customer turns around and goes to Quanta.
 

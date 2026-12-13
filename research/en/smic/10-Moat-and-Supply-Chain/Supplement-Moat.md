@@ -6,7 +6,7 @@
 
 ## Notes
 
-Competitor data: TSMC 2026Q2 earnings call (revenue USD 40.2 billion, gross margin 67.7%); UMC 2026Q2 (NTD 68.73 billion, gross margin 32.5%); GlobalFoundries 2026Q2 (USD 1.786 billion, gross margin 28.3%); Hua Hong 2026Q1 (USD 661 million, gross margin 13.0%). Valuations are as of early August 2026. Moat scores are subjective ratings assigned in this report.
+Competitor data: TSMC 2026Q2 earnings call (revenue USD 40.2 billion, gross margin 67.7%); UMC 2026Q2 (TWD 68.73 billion, gross margin 32.5%); GlobalFoundries 2026Q2 (USD 1.786 billion, gross margin 28.3%); Hua Hong 2026Q1 (USD 661 million, gross margin 13.0%). Valuations are as of early August 2026. Moat scores are subjective ratings assigned in this report.
 
 ## Moat scorecard by factor
 

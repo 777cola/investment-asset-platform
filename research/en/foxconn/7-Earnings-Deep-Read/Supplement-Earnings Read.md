@@ -8,7 +8,7 @@
 
 Basis: 2026Q2 revenue TWD 2,525.9 billion, gross margin 6.12%, operating margin 3.75%, net margin 2.37% and EPS TWD 4.27, all as disclosed by the company. Gross profit of TWD 154.5 billion and operating expenses of TWD 59.7 billion are back-solved from the disclosed margins; 2025Q2 line items are back-solved from the announced YoY growth rates. Revenue mix percentages are rough estimates based on the earnings-call basis and each segment's YoY growth rate, as the company did not disclose amounts by item. The cash flow statement is a directional assessment with no amounts cited, as the earnings call did not break them out.
 
-## Key income statement items (NTD billion)
+## Key income statement items (TWD billion)
 
 | Metric | 2025Q2 (back-calculated) | 2026Q1 | 2026Q2 | 2026Q2 YoY |
 |---|---|---|---|---|
