@@ -268,7 +268,8 @@ async function normalizeData(d) {
       percentage:    alloc.percentage    ?? 0,
       amount:        alloc.amount        ?? 0,
       amountInvested: alloc.amountInvested ?? 0,
-      latestValue:   alloc.latestValue   ?? 0
+      latestValue:   alloc.latestValue   ?? 0,
+      lastUpdate:    alloc.lastUpdate    ?? null
     })) : [],
     fundFlow: Array.isArray(inv.fundFlow) ? inv.fundFlow : [],
     notices:     Array.isArray(inv.notices)  ? inv.notices  : [],
