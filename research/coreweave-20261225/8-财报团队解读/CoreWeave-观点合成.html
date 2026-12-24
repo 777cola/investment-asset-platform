@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>观点合成：四位大师读同一份财报 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/8-财报团队解读/CoreWeave-观点合成.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/8-財報團隊解讀/CoreWeave-財報團隊解讀-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/8-Earnings-Team-Read/CoreWeave-Earnings Team-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>观点合成：四位大师读同一份财报 — CoreWeave</h1>
+  <div class="subtitle">共识、分歧与合成结论</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四个人读同一份三季报，共识有三条，分歧有三条。共识是收入真实、利润被利息与折旧吃光、现金流为负。分歧在毛利率能不能守住、backlog 算不算资产、2028 年承诺的时间价值。合成之后，六关 27/60，三情景 18、48、90美元，评级回避。</p></div><div class="section"><div class="section-title">共识一：这份财报证明收入，不证明生意</div><p class='txt'>四个人对收入都没意见。36.61亿美元、+168%、环比 +42%、超指引上限、Q4 隐含 48.7 至 51.7亿、backlog 1,325亿。段永平看到的是需求真、人效高，巴菲特看到的是收入质量靠预付款，芒格看到的是四分之一客户没有投资级评级，李录看到的是 1.7GW 到 4.6GW 的物理扩张。四条路，同一个事实。</p><p class='txt'>四个人对利润表也没分歧。毛利 24.78亿，经营利润 2.07亿，净亏 7.09亿，调整后经营利润 3.79亿。区别只是有人看 GAAP，有人看调整后。段永平会把股权激励算成成本，巴菲特会把折旧算成成本，芒格会把资本化的利息算回成本，李录会把上游的高毛利视为成本。四个人的处理方式不同，结果一致：这门生意现在不赚钱。</p></div><div class="section"><div class="section-title">分歧：毛利率、backlog、时间价值</div><p class='txt'>第一处分歧在毛利率。段永平认为 67.7% 是需求稀缺给的，只要 2027 年卖完，这个数字就不会掉。芒格认为 67.7% 是两种折旧节奏交替的结果，新机组的折旧上来会压回 60% 附近。合成：2027 年毛利率是第一个要验的数，2027 年 13 万张到期续约是它的关键变量。</p><p class='txt'>第二处分歧在 backlog。李录认为 1,325亿美元是信用级的合同，等价于未来的现金流。巴菲特认为全部 backlog 都要靠新的资本开支交付，它的价值取决于交付成本，不是签约额。合成：不单独给 backlog 估值，只用它的增量和转化速度做前瞻。</p><p class='txt'>第三处分歧在时间价值。段永平愿意等 2028 年，代价是错过涨幅。芒格认为 2028 年的承诺已经包含了 2027 年续约价不低于今天的假设，等于把风险留给股东。合成：乐观情景 90美元只给 20% 概率，不给基本面加权。</p></div><div class="section"><div class="section-title">合成结论：这份财报值得读，这只股票不值得买</div><p class='txt'>合成之后，三季报给出的信号是「生意在加速」，估值给出的信号是「价格已经走在前面」。55.74美元对应 EV/2026E 营收 7.15倍，比甲骨文 6.72倍贵，比中性目标 48美元高 16%。概率加权 45.9美元，低于现价 17.6%。</p><p class='txt'>六关 27/60 里，第一关 7 分、第二关 4 分、第三关 5 分、第四关 5 分、第五关 3 分、第六关 3 分。四大师的分歧不会改变这个分数，因为分歧都发生在「两年后」这个时间段，而六关评的是今天。今天的账：净资产 40.4亿，总债务 662.2亿，利息覆盖为负。</p><p class='txt'>评级「回避，不建仓」，0% 仓位。要改口，需要看到 2026Q4 落在指引区间、2027 年续约价不低于今天、自由现金流季度转正这三件事里出现两件以上。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>合成结论：三季报是一份「需求侧满分、财务侧不及格」的报告。值得读完，不值得买入。评级回避，三情景 18、48、90美元。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

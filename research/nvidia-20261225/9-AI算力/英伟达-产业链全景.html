@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>产业链全景 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261225/9-AI算力/英伟达-产业链全景.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/9-AI算力/輝達-產業鏈全景-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/9-AI-compute/NVIDIA-Industry Chain-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>产业链全景 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 产业链全景</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $140.81（+4.36%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3.39 万亿美元（240.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.4x（前瞻约 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261225/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>AI 算力链的价值分布很不均匀。上游 HBM 毛利率能到 86.7%（美光 FY2027Q1），代工在 58% 上下，中游的英伟达拿 74.8%，下游云厂的资本开支决定整条链的节奏，算力租赁毛利率 67.7% 但现金流为负。越往下游，越靠近「谁付钱」这个问题。英伟达站在中游最肥的一格，同时被上游的产能和下游的预算夹住。周期位置判断：中段，订单排到 2027 年，融资结构开始变复杂。对应 140.81 美元股价与六关 41 分，评级持有。</p></div><table class="dt"><caption>产业链价值分布（上游 / 中游 / 下游）</caption><thead><tr><th>环节</th><th>代表公司</th><th>毛利率或价值量</th><th>议价权</th></tr></thead><tbody><tr><td>上游 · EDA 与 IP</td><td>Synopsys、Cadence、Arm</td><td>毛利率 80% 以上（行业口径粗算）</td><td>极高，卡设计入口</td></tr><tr><td>上游 · 设备</td><td>ASML、应用材料、泛林</td><td>毛利率 45% 至 55%（粗算）</td><td>高，受出口管制保护</td></tr><tr><td>上游 · 晶圆代工</td><td>台积电</td><td>毛利率约 58%（公开口径粗算）</td><td>高，先进制程独家</td></tr><tr><td>上游 · 先进封装</td><td>台积电 CoWoS、日月光</td><td>毛利率约 40% 至 50%（粗算）</td><td>中高，产能是瓶颈</td></tr><tr><td>上游 · HBM</td><td>SK 海力士、美光、三星</td><td>美光 86.7%（FY2027Q1）</td><td>极强，2027 年产能已售罄</td></tr><tr><td>上游 · 基板与 PCB</td><td>揖斐电、欣兴、沪电</td><td>毛利率 20% 至 30%（粗算）</td><td>中，随大客户扩产</td></tr><tr><td>上游 · 电源与散热</td><td>台达、维谛</td><td>毛利率 25% 至 35%（粗算）</td><td>中，整柜功率上升带来增量</td></tr><tr><td>中游 · GPU 与系统</td><td>英伟达</td><td>74.8%（FY2027Q3）</td><td>极强，靠 CUDA 与 NVLink</td></tr><tr><td>中游 · 竞品芯片</td><td>AMD、博通、谷歌 TPU、AWS Trainium</td><td>50% 至 65%（粗算）</td><td>中，靠客户自研或性价比</td></tr><tr><td>下游 · 云厂</td><td>微软、Meta、亚马逊、谷歌、甲骨文</td><td>甲骨文毛利率 58.7%</td><td>买方，资本开支决定节奏</td></tr><tr><td>下游 · 算力租赁</td><td>CoreWeave、Nebius</td><td>CoreWeave 67.7%（2026Q3）</td><td>弱，现金流为负，受制上游</td></tr><tr><td>下游 · 终端与主权</td><td>特斯拉、各国主权 AI、SpaceX</td><td>项目制</td><td>分散，预算受政策影响</td></tr></tbody></table><div class="note">英伟达、美光、甲骨文、CoreWeave 数据来自本批底稿（12/23）。其余为行业公开口径的区间估计，标注粗算，仅用于排序。</div><div class="section"><div class="section-title">英伟达站在链条的哪一格</div><p class='txt'>英伟达站在中游偏上游的位置：它设计 GPU，把 GPU、CPU、NVLink、交换机和软件装成一个机柜，卖给下游。往上看，它的产能依赖台积电的先进制程和 CoWoS 封装，显存依赖 SK 海力士、美光、三星的 HBM。往下看，它的收入取决于超大规模云厂的资本开支和 neocloud 的融资能力。</p><p class='txt'>这个位置的好处是现金流最肥。FY2027Q3 毛利率 74.8%，经营利润率 66.9%（粗算），资本开支只有 101.4 亿（反推），重资产的厂房在台积电和存储厂的账上。坏处是两头都不由自己控制：上游一涨价，成本压力直接进毛利。下游一缩预算，收入立刻减速。它靠系统集成把两头的波动压住一部分，这也是它比纯芯片公司值钱的原因。</p></div><div class="section"><div class="section-title">价值分布：钱被谁赚走了</div><p class='txt'>把整条链的毛利率排一遍，最高的是 HBM，美光 FY2027Q1 毛利率 86.7%，因为它卖的是 2027 年已经全部售罄的产能。其次是 EDA 和 IP，80% 以上，卖的是不可替代的设计工具。代工在 58% 上下，封装在 40% 到 50%，英伟达自己在 74.8%。最低的是 ODM 和组装，5% 到 8%。</p><p class='txt'>这个分布说明 AI 基建的超额利润集中在三处：不可替代的软件（EDA、CUDA）、不可替代的产能（HBM、先进制程）、不可替代的封装。英伟达同时占了软件和系统两处，所以它的毛利率能站在 74.8%。反过来说，只要 HBM 和 CoWoS 还在紧缺，它的成本就先被上游锁定。一旦上游扩产到位，它的毛利率才有向上空间。看它的毛利率，其实是在看上游的产能周期。</p></div><div class="section"><div class="section-title">议价权的三次转移</div><p class='txt'>第一次转移发生在 2023 年到 2025 年，议价权从云厂转到英伟达，因为 GPU 短缺，谁有货谁定价。第二次发生在 2026 年，议价权部分回到上游，HBM 2027 年产能售罄、价格和数量都已确定，美光的毛利率到了 86.7%，比英伟达还高。第三次可能的转移正在发生，议价权向下游的自研 ASIC 走，推理侧的订单开始分流到谷歌 TPU、亚马逊 Trainium 和博通的定制芯片。</p><p class='txt'>对投资者的含义是：英伟达现在的 74.8% 毛利率是两次转移之间的一个高点，它既享受了第一次转移的红利，又还没有承受第三次转移的压力。这也解释了为什么公司的应对是往系统层走，卖机柜、卖网络、卖软件、甚至只租不卖。系统层的东西越复杂，客户越难替换，毛利率越能守住。</p></div><div class="section"><div class="section-title">周期位置：中段的三个特征</div><p class='txt'>第一个特征，订单排到明年。美光说 2027 年 HBM 产能全部售罄，英伟达的 Vera Rubin 在 12 月 21 日确认全面投产，客户在抢 2027 年的份额。第二个特征，资本开支往上加。北美四大云厂 2026 年资本开支大幅上调，这是英伟达本季营收 +103.2% 的需求基础。第三个特征，融资结构变复杂。英伟达自己发了 250 亿票据，表外 6,680 亿承诺与担保，下游 neocloud 靠融资买卡，CoreWeave 总债务 662.2 亿、净负债 619.9 亿、利息覆盖为负。</p><p class='txt'>这三个特征同时出现，通常意味着周期在中段而不是末端。末端的样子是订单排到明年、客户开始砍单、融资成本上升、毛利率下滑，目前只出现了融资结构这一条，砍单还没有出现。判断周期见顶最灵敏的指标不是英伟达的订单，是 neocloud 的融资成本和被移出指数的速度。CoreWeave 12 月 21 日被移出纳斯达克 100，是一个值得记住的信号。</p></div><div class="section"><div class="section-title">中国这一段：政策切出来的市场</div><p class='txt'>中国是这条链上唯一一个被政策而不是被技术切分的市场。2025 年 12 月北加州联邦大陪审团发出传票，涉 Megaspeed。10-Q 说正在审查对某一未具名客户的「特定受控产品交付」，涉及台湾出货，罚款「合理可能」且可能「重大」，并且没有计提。这些都不是竞争问题。</p><p class='txt'>英伟达的应对是把合规做成产品：12 月 10 日向众议院情报委员会提交书面证词，对区域云服务商采用「端到端合规商业模式」，英伟达保留系统所有权，只租不卖。12 月 17 日特朗普表态愿意扩大对华芯片出口，股价单日 +11.8%。政策能在一句话里给估值加分，也能在一份文件里扣分，这个市场的定价权不在公司手里。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>英伟达站在 AI 算力链最肥的一格，毛利率 74.8%，但它被上游的产能和下游的预算两头夹住。周期在中段：订单排到 2027 年，融资结构开始变复杂，砍单还没出现。这个位置适合持有，不适合在反弹里加仓。对应 140.81 美元股价、中性情景 170 美元、六关 41 分，评级持有，反弹不追。</p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/25</div>
+</body>
+</html>

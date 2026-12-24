@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>組合管理 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/14-组合管理建议/CoreWeave-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/14-組合管理建議/CoreWeave-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/14-Portfolio-Action/CoreWeave-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>組合管理 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 組合管理</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>組合層面的答案很簡單：0%。不是因為怕，是因為價格。55.74美元較中性目標 48美元高 16%，較概率加權目標 45.9美元高 21.4%。組合裡已經有 AI 基建的敞口，再加 CRWV 只是把同一個風險放大一遍。它現在的角色是「AI 信用週期的溫度計」，不是持倉。作為對照，同一條 AI 基建鏈上，輝達與美光都不需要賭 2028 年的承諾。</p></div><table class="dt"><caption>倉位建議（按情景）</caption><thead><tr><th>情境</th><th>倉位</th><th>理由</th></tr></thead><tbody><tr><td>當前（55.74美元）</td><td>0%</td><td>六關 27/60，七條過兩條，現價高於中性目標 16%，利息覆蓋為負</td></tr><tr><td>悲觀（18美元）</td><td>0%</td><td>跌到 18美元只是把估值打到 5.6 倍 EV/營收，資產負債表沒修好，不接</td></tr><tr><td>中性（48美元）</td><td>0%</td><td>中性價對應 6.83 倍，與甲骨文持平，仍然要求融資窗口保持打開</td></tr><tr><td>樂觀（90美元）</td><td>0% 起步，條件滿足後 1% 至 2%</td><td>需要自由現金流轉正、淨負債/EBITDA 低於 3 倍、利息覆蓋高於 3 倍三條同時出現</td></tr><tr><td>觸發後（三條滿足 + 股價低於 40美元）</td><td>不超過 2%</td><td>作為觀察倉，單一信用等級 B+ 的公司不配超過 2%</td></tr></tbody></table><div class="note">倉位指占股票組合的市值比例。觸發條件裡的三條與六關第六關一致</div><div class="section"><div class="section-title">為什麼是 0%，不是 0.5% 的觀察倉</div><p class='txt'>有人會說，買 0.5% 當觀察倉，既不虧太多又能逼自己追蹤。這個做法對質量好、估值貴的公司成立，對 CRWV 不成立。原因是它的下行來自信用而不是估值：如果 DDTL 出現現金留存條款，或者大客戶調份額，股價的下跌不是 20% 而是 50% 起。0.5% 的倉位也會在那種時候變成心理負擔，讓人做出錯誤決定。</p><p class='txt'>另一個原因是組合裡已經有 AI 基建的敞口。輝達、美光、甲骨文這些標的已經在同一個風險因子里，CRWV 與它們的相關性最高，邊際分散效果接近零。要加它，必須先減別的，而它的風險收益比不如上游的美光（PE 7.0 倍、ROE 104.5%）和輝達（PE 15.4 倍、ROE 117.4%）。</p><p class='txt'>所以答案是 0%，和六關、七條硬指標的結論一致。</p></div><div class="section"><div class="section-title">價位紀律：加倉、減倉、止損都寫清楚</div><p class='txt'>因為我們沒有倉位，所以這三個價位現在都是「假設性的」，寫出來是為了以後不臨時決定。加倉價：唯一合理的入口是「三條硬條件先滿足，價格再看」，也就是 FCF 轉正、淨負債/EBITDA 低於 3 倍、利息覆蓋高於 3 倍。三條滿足之前，30美元以下也只是重新計算的入口，不是買入價。若三條滿足且價格低於 40美元，可以建 1% 至 2%。</p><p class='txt'>減倉價：如果建了觀察倉，股價到中性目標 48美元以上就減半，到樂觀目標 90美元附近清掉，因為 90美元對應 8.6 倍 EV/營收，那是「承諾已經提前兌現」的價格。</p><p class='txt'>止損價：不設價格止損，設事件止損。投資級客戶違約、DDTL 觸發留存條款、2026Q4 營收低於 48億美元，出現任何一條就清倉，不問價格。</p></div><div class="section"><div class="section-title">相關性與組合角色：它和資料中心電力股是同一條線</div><p class='txt'>相關性分三塊。與輝達、美光、甲骨文高相關：同一批 AI 資本支出，同一套融資環境，同一個「AI 交易崩塌」的時刻。2026 年 11 月 20 日輝達單日 -14%，CRWV 那一天的收盤 39.51 美元，較 52 週高回撤 71.4%（粗算），跌得比上游狠得多，說明它的貝塔更高。與消費、互聯網、金融持倉低相關，但它的風險是「信用事件」，信用事件來的時候所有資產相關性都會上升。</p><p class='txt'>它在組合裡的正確定位是信號，不是倉位。可作為觀察的領先指標有三個：CRWV 的無擔保債收益率（10 月中超過 15%，CDS 約 1,000 個基點）、DDTL 的新定價、客戶預付款到帳速度。這三個數如果同時惡化，說明 AI 基建的融資開始收縮，我們該檢查自己手裡的甲骨文、輝達、美光倉位，而不是去買 CRWV 的便宜。</p></div><div class="section"><div class="section-title">再平衡紀律：每季重算一次，改口要有書面條件</div><p class='txt'>每季財報後重算六關與七條硬指標，評不了就寫「不適用」。連續兩個季度六關分數在 30 分以下，就把它從觀察名單降到黑名單，下一季不再寫。若某一季六關分數跳到 40 分以上，才重新進入「值得討論估值」的名單，那時候也要先把倉位上限寫死（不超過 2%），再談價格。</p><p class='txt'>最後一句給未來的自己：這家公司的故事每季度都會變得更動人，營收增速、backlog、漲價幅度，年年有新聞。我們唯一要盯的是它能不能自己養活自己的資本支出。2028 年上半年調整後淨利轉正之前，這句話大概率不會變成事實。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>組合結論：0% 倉位，迴避，不建倉。加倉需要三條硬條件同時滿足並在 40美元以下，止損用事件不用價格。它在組合裡唯一的角色是 AI 信用週期的溫度計。加倉、減倉、止損的價位現在都是假設性的，因為還沒有倉位。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>风险清单：七条风险，按概率与影响排序 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/16-八篇深度长文/CoreWeave-07-风险清单.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/16-八篇深度長文/CoreWeave-八篇長文-7.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/16-Eight-Long-Essays/CoreWeave-Eight Essays-7.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>风险清单：七条风险，按概率与影响排序 — CoreWeave</h1>
+  <div class="subtitle">最危险的那条不在财报里，在贷款条款里</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>风险不是股价跌，是本金回不来。CoreWeave 的七条风险里，概率最高的是再融资与利息负担，影响最大的是客户集中与合同重议，最容易被忽略的是贷款条款里的现金留存。三条叠加的路径已经足够清晰。</p></div><div class="section"><div class="section-title">第一条：再融资与利息负担</div><p class='txt'>总债务 662.2亿美元，加权成本 7.9%，一年现金利息约 52亿美元，报表净利息约 26亿。2027 年底前到期债务 106亿美元，2026 年 6 月底现金加未动用额度 156亿美元。这三个数放在一起，短期能撑，中期必须滚动再融资。</p><p class='txt'>融资环境已经紧张过一次。2026 年 10 月中，它的无担保债收益率超过 15%，信用违约互换约 1,000 个基点，LSEG 口径隐含五年违约概率约 63%，标普评级 B+。公司说 2027 年底前不打算用无担保债，靠预付款与 DDTL。12/14 当周那笔 43亿美元投资级贷款是好消息，但它解决的是一笔资本开支，不是全部。</p><p class='txt'>这一条的概率给「高」，影响给「高」。原因是利率一旦上行或者信用市场收紧，公司要么放慢扩张（backlog 转化延期），要么用更贵的钱（利息上升，净利更差），两条路都通向估值下修。</p></div><div class="section"><div class="section-title">第二条：客户集中与合同重议</div><p class='txt'>微软 2025 年占营收约 67%（2024 年 62%），2026Q2 前三大客户占 72%。1,325亿美元 backlog 里，超过 75% 的承诺资本开支与投资级及企业客户相关，剩下四分之一与 AI 实验室相关。这个结构既是优点（信用好）也是缺点（集中度高）。</p><p class='txt'>最危险的不是客户破产，是客户重议。微软、OpenAI、Meta 都有自建能力，都可以拿「下一批订单不给」当筹码谈价格。CoreWeave 的回应只能是继续交付、继续签新合同，用增长换定价。这条路在需求旺盛时走得通，在 2028 年供给上来时不一定。</p><p class='txt'>这一条概率给「中」，影响给「高」。它的隐蔽之处在贷款条款里：贷款文件允许在客户合同出问题时扣留现金。也就是说，一旦某个大客户的合同被重议或违约，公司的现金不但收不到，还会被银行锁住。</p></div><div class="section"><div class="section-title">第三条：GPU 残值与技术迭代</div><p class='txt'>GPU 按六年折旧，2027 年超过 13 万张到期，2028 年约 17 万张。今天 H100 与 Hopper 的长约价还在涨（环比 +30% 至 50%），说明这批卡的残值暂时没有问题。风险在 2028 年之后：如果新一代架构把老卡的性价比压下去，这 30 万张卡的续约价会掉。</p><p class='txt'>公司说 2027 年续约能多出接近 40亿美元年化收入，2028 年累计接近 100亿。这两个数字是乐观情景的全部支撑。如果续约价掉一半，40亿变 20亿，90美元的目标价（对应 8.6 倍 EV/营收）就不成立。</p><p class='txt'>这一条概率给「中」，影响给「中高」。它不是 2026 年要防的事，是 2027 至 2028 年的核心变量。所以本报告把它放在观察日历的第一行。</p></div><div class="section"><div class="section-title">第四条到第七条：不进表的风险</div><p class='txt'>第四条，股本稀释。股本 5.5613亿股，同比 +45.7%。可转债 35亿（1.75%，2032 年到期）与 37亿（2.875%，2033 年到期）在股价上涨时会转股，进一步摊薄。概率高，影响中。第五条，治理。创始人 71% 表决权、减持 41亿美元、零回购、集体诉讼未结。概率确定，影响中。</p><p class='txt'>第六条，指数与流动性。12/21 正式移出纳斯达克 100，加入以来市值蒸发约 650亿美元，被动卖压在 12 月下旬释放完毕。这一条短期影响已经出清，长期说明市场把它从「大盘成长」名单里剔除了。概率确定，影响低。</p><p class='txt'>第七条，监管与电力。公司在得州称绝大多数电力已经上线或完全获批，同时向新当选州长致信表示愿与监管者合作。这一条在 2026 年不算风险，在 2028 年可能变成风险：如果各州对数据中心的用电与税收政策收紧，4.6GW 的电力合同成本会上升。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>风险清单的用法：第一条和第二条是「会不会亏钱」，第三条是「赚多少」，第四条到第七条是「赚到的钱归谁」。四条里最该盯的是贷款条款里的现金留存，它在财报上没有一行，在合同里有一行。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

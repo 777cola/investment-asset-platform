@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>04 财务真相：两个市盈率，一个答案 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261225/16-八篇深度长文/美光科技-04-财务真相.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/16-八篇深度長文/美光科技-八篇長文-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/16-Eight-Long-Essays/Micron Technology-Eight Essays-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>04 财务真相：两个市盈率，一个答案 — 美光科技</h1>
+  <div class="subtitle">8 篇系列之四</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $771.03（-0.37%，12/23 收盘） &nbsp;·&nbsp; 市值 约 8,713 亿美元（11.3 亿股） &nbsp;·&nbsp; PE(TTM) 约 7.0x（前瞻约 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261225/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>7 倍市盈率和 4.75 倍市净率同时出现在一份报表里，看起来矛盾。真相是它们互为解释：ROE 104.5% 用的是平均净资产，一年里净资产从 600 亿长到 1,834 亿，分母拖了后腿。这篇把这笔账算清楚。</p></div><table class="dt"><caption>三个口径的同一个答案</caption><thead><tr><th>口径</th><th>数值</th><th>含义</th></tr></thead><tbody><tr><td>PE（TTM 净利）</td><td>7.0x</td><td>用峰值盈利算，市场打了折</td></tr><tr><td>PE（平均净资产 ROE 104.5%）</td><td>PB ÷ ROE ＝ 4.75 ÷ 1.045 ＝ 4.5x</td><td>两个数字的口径桥</td></tr><tr><td>PE（期末净资产 ROE 69.2%）</td><td>PB ÷ ROE ＝ 4.75 ÷ 0.692 ＝ 6.9x</td><td>与 7.0x 一致，口径自洽</td></tr><tr><td>所有者盈余倍数</td><td>8.6x</td><td>扣掉维持性 capex 后</td></tr><tr><td>三情景倍数</td><td>3x／6x／9x</td><td>同一 EPS 锚 160 美元</td></tr></tbody></table><div class="note">ROE 104.5% 与 PB 4.75 的桥接为反推。</div><div class="section"><div class="section-title">两个数字的口径桥</div><p class='txt'>PB 4.75 倍反推期末净资产 1,834 亿。ROE 104.5% 反推平均净资产 1,215 亿。两个数一平均，期初净资产只有 600 亿。这一年净资产变成三倍，靠的是 1,269.4 亿的 TTM 净利。</p><p class='txt'>现在用 PB 除以 ROE。4.75 除以 1.045 是 4.5 倍，这不是市盈率，是两个不同分母算出来的错配。换成期末口径：1,269.4 除以 1,834 是 69.2%，4.75 除以 0.692 是 6.9 倍，与 7.0 倍一致。这说明三个数字互相咬得住。</p><p class='txt'>这个桥的意义在于：7 倍市盈率和 4.75 倍市净率不是两个独立的信号，是同一个信号。它们都在说「这家公司的回报率处在历史极端」。要判断这个极端能不能持续，得看 86.7% 的毛利率能持续多久，而不是比较两个倍数。</p></div><div class="section"><div class="section-title">所有者盈余：比净利低 20%，比 FCF 高 12%</div><p class='txt'>净利 1,269.4 亿。经营现金流 1,295.1 亿。自由现金流 909.8 亿。所有者盈余 1,019 亿（粗算）。四个数字，分别对应 6.9 倍、6.7 倍、9.6 倍、8.6 倍。</p><p class='txt'>四个数字的差别在资本开支。净利不减资本开支，FCF 减全部资本开支，所有者盈余只减维持性开支。维持性开支按资本开支的 65% 估，得到 250 亿，所有者盈余 1,019 亿。这个数字是巴菲特最看重的，因为它告诉你「如果不扩张，这门生意能装进口袋多少钱」。</p><p class='txt'>8.6 倍是所有口径里最保守的合理值。它比 TTM 市盈率贵 23%，因为它扣掉了维持产能的成本。所以我用 6 倍作为中性，是比所有者盈余倍数低 30% 的一个折价，这个折价对应的是「2028 年利润下滑」的风险。</p></div><div class="section"><div class="section-title">三个现金流数字的成色</div><p class='txt'>经营现金流 1,295.1 亿，占净利 102%。这个比率健康，说明利润收到了现金。折旧摊销是非现金费用，在经营现金流里被加回来，所以存储厂在利润下行期的经营现金流通常比净利好很多。</p><p class='txt'>资本开支 385.3 亿（反推），占经营现金流 29.7%，占收入 21%（粗算）。这个强度在历史低位，2001 年、2018 年、2022 年三存储厂在周期顶的资本开支强度都在 40% 以上（粗算）。这意味着如果 2027 年管理层决定扩产，资本开支有从 385 亿涨到 600 亿以上的空间，FCF 会从 909.8 亿掉到 700 亿以下。</p><p class='txt'>自由现金流 909.8 亿，FCF 收益率 10.4%。这是多头最有力的论据。它的问题在可持续性：如果资本开支回到 45% 的强度，FCF 收益率会掉到 6% 以下，和三情景里的中性情景对应的 6 倍市盈率差不多。</p></div><div class="section"><div class="section-title">现金与净资产：一个不寻常的结构</div><p class='txt'>现金及投资 1,226.4 亿，总债务 47.4 亿，净现金 1,179 亿。按期末净资产 1,834 亿算，现金占 67%，厂房设备占剩下的部分。这个结构在存储业历史上没有先例。</p><p class='txt'>它给了公司两种选择权：一是在下一轮下行里保持资本开支不砍，把对手熬死。二是把钱还给股东，回购或特别股息。两种选择权都是价值，但只有前者在管理层手里，后者需要股东的压力。</p><p class='txt'>对估值的影响是：它把下行风险从「破产」改成了「账面折价」。480 美元对应 1.5 倍市净率，这个倍数是 2027 年末净资产 3,600 亿算的。如果只看现在的 1,834 亿，480 美元是 2.9 倍市净率，也不便宜。所以现金的作用是抬高了下限，不是创造了空间。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>PE 7 倍和 PB 4.75 倍不是矛盾，是同一件事：ROE 处在历史极端，净资产一年长了三倍。所有者盈余 1,019 亿对应 8.6 倍，比 TTM 市盈率贵 23%，它才是保守的合理值。现金 1,226.4 亿抬高了下限，没有创造上行空间。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

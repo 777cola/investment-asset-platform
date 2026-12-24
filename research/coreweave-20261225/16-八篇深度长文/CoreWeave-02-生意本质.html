@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>生意本质：利差、期限错配与残值风险 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/16-八篇深度长文/CoreWeave-02-生意本质.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/16-八篇深度長文/CoreWeave-八篇長文-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/16-Eight-Long-Essays/CoreWeave-Eight Essays-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>生意本质：利差、期限错配与残值风险 — CoreWeave</h1>
+  <div class="subtitle">它赚的不是租金差，是时间差</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>CoreWeave 的生意可以拆成三句话：借别人的钱买会折旧的机器，按四到五年的合同租出去，合同到期时债还清、设备归自己。利润来自利差与期限错配，风险来自残值与续约。懂这三句话，就懂它为什么毛利率 67.7% 而 ROE 是 -64.0%。</p></div><div class="section"><div class="section-title">模式：利差加期限错配</div><p class='txt'>一笔典型的交易长这样：公司拿客户四到五年的合同去银行做 DDTL，借到覆盖这笔资本开支 70% 至 100% 的钱，买卡、建机房、接电，然后按月收租金。合同期内租金还本付息，合同到期债清，设备归公司，残值全部留给股东。这套结构叫「债随合同走」，是这家公司最聪明的地方。</p><p class='txt'>利润表上，这个模式表现为四层：毛利 24.78亿美元（毛利率 67.7%，扣电费、人力、机柜），经营利润 2.07亿（营业利润率 5.7%，再扣折旧摊销），净亏 7.09亿（净利率 -19.4%，再扣利息），每股亏 1.27美元。</p><p class='txt'>所以它不是「租金差」生意，是「时间差」生意。租金差在毛利那一层已经赚到了，67.7% 不低。时间差体现在两处：一是折旧六年、合同五年，中间那一年设备已经折旧完但还能收租，二是 2027 年 13 万张卡到期后按新价续约，那一部分收入几乎没有折旧成本。</p></div><div class="section"><div class="section-title">单位经济：1.7GW 与每兆瓦的价格</div><p class='txt'>规模上，公司活跃电力超过 1.7GW，比 2025 年底翻倍，签约电力 4.6GW，其中超过 1.3GW 在加拿大、欧洲、亚洲，三季度进入印尼和印度。员工 2,189 人，单季营收 36.61亿美元，人均单季产出 167万美元（粗算）。这三组数字放在一起，说明它是资本密集型、人力极省的生意。</p><p class='txt'>价格上，管理层给的区间是：四到五年期长期合同每兆瓦每年 2,000 万至 2,500 万美元，短期合同超过 4,000 万美元。7 月全线 SKU 涨价约 25%，季末再涨 10%。三季度 H100 与 Hopper 老卡环比涨 30% 至 50%。</p><p class='txt'>这里要提醒一句口径：电话会的翻译稿没有说清这两个每兆瓦价格是不是年化，本报告只作方向性引用，不做乘法推算。如果用 1.7GW 去乘 2,000 万美元，会得到一个远高于全年营收指引 131.5亿美元的数字，说明口径不是这么用的。</p></div><div class="section"><div class="section-title">谁承担残值风险</div><p class='txt'>这套结构把信用风险分给了银行（有合同抵押、有留存条款）、把价格风险分给了客户（长约锁价）、把运营风险留给了自己（电力、机柜、电力并网）。剩下的残值风险，全部落在股东身上。</p><p class='txt'>残值有多大？2027 年有超过 13 万张 GPU 到期，2028 年约 17 万张。按 2027 年 13 万张算，如果每张卡的账面残值是零（六年折旧完），但市场愿意按今天的价续约，公司说能多出接近 40亿美元年化收入。如果市场价掉一半，这个数字变成 20亿。如果没人续约，这 13 万张卡就变成一堆折旧完的资产，还要占机位、吃电费。</p><p class='txt'>股东权益 40.4亿美元能吸收多少这样的冲击？粗算一下，13 万张卡的续约收入如果每年少 20亿美元，按 67.7% 毛利率算，一年少 13.5亿美元毛利，三年就把 40.4亿净资产吃光（粗算）。这说明股东权益是一层很薄的缓冲。</p></div><div class="section"><div class="section-title">生意的边界条件</div><p class='txt'>这门生意能不能成立，看三个条件：电力能拿到、客户愿意锁长约、融资成本低于租金回报。三条同时成立，它就是一台收租机器。缺一条，它就变成一台烧钱机器。</p><p class='txt'>2026 年三条都成立：电力 4.6GW 签下来了，客户锁了 1,325亿美元长约，加权债务成本从一年的水平降到 7.9%。所以这一年它交出了 +168% 的营收。</p><p class='txt'>问题是这三条里，只有第二条是公司自己努力来的。第一条靠的是并网审批与土地，第三条靠的是资本市场。资本市场的心情，一个多月前刚演过：10 月中无担保债收益率超过 15%，CDS 约 1,000 个基点，股价从 9 月底到 10 月 16 日跌了 30%，11 月 20 日收 39.51美元。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>生意本质：借债买机器、债随合同走、合同到期设备归股东，赚的是时间差与残值，承担风险的是 40.4亿美元净资产。三个边界条件里有两个不在公司手里。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

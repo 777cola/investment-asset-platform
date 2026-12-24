@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thesis — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/13-持仓论文追踪/英伟达-论文追踪.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/13-持倉論文追蹤/輝達-論文追蹤-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261225/13-Thesis-Tracking/NVIDIA-Thesis-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Thesis — NVIDIA</h1>
+  <div class="subtitle">NVIDIA (NVDA) | Thesis</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $140.81 (+4.36%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 3.39 trillion (24.06 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.4x (forward approximately 9.9x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261225/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core thesis</h3><p class='txt'>Break the thesis for holding Nvidia into five assumptions: compute demand keeps growing, gross margin stays above 70%, customer concentration remains manageable, profit converts into cash, and governance can be repaired within a year. The first two hold, the third is deteriorating, the fourth is borderline (operating cash flow divided by net income of 0.70), and the fifth has no timetable. This is not a healthy thesis; it is a thesis that is "still valid but needs close monitoring." The falsification conditions are stated very specifically: Q4 gross margin falls below 70%, cash flow conversion falls below 0.6, fines and provisions exceed USD 10 billion, or a restatement occurs.</p></div><table class="dt"><caption>Core assumptions and validation status</caption><thead><tr><th>Assumptions</th><th>Current evidence</th><th>Validation metrics</th><th>Status</th></tr></thead><tbody><tr><td>AI compute demand continues to grow in 2027</td><td>FY27Q3 revenue RMB 115.84 billion, +103.2%, Vera Rubin in full production</td><td>Next-quarter revenue guidance, 2027 capex at the four major cloud providers</td><td>Established</td></tr><tr><td>Gross margin held above 70%</td><td>74.8%, but HBM's 2027 capacity is sold out and pricing is locked in</td><td>Next quarter's gross margin guidance</td><td>Established, under pressure</td></tr><tr><td>Customer concentration is manageable</td><td>Two customers account for 35% of RMB 81 billion in receivables, which rose RMB 42.5 billion from January</td><td>Customer share, accounts receivable turnover days</td><td>Deterioration</td></tr><tr><td>Profit can turn into cash</td><td>OCF of RMB 158.86 billion / net profit of RMB 226.26 billion = 0.70; deferred revenue fell from RMB 6.4 billion to RMB 4.9 billion</td><td>OCF divided by net profit, deferred revenue</td><td>At the line</td></tr><tr><td>Governance and internal controls remediated within one year</td><td>Four major deficiencies, no remediation timetable, fines not provisioned</td><td>February 2027 10-K internal control opinion</td><td>Unverified</td></tr></tbody></table><div class="note">The evidence comes from the FY2027Q3 results (11/17) and the 10-Q (12/9). Status reflects this report's judgment.</div><div class="section"><div class="section-title">Five assumptions: two hard, two soft, one unresolved</div><p class='txt'>The two hard tests are demand and gross margin. FY2027Q3 revenue was RMB 115.844 billion, up 103.2% year on year, with a gross margin of 74.8%; Vera Rubin was confirmed on December 21 to be in full production, so demand has no counter-evidence for now. The gross margin test holds but is under pressure: Micron says its 2027 HBM capacity is fully sold out, with both price and volume already fixed, and upstream price increases will put two to three points of pressure on costs.</p><p class='txt'>The two soft tests are customer concentration and cash conversion. Two customers account for 35% of receivables, and receivables rose from RMB 38.5 billion in January to RMB 81 billion; both are moving in the wrong direction. Operating cash flow divided by net profit is 0.70, right at the threshold, and deferred revenue fell from RMB 6.4 billion to RMB 4.9 billion, also the wrong direction. The open item is governance: the 10-Q says there is no timetable for remediation and no fine has been accrued, and neither question will have an answer before February 2027.</p></div><div class="section"><div class="section-title">Falsification conditions: four, as specific as possible</div><p class='txt'>First, Q4 gross margin falls below 70%. That means HBM and CoWoS price increases cannot be passed through, 74.8% is the peak, and the valuation must be recalculated as a cyclical stock. Second, operating cash flow divided by net profit falls below 0.6. That means receivables continue to swell, earnings quality must be reassessed, and criterion 5 of the negative screen moves from borderline to fail. Third, a one-off export-control fine accrual exceeds USD 10 billion. On 24.18 billion diluted shares, that equals USD 0.41 per share, or 2.9% of forward EPS of USD 14.2; anything above that hits EPS itself.</p><p class='txt'>Fourth, a financial restatement occurs. This is the most severe item: once revenue recognition is restated, both EPS and PE become invalid, and the valuation must be rebuilt from scratch. The fourth has the lowest probability, but it is the only one that justifies a full exit rather than a trim. Writing down all four is meant to ensure we act according to plan when it happens, rather than judging on the spot.</p></div><div class="section"><div class="section-title">Watchlist calendar: what to watch over the next 90 days</div><p class='txt'>Early January 2027, CES: watch the Vera Rubin customer list and shipment cadence. End of January, Jensen Huang's USD 1 annual salary takes effect, and watch whether he honors his commitment of "no new incentives before the end of January 2028." Mid-to-late February, the FY2027Q4 results and 10-K: the single most important document of the year, as whether PwC's internal-control audit opinion is restored will determine whether the neutral multiple can move up from 12x to 14x.</p><p class='txt'>March, GTC: watch the next-generation product line and the product strategy on the inference side; this event mainly addresses the threat from Broadcom and in-house ASICs. April, FY2028Q1 results. In this calendar, the least worth watching is the monthly share price; the most worth watching is the internal-control opinion in that February 10-K.</p></div><div class="section"><div class="section-title">Where are the paper's weaknesses</div><p class='txt'>The weak point is not demand but the payer. The entire thesis rests on the assumption that capex keeps growing in 2027, and the incremental capex increasingly depends on the financing capacity of neoclouds and sovereign AI. CoreWeave's Q3 2026 revenue was RMB 3.66 billion, up 168% year on year, but total debt stood at RMB 66.22 billion, net debt at RMB 61.99 billion, interest coverage was negative, and the stock was removed from the Nasdaq 100 on December 21. If the payment capacity of such customers runs into trouble, Nvidia's receivables and revenue will take a hit at the same time.</p><p class='txt'>A note on timing. The thesis was last revised on December 13, when the share price was USD 127.53 and the neutral case was USD 173, with a conclusion to hold and watch rather than chase the decline. Ten days later the 10-Q was filed, the share price was USD 140.81, and the neutral case fell to USD 170. The thesis's direction has not changed; the price and the evidence have. That is why tracking must be done monthly, not annually.</p><p class='txt'>The second weak point is time. Of the thesis's five assumptions, only the governance one has a clear verification date; the other four are all "continue to monitor." That means the thesis may remain neither confirmed nor refuted for a long time, with the share price oscillating within a range. For holders, the biggest cost is not loss but the cost of time and the drain on patience. That is why the position should be capped at 2%.</p><p class='txt'>A note on timing. The thesis was last revised on December 13, when the share price was USD 127.53 and the neutral case was USD 173, with a conclusion to hold and watch rather than chase the decline. Ten days later the 10-Q was filed, the share price was USD 140.81, and the neutral case fell to USD 170. The thesis's direction has not changed; the price and the evidence have. That is why tracking must be done monthly, not annually.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Five assumptions: two hold, one is under pressure, one is borderline, one is unverified. The thesis remains valid but is no longer comfortable. Falsification conditions are clearly defined, the watch calendar is set, and the position is capped at 2%. Rating: Hold; do not chase rallies.</p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/25</div>
+</body>
+</html>

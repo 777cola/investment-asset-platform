@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>財務分析（巴菲特視角） — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261225/5-四角色并行分析/美光科技-财务分析-巴菲特.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261225/5-四角色並行分析/美光科技-四角色-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/5-Four-Role-Analysis/Micron Technology-Four Roles-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>財務分析（巴菲特視角） — 美光科技</h1>
+  <div class="subtitle">資產負債表一流，盈利質量三流，價格二流</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $771.03（-0.37%，12/23 收盤） &nbsp;·&nbsp; 市值 約 8,713 億美元（11.3 億股） &nbsp;·&nbsp; PE(TTM) 約 7.0x（前瞻約 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261225/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>這份財報最違反直覺的地方是：一家毛利率 86.7%、淨利率 74.2% 的公司，帳面倍數看起來又貴又不貴。PE 7.0 倍，PB 4.75 倍，兩個數字都在同一份報表裡。巴菲特的做法是把兩個數字拆開，用所有者盈餘重新算一遍，然後問一個更樸素的問題：這筆錢明年還在不在。</p></div><table class="dt"><caption>所有者盈餘粗算（TTM）</caption><thead><tr><th>項目</th><th>金額</th><th>說明</th></tr></thead><tbody><tr><td>營業現金流</td><td>1,295.1 億元</td><td>TTM 口徑</td></tr><tr><td>資本支出</td><td>385.3 億元</td><td>營業現金流減 FCF 反推</td></tr><tr><td>其中維持性開支（粗算）</td><td>250 億元</td><td>按 65% 計，擴張性 135 億</td></tr><tr><td>所有者盈餘（粗算）</td><td>1,019 億元</td><td>營業現金流減維持性開支</td></tr><tr><td>對應市值倍數</td><td>8.6 倍</td><td>市值 8,713 億 ÷ 1,019 億</td></tr></tbody></table><div class="note">維持性開支占比為粗算，公司未單獨披露維持性與擴張性資本開支。</div><div class="section"><div class="section-title">利潤表：一個季度賺回過去三個財年</div><p class='txt'>FY2027Q1 營收 636.13 億美元，同比 366%，比市場預期的 621.2 億高 2.4%。毛利 551.65 億，毛利率 86.7%，營業利益 527.63 億，淨利 472.11 億，GAAP 每股收益 41.19 美元，調整後 39.93 美元，市場預期 38.34 美元。</p><p class='txt'>光看單季數字會失真，必須看這幾項的相對大小。這一個季度的淨利，相當於美光 FY2023 全年淨虧 58 億到 FY2025 的整個反轉。更直觀的算術是：一個季度的淨利 472.11 億，是 TTM 淨利 1,269.4 億的 37%。這意味著 TTM 的數字裡，三個「舊」季度貢獻 797.3 億，平均 265.8 億，最後這個季度環比前三個季度的均值高出 77.6%（粗算）。一台加速器，不是一條平穩的現金流。</p></div><div class="section"><div class="section-title">資產負債表：148 億市值買到的東西，119 億是現金</div><p class='txt'>總債務 47.4 億美元，現金及投資 1,226.4 億，淨現金 1,179 億。市值 8,713 億扣掉淨現金是 7,534 億，這是你真正為這門生意付的錢。對應 1,269.4 億的 TTM 淨利，7,534 除以 1,269.4 是 5.9 倍（粗算）。巴菲特看到這裡會點一下頭。</p><p class='txt'>但淨現金這一欄有一個容易被忽略的事實：這 1,226.4 億現金本身是過去四個季度賺出來的。按期末淨資產 1,834 億（PB 4.75 倍反推）算，現金佔淨資產 67%。換句話說，現在的帳面是一張「現金加廠房」的表，而現金是剛出爐的，還沒經過下一輪擴產的消耗。記憶體廠的現金從來不是永久性的，2018 財年的現金也是這樣多，兩年後就用來買設備了。</p></div><div class="section"><div class="section-title">ROE 的雙口徑：104.5% 和 69.2% 差在哪</div><p class='txt'>公司披露 ROE 104.5%，用的是平均淨資產。按 PB 4.75 倍反推的期末淨資產 1,834 億，除下來只有 69.2%。這個差額不是會計技巧問題，是一個經濟事實：這一年淨資產從約 600 億變成 1,834 億，分母有一半時間還是小的。</p><p class='txt'>巴菲特會說這兩個數字都是真的，但用法不同。104.5% 告訴你這門生意在最好的時候能有多好。69.2% 告訴你今天買的就是 69.2% 這個報酬率所對應的帳面。要往下算，他還需要第三個數字：這個 69.2% 能不能維持。他心裡的答案是不能，因為 86.7% 毛利率不可持續。如果 ROE 回落到 15%，4.75 倍 PB 對應的 PE 是 32 倍。這個換算就是整篇報告的全部內容。</p></div><div class="section"><div class="section-title">現金流與資本配置：909.8 億自由現金流，怎麼花還沒說</div><p class='txt'>TTM 營業現金流 1,295.1 億元，自由現金流 909.8 億元，資本支出反推 385.3 億元，占營業現金流的 29.7%。FCF 收益率 10.4%（909.8 除以 8,713）。如果維持性開支按 250 億元算，所有者盈餘約 1,019 億元，對應 8.6 倍市值（粗算）。這個數字比 PE 7.0 倍保守，比 PB 4.75 倍的悲觀含義要樂觀。</p><p class='txt'>問題在錢的去向。1,226.4 億元現金，公開資訊裡看不到相匹配的回購、特別股息或分紅提升計畫。上一次美光在週期頂的動作是 2018 到 2019 財年的約 100 億美元回購，隨後 2019 財年淨利從 141 億元掉到 63 億元。巴菲特對記憶體產業的成見就來自這個案例：好公司的現金，在最賺錢的那一年最容易被投資給最不賺錢的專案。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>資產負債表一流，盈利質量是週期給的，價格是二流。所有者盈餘 1,019 億（粗算）對應 8.6 倍，不貴。但 86.7% 毛利率、104.5% 平均 ROE、909.8 億 FCF 全都是峰值數字。巴菲特的動作為零，理由是一句話：這個價格不保護我，480 美元才開始保護。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

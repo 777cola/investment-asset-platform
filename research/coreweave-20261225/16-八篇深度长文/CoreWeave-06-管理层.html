@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>管理层：三个商品交易员和一份长长的减持记录 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/16-八篇深度长文/CoreWeave-06-管理层.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/16-八篇深度長文/CoreWeave-八篇長文-6.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/16-Eight-Long-Essays/CoreWeave-Eight Essays-6.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>管理层：三个商品交易员和一份长长的减持记录 — CoreWeave</h1>
+  <div class="subtitle">能打、能融、能交付，但对股东不够厚道</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>三位前商品交易员 2017 年从挖以太坊起步，2022 年关掉挖矿转做 GPU 云，2025 年 3 月 IPO。经营执行力很强，营收指引连续达标。资本配置的记录是另一面：债务扩到 662.2亿美元，股本一年增 45.7%，创始人卖出 33亿美元，零回购零分红。</p></div><div class="section"><div class="section-title">出身：从车库挖矿到 1.7GW</div><p class='txt'>Michael Intrator、Brian Venturo、Brannin McBee 三个人 2017 年辞掉 Natsource 的工作，用个人信用卡买显卡挖以太坊，公司叫 Atlantic Crypto，机房放在 Venturo 祖父的车库里。Intrator 在 Natsource 做了约 16 年排放额度交易，2013 至 2018 年还和 Venturo 合办过天然气对冲基金 Hudson Ridge。挖矿业务 2022 年关掉，机队转去做 AI 算力。</p><p class='txt'>这段履历解释了公司的两个特征。一是对周期和合约敏感，商品交易员出身的人天生会做「锁价格、锁期限、锁供电」的事，公司的 DDTL 结构与客户合同一一对应，就是这种思维的产物。二是不懂云、不懂软件，所以公司到今天卖的还是裸金属算力，软件层靠 17亿美元收购 Weights & Biases 补。</p><p class='txt'>2025 年 3 月 27 日 IPO 定价 40美元，卖出 3,750 万股，募资 15亿美元，估值约 190亿美元，低于原本 47 至 55美元的区间。</p></div><div class="section"><div class="section-title">执行力：营收指引连续达标</div><p class='txt'>2026 年四个季度营收都达到或超过指引，Q3 超上限，全年指引上调到 130 至 133亿美元。这个执行力在一个交付周期长、供应链复杂的重资产行业里很难得。活跃电力从 1.7GW 起步翻倍，签约 4.6GW，90 天内进入印尼和印度，第一家把英伟达 Vera Rubin 交付到生产环境。</p><p class='txt'>也要记下另一面。2025 年 11 月公司下调全年指引，理由是第三方数据中心开发商进度落后。设备支出指引当年 8 月还是 200 至 230亿美元，11 月下调到 120 至 140亿美元，最终实际支出 103亿美元，连下调后的区间都没达到。2026 年 1 月有股东提起集体诉讼，指控相关披露失实，公司称指控没有依据，案子至今未结。</p><p class='txt'>把这两面放在一起：顺风时能打，逆风时会先松口再补。这不是能力问题，是沟通纪律问题。对一个要向资本市场借 662.2亿美元的公司，沟通纪律和能力同样重要。</p></div><div class="section"><div class="section-title">资本配置：所有钱都去了扩产</div><p class='txt'>债务本金从 2025 年 3 月的 88亿美元涨到 2026 年 6 月 30 日的 356亿，加租赁负债 163亿，到 9 月 30 日总债务 662.2亿美元。2026 年 3 月拿 85亿美元 DDTL、5 月 31亿、8 月 26亿，4 月发 35亿美元 1.75% 可转债、9 月再发 37亿美元 2.875% 可转债，12/14 当周又签 43亿美元投资级贷款。每一笔都进了机房和设备。</p><p class='txt'>回购是零，分红是零。收购两笔：2025 年 3 月宣布 17亿美元收购 Weights & Biases，5 月完成。2025 年 7 月宣布 90亿美元全股票收购 Core Scientific，10 月 30 日被 Core Scientific 股东投票否决。被否的原因是换股比例 0.1235 对对方股东不够有吸引力。</p><p class='txt'>这套配置的合理性在于，公司确实处在「谁先建成谁先赚」的阶段，多买一兆瓦电比回购一股股票更能创造价值。但它成立的前提是每一笔资本开支都能按当前价格交付，而这个前提还没有被 2027 年的续约价验证过。</p></div><div class="section"><div class="section-title">治理：71% 表决权、减持 41亿、三起麻烦</div><p class='txt'>表决权上，三位创始人通过每股 10 票的超级表决权股，以约两成股本掌握约 71% 的表决权（2026 年 4 月口径）。三名独立董事 Glenn Hutchins、Karen Boone、Meg Whitman 都在 IPO 前夕加入。Core Scientific 那次否决是靠对方股东身份才发生的，说明外部股东在关键决策上基本没有否决权。</p><p class='txt'>减持上，2025 年 3 月 28 日 IPO 到 2026 年 10 月 16 日，创始人三人合计卖出 33亿美元（Intrator 9.75亿、Venturo 12.1亿、McBee 10.8亿），高管合计 41亿美元，没有一位董事或高管在公开市场买入。CFO Nitin Agrawal 卖出 6,400万美元，约一半用于缴税。</p><p class='txt'>麻烦有三起：2025 年 11 月下调指引并引发 2026 年 1 月的集体诉讼，90亿美元收购被否，12/21 被移出纳斯达克 100（6/22 加入以来市值蒸发约 650亿美元）。三起都不涉及造假，但三起都指向同一个东西：对外部股东的沟通与约束不够。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>管理层：执行力 8 分、资本配置 3 分、治理 4 分，平均 5 分。他们把自己的公司做大了，把股东的钱摊薄了，两件事同时成立。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>六关筛选 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/1-六关快速筛选/CoreWeave-六关筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/1-六關快速篩選/CoreWeave-六關篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/1-Six-Gate-Screen/CoreWeave-Six-Gate Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>六关筛选 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 六关筛选</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>CoreWeave 的生意在加速，账本在恶化。2026Q3 营收 36.61亿美元、同比 +168%，backlog 1,325亿美元，单季新增 285亿，需求这一侧看不到裂缝。同一张报表上，净负债 619.9亿美元，TTM 自由现金流 -204.2亿美元，利息覆盖为负，股本一年增 45.7%。六关 27/60，过的只有能力圈，好生意、安全边际、纪律都不过。55.74美元已经高于中性目标 48美元，反弹 40.9% 之后赔率更差。评级维持「回避，不建仓」，0% 仓位。</p></div><table class="dt"><caption>六关快速筛选（10 分制，满分 60）</caption><thead><tr><th>关卡</th><th>判定</th><th>评分</th><th>依据</th></tr></thead><tbody><tr><td>第一关：能力圈</td><td>通过</td><td>7/10</td><td>借钱买 GPU、建机房、按合同出租算力，一句话说得清。扣 3 分在客户的钱从哪来、租赁负债与优先股结构要翻 10-Q 才看明白</td></tr><tr><td>第二关：好生意</td><td>不通过</td><td>4/10</td><td>毛利率 67.7%、营收 +168% 是真的，但 ROE -64.0%、TTM 每股亏 7.59美元，经营利润 2.07亿美元盖不住年化约 26亿美元的净利息</td></tr><tr><td>第三关：护城河</td><td>存疑</td><td>5/10</td><td>1.7GW 活跃电力、4.6GW 签约电力、2027 年 13 万张 GPU 到期续约，交付速度与融资结构是真本事。客户可以自建，也可以换 Nebius</td></tr><tr><td>第四关：管理层</td><td>存疑</td><td>5/10</td><td>连续四个季度达到或超过营收指引，执行力在线。扣分在股本一年 +45.7%、创始人 IPO 后减持 33亿美元、90亿美元收购 Core Scientific 被股东否掉</td></tr><tr><td>第五关：安全边际</td><td>不通过</td><td>3/10</td><td>PB 7.67、EV-EBITDA 18.03 倍、EV 940.5亿美元，净资产只有 40.4亿美元（反推）。现价高于中性目标 48美元 16%</td></tr><tr><td>第六关：纪律</td><td>不通过</td><td>3/10</td><td>买入前提写不出来：需要 FCF 转正、净负债/EBITDA 降到 3 倍以内、利息覆盖回到 3 倍，公司自己的时间表是 2028 年上半年调整后净利转正</td></tr><tr><td>综合</td><td>回避，不建仓</td><td>27/60</td><td>需求与订单真实，资产负债表不过关。不建仓，跌到 30美元以下再重新算一遍</td></tr></tbody></table><div class="note">评分口径为本报告自定。股价与行情为 2026/12/23 收盘，财务为 2026Q3（截至 9/30，11/10 发布）</div><div class="section"><div class="section-title">前三关：生意是真的，好生意要打问号</div><p class='txt'>需求这一侧不用怀疑。2026Q3 营收 36.61亿美元，同比 +168%，环比 +42%，超过公司自己给的上限，全年指引上调到 130 至 133亿美元。backlog 从 Q2 末的 1,040亿美元涨到 1,325亿美元，一个季度新增 285亿，同比 +138%。管理层在电话会上说 2027 年前的算力基本售罄，2028 年投放多少卖多少。这话要打折听，但订单是签了字的。</p><p class='txt'>好生意这一关过不了。毛利率 67.7% 看着像软件公司，往下看就变味：毛利 24.78亿美元，经营利润只剩 2.07亿，净亏 7.09亿美元。钱去哪了？折旧进了成本，利息进了营业外。总债务 662.2亿美元，加权平均债务成本 7.9%，光靠 2.07亿美元的经营利润，连一个季度的净利息 6.4亿美元都不够。ROE -64.0%，TTM 每股亏 7.59美元，这不是「贵一点的好生意」，是还没证明自己能赚钱的重资产。</p><p class='txt'>第一关给 7 分，是因为这门生意一句话说得清。扣 3 分，是因为它的资本结构说不清：债务本金、租赁负债、可转债、设备融资、客户预付款五层叠在一起，40亿美元净资产下面压着 662.2亿美元负债，普通投资者很难算清楚自己排在清偿顺序的第几位。</p></div><div class="section"><div class="section-title">第三关：定价权是真的，客户也是真的强</div><p class='txt'>护城河给 5 分，给的是运营能力，不是结构性壁垒。公司 7 月把全线产品价格上调约 25%，季末再上调 10%，四季度还在涨。三季度 H100 与 Hopper 架构的老卡价格环比涨 30% 至 50%，比最初合同价还高。能对微软、OpenAI、Meta 这些客户涨价，说明它手里确实有货。</p><p class='txt'>硬资产也摆在那里：活跃电力超过 1.7GW，比 2025 年底翻倍，签约电力 4.6GW，其中 1.3GW 在加拿大、欧洲、亚洲，三季度进入印尼和印度。它还是第一家把英伟达 Vera Rubin 架构交付到生产环境的云厂商，第一个客户是 Cognition。融资上，DDTL 与客户合同一一对应，合同到期债务还清，设备归公司，已按这个机制还掉超过 40亿美元债务，包括最早两笔最贵贷款近一半。</p><p class='txt'>但护城河挡不住两件事。一是客户集中：微软 2025 年占营收约 67%，2024 年是 62%，2026Q2 前三大客户占 72%。二是替代：客户买的是算力，不是 CoreWeave 这个名字，微软自己有 Azure，OpenAI 有 Stargate，Nebius 的机队和它同一批卡、同一类客户。这门生意的壁垒是钱堆出来的，别人花钱也能堆。</p></div><div class="section"><div class="section-title">第四关：能打的团队，稀释股东的资本配置</div><p class='txt'>管理层给 5 分。经营上没得挑，2026 年四个季度营收都达到或超过指引，Q3 超上限，全年指引从年初一路上调。CFO Nitin Agrawal 在电话会上把资金来源说得很细：未来三个月收 90亿美元预付款和押金，其中 30亿来自已折旧完毕机组的续约，这笔钱不需要新增资本开支。</p><p class='txt'>问题在资本配置。股本 5.5613亿股，同比 +45.7%，公司自己写明是股权激励与增发。创始人三人 IPO 后到 2026 年 10 月 16 日合计卖出 33亿美元，没有一位董事或高管在公开市场买过。2025 年 11 月，公司下调全年指引，把原因归给第三方数据中心开发商延期，设备支出落到 103亿美元，低于下调后的 120 至 140亿美元。2026 年 1 月有股东提起集体诉讼，指控相关披露失实，公司称指控没有依据。2025 年 10 月，90亿美元全股票收购 Core Scientific 被 Core Scientific 股东投票否决。三份记录放在一起，是「会干活，但会稀释」。</p><p class='txt'>治理结构也要算进去。三位创始人通过每股 10 票的超级投票权股控制约 71% 的表决权，而他们只持有约两成股本（2026 年 4 月口径）。三名独立董事都在 IPO 前夕加入，审计委员会主席 Karen Boone 买入过 50万美元，后来卖出 120万美元。外部股东在关键决策上没有否决权，Core Scientific 那一次是少见的例外。</p></div><div class="section"><div class="section-title">第五关：距高点 -59.7% 不等于便宜</div><p class='txt'>55.74美元，距 52 周高 138.25美元跌了 59.7%，看着像打折。换三个尺子量：PB 7.67 倍，EV 940.5亿美元，EV-EBITDA 18.03 倍。净资产只有 40.4亿美元（市值除以 PB 反推），却撑着 662.2亿美元总债务和 1.7GW 的机队。市净率 7.67 倍的「重资产公司」，这个组合本身就说明市场在给增长定价，不是在给资产定价。</p><p class='txt'>拿同行做坐标更清楚。按 2026 年营收指引中值 131.5亿美元算，EV/2026E 营收 7.15 倍。甲骨文按 PS 4.75 倍与市值 3,700亿美元反推 TTM 营收约 779亿，EV 5,231亿美元，同口径 6.72 倍。甲骨文 ROE 31.6%、利息覆盖 4.92 倍、营收 +37.6%。一家利润为负、评级 B+、利息覆盖为负的公司，EV/营收 倍数比甲骨文还贵 6%。中性目标 48美元对应的正是回到甲骨文那一档（EV/2026E 6.8 倍），现价比它还高 16%。</p><p class='txt'>12/14 跌到 39.55美元、跌破 40美元发行价那天，比中性目标还低 18%，我们给的还是回避，因为风险在资产负债表，不在价格。七个交易日反弹 40.9% 到 55.74美元，风险一点没少，价格更贵了。这一关给 3 分，已经算宽松。</p></div><div class="section"><div class="section-title">第六关：买点写不出来，纪律就是 0% 仓位</div><p class='txt'>要买这家公司，至少得看到三件事：TTM 自由现金流转正、净负债/EBITDA 降到 3 倍以内、利息覆盖回到 3 倍。公司自己的时间表是 2027 年调整后 EBITDA（扣息后）翻倍以上，2028 年上半年调整后净利转正。也就是说，最早要到 2028 年，才可能出现第一份「赚钱」的报表，中间还要继续融资，股本还会增加。</p><p class='txt'>这三个条件一个都核对不了，买入就变成了赌再融资窗口不关。第六关评的是纪律，不是勇气，所以只能给 3 分。11/20 股价 39.51美元时六关 20/60，这一版 27/60，多出来的 7 分全部加在对订单与定价权的承认上，安全边际那一关一分没加。分数变了，评级没变，因为决定评级的是资产负债表，不是 backlog。</p></div><div class="section"><div class="section-title">否决项与待验证项</div><p class='txt'><b>否决项一条。</b>如果投资级客户出现合同违约、或 DDTL 触发现金留存条款（贷款文件允许在客户合同出问题时扣留现金），管理层「backlog 覆盖全部债务」的说法就要重算，本报告直接停止跟踪，不再讨论价格。</p><p class='txt'><b>待验证项五条。</b>第一，未来三个月 90亿美元预付款与押金是否按期到账，其中超过 30亿来自已折旧完毕机组的续约。第二，12/14 当周签下的 43亿美元投资级贷款最终定价落在 SOFR 加多少，公司给的区间是加 225 至 550 个基点。第三，2026Q4 营收是否落在指引隐含的 48.7 至 51.7亿美元（按全年 130 至 133亿美元减前三季反推）。第四，2027 年 13 万张 GPU 到期续约的实际签约价，管理层说按当前价格能多出接近 40亿美元年化收入。第五，2026 年报里股东集体诉讼与相关内控披露的进展。</p><p class='txt'>还有两条不进清单但必须记在案：空头 9,756万股、占流通 17.5%，12 月 21 日正式移出纳斯达克 100，6 月 22 日加入以来市值蒸发约 650亿美元。前者意味着每一次坏消息都会被放大，后者意味着被动卖压已经在 12 月下旬出完，短期筹码干净了一些，但和生意本身没关系。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>六关 27/60，一关都没满分。CoreWeave 用 40亿美元净资产撬动 662.2亿美元债务，换来 36.61亿美元单季营收和 1,325亿美元 backlog。订单真、涨价真、交付真，股东回报是负的。评级「回避，不建仓」，0% 仓位。重看条件：FCF 转正、净负债/EBITDA 低于 3 倍、利息覆盖高于 3 倍，三条同时出现，或者股价跌破 30美元并伴随 FCF 改善。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

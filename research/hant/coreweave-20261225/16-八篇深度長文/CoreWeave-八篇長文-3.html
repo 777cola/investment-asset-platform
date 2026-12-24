@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>護城河解剖：錢堆出來的壁壘能擋多久 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/16-八篇深度长文/CoreWeave-03-护城河解剖.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/16-八篇深度長文/CoreWeave-八篇長文-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/16-Eight-Long-Essays/CoreWeave-Eight Essays-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>護城河解剖：錢堆出來的壁壘能擋多久 — CoreWeave</h1>
+  <div class="subtitle">20/50 分，真正的護城河是交付速度與融資結構</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>CoreWeave 的護城河是「一年把活躍電力從 1.7GW 翻倍、把簽約電力做到 4.6GW」的執行力，以及與客戶合約一一對應的 DDTL 結構。這兩樣都是真本事，也都能被同樣的錢複製。五項打分合計 20/50。</p></div><div class="section"><div class="section-title">真壁壘：交付速度與融資結構</div><p class='txt'>第一樣是交付。1.7GW 活躍、4.6GW 簽約、90 天進入印尼和印度、第一家把輝達 Vera Rubin 交付到生產環境（客戶 Cognition）。在 2026 年這個時間點，能按時交付萬卡級叢集的公司數得出來，這是實打實的稀缺能力。</p><p class='txt'>第二樣是融資結構。DDTL 跟客戶合約一一對應，覆蓋資本開支的 70% 至 100%，定價在 SOFR 加 225 至 550 個基點之間，合約到期債清設備歸公司。按這個機制已經還掉超過 40億美元債務，包括最早兩筆最貴的 DDTL 近一半。這套東西同業都在學，能學得像的不多，因為它要求客戶合約的信用足夠好。</p><p class='txt'>第三樣是輝達關係。輝達 2023 年參與投資，2025 年承諾到 2032 年買下未售算力共 63億美元，還把 Vera Rubin 的首發給它。這既是背書也是約束：供應商兜底的合約，說明這門生意在供應商眼裡也需要被兜底。</p></div><div class="section"><div class="section-title">五項打分：品牌 4、成本 5、網路 2、轉換 6、牌照 3</div><p class='txt'>品牌 4 分。在 AI 實驗室圈的口碑是「能按時交付」，這在 2024 年比什麼都值錢。但客戶買的是算力，不是 CoreWeave 三個字，公司自己也知道，所以它做了 Forge 平台，現在 70% 的新雲客戶在用，規模還撐不起品牌溢價。12/21 被移出納斯達克 100，資本市場的品牌反而是減分。</p><p class='txt'>成本 5 分。自研機櫃與網路、直購電力把毛利率做到 67.7%，比甲骨文高 9 個百分點。但資金成本 7.9%，比投資級公司高一倍多，無擔保債收益率超過 15%。同樣的資產，別人用 4% 的錢買，它用 7.9% 的錢買，成本優勢被融資成本抵消。</p><p class='txt'>網路效應 2 分。算力沒有網路效應，多一個客戶不會讓別的客戶更願意來。轉換成本 6 分，四到五年合約、任務遷上去有遷移成本，但大客戶都在兩家以上分配算力。牌照 3 分，電力併網許可是軟壁壘，不是排他性牌照，誰有錢有耐心都能拿。</p></div><div class="section"><div class="section-title">壁壘失效的三個時點</div><p class='txt'>第一個時點在 2027 年。13 萬張 GPU 到期要續約，如果那時市場供給上來，續約價低於今天，護城河的「定價權」部分就證明是週期贈品，不是壁壘。公司說按當前價格能多出接近 40億美元年化收入，這句話反過來也是它的風險敞口。</p><p class='txt'>第二個時點是客戶自建產能投產的時候。微軟有 Azure，OpenAI 有 Stargate，Meta 有自建機隊。它們今天買 CoreWeave 的算力是因為趕不上建設節奏，等它們建完，租賃環節的需求從「搶」變成「比價」。這個時點大概在 2027 到 2028 年之間。</p><p class='txt'>第三個時點是融資窗口收窄的時候。2026 年 10 月已經預演過一次：無擔保債收益率超過 15%，CDS 約 1,000 個基點，股價單月跌 30%。融資一緊，它的擴張速度立刻被市場重新定價，護城河裡的「資本」那一半就不成立了。</p></div><div class="section"><div class="section-title">被高估的那一半：客戶關係與政府關係</div><p class='txt'>很多人把「微軟、OpenAI、Meta 都在用」當成護城河，其實這三家同時是最大的三個對手。客戶用它是為了搶時間，不是為了離不開它。真要說客戶關係帶來的壁壘，只有一條：合約期內更換供應商要賠償、要遷移、要重新驗證叢集穩定性，這個成本在合約前兩年最高，第三年之後最低。這也解釋了為什麼公司要不停簽新合約，因為舊合約的鎖定效應會隨時間衰減。</p><p class='txt'>政府關係也不構成壁壘。公司在得州的專案多數已經上線或獲批，這是好消息，但得州的電網審批對所有資料中心一視同仁。它在印尼、印度的專案是同樣的邏輯：早進去拿到電力，但電力不是排他的。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>護城河 20/50：交付速度、融資結構、與輝達的關係是真正的壁壘，品牌、網路效應、牌照都不是。三個失效時點集中在 2027 至 2028 年，正好是公司承諾獲利的時間窗口。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

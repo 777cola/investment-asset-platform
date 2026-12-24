@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risk list: seven risks ranked by probability and impact — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/16-八篇深度长文/CoreWeave-07-风险清单.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/16-八篇深度長文/CoreWeave-八篇長文-7.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/coreweave-20261225/16-Eight-Long-Essays/CoreWeave-Eight Essays-7.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Risk list: seven risks ranked by probability and impact — CoreWeave</h1>
+  <div class="subtitle">The most dangerous line is not in the financial statements but in the loan covenants</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $55.74 (+6.64%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 31 billion (556.13 million shares) &nbsp;·&nbsp; PE(TTM) — (GAAP loss, PE not meaningful)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/coreweave-20261225/00-CoreWeave-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Risk is not a falling share price; it is capital that never comes back. Of CoreWeave's seven risks, the most probable is refinancing and interest burden, the most impactful is customer concentration and contract renegotiation, and the most easily overlooked is the cash retention requirement in its loan covenants. The path on which all three compound is already clear enough.</p></div><div class="section"><div class="section-title">Item 1: Refinancing and interest burden</div><p class='txt'>Total debt USD 66.22 billion, weighted cost 7.9%, annual cash interest of about USD 5.2 billion, reported net interest of about USD 2.6 billion. Debt maturing before the end of 2027 is USD 10.6 billion; cash plus undrawn facilities at the end of June 2026 was USD 15.6 billion. Taken together, these three figures show the company can manage in the near term, but must roll over refinancing in the medium term.</p><p class='txt'>The financing environment has already tightened once. In mid-October 2026, its unsecured bond yields exceeded 15%, credit default swaps were around 1,000 basis points, the LSEG-implied five-year default probability was about 63%, and the S&P rating was B+. The company says it does not intend to use unsecured debt before the end of 2027, relying instead on prepayments and DDTL. The USD 4.3 billion investment-grade loan in the week of 12/14 was good news, but it funds one capex item, not everything.</p><p class='txt'>This item is rated "High" for probability and "High" for impact. The reason is that if rates rise or credit markets tighten, the company must either slow expansion (delaying backlog conversion) or pay more for money (higher interest, weaker net profit); both paths lead to a valuation de-rating.</p></div><div class="section"><div class="section-title">Second: customer concentration and contract renegotiation</div><p class='txt'>Microsoft accounted for about 67% of revenue in 2025 (62% in 2024), and the top three customers accounted for 72% in Q2 2026. Of the USD 132.5 billion backlog, more than 75% of committed capex is tied to investment-grade and enterprise customers, with the remaining quarter tied to AI labs. This structure is both a strength (good credit) and a weakness (high concentration).</p><p class='txt'>The biggest risk is not customer bankruptcy but customer renegotiation. Microsoft, OpenAI and Meta all have in-house capacity and can use "no next batch of orders" as leverage to negotiate on price. CoreWeave's only response is to keep delivering and keep signing new contracts, trading growth for pricing. That path works when demand is strong; it may not when supply catches up in 2028.</p><p class='txt'>Assign this a "medium" probability and a "high" impact. What makes it insidious is the loan covenants: the loan documents allow cash to be withheld if customer contracts run into trouble. In other words, once a major customer's contract is renegotiated or defaults, the company not only fails to collect the cash but also has it locked up by the banks.</p></div><div class="section"><div class="section-title">Article 3: GPU Residual Value and Technological Iteration</div><p class='txt'>GPUs are depreciated over six years: more than 130,000 expire in 2027 and about 170,000 in 2028. Long-term contract prices for the H100 and Hopper are still rising today (+30% to 50% quarter over quarter), suggesting residual value on this batch of cards is not a problem for now. The risk lies beyond 2028: if the new architecture erodes the price-performance advantage of older cards, renewal pricing on these 300,000 cards will fall.</p><p class='txt'>Management says renewals will add close to USD 4 billion in annualized revenue in 2027 and a cumulative close to USD 10 billion in 2028. These two figures are the entire support for the optimistic case. If renewal prices halve, USD 4 billion becomes USD 2 billion, and the USD 90 target price (8.6x EV/revenue) no longer holds.</p><p class='txt'>We assign this item a "medium" probability and a "medium-high" impact. It is not something to guard against in 2026; it is the core variable for 2027-2028. The report therefore places it on the first line of the watch calendar.</p></div><div class="section"><div class="section-title">Articles 4 to 7: off-balance-sheet risks</div><p class='txt'>Fourth, share dilution. Share count of 556.13 million shares, +45.7% year over year. The convertible bonds of RMB 3.5 billion (1.75%, due 2032) and RMB 3.7 billion (2.875%, due 2033) will convert as the share price rises, diluting further. Probability high, impact medium. Fifth, governance. Founder holds 71% of voting power, USD 4.1 billion in share sales, zero buybacks, class action unresolved. Probability certain, impact medium.</p><p class='txt'>Sixth, index and liquidity. Formally removed from the Nasdaq 100 on 12/21; market cap has fallen about USD 65 billion since inclusion, and passive selling pressure was fully released by late December. The short-term impact of this item has cleared; over the long term it shows the market has struck the company from its "large-cap growth" list. Probability certain, impact low.</p><p class='txt'>Seventh, regulation and power. The company says in Texas that the vast majority of its power is already online or fully approved, and has written to the newly elected governor expressing willingness to work with regulators. This item is not a risk in 2026 but could become one in 2028: if states tighten electricity-use and tax policies for data centers, the cost of the 4.6GW power contracts will rise.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>How to use the risk checklist: items one and two ask "could we lose money"; item three asks "how much do we make"; items four through seven ask "who gets the money we make". Of the four, the one to watch most closely is the cash retention clause in the loan terms: it has no line in the financial statements, but it has a line in the contract.</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

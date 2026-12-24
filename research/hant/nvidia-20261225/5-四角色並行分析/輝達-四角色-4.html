@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>風險評估（李錄視角） — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/5-四角色并行分析/英伟达-风险评估-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/5-四角色並行分析/輝達-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/5-Four-Role-Analysis/NVIDIA-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>風險評估（李錄視角） — 輝達</h1>
+  <div class="subtitle">制度和法律的尾部，能不能定價</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>結論先行：這家公司最大的風險不是技術，是制度和法律。技術風險可以用產品節奏驗證，治理風險只能等文件。10-Q 已經把它寫成白紙黑字：內控重大缺陷、披露控制無效、三路監管調查、罰款未計提。</p></div><table class="dt"><caption>風險敞口清單</caption><thead><tr><th>風險</th><th>已知事實</th><th>是否已計價</th></tr></thead><tbody><tr><td>內部控制缺陷</td><td>4 項重大缺陷，披露控制無效，整改無時間表</td><td>部分，折在 12 倍中性 PE</td></tr><tr><td>證券訴訟</td><td>2 起集體訴訟，至少 5 起派生訴訟</td><td>否</td></tr><tr><td>出口管制罰款</td><td>涉及台灣出貨，合理可能且可能重大，未計提</td><td>否</td></tr><tr><td>客戶集中</td><td>兩家客戶占應收 810 億的 35%</td><td>否</td></tr><tr><td>表外承諾</td><td>6,680 億承諾與擔保</td><td>部分</td></tr><tr><td>週期見頂</td><td>前瞻 EPS 14.2 基於 2027 資本支出增長</td><td>否</td></tr></tbody></table><div class="note">事實來自 10-Q（12/9）與 BRIEF 底稿。是否已計價為本報告判斷。</div><div class="section"><div class="section-title">治理風險已經落實為文件</div><p class='txt'>10-Q 首次披露財務報告內部控制存在「重大缺陷」，四項：高層基調缺失、高管個人關係未申報、資訊未有效傳至財務、舉報熱線未及時升級。披露控制被判「無效」，PwC 已審，此前撤回的 2026 財年內控審計意見沒有恢復，整改無時間表。時間線是 12 月 4 日公告延期，12 月 9 日下午 4 點 41 分壓線提交，季度結束後第 45 天。11 月 11 日黃仁勳因違反《行為準則》《利益衝突政策》短暫辭職後復職。這些不是傳言，是公司自己簽字的文件。</p></div><div class="section"><div class="section-title">法律與出口管制的尾部</div><p class='txt'>SEC、DOJ、商務部及多個州級機構都在調查。2025 年 12 月北加州聯邦大陪審團已發傳票，涉及 Megaspeed。兩起證券集體訴訟加至少五起股東派生訴訟，其中一起在特拉華州衡平法院，針對董事會批准黃仁勳復職。出口管制方面，公司在審查對某一未具名客戶的「特定受控產品交付」，涉及台灣出貨，10-Q 寫的是罰款「合理可能」且可能「重大」，並且沒有計提。不計提意味著任何金額都會落在未來某一季的損益表上，這屬於無法建模的尾部。</p></div><div class="section"><div class="section-title">估值風險：便宜的是共識盈利</div><p class='txt'>PE(TTM) 15.4 倍、前瞻 9.9 倍，看起來便宜。分母是 14.2 美元的前瞻 EPS，來自市場共識，而共識假設 2027 年資本支出繼續增長。如果罰款計提 100 億美元，按 241.8 億攤薄股本是每股 0.41 美元，約占前瞻 EPS 的 2.9%（粗算），可以承受。真正的尾部是重述，一旦收入確認被重新表述，EPS 和 PE 同時失效。李錄的紀律是：這類風險只能用倉位和價格處理，不能用樂觀假設處理。</p></div><div class="section"><div class="section-title">三個可以量化的觸發點</div><p class='txt'>第一個是罰款計提。10-Q 寫明未計提，任何金額都會落在某一季。按 241.8 億攤薄股本，每 100 億美元對應 EPS 0.41 美元，約占前瞻 EPS 14.2 美元的 2.9%（粗算）。第二個是內控意見，2027 年 2 月的 10-K 如果 PwC 仍給否定意見，說明整改沒有實質進展。第三個是現金轉化，經營現金流除以淨利跌破 0.6，說明應收繼續膨脹，利潤的成色要重估。三個觸發點裡，第二個最貴，它影響的是整個估值倍數。除此之外還有兩個軟信號。一是 10-Q 的提交時間，這次壓在第 45 天，下次如果提前，說明內控流程在收緊。二是管理層口徑，12 月 21 日年終信裡用了「我讓你們失望了」，承認問題的存在，這比一味強調業務強勁更值得記一筆。12 月 10 日的書面證詞把「只租不賣」講成合規模式，措辭變了，風險沒有變。最後要說清哪些風險能靠分散化消除。客戶集中和週期可以靠降低倉位、搭配其他資產對沖。內控與罰款不能，它影響的是整家公司的估值倍數，屬於系統性折價。兩類疊加時，正確的應對不是清倉，而是承認自己給不出準確倍數，把倉位壓到能睡著的水平。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>結論：風險不在需求，在信任。持有部位的前提是部位小到即使明天出現一份重述公告也不影響投資組合，這條紀律比任何目標價都重要。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

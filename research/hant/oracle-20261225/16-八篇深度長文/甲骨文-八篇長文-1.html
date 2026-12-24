@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>01 認知重置 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/16-八篇深度长文/甲骨文-01-认知重置.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261225/16-八篇深度長文/甲骨文-八篇長文-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/16-Eight-Long-Essays/Oracle-Eight Essays-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>01 認知重置 — 甲骨文</h1>
+  <div class="subtitle">三個舊認知，一個舊價格</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $117.82（-0.20%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3,700 億美元（31.4 億股） &nbsp;·&nbsp; PE(TTM) 約 20x（前瞻約 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>關於甲骨文，市場上流傳著三個舊認知：它是資料庫公司，輕資產高毛利。它的 RPO 6,380 億，所以收入是確定的。它 20 倍 PE，所以便宜。這三個認知在 FY2027Q2 這份財報之後全部需要重寫。改寫它們的過程，就是這份報告的全部內容。</p></div><div class="section"><div class="section-title">舊認知一：甲骨文是一家資料庫公司</div><p class='txt'>這句話在 2024 年之前是對的。資料庫與授權、應用軟體，毛利率 60% 以上，資本支出低，現金流穩定，是典型的軟體公司。到 FY2027Q2，OCI 收入 100.4 億、同比 +146%，占總營收 220.89 億的 45.4%。剩下的 120.5 億才是資料庫、應用、硬體與服務。</p><p class='txt'>這不是收入結構的微調，是公司的性質變了。一家 45% 收入來自算力租賃的公司，資產是機房、GPU、電力和變壓器，折舊週期五到十年，客戶按小時比價。它已經不是一家軟體公司了。</p><p class='txt'>重寫後的認知是：甲骨文是「一台收費站加一座包租樓」。收費站四十年了，還在收錢。包租樓剛蓋起來，租客簽了長租，租金還沒收到，蓋樓的錢是借的。</p><p class='txt'>還有一個數字可以印證這個轉身。上一輪 9 月財報的營收是 193.45 億，增速 +29.6%。一個季度之後，營收 220.89 億，增速 +37.6%，多出來的 8 個百分點全部來自 OCI。三個月，公司的財報敘事換了一個主角。</p></div><div class="section"><div class="section-title">舊認知二：RPO 6,380 億元，收入是確定的</div><p class='txt'>RPO 是剩餘履約義務，簽了合約還沒確認的收入。6,380 億元，同比 +1,150 億元，看起來是護身符。但期限結構是 15% 在 12 個月內、39% 在 13 到 36 個月、約 46% 在三年之後（粗算 2,934 億元）。今年能落地的只有 957 億元，三年後才落地的那一半，付款方是誰、還在不在，都不確定。</p><p class='txt'>更關鍵的是它能被改寫。11 月商務部新規，向服務中國大客戶的海外資料中心供應先進 AI 晶片需申請許可，公司據此從 RPO 剔除部分合約，一個季度少了 260 億元。按新簽 420 億元與本季確認 221 億元倒推，至少 459 億元要靠剔除解釋（粗算，下限）。</p><p class='txt'>重寫後的認知是：6,380 億元是合約，不是現金。合約能不能執行，一部分取決於兩國政策，不取決於雙方意願。</p><p class='txt'>客戶的畫像也變了。上一輪報告寫的是企業客戶，一年一簽，付款準時。這一季新簽 420 億元點名 Google、Meta，合約三到五年。客戶更大，付款能力更強，議價能力也更強，毛利更低。</p><p class='txt'>再看一個數。去年同期 OCI 40.8 億元，佔總營收 160.5 億元的 25.4%。今年 OCI 100.4 億元，佔 220.89 億元的 45.4%。一年時間，佔比提了 20 個百分點（粗算）。這個速度不會停在中途，要麼繼續往 60% 走，要麼收入掉下來。</p></div><div class="section"><div class="section-title">舊認知三：20 倍 PE，所以便宜</div><p class='txt'>20 倍 TTM、13.3 倍前瞻，對一家營收 +37.6% 的公司，看起來是折價。這個算法有一個前提，利潤要用現金實現。TTM 自由現金流 -431.7 億元，單季 -244.2 億元。淨利 48.77 億元是真的，現金流出 244.2 億元也是真的，兩個數在同一份財報裡。</p><p class='txt'>重寫後的認知是：這家公司的估值錨不是 PE，是企業價值與現金流。EV 5,231 億元，EBITDA 437 億元，12 倍（粗算）。12 倍對一家一半收入來自算力租賃的公司，是不便宜也不貴的中間位置。</p><p class='txt'>三個舊認知重寫完，結論就出來了：好生意的一半，壞生意的一半，價格在中間。這種組合的合理動作是觀察，不是買，也不是賣。</p><p class='txt'>債務那一行還有一組數字。9 月末總債務 1,691 億元，淨負債 1,320 億元。11 月末 1,878.5 億元與 1,531.2 億元。一個季度，債務多 187.5 億元，淨負債多 211.2 億元。這個速度比營收增速慢，但方向相反。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>把三個舊認知重寫一遍，看到的是一家正在用資產負債表換取長期合約的公司。價格 117.82 美元，評級觀察，不建倉。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

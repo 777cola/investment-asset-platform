@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>产业链全景 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/9-AI算力租赁/CoreWeave-产业链全景.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/9-AI算力租賃/CoreWeave-產業鏈全景-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/9-AI-compute-leasing/CoreWeave-Industry Chain-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>产业链全景 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 产业链全景</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>AI 算力租赁是一条从 HBM 到机柜、再到算力、最后到模型的链条。价值分配很残酷：最上游的英伟达毛利率 74.8%、美光 86.7%，中游租赁环节的 CoreWeave 毛利率 67.7% 但 ROE 是 -64.0%，下游的微软、OpenAI 一边付钱一边自建。CoreWeave 的位置是「把卡和电变成服务」的中间层，议价权对下游强、对上游弱。周期上它正处在铺设期，瓶颈不是 GPU，是电力与并网。</p></div><table class="dt"><caption>AI 算力产业链价值分布</caption><thead><tr><th>环节</th><th>代表公司</th><th>价值量或毛利率</th><th>议价权</th></tr></thead><tbody><tr><td>上游 GPU</td><td>英伟达</td><td>毛利率 74.8%，ROE 117.4%（FY2027Q3）</td><td>极强</td></tr><tr><td>上游 HBM 与存储</td><td>美光、SK 海力士、三星</td><td>美光毛利率 86.7%，ROE 104.5%（FY2027Q1）</td><td>极强</td></tr><tr><td>上游 机柜与服务器组装</td><td>鸿海、纬颖、超微（本批次未覆盖）</td><td>组装环节毛利率个位数至十几（定性）</td><td>弱</td></tr><tr><td>上游 电力与数据中心</td><td>电力公司、数据中心开发商</td><td>4.6GW 签约电力是硬约束，并网周期两到三年</td><td>中</td></tr><tr><td>中游 独立算力租赁</td><td>CoreWeave、Nebius、IREN、Lambda</td><td>CoreWeave 毛利率 67.7%，净利率 -19.4%，ROE -64.0%</td><td>中，对下游强、对上游弱</td></tr><tr><td>中游 超大云</td><td>微软、亚马逊、谷歌、甲骨文</td><td>甲骨文毛利率 58.7%，ROE 31.6%，利息覆盖 4.92 倍</td><td>强</td></tr><tr><td>下游 AI 实验室</td><td>OpenAI、Anthropic、xAI</td><td>OpenAI 累计合同约 224亿美元，付款靠融资</td><td>强，可随时换供应商</td></tr><tr><td>下游 企业与主权客户</td><td>财富 500 强中的 10%，印尼、印度项目</td><td>2026 年新增客户超一半来自 AI 实验室与科技之外</td><td>中</td></tr></tbody></table><div class="note">英伟达、美光、甲骨文数据取自同批次底稿（2026/12/25 报告日口径）。机柜组装环节没有本批次数据，只作定性定位</div><div class="section"><div class="section-title">上游：三家毛利率都在 74% 以上，钱先被它们拿走</div><p class='txt'>这条链最上游的定价权强到不需要讨论。英伟达 FY2027Q3 毛利率 74.8%、ROE 117.4%、单季营收 1,158亿美元同比 +103.2%，美光 FY2027Q1 毛利率 86.7%、ROE 104.5%、营收 636亿美元同比 +366%。CoreWeave 的机队里每一张卡、每一颗 HBM 都从这两家买，它的毛利率上限是被上游定好的。</p><p class='txt'>往下一层是机柜与服务器组装，鸿海、纬颖、超微这一层做的是把 GPU、CPU、网络和电源装进机架，毛利率个位数到十几，议价权最弱。再往上一层是电力和数据中心：4.6GW 的签约电力意味着大约四个大型火电厂或两个大型核电厂的出力，并网许可要两到三年，这一层的议价权在电力公司和土地所有者手里。</p><p class='txt'>CoreWeave 的应对是自己做机柜设计、自己做网络、自己租电力长约，把能内化的环节都内化。效果是毛利率站到 67.7%，比甲骨文还高 9 个百分点。但代价是资本开支 276.2亿美元一年，自由现金流 -204.2亿。</p></div><div class="section"><div class="section-title">中游：站在最薄的一层，赚的是期限错配的钱</div><p class='txt'>CoreWeave 在链条里的位置可以画成一条线：从英伟达买卡、从电力公司买电、从工业地产租机房，把三样东西组装成 1.7GW 的算力，按四到五年的合同租给微软、OpenAI、Meta。上游拿现金，自己拿折旧，下游拿选择权。</p><p class='txt'>为什么说这一层薄？因为它同时受两头挤压。上游的价格是硬成本，涨价它只能被动接受。下游的客户比它大得多：微软 2025 年付给它 67% 的收入，转身就在 Azure 建自己的机队。客户用它的原因很实在：赶不上建设节奏。等客户建完，它的议价权就要打折。</p><p class='txt'>公司的应对是把自己做成「有抵押品的资产」，订单、预付款、DDTL 都把现金流锁住。这套设计在信用上是聪明的：合同到期债还清，设备归自己。但它把公司的命运绑在了合同续约上：2027 年 13 万张 GPU 到期、2028 年 17 万张，续约价就是它的第二增长曲线，也是它最大的不确定性。</p></div><div class="section"><div class="section-title">下游：客户比它大，选择比它多</div><p class='txt'>下游的集中度是这条链最不对称的地方。微软 2025 年占 CoreWeave 营收约 67%（2024 年 62%），2026Q2 前三大占 72%。OpenAI 从 2025 年 3 月的 119亿、5 月追加 40亿、9 月追加 65亿，累计约 224亿美元。Meta 142亿美元到 2031 年，2026 年 4 月 9 日再追加 210亿到 2032 年 12 月。英伟达承诺到 2032 年买下未售算力共 63亿美元，这是供应商给客户的兜底，也是循环交易的一个注脚。</p><p class='txt'>这些客户的共同点是：它们自己也在建数据中心，自己也在融资。OpenAI 在建 Stargate，微软有 Azure，Meta 有自建机队。它们付钱给 CoreWeave 是权宜之计，不是长期依赖。这一点决定了 CoreWeave 的定价权是「周期性的」，不是「结构性的」。</p><p class='txt'>下游还有一些新客户在补位。公司说 2026 年新增客户中超一半来自 AI 实验室与科技行业之外，财富 500 强中已有 10% 是客户，70% 的新云客户还是软件平台 Forge 的用户。这些客户更小、更分散，可以提高收入的抗风险度，但撑不起 1,325亿美元 backlog 的量级。</p></div><div class="section"><div class="section-title">周期位置：铺设期，不是清算期</div><p class='txt'>判断周期位置看三个数：价格、库存、融资。价格还在涨（7 月 +25%、季末 +10%、H100 环比 +30% 至 50%），库存为零（2027 年前卖完），融资收紧（无担保债收益率超过 15%、CDS 约 1,000 个基点）。三个信号里两个指向繁荣，一个指向紧缩。</p><p class='txt'>这就是铺设期的典型状态：需求真实、供给瓶颈、资金紧张。1999 年的电信光纤是这样的，1850 年代的铁路也是这样的。真正见顶的信号是价格开始跌，而不是融资变贵。所以这个行业的顶点不在今天，也不会因为股价跌 59.7% 就到。</p><p class='txt'>对 CoreWeave 来说，周期位置决定了它的命：铺设期的融资成本决定谁能活到清算期。它的加权债务成本 7.9%，标普评级 B+，靠 DDTL 与预付款滚着走，这套结构在铺设期能跑，在清算期会很难看。这也是为什么六关 27 分，第五关和第六关只给了 3 分。</p></div><div class="section"><div class="section-title">一条链的算术：67.7% 的毛利率，为什么 ROE 是 -64.0%</div><p class='txt'>把这条链的毛利率摆在一起，会得出一个反直觉的结论：CoreWeave 的毛利率 67.7% 比甲骨文的 58.7% 还高，可它的 ROE 是 -64.0%，甲骨文是 31.6%。差别不在毛利，在毛利下面那两层。第一层是折旧，它的毛利已经扣了电力、机柜与人力，但 GPU 六年折旧与机房建设全部体现在资本开支 276.2亿美元一年。第二层是利息，662.2亿美元债务、7.9% 的加权成本，一年现金利息约 52亿美元，报表上资本化一半还剩约 26亿。</p><p class='txt'>毛利高说明它卖得贵，ROE 为负说明它买得太贵。这条链上真正赚钱的位置，是「卖得贵还能少花钱买」的那两家，也就是上游的英伟达和美光。租赁环节卖得贵，但是借钱买、六年摊，赚的是时间差，不是租金差。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>产业链结论：上游拿走 74% 至 86.7% 的毛利率，中游租赁环节拿折旧和利息，下游客户拿选择权。CoreWeave 处在铺设期的中游，需求真、议价权弱、融资紧。这个位置不适合长持，只适合在周期里做交易。产业链位置不利，评级「回避，不建仓」。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

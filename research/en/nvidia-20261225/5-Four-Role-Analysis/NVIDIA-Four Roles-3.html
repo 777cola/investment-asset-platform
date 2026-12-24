@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Industry Research (Munger Perspective) — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/5-四角色并行分析/英伟达-行业研究-芒格.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/5-四角色並行分析/輝達-四角色-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261225/5-Four-Role-Analysis/NVIDIA-Four Roles-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Industry Research (Munger Perspective) — NVIDIA</h1>
+  <div class="subtitle">Who pays for demand, where the bottleneck lies, and what stage of the cycle we are in</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $140.81 (+4.36%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 3.39 trillion (24.06 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.4x (forward approximately 9.9x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261225/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Bottom line first: demand is real, and so are the bottlenecks, but the buyer mix is deteriorating. In the first half, cloud providers' operating cash flow paid the bills; in the second half, financing-dependent neoclouds joined in. The cycle will not be held off by compute scarcity; it will simply hit the most leveraged layer first.</p></div><table class="dt"><caption>Bargaining power along the industry chain</caption><thead><tr><th>Segment</th><th>Representative companies</th><th>Gross margin or value</th><th>Bargaining power</th></tr></thead><tbody><tr><td>HBM</td><td>SK hynix, Micron, Samsung</td><td>Micron 86.7% (FY27Q1)</td><td>Very strong; 2027 capacity sold out</td></tr><tr><td>Advanced packaging</td><td>TSMC CoWoS</td><td>Industry-wide, roughly 40% to 50% (rough estimate)</td><td>Strong</td></tr><tr><td>Wafer foundry</td><td>TSMC</td><td>Approximately 58% (rough estimate based on public disclosures)</td><td>Strong</td></tr><tr><td>GPU and systems</td><td>NVIDIA</td><td>74.8% (FY27Q3) </td><td>Extremely strong, thanks to CUDA</td></tr><tr><td>Cloud vendors</td><td>Microsoft, Meta, Oracle</td><td>Oracle 58.7%</td><td>On the customer side, bargaining power is rising</td></tr><tr><td>Computing power leasing</td><td>CoreWeave</td><td>67.7% (2026Q3) </td><td>Weak, constrained by upstream and financing</td></tr></tbody></table><div class="note">NVIDIA, Micron, Oracle and CoreWeave data come from this batch of source files. TSMC and packaging figures are rough estimates based on public disclosures.</div><div class="section"><div class="section-title">Demand side: three types of buyers, three types of money</div><p class='txt'>The first type is the hyperscalers — Microsoft, Meta, Amazon, Google and Oracle — whose capex is funded by advertising, subscription and cloud revenue, making them the most solid. The second type is neoclouds, represented by CoreWeave: 2026Q3 revenue of RMB 3.661 billion, up 168% year on year, with a backlog of RMB 132.5 billion. Orders look ample, but total debt is RMB 66.22 billion and net debt RMB 61.99 billion, interest coverage is negative, and it was removed from the Nasdaq 100 on December 21. The third type is sovereign AI and enterprise, where budgets are exposed to political cycles. Nvidia's space computing platform with SpaceX announced on December 21 (Kyber Galaxy, DSX POD, launching in 2027) belongs to a fourth type: an option, not current revenue.</p></div><div class="section"><div class="section-title">Supply side: the bottleneck shifts from GPU to HBM and packaging</div><p class='txt'>The GPU itself is not the tightest link. HBM and CoWoS advanced packaging are. On its December 17 earnings call, Micron said its 2027 HBM capacity is fully sold out, with both price and volume already fixed; the HBM market's 2027 TAM is close to USD 200 billion, and tight supply could persist into 2028. This cuts both ways for Nvidia: on one hand it has secured its 2027 supply, on the other its costs are locked in by upstream suppliers, and whether it can defend a 74.8% gross margin depends on whether it can pass price increases on to customers. Munger would remember one line: the more of a seller's market the upstream becomes, the more the midstream moat has to rest on software.</p></div><div class="section"><div class="section-title">Cycle positioning: from shortage-driven pricing to capacity lock-in</div><p class='txt'>The keyword in the first half of 2026 was shortage: whoever had supply set the price. The keyword now is capacity lock-in: customers are fighting for 2027 allocations, and Nvidia is using RMB 518 billion in committed investments to secure supply-chain and customer certainty. These are classic mid-cycle moves: orders booked into next year, capex stepping up, and financing structures growing more complex. When Munger asks where we are in the cycle, he looks not at orders but at buyers' balance sheets. The hyperscalers' cash flow can support it; the neoclouds' cannot. How much of the 35% of Nvidia's receivables attributable to the latter is not disclosed in the 10-Q.</p></div><div class="section"><div class="section-title">Competitive landscape: three types of rivals</div><p class='txt'>The first category is product competitors: AMD's MI series, which matches on specs but not on ecosystem, with the threat concentrated in inference and cost-performance procurement for sovereign AI. The second category is business-model competitors: Broadcom and the custom ASIC camp, with Google TPU and Amazon Trainium on the same path. They do not sell general-purpose GPUs and serve only their own models, carving away the most profitable training and inference orders from Nvidia. The third category is policy competitors: Huawei Ascend's substitution in the China market, and export controls themselves. Of the three, the second is the one most capable of changing the valuation, because it hits gross margin, not just share. Munger once said that macro is what we must accept, while micro is where we can make a difference. Applied to Nvidia, what we accept is the long duration of compute growth; what we can do is distinguish who is making money from who is borrowing to make money. The 10-Q offers a clue: two customers account for 35% of receivables. If either of these two is a neocloud, the first crack in the next cycle will show up in receivables, not in orders. There is also an external variable. The four major North American cloud providers sharply raised 2026 capex, and this is the demand base behind this year's doubling of results. If in 2027 the capex growth rate of the four major cloud providers falls from triple digits to double digits, revenue growth will decelerate even faster, because revenue recognition depends heavily on customers' procurement pace. Good years for an industry are usually also valuation peaks.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Munger's answer: this is a real, large industry, and it is an industry that will clear. Demand is not in question; what is in question is the quality of the payers. The 10-Q does not disclose the aging structure of those two customers' receivables, which is itself an information gap.</p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/25</div>
+</body>
+</html>

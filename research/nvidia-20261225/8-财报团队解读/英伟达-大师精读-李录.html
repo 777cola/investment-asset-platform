@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财报精读（李录视角） — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261225/8-财报团队解读/英伟达-大师精读-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/8-財報團隊解讀/輝達-財報團隊解讀-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/8-Earnings-Team-Read/NVIDIA-Earnings Team-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财报精读（李录视角） — 英伟达</h1>
+  <div class="subtitle">二十年尺度与一个季度的距离</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $140.81（+4.36%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3.39 万亿美元（240.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.4x（前瞻约 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261225/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>李录把英伟达放在文明尺度上：AI 算力是这一代的基础设施，收过路费的公司通常是那个时代最值钱的资产。他也会把公司放回它的制度环境里看，而制度环境目前给出的答案是「内控重大缺陷，整改无时间表」。</p></div><div class="section"><div class="section-title">尺度：二十年与一个季度</div><p class='txt'>二十年的故事没有变。算力需求由模型能力驱动，模型能力还在往上走，Vera Rubin 在 12 月 21 日确认全面投产，下一代产品线已经排到 2027 年。TTM 营收 3,618.1 亿，净利 2,262.6 亿，这套体量在科技史上只有少数公司达到过。李录会承认这是核心资产，因为基础设施的收费权一旦形成，现金流长度通常超过一个技术周期。</p></div><div class="section"><div class="section-title">制度：信任是复利的前提</div><p class='txt'>反过来看，一个季度的事也不能忽略。10-Q 延期、内控重大缺陷、披露控制无效、SEC 与 DOJ 调查、罚款未计提、两家客户占应收 35%。李录讲过，投资到最后是对人的判断，而人的判断需要制度托底。一家收全球 AI 过路费的公司，如果报表要投资者自己去验证，它的估值里就必须有一个折扣。这个折扣不是情绪，是必要的风险补偿。</p></div><div class="section"><div class="section-title">中国变量：天花板是政策画的</div><p class='txt'>出口管制是长期变量。12 月 17 日特朗普表态愿意扩大对华芯片出口，股价单日 +11.8%，说明市场把中国当成一个开关。李录的看法会更慢：中国市场占英伟达收入的比重在下降，本土替代在往上走，政策反复只会加大波动，不会改变方向。12 月 10 日「只租不卖」的合规设计，本质是在政策夹缝里找收入，这类收入的质量要打折。</p></div><div class="section"><div class="section-title">技术替代还是政策切开</div><p class='txt'>李录还有一个判断标准：这家公司的护城河在十年后是被技术替代，还是被政策切开。技术路线上，硅光互连、CPO、专用 ASIC 都在往前走，但 CUDA 的软件存量最难复制。政策路线上，出口管制是单向下压的。前者是竞争问题，后者是地缘问题。他更担心后者，因为竞争可以用产品回应，地缘只能用合规回应。12 月 10 日的证词说明公司选择的就是合规回应，代价是收入质量下降，这也是「只租不卖」必须打折的原因。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>结论：方向上这是核心资产，节奏上现在不是。李录的做法是把它放进「懂了但没到价格」的篮子，等 10-K 内控意见。评级持有。</p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/25</div>
+</body>
+</html>

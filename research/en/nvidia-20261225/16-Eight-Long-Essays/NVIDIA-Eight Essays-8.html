@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⑧ Decision framework: three-tier scoring, three scenarios, four disciplines — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/16-八篇深度长文/英伟达-08-决策框架.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/16-八篇深度長文/輝達-八篇長文-8.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261225/16-Eight-Long-Essays/NVIDIA-Eight Essays-8.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>⑧ Decision framework: three-tier scoring, three scenarios, four disciplines — NVIDIA</h1>
+  <div class="subtitle">Part 8 of 8 · Putting every judgment into one executable framework</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $140.81 (+4.36%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 3.39 trillion (24.06 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.4x (forward approximately 9.9x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261225/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>All judgments condensed into one framework: business 10 points, governance 4 points, price 6 points, 41 points across the six gates. Three scenarios of USD 85/170/225, weighted 30/50/20 for an expected value of USD 155.5. Four disciplines: no adding above 140, scale in below 118, trim one-third above 170, exit entirely if fines exceed RMB 10 billion or there is a restatement.</p></div><div class="section"><div class="section-title">Layer one: the business, which determines whether it is worth a look</div><p class='txt'>The criteria for judging a business are gross margin, ROE, free cash flow and capex intensity. Nvidia posts 74.8%, 117.4%, RMB 148.72 billion and RMB 10.14 billion (derived), all four at top-tier levels. This layer scores 10, corresponding to the conclusion "worth tracking long term".</p><p class='txt'>This layer is most easily misused as "can buy". A good business only means the company makes money, not that you will make money by buying it. Separating the business score from the entry point is the first discipline of the entire framework.</p></div><div class="section"><div class="section-title">Layer two: governance, which determines position sizing</div><p class='txt'>Governance is judged on internal controls, disclosure, litigation, compensation and succession. Nvidia scores 4 on this layer: four material weaknesses in internal control, ineffective disclosure controls, a lawsuit over reinstatement, and no succession plan. The positives are a USD 1 salary and the forfeiture of 189 million in equity, but those are signals, not institutions.</p><p class='txt'>The governance score does not determine whether to buy, but how much to buy. A score of 4 corresponds to a 2% position cap. If governance is ever fixed to a score of 8, the same business could command 4% to 5%. That is how you express a judgment on governance through position size rather than through talk.</p></div><div class="section"><div class="section-title">The third layer: price, which determines whether to act now</div><p class='txt'>The price is judged on forward PE, FCF yield and three-scenario odds. USD 140.81 corresponds to 15.4x TTM, 9.9x forward, and an FCF yield of 4.4% (rough calculation). The three scenarios are USD 85/170/225, with a weighted expected value of USD 155.5, implying 10.4% upside.</p><p class='txt'>This layer scores 6: neither expensive nor cheap. The corresponding conclusion is "do not chase". A price score above 8 is a buy; below 5, selling can be considered. A score of 6 means hold.</p></div><div class="section"><div class="section-title">How to set the three scenarios and their probabilities</div><p class='txt'>The bear case of USD 85 corresponds to 6.0x forward PE, with 30% probability; triggers are a widening governance discount, fines or restatements materializing, and capex peaking in 2027. The base case of USD 170 corresponds to 12.0x, with 50% probability, assuming internal controls are remediated on schedule and growth decelerates. The bull case of USD 225 corresponds to 15.8x, with 20% probability, assuming Vera Rubin ramps smoothly and fines remain manageable.</p><p class='txt'>Probabilities are highly subjective, so do just one thing: work out the odds of the three outcomes. Upside 20.7%, downside 39.6%, a 1-to-1.9 risk-reward, which is unfavorable. Raise the bull probability to 25% and cut the bear to 25%, and the expected value is USD 162.5, implying only 15.4% upside. However the probabilities are adjusted, the conclusion is not to chase.</p></div><div class="section"><div class="section-title">Four disciplines that only count once written down</div><p class='txt'>First, no adding above USD 140. Second, scale in below USD 118, 1% per tranche, at intervals of 5% to 8%. Third, trim one-third above USD 170. Fourth, if the fine provision exceeds USD 10 billion or a restatement occurs, exit to zero without waiting for a rebound.</p><p class='txt'>The purpose of these four rules is not prediction but constraint. They make the decision for you when your emotions run highest. With enough time in investing, you learn that making money depends on judgment, not losing money depends on discipline, and in most years not losing money matters more than making it.</p></div><div class="section"><div class="section-title">Observation calendar and the boundaries of this research</div><p class='txt'>Next 90 days: early January, CES for the Vera Rubin customer list; end of January, the USD 1 salary taking effect; mid-to-late February, the FY2027Q4 results and 10-K, with focus on PwC's internal control audit opinion; March, GTC for the inference-side strategy; April, the FY2028Q1 results.</p><p class='txt'>Finally, a checklist you can print out: price USD 140.81, PE 15.4x, six gates 41 points, three scenarios 85, 170, 225, expected value 155.5, position 2%, add line 118, trim line 170, verification point the February 2027 10-K. The shorter the checklist, the less likely you are to change your mind when emotions run high.</p><p class='txt'>Finally, this research in one sentence: Nvidia's business scores 10, its financials score 4, the price scores 6, and weighted together that is a Hold. Wait until the financials are fixed to 8 before discussing adding. Until then, the only thing to do is read the filings on schedule.</p><p class='txt'>Finally, a checklist you can print out: price USD 140.81, PE 15.4x, six gates 41 points, three scenarios 85, 170, 225, expected value 155.5, position 2%, add line 118, trim line 170, verification point the February 2027 10-K. The shorter the checklist, the less likely you are to change your mind when emotions run high.</p><p class='txt'>The boundaries of this research should also be stated clearly: first, segment revenue was not obtained, so this report does not break it out. Second, the top ten customer list is not disclosed; we only know two account for 35% of receivables. Third, the fine amount cannot be estimated. Fourth, the 2027 capex growth rate is an assumption, not a forecast. Outside these four boundaries, the conclusions hold.</p><p class='txt'>Finally, a checklist you can print out: price USD 140.81, PE 15.4x, six gates 41 points, three scenarios 85, 170, 225, expected value 155.5, position 2%, add line 118, trim line 170, verification point the February 2027 10-K. The shorter the checklist, the less likely you are to change your mind when emotions run high.</p><p class='txt'>Finally, this research in one sentence: Nvidia's business scores 10, its financials score 4, the price scores 6, and weighted together that is a Hold. Wait until the financials are fixed to 8 before discussing adding. Until then, the only thing to do is read the filings on schedule.</p><p class='txt'>Finally, a checklist you can print out: price USD 140.81, PE 15.4x, six gates 41 points, three scenarios 85, 170, 225, expected value 155.5, position 2%, add line 118, trim line 170, verification point the February 2027 10-K. The shorter the checklist, the less likely you are to change your mind when emotions run high.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Business 10 points, governance 4 points, price 6 points, six gates 41 points. Three scenarios USD 85/170/225, expected value USD 155.5. Four disciplines stated above. Rating: Hold; do not chase the rebound.</p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/25</div>
+</body>
+</html>

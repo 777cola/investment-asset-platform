@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>02 生意本質 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/16-八篇深度长文/甲骨文-02-生意本质.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261225/16-八篇深度長文/甲骨文-八篇長文-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/16-Eight-Long-Essays/Oracle-Eight Essays-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>02 生意本質 — 甲骨文</h1>
+  <div class="subtitle">一半收費站，一半包租公</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $117.82（-0.20%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3,700 億美元（31.4 億股） &nbsp;·&nbsp; PE(TTM) 約 20x（前瞻約 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>甲骨文的生意本質可以拆成兩半。一半是資料庫，客戶換不掉，漲價不需要理由，這是收費站。另一半是 OCI，先墊 308.3 億蓋樓，再用五到十年收租金，這是包租公。收費站的問題是不成長，包租公的問題是租金和空置。兩半裝在一張資產負債表上，是這份報告所有矛盾的來源。</p></div><div class="section"><div class="section-title">收費站的經濟學：不成長，但很賺錢</div><p class='txt'>資料庫與授權這塊，收入體量按非 OCI 業務計算為 120.5 億（含應用、硬體與服務），毛利率在 60% 以上，邊際成本接近零。客戶是幾千家大型企業的核心帳務系統，更換供應商要兩年，出錯要重述報表。</p><p class='txt'>它的成長幾乎為零。本季非 OCI 業務同比 +0.7%（粗算），去年同期 119.7 億，今年 120.5 億，一年多了 0.8 億。這不是衰退，是飽和。全球能裝甲骨文資料庫的大型企業就那麼多，裝完了就只能收維護費。</p><p class='txt'>收費站的價值在於它確定。一年 120 億的收入，毛利率 60% 以上，能為公司的債務付掉相當一部分利息。它的價值上限也在這裡，不會有人為「不成長」付 40 倍。</p><p class='txt'>收費站還有一層價值容易被忽略。它不需要資本，所以在借錢蓋樓的時候，它是唯一能抵押的東西。3,700 億市值裡有一大塊是市場對這塊業務的定價，銀行看的也是這塊。</p></div><div class="section"><div class="section-title">包租公的經濟學：先墊資，後收租</div><p class='txt'>OCI 是另一種生意。本季收入 100.4 億、同比 +146%，看起來是最好的業務。它的經濟結構是這樣：先花 308.3 億蓋樓買卡，樓蓋好之後按合約分五到十年確認收入，客戶按小時或按月付費。</p><p class='txt'>這個模式的損益表好看，現金流量表難看。本季資本支出 308.3 億，是營收的 139.6%，單季自由現金流 -244.2 億，TTM -431.7 億。收入確認一筆，現金先出去三筆。</p><p class='txt'>包租公的風險有兩個，租金下跌和空置。租金下跌對應算力價格戰，空置對應客戶取消或延期。RPO 環比減少 260 億，就是一次預演。</p></div><div class="section"><div class="section-title">兩半生意的資本回報不一樣</div><p class='txt'>用同樣的尺子量兩塊業務。資料庫這一半，投入資本少，回報率高，但收入不增長，多投一分錢也換不回增量。OCI 這一半，每多賺 1 億收入要投 2 億以上資本（粗算：308.3 億資本開支對 60.4 億季度營收增量），回報率取決於折舊攤完之後的剩餘年限。</p><p class='txt'>公司整體的 ROE 31.6%，但這是把兩半合起來算的。股東權益 763 億，淨負債 1,531.2 億，2 倍槓桿。槓桿放大了回報率，也放大了包租公的風險。</p><p class='txt'>所以這門生意的本質不是「好」或「壞」，是「一半好一半重」。買它的人等於同時在賭兩件事：收費站繼續收錢，包租公的租客按時付租。</p><p class='txt'>一個細節可以說清資本回報的差別。資料庫這一半，二十年前就建好了，今天多收一個客戶幾乎不需要新資本。OCI 這一半，每多一個客戶都要先蓋一座樓。前者的邊際成本接近零，後者的邊際成本接近收入本身。</p></div><div class="section"><div class="section-title">為什麼這門生意必須借錢</div><p class='txt'>因為收費站的錢不夠蓋樓。一年 120 億的收入，毛利率 60% 多，能拿出來的現金大概幾十億。一季的資本支出是 308.3 億。缺口只能靠兩處補，客戶預付款和債。</p><p class='txt'>公司說有逾 1,100 億客戶預付款與供應商融資可以對沖到 FY2029 之後。這兩個來源的性質不一樣，客戶預付款是未來要交貨的錢，供應商融資是別人的錢。它們能填當期缺口，填不了長期。</p><p class='txt'>理解了這一點，就理解了為什麼這家公司的股價對利率、對評級、對再融資成本這麼敏感。它不是在用利潤擴張，是在用信用擴張。</p><p class='txt'>再補一句關於週期的常識。包租公最怕的不是租金跌，是空置。租金跌還能撐，空置是資產直接不生錢。RPO 環比減少 260 億，看起來像租金問題，其實是空置問題，因為合約沒了。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>一半收費站，一半包租公。收費站很穩，包租公很重。這門生意的上限與下限都由包租公決定。觀察，不建倉。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

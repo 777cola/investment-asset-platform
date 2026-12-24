@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risk Assessment (Li Lu perspective) — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/5-四角色并行分析/甲骨文-风险评估-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/5-四角色並行分析/甲骨文-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261225/5-Four-Role-Analysis/Oracle-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Risk Assessment (Li Lu perspective) — Oracle</h1>
+  <div class="subtitle">Six risks, each bigger than the last</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $117.82 (-0.20%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 370 billion (3.14 billion shares) &nbsp;·&nbsp; PE(TTM) Around 20x (forward around 13.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261225/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>The three hardest items on the risk list are credit, cash flow and orders. Net debt of RMB 153.12 billion, Debt/EBITDA of 4.30x and interest coverage of 4.92x mean any rating action will trigger forced selling. Single-quarter free cash flow was negative RMB 24.42 billion, and company guidance calls for a combined negative RMB 5 billion in the second half, implying a quarterly improvement of RMB 21.9 billion. RPO fell RMB 26 billion quarter on quarter; backing out new signings of RMB 42 billion and revenue recognized this quarter of RMB 22.1 billion leaves at least RMB 45.9 billion to be explained by exclusions under the new rules (rough calculation, lower bound).</p></div><table class="dt"><caption>Risk checklist and trigger conditions</caption><thead><tr><th>Risk</th><th>Current value</th><th>Trigger conditions</th><th>Impact</th></tr></thead><tbody><tr><td>Credit and refinancing</td><td>Net debt of RMB 153.12 billion, Debt/EBITDA 4.30</td><td>Rating downgraded to speculative grade</td><td>Passive funds sold off, compressing the PE from 20x to 8-10x</td></tr><tr><td>Cash flow shortfall</td><td>Quarterly -RMB 24.42 billion, TTM -RMB 43.17 billion</td><td>Q3 free cash flow worse than -RMB 10 billion</td><td>Must issue more debt; net debt tops RMB 170 billion</td></tr><tr><td>Order and customer concentration</td><td>RPO RMB 638 billion, down RMB 26 billion quarter over quarter</td><td>RPO declined quarter-on-quarter for two consecutive quarters</td><td>Revenue recognition in 2027 will fall below guidance</td></tr><tr><td>Geopolitics and regulation</td><td>November rules exclude certain contracts</td><td>New rules extend to more overseas data centres</td><td>RPO falls by another several tens of billions; contracts cannot be executed</td></tr><tr><td>Capex execution</td><td>RMB 30.83 billion, above the consensus of 52.6%</td><td>Two consecutive quarters above RMB 30 billion with the gap not narrowing</td><td>Interest coverage falls below 4x first</td></tr><tr><td>Interest rates and refinancing costs</td><td>Average coupon of about 4.7% (rough estimate)</td><td>Average financing cost rose above 5.5%</td><td>Annual interest rises by about RMB 1.5 billion, cutting net profit by a further 8%</td></tr></tbody></table><div class="note">Average coupon of 4.7% = RMB 8.88 billion ÷ RMB 187.85 billion (backed out from 4.92x interest coverage). The annual interest impact on net profit is roughly 8%, calculated as RMB 1.5 billion divided by RMB 18.43 billion (TTM net profit).</div><div class="section"><div class="section-title">Tier 1: Interest and dividends both demand cash</div><p class='txt'>Annual interest of RMB 8.88 billion (rough estimate) and annual dividends of RMB 6.28 billion (rough estimate), totaling RMB 15.16 billion. TTM operating cash flow of RMB 51.28 billion appears sufficient to cover this, but TTM capex of RMB 94.45 billion leaves a shortfall of RMB 43.17 billion. This means the company must raise financing every year on top of the RMB 15.16 billion in fixed outlays.</p><p class='txt'>Running the interest-rate sensitivity. With debt of RMB 187.85 billion, refinancing RMB 50 billion at a cost rising from 4.7% to 5.7% adds RMB 500 million in annual interest (rough estimate), a 2.7% cut to TTM net profit of RMB 18.43 billion. The number is small; the issue is direction. Each step up in rates pushes interest coverage down a notch, and the 4.92x buffer is only 0.08x above the threshold.</p></div><div class="section"><div class="section-title">Tier 2: The H2 guidance of -RMB 5 billion does not add up</div><p class='txt'>Management says H2 FY2027 free cash flow will be about -RMB 5 billion, offset by over RMB 110 billion of customer prepayments and supplier financing, which can carry it past FY2029. Extrapolating from the Q2 quarterly average gap of -RMB 24.42 billion gives -RMB 48.8 billion for the second half, a difference of RMB 43.8 billion between the two figures (rough calculation).</p><p class='txt'>Delivering this guidance requires one of two things: a sharp pullback in capex from RMB 30.83 billion, or the RMB 110 billion of prepayments starting to flow into the cash flow statement. Neither appears in the Q2 data. Li Lu's reading is that this is not deception but management buying time with promises. Promises can be kept or deferred; the cost is credibility.</p></div><div class="section"><div class="section-title">Layer 3: No one explains the RMB 45.9 billion RPO gap</div><p class='txt'>RMB 664 billion minus RMB 638 billion is RMB 26 billion. New signings in the quarter were RMB 42 billion and revenue recognized in the quarter was RMB 22.1 billion; adding the two, RMB 64.1 billion must be deducted to get down to RMB 638 billion. 664 + 42 - 22.1 - 638 = RMB 45.9 billion (rough calculation). This RMB 45.9 billion is a lower bound, because only part of the quarter's revenue came from RPO.</p><p class='txt'>The company's only explanation is the November new rule from the Ministry of Commerce requiring a licence to supply advanced AI chips to overseas data centres serving large Chinese customers, so certain contracts were removed. RMB 45.9 billion of contracts vanishing in a single quarter is equivalent to twice the quarter's revenue. Customer concentration is not disclosed, and the contract maturity structure is given only in percentages, so the market cannot verify the quality of the remaining RMB 638 billion. This is the least transparent point in the entire report.</p></div><div class="section"><div class="section-title">The fourth layer: valuation itself is a risk</div><p class='txt'>USD 117.82 corresponds to 20x TTM, 13.3x forward, 4.85x PB, and EV-EBITDA of 13.19. It is cheap relative to software stocks, not relative to infrastructure stocks. For a company with free cash flow of -RMB 43.17 billion, pricing it on PE is itself a mismatch.</p><p class='txt'>The odds are laid out here: upside to a neutral USD 130 is 10.3%, downside to a bear-case USD 70 is 40.6%, a ratio of 0.25 to 1. Li Lu would ask what fundamental change could turn this into 1 to 1, and the answer is either the price falling 15% to USD 100, or free cash flow improving for two consecutive quarters. The former depends on the market, the latter on the company, and both require waiting.</p><p class='txt'>There is another layer: disclosure. Customer concentration, contract termination terms, and segment gross margins — none of the three are provided. For RPO duration, only two ratios, 15% and 39%, are given, leaving the remaining 46% for the reader to calculate. Li Lu would treat this as a risk premium: the less disclosed, the higher the discount investors demand. This layer cannot enter the model, yet it determines the ceiling on the multiple the model produces.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Of the six risks, three sit on the balance sheet, two on the order book and one in the valuation. Two falsification conditions are fixed: a downgrade to speculative grade, or two consecutive quarters of capex above RMB 30 billion without the FCF gap narrowing. If either is triggered, walk away.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/25</div>
+</body>
+</html>

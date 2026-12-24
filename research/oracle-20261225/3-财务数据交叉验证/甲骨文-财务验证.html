@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财务验证 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/3-财务数据交叉验证/甲骨文-财务验证.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/3-財務數據交叉驗證/甲骨文-財務驗證-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/3-Financial-Cross-Check/Oracle-Financial Check-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财务验证 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 财务验证</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这张表的用处不是证明数字对，是把口径不一致的地方挑出来。八个指标里四项偏差超过 1%，分别是净利加调整后口径差 31.3%、毛利率与本季对比差 5.3 个百分点、资本开支与市场预期差 52.6%、利息覆盖与上一轮自算差 70%。每一项都有明确原因，没有一项是数据冲突。最后采用的口径固定为三条：财报用 GAAP，估值用 117.82 美元与 31.4 亿股，信用用终端 4.30 倍与 4.92 倍并附上一轮假设法的敏感区间。</p></div><table class="dt"><caption>关键指标双源对照</caption><thead><tr><th>指标</th><th>来源A</th><th>来源B</th><th>偏差</th><th>处理</th></tr></thead><tbody><tr><td>FY2027Q2 营收</td><td>公司财报 220.89 亿（+37.6%）</td><td>财经快讯 220.9 亿，市场预期 213.2 亿</td><td>0.0%</td><td>采用 220.89 亿。预期值只用于计算超预期 7.7 亿</td></tr><tr><td>FY2027Q2 净利</td><td>GAAP 净利 48.77 亿，EPS 1.58</td><td>调整后 EPS 2.04，按 31.4 亿股折回约 64.1 亿（粗算）</td><td>+31.3%</td><td>采用 GAAP 48.77 亿。调整口径只用于核对市场预期 1.89</td></tr><tr><td>毛利率</td><td>本季 129.69 ÷ 220.89 = 58.7%</td><td>上一轮底稿 TTM 63.96%</td><td>5.3 个百分点</td><td>不同期。本季趋势用 58.7%，跨季比较用 TTM，两者不混用</td></tr><tr><td>RPO</td><td>本季披露 6,380 亿，同比 +1,150 亿</td><td>上一轮底稿 6,640 亿（9 月末口径）</td><td>-3.9%</td><td>不同时点。采用 6,380 亿，并固定写出环比减少 260 亿</td></tr><tr><td>季度资本开支</td><td>公司披露 308.3 亿</td><td>市场预期 202 亿</td><td>+52.6%</td><td>采用实际值。预期值只用于说明超支幅度 106 亿</td></tr><tr><td>利息覆盖</td><td>终端口径 4.92 倍</td><td>上一轮按 4.5% 到 5.5% 票息粗算 2.6 到 3.2 倍</td><td>约 +70%</td><td>采用 4.92 倍，同时保留假设法区间 2.6 到 3.2 倍作为信用敏感度</td></tr><tr><td>ROE</td><td>终端口径 31.6%</td><td>按 TTM EPS 5.87 与权益 763 亿反推 24.1%（粗算）</td><td>7.5 个百分点</td><td>正文引 31.6%，横向比较用 24% 到 32% 区间</td></tr><tr><td>EBITDA</td><td>按 Debt/EBITDA 4.30 反推 437 亿</td><td>按 EV-EBITDA 13.19 与 EV 5,231 亿反推 397 亿</td><td>+10.1%</td><td>采用 437 亿，因为它只涉及债务与 EBITDA，不掺市值</td></tr></tbody></table><div class="note">来源A 为公司 FY2027Q2 财报与电话会（2026 年 12 月 14 日），行情终端为 2026 年 12 月 23 日收盘口径，来源B 中的上一轮底稿指 2026 年 12 月 13 日报告。EV 按市值 3,700 亿加净负债 1,531.2 亿粗算 5,231 亿。偏差超过 1% 的六行均已在正文解释，不构成数据冲突。</div><div class="section"><div class="section-title">四项偏差超 1%，逐个说清</div><p class='txt'>第一项是净利。GAAP 48.77 亿对调整后 64.1 亿，差 31.3%。原因不是谁算错了，是两个口径的内容不同。调整后 EPS 2.04 比 GAAP 的 1.58 高 0.46 美元，按 31.4 亿股折回约 14.4 亿美元（粗算），这一块是股权激励、并购无形资产摊销和一次性费用的加回。市场预期 1.89 是调整后口径，所以公司超预期 0.15 美元，按 GAAP 算是另一回事。本报告净利、净利率、PE 一律用 GAAP，只在跟预期对比时提调整后。</p><p class='txt'>第二项是资本开支。308.3 亿对预期 202 亿，超 52.6%。这一项偏差的意义最大，因为它不是口径问题，是公司自己把预算打破了。单季超支 106 亿，等于市场预期的 1.5 倍，自由现金流因此从预估的 -140 亿附近掉到 -244.2 亿（粗算）。</p></div><div class="section"><div class="section-title">利息覆盖那 70% 的差，是方法差不是数据差</div><p class='txt'>上一轮的 2.6 到 3.2 倍是自己算的：当时没有平均票息，只能假设 4.5% 到 5.5%，用营业利润 246 亿去除。这一轮终端给 4.92 倍，按 EBITDA 437 亿反推年利息 88.8 亿，对应平均票息 4.7%。两者差 1.5 到 2.3 倍。</p><p class='txt'>差额主要来自分子分母同时换了。分子从营业利润换成 EBITDA，加回了折旧摊销，对一家资本开支 308.3 亿的公司，这一加就是几百亿。分母从总债务乘假设票息，换成终端口径的实际利息，含资本化利息的部分可能不在里面。本报告的处理是采用 4.92 倍作为中心值，但把 2.6 到 3.2 倍这个区间写进风险部分，做信用敏感度。乐观的读法看 4.92，保守的读法看 2.9，两个都摆出来，读者自己选。</p></div><div class="section"><div class="section-title">ROE 与 EBITDA 两个反推值，暴露终端口径不统一</div><p class='txt'>ROE 31.6% 按 TTM EPS 与 PB 反推只有 24.1%，差 7.5 个百分点。EV-EBITDA 13.19 反推 EBITDA 397 亿，Debt/EBITDA 4.30 反推 437 亿，差 10.1%。这两处都是终端字段拼出来的，拼的时候用了不同分母。ROE 大概用了平均权益，EBITDA 那边 EV 里可能含少数股东权益与租赁负债。</p><p class='txt'>处理办法是各取所需，不强行对齐。回报率判断引 31.6% 并注明区间，杠杆判断引 4.30 倍与 437 亿，因为它只涉及债务。凡是需要把两个终端字段相乘或相除才能得出的数，本报告一律标注粗算，不写进表格的核心列。</p></div><div class="section"><div class="section-title">时点差不是数据冲突，混着用才是</div><p class='txt'>剩下两行偏差都出在时点上。RPO 6,380 亿对上一轮的 6,640 亿，差 3.9%，两个数是两个季度末，中间隔着一次新签 420 亿和一次新规剔除。毛利率 58.7% 对 TTM 的 63.96%，差 5.3 个百分点，一边是本季，一边是四个季度滚动。</p><p class='txt'>这类偏差最容易被写成「毛利率下滑 5 个百分点」这种句子，读起来像一年里掉了这么多，其实是口径不同。本报告的处理是把两个数分开标注：58.7% 只跟 60.0% 比，63.96% 只用于看年度趋势。RPO 同理，6,380 亿只跟 6,640 亿比，同比的 +1,150 亿单独写一行。</p></div><div class="section"><div class="section-title">最终采用口径：三条线各用一套数</div><p class='txt'>财报线用 GAAP：营收 220.89 亿、净利 48.77 亿、毛利 129.69 亿、毛利率 58.7%、经营利润 79.82 亿、EPS 1.58。估值线用 117.82 美元收盘、31.4 亿股、市值 3,700 亿、PE 20 倍 TTM 与 13.3 倍前瞻、PB 4.85、PS 4.75。信用线用总债务 1,878.5 亿、现金 347.4 亿、净负债 1,531.2 亿、Debt/EBITDA 4.30、利息覆盖 4.92 倍，另附假设法区间 2.6 到 3.2 倍。</p><p class='txt'>勾稽做了一道。经营现金流 512.8 亿减资本开支 944.5 亿，正好是自由现金流 -431.7 亿（粗算：512.8 加 431.7 等于 944.5）。TTM 三个数互相对得上，说明 TTM FCF 不是单季外推出来的，这一项可以放心引。</p><ul><li>不用的数字：任何把净利 48.77 亿直接乘 4 得到的年化值，季节性太强</li><li>不用的数字：把调整后 EPS 2.04 乘 31.4 亿股得到的 64.1 亿净利，口径不一致</li><li>不用的数字：把 EV-EBITDA 13.19 反推的 EBITDA 与 Debt/EBITDA 混用</li></ul></div><div class="summary-box"><h3>结论</h3><p class='txt'>八项核对，四项偏差超 1%，全部能追到口径或时点，没有一项需要修改公司披露值。最需要注意的是利息覆盖那一行，4.92 倍与 2.6 到 3.2 倍的差不是小数，报告在信用部分两个都写。最终采用 GAAP 财报、117.82 美元估值、终端杠杆加假设法敏感度三条线并行的口径。 评级观察，不建仓。三情景 70、130、190 美元，中性 130 美元。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

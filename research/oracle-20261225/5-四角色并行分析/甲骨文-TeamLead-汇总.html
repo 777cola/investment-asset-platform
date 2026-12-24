@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team Lead 汇总 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/5-四角色并行分析/甲骨文-TeamLead-汇总.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/5-四角色並行分析/甲骨文-四角色-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/5-Four-Role-Analysis/Oracle-Four Roles-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Team Lead 汇总 — 甲骨文</h1>
+  <div class="subtitle">四个视角的四处分歧，与最终裁决</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四个分析师各写了一篇，结论方向一致，分歧在理由和权重。商业视角认为订单是真的，风险视角认为订单的质量看不清。财务视角说资本开支是无底洞，行业视角说这是必须交的过路费。四处分歧，Team Lead 逐条裁决，最后落到同一个动作：观察，不建仓。裁决的依据不是谁的声音大，是哪一条能被下一个季度的数字验证。</p></div><div class="section"><div class="section-title">分歧一：增长是真的还是买来的</div><p class='txt'>商业分析师认为增长是真的：营收 220.89 亿超预期 7.7 亿，Q3 指引 36% 到 40% 高于市场预期 35.8%，RPO 同比多 1,150 亿，OCI +146%。风险分析师的回应是一个数：把 OCI 拿掉，其余业务同比只增长 0.7%（粗算）。</p><p class='txt'>裁决站在风险这边，但结论不是「增长是假的」。增长是真的，代价也是真的。营收增量的 99% 来自 OCI（粗算：非 OCI 只多 0.8 亿，总增量 60.4 亿），这块业务的毛利率更低、资本开支更重。真正的问题不是订单真假，是这门生意的增长模型换了一个，估值锚也得跟着换。所以这一条裁决为：增长真实，质量下降，不给软件股的倍数。</p></div><div class="section"><div class="section-title">分歧二：308.3 亿资本开支是护城河还是无底洞</div><p class='txt'>行业分析师认为这是必须交的过路费。不建楼就没有 OCI，没有 OCI 就没有 +146% 的增速，RPO 6,380 亿也就无从谈起。财务分析师认为这是无底洞：单季 308.3 亿，超预期 52.6%，自由现金流 -244.2 亿，靠发债补，总债务 1,878.5 亿、净负债 1,531.2 亿。</p><p class='txt'>裁决：两者都对，区别在时间。如果资本开支在 FY2027 下半年见顶，它就是护城河的造价，减值可以接受。如果 FY2028 还要往上走，它就是无底洞。公司给的信号是下半年 FCF 约 -50 亿，这个数字如果兑现，答案就是前者。所以这一条裁决为：待验证，验证点在 Q3 资本开支是否从 308.3 亿回落。</p></div><div class="section"><div class="section-title">分歧三：20 倍 PE 是便宜还是陷阱</div><p class='txt'>商业视角认为 20 倍 TTM、13.3 倍前瞻对一家营收 +37.6% 的公司是折价。财务视角认为这个 PE 不能用：净利 48.77 亿里有 14.4 亿是调整项（粗算），真按现金算自由现金流是 -431.7 亿，PE 在负现金流面前失效。</p><p class='txt'>裁决站在财务这边。估值主锚改用 EV-EBITDA 13.19 与自由现金流，PE 只作参考。用主锚看，5,231 亿企业价值对 437 亿 EBITDA 是 12 倍，这不是软件公司的倍数，是基建公司的上限附近。所以「便宜」这个说法不成立，只是不贵。</p></div><div class="section"><div class="section-title">分歧四：价格涨了 21%，上一轮结论要不要改</div><p class='txt'>风险分析师指出，12/13 上一轮报告的结论是观察不建仓，当时股价 97.18，六关 40 分。现在 117.82，涨了 21.2%（粗算），六关 43 分。分数升了，价格也升了，要不要改口径？</p><p class='txt'>裁决：不改。43 分升在信息完整度，纪律从 4 分回到 7 分，安全边际从 7 分降到 6 分正好抵消价格涨幅。三条触发条件（评级展望回稳、自由现金流转正、Debt/EBITDA 见顶回落）一条都没到。价格越高，赔率越差，结论只可能更保守，不可能更激进。</p></div><div class="section"><div class="section-title">最终裁决：观察，不建仓</div><p class='txt'>四个视角合成一句话：订单是真的，现金流也是真的负。前者决定这家公司值得放进名单第一位，后者决定现在不能买。评级观察，不建仓，仓位 0%。</p><p class='txt'>触发条件两条，出现一条就上调到试仓，仓位上限 2%：自由现金流连续两个季度改善，或价格回到 100 美元且下半年 FCF 指引不变。否决条件一条，任一家评级机构下调至投机级，直接放弃，不看价格。</p><p class='txt'>还有一条时间纪律。触发条件里任何一条成立都要等到 2027 年 2 月以后，这段时间不建仓，也不做空。不做空的理由是波动无法预测，同类公司 CoreWeave 从高点回撤逾 70% 之后，12 月还出现过单日 +14.3% 的反抽。名单里排第一位，仓位 0，等数字。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>裁决结果与上一轮一致，评级观察，不建仓。分歧不在方向，在时间。下一个验证点是 FY2027Q3 的资本开支与 RPO 环比，两个数字会决定这 43 分是往 50 分走，还是往 30 分走。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>六關篩選 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/1-六关快速筛选/英伟达-六关筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/1-六關快速篩選/輝達-六關篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/1-Six-Gate-Screen/NVIDIA-Six-Gate Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>六關篩選 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 六關篩選</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>輝達的生意沒有問題。FY2027Q3 營收 1,158.44 億美元、同比 +103.2%，毛利率 74.8%，TTM 自由現金流 1,487.2 億美元，ROE 117.4%。問題出在報表可信度和價格位置。10-Q 首次承認財務報告內控存在「重大缺陷」、披露控制無效，SEC、DOJ 與商務部調查同時進行，6,680 億美元表外承諾沒有計提任何罰款。六關打 41 分，好生意 10 分、護城河 9 分，管理層只有 4 分。股價 140.81 美元，距高點 -42.1%，PE(TTM) 15.4 倍看著便宜，但三情景 85/170/225 美元按 30/50/20 加權期望值 155.5 美元，只剩 10.4% 空間。評級持有，反彈不追。</p></div><table class="dt"><caption>六關快速篩選（滿分 60，每關 10 分）</caption><thead><tr><th>關卡</th><th>判定</th><th>評分</th><th>依據</th></tr></thead><tbody><tr><td>1 能力圈</td><td>透過</td><td>8 / 10</td><td>GPU 加 NVLink 加 CUDA 的生意一句話說得清，6,680 億表外承諾讓風險邊界變模糊</td></tr><tr><td>2 好生意</td><td>透過</td><td>10 / 10</td><td>毛利率 74.8%，ROE 117.4%，TTM 自由現金流 1,487.2 億元，淨現金 380.2 億元</td></tr><tr><td>3 護城河</td><td>透過</td><td>9 / 10</td><td>CUDA 生態、NVLink 與機櫃級交付，客戶自研 ASIC 是三年後的變數</td></tr><tr><td>4 管理層</td><td>不通過</td><td>4 / 10</td><td>內控重大缺陷、揭露控制無效、短暫辭職後復職遭股東起訴</td></tr><tr><td>5 安全邊際</td><td>邊界</td><td>6 / 10</td><td>15.4 倍 TTM、9.9 倍前瞻，但 3.39 萬億元市值站在資本支出週期高位</td></tr><tr><td>6 決策紀律</td><td>不通過</td><td>4 / 10</td><td>12/15 低點 119.22 反彈 18.1% 之後追買，是情緒不是紀律</td></tr><tr><td>綜合</td><td>持有，反彈不追</td><td>41 / 60</td><td>好公司，報表還不可信，價格已經不便宜</td></tr></tbody></table><div class="note">評分標準：每關 10 分，60 分制。資料來自輝達 FY2027Q3 財報（11/17）、10-Q（12/9）、行情端 12/23 收盤 140.81 美元。</div><div class="section"><div class="section-title">第一關 能力圈 8 分：生意清楚，風險邊界不清楚</div><p class='txt'>輝達靠什麼賺錢，一句話能說完：把 GPU、NVLink、Spectrum 交換機和 CUDA 軟體打包成機櫃，按系統賣出去。FY2027Q3 單季 1,158.44 億美元，同比 +103.2%，這個規模說明它賣的不是零件而是整套基建。扣分在風險邊界。表外 6,680 億美元承諾與擔保，相當於市值的 19.7%（粗算），其中 5,180 億是對客戶和供應鏈的承諾投資，320 億是 neocloud 協議，1,100 億是擔保。12 月 10 日黃仁勳給眾議院情報委員會的書面證詞又說，對區域性雲服務商採用「端到端合規商業模式」，輝達保留系統所有權，只租不賣。收入歸誰、風險留在誰的表上，這兩件事需要額外解釋。生意看懂了，看報表要多花一倍時間。</p></div><div class="section"><div class="section-title">第二關 好生意 10 分：數字挑不出毛病</div><p class='txt'>毛利率 74.8%，營業利益率 66.9%（775.20 除以 1,158.44，粗算），淨利率 56.4%（粗算），ROE 117.4%。TTM 營業現金流 1,588.6 億美元，自由現金流 1,487.2 億，資本支出只有 101.4 億（反推）。帳上現金 767.3 億，總債務 387.1 億，淨現金 380.2 億。這門生意最反直覺的地方是資本支出強度低：賺 1,487 億自由現金，只需要 101 億設備投入，重資產在台積電和 SK 海力士的報表上，不在它自己的報表上。這也解釋了它為什麼敢一年花幾百億回購，本季回購 222 億，剩餘額度還有 2,273 億。滿分只給生意本身，不給報表。</p></div><div class="section"><div class="section-title">第三關 護城河 9 分：寬在系統層，不在壟斷層</div><p class='txt'>單看晶片，AMD 的 MI 系列在算力和記憶體上能對上參數。真正拉開差距的是 CUDA 上存量的訓練程式碼、NVLink 的互連頻寬、以及把 72 顆 GPU 裝進一個機櫃並保證訓練不中斷的工程能力。客戶換供應商，換的不是一塊卡，是一整套訓練棧和維運流程，這就是轉換成本。第二層是網路，Spectrum-X 和 InfiniBand 把互連也做成了自家生意。扣 1 分的理由有兩個：推論側已經有客戶自研 ASIC 在跑量，博通是這條路線的賣鏟人。出口管制把中國市場變成了政策變數，不是產品變數。護城河還在變寬，但寬在系統層，不在壟斷層。</p></div><div class="section"><div class="section-title">第四關 管理層 4 分：唯一明顯不及格的關卡</div><p class='txt'>10-Q 首次承認財務報告內部控制存在重大缺陷，四項：高層基調缺失、高管個人關係未申報、資訊沒有有效傳到財務、檢舉熱線沒有及時升級。披露控制被判「無效」，PwC 已審，此前撤回的 2026 財年內控審計意見沒有恢復，整改沒有時間表。時間線也難看：12 月 4 日公告 10-Q 延期，12 月 9 日下午 4 點 41 分壓線提交，季度結束後第 45 天。11 月 11 日黃仁勳因違反《行為準則》《利益衝突政策》短暫辭職後立即復職，至今有兩起證券集體訴訟、至少五起股東派生訴訟，其中一起在德拉瓦州衡平法院，直指董事會批准他的復職。加分項是他把基本年薪從 150 萬美元降到 1 美元，放棄約 1.89 億美元未歸屬股權，2028 年 1 月底前不要新股權和現金激勵。姿態滿分，制度零分。</p></div><div class="section"><div class="section-title">第五關 安全邊際 6 分：便宜，但便宜得有理由</div><p class='txt'>140.81 美元，PE(TTM) 15.4 倍，前瞻 9.9 倍，FCF 收益率 4.4%（1,487.2 除以 33,878，粗算），EV/EBITDA 13.83。單看倍數，這是輝達近五年最便宜的一段。邊界條件有三條。第一，分母是週期高點的盈利，前瞻 EPS 14.2 美元是市場共識反推出來的，不是已經賺到的。第二，3.39 萬億美元市值，跌掉 42% 之後還有 3.39 萬億，往上的空間只能靠估值修復，靠不了業績超預期太多。第三，罰款沒有計提，任何一筆超過 100 億美元的計提都會直接改寫 EPS。給 6 分的含義：比 12 月 15 日的 119.22 美元差，比 243.37 美元好，站在中間。</p></div><div class="section"><div class="section-title">第六關 決策紀律 4 分：反彈 18% 之後再買就是追</div><p class='txt'>12 月 15 日收盤 119.22 美元是年內收盤新低。12 月 17 日 G20 邁阿密中美元首會晤之後，特朗普表態願意擴大對華晶片出口，當天單日 +11.8% 到 137.77 美元。隨後 12 月 18 日 +2.5%，12 月 22 日 -4.6%，12 月 23 日 +4.4% 到 140.81 美元，六個交易日反彈 18.1%（粗算）。一句口頭表態不能改變 1,158 億的收入結構，也不能讓內控缺陷消失。這個時候買入，理由是股價在漲，不是生意變好。四分的含義是：紀律要求你承認自己想吃這口反彈，然後不做。</p></div><div class="section"><div class="section-title">否決項與待驗證項</div><p class='txt'>否決清單觸發一條半。一條是管理層有誠信與治理污點，內控重大缺陷加上違反行為準則後復職。半條是當前價位需要靠下一個買家出更高價，向上 20.7% 到中性情景，向下 39.6% 到悲觀情景，賠率不在自己這邊。沒有觸發的是生意與現金流。</p><p class='txt'>待驗證項按重要性排：2027 年 2 月 10-K 裡 PwC 的內控審計意見是否恢復。出口管制罰款是否計提、金額多少。兩家客戶佔 810 億美元應收的 35%，這兩家是誰、帳期還會不會拉長。遞延收入從 7 月的 64 億降到 49 億，下季是否繼續降。6,680 億表外承諾裡，5,180 億投資承諾的對手方與回收條款。長期債務從 75 億漲到 324 億、年內新發 250 億票據，錢用到哪裡去了。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>六關 41 分，持有，反彈不追。生意配得上 10 分，治理只配 4 分，這個組合的正確姿勢是小倉位加嚴格的價格紀律，既不清倉也不加倉。三情景 85/170/225 美元，按 30/50/20 加權期望值 155.5 美元，比 140.81 美元只多 10.4%，賠率不夠。轉強訊號：10-K 內控意見恢復、罰款一次性計提且金額可控。轉弱訊號：Q4 毛利率跌破 70%、營業現金流除以稅後淨利跌破 0.6、再出現一起監管起訴。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

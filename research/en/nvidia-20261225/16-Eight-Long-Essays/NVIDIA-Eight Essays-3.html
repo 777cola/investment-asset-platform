@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>③ Moats dissected: four layers, with the cracks in the third — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/16-八篇深度长文/英伟达-03-护城河解剖.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/16-八篇深度長文/輝達-八篇長文-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261225/16-Eight-Long-Essays/NVIDIA-Eight Essays-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>③ Moats dissected: four layers, with the cracks in the third — NVIDIA</h1>
+  <div class="subtitle">Part 3 of 8 · Unpacked, it is not a monolith</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $140.81 (+4.36%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 3.39 trillion (24.06 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.4x (forward approximately 9.9x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261225/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>NVIDIA's moat has a four-layer structure: the installed base of CUDA code, NVLink and system integration, supply-chain priority, and the networking and software ecosystem. The first three layers are solid; the fourth is shifting. The cracks appear in customer-developed ASICs and export controls—one moves gross margin, the other moves the addressable market.</p></div><div class="section"><div class="section-title">Layer one: CUDA's existing code base</div><p class='txt'>CUDA is not a piece of software; it is more than a decade of accumulation: the habits of millions of developers, thousands of libraries, and countless tuned operators. For a customer to switch platforms is not to swap a card but to rewrite the entire training stack and retrain the team. That switching cost shows up in the financials as a 74.8% gross margin.</p><p class='txt'>CUDA's weakness is inference. Inference model architectures are increasingly converging, and much of the work can bypass CUDA and be done with compilers, such as custom ASICs paired with a proprietary compiler stack. On the training side CUDA remains the only choice; on the inference side it is becoming one of several.</p></div><div class="section"><div class="section-title">Second layer: NVLink and system integration</div><p class='txt'>The compute of a single GPU can be caught up with; the engineering capability to link 72 GPUs into one domain and guarantee uninterrupted training is very hard to catch up with. That requires coordination across NVLink bandwidth, switch chips, optical modules, cooling and firmware, plus years of field experience. Vera Rubin's confirmation of full production on December 21 shows this layer continues to thicken.</p><p class='txt'>System integration also has a commercial effect: selling racks carries a higher unit price than selling chips, makes customer decisions harder and raises switching costs. Procurement that was once a price comparison becomes a replacement of the entire infrastructure, which is why cloud providers would rather push prices down than switch suppliers.</p></div><div class="section"><div class="section-title">Third layer: supply chain priority</div><p class='txt'>NVIDIA is TSMC's largest customer for advanced process nodes and CoWoS, and one of the largest buyers of HBM. That priority was bought with a RMB 518 billion committed investment, putting NVIDIA first in line for 2027 capacity allocation. Rivals seeking capacity must queue behind it.</p><p class='txt'>The cost is that costs are locked in upstream. HBM capacity for 2027 is sold out, with both price and volume already fixed, meaning 2027 costs are known; how much gross margin can be defended depends on whether those costs can be passed on to customers. Priority secures volume, not price. This is the structural weakness of the third layer of the moat.</p></div><div class="section"><div class="section-title">Layer four: network and ecosystem</div><p class='txt'>Beyond GPUs, Nvidia also sells networking: InfiniBand and Spectrum-X switches and NICs. The moat at this layer comes from "buying the whole set is less hassle" — customers design their clusters with GPU and networking together, so buying the pieces separately is actually less economical. On the software side, cuDNN, TensorRT and NeMo are also expanding outward.</p><p class='txt'>The cracks are most visible at this layer. Broadcom's Tomahawk switches are taking networking share, and customers' in-house clusters increasingly use commercial switches plus proprietary protocols. Networking carries lower gross margins than GPUs, but it is a necessary component of the "total solution"; lose it, and the GPU premium erodes as well.</p></div><div class="section"><div class="section-title">The Cracks: ASICs and Policy</div><p class='txt'>Broadcom leads the custom ASIC camp, with Google TPU and Amazon Trainium both running. They do not sell general-purpose GPUs; they serve only their own models, carving off the highest-gross-margin inference orders. The damage from this route is not today but in 2027 to 2028, when inference accounts for more than half.</p><p class='txt'>Policy is another crack. Export controls are not competition but a ceiling: they limit the addressable market, not the intensity of competition. The "rent-only, no-sale" arrangement of December 10 is a compliance design, and it also shows the company is trading a change in business model for market access. The quality of this revenue deserves a discount.</p></div><div class="section"><div class="section-title">How should moats be scored</div><p class='txt'>A moat is not a 0-to-1 switch; it is a combination of five dimensions plus a discount. Brand, switching costs, network effects, cost and technology each score 1 to 10, with policy scored separately because it can veto everything. Nvidia scores 9, 9, 8, 8, 9, with policy at 3.</p><p class='txt'>One conclusion for the moat section: its wall is built on software and systems, and the hardware wall is getting lower. Whether the software layer can hold off in-house ASICs will be answered in 2027 to 2028, because in those two years inference will account for more than half of compute.</p><p class='txt'>The score comes out at 9, not 10. The missing point is not about technology but about policy and customer in-house development. This score is redone every quarter; the direction of change matters more than the absolute level.</p><p class='txt'>One conclusion for the moat section: its wall is built on software and systems, and the hardware wall is getting lower. Whether the software layer can hold off in-house ASICs will be answered in 2027 to 2028, because in those two years inference will account for more than half of compute.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Four layers of moat: the first three are solid, the fourth is shifting. Score 9, not worried about this year, worried about 2028.</p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>护城河解剖：钱堆出来的壁垒能挡多久 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/16-八篇深度长文/CoreWeave-03-护城河解剖.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/16-八篇深度長文/CoreWeave-八篇長文-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/16-Eight-Long-Essays/CoreWeave-Eight Essays-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>护城河解剖：钱堆出来的壁垒能挡多久 — CoreWeave</h1>
+  <div class="subtitle">20/50 分，真壁垒是交付速度与融资结构</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>CoreWeave 的护城河是「一年把活跃电力从 1.7GW 翻倍、把签约电力做到 4.6GW」的执行力，以及与客户合同一一对应的 DDTL 结构。这两样都是真本事，也都能被同样的钱复制。五项打分合计 20/50。</p></div><div class="section"><div class="section-title">真壁垒：交付速度与融资结构</div><p class='txt'>第一样是交付。1.7GW 活跃、4.6GW 签约、90 天进入印尼和印度、第一家把英伟达 Vera Rubin 交付到生产环境（客户 Cognition）。在 2026 年这个时间点，能按时交付万卡级集群的公司数得出来，这是实打实的稀缺能力。</p><p class='txt'>第二样是融资结构。DDTL 跟客户合同一一对应，覆盖资本开支的 70% 至 100%，定价在 SOFR 加 225 至 550 个基点之间，合同到期债清设备归公司。按这个机制已经还掉超过 40亿美元债务，包括最早两笔最贵的 DDTL 近一半。这套东西同业都在学，能学得像的不多，因为它要求客户合同的信用足够好。</p><p class='txt'>第三样是英伟达关系。英伟达 2023 年参与投资，2025 年承诺到 2032 年买下未售算力共 63亿美元，还把 Vera Rubin 的首发给它。这既是背书也是约束：供应商兜底的合同，说明这门生意在供应商眼里也需要被兜底。</p></div><div class="section"><div class="section-title">五项打分：品牌 4、成本 5、网络 2、切换 6、牌照 3</div><p class='txt'>品牌 4 分。在 AI 实验室圈的口碑是「能按时交付」，这在 2024 年比什么都值钱。但客户买的是算力，不是 CoreWeave 三个字，公司自己也知道，所以它做了 Forge 平台，现在 70% 的新云客户在用，规模还撑不起品牌溢价。12/21 被移出纳斯达克 100，资本市场的品牌反而是减分。</p><p class='txt'>成本 5 分。自研机柜与网络、直购电力把毛利率做到 67.7%，比甲骨文高 9 个百分点。但资金成本 7.9%，比投资级公司高一倍多，无担保债收益率超过 15%。同样的资产，别人用 4% 的钱买，它用 7.9% 的钱买，成本优势被融资成本抵消。</p><p class='txt'>网络效应 2 分。算力没有网络效应，多一个客户不会让别的客户更愿意来。切换成本 6 分，四到五年合同、任务迁上去有迁移成本，但大客户都在两家以上分配算力。牌照 3 分，电力并网许可是软壁垒，不是排他性牌照，谁有钱有耐心都能拿。</p></div><div class="section"><div class="section-title">壁垒失效的三个时点</div><p class='txt'>第一个时点在 2027 年。13 万张 GPU 到期要续约，如果那时市场供给上来，续约价低于今天，护城河的「定价权」部分就证明是周期赠品，不是壁垒。公司说按当前价格能多出接近 40亿美元年化收入，这句话反过来也是它的风险敞口。</p><p class='txt'>第二个时点是客户自建产能投产的时候。微软有 Azure，OpenAI 有 Stargate，Meta 有自建机队。它们今天买 CoreWeave 的算力是因为赶不上建设节奏，等它们建完，租赁环节的需求从「抢」变成「比价」。这个时点大概在 2027 到 2028 年之间。</p><p class='txt'>第三个时点是融资窗口收窄的时候。2026 年 10 月已经预演过一次：无担保债收益率超过 15%，CDS 约 1,000 个基点，股价单月跌 30%。融资一紧，它的扩张速度立刻被市场重新定价，护城河里的「资本」那一半就不成立了。</p></div><div class="section"><div class="section-title">被高估的那一半：客户关系与政府关系</div><p class='txt'>很多人把「微软、OpenAI、Meta 都在用」当成护城河，其实这三家同时是最大的三个对手。客户用它是为了抢时间，不是为了离不开它。真要说客户关系带来的壁垒，只有一条：合同期内更换供应商要赔偿、要迁移、要重新验证集群稳定性，这个成本在合同前两年最高，第三年之后最低。这也解释了为什么公司要不停签新合同，因为老合同的锁定效应会随时间衰减。</p><p class='txt'>政府关系也不构成壁垒。公司在得州的项目多数已经上线或获批，这是好消息，但得州的电网审批对所有数据中心一视同仁。它在印尼、印度的项目是同样的逻辑：早进去拿到电力，但电力不是排他的。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>护城河 20/50：交付速度、融资结构、英伟达关系是真壁垒，品牌、网络效应、牌照都不是。三个失效时点集中在 2027 至 2028 年，正好是公司承诺盈利的时间窗口。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

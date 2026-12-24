@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>財報精讀 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/7-财报精读/CoreWeave-财报精读.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/7-財報精讀/CoreWeave-財報精讀-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/7-Earnings-Deep-Read/CoreWeave-Earnings Read-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>財報精讀 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 財報精讀</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>2026Q3 是一份「上半張表漂亮、下半張表沉重」的財報。營收 36.61億美元，同比 +168%，環比 +42%，超出指引上限，毛利率 67.7%。營業利益 2.07億，淨虧 7.09億，中間那一截被利息吃掉。資產負債表的形狀更清楚：總債務 662.2億，淨資產 40.4億，TTM 自由現金流 -204.2億。收入在驗證需求，現金流在驗證另一種現實。</p></div><table class="dt"><caption>利潤表：2026Q3（截至 9/30，11/10 發布）</caption><thead><tr><th>項目</th><th>2026Q3</th><th>同比／環比</th><th>口徑</th></tr></thead><tbody><tr><td>營業收入</td><td>36.61億美元</td><td>同比 +168%，環比 +42%</td><td>GAAP，超出指引上限</td></tr><tr><td>毛利</td><td>24.78億美元</td><td>毛利率 67.7%</td><td>GAAP</td></tr><tr><td>營業利益</td><td>2.07億美元</td><td>利潤率 5.7%</td><td>GAAP</td></tr><tr><td>調整後營業利益</td><td>3.79億美元</td><td>利潤率 10.4%</td><td>非 GAAP，加回股權激勵等，差 1.72億</td></tr><tr><td>淨虧損</td><td>-7.09億美元</td><td>淨利率 -19.4%</td><td>GAAP</td></tr><tr><td>每股虧損</td><td>-1.27美元</td><td>TTM -7.59美元</td><td>GAAP，加權股本口徑</td></tr><tr><td>TTM 營業收入</td><td>96.3億美元</td><td>—</td><td>按 PS 3.22 反推</td></tr></tbody></table><div class="note">調整後營業利益 3.79億美元與 GAAP 營業利益 2.07億美元的差額主要為股權激勵與收購攤銷。TTM 營收按市值 310億除以 PS 3.22 反推，與季度加總一致</div><table class="dt"><caption>負債、現金流與流動性</caption><thead><tr><th>項目</th><th>數值</th><th>說明</th></tr></thead><tbody><tr><td>總債務</td><td>662.2億美元</td><td>含租賃負債，6/30 債務本金 356億加租賃 163億，加 Q3 資本支出 145億</td></tr><tr><td>現金及等價物</td><td>42.3億美元</td><td>2026/9/30</td></tr><tr><td>淨負債</td><td>619.9億美元</td><td>總債務減現金</td></tr><tr><td>加權平均債務成本</td><td>7.9%</td><td>同比降 250 個基點，電話會口徑</td></tr><tr><td>年化淨利息</td><td>約 26億美元</td><td>Q2 單季 6.40 億年化，Q3 淨虧與營業利益差額 5.02 億印證</td></tr><tr><td>Debt/EBITDA</td><td>8.67 倍</td><td>總債務除以 Q3 年化 EBITDA 76.4億元</td></tr><tr><td>流動比率</td><td>0.44</td><td>短期依賴滾動融資</td></tr><tr><td>TTM 營業現金流</td><td>72.0億美元</td><td>內部創造現金的能力</td></tr><tr><td>TTM 資本支出</td><td>約 276.2億美元</td><td>營業現金流與自由現金流相減反推</td></tr><tr><td>TTM 自由現金流</td><td>-204.2億美元</td><td>連續四個季度為負</td></tr><tr><td>淨資產</td><td>40.4億美元</td><td>市值 310億除以 PB 7.67 反推</td></tr></tbody></table><div class="note">債務拆解來自 Reuters 2026/10/15 與 Boardroom Alpha 2026/10/19。加權債務成本、年化淨利息口徑見 2026/11/10 電話會與 Q2 披露</div><table class="dt"><caption>訂單與股本</caption><thead><tr><th>項目</th><th>數值</th><th>說明</th></tr></thead><tbody><tr><td>backlog</td><td>1,325億美元</td><td>2026Q3 末，同比 +138%</td></tr><tr><td>在手訂單季度增量</td><td>+285億美元</td><td>Q2 末 1,040億，單季新增 285億</td></tr><tr><td>在手訂單與市值比</td><td>4.3 倍</td><td>1,325 ÷ 310（粗算）</td></tr><tr><td>在手訂單與 TTM 營收比</td><td>13.8 倍</td><td>1,325 ÷ 96.3（粗估）</td></tr><tr><td>其中兩年內確認</td><td>約 430億美元</td><td>2026/10 媒體引述公司口徑</td></tr><tr><td>總股本</td><td>5.5613億股</td><td>同比 +45.7%，股權激勵與增發</td></tr><tr><td>空頭持倉</td><td>9,756萬股</td><td>佔流通 17.5%</td></tr></tbody></table><div class="note">backlog 與股本為底稿數字。兩年內確認約 430億美元來自 Boardroom Alpha 2026/10/19，非公司正式披露，僅供參考</div><div class="section"><div class="section-title">第一層 收入：一條腿在跑，跑得很快</div><p class='txt'>2026Q3 營收 36.61億美元，同比 +168%，環比 +42%，公司說超過了指引上限。2026 年全年指引 130 至 133億美元，前三季加起來約 81.3億（Q1 18.9億為全年指引倒推，Q2 25.78億按環比 +42% 反推，Q3 36.61億），意味著 Q4 要落在 48.7 至 51.7億美元，環比再增 33% 至 41%（粗算）。這個隱含數字比 Q3 的增速更激進，管理層敢給，說明四季度交付排期已經鎖定。</p><p class='txt'>收入集中度是這份財報裡最不透明的部分。微軟 2025 年占營收約 67%（2024 年 62%），2026Q2 前三大客戶占 72%。大合同的名字都很硬：OpenAI 累計約 224億美元（2025 年 3 月 119億、5 月 40億、9 月 65億），Meta 142億美元到 2031 年、2026 年 4 月 9 日再追加 210億到 2032 年 12 月，Anthropic 2026 年 4 月簽約，輝達承諾到 2032 年買下未售算力共 63億美元。</p><p class='txt'>收入的質量要看一個數：預付款。公司說今年 70% 的客戶交易收了預付款，部分客戶預付 100%，未來三個月還有約 90億美元預付款與押金到帳，其中超過 30億來自已經折舊完畢的機組續約，不需要新增資本支出。這既是訂單的證據，也是融資的工具，一石二鳥。</p></div><div class="section"><div class="section-title">第二層 毛利：67.7% 的含金量，靠折舊往後挪</div><p class='txt'>毛利 24.78億美元，毛利率 67.7%，比上一季沒有明顯惡化，這在營收環比 +42% 的季報裡算是穩。這層毛利率是「價格減營運成本」的結果，電力、機櫃、網路自建，人少（員工 2,189 人），單季營收 36.61億的人均產出很高。</p><p class='txt'>但毛利率裡有一塊時間差。GPU 按六年折舊，2027 年有 13 萬張到期、2028 年約 17 萬張到期，這批卡折舊已經提完，那時續約的收入幾乎沒有折舊成本，毛利率會更高。反過來，新建的 1.7GW 到 4.6GW 產能要按六年把折舊打進去，2027 年的毛利率會比現在低。公司說 2027 年續約能多出接近 40億美元年化收入，2028 年累計接近 100億，指的就是這個「折舊歸零」的效應。</p><p class='txt'>換句話說，67.7% 不是穩態，是兩種課稅交替的結果：老機組的折舊提完、新機組的折舊剛開始。看三年平均，這個數字會往 60% 靠，不會往 75% 走。任何用 67.7% 長期外推的模型都高估了它。</p></div><div class="section"><div class="section-title">第三層 費用與利潤：2.07億的營業利益，26億的年息</div><p class='txt'>營業利益 2.07億美元，營業利益率 5.7%。公司強調調整後營業利益 3.79億美元、利潤率 10.4%，提前一個季度進入兩位數。差額 1.72億美元是股權激勵與收購攤銷，這部分是不發現金的成本，但它換來的是股本 +45.7%。用調整後口徑看經營效率在改善，用 GAAP 看就只有 5.7%。</p><p class='txt'>再往下，淨虧 7.09億美元。營業利益 2.07億到淨虧 7.09億，中間 5.02億美元。Q2 單季淨利息 6.40億美元，比 Q2 調整後營業利益 1.28億高四倍。全年淨利息粗算 26億美元，而 662.2億美元總債務按加權成本 7.9% 算，現金利息一年要 52億美元（粗算），另一半被資本化進了在建資產。資本化讓損益表好看，也讓未來的折舊更重。</p><p class='txt'>利息這塊有一個真實的進展必須記下來：加權平均債務成本降到了 7.9%，同比降 250 個基點，最早兩筆最貴的 DDTL 還掉近一半。12/14 當週拿到的 43億美元投資級貸款如果定價落在 SOFR 加 300 個基點以內，2027 年淨利息會明顯下降。這是多方邏輯裡最實的一條。</p></div><div class="section"><div class="section-title">第四層 現金流與資產負債：股東權益是最後一道緩衝</div><p class='txt'>營業現金流 72.0億美元，資本支出 276.2億，自由現金流 -204.2億，三個數字一個比一個難看。錢從哪裡來：預付款（未來三個月 90億）、DDTL（覆蓋 70% 至 100% 的資本支出）、可轉債（4 月 35億、9 月 37億）、股本（一年 +45.7%）。到 2026 年 6 月 30 日，現金加未動用額度 156億美元，2027 年底前到期債務 106億美元，利息一年約 26億，短期夠用，中期不夠。</p><p class='txt'>資產負債表的結構可以用一句話說清：40.4億美元淨資產，662.2億美元總債務，1 比 16（粗算）。流動比率 0.44 意味著流動資產連流動負債的一半都不到，公司必須以季度為單位滾動再融資。這不是流動性危機，這是商業模式的常態，但對股東來說，權益是最薄的那一層。</p><p class='txt'>最後看股本。5.5613億股，同比 +45.7%，淨資產 40.4億攤到每股是 7.27美元（粗算），股價 55.74美元，PB 7.67 倍。市場用 7.67 倍市淨率買一家淨資產還在被虧損侵蝕的公司，買的是 future，不是 present。</p></div><div class="section"><div class="section-title">把三張表串起來：一個自我循環</div><p class='txt'>收入 36.61億美元帶來 TTM 72.0億美元營業現金流，營業現金流加上未來三個月 90億美元預付款，加上 662.2億美元債務裡的新增部分，一起投進 276.2億美元資本支出，資本支出變成 1.7GW 機隊，機隊產生下一季的收入。這個循環裡唯一不穩定的環節是融資的入口。債主和客戶繼續先給錢，循環轉得更快。任何一環停下來，收入不會立刻掉，資本支出會立刻掉，然後交付延期，然後 backlog 的轉化時間往後推。</p><p class='txt'>三季報已經把這個循環的代價寫清楚了：淨利息一年約 26億美元，股本一年增 45.7%，淨資產只剩 40.4億美元。循環跑得越快，股東在 1 美元資產裡占的份額越小。還有一層表外壓力：4.6GW 簽約電力背後是長期採購與租約承諾，已經進租賃負債的有 163億美元，其餘金額底稿沒有披露，只能從 4.6GW 的規模判斷它不會小。</p><p class='txt'>所以讀這份財報的順序應該是反的：先看資產負債表和現金流量表，確認它轉得動，再看利潤表，確認它轉起來賺不賺錢。現在的答案是「轉得動，不賺錢」。這個判斷比營收 +168% 那個數字重要得多。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>財報結論：收入端無懈可擊，利潤端被利息和折舊吃掉，現金流為負，股東權益在變薄。三個最該盯的數：Q4 營收是否落在 48.7 至 51.7億美元、季度自由現金流缺口有沒有收窄、股本季度增量是否降到 3% 以內。評級「迴避，不建倉」，0% 倉位，改口要先看到自由現金流季度轉正。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

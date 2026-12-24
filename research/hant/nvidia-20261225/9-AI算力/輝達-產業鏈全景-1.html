@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>產業鏈全景 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/9-AI算力/英伟达-产业链全景.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/9-AI算力/輝達-產業鏈全景-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/9-AI-compute/NVIDIA-Industry Chain-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>產業鏈全景 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 產業鏈全景</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>AI 算力鏈的價值分布很不均勻。上游 HBM 毛利率能到 86.7%（美光 FY2027Q1），代工在 58% 上下，中游的輝達拿 74.8%，下游雲廠的資本支出決定整條鏈的節奏，算力租賃毛利率 67.7% 但現金流為負。越往下游，越靠近「誰付錢」這個問題。輝達站在中游最肥的一格，同時被上游的產能和下游的預算夾住。週期位置判斷：中段，訂單排到 2027 年，融資結構開始變複雜。對應 140.81 美元股價與六關 41 分，評級持有。</p></div><table class="dt"><caption>產業鏈價值分布（上游 / 中游 / 下游）</caption><thead><tr><th>環節</th><th>代表公司</th><th>毛利率或價值量</th><th>議價權</th></tr></thead><tbody><tr><td>上游 · EDA 與 IP</td><td>Synopsys、Cadence、Arm</td><td>毛利率 80% 以上（行業口徑粗算）</td><td>極高，卡設計入口</td></tr><tr><td>上游 · 設備</td><td>ASML、應用材料、科林研發</td><td>毛利率 45% 至 55%（粗算）</td><td>高，受出口管制保護</td></tr><tr><td>上游 · 晶圓代工</td><td>台積電</td><td>毛利率約 58%（公開口徑粗算）</td><td>高，先進製程獨家</td></tr><tr><td>上游 · 先進封裝</td><td>台積電 CoWoS、日月光</td><td>毛利率約 40% 至 50%（粗算）</td><td>中高，產能是瓶頸</td></tr><tr><td>上游 · HBM</td><td>SK 海力士、美光、三星</td><td>美光 86.7%（FY2027Q1）</td><td>極強，2027 年產能已售罄</td></tr><tr><td>上游 · 基板與 PCB</td><td>揖斐電、欣興、滬電</td><td>毛利率 20% 至 30%（粗算）</td><td>中，隨大客戶擴產</td></tr><tr><td>上游 · 電源與散熱</td><td>台達、維諦</td><td>毛利率 25% 至 35%（粗算）</td><td>中，整櫃功率上升帶來增量</td></tr><tr><td>中游 · GPU 與系統</td><td>輝達</td><td>74.8%（FY2027Q3）</td><td>極強，靠 CUDA 與 NVLink</td></tr><tr><td>中游 · 競品晶片</td><td>AMD、博通、Google TPU、AWS Trainium</td><td>50% 至 65%（粗估）</td><td>中，靠客戶自研或性價比</td></tr><tr><td>下游 · 雲端廠商</td><td>微軟、Meta、亞馬遜、谷歌、甲骨文</td><td>甲骨文毛利率 58.7%</td><td>買方，資本開支決定節奏</td></tr><tr><td>下游 · 算力租賃</td><td>CoreWeave、Nebius</td><td>CoreWeave 67.7%（2026Q3）</td><td>弱，現金流為負，受制上游</td></tr><tr><td>下游 · 終端與主權</td><td>特斯拉、各國主權 AI、SpaceX</td><td>專案制</td><td>分散，預算受政策影響</td></tr></tbody></table><div class="note">輝達、美光、甲骨文、CoreWeave 資料來自本批底稿（12/23）。其餘為行業公開口徑的區間估計，標註粗算，僅用於排序。</div><div class="section"><div class="section-title">輝達站在鏈條的哪一格</div><p class='txt'>輝達站在中游偏上游的位置：它設計 GPU，把 GPU、CPU、NVLink、交換機和軟體裝成一個機櫃，賣給下游。往上看，它的產能依賴台積電的先進製程和 CoWoS 封裝，記憶體依賴 SK 海力士、美光、三星的 HBM。往下看，它的收入取決於超大規模雲廠的資本支出和 neocloud 的融資能力。</p><p class='txt'>這個位置的好處是現金流最豐厚。FY2027Q3 毛利率 74.8%，營業利益率 66.9%（粗算），資本支出只有 101.4 億（反推），重資產的廠房在台積電和記憶體廠的帳上。壞處是兩頭都不由自己控制：上游一漲價，成本壓力直接進毛利。下游一縮預算，收入立刻減速。它靠系統整合把兩頭的波動壓住一部分，這也是它比純晶片公司值錢的原因。</p></div><div class="section"><div class="section-title">價值分布：錢被誰賺走了</div><p class='txt'>把整條鏈的毛利率排一遍，最高的是 HBM，美光 FY2027Q1 毛利率 86.7%，因為它賣的是 2027 年已經全部售罄的產能。其次是 EDA 和 IP，80% 以上，賣的是不可替代的設計工具。代工在 58% 上下，封裝在 40% 到 50%，輝達自己在 74.8%。最低的是 ODM 和組裝，5% 到 8%。</p><p class='txt'>這個分布說明 AI 基建的超額利潤集中在三處：不可替代的軟體（EDA、CUDA）、不可替代的產能（HBM、先進製程）、不可替代的封裝。輝達同時占了軟體和系統兩處，所以它的毛利率能站在 74.8%。反過來說，只要 HBM 和 CoWoS 還在緊缺，它的成本就先被上游鎖定。一旦上游擴產到位，它的毛利率才有向上空間。看它的毛利率，其實是在看上游的產能週期。</p></div><div class="section"><div class="section-title">議價權的三次轉移</div><p class='txt'>第一次轉移發生在 2023 年到 2025 年，議價權從雲端廠商轉到輝達，因為 GPU 短缺，誰有貨誰定價。第二次發生在 2026 年，議價權部分回到上游，HBM 2027 年產能售罄、價格和數量都已確定，美光的毛利率到了 86.7%，比輝達還高。第三次可能的轉移正在發生，議價權向下游的自研 ASIC 走，推理側的訂單開始分流到谷歌 TPU、亞馬遜 Trainium 和博通的客製化晶片。</p><p class='txt'>對投資者的含義是：輝達現在的 74.8% 毛利率是兩次轉移之間的一個高點，它既享受了第一次轉移的紅利，又還沒有承受第三次轉移的壓力。這也解釋了為什麼公司的應對是往系統層走，賣機櫃、賣網路、賣軟體、甚至只租不賣。系統層的東西越複雜，客戶越難替換，毛利率越能守住。</p></div><div class="section"><div class="section-title">週期位置：中段的三個特徵</div><p class='txt'>第一個特徵，訂單排到明年。美光說 2027 年 HBM 產能全部售罄，輝達的 Vera Rubin 在 12 月 21 日確認全面投產，客戶在搶 2027 年的份額。第二個特徵，資本支出往上加。北美四大雲廠 2026 年資本支出大幅上調，這是輝達本季營收 +103.2% 的需求基礎。第三個特徵，融資結構變複雜。輝達自己發了 250 億票據，表外 6,680 億承諾與擔保，下游 neocloud 靠融資買卡，CoreWeave 總債務 662.2 億、淨負債 619.9 億、利息覆蓋為負。</p><p class='txt'>這三個特徵同時出現，通常意味著週期在中段而不是末端。末端的樣子是訂單排到明年、客戶開始砍單、融資成本上升、毛利率下滑，目前只出現了融資結構這一條，砍單還沒有出現。判斷週期見頂最靈敏的指標不是輝達的訂單，是 neocloud 的融資成本和被移出指數的速度。CoreWeave 12 月 21 日被移出納斯達克 100，是一個值得記住的信號。</p></div><div class="section"><div class="section-title">中國這一段：政策切出來的市場</div><p class='txt'>中國是這條鏈上唯一一個被政策而不是被技術切分的市場。2025 年 12 月北加州聯邦大陪審團發出傳票，涉及 Megaspeed。10-Q 說正在審查對某一未具名客戶的「特定受控產品交付」，涉及台灣出貨，罰款「合理可能」且可能「重大」，並且沒有計提。這些都不是競爭問題。</p><p class='txt'>輝達的應對是把合規做成產品：12 月 10 日向眾議院情報委員會提交書面證詞，對區域雲端服務商採用「端到端合規商業模式」，輝達保留系統所有權，只租不賣。12 月 17 日川普表態願意擴大對華晶片出口，股價單日 +11.8%。政策能在一句話裡給估值加分，也能在一份文件裡扣分，這個市場的定價權不在公司手裡。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>輝達站在 AI 算力鏈最肥的一格，毛利率 74.8%，但它被上游的產能和下游的預算兩頭夾住。週期在中段：訂單排到 2027 年，融資結構開始變複雜，砍單還沒出現。這個位置適合持有，不適合在反彈裡加倉。對應 140.81 美元股價、中性情景 170 美元、六關 41 分，評級持有，反彈不追。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>財務真相：三張表裡的三個洞 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/16-八篇深度长文/CoreWeave-04-财务真相.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/16-八篇深度長文/CoreWeave-八篇長文-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/16-Eight-Long-Essays/CoreWeave-Eight Essays-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>財務真相：三張表裡的三個洞 — CoreWeave</h1>
+  <div class="subtitle">利潤表的差額、現金流量表的缺口、資產負債表的單薄</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>這份財報有三處需要修正：調整後的 1.72 億美元差額、被資本化的一半利息，以及只有 40.4 億美元的淨資產。三處都不違法，都合規，都讓這張報表比真實情況好看。</p></div><div class="section"><div class="section-title">洞一：1.72 億美元的調整後差額</div><p class='txt'>公司口徑的調整後營業利益是 3.79億美元，GAAP 是 2.07億，差 1.72億。公司說差額主要是股權激勵與收購攤銷。這兩個東西都不是「假的」成本：股權激勵換來的是股本一年 +45.7%，收購攤銷（2025 年 5 月完成 17億美元的 Weights & Biases 收購）是真實付出的對價。</p><p class='txt'>巴菲特看 owner earnings 時會把這兩項當成本，因為股東被攤薄和公司付現金是一回事，只是形式不同。用 GAAP 口徑，營業利益率 5.7%。用調整後口徑，10.4%。公司喜歡說後者，因為後者剛好是「提前一個季度進入兩位數」。數字沒錯，選擇有講究。</p></div><div class="section"><div class="section-title">洞二：一半的利息在表外</div><p class='txt'>662.2億美元債務，加權平均成本 7.9%，一年現金利息約 52億美元（粗算）。但報表上的淨利息只有約 26億美元，Q2 單季 6.40億。差額去哪了？資本化了，進了在建工程，將來隨折舊攤銷。會計準則允許，但這意味著今天的淨虧 7.09億美元已經「美化」過：如果利息全部費用化，單季淨虧會從 7.09億美元擴大到約 13.6億美元（粗算）。</p><p class='txt'>這個洞會自己變大。在建工程越多，資本化利息越多，未來的折舊基數越大，2027 至 2028 年的折舊就越重。也就是說，今天省下的利息，會在兩年後以折舊的形式回來。</p><p class='txt'>真實的利息負擔有多重？按 26億美元年淨利息算，它相當於 2026 年營收指引中值 131.5億 的 19.8%，相當於營業利益（年化約 8.3億）的三倍。利息覆蓋為負，不是會計問題，是結構問題。</p></div><div class="section"><div class="section-title">洞三：40.4 億美元的淨資產</div><p class='txt'>資產負債表的形狀是這樣的：總債務 662.2億美元，現金 42.3億，淨負債 619.9億，淨資產 40.4億（市值除以 PB 反推），流動比率 0.44。每一美元股東權益對應 16 美元債務（粗算）。</p><p class='txt'>這 40.4億是怎麼來的？一部分是 IPO 募資 15億美元，一部分是後續增發，一部分是虧損。虧損在吃它，增發在補它。截至 2026 年 9 月 30 日的 5.5613億股，攤到每股淨資產是 7.27美元（粗算），股價 55.74美元，PB 7.67倍。</p><p class='txt'>40.4億美元能扛多大的事？如果 1,325億 backlog 裡有 10% 出了問題（約 132億收入不確認），按 67.7% 毛利率算，毛利減少 89億，淨資產直接變負。這不是說它會出事，是說它的緩衝墊只有這麼厚。</p></div><div class="section"><div class="section-title">三張表對不上帳的那一行：股本才是最大的成本</div><p class='txt'>股本 5.5613億股，同比 +45.7%。公司寫明來自股權激勵與增發。這意味著過去一年，老股東的每一股被攤薄了將近三分之一，而同期股價從 138.25美元跌到 55.74美元，跌 59.7%。一個是分母變大，一個是價格變低，兩頭一起擠每股價值。</p><p class='txt'>創始人在這段時間賣出 33億美元，高管合計 41億美元，沒有一位董監高買入。公司不分紅、不回購。把這四件事放在一起看：股東在付錢，管理層在收錢，公司在花錢。</p><p class='txt'>所以讀這份財報，最該記住的一行不是營收 36.61億，是股本 +45.7%。營收明年還可以漲，股本漲上去就回不來了，除非回購，而回購不在計劃裡。</p></div><div class="section"><div class="section-title">洞四：4.6GW 的電力承諾不在表內</div><p class='txt'>資產負債表上有 163 億美元的租賃負債，這只是電力成本的一部分。4.6GW 簽約電力背後是長期採購與租約承諾，其中多少已經入表、多少還在承諾欄裡，底稿沒有披露。判斷量級：一年 4.6GW 的電力與機房支出是十億美元級的開支，比 26 億美元的淨利息大得多，但它在毛利裡已經扣掉，所以不在利潤表下面出現。</p><p class='txt'>這類承諾的風險不在金額，在期限。如果 2028 年需求下滑，公司仍然要為 4.6GW 付錢，那時候毛利率會被動收縮。公司說「基於成效的資本開支模式」可以隨時停下來，但電力合約停不下來。這一點在樂觀情景裡經常被忽略，在悲觀情景裡最致命。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>財務真相的三個洞：調整後口徑高出 1.72 億，一半利息資本化，淨資產只有 40.4億。三個洞都由同一件事決定，就是這家公司需要不斷融資才能長大。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

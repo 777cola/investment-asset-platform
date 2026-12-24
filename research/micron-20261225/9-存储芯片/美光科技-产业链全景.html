@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>产业链全景 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261225/9-存储芯片/美光科技-产业链全景.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/9-記憶體晶片/美光科技-產業鏈全景-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/9-Memory-chips/Micron Technology-Industry Chain-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>产业链全景 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 产业链全景</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $771.03（-0.37%，12/23 收盘） &nbsp;·&nbsp; 市值 约 8,713 亿美元（11.3 亿股） &nbsp;·&nbsp; PE(TTM) 约 7.0x（前瞻约 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261225/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>存储芯片这条链，2026 年的钱全部被中游赚走了。美光毛利率 86.7%，SK海力士的毛利率也在 70% 以上，上游设备商 45% 左右，下游的服务器厂和模组厂净利率只有个位数。</p><p class='txt'>这种分配不是常态，是产能周期顶点的产物。上游设备商的议价权来自唯一性，中游的议价权来自稀缺，下游的议价权来自客户关系。三者的强弱顺序会随着价格周期轮换。</p><p class='txt'>美光的位置在链条的中游偏左：DRAM 占八成，HBM 是矛，NAND 是盾。周期位置判断为加速段后半段，价格未转，扩产未起。</p></div><table class="dt"><caption>存储芯片产业链价值分布</caption><thead><tr><th>环节</th><th>代表公司</th><th>毛利率／价值量</th><th>议价权</th></tr></thead><tbody><tr><td>上游设备</td><td>ASML、应用材料、Lam Research、东京电子、KLA</td><td>毛利率 45% 到 50%</td><td>强，EUV 单机垄断，交付期 12 到 18 个月</td></tr><tr><td>上游材料</td><td>信越、SUMCO、JSR、东京应化</td><td>毛利率 25% 到 40%</td><td>中等，硅片与光刻胶集中度高但可替代</td></tr><tr><td>中游 DRAM／HBM</td><td>三星、SK海力士、美光</td><td>美光毛利率 86.7%，SK海力士 70% 以上</td><td>最强，三家占九成五，2027 年产能售罄</td></tr><tr><td>中游 NAND</td><td>三星、SK海力士、铠侠、SanDisk、美光、长江存储</td><td>龙头毛利率 50% 到 70%</td><td>中等偏强，六家分，价格弹性大于 DRAM</td></tr><tr><td>封测与先进封装</td><td>日月光、力成、Amkor</td><td>毛利率 20% 到 25%</td><td>弱，产能可扩，被中游压价</td></tr><tr><td>模组与渠道</td><td>金士顿、威刚、江波龙</td><td>净利率个位数</td><td>最弱，赚库存价差，两头受挤</td></tr><tr><td>服务器与终端</td><td>戴尔、惠普、超微、四家北美云厂</td><td>OEM 净利率 3% 到 6%</td><td>中等，体量大但对内存没有定价权</td></tr></tbody></table><div class="note">毛利率为公开汇总口径的约数，用于相对位置比较。美光 86.7% 为 FY2027Q1 披露值。</div><div class="section"><div class="section-title">上游：设备商赚确定性，不赚弹性</div><p class='txt'>存储厂每投 100 亿美元扩产，大概有 70 到 75 亿会变成设备采购（粗算，行业惯例）。所以中游赚钱的第一个受益者是上游。ASML 的 EUV 光刻机单台价格在 1.5 亿欧元以上，交付期 12 到 18 个月，美光广岛厂和三星、SK海力士的每一条先进 DRAM 线都绕不开它。</p><p class='txt'>上游的商业模式和质量成像的商业模式相反。它不承担价格风险，只承担交付风险。所以它的毛利率稳定在 45% 到 50%，不会上到 86.7%，也不会掉到负的。存储厂这一轮赚的是暴利，设备厂赚的是确定性，两者的周期弹性不在一个量级。</p><p class='txt'>材料环节更分散。硅片是信越和 SUMCO 两家占一半，光刻胶是 JSR、东京应化、信越几家，毛利率 25% 到 40%。这一环的价格谈判每年一次，跟着存储厂的开工率走，弹性比设备大，确定性比设备低。</p></div><div class="section"><div class="section-title">中游：这一轮的价值全部集中在这里</div><p class='txt'>DRAM 的集中度是这条链上最高的：三星、SK海力士、美光三家占九成五以上，剩下的南亚和长鑫存储都是边际供给。这个结构在 2026 年被需求放大成了定价权，DRAM 合约价年内涨 60% 到 70%，NAND 涨超 100%。</p><p class='txt'>HBM 是把手里的牌打成了定制。它要和 GPU 一起设计，认证 12 到 18 个月，价格按项目定。2027 年产能全部售罄，价格与数量都已确定，FY2028 近一半锁定。HBM 2027 年市场规模接近 2,000 亿美元，同比三倍，这个数已经超过 2024 年整个 DRAM 市场。</p><p class='txt'>NAND 弱一档。六家分，长江存储已经在价格上形成影响，铠侠和 SanDisk 的产品结构偏消费级。美光的 NAND 业务是这条链上最没有护城河的部分，它的价值是保住客户关系和产能利用率，不是利润的主要来源。</p></div><div class="section"><div class="section-title">下游：被挤压的服务器厂与模组厂</div><p class='txt'>一台 AI 服务器的物料清单里，GPU 和内存加起来占 70% 以上，HBM 的成本在 2026 年翻了三倍。这个成本只能往两头挤：往上游压 GPU 厂，往自己身上压毛利。四家北美云厂的 2026 年资本开支是大幅上调的，它们选择了付钱，所以美光的 636 亿季度收入才成立。</p><p class='txt'>模组厂和渠道更惨。它们赚的是库存价差，在涨价周期里是正收益，在跌价周期里是第一笔亏损。2027 年之后如果价格回落，模组厂会比原厂更早出现困难，这个信号可以作为周期的提前预警。</p><p class='txt'>下游唯一有议价权的是那几家云厂，因为采购量大且集中。但它们现在也是在为「买不到」付溢价。这种关系在 2027 年会随着长协的签订固化，在 2028 年会随着供给回归反转。</p></div><div class="section"><div class="section-title">美光在链上的位置：DRAM 为主，HBM 为矛，NAND 为盾</div><p class='txt'>按季度收入粗算，美光 DRAM 占八成、NAND 占两成。DRAM 里 HBM 的占比从 2023 年的个位数升到这一季可能四成以上（粗算）。这个结构意味着美光的利润弹性主要来自 HBM 的价格和 DRAM 的产能利用率，NAND 只是提供产能利用率的底盘。</p><p class='txt'>位置决定了它的话语权。它是三家之一，不是唯一。HBM 的份额大概 20% 到 25%，最高的 SK海力士在 50% 左右（粗算）。这个位置的好处是能分到长协，坏处是价格接受者而不是制定者。所以它的毛利率比 SK海力士低，而不是高。</p><p class='txt'>它相对上游的位置是买方，相对下游是卖方。这个夹心位置在周期顶部最舒服，在周期底部最难受，因为上游设备的账期和下游客户的账期都是自己扛的。</p></div><div class="section"><div class="section-title">周期位置：加速段的后半段，三个指标都没转向</div><p class='txt'>第一个指标是价格环比。2026 年初 DRAM 合约价涨 60% 到 70%，NAND 涨超 100%，Q1 营收环比还在涨，Q2 指引中值 680 亿环比再涨 6.9%。价格没有转向。</p><p class='txt'>第二个指标是供给。2027 年 HBM 产能全部售罄，供应紧张预计延续到 2028 年。三家都没有宣布 2027 年的 HBM 扩产，说明供给缺口还在。这一条最晚会在扩产公告出现时转向。</p><p class='txt'>第三个指标是资本开支。美光 TTM 资本开支 385.3 亿（反推），占经营现金流 29.7%，行业整体没有失控。历史上三家的资本开支同比转负，通常出现在价格见顶后的两个季度。</p><p class='txt'>三个指标合起来：价格没转、供给没松、资本开支没失控。结论是加速段的后半段，不是顶部。但长协已经把 2027 年的价格锁住，这意味着盈利这一端已经接近上限，剩下能动的只有估值。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>这条链的价值分配是周期给的，不是结构给的。美光站在中游最舒服的位置：三家寡头、2027 年售罄、毛利率 86.7%。周期位置判断是加速段后半段，价格、供给、资本开支三个指标都没转向，盈利接近上限，估值已经开始动。从产业链角度看，这是一个该持有筹码、不该加码的位置。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

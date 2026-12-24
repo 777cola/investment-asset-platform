@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行业研究（芒格视角） — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/5-四角色并行分析/CoreWeave-行业研究-芒格.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/5-四角色並行分析/CoreWeave-四角色-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/5-Four-Role-Analysis/CoreWeave-Four Roles-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>行业研究（芒格视角） — CoreWeave</h1>
+  <div class="subtitle">电力、供需与周期位置</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>把 CoreWeave 放回行业里看，它处在一个正在修路的环节。上游英伟达与美光毛利率 74.8% 与 86.7%，中游的租赁环节毛利率 67.7%、净利率 -19.4%。供给端真正的瓶颈不是 GPU，是电力和并网许可。需求端 2027 年前基本卖完。芒格的问题不是「赛道好不好」，是「谁会在这个赛道里死掉」。</p></div><div class="section"><div class="section-title">供给：电力才是真瓶颈</div><p class='txt'>CoreWeave 活跃电力超过 1.7GW，比 2025 年底翻倍，签约电力 4.6GW，其中超过 1.3GW 在美国以外，覆盖加拿大、欧洲、亚洲，三季度进入印尼和印度。这组数字说明生意做出了电网属性：签得到电就是签得到订单，签署电力本身就是一种产能。</p><p class='txt'>瓶颈从芯片移到了电力和并网。公司说在得州绝大多数电力要么已经上线，要么完全获批并在建设中。新建一个 100MW 的数据中心从选址到通电要两三年，这就是为什么 2027 年前的容量能卖完。芒格会记住这一点：一个行业如果瓶颈在许可和电力，它护城河的一部分是行政流程，不在公司自己手里。</p><p class='txt'>但电力也是成本。4.6GW 的能量按长期合同每兆瓦每年 2,000 万至 2,500 万美元算，那是收入口径。反过来，在建的 4.6GW 还需要几百亿美元的资本开支，这些钱在 2027 至 2028 年变成折旧。这也是为什么 2027 年的毛利率比今天悲观。</p></div><div class="section"><div class="section-title">需求：2027 年售罄与 13 万张 GPU 续约</div><p class='txt'>需求侧的数字很硬。backlog 1,325亿美元，同比 +138%，单季新增 285亿，其中约 430亿预计两年内确认收入。公司说 2027 年前的算力基本售罄，2028 年也是投放多少卖多少。客户结构：微软 2025 年 67%，前三家 2026Q2 72%，OpenAI 累计 224亿，Meta 142亿后追加 210亿，Anthropic 2026 年 4 月签约。</p><p class='txt'>芒格会盯住一个反差：这些合同一半来自 2025 年签的那批，当时的价格环境和现在差多少？公司说 7 月涨价 25%、季末再涨 10%，说明老合同是低价签的。2027 年 13 万张 GPU 到期，正是把低价合同换成高价合同的机会。反过来，如果 2027 年市场供给上来，这批到期卡也可能卖不到今天的价格。这是整个故事最敏感的一个点。</p><p class='txt'>还有一层：需求方在补自己的产能。微软、OpenAI 都在建自己的数据中心。他们今天买 CoreWeave 的算力，是因为赶不上建设节奏，不是因为算不来这笔账。等它们建完，租赁环节的需求会从「抢」变成「比价」。</p></div><div class="section"><div class="section-title">周期位置：像 1999 年的光纤，不像 2001 年的光纤</div><p class='txt'>用光纤做类比。1999 年，电信公司都在铺缆，光纤有价无市，谁铺得多谁涨。2001 年铺完了，价格跌到成本线以下，行业里负债最高的倒了。今天的 AI 算力在哪个位置？需求还没被满足，价格还在涨，公司说 2027 年卖完。这是 1999 年的位置，不是 2001 年的位置。</p><p class='txt'>但 1999 年的位置有一个特点：股价见顶的时候营收还在涨。1999 年的光纤公司营收也是翻倍，利润也是负的，资本开支也是每年翻倍，资产负债表一样靠发行债务和可转债。唯一的区别是当时利率和现在不同，但评级 B+、无担保债收益率超过 15% 的公司，融资成本已经很高了。</p><p class='txt'>芒格的判断方式很朴素：这个行业的每家都在抢着建，因为大家都相信 2028 年算力不够。所有人同时相信一件事的时候，产能往往在 2028 年就过剩了。他能接受看不懂赛道，不能接受看不清风险。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>行业结论：需求在 2027 年前是真的，供给瓶颈在电力，价值在上游。周期位置是 1999 年的产业段，不是 2001 年的清算段。对投资者来说，这一段最危险：行业没错，公司先排队倒。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

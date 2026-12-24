@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>08 決策框架 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/16-八篇深度长文/甲骨文-08-决策框架.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261225/16-八篇深度長文/甲骨文-八篇長文-8.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/16-Eight-Long-Essays/Oracle-Eight Essays-8.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>08 決策框架 — 甲骨文</h1>
+  <div class="subtitle">六關 43 分，賠率 0.25 比 1，倉位 0%</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $117.82（-0.20%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3,700 億美元（31.4 億股） &nbsp;·&nbsp; PE(TTM) 約 20x（前瞻約 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>決策分三層。第一層看生意，六關 43 分，比上一輪高 3 分，加分在訂單與紀律，扣分在安全邊際。第二層看價格，三情景 70、130、190 美元，加權期望值 124 美元，賠率 0.25 比 1。第三層看倉位，四檔規則，現在 0%。三層都指向同一個動作。</p></div><table class="dt"><caption>三情境與賠率</caption><thead><tr><th>情境</th><th>假設</th><th>目標價</th><th>相對 117.82 美元</th></tr></thead><tbody><tr><td>悲觀</td><td>增速降到 10% 以下，OCI 大單延期，評級下調，按 12 倍 TTM EPS 5.87</td><td>70 美元</td><td>-40.6%</td></tr><tr><td>中性</td><td>下半年 FCF 按指引 -50 億兌現，淨負債見頂，按 14.7 倍前瞻 EPS 8.86</td><td>130 美元</td><td>+10.3%</td></tr><tr><td>樂觀</td><td>FY2028 自由現金流轉正，RPO 環比恢復增長，按 21.4 倍前瞻 EPS 8.86</td><td>190 美元</td><td>+61.3%</td></tr></tbody></table><div class="note">機率賦值 30%、50%、20%，加權期望值 124 美元，相對現價 +5.3%。前瞻 EPS 8.86 美元按 117.82 ÷ 13.3 反推。</div><div class="section"><div class="section-title">第一層：生意值不值得看</div><p class='txt'>六關 43 分。能力圈 9 分，好生意 7 分，護城河 8 分，管理層 6 分，安全邊際 6 分，紀律 7 分。比上一輪的 40 分高 3 分，加分加在訂單能見度與資訊完整度，扣分扣在價格漲了之後的賠率。</p><p class='txt'>43 分的意思是值得放在名單第一位，不是值得買。一家公司分數高和它的股票能賺錢，是兩件事。</p><p class='txt'>值得看的理由很實在：RPO 6,380 億元，同比多 1,150 億元，Q3 指引 36% 到 40%，OCI +146%，毛利率 58.7%，營業利益率 36.1%。這些數字在軟體與基建兩個行業裡都算中上。</p><p class='txt'>六關之外還有一個更簡單的問題，如果今天只能買一家跟 AI 有關的公司，會不會選它。答案是不會，因為它的現金流是負的。這個問題的用處是提醒自己，分數是給生意的，錢是給自己的。</p></div><div class="section"><div class="section-title">第二層：這個價格值不值得買</div><p class='txt'>市值 3,700 億，淨負債 1,531.2 億，企業價值 5,231 億，EBITDA 437 億，12 倍（粗算）。20 倍 TTM、13.3 倍前瞻、4.85 倍 PB、4.75 倍 PS。絕對估值不貴，賠率不夠。</p><p class='txt'>中性 130 對應 +10.3%，悲觀 70 對應 -40.6%，0.25 比 1。按 30%、50%、20% 加權，期望值 124 美元，只有 +5.3%。要看這個期望值值不值得承擔 40% 的尾部，答案是不值得。</p><p class='txt'>賠率回到 1 比 1 的位置是 100 美元，中性 130 與悲觀 70 的中點。這個位置離現價還有 -15.1%。價格沒到，或者數字沒改善，不買。</p><p class='txt'>再算一遍 12 倍這個數。EV 5,231 億對 EBITDA 437 億。如果資本支出停下來，EBITDA 不會馬上增加，利息會先省下來。一年省 88.8 億利息，對 437 億 EBITDA 是 20% 的提升。這是這輪擴張真正的槓桿，也是真正的風險。</p></div><div class="section"><div class="section-title">第三層：買多少</div><p class='txt'>四檔規則。現在 0%。跌到 100 美元以下且 FCF 指引不變，試倉 1%。FCF 連續兩個季度改善，加到 2%。兩條都中且 Debt/EBITDA 開始回落，上限 3%。</p><p class='txt'>硬否決一條：評級下調至投機級，0%，禁止。另一個方向的規則：價格升到 150 美元以上不加倉，前瞻 16.9 倍，賠率轉為負。</p><p class='txt'>倉位不是勇氣的度量，是把握的度量。看不懂的時候不付錢，也是決策的一部分。</p><p class='txt'>還有一個紀律問題。上一輪 12/13 的意見是觀察，股價 97.18。兩週之後 117.82，漲了 21.2%。如果這兩週裡有人因為沒買而後悔，那說明他的紀律靠情緒執行。本報告的做法是把觸發條件寫在前面，價格漲了不改主意。</p></div><div class="section"><div class="section-title">觸發條件與觀察日曆</div><p class='txt'>三條觸發條件：評級展望回穩、自由現金流連續兩季改善、Debt/EBITDA 從 4.30 倍見頂回落。本輪三條零中。</p><p class='txt'>觀察日曆：2027 年 1 月到 2 月評級窗口，看展望。2027 年 3 月前後 FY2027Q3 財報，看資本支出是否從 308.3 億回落、FCF 是否優於 -100 億、RPO 環比能否轉正。2027 年 5 月到 6 月年報與 FY2028 指引，看資本支出計劃與債務到期結構。</p><p class='txt'>每個時點只有一個問題要回答，數字到了就執行，不到就等。</p></div><div class="section"><div class="section-title">一句話的決策</div><p class='txt'>這家公司的訂單是真的，帳單也是真的。訂單決定它值得進名單，帳單決定現在不能買。價格 117.82 美元，賠率 0.25 比 1，倉位 0%。</p><p class='txt'>什麼時候改主意？價格到 100 美元，或者自由現金流連續兩個季度改善。什麼時候徹底放棄？任一家機構下調至投機級。</p><p class='txt'>這就是完整的框架，不需要更多。</p><p class='txt'>最後留一個記錄。這份報告寫在 2026/12/25，用 12/23 的收盤 117.82 美元。三個月後再看，如果這三個數變了，今天所有判斷都要重算：資本支出、自由現金流、RPO 環比。數字不變，結論不變。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>三層判斷：生意 43 分，價格 0.25 比 1，倉位 0%。評級觀察，不建倉。觸發條件寫死，下一個檢驗點是 Q3 的資本開支與 RPO 環比。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

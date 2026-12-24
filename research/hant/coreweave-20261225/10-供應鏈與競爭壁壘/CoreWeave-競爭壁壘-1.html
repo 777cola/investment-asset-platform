@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>競爭壁壘 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/10-供应链与竞争壁垒/CoreWeave-竞争壁垒.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/10-供應鏈與競爭壁壘/CoreWeave-競爭壁壘-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/10-Moat-and-Supply-Chain/CoreWeave-Moat-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>競爭壁壘 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 競爭壁壘</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>CoreWeave 的護城河是「用錢和執行力堆出來的產能」，不是「客戶離不開你」的那種護城河。五項打分：品牌 4、成本 5、網路效應 2、轉換成本 6、牌照 3，合計 20/50。它的真壁壘是 1.7GW 已上線電力、4.6GW 簽約電力、與輝達的優先供貨關係和 DDTL 融資結構。最危險的對手是甲骨文，因為甲骨文的融資成本更低、客戶更分散、還能用自己的現金流撐資本支出。</p></div><table class="dt"><caption>護城河逐項評分（10 分制）</caption><thead><tr><th>護城河</th><th>評分</th><th>依據</th></tr></thead><tbody><tr><td>品牌</td><td>4/10</td><td>在 AI 實驗室圈有交付口碑，但客戶買的是算力不是牌子。12/21 被移出納斯達克 100，品牌在資本市場一側反而減分</td></tr><tr><td>成本</td><td>5/10</td><td>自研機櫃與網路把毛利率做到 67.7%，但債務成本 7.9% 高於投資級同業，電力與 GPU 採購沒有結構性價格優勢</td></tr><tr><td>網路效應</td><td>2/10</td><td>算力沒有網路效應。軟體平台 Forge 有 70% 的新雲客戶在使用，規模還太小，撐不起護城河</td></tr><tr><td>轉換成本</td><td>6/10</td><td>四到五年長約、客戶已把訓練任務遷上來，遷移有成本。但客戶同時在兩家以上分配算力，切換成本有限</td></tr><tr><td>牌照與資源</td><td>3/10</td><td>電力併網許可、資料中心選址是軟壁壘（得州、印尼、印度），不是排他性牌照。誰有錢誰也能拿</td></tr><tr><td>合計</td><td>20/50</td><td>中等偏下。護城河是資本與執行速度，不是結構性優勢</td></tr></tbody></table><div class="note">評分口徑為本報告自定，與六關第三關 5/10 對應</div><table class="dt"><caption>競品對比：同一批客戶，不同的資本結構</caption><thead><tr><th>對手</th><th>定位</th><th>規模與資本</th><th>對 CRWV 的威脅</th></tr></thead><tbody><tr><td>甲骨文 OCI</td><td>老牌企業軟體轉雲</td><td>市值 3,700億美元，總債務 1,878.5億，利息覆蓋 4.92 倍，OCI 收入 +146%，RPO 6,380億</td><td>高：融資成本低一半，客戶更分散，能用自己的現金流支撐資本支出</td></tr><tr><td>微軟 Azure</td><td>超大雲，同時是 CRWV 最大客戶</td><td>2025 年貢獻 CoreWeave 約 67% 營收，2024 年 62%</td><td>最高：既是收入來源又是最大替代者，份額一移就是雙重打擊</td></tr><tr><td>Nebius</td><td>獨立 neocloud</td><td>2026/10 單月跌 30%，與 CRWV 同步。債務規模遠低於 CoreWeave</td><td>高：搶同一批 AI 實驗室客戶，資本結構更輕</td></tr><tr><td>IREN、Lambda、Crusoe</td><td>獨立算力租賃</td><td>規模較小，本批次底稿未涵蓋財務資料</td><td>價格競爭者，短期不構成份額威脅</td></tr><tr><td>輝達</td><td>GPU 供應商，同時是股東與信用背書方</td><td>承諾 2032 年前買下未售算力共 63億美元，2023 年參與投資</td><td>保障是好事，也說明需求需要供應商保障</td></tr><tr><td>亞馬遜 AWS、谷歌 GCP</td><td>超大雲自建產能</td><td>本批次底稿未涵蓋，均自研 ASIC 並自建資料中心</td><td>中高：長期替代，尤其在企業客戶與推理負載上</td></tr></tbody></table><div class="note">對手數據來自同批次底稿（甲骨文 2026/12/14 財報）與 Reuters 2026/10/15 客戶與債務梳理。未覆蓋的公司只作定性定位，不給數字</div><div class="section"><div class="section-title">產業鏈位置：夾在上游的現金和下游的選擇權之間</div><p class='txt'>往上游看，它面對的是輝達（毛利率 74.8%、ROE 117.4%）和美光（毛利率 86.7%、ROE 104.5%）。這兩家不需要給它折扣，它也沒有替代方案，Vera Rubin 的首發權就是輝達給的，而不是它爭來的。往下游看，它面對的是微軟、OpenAI、Meta，前三大客戶占 2026Q2 營收 72%，微軟一家 2025 年占 67%。</p><p class='txt'>中間的位置決定了它的商業姿態：對上游是排隊，對下游是投標。它能做的只有兩件事，一是把交付速度做到別人做不到（1.7GW 一年翻倍，Vera Rubin 首家交付生產），二是把融資結構做到比同行便宜（DDTL 覆蓋 70% 至 100% 資本支出，加權成本 7.9%，同比降 250 個基點）。這兩件事讓它在 2026 年拿到了「漲價兩次還賣光」的結果，也讓它的自由現金流是 -204.2億美元。</p><p class='txt'>所以它在鏈條裡不是「卡位」，是「占位」。占位靠的是電力合約和機房，這些是可以被同樣的錢複製的。Nebius 在 2026 年 10 月那一輪跌得和它一樣多（單月 -30%），說明市場也把這兩家看作同一種資產。</p></div><div class="section"><div class="section-title">五項打分：真壁壘是產能與融資，不是客戶關係</div><p class='txt'>品牌 4 分。它在 AI 實驗室圈的口碑是「能按時交付大集群」，這在 2024 年比什麼都值錢。但客戶買的是算力，不是 CoreWeave 這三個字，公司自己也知道，所以它去做 Forge 平台，想讓客戶留下來。現在 70% 的新雲客戶用 Forge，規模還撐不起品牌溢價。</p><p class='txt'>成本 5 分。自研機櫃、自研網路、直購電力讓它拿到 67.7% 的毛利率，這是真本事。但它的資金成本 7.9%，比投資級公司高一倍多，無擔保債收益率超過 15%。同樣的資產，別人用 4% 的錢買，它用 7.9% 的錢買，成本優勢就被融資成本抵消了。</p><p class='txt'>網路效應 2 分、轉換成本 6 分、牌照 3 分。算力沒有網路效應，多一個客戶不會讓別的客戶更願意來。轉換成本有一點：四到五年合約、任務遷上來有遷移成本，但大客戶都在兩家以上分配算力，隨時可以調份額。牌照是三樣裡最容易高估的：電力併網許可是壁壘，但不是排他的，得州、印尼、印度的新項目都是「有錢有耐心就能拿到」。</p><p class='txt'>合計 20/50。這個分數和六關第三關的 5/10 一致：有壁壘，但壁壘是錢堆出來的，不是時間沉澱出來的。</p></div><div class="section"><div class="section-title">競品對比：誰在搶同一批客戶</div><p class='txt'>競爭者分三類。第一類是另一批獨立算力租賃公司，Nebius、IREN、Lambda、Crusoe，它們的機隊和客戶重合度最高，2026 年 10 月那一輪下跌裡 Nebius 單月 -30%，和 CRWV 一樣，說明市場把它們當同一類資產。第二類是超大雲的自建產能，微軟的 Azure、亞馬遜的 AWS、谷歌的 GCP，它們既是 CoreWeave 的客戶，也是它最大的替代者。第三類是老牌企業軟體公司轉型做雲，甲骨文的 OCI 最典型，營收 +146%、RPO 6,380億美元。</p><p class='txt'>比一比融資能力就看出差距。甲骨文總債務 1,878.5億美元，利息覆蓋 4.92 倍，有企業軟體現金流托底。CoreWeave 總債務 662.2億美元，利息覆蓋為負，靠 DDTL 和預付款滾。規模小的一方融資貴，融資貴的一方利率敏感，利率敏感的一方在信用收縮時先出局。</p></div><div class="section"><div class="section-title">最危險的對手是甲骨文，不是 Nebius</div><p class='txt'>很多人以為威脅來自 Nebius、IREN 這些同類，因為它們的機隊相似、客戶重疊。真正的威脅來自甲骨文。甲骨文 FY2027Q2 營收 220.89億美元、同比 +37.6%，OCI 收入 100.4億、同比 +146%，RPO 6,380億美元，總債務 1,878.5億美元，利息覆蓋 4.92 倍。它同樣在建 AI 算力，同樣用債務融資，但它的債背後有二十年的企業軟體現金流。</p><p class='txt'>拿同口徑的 EV 比營收放在一起看：甲骨文 6.72 倍，CoreWeave 7.15 倍。市場把更貴的估值給了資產負債表更弱的那一家。甲骨文還有一個 CoreWeave 沒有的東西：客戶分散。它的 RPO 本季新簽 420億美元來自 Google、Meta 等，不依賴單一客戶。CoreWeave 的 1,325億美元 backlog 背後，微軟一家在 2025 年貢獻了 67% 的營收。信用收縮時，甲骨文可以靠現金流扛，CoreWeave 只能靠再融資。</p><p class='txt'>第二大威脅是微軟。它既給 CoreWeave 67% 的收入，又在 Azure 建自己的機隊，一旦份額轉移，CoreWeave 的收入和抵押品同時縮水，這是最難對沖的風險。所以護城河只給 20 分（滿分 50），不給更高。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>最危險的對手是甲骨文。它的 OCI 營收 +146%、RPO 6,380億美元、毛利率 58.7%、利息覆蓋 4.92 倍，同樣是算力租賃，它的融資成本低一半，客戶結構更分散。第二危險的是微軟，既是它 67% 的收入來源，也是它最大的潛在替代者。護城河 20/50，不構成買入理由。護城河 20/50，評級「迴避，不建倉」。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>③ 護城河解剖：四層結構，裂縫在第三層 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/16-八篇深度长文/英伟达-03-护城河解剖.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/16-八篇深度長文/輝達-八篇長文-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/16-Eight-Long-Essays/NVIDIA-Eight Essays-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>③ 護城河解剖：四層結構，裂縫在第三層 — 輝達</h1>
+  <div class="subtitle">八篇之三 · 拆開來看，它不是一塊鐵板</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>輝達的護城河是四層結構：CUDA 的存量程式碼、NVLink 與系統整合、供應鏈優先權、網路與軟體生態。前三層很硬，第四層在變。裂縫出現在客戶自研 ASIC 與出口管制，一個動毛利率，一個動可售市場。</p></div><div class="section"><div class="section-title">第一層：CUDA 的存量程式碼</div><p class='txt'>CUDA 不是一段軟體，是十幾年的累積：幾百萬開發者的使用習慣、上千個函式庫、無數調校過的算子。客戶換平台，不是換一張卡，是把整個訓練堆疊重寫一遍、把團隊重訓一遍。這種轉換成本在財報上體現為 74.8% 的毛利率。</p><p class='txt'>CUDA 的弱點在推論。推論的模型結構越來越收斂，很多工作可以繞過 CUDA 用編譯器完成，比如客製化的 ASIC 加自己的編譯堆疊。訓練側 CUDA 還是唯一選擇，推論側它正在變成「之一」。</p></div><div class="section"><div class="section-title">第二層：NVLink 與系統整合</div><p class='txt'>單顆 GPU 的算力可以被追上，72 顆 GPU 連成一個域、保證訓練不中斷的工程能力很難追。這需要 NVLink 的頻寬、交換晶片、光模組、散熱、韌體的協同，還需要數年現場經驗。Vera Rubin 在 12 月 21 日確認全面投產，說明這一層在繼續加厚。</p><p class='txt'>系統整合還帶來一個商業效果：賣機櫃比賣晶片的單價高，客戶決策更難，替換成本更高。原本比價的採購，變成了換整套基礎設施，這就是為什麼雲廠寧願壓價也不願意換供應商。</p></div><div class="section"><div class="section-title">第三層：供應鏈優先權</div><p class='txt'>輝達是台積電先進製程與 CoWoS 的最大客戶，也是 HBM 的最大買家之一。這種優先權是用 5,180 億承諾投資換來的，它讓輝達在 2027 年產能分配上排在最前面。對手要拿產能，得排在後面。</p><p class='txt'>代價是成本被上游鎖定。HBM 2027 年產能售罄、價格和數量都已確定，意味著 2027 年的成本是已知的，毛利率能守多少，取決於能不能轉嫁給客戶。優先權保的是量，不保的是價。這是第三層護城河的結構性弱點。</p></div><div class="section"><div class="section-title">第四層：網路與生態</div><p class='txt'>除了 GPU，輝達還賣網路：InfiniBand 和 Spectrum-X 交換器與網路卡。這一層的護城河來自「整套買更省事」，客戶的叢集是 GPU 加網路一起設計的，拆開買反而不划算。軟體側的 cuDNN、TensorRT、NeMo 也在往外擴。</p><p class='txt'>裂縫在這一層最明顯。博通的 Tomahawk 交換器在搶網路份額，客戶自研的叢集越來越多用商用交換器加自研協定。網路這一層的毛利率比 GPU 低，但它是「整體解決方案」的必要組成，丟掉了，GPU 的溢價也會被削弱。</p></div><div class="section"><div class="section-title">裂縫：ASIC 與政策</div><p class='txt'>博通帶著客製化 ASIC 的陣營，谷歌 TPU、亞馬遜 Trainium 都在跑。它們不賣通用 GPU，只服務自己的模型，切走的是毛利率最高的推理訂單。這條路線的殺傷力不在今天，在 2027 到 2028 年推理占比過半時。</p><p class='txt'>政策是另一條裂縫。出口管制不是競爭，是天花板：它限制的是可售市場，不是競爭強度。12 月 10 日的「只租不賣」是合規設計，也說明公司正在用商業模式變化換市場准入。這類收入的質量要打折。</p></div><div class="section"><div class="section-title">護城河該怎麼計分</div><p class='txt'>護城河不是一個 0 到 1 的開關，是五個維度加一個折價的組合。品牌、轉換成本、網路效應、成本、技術各給 1 到 10 分，政策單獨給一項，因為它能一票否決。輝達是 9、9、8、8、9，政策 3 分。</p><p class='txt'>護城河這一篇只留一句結論：它的牆砌在軟體和系統上，硬體的牆在變矮。軟體這層牆能不能擋住自研 ASIC，答案會在 2027 年到 2028 年出現，因為那兩年推理占算力的比重要過半。</p><p class='txt'>算出來是 9 分，不是 10 分。少的那 1 分不在技術上，在政策與客戶自研。這個評分每季度重做一次，變動的方向比絕對值重要。</p><p class='txt'>護城河這一篇只留一句結論：它的牆砌在軟體和系統上，硬體的牆在變矮。軟體這層牆能不能擋住自研 ASIC，答案會在 2027 年到 2028 年出現，因為那兩年推理占算力的比重要過半。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>護城河四層，前三層穩固，第四層在變。評分 9 分，不擔心今年，擔心 2028 年。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>组合管理 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261225/14-组合管理建议/英伟达-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/14-組合管理建議/輝達-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/14-Portfolio-Action/NVIDIA-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>组合管理 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 组合管理</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $140.81（+4.36%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3.39 万亿美元（240.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.4x（前瞻约 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261225/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>建议仓位上限 2%，已持有者不加仓，未持有者不建仓。理由是赔率：三情景 85/170/225 美元，按 30/50/20 加权期望值 155.5 美元，比 140.81 美元多 10.4%，而向下的单边空间是 39.6%。加仓区间在 118 美元以下，减仓区间在 170 美元以上。相关性上，英伟达与美光、甲骨文、CoreWeave 共享同一个 AI 资本开支因子，若同时持有，AI 算力敞口要合并计算，上限 8%。六关 41 分，评级持有。</p></div><table class="dt"><caption>仓位建议（按情景）</caption><thead><tr><th>情景</th><th>仓位</th><th>触发条件</th><th>理由</th></tr></thead><tbody><tr><td>当前 140.81 美元</td><td>0 至 2%，不加</td><td>无</td><td>加权期望值只有 10.4% 空间，向下 39.6%</td></tr><tr><td>跌破 118 美元</td><td>分批加到 3%</td><td>10-K 内控意见恢复，或罚款一次性计提可控</td><td>期望值对应 31.8% 空间（粗算）</td></tr><tr><td>170 美元以上</td><td>减三分之一</td><td>接近中性情景</td><td>赔率反转，剩下的是治理风险</td></tr><tr><td>罚款计提超 100 亿或出现重述</td><td>清零</td><td>10-Q 或 10-K 披露</td><td>EPS 与 PE 同时失效，论文作废</td></tr></tbody></table><div class="note">仓位为组合净值占比。期望值按 30/50/20 加权，155.5 美元。</div><div class="section"><div class="section-title">为什么是 2%，不是 0 也不是 5</div><p class='txt'>0 的理由是治理不清，5 的理由是生意太好。2% 是两者的折中，也是三个约束的交集。约束一，单票上限按质量股给 5%，但治理折价要求打四折。约束二，向下的单边空间 39.6%，2% 的仓位对应组合 0.8% 的最大回撤，可以接受。约束三，如果内控在 2027 年修好，估值从 12 倍抬到 15 倍以上，2% 的仓位也不会错过重定价。</p><p class='txt'>这套算法不精确，但比拍脑袋强。真正要紧的是把「看不清」翻译成「仓位小」，而不是翻译成「不看了」。英伟达的生意质量放在那里，完全空仓的机会成本会随着时间上升。</p></div><div class="section"><div class="section-title">三个价位：118 加，140 不加，170 减</div><p class='txt'>118 美元是 2026 年内的低位区间，12 月 15 日收盘 119.22 是年内收盘新低，52 周低点是 118.25。在这个位置，加权期望值 155.5 美元对应 31.8% 的空间（粗算），赔率开始划算，前提是 10-K 的内控意见没有继续恶化。分批的节奏建议每次 1%，间隔 5% 到 8%。</p><p class='txt'>140 美元是当前位置，PE(TTM) 15.4 倍、前瞻 9.9 倍，不上不下，不加。170 美元是中性情景，到了这里意味着市场已经把「治理修复」和「增速持续」都定价进去，剩下的只有超预期，赔率反转，减三分之一。跌破 118 且罚款计提超过 100 亿美元，或者出现重述，直接清零，不等反弹。</p></div><div class="section"><div class="section-title">相关性：和 MU、ORCL、CRWV 是同一个因子</div><p class='txt'>英伟达、美光、甲骨文、CoreWeave 这四家 2026 年 12 月的走势高度同步，原因不是业务相似，是它们共享同一个需求因子，AI 资本开支。粗略估计，英伟达与美光的相关系数在 0.7 以上，与甲骨文在 0.65 以上，与 CoreWeave 在 0.7 以上（粗算，未做严格回归）。这意味着同时持有这四家，分散化效果接近于零。</p><p class='txt'>建议合并计算 AI 算力敞口：英伟达 2% 加美光、甲骨文、CoreWeave 的仓位合计不超过 8%。如果要在这条链里选一家，按行业漏斗的结论选英伟达。如果要控制波动，宁可用指数或现金替代，不要用「多买几家同行」来假装分散。</p></div><div class="section"><div class="section-title">再平衡与纪律</div><p class='txt'>再平衡的规则写死三条。第一，单一持仓超过 3% 时强制减回 2%，不管理由多好。第二，AI 算力敞口合计超过 8% 时，优先减掉相关性最高、资产负债表最差的那一只，通常是 CoreWeave，而不是英伟达。第三，每季度财报后再看一次，不在财报之间临时加仓。</p><p class='txt'>止损的定义要区分两类。价格止损设 118 美元，跌破不自动卖，而是停下来重新读文件。逻辑止损是罚款计提超过 100 亿美元、出现重述、或者经营现金流除以净利跌破 0.6，任意一条触发就清仓，不看价格。价格止损防的是情绪，逻辑止损防的是自己的判断出错。两条都写下来，才叫纪律。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>仓位上限 2%，140 美元不加，118 美元以下分批，170 美元以上减三分之一，触发罚款或重述清零。与美光、甲骨文、CoreWeave 是同一个因子，合并计算 AI 算力敞口不超过 8%。六关 41 分，评级持有，反弹不追。</p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/25</div>
+</body>
+</html>

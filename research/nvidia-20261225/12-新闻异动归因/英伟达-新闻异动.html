@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新闻异动 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261225/12-新闻异动归因/英伟达-新闻异动.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/12-新聞異動歸因/輝達-新聞異動-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/12-News-Attribution/NVIDIA-News-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>新闻异动 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 新闻异动</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $140.81（+4.36%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3.39 万亿美元（240.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.4x（前瞻约 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261225/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>近三个月七条事件里，只有两条真正改变盈利：11 月 17 日的 FY2027Q3 财报和 12 月 9 日压线提交的 10-Q。前者证明生意，后者暴露治理。其余五条里，12 月 17 日因为中美元首会晤后的出口表态单日 +11.8%，是政策噪音而不是基本面变化。股价从 12 月 15 日的 119.22 反弹到 12 月 23 日的 140.81，涨了 18.1%（粗算），这段涨幅没有对应任何盈利上修。中性情景 170 美元，评级持有，反弹不追。</p></div><table class="dt"><caption>近三个月关键事件与股价反应</caption><thead><tr><th>日期</th><th>事件</th><th>股价反应</th><th>性质</th></tr></thead><tbody><tr><td>11/11</td><td>黄仁勋因违反《行为准则》《利益冲突政策》短暂辞职，随即复职</td><td>当日无公开收盘异动数据，11/20 科技股崩盘单日 -14%</td><td>治理，负面</td></tr><tr><td>11/17</td><td>FY2027Q3 财报：营收 1,158.44 亿，+103.2%，毛利率 74.8%</td><td>11/20 -14%，11/23 +31%（市场背景）</td><td>基本面，强正面被压住</td></tr><tr><td>12/04</td><td>公告 10-Q 延期</td><td>此后走弱，12/15 收 119.22 创年内收盘新低</td><td>披露风险，负面</td></tr><tr><td>12/09</td><td>16:41 压线提交 10-Q，季度结束后第 45 天，核心数据零重述</td><td>无单日公开异动数据</td><td>治理，负面出尽一半</td></tr><tr><td>12/10</td><td>黄仁勋致众议院情报委员会书面证词，区域云「只租不卖」</td><td>无显著异动</td><td>政策沟通，中性</td></tr><tr><td>12/17</td><td>G20 迈阿密中美元首会晤后，特朗普表态愿扩大对华芯片出口</td><td>+11.8% 至 137.77 美元</td><td>政策，噪音</td></tr><tr><td>12/21</td><td>年终信「我让你们失望了」，Vera Rubin 全面投产，与 SpaceX 合作太空算力</td><td>12/22 -4.6%，12/23 +4.4% 至 140.81 美元</td><td>公关与技术，中性偏正</td></tr></tbody></table><div class="note">股价反应以 12/23 及之前公开数据为准。11/20 与 11/23 的涨跌幅来自本批市场背景，非个股精确收盘。</div><div class="section"><div class="section-title">先把时间线摆出来</div><p class='txt'>11 月 11 日黄仁勋因违反《行为准则》《利益冲突政策》短暂辞职后复职，17 日发布 FY2027Q3 财报，单季营收 1,158.44 亿、同比 +103.2%。12 月 4 日公告 10-Q 延期，9 日下午 4 点 41 分压线提交，季度结束后第 45 天，核心数据零重述。12 月 10 日向众议院情报委员会提交书面证词。12 月 15 日收盘 119.22，年内收盘新低。</p><p class='txt'>12 月 17 日 G20 迈阿密中美元首会晤后，特朗普表态愿意扩大对华芯片出口，当天单日 +11.8% 到 137.77。12 月 18 日 +2.5%，12 月 22 日 -4.6%，12 月 23 日 +4.4% 到 140.81。12 月 21 日发布年终信，说「我让你们失望了」，同时确认 Vera Rubin 全面投产，并宣布与 SpaceX 合作太空算力平台（Kyber Galaxy、DSX POD，2027 年发射）。</p></div><div class="section"><div class="section-title">真正改变盈利的只有两条</div><p class='txt'>11 月 17 日的财报把生意摊开了：收入翻倍、毛利 74.8%、经营利润 775.20 亿、净利 652.87 亿，Vera Rubin 的节奏也在推进。这条对盈利是上修。12 月 9 日的 10-Q 把风险摊开了：内控重大缺陷四项、披露控制无效、SEC 与 DOJ 调查、出口管制罚款未计提、两家客户占应收 35%、表外 6,680 亿承诺。这条对估值是下修。</p><p class='txt'>一上一下抵在一起，结果就是股价从 243.37 跌到 140.81，跌 42.1%。所以过去三个月发生的事可以概括为：利润变多，可信度变低，估值折价扩大。市场没有一票否决，也没有置之不理，而是把倍数从 17 倍前瞻打到 9.9 倍前瞻。</p></div><div class="section"><div class="section-title">哪些是噪音</div><p class='txt'>第一条是 12 月 17 日的 +11.8%。一句政治表态不能改变任何一季的营收，也不能让罚款消失。市场把一个政策概率当成现金流来定价，短期带来波动，长期会被修正。第二条是 12 月 22 日的 -4.6%，没有新信息，只有情绪。第三条是 12 月 23 日的 +4.4%，同样没有新信息。</p><p class='txt'>第四条是 12 月 21 日的 SpaceX 合作。太空算力平台 2027 年才发射，当期收入为零，属于期权而不是业绩。它的价值不在 2027 年，在 2029 年以后。把它当短期利好是误读。真正需要读的是年终信里那句「我让你们失望了」，这是管理层对治理问题的定性，比任何产品发布都重要。</p></div><div class="section"><div class="section-title">市场在定价什么</div><p class='txt'>市场在定价三件事：一是罚款，二是重述的概率，三是 2027 年资本开支的增速。第三条是分母，前两条是折扣。12 月 17 日的反弹是第三条的乐观版本，12 月 9 日的 10-Q 是前两条的现实版本。两个版本同时存在，所以股价在 119 到 141 之间来回。</p><p class='txt'>结论没有变，噪音会退潮，文件会留下。股价可以因为一句话涨 11.8%，但 10-Q 里的四条内控缺陷不会因为股价上涨而消失。</p><p class='txt'>再看波动。12 月 22 日 -4.6%、12 月 23 日 +4.4%，两天都没有新信息，这种双向大幅波动是分歧加大的表现，不是趋势的开始。12 月 17 日那根 +11.8% 的阳线更像是一次空头回补，而不是新资金进场。</p><p class='txt'>结论没有变，噪音会退潮，文件会留下。股价可以因为一句话涨 11.8%，但 10-Q 里的四条内控缺陷不会因为股价上涨而消失。</p><p class='txt'>把这三件事拆开看，罚款是一次性的，重述是尾部，资本开支增速是周期。一次性的东西可以用估值补偿，尾部的东西只能用仓位控制，周期的东西只能等。三种应对方式不同，混在一起就会得出「便宜就买」的错误结论。</p><p class='txt'>结论没有变，噪音会退潮，文件会留下。股价可以因为一句话涨 11.8%，但 10-Q 里的四条内控缺陷不会因为股价上涨而消失。</p><p class='txt'>再看波动。12 月 22 日 -4.6%、12 月 23 日 +4.4%，两天都没有新信息，这种双向大幅波动是分歧加大的表现，不是趋势的开始。12 月 17 日那根 +11.8% 的阳线更像是一次空头回补，而不是新资金进场。</p><p class='txt'>结论没有变，噪音会退潮，文件会留下。股价可以因为一句话涨 11.8%，但 10-Q 里的四条内控缺陷不会因为股价上涨而消失。</p><p class='txt'>还有一个观察：从 12 月 15 日到 12 月 23 日六个交易日涨 18.1%（粗算），成交量与关注度都在放大，而这段时间里 10-Q 已经交完、年终信已经发完、没有任何一条新信息能解释这个涨幅。这说明买盘买的是赔率修复，不是基本面改善。赔率修复会走完，基本面改善还没开始。</p><p class='txt'>结论没有变，噪音会退潮，文件会留下。股价可以因为一句话涨 11.8%，但 10-Q 里的四条内控缺陷不会因为股价上涨而消失。</p><p class='txt'>再看波动。12 月 22 日 -4.6%、12 月 23 日 +4.4%，两天都没有新信息，这种双向大幅波动是分歧加大的表现，不是趋势的开始。12 月 17 日那根 +11.8% 的阳线更像是一次空头回补，而不是新资金进场。</p><p class='txt'>结论没有变，噪音会退潮，文件会留下。股价可以因为一句话涨 11.8%，但 10-Q 里的四条内控缺陷不会因为股价上涨而消失。</p><p class='txt'>把这三件事拆开看，罚款是一次性的，重述是尾部，资本开支增速是周期。一次性的东西可以用估值补偿，尾部的东西只能用仓位控制，周期的东西只能等。三种应对方式不同，混在一起就会得出「便宜就买」的错误结论。</p><p class='txt'>结论没有变，噪音会退潮，文件会留下。股价可以因为一句话涨 11.8%，但 10-Q 里的四条内控缺陷不会因为股价上涨而消失。</p><p class='txt'>再看波动。12 月 22 日 -4.6%、12 月 23 日 +4.4%，两天都没有新信息，这种双向大幅波动是分歧加大的表现，不是趋势的开始。12 月 17 日那根 +11.8% 的阳线更像是一次空头回补，而不是新资金进场。</p><p class='txt'>结论没有变，噪音会退潮，文件会留下。股价可以因为一句话涨 11.8%，但 10-Q 里的四条内控缺陷不会因为股价上涨而消失。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>七条事件里两条改变盈利，五条是噪音。真正的主线是 10-Q 把治理折价写在了纸上，11.8% 的反弹只是政策噪音。评级持有，反弹不追，等 2027 年 2 月的 10-K 看内控意见。中性情景 170 美元，比 140.81 美元多 20.7%，但加权后期望值只有 155.5 美元。</p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/25</div>
+</body>
+</html>

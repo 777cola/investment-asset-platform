@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>論文追蹤 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/13-持仓论文追踪/甲骨文-论文追踪.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261225/13-持倉論文追蹤/甲骨文-論文追蹤-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/13-Thesis-Tracking/Oracle-Thesis-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>論文追蹤 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 論文追蹤</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $117.82（-0.20%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3,700 億美元（31.4 億股） &nbsp;·&nbsp; PE(TTM) 約 20x（前瞻約 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>這篇論文的核心是甲骨文能用資料庫的現金流把 OCI 撐到規模效應出現。拆成六條可驗證的假設，本輪只有一條成立，一條臨界，四條未成立。營收 +37.6%、OCI +146% 說明訂單在轉化。毛利率 58.7% 已經跌破 60% 的心理線，離 58% 的證偽線還有 0.7 個百分點。自由現金流、評級、槓桿、資料庫現金牛四條都沒改善。論文沒被證偽，也沒被證實，停在等資料。</p></div><table class="dt"><caption>核心假設與驗證狀態</caption><thead><tr><th>假設</th><th>目前證據</th><th>驗證指標</th><th>狀態</th></tr></thead><tbody><tr><td>AI 訂單能轉化為收入</td><td>Q2 營收 220.89 億元、+37.6%，OCI 100.4 億元、+146%，Q3 指引 36% 到 40%</td><td>季度營收與 OCI 增速</td><td>成立</td></tr><tr><td>毛利率守住 60%</td><td>Q2 毛利率 58.7%，已跌破 60% 心理關卡，距 58% 證偽線 0.7 個百分點</td><td>季度毛利率</td><td>臨界</td></tr><tr><td>自由現金流一年內改善</td><td>TTM -431.7 億元，單季 -244.2 億元，指引下半年約 -50 億元</td><td>季度自由現金流</td><td>未成立（惡化）</td></tr><tr><td>評級守住投資級</td><td>淨負債 1,531.2 億元，Debt/EBITDA 4.30 倍，報告日前無改善資訊</td><td>評級與展望公告</td><td>未成立</td></tr><tr><td>債務/EBITDA 見頂回落</td><td>4.30 倍，淨負債單季增加約 211 億（對比 9 月末 1,320 億）</td><td>季度總債務與 EBITDA</td><td>未成立</td></tr><tr><td>資料庫現金牛不被侵蝕</td><td>非 OCI 業務同比 +0.7%（粗算），規模停滯</td><td>分部收入與毛利</td><td>未成立（停滯）</td></tr></tbody></table><div class="note">狀態口徑：成立=已有兩個季度數據支持，臨界=本期數據在門檻附近，未成立=無數據支持或數據反向。非 OCI 同比 +0.7% 按總營收 +37.6% 與 OCI +146% 雙向反推。</div><div class="section"><div class="section-title">成立的只有一條，是最重要的一條</div><p class='txt'>訂單確實在轉化，這一點不用懷疑。營收 220.89 億元、同比 +37.6%，比上季的 +29.6% 增加了 8 個百分點。OCI 100.4 億元、+146%。Q3 指引 36% 到 40%，高於市場預期的 35.8%。三個數字互相支持，說明「簽合同、建產能、按月確認」這條鏈條還在運轉。</p><p class='txt'>這一點成立，意味著這門生意不是畫餅。它的含金量打折的地方在於，增量 99% 來自 OCI，而 OCI 的資本密度是老生意的十倍以上（粗算：308.3 億元資本開支對應 60.4 億元營收增量）。</p></div><div class="section"><div class="section-title">臨界的那條，離證偽只差 0.7 個百分點</div><p class='txt'>上一輪報告寫的證偽線是「連續兩個季度毛利率低於 58%」，心理線是 60%。本輪毛利率 58.7%，60% 的心理線已經跌破，58% 的證偽線還沒到，中間只有 0.7 個百分點。</p><p class='txt'>這個位置意味著下一個季度的財報幾乎一定會給出答案。Q3 毛利率低於 58%，假設二證偽，論文的核心邏輯「OCI 有規模效應」就破了。守在 58.7% 以上，說明 58% 到 60% 是這一輪擴張的穩態，可以繼續等。</p><p class='txt'>再算一次距離。毛利率從 60.0% 降到 58.7%，一季降 1.3 個百分點。按這個速度，再降 0.7 個百分點只需要半個季度。這條假設是六條裡最脆弱的一條。</p></div><div class="section"><div class="section-title">未成立的四條，三條在資產負債表</div><p class='txt'>自由現金流沒有任何改善跡象，TTM -431.7 億元，單季 -244.2 億元。指導意見是下半年約 -50 億元，這是指引，不是已經發生的事實。</p><p class='txt'>評級沒有改善資訊，淨負債 1,531.2 億元、Debt/EBITDA 4.30 倍、利息覆蓋 4.92 倍。槓桿沒有見頂，淨負債單季增加約 211 億元。這三條其實是同一條：在自由現金流轉正之前，槓桿不會見頂，評級不會回穩。</p><p class='txt'>第四條在收入端，資料庫現金牛不被侵蝕。本季非 OCI 業務 120.5 億元、同比 +0.7%（粗算），不是被侵蝕，是停滯。停滯比侵蝕更值得擔心，因為它說明這塊資產只能守，不能長。</p><p class='txt'>把未成立的四條放在一起，指向同一件事。自由現金流為負，所以槓桿不降。槓桿不降，所以評級不回穩。評級不回穩，所以融資成本不降。這是一條自我強化的循環，打破它需要資本支出先停下來。</p></div><div class="section"><div class="section-title">證偽條件：三條，寫死</div><ul><li>連續兩個季度毛利率低於 58%，證偽「OCI 有規模效應」</li><li>任一家評級機構下調至投機級，證偽「融資能力撐到拐點」</li><li>FY2028 資本支出繼續擴張而自由現金流仍為負，證偽「這是一次有終點的投資」</li></ul><p class='txt'>三條任何一句成立，論文作廢，不管股價多便宜。第 1 條距離最近，0.7 個百分點。</p></div><div class="section"><div class="section-title">下一步觀察日曆</div><ul><li>2027 年 1 月到 2 月：評級窗口，看展望是否維持，有無下調</li><li>2027 年 3 月前後：FY2027Q3 財報，看資本支出是否從 308.3 億回落，自由現金流是否優於 -100 億，RPO 環比能否轉正</li><li>2027 年 5 月到 6 月：FY2027 年報與 FY2028 指引，看資本支出計劃與債務到期結構</li></ul><p class='txt'>日期按往年節奏推測，具體以公司公告為準。</p><p class='txt'>日曆之外還有一個軟指標，管理層的措辭。如果 Q3 電話會開始講資本支出的峰值與減少，說明拐點近了。如果繼續講訂單與產能，說明還在擴張。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>六項假設中一項成立、一項臨界、四項未成立，狀態為待驗證。此狀態下正確的動作是觀察，不是建倉。下一個檢驗點是 FY2027Q3 財報，毛利率與資本支出兩個數字將決定論點是繼續還是作廢。評級觀察，不建倉。三情境 70、130、190 美元，中性 130 美元。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

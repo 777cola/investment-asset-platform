@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⑧ 決策框架：三層打分，三情景，四條紀律 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/16-八篇深度长文/英伟达-08-决策框架.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/16-八篇深度長文/輝達-八篇長文-8.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/16-Eight-Long-Essays/NVIDIA-Eight Essays-8.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>⑧ 決策框架：三層打分，三情景，四條紀律 — 輝達</h1>
+  <div class="subtitle">八篇之八 · 把所有判斷收進一個可執行的框</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>把所有判斷收進一個框架：生意 10 分、治理 4 分、價格 6 分，六關 41 分。三情景 85/170/225 美元，按 30/50/20 加權期望值 155.5 美元。四條紀律：140 以上不加，118 以下分批，170 以上減三分之一，罰款超 100 億或重述清零。</p></div><div class="section"><div class="section-title">第一層：生意，決定要不要看</div><p class='txt'>生意的判斷標準是毛利率、ROE、自由現金流、資本支出強度。輝達是 74.8%、117.4%、1,487.2 億、101.4 億（反推），四項全是頂級。這一層給 10 分，對應結論是「值得長期追蹤」。</p><p class='txt'>這一層最容易被誤用成「可以買」。生意好只說明公司會賺錢，不說明你買它也能賺錢。把生意分和買點分開，是整個框架的第一條紀律。</p></div><div class="section"><div class="section-title">第二層：治理，決定倉位多重</div><p class='txt'>治理的判斷標準是內控、披露、訴訟、薪酬、接班人。輝達在這一層是 4 分：四項內控重大缺陷、披露控制無效、復職被訴、無接班人計畫。加分項是 1 美元年薪與 1.89 億股權放棄，但那是訊號不是制度。</p><p class='txt'>治理分對應的不是「買不買」，是「買多重」。4 分對應 2% 的倉位上限。如果哪天治理修到 8 分，同樣的生意可以給到 4% 到 5%。這就是用倉位表達對治理的判斷，而不是用嘴。</p></div><div class="section"><div class="section-title">第三層：價格，決定現在動不動手</div><p class='txt'>價格的判斷標準是前瞻 PE、FCF 收益率、三情境賠率。140.81 美元對應 15.4 倍 TTM、9.9 倍前瞻、FCF 收益率 4.4%（粗算）。三情境 85/170/225 美元，加權期望值 155.5 美元，空間 10.4%。</p><p class='txt'>這一層給 6 分：不貴，也不便宜。對應的結論是「不追」。價格分 8 分以上可以買，5 分以下可以考慮賣。6 分就是持有。</p></div><div class="section"><div class="section-title">三情景與機率怎麼定</div><p class='txt'>悲觀 85 美元對應 6.0 倍前瞻 PE，機率 30%，觸發條件是治理折價擴大、罰款或重述落地、2027 年資本支出見頂。中性 170 美元對應 12.0 倍，機率 50%，假設內控按期整改、增速回落。樂觀 225 美元對應 15.8 倍，機率 20%，假設 Vera Rubin 順利放量、罰款可控。</p><p class='txt'>機率的主觀性很強，所以只做一件事：把三種結果的賠率算清楚。向上 20.7%，向下 39.6%，賠率 1 比 1.9，不佔優。把樂觀機率提到 25%、悲觀降到 25%，期望值是 162.5 美元，空間也只有 15.4%。機率怎麼調，結論都是不追。</p></div><div class="section"><div class="section-title">四條紀律，寫下來才算數</div><p class='txt'>第一條，140 美元以上不加倉。第二條，118 美元以下分批，每次 1%，間隔 5% 到 8%。第三條，170 美元以上減三分之一。第四條，罰款計提超過 100 億美元或出現重述，清零，不等反彈。</p><p class='txt'>四條紀律的作用不是預測，是限制。它們在你情緒最激動的時候替你做了決定。做投資久了會知道，賺錢靠判斷，不虧錢靠紀律，而大部分年份裡，不虧錢比賺錢重要。</p></div><div class="section"><div class="section-title">觀察日曆與這份研究的邊界</div><p class='txt'>接下來 90 天：1 月上旬 CES 看 Vera Rubin 客戶名單，1 月底看 1 美元年薪生效，2 月中下旬看 FY2027Q4 財報與 10-K，重點看 PwC 的內控審計意見，3 月 GTC 看推理側策略，4 月 FY2028Q1 財報。</p><p class='txt'>最後留一個可以列印出來的清單：價格 140.81 美元，PE 15.4 倍，六關 41 分，三情景 85、170、225，期望值 155.5，倉位 2%，加倉線 118，減倉線 170，驗證點 2027 年 2 月的 10-K。清單越短，越不容易在情緒上來的時候改主意。</p><p class='txt'>最後把這份研究收成一句話：輝達的生意值 10 分，報表值 4 分，價格值 6 分，加權下來是持有。等報表修到 8 分，再談加倉。在那之前，唯一要做的事是按日曆讀文件。</p><p class='txt'>最後留一個可以列印出來的清單：價格 140.81 美元，PE 15.4 倍，六關 41 分，三情景 85、170、225，期望值 155.5，倉位 2%，加倉線 118，減倉線 170，驗證點 2027 年 2 月的 10-K。清單越短，越不容易在情緒上來的時候改主意。</p><p class='txt'>這份研究的邊界也要寫清楚：第一，分部收入沒有拿到，本報告不做拆分。第二，十大客戶名單沒有披露，只知兩家占應收 35%。第三，罰款金額無法估算。第四，2027 年資本開支的增速是假設，不是預測。這四條邊界之外，結論都成立。</p><p class='txt'>最後留一個可以列印出來的清單：價格 140.81 美元，PE 15.4 倍，六關 41 分，三情景 85、170、225，期望值 155.5，倉位 2%，加倉線 118，減倉線 170，驗證點 2027 年 2 月的 10-K。清單越短，越不容易在情緒上來的時候改主意。</p><p class='txt'>最後把這份研究收成一句話：輝達的生意值 10 分，報表值 4 分，價格值 6 分，加權下來是持有。等報表修到 8 分，再談加倉。在那之前，唯一要做的事是按日曆讀文件。</p><p class='txt'>最後留一個可以列印出來的清單：價格 140.81 美元，PE 15.4 倍，六關 41 分，三情景 85、170、225，期望值 155.5，倉位 2%，加倉線 118，減倉線 170，驗證點 2027 年 2 月的 10-K。清單越短，越不容易在情緒上來的時候改主意。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>生意 10 分，治理 4 分，價格 6 分，六關 41 分。三情景 85/170/225 美元，期望值 155.5 美元。四條紀律寫在上面。評級持有，反彈不追。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

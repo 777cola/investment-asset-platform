@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Financial reality: three holes in the three statements — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/16-八篇深度长文/CoreWeave-04-财务真相.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/16-八篇深度長文/CoreWeave-八篇長文-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/coreweave-20261225/16-Eight-Long-Essays/CoreWeave-Eight Essays-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Financial reality: three holes in the three statements — CoreWeave</h1>
+  <div class="subtitle">The gap in the income statement, the shortfall in the cash flow statement, the thinness of the balance sheet</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $55.74 (+6.64%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 31 billion (556.13 million shares) &nbsp;·&nbsp; PE(TTM) — (GAAP loss, PE not meaningful)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/coreweave-20261225/00-CoreWeave-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Three items in this report need fixing: the adjusted USD 172 million discrepancy, the half of interest expense that was capitalized, and net assets of only USD 4.04 billion. None of the three is illegal; all are compliant, and all make the statements look better than reality.</p></div><div class="section"><div class="section-title">Insight 1: The USD 172 million adjusted difference</div><p class='txt'>On a company-defined basis, adjusted operating income was USD 379 million, versus USD 207 million on a GAAP basis, a gap of USD 172 million. The company attributes the difference mainly to stock-based compensation and acquisition amortization. Neither is a "fake" cost: stock-based compensation bought a 45.7% year-on-year increase in share count, and the amortization (from the USD 1.7 billion Weights & Biases acquisition completed in May 2025) reflects consideration actually paid.</p><p class='txt'>Buffett treats both items as costs when looking at owner earnings, because shareholder dilution and the company paying out cash are the same thing in different forms. On a GAAP basis, the operating margin is 5.7%. On an adjusted basis, 10.4%. The company prefers to cite the latter, because it happens to be "reaching double digits a quarter early." The numbers are correct; the choice is deliberate.</p></div><div class="section"><div class="section-title">Insight 2: Half the interest sits off-balance-sheet</div><p class='txt'>USD 66.22 billion of debt at a weighted-average cost of 7.9% implies roughly USD 5.2 billion of annual cash interest (rough calculation). Yet net interest on the income statement is only about USD 2.6 billion, or USD 640 million in Q2 alone. Where did the difference go? It was capitalized into construction in progress and will flow through depreciation and amortization later. Accounting rules permit this, but it means today's net loss of USD 709 million is already "flattered": if all interest were expensed, the quarterly net loss would widen from USD 709 million to about USD 1.36 billion (rough calculation).</p><p class='txt'>This hole grows on its own. The more construction in progress, the more capitalized interest, the larger the future depreciation base, and the heavier depreciation in 2027-2028. In other words, the interest saved today comes back as depreciation two years from now.</p><p class='txt'>How heavy is the real interest burden? On USD 2.6 billion of annual net interest, it equals 19.8% of the midpoint of 2026 revenue guidance of USD 13.15 billion, and three times operating profit (annualized at about USD 830 million). Interest coverage is negative. This is not an accounting issue; it is a structural one.</p></div><div class="section"><div class="section-title">Insight 3: Net assets of USD 4.04 billion</div><p class='txt'>The balance sheet looks like this: total debt USD 66.22 billion, cash USD 4.23 billion, net debt USD 61.99 billion, net assets USD 4.04 billion (backed out from market cap divided by PB), current ratio 0.44. Each dollar of shareholders' equity corresponds to USD 16 of debt (rough calculation).</p><p class='txt'>Where did this USD 4.04 billion come from? Part is USD 1.5 billion raised in the IPO, part is subsequent share issuance, part is losses. Losses are eating it, issuance is replenishing it. As of September 30, 2026, with 556.13 million shares, net assets per share come to USD 7.27 (rough calculation); the share price is USD 55.74, PB 7.67x.</p><p class='txt'>How much can USD 4.04 billion absorb? If 10% of the USD 132.5 billion backlog runs into trouble (roughly USD 13.2 billion of revenue not recognized), at a 67.7% gross margin, gross profit falls by USD 8.9 billion and net assets turn negative outright. This is not to say it will run into trouble, only that its cushion is this thick.</p></div><div class="section"><div class="section-title">The line where the three statements do not reconcile: share capital is the biggest cost</div><p class='txt'>Share capital 556.13 million shares, up 45.7% year on year. The company states this came from equity incentives and share issuance. That means over the past year each existing shareholder's stake was diluted by nearly one-third, while the share price fell from USD 138.25 to USD 55.74 over the same period, a decline of 59.7%. A larger denominator and a lower price squeeze per-share value from both ends.</p><p class='txt'>The founder sold USD 3.3 billion during this period, and executives sold a combined USD 4.1 billion; not a single director or senior manager bought. The company pays no dividend and does not buy back stock. Put these four facts together: shareholders are paying in, management is cashing out, and the company is spending.</p><p class='txt'>So when reading this earnings report, the line to remember is not revenue of USD 3.661 billion but share capital +45.7%. Revenue can still grow next year, but share capital, once increased, does not come back down unless there is a buyback, and no buyback is planned.</p></div><div class="section"><div class="section-title">Insight 4: The 4.6GW power commitment is off-balance-sheet</div><p class='txt'>The balance sheet carries USD 16.3 billion of lease liabilities, which covers only part of the power cost. Behind the 4.6GW of contracted power sit long-term procurement and lease commitments; how much has been recognized on balance sheet and how much remains in the commitments note is not disclosed in the working papers. Judging the magnitude: annual power and data-center spending for 4.6GW is a ten-billion-dollar-scale outlay, far larger than the USD 2.6 billion of net interest, but it is already deducted in gross profit and therefore does not appear below the operating line.</p><p class='txt'>The risk in such commitments is not the amount but the tenor. If demand declines in 2028, the company must still pay for 4.6GW, and gross margin will contract passively. The company says its "outcome-based capex model" can be halted at any time, but power contracts cannot be stopped. This point is often overlooked in the bull case and is most lethal in the bear case.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Three holes in the financial truth: the adjusted basis is RMB 172 million higher, half of interest is capitalized, and net assets are only RMB 4.04 billion. All three holes are determined by the same thing: this company needs to keep raising capital to grow.</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

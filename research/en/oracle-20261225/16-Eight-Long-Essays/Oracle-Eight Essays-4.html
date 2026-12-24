@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>04 The Financial Reality — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/16-八篇深度长文/甲骨文-04-财务真相.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/16-八篇深度長文/甲骨文-八篇長文-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261225/16-Eight-Long-Essays/Oracle-Eight Essays-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>04 The Financial Reality — Oracle</h1>
+  <div class="subtitle">The three statements each tell a different story; the three figures cannot be placed in the same sentence</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $117.82 (-0.20%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 370 billion (3.14 billion shares) &nbsp;·&nbsp; PE(TTM) Around 20x (forward around 13.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261225/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core thesis</h3><p class='txt'>The most common misreading of this earnings report is putting three numbers in one sentence: revenue +37.6%, net profit RMB 4.877 billion, therefore the company is highly profitable. The truth is that the same report contains three more numbers: capex RMB 30.83 billion, free cash flow -RMB 24.42 billion, and net debt RMB 153.12 billion. All six numbers are true; only by reading them together can one understand the company's current state.</p></div><table class="dt"><caption>Six numbers, three directions</caption><thead><tr><th>Digital</th><th>Numerical value</th><th>Direction</th></tr></thead><tbody><tr><td>Revenue growth</td><td>+37.6%</td><td>Upward</td></tr><tr><td>OCI revenue growth</td><td>+146%</td><td>Upward</td></tr><tr><td>Net debt</td><td>RMB 153.12 billion</td><td>Up about RMB 21.1 billion in the quarter (versus end-September)</td></tr><tr><td>Capital expenditure</td><td>RMB 30.83 billion</td><td>Above the market consensus of 52.6%</td></tr><tr><td>Quarterly free cash flow</td><td>-RMB 24.42 billion</td><td>TTM is -RMB 43.17 billion</td></tr><tr><td>Interest / dividends (annualized)</td><td>RMB 8.88 billion / RMB 6.28 billion</td><td>Interest exceeded dividends by RMB 260 million</td></tr></tbody></table><div class="note">Interest of RMB 8.88 billion is back-solved from EBITDA of RMB 43.7 billion divided by 4.92x; dividends of RMB 6.28 billion are based on USD 2.00 multiplied by 3.14 billion shares. Both are rough calculations.</div><div class="section"><div class="section-title">Income statement: net margin is trending down</div><p class='txt'>Revenue RMB 22.09 billion, gross profit RMB 12.97 billion, operating profit RMB 7.98 billion, net profit RMB 4.88 billion. Gross margin 58.7%, down 1.3 percentage points from 60.0% last quarter. Net margin 22.1%, down 2.1 percentage points from 24.2% last quarter. Operating margin, however, rose from 34.3% to 36.1%.</p><p class='txt'>Three margins moving in two directions means expenses are being cut while something below the operating line is leaking. Between operating profit and net profit, RMB 3.11 billion leaked away, equal to 38.9% of operating profit versus 29.4% last quarter, an extra RMB 1.16 billion of leakage (rough calculation). On annual interest of RMB 8.88 billion, quarterly interest is about RMB 2.22 billion (rough calculation).</p><p class='txt'>The direction of the net margin is down. As long as debt keeps rising, that direction will not change, regardless of revenue growth. Management chose between revenue and interest rates, and it chose revenue.</p><p class='txt'>One easily overlooked number: quarterly interest of about RMB 2.22 billion equals 45% of the quarter's net profit of RMB 4.88 billion. In other words, if the company repaid all its debt tomorrow, net profit would rise by nearly half, though of course that is impossible.</p></div><div class="section"><div class="section-title">Cash flow statement: RMB 30.83 billion spent in a single quarter</div><p class='txt'>TTM operating cash flow was RMB 51.28 billion, TTM capex RMB 94.45 billion (rough calculation: 51.28 plus 43.17), and TTM free cash flow -RMB 43.17 billion. This quarter was more extreme: capex of RMB 30.83 billion and single-quarter free cash flow of -RMB 24.42 billion, implying operating cash flow of RMB 6.41 billion.</p><p class='txt'>The market expected capex of RMB 20.2 billion; actual was RMB 30.83 billion, RMB 10.6 billion above, or 52.6% higher. This overspend came with no corresponding upward revision to revenue guidance, only a line saying H2 FCF would be about -RMB 5 billion. Extrapolating from the Q2 gap, H2 would be -RMB 48.8 billion, a difference of RMB 43.8 billion between the two figures (rough calculation).</p><p class='txt'>Operating cash flow divided by net profit is 2.78x, which looks comfortable because depreciation and amortization are large. Free cash flow divided by net profit is -2.34x. The same cash, two measures, and the RMB 94.45 billion difference is entirely equipment payments.</p></div><div class="section"><div class="section-title">Balance sheet: annual interest of RMB 8.88 billion, annual dividends of RMB 6.28 billion</div><p class='txt'>Total debt RMB 187.85 billion, cash RMB 34.74 billion, net debt RMB 153.12 billion. Debt/EBITDA 4.30x, interest coverage 4.92x. Backing out from 4.30x gives EBITDA of RMB 43.7 billion; from 4.92x gives annual interest of RMB 8.88 billion, implying an average coupon of 4.7% (rough calculation).</p><p class='txt'>Versus end-September, total debt was RMB 169.1 billion and net debt RMB 132.0 billion. In one quarter, debt rose about RMB 18.75 billion and net debt about RMB 21.12 billion (versus the prior working paper). That pace corresponds to a single-quarter free cash flow shortfall of RMB 24.42 billion.</p><p class='txt'>Meanwhile the company pays USD 2.00 in annual dividends, RMB 6.28 billion a year, a dividend yield of 1.70%. Interest exceeds dividends by RMB 2.6 billion. The pecking order is clear: creditors first, shareholders after. Of the 31.6% ROE, 2x net leverage is a contributor, with net debt to equity at 2.01x.</p><p class='txt'>The maturity profile is not disclosed. This is the biggest gap in the report, and the part the rating agencies know that we do not.</p></div><div class="section"><div class="section-title">Accounting basis: a USD 0.46 difference</div><p class='txt'>GAAP EPS of USD 1.58 versus adjusted EPS of USD 2.04, a USD 0.46 gap. On 3.14 billion shares, that translates back to roughly USD 1.44 billion (rough calculation), mainly stock-based compensation, amortization of acquired intangibles and one-off charges. The consensus of 1.89 was on an adjusted basis.</p><p class='txt'>The other definitional issue is depreciation. Capital expenditure of USD 30.83 billion this quarter will gradually turn into depreciation over the next five to ten years, weighing on gross margin. Gross margin fell only 1.3 percentage points this quarter, indicating that depreciation on older assets still carries most of the load. Once this new batch of assets starts being depreciated, the pressure will be greater.</p><p class='txt'>Segment disclosure was also absent. What is OCI's standalone gross margin, which customers account for the RMB 45.9 billion excluded from RPO, and where is the ceiling on full-year FY2027 capital expenditure — none of the three questions has an answer. Without these three figures, valuation can only rest on a conservative anchor.</p></div><div class="section"><div class="section-title">Look at the six numbers together</div><p class='txt'>Revenue rose 37.6%, driven by OCI. OCI rose 146%, driven by capex of RMB 30.83 billion. Capex is funded by borrowing, with total debt of RMB 187.85 billion. Borrowing carries interest, RMB 8.88 billion a year. Interest is deducted from profit, cutting the net margin from 24.2% to 22.1%. Meanwhile, it is still paying dividends of RMB 6.28 billion.</p><p class='txt'>This is a closed loop, logically self-consistent; the problem is timing. Revenue is collected over five years, interest is paid every quarter, and debt matures in three years. Long-dated receipts fund short-term interest, with refinancing bridging the gap.</p><p class='txt'>The loop has only two exits: capex peaking, or interest rates falling. The company controls the former, not the latter. This quarter it chose neither, opting to keep borrowing.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Six figures, three up and three down, all pointing to the same conclusion: this company now runs on credit. Rating under review, no position.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/25</div>
+</body>
+</html>

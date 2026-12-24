@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>去劣篩選 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/2-七条硬指标去劣/甲骨文-去劣筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261225/2-七條硬指標去劣/甲骨文-去劣篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/2-Seven-Hard-Metrics/Oracle-Quality Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>去劣篩選 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 去劣篩選</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $117.82（-0.20%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3,700 億美元（31.4 億股） &nbsp;·&nbsp; PE(TTM) 約 20x（前瞻約 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>七項硬指標過五項，未過的兩項是槓桿和利息覆蓋，都只差一點。ROE 31.6%、毛利率 58.7%、淨利率 22.1%、營收 +37.6%，四項為正說明生意本身沒壞。第五項經營現金流對淨利 2.78 倍，看著寬裕，把資本支出扣掉是 -2.34 倍，這一項是靠折舊撐出來的。有息負債/EBITDA 4.30 倍對門檻 3.0 倍，利息覆蓋 4.92 倍對門檻 5.0 倍，差的不是 0.08，是趨勢。</p></div><table class="dt"><caption>七條硬指標（去劣篩選）</caption><thead><tr><th>指標</th><th>公司數值</th><th>門檻</th><th>判定</th></tr></thead><tbody><tr><td>ROE</td><td>31.6%（終端口徑）。按 TTM EPS 5.87 乘 31.4 億股、權益 763 億反推為 24.1%（粗算）</td><td>≥15%</td><td>過</td></tr><tr><td>毛利率</td><td>58.7%（FY2027Q2，上季 60.0%）</td><td>≥40%</td><td>過</td></tr><tr><td>淨利率</td><td>22.1%（48.77 ÷ 220.89，上季 24.2%）</td><td>≥10%</td><td>過</td></tr><tr><td>營收增速</td><td>+37.6%（FY2027Q2，Q3 指引 36% 到 40%）</td><td>≥10%</td><td>過</td></tr><tr><td>營業現金流 / 稅後淨利</td><td>2.78 倍（TTM 營業現金流 512.8 ÷ TTM 淨利 184.3，淨利按 EPS 反推）。自由現金流口徑為 -2.34 倍</td><td>≥1.0</td><td>過（口徑需註明）</td></tr><tr><td>有息負債 / EBITDA</td><td>4.30 倍（總債務 1,878.5 億元，淨負債 1,531.2 億元）</td><td>≤3.0</td><td>不過</td></tr><tr><td>利息保障倍數</td><td>4.92 倍（按 EBITDA 437 億元反推，年利息約 88.8 億元）</td><td>≥5.0</td><td>不過</td></tr></tbody></table><div class="note">TTM 淨利 184.3 億元按 TTM EPS 5.87 乘 31.4 億股反推。EBITDA 437 億元按總債務 1,878.5 億元除 4.30 倍反推，與 EV-EBITDA 13.19 反推的 397 億元相差約 10%，本表採用前者。自由現金流 -431.7 億元、經營現金流 512.8 億元為公司披露口徑。</div><div class="section"><div class="section-title">通過五條：生意品質這一側全部合格</div><p class='txt'>ROE 31.6% 是終端口徑，分母要說明白。按市值 3,700 億除 PB 4.85 反推股東權益 763 億，TTM 淨利按 EPS 5.87 乘 31.4 億股是 184.3 億，這樣算出來的 ROE 是 24.1%（粗算），比終端的 31.6% 低 7.5 個百分點。差異來自權益口徑，期末與平均、庫存股與匯兌都算在裡面。正文引 31.6%，橫向比較時用 24% 到 32% 這個區間，兩條都高於 15% 的門檻。</p><p class='txt'>毛利率 58.7%，比上季度的 60.0% 再掉 1.3 個百分點，仍是門檻 40% 的 1.5 倍。淨利率 22.1%，按 48.77 億除 220.89 億算，比上季的 24.2% 掉 2.1 個百分點。營收 +37.6%，是這一輪加速裡最高的一次。四條裡三條在退，一條在進，方向的指向很清楚：用利潤率換規模。</p></div><div class="section"><div class="section-title">第五條要拆開看：2.78 倍與 -2.34 倍</div><p class='txt'>經營現金流除以淨利是 512.8 除以 184.3，等於 2.78 倍，過關。這個數字看起來很健康，原因是折舊攤銷大。把資本支出減掉：TTM 自由現金流 -431.7 億元，除以淨利 184.3 億元是 -2.34 倍。同一筆現金，兩個口徑，一個 2.78，一個 -2.34，差額 944.5 億元（粗算：512.8 加 431.7），全是資本支出。</p><p class='txt'>這就是重資產擴張期的財務特徵。損益表上折舊慢慢扣，現金流量表上設備一次性付。七條裡這一條用的是經營現金流，所以它過了。本報告照口徑判過，但在結論裡註明：換成自由現金流口徑，這一條直接不過，七條變成過四掛三。</p><p class='txt'>上一輪這一條不過，當時沒有可核對的經營現金流數字，只能按自由現金流為負判定。現在數字有了，口徑衝突擺到檯面上，比含糊過去強。</p></div><div class="section"><div class="section-title">掛的兩條同源：同一根鏈條的兩個切面</div><p class='txt'>有息負債/EBITDA 4.30 倍，門檻 3.0 倍。總債務 1,878.5 億，現金 347.4 億，淨負債 1,531.2 億。按 4.30 倍反推 EBITDA 約 437 億，用 EV-EBITDA 13.19 反推是 397 億，兩個數差 10%。本報告取 4.30 倍的口徑，因為它直接是債務與 EBITDA 的比值，中間不摻市值。</p><p class='txt'>利息保障倍數 4.92 倍，門檻 5.0 倍，差 0.08 倍。按 EBITDA 437 億反推，一年利息約 88.8 億，對 1,878.5 億債務是 4.7% 的平均票息（粗算）。這個數放在投資級裡偏高，說明新發的債票息不便宜。</p><p class='txt'>這兩條是一個問題的兩種說法：借錢建樓，樓還沒產生現金流。單季資本支出 308.3 億，淨負債一個季度增加約 211 億（對比 9 月末 1,320 億），4.30 倍不是終點。</p></div><div class="section"><div class="section-title">致命嗎：先看自由現金流，再看到期結構</div><p class='txt'>不致命，但緩衝很薄。4.92 倍覆蓋，只要不繼續惡化，債主不會敲門。真正決定生死的是兩件事：自由現金流什麼時候收窄，淨負債什麼時候見頂。</p><p class='txt'>公司的答案是 FY2027 下半年 FCF 約 -50 億，比 Q2 單季 -244.2 億大幅收窄，靠的是逾 1,100 億客戶預付款與供應商融資，可以對沖到 FY2029 之後。這個說法在邏輯上成立，在數字上沒有被驗證。按 Q2 的速度，下半年還要再流出 488 億。兩個數字差 438 億，這就是多空分歧的全部（粗算）。</p><p class='txt'>所以結論不是剔除，是放在觀察名單第一位。七條門檻是為「找一流公司」設計的，用在一家正在把資產負債表當融資工具的公司身上，會系統性低估，因為它把資本支出當成費用看。七條照打，結論下調一檔，再用信用分析補一層。</p></div><div class="section"><div class="section-title">這張表的用法：過線不等於能買</div><p class='txt'>七條全過是好公司的必要條件，不是買入條件。這五條過的裡面，毛利率、淨利率、ROE 都在往下走，只有營收增速在往上。掛掉的兩條不會因為股價跌而修復，只會在下一次發債或下一次評級的窗口裡被重新定價。</p><p class='txt'>翻案的路徑只有一條：自由現金流連續兩個季度改善，且資本支出從 308.3 億回落。做到，4.30 倍會自己往下走。做不到，第五條那個 2.78 倍也會跟著消失，因為折舊會追上來。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>七條過五條，掛的兩條是槓桿 4.30 倍與利息覆蓋 4.92 倍，都在門檻邊上。生意質量這一側沒有問題，問題在資產負債表。判定不剔除，優先級降到觀察。翻案指標只有一個，自由現金流連續兩個季度改善。若資本支出連續兩個季度超過 300 億而缺口沒有收窄，利息覆蓋會先崩，那時候就該剔除。 評級觀察，不建倉。三情景 70、130、190 美元，中性 130 美元。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

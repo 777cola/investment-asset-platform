@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行业研究（芒格视角） — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261225/5-四角色并行分析/英伟达-行业研究-芒格.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/5-四角色並行分析/輝達-四角色-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/5-Four-Role-Analysis/NVIDIA-Four Roles-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>行业研究（芒格视角） — 英伟达</h1>
+  <div class="subtitle">需求谁付钱，瓶颈在哪，周期走到哪一段</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $140.81（+4.36%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3.39 万亿美元（240.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.4x（前瞻约 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261225/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>结论先行：需求是真的，瓶颈也是真的，但买家结构在变差。上半场付钱的是云厂的经营现金流，下半场加进来的是靠融资的 neocloud。周期不会因为算力紧缺就不来，它只会先打在杠杆最高的那一层。</p></div><table class="dt"><caption>产业链议价权</caption><thead><tr><th>环节</th><th>代表公司</th><th>毛利率或价值量</th><th>议价权</th></tr></thead><tbody><tr><td>HBM</td><td>SK 海力士、美光、三星</td><td>美光 86.7%（FY27Q1）</td><td>极强，2027 产能售罄</td></tr><tr><td>先进封装</td><td>台积电 CoWoS</td><td>行业约 40% 至 50%（粗算）</td><td>强</td></tr><tr><td>晶圆代工</td><td>台积电</td><td>约 58%（公开口径粗算）</td><td>强</td></tr><tr><td>GPU 与系统</td><td>英伟达</td><td>74.8%（FY27Q3）</td><td>极强，靠 CUDA</td></tr><tr><td>云厂</td><td>微软、Meta、甲骨文</td><td>甲骨文 58.7%</td><td>客户方，议价权上升</td></tr><tr><td>算力租赁</td><td>CoreWeave</td><td>67.7%（2026Q3）</td><td>弱，受制上游与融资</td></tr></tbody></table><div class="note">英伟达、美光、甲骨文、CoreWeave 数据来自本批底稿。台积电与封装为公开口径粗算。</div><div class="section"><div class="section-title">需求端：三种买家，三种钱</div><p class='txt'>第一种是超大云厂，微软、Meta、亚马逊、谷歌、甲骨文，它们的资本开支来自广告、订阅和云收入，最扎实。第二种是 neocloud，CoreWeave 是代表，它 2026Q3 营收 36.61 亿、同比 +168%，backlog 1,325 亿，看上去订单充足，但总债务 662.2 亿、净负债 619.9 亿，利息覆盖为负，12 月 21 日被移出纳斯达克 100。第三种是主权 AI 和企业，预算受政治周期影响。英伟达 12 月 21 日与 SpaceX 合作的太空算力平台（Kyber Galaxy、DSX POD，2027 年发射）属于第四种，是期权，不是当期收入。</p></div><div class="section"><div class="section-title">供给端：瓶颈从 GPU 移到 HBM 和封装</div><p class='txt'>GPU 本身不是最紧的。最紧的是 HBM 和 CoWoS 先进封装。美光 12 月 17 日电话会说，2027 年 HBM 产能已全部售罄，价格和数量都已确定，HBM 市场 2027 年 TAM 接近 2,000 亿美元，供应紧张可能延续到 2028 年。这对英伟达是双面消息：一方面它拿到了 2027 年的料，另一方面它的成本被上游锁死，毛利率能不能守住 74.8% 取决于它能不能把涨价转给客户。芒格会记住一句话，上游越是卖方市场，中游的护城河就越要靠软件来撑。</p></div><div class="section"><div class="section-title">周期位置：从缺货定价走到产能锁定</div><p class='txt'>2026 年上半年的关键词是缺货，谁有货谁定价。现在的关键词是产能锁定，客户在抢 2027 年的份额，英伟达在用 5,180 亿承诺投资换取供应链和客户的确定性。这是周期中段的典型动作：订单排到明年，资本开支往上加，融资结构开始变复杂。芒格问周期走到哪，看的不是订单，是买家的资产负债表。超大云厂的现金流能撑，neocloud 的现金流撑不住，后者占英伟达应收 35% 里的多少，10-Q 没写。</p></div><div class="section"><div class="section-title">竞争格局：三类对手</div><p class='txt'>第一类是产品对手，AMD 的 MI 系列，参数能对上，生态对不上，威胁集中在推理侧和主权 AI 的性价比采购。第二类是商业模式对手，博通带着定制 ASIC 的阵营，谷歌 TPU、亚马逊 Trainium 都在这条路上，它们不卖通用 GPU，只服务自己的模型，切走的是英伟达最赚钱的那部分训练和推理订单。第三类是政策对手，华为昇腾在中国市场的替代，以及出口管制本身。三类里最能改变估值的是第二类，因为它动的是毛利率，不只是份额。芒格有句话说，宏观是我们必须接受的，微观才是我们能有所作为的。放在英伟达身上，接受的是算力增长的长期性，能作为的是分辨谁在赚钱、谁在借钱赚钱。10-Q 给了线索，两家客户占应收 35%。如果这两家里有 neocloud，下一轮周期的第一声断裂会出现在应收账款上，而不是订单上。还有一个外部变量。北美四大云厂 2026 年资本开支大幅上调，这是本年业绩翻倍的需求基础。2027 年如果四大云厂的资本开支增速从三位数降到两位数，营收增速会以更快的速度回落，因为收入确认高度依赖客户的采购节奏。行业的好年份通常也是估值的高点。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>芒格的答案是：这是一个真实的大行业，也是一个会出清的行业。需求不需要怀疑，需要怀疑的是付款方的质量。10-Q 没披露那两家客户的账龄结构，这本身就是个信息缺口。</p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/25</div>
+</body>
+</html>

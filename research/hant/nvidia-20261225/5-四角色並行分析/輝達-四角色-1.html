@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商業分析（段永平視角） — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/5-四角色并行分析/英伟达-商业分析-段永平.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/5-四角色並行分析/輝達-四角色-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/5-Four-Role-Analysis/NVIDIA-Four Roles-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>商業分析（段永平視角） — 輝達</h1>
+  <div class="subtitle">這門生意好不好，十年後還在不在</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>結論先行：這是一門看得懂的好生意，但報表把一部分風險搬到了表外。核心是把 GPU、NVLink 和 CUDA 打包成機櫃賣出去，收的是生態租金。FY2027Q3 營收 1,158.44 億美元，毛利率 74.8%。看不清的是 6,680 億美元承諾與擔保、只租不賣的新模式，以及 810 億美元應收。</p></div><table class="dt"><caption>商業分析要點</caption><thead><tr><th>維度</th><th>判斷</th><th>依據</th></tr></thead><tbody><tr><td>商業模式</td><td>系統級銷售</td><td>GPU 加 NVLink 加 CUDA，Q3 毛利率 74.8%</td></tr><tr><td>定價權</td><td>強</td><td>毛利率 74.8%，營業利益率 66.9%（粗算）</td></tr><tr><td>客戶集中</td><td>偏高</td><td>兩家客戶占應收 35%</td></tr><tr><td>新模式</td><td>只租不賣</td><td>12/10 眾議院書面證詞，保留系統所有權</td></tr><tr><td>十年確定性</td><td>中上</td><td>訓練側遷移成本高，推理側 ASIC 分流</td></tr></tbody></table><div class="note">資料來自 FY2027Q3 財報與 10-Q。</div><div class="section"><div class="section-title">一句話說清這門生意</div><p class='txt'>輝達賣的是 AI 訓練和推論用的整套運算系統。FY2027Q3 單季 1,158.44 億美元，同比 +103.2%，毛利 866.76 億，毛利率 74.8%。拆開來看是三層：GPU 是引擎，NVLink 和 Spectrum-X 是傳動和油路，CUDA 是只有它認的駕駛執照。客戶買的不是一張卡，是一個 72 顆 GPU 連在一起、跑幾週訓練不中斷的機櫃。這就是為什麼它的毛利率能站在 74.8%，而同樣做 GPU 的對手只能站在 50% 上下。</p></div><div class="section"><div class="section-title">客戶是誰，錢從哪來</div><p class='txt'>客戶分三類。第一類是超大雲廠，資本支出來自自己的營業現金流。第二類是 neocloud 和主權 AI，資金來自融資、政府預算和合資。第三類是企業與自動駕駛。按 10-Q 披露，兩家客戶占 810 億美元應收的 35%（約 284 億，粗算），集中度不低。12 月 10 日的書面證詞提到對區域雲服務商採用「端到端合規商業模式」，輝達保留系統所有權，只租不賣。這句話的意思是，有些收入不再是一次性賣斷，而是租約，回收期拉長，殘值風險留在自己表上。段永平會皺眉的地方就在這。</p></div><div class="section"><div class="section-title">十年後還在嗎</div><p class='txt'>算力需求十年後大概率還在，AI 訓練和推理的總量不會回到 2023 年之前。問題在於收過路費的是不是輝達。訓練側的遷移成本極高，CUDA 上堆了十幾年的庫和調優經驗，換平台等於把整個團隊重訓一遍。推理側不一樣，模型結構收斂之後，自研 ASIC 的性價比會追上來，博通是這條路的賣鏟人。所以十年尺度上它的份額會被切走一塊，但很難被清零。段永平的話說，生意是好生意，就是要接受十年後它可能沒有今天這麼賺錢。</p></div><div class="section"><div class="section-title">什麼價格才算便宜</div><p class='txt'>段永平買公司看的不是 PE，是「十年後能賺多少，現在付了多少」。輝達 TTM 淨利 2,262.6 億，3.39 萬億市值，靜態收益率 6.7%（粗算）。這個收益率對一家還在翻倍增長的公司不算高，也不算離譜。麻煩在分母：2,262.6 億裡有 674 億（粗算）還沒變成現金。他會把可分配現金按 1,588.6 億的營業現金流算，再打個折，得到的買入價比市場價低兩到三成。換算過來就是 110 美元上下，這也是他把 118 美元當成「可以開始看」而不是「必須買」的原因。換個算法，用自由現金流收益率 4.4% 對比十年期美債的無風險利率，這個價差不足以補償治理風險和週期風險。他寧可等，也不願意用 140 美元的價格去買一份自己還沒看懂的報表。還有一件容易被忽略的事：季度帳單和十年護城河不在同一張表上。用季度 PE 去估護城河，常常會低估也常常會高估。段永平的辦法是分開算，生意值多少用十年，價格貴不貴用一個季度。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>段永平不會在 140.81 美元買，也不會說它是壞生意。他會說：先看三年，等內控修好，等罰款落地，等 10-K 出來。好生意不需要搶，搶的通常不是好價格。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

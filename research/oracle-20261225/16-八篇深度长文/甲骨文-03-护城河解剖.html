@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>03 护城河解剖 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/16-八篇深度长文/甲骨文-03-护城河解剖.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/16-八篇深度長文/甲骨文-八篇長文-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/16-Eight-Long-Essays/Oracle-Eight Essays-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>03 护城河解剖 — 甲骨文</h1>
+  <div class="subtitle">护住的是存量，护不住的是增量</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>五个维度打分，切换成本 9 分，品牌 7 分，成本 5 分，网络 4 分，牌照 3 分，合计 28/50。护城河是真的，但它只护住了那 120.5 亿不增长的存量业务。6,380 亿的增量合同活在另一个世界，那里拼的是电、地、GPU 和融资成本，没有一条门槛站在甲骨文这边。</p></div><table class="dt"><caption>护城河拆解（10 分制）</caption><thead><tr><th>维度</th><th>评分</th><th>拆解</th></tr></thead><tbody><tr><td>切换成本</td><td>9/10</td><td>核心账务系统迁移两年，出错要重述，客户不敢赌。四十年未被攻破</td></tr><tr><td>品牌</td><td>7/10</td><td>企业数据库的代名词。云侧品牌弱于 AWS 与 Azure</td></tr><tr><td>成本</td><td>5/10</td><td>规模小于三家云厂，GPU、HBM、电力采购都没有折扣</td></tr><tr><td>网络效应</td><td>4/10</td><td>开发者生态有弱网络效应但在缩，OCI 一侧为零</td></tr><tr><td>牌照</td><td>3/10</td><td>无牌照壁垒，反受出口管制约束，11 月新规即为例</td></tr></tbody></table><div class="note">五维简单相加 9+7+5+4+3=28，未加权。评分依据为 FY2027Q2 财报、11 月商务部新规与上一轮同口径判断。</div><div class="section"><div class="section-title">切换成本这一条，值 9 分</div><p class='txt'>企业数据库是全世界最难换的软件。一套核心账务系统跑在甲骨文上，换供应商要两年，中间要做数据迁移、报表重写、审计确认。出一次错，代价是财务重述和审计意见，CFO 要为这件事负责。</p><p class='txt'>这种成本不写在合同里，写在客户的恐惧里。四十年没有一家公司攻破这条护城河，SAP 没有，微软没有，开源的 PostgreSQL 也没有。9 分不是夸张。</p><p class='txt'>但这条护城河挡住的是「离开」，不是「不续费」。本季这块业务同比 +0.7%（粗算），客户一个没走，也一个没多。护城河能守住存量，守不住增长。</p><p class='txt'>切换成本还有一个来源，是责任。数据库出错，审计会追问，董事会会追责，负责的人不会为了省几百万授权费去冒这个险。这种理性不作为，比技术壁垒更难打破。</p></div><div class="section"><div class="section-title">成本这一条，只有 5 分</div><p class='txt'>OCI 拼的是单位成本。同样的 GPU、同样的 HBM、同样的电，谁的采购单大、折旧摊得薄、电力合同便宜，谁就能报更低的价格。AWS、Azure、谷歌云三家在自己资本开支里建楼，成本线比甲骨文低。</p><p class='txt'>甲骨文要融资建，净负债 1,531.2 亿，平均票息 4.7%（粗算），一年利息 88.8 亿。微软建同样的楼用自己的钱，利息成本为零。同一场报价战，一方每季还在赚自由现金流，另一方每季亏 244.2 亿。</p><p class='txt'>成本这一条，长期决定谁能在价格战里活下来，甲骨文不占优势。</p><p class='txt'>这条护城河还有一个反面。客户的账都在这套系统里，迁移难，扩展也难。老客户上一个新模块，要重新谈价、重新做集成、重新培训，销售周期比新客户还长。护城河保护了存量，也锁住了增量。</p></div><div class="section"><div class="section-title">网络效应与牌照，两条弱项</div><p class='txt'>网络效应 4 分。数据库有开发者生态，用甲骨文 DBA 的人多，招人容易，这是弱网络效应。但这个生态在缩，新一代开发者学的是云原生数据库。OCI 这一侧没有网络效应，客户按小时比价，换一家没有成本。</p><p class='txt'>牌照 3 分，甚至是负分来源。甲骨文没有牌照壁垒，反而受出口管制约束。11 月商务部新规要求向服务中国大客户的海外数据中心供先进 AI 芯片须申请许可，公司从 RPO 里剔除部分合同，一个季度少了 260 亿。政策可以在一个季度里改写几百亿的合同，这种风险没有办法用护城河来对冲。</p><p class='txt'>这两条弱项还有一个共同点，都可以用钱补。成本高可以靠融资补，网络弱可以靠降价补。补得上，只是补得贵。</p></div><div class="section"><div class="section-title">护城河的方向：变窄</div><p class='txt'>五个维度里，只有切换成本还在原地。品牌每年被云厂侵蚀一点，成本永远追不上规模，网络效应在缩，牌照这条根本不存在。护城河整体是变窄的。</p><p class='txt'>更要紧的是，护城河保护的收入占比在下降。非 OCI 业务 120.5 亿，占 54.6%。一年之后如果 OCI 再涨一倍，护城河保护的那一半就变成三分之一。</p><p class='txt'>到那时候，这家公司的估值锚会彻底从软件换成基建。护城河还在，只是它护的东西越来越小了。</p><p class='txt'>补一句估值的对应关系。护城河保护的收入 120.5 亿，按软件给 20 倍，值 2,410 亿。剩下 6,380 亿合同按基建给 10 倍，值多少要看它能不能变成 EBITDA。两块加起来才是 3,700 亿市值的锚。任何一个倍数给错，结论会差很远。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>护城河 28/50，只护住 120.5 亿的存量。增量 6,380 亿活在另一个世界。观察，不建仓。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

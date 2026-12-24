@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>08 Decision framework — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/16-八篇深度长文/甲骨文-08-决策框架.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/16-八篇深度長文/甲骨文-八篇長文-8.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261225/16-Eight-Long-Essays/Oracle-Eight Essays-8.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>08 Decision framework — Oracle</h1>
+  <div class="subtitle">Six gates, 43 points, odds 0.25 to 1, position 0%</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $117.82 (-0.20%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 370 billion (3.14 billion shares) &nbsp;·&nbsp; PE(TTM) Around 20x (forward around 13.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261225/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>The decision has three layers. The first layer assesses the business: 43 points across six gates, 3 points higher than the previous round, with gains in orders and discipline and deductions in margin of safety. The second layer assesses price: three scenarios of USD 70, 130 and 190, a weighted expected value of USD 124, and odds of 0.25 to 1. The third layer assesses position size: four tiers of rules, currently 0%. All three layers point to the same action.</p></div><table class="dt"><caption>Three scenarios and odds</caption><thead><tr><th>Scenario</th><th>Assumptions</th><th>Target price</th><th>Relative to USD 117.82</th></tr></thead><tbody><tr><td>Pessimistic</td><td>Growth falls below 10%, large OCI orders delayed, rating downgraded, at 12x TTM EPS of 5.87</td><td>USD 70</td><td>-40.6%</td></tr><tr><td>Neutral</td><td>H2 FCF delivered at the guided -RMB 5 billion, net debt peaks, at 14.7x forward EPS of 8.86</td><td>USD 130</td><td>+10.3%</td></tr><tr><td>Optimistic</td><td>FY2028 FCF turns positive, RPO resumes sequential growth, at 21.4x forward EPS of 8.86</td><td>USD 190</td><td>+61.3%</td></tr></tbody></table><div class="note">Assign probabilities of 30%, 50% and 20%, for a weighted expected value of USD 124, +5.3% versus the current price. Forward EPS of USD 8.86 is derived as 117.82 ÷ 13.3.</div><div class="section"><div class="section-title">Layer one: Is the business worth a look</div><p class='txt'>Six gates: 43 points. Circle of competence 9, good business 7, moat 8, management 6, margin of safety 6, discipline 7. That is 3 points above the previous round's 40, with gains in order visibility and information completeness and deductions for the odds after the price run-up.</p><p class='txt'>A score of 43 means it deserves the top slot on the list, not that it is worth buying. A company scoring high and its stock making money are two different things.</p><p class='txt'>The case for looking is concrete: RPO of RMB 638 billion, up RMB 115 billion year on year, Q3 guidance of 36% to 40%, OCI +146%, gross margin 58.7%, operating margin 36.1%. These numbers rank in the upper-middle tier in both software and infrastructure.</p><p class='txt'>Beyond the six gates there is a simpler question: if you could buy only one AI-related company today, would you pick this one. The answer is no, because its cash flow is negative. The point of the question is to remind yourself that the score is for the business, while the money is your own.</p></div><div class="section"><div class="section-title">Second layer: is this price worth buying</div><p class='txt'>Market cap RMB 370 billion, net debt RMB 153.12 billion, enterprise value RMB 523.1 billion, EBITDA RMB 43.7 billion, 12x (rough). 20x TTM, 13.3x forward, 4.85x PB, 4.75x PS. Absolute valuation is not expensive; the payoff ratio is insufficient.</p><p class='txt'>Neutral 130 implies +10.3%, bear case 70 implies -40.6%, a 0.25-to-1 ratio. Weighted at 30%, 50%, 20%, expected value is USD 124, only +5.3%. Is that expected value worth bearing a 40% tail? The answer is no.</p><p class='txt'>The payoff ratio returns to 1-to-1 at USD 100, the midpoint of neutral 130 and bear case 70. That level is -15.1% from the current price. If the price does not get there, or the numbers do not improve, do not buy.</p><p class='txt'>Recheck the 12x figure. EV of RMB 523.1 billion against EBITDA of RMB 43.7 billion. If capex stops, EBITDA will not rise immediately, but interest will be saved first. Saving RMB 8.88 billion of interest a year is a 20% uplift to RMB 43.7 billion of EBITDA. This is the real leverage in this expansion round, and also the real risk.</p></div><div class="section"><div class="section-title">Layer three: how much to buy</div><p class='txt'>Four-tier rule. Currently 0%. If the stock falls below USD 100 with FCF guidance unchanged, initiate a 1% trial position. If FCF improves for two consecutive quarters, add to 2%. If both conditions are met and Debt/EBITDA begins to decline, cap at 3%.</p><p class='txt'>One hard veto: a downgrade to speculative grade means 0%, no position permitted. Rule in the other direction: above USD 150, no adding; forward 16.9x, and the risk-reward turns negative.</p><p class='txt'>Position size is not a measure of courage but of conviction. Declining to pay when you cannot understand the business is itself part of the decision.</p><p class='txt'>One more discipline point. The prior 12/13 opinion was to watch, with the stock at 97.18. Two weeks later it was 117.82, up 21.2%. If anyone regrets not buying during those two weeks, their discipline is being executed on emotion. This report's approach is to write the trigger conditions first and not change its mind because the price has risen.</p></div><div class="section"><div class="section-title">Trigger conditions and watch calendar</div><p class='txt'>Three trigger conditions: rating outlook stabilizes, free cash flow improves for two consecutive quarters, and Debt/EBITDA peaks and rolls over from 4.30x. None of the three is met this round.</p><p class='txt'>Watch calendar: January to February 2027 rating window, watch the outlook. Around March 2027, FY2027Q3 results, watch whether capex falls back from RMB 30.83 billion, whether FCF beats -RMB 10 billion, and whether RPO turns positive quarter on quarter. May to June 2027, annual report and FY2028 guidance, watch the capex plan and debt maturity structure.</p><p class='txt'>Each point has only one question to answer: act when the number arrives, wait when it does not.</p></div><div class="section"><div class="section-title">A one-sentence decision</div><p class='txt'>This company's orders are real, and so are its bills. The orders make it worth putting on the list; the bills mean you cannot buy it now. Price USD 117.82, odds 0.25 to 1, position 0%.</p><p class='txt'>When would we change our mind? At a price of USD 100, or after two consecutive quarters of free cash flow improvement. When would we walk away entirely? If any agency downgrades it to speculative grade.</p><p class='txt'>That is the complete framework; nothing more is needed.</p><p class='txt'>One final record. This report was written on 2026/12/25, using the 12/23 close of USD 117.82. Look again in three months: if these three numbers change, every judgment made today must be recalculated: capex, free cash flow, and sequential RPO growth. If the numbers do not change, the conclusion does not change.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Three-layer assessment: business 43 points, price 0.25 to 1, position 0%. Rating: Watch, no position. Triggers are fixed; the next checkpoint is Q3 capex and sequential RPO.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/25</div>
+</body>
+</html>

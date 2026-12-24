@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财务分析（巴菲特视角） — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/5-四角色并行分析/甲骨文-财务分析-巴菲特.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/5-四角色並行分析/甲骨文-四角色-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/5-Four-Role-Analysis/Oracle-Four Roles-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财务分析（巴菲特视角） — 甲骨文</h1>
+  <div class="subtitle">利润表是软件公司的，现金流量表是建筑公司的</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>巴菲特的读法是从现金流倒推利润的质量。FY2027Q2 净利 48.77 亿、经营利润 79.82 亿，看起来是台好机器。往下一层，单季资本开支 308.3 亿，自由现金流 -244.2 亿，TTM 自由现金流 -431.7 亿。再往下一层，总债务 1,878.5 亿，净负债 1,531.2 亿，Debt/EBITDA 4.30 倍，利息覆盖 4.92 倍。三张表说的是三家公司。</p></div><table class="dt"><caption>FY2027Q2 三张表的关键数字（财务分析页）</caption><thead><tr><th>项目</th><th>数值</th><th>口径说明</th></tr></thead><tbody><tr><td>营收</td><td>220.89 亿（+37.6%）</td><td>超市场预期 213.2 亿</td></tr><tr><td>毛利 / 毛利率</td><td>129.69 亿 / 58.7%</td><td>上季 60.0%，降 1.3 个百分点</td></tr><tr><td>经营利润 / 利润率</td><td>79.82 亿 / 36.1%</td><td>上季约 34.3%（按上一轮 193.45 亿反推）</td></tr><tr><td>净利 / 净利率</td><td>48.77 亿 / 22.1%</td><td>上季约 24.2%，经营利润率升而净利率降</td></tr><tr><td>资本开支</td><td>308.3 亿</td><td>市场预期 202 亿，超 52.6%</td></tr><tr><td>自由现金流</td><td>-244.2 亿</td><td>反推单季经营现金流 64.1 亿</td></tr><tr><td>总债务 / 净负债</td><td>1,878.5 亿 / 1,531.2 亿</td><td>9 月末分别为 1,691 亿与 1,320 亿</td></tr></tbody></table><div class="note">上季经营利润率与净利率按上一轮底稿的 34.27% 与 24.2% 推算。单季经营现金流 64.1 亿 = 308.3 - 244.2（反推）。</div><div class="section"><div class="section-title">经营利润率在升，净利率在降，差额去哪了</div><p class='txt'>这是本季报里最容易被忽略的一处。毛利率从 60.0% 降到 58.7%，经营利润率却从约 34.3% 升到 36.1%，说明费用率收得比毛利掉得快。按上一轮底稿的营收 193.45 亿与利润率反推，上季经营利润约 66.3 亿、净利约 46.8 亿，经营利润到净利之间漏掉 29.4%。这一季经营利润 79.82 亿、净利 48.77 亿，漏掉 38.9%。</p><p class='txt'>差额 11.6 亿（粗算），主要是利息和税。利息按年 88.8 亿算，一季大约 22 亿（粗算）。这是重资产化的账单，它不在毛利率里，也不在经营利润率里，藏在最后一层。利润表的漂亮都在上半段，代价都在下半段。</p></div><div class="section"><div class="section-title">现金流：一个季度花掉 308.3 亿</div><p class='txt'>TTM 经营现金流 512.8 亿，除以 TTM 净利 184.3 亿是 2.78 倍，看着宽裕。减掉 TTM 资本开支 944.5 亿（粗算：512.8 加 431.7），自由现金流是 -431.7 亿。同一笔现金，经营口径 2.78 倍，自由口径 -2.34 倍。差额全是折旧没算进去的东西，设备是付了现金的。</p><p class='txt'>这一季更极端。经营现金流反推 64.1 亿，资本开支 308.3 亿，缺口 244.2 亿。市场预期资本开支 202 亿，实际多了 106 亿。巴菲特的判断标准很直接，一家公司赚的钱不够花的钱，只能靠借，那它的利润就不是股东的利润，是债权人的。</p></div><div class="section"><div class="section-title">资产负债表：利息一年 88.8 亿，股息一年 62.8 亿</div><p class='txt'>总债务 1,878.5 亿，现金 347.4 亿，净负债 1,531.2 亿。按 4.30 倍反推 EBITDA 437 亿，按 4.92 倍覆盖反推年利息 88.8 亿，平均票息 4.7%（粗算）。净负债相当于市值的 41.4%，净债权益比 2.01 倍（1,531.2 除 763）。</p><p class='txt'>ROE 31.6% 里有多少是杠杆？权益 763 亿，净负债 1,531.2 亿，2 倍杠杆撑起来的回报率，去掉杠杆之后是两位数出头，仍然及格，但不再漂亮。同时公司照付 2.00 美元年息，一年 62.8 亿（粗算），股息率 1.70%。利息比股息多出 26 亿，顺序很清楚：债主先拿，股东后拿。</p></div><div class="section"><div class="section-title">股东回报的排序问题</div><p class='txt'>巴菲特不反对用债务买增长，他反对一边借一边分红。这两件事同时做，等于用债权人的钱维持股东的现金回报，把风险从股东转给债主，再从债主转回市场。</p><p class='txt'>他会给出一个简单的观察指标：自由现金流连续两个季度改善，同时资本开支从 308.3 亿回落，那时再看股东回报。在那之前，分红只是把估值撑住的一种手段。</p><p class='txt'>用他的尺子量价格也简单。TTM 自由现金流 -431.7 亿，除不出数，他不这么算。退一步用企业价值，5,231 亿对 EBITDA 437 亿是 12 倍，一家 45.4% 收入来自算力租赁的公司，12 倍不便宜也不贵。他要的折价来自不确定性，不是增长率。价格条件他会写成一句话：跌到 100 美元以下并且资本开支见顶，两件事同时发生，才愿意开始读年报细节。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>利润表好看，现金流表难看，资产负债表最难看。观察，不建仓，等资本开支见顶与自由现金流改善同时出现。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

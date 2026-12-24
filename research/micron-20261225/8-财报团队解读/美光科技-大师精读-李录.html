@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大师精读（李录）：把这张表放回十年里 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261225/8-财报团队解读/美光科技-大师精读-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/8-財報團隊解讀/美光科技-財報團隊解讀-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/8-Earnings-Team-Read/Micron Technology-Earnings Team-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>大师精读（李录）：把这张表放回十年里 — 美光科技</h1>
+  <div class="subtitle">读 FY2027Q1 财报</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $771.03（-0.37%，12/23 收盘） &nbsp;·&nbsp; 市值 约 8,713 亿美元（11.3 亿股） &nbsp;·&nbsp; PE(TTM) 约 7.0x（前瞻约 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261225/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>李录读财报的方式是把它放回十年，问这家公司在十年后还在不在那个位置上。美光这份财报给出的信息，指向一个十年维度上很确定的需求，和一个十年维度上很不确定的份额。他的问题只有一个：这个份额是稳的，还是暂时的。</p></div><div class="section"><div class="section-title">十年维度：带宽是 AI 的硬约束</div><p class='txt'>AI 的训练和推理都在往三个方向走：参数更多、上下文更长、并发更高。这三个方向都吃带宽，而带宽只有三种给法：HBM、GDDR、LPDDR。HBM 2027 年 TAM 接近 2,000 亿美元，同比三倍。这个数字不是预测，是客户已经下的订单拼出来的。</p><p class='txt'>李录会把这个数字放进十年里。如果 2027 年 2,000 亿，2030 年 4,000 亿，年复合 26%，那这个市场十年后的规模比现在 DRAM 整个市场都大。这个趋势的确定性很高，因为它由算力架构决定，不由某一家的产品决定。</p><p class='txt'>他会说，这种行业级的机会我见过几次，半导体制造一次，互联网一次，智能手机一次。共同点是需求侧没有争议，争议全部在供给侧谁能拿到份额。</p></div><div class="section"><div class="section-title">份额：美光的 20% 到 25% 守不守得住</div><p class='txt'>HBM 三家分，美光的份额大概在 20% 到 25%（粗算）。这个份额在 2024 年曾经掉到 15% 以下，因为 HBM3E 落后 SK海力士一年半。FY2026 追上来，2027 年产能售罄，份额回到两成以上。这段历史说明一件事：份额在这个行业里不是固定资产，是每年重新打一次的比赛。</p><p class='txt'>李录会追问技术代际。HBM4 的竞争在 2027 年开始，SK海力士在 HBM4 上和台积电合作做基础裸片，三星有自己的逻辑代工，美光的优势在 DRAM 工艺和封装。三家都在往定制化走，这意味着每一代的胜负都要重新打。</p><p class='txt'>他的结论会是：这门生意的十年需求我信，十年份额我不敢给高概率。愿意为这种确定性付的倍数，比台积电要低，比周期股的平均要高，大概在 8 到 10 倍。这个 8 到 10 倍，比我们中性用的 6 倍还高，但他不会在当前价格上用这个倍数，因为 6 倍和 8 倍之间差的是安全边际。</p></div><div class="section"><div class="section-title">中国市场：一个变量，不是一条出路</div><p class='txt'>长鑫存储还在爬 DDR5，HBM 还没有量产。长江存储在 NAND 上已经对全球价格形成了影响。李录会看这两家对美光的影响路径：不是抢 HBM 份额，是从通用 DRAM 和 NAND 这一端把价格往下压，让美光的高毛利结构里非 HBM 的部分先坏掉。</p><p class='txt'>他也知道这背后有地缘。美光是美国芯片法案的主要受益者，博伊西和纽约的厂都有补贴，同时它在中国有市场也有出口限制。这些因素在十年里会反复出现，但方向清楚：美光会被当作美国存储能力的战略资产，这一点在需求端给它一层保护，在成本端给它一重负担。</p><p class='txt'>他的判断是：长鑫和长江存储不会让美光死，会让它的周期更陡。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>李录读这份财报，看到的是一个十年确定、份额不确定的生意。需求侧我给 9 分，供给侧我给 5 分，两样加起来支持持有，不支持重仓。他对 2027 年的售罄评价很高，对 2030 年的份额评价很低。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

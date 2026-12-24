@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>07 风险清单：六种亏钱的方式，按概率排序 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261225/16-八篇深度长文/美光科技-07-风险清单.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/16-八篇深度長文/美光科技-八篇長文-7.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/16-Eight-Long-Essays/Micron Technology-Eight Essays-7.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>07 风险清单：六种亏钱的方式，按概率排序 — 美光科技</h1>
+  <div class="subtitle">8 篇系列之七</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $771.03（-0.37%，12/23 收盘） &nbsp;·&nbsp; 市值 约 8,713 亿美元（11.3 亿股） &nbsp;·&nbsp; PE(TTM) 约 7.0x（前瞻约 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261225/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>美光不会因为债务死掉，1,179 亿净现金摆在那里。它会因为六件事亏钱，按概率从高到低排：云厂 capex 下修、供给回归、HBM4 份额丢失、长协条款不利、资本开支失控、技术路线变更。前两件决定 2028 年，后四件决定 2030 年。</p></div><table class="dt"><caption>风险清单（概率与影响为判断）</caption><thead><tr><th>风险</th><th>概率</th><th>影响</th><th>可观测信号</th></tr></thead><tbody><tr><td>云厂 2028 年 capex 下修 30%</td><td>高</td><td>中性 980 下修至 700 以下</td><td>四大 capex 指引</td></tr><tr><td>2028 年供给回归，DRAM 合约价回落 40%</td><td>高</td><td>触发悲观 480</td><td>三家 capex 与设备订单</td></tr><tr><td>HBM4 份额掉到 15% 以下</td><td>中</td><td>长期估值中枢下移</td><td>HBM4 认证进度</td></tr><tr><td>长协条款不利（浮动价或可重谈）</td><td>中</td><td>2027 年利润打八折</td><td>Q2 财报披露</td></tr><tr><td>资本开支占 OCF 超 45%</td><td>中</td><td>FCF 909.8 亿掉到 700 亿以下</td><td>季度 capex</td></tr><tr><td>架构转向光电共封装或定制内存</td><td>低</td><td>认证护城河失效</td><td>GPU 厂架构路线</td></tr></tbody></table><div class="note">概率与影响为主观判断，用于排序，不构成概率预测。</div><div class="section"><div class="section-title">风险一：云厂 2028 年 capex 下修</div><p class='txt'>美光的高端产能只有五个买家：英伟达和四家北美云厂。2026 年这五家的资本开支大幅上调，是这轮需求唯一的来源。2027 年的量已经签了，价格也定了，所以风险不在 2027 年。风险在 2028 年，FY2028 只有一半锁定，另一半就悬在 2028 年 capex 指引上。</p><p class='txt'>AI 的趋势是真的，但资本开支的节奏从来不是线性的。2022 年云厂 capex 同比增速从 30% 掉到 5%，2023 年存储价格崩了。2028 年出现一次 30% 的下修，在历史规律里完全正常。这个风险的杀伤力在于它同时打击美光、英伟达、甲骨文，组合层面无法分散。</p></div><div class="section"><div class="section-title">风险二：供给回归</div><p class='txt'>2027 年 86.7% 的毛利率是一张公开的邀请函。三星的 DRAM 产能全球最大，它要把产能挪回来只需要一次董事会。SK海力士 2027 年产能卖完，它 2028 年的扩产决定也只需要一次董事会。长鑫在爬 DDR5，每扩一次产，通用 DRAM 的价格就多一个压力源。</p><p class='txt'>这个风险的观测指标是三家 2027 年的资本开支公告。美光 TTM 资本开支 385.3 亿，占经营现金流 29.7%，在历史低位。如果这个数字上到 45%，说明管理层在扩产，扩产会在 2028 到 2029 年变成供给。</p><p class='txt'>供给回归的杀伤力最大，因为它会把毛利率从 86.7% 打回 45% 甚至更低。巴菲特的算法里，45% 毛利率对应 EPS 53 美元，7 倍到 10 倍就是 371 到 530 美元。这就是悲观 480 的算术来源。</p></div><div class="section"><div class="section-title">风险三到五：份额、条款、资本开支</div><p class='txt'>HBM4 的份额风险是中期最关键的。2024 年美光在 HBM3E 上落后一年半，份额掉到 15% 以下，那一年它的毛利率不到两成。HBM4 的胜负在 2027 年，如果重演一次，2028 年之后的成长故事就没有了。</p><p class='txt'>长协条款风险是信息风险。公司说 2027 年 HBM 售罄、价格与数量都已确定，FY2027 剩余 80% 签约。如果签的是浮动价或者带重新谈判条款，那 2027 年的 1,269 亿净利就要打八折。这个风险无法观测，只能靠折价对冲，这就是中性用 6 倍而不是 8 倍的原因。</p><p class='txt'>资本开支风险是纪律风险。现在是 29.7%，历史上三家存储厂在周期顶的资本开支强度都在 40% 以上。如果 2027 年上到 45% 以上，FCF 909.8 亿要掉到 700 亿以下，所有者盈余 1,019 亿的算法要重算，8.6 倍变成 12 倍以上。</p></div><div class="section"><div class="section-title">风险六与一条不构成风险的</div><p class='txt'>技术路线风险的概率最低，影响最大。如果 2028 年之后 GPU 的内存方案转向光电共封装或者定制内存，HBM 的认证护城河会被绕开。这个风险的观测点是英伟达和云厂的架构白皮书，不是美光的财报。</p><p class='txt'>有一条经常被当作风险，实际不构成风险：债务。总债务 47.4 亿，现金 1,226.4 亿，净现金 1,179 亿，利息覆盖超过 100 倍。这家公司不会因为债务死掉，这在存储业历史上是第一次。所以风险清单里没有「破产」这一项。</p></div><div class="section"><div class="section-title">风险清单怎么用</div><p class='txt'>这张表不是用来预测的，是用来排序的。概率高影响大的两条（capex 下修、供给回归）都指向 480 美元，它们是同一个下行情景的两种触发方式。概率中等的四条（份额、条款、资本开支、技术）影响的是 2030 年，不影响 2027 年。</p><p class='txt'>一个实操原则：只盯前两条的信号。四大云厂的 2027 年 capex 指引，三家存储厂的 2027 年 capex 公告。这两个数字出来之前，其余的新闻都可以不看。它们出来之后，按决策框架的三条线执行，不要重新讨论。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>六种亏钱方式，前两种概率最高：云厂 2028 年 capex 下修、2028 年供给回归。两种都指向同一个价格：480 美元。后四种决定 2030 年的格局。没有「破产」这一项，因为净现金 1,179 亿。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

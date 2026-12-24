@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>风险评估（李录视角） — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261225/5-四角色并行分析/英伟达-风险评估-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/5-四角色並行分析/輝達-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/5-Four-Role-Analysis/NVIDIA-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>风险评估（李录视角） — 英伟达</h1>
+  <div class="subtitle">制度和法律的尾部，能不能定价</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $140.81（+4.36%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3.39 万亿美元（240.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.4x（前瞻约 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261225/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>结论先行：这家公司最大的风险不是技术，是制度和法律。技术风险可以用产品节奏验证，治理风险只能等文件。10-Q 已经把它写成白纸黑字：内控重大缺陷、披露控制无效、三路监管调查、罚款未计提。</p></div><table class="dt"><caption>风险敞口清单</caption><thead><tr><th>风险</th><th>已知事实</th><th>是否已计价</th></tr></thead><tbody><tr><td>内控缺陷</td><td>4 项重大缺陷，披露控制无效，整改无时间表</td><td>部分，折在 12 倍中性 PE</td></tr><tr><td>证券诉讼</td><td>2 起集体诉讼，至少 5 起派生诉讼</td><td>否</td></tr><tr><td>出口管制罚款</td><td>涉台湾出货，合理可能且可能重大，未计提</td><td>否</td></tr><tr><td>客户集中</td><td>两家客户占应收 810 亿的 35%</td><td>否</td></tr><tr><td>表外承诺</td><td>6,680 亿承诺与担保</td><td>部分</td></tr><tr><td>周期见顶</td><td>前瞻 EPS 14.2 基于 2027 资本开支增长</td><td>否</td></tr></tbody></table><div class="note">事实来自 10-Q（12/9）与 BRIEF 底稿。是否已计价为本报告判断。</div><div class="section"><div class="section-title">治理风险已经落地成文件</div><p class='txt'>10-Q 首次披露财务报告内部控制存在「重大缺陷」，四项：高层基调缺失、高管个人关系未申报、信息未有效传至财务、举报热线未及时升级。披露控制被判「无效」，PwC 已审，此前撤回的 2026 财年内控审计意见没有恢复，整改无时间表。时间线是 12 月 4 日公告延期，12 月 9 日下午 4 点 41 分压线提交，季度结束后第 45 天。11 月 11 日黄仁勋因违反《行为准则》《利益冲突政策》短暂辞职后复职。这些不是传言，是公司自己签字的文件。</p></div><div class="section"><div class="section-title">法律与出口管制的尾部</div><p class='txt'>SEC、DOJ、商务部及多个州级机构都在调查。2025 年 12 月北加州联邦大陪审团已发传票，涉 Megaspeed。两起证券集体诉讼加至少五起股东派生诉讼，其中一起在特拉华州衡平法院，针对董事会批准黄仁勋复职。出口管制方面，公司在审查对某一未具名客户的「特定受控产品交付」，涉及台湾出货，10-Q 写的是罚款「合理可能」且可能「重大」，并且没有计提。不计提意味着任何金额都会落在未来某一季的利润表上，这属于无法建模的尾部。</p></div><div class="section"><div class="section-title">估值风险：便宜的是共识盈利</div><p class='txt'>PE(TTM) 15.4 倍、前瞻 9.9 倍，看着便宜。分母是 14.2 美元的前瞻 EPS，来自市场共识，而共识假设 2027 年资本开支继续增长。如果罚款计提 100 亿美元，按 241.8 亿摊薄股本是每股 0.41 美元，约占前瞻 EPS 的 2.9%（粗算），可以承受。真正的尾部是重述，一旦收入确认被重新表述，EPS 和 PE 同时失效。李录的纪律是：这类风险只能用仓位和价格处理，不能用乐观假设处理。</p></div><div class="section"><div class="section-title">三个可以量化的触发点</div><p class='txt'>第一个是罚款计提。10-Q 写明未计提，任何金额都会落在某一季。按 241.8 亿摊薄股本，每 100 亿美元对应 EPS 0.41 美元，约占前瞻 EPS 14.2 美元的 2.9%（粗算）。第二个是内控意见，2027 年 2 月的 10-K 如果 PwC 仍给否定意见，说明整改没有实质进展。第三个是现金转化，经营现金流除以净利跌破 0.6，说明应收继续膨胀，利润的成色要重估。三个触发点里，第二个最贵，它影响的是整个估值倍数。除此之外还有两个软信号。一是 10-Q 的提交时间，这次压在第 45 天，下次如果提前，说明内控流程在收紧。二是管理层口径，12 月 21 日年终信里用了「我让你们失望了」，承认问题的存在，这比一味强调业务强劲更值得记一笔。12 月 10 日的书面证词把「只租不卖」讲成合规模式，措辞变了，风险没有变。最后要说清哪些风险能靠分散化消除。客户集中和周期可以靠降低仓位、搭配其他资产对冲。内控与罚款不能，它影响的是整家公司的估值倍数，属于系统性折价。两类叠加时，正确的应对不是清仓，而是承认自己给不出准确倍数，把仓位压到能睡着的水平。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>结论：风险不在需求，在信任。持有仓位的前提是仓位小到即使明天出现一份重述公告也不影响组合，这条纪律比任何目标价都重要。</p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/25</div>
+</body>
+</html>

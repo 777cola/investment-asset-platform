@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>组合管理 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/14-组合管理建议/甲骨文-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/14-組合管理建議/甲骨文-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/14-Portfolio-Action/Oracle-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>组合管理 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 组合管理</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>现在不是买不买的问题，是买多少的问题，答案是 0%。117.82 美元对应中性 130 只有 10.3% 空间，悲观 70 是 -40.6%，赔率 0.25 比 1。三条触发条件（评级展望回稳、自由现金流转正、Debt/EBITDA 见顶）一条都没中。仓位规则写成四档：现在 0%，跌到 100 以下试仓 1%，FCF 连续两个季度改善加到 2%，两条都中上限 3%。评级下调至投机级是硬否决。</p></div><table class="dt"><caption>仓位建议（分情景）</caption><thead><tr><th>情景</th><th>仓位</th><th>理由</th></tr></thead><tbody><tr><td>当前 117.82 美元</td><td>0%</td><td>赔率 0.25 比 1，三条触发条件零中</td></tr><tr><td>跌到 100 美元以下且 FCF 指引不变</td><td>1%（试仓）</td><td>中性 130 与悲观 70 的中点，赔率回到 1 比 1</td></tr><tr><td>FCF 连续两个季度改善</td><td>2%</td><td>信用风险开始出清，论文第一条硬证据</td></tr><tr><td>两条都中，且 Debt/EBITDA 开始回落</td><td>3% 上限</td><td>需同时看到杠杆见顶，缺一条不加</td></tr><tr><td>评级下调至投机级</td><td>0%，禁止</td><td>硬否决，不看价格</td></tr><tr><td>价格升到 150 美元以上</td><td>不加，考虑减</td><td>前瞻 16.9 倍，赔率转为负</td></tr></tbody></table><div class="note">仓位为组合市值占比，上限指单一个股上限。前瞻 16.9 倍 = 150 ÷ 8.86（粗算，前瞻 EPS 8.86 按 117.82 ÷ 13.3 反推）。</div><table class="dt"><caption>与其他持仓的相关性</caption><thead><tr><th>相关资产</th><th>相关性</th><th>说明</th></tr></thead><tbody><tr><td>AI 算力链（英伟达、美光、CoreWeave）</td><td>高，同向</td><td>共用 AI 资本开支周期，同为利率敏感的长久期资产</td></tr><tr><td>利率与投资级信用利差</td><td>负相关</td><td>净负债 1,531.2 亿，利息一年 88.8 亿，融资成本上行直接压净利</td></tr><tr><td>大型云厂（微软、亚马逊）</td><td>中，可替代</td><td>同一订单池，同一算力价格战</td></tr><tr><td>公用事业与基建</td><td>低，形似神不似</td><td>资产负债表像公用事业，估值与增长不像</td></tr></tbody></table><div class="note">相关性为定性判断，未做历史收益回归。若组合已持有 AI 算力链超 10%，本标的仓位上限应从 3% 降到 2%。</div><div class="section"><div class="section-title">现在为什么是 0%</div><p class='txt'>三个数字决定 0%。第一，赔率，上行 10.3%、下行 40.6%，0.25 比 1。第二，触发条件，评级展望回稳、自由现金流转正、Debt/EBITDA 见顶，三条零中。第三，仓位与确定性要匹配，一家单季自由现金流 -244.2 亿、净负债 1,531.2 亿的公司，任何仓位都要有能力承受 40% 的回撤。</p><p class='txt'>0% 不是看空。它是「看不清楚的时候不付钱」。上一轮报告 12/13 也是 0%，这个决定在两个星期里没有变，中间股价涨了 21.2%（粗算）。</p><p class='txt'>顺便说一句，0% 的另一个好处是免费期权。不持仓也在观察名单里，任何一条触发条件成立都能立刻建仓，不需要先亏一笔才有资格。</p></div><div class="section"><div class="section-title">加仓的三个价位与条件</div><p class='txt'>第一档 100 美元，仓位 1%。这个价位是中性 130 与悲观 70 的中点，赔率刚好回到 1 比 1。条件是 FCF 指引不能变差，如果价格跌到 100 是因为公司把 FCF 指引从 -50 亿改成 -200 亿，那不是便宜，是论文破了。</p><p class='txt'>第二档，FCF 连续两个季度改善，仓位加到 2%。不看价格看数字，这是论文第一条硬证据。第三档，前两条都中且 Debt/EBITDA 开始回落，上限 3%。三条不同时满足，不加。</p></div><div class="section"><div class="section-title">减仓与止损</div><p class='txt'>减仓的价位是 150 美元以上，按前瞻 EPS 8.86 是 16.9 倍（粗算），届时上行到乐观 190 只剩 26.7%，赔率转为负。另一个减仓条件是 Debt/EBITDA 破 5 倍，那时候不是价格问题，是资产质量问题。</p><p class='txt'>止损只有一条，跌破 52 周低点 92.27 且 RPO 环比再降，两条同时成立就退出。单独跌破 92.27 不构成止损理由，因为价格信号在信用故事里会失约。</p></div><div class="section"><div class="section-title">相关性与组合里的位置</div><p class='txt'>甲骨文和 AI 算力链同向。英伟达、美光、CoreWeave 三家在这轮 12 月 15 日到 17 日的上涨里同步反弹，说明资金把它们当成一个篮子。如果组合已经持有 AI 链超过 10%，本标的的仓位上限要从 3% 降到 2%。</p><p class='txt'>和利率负相关。净负债 1,531.2 亿，平均票息 4.7%（粗算），再融资 500 亿、成本上 100 个基点就是 5 亿一年。利率每上一个台阶，4.92 倍的利息覆盖就薄一层。</p><p class='txt'>和公用事业形似神不似。资产负债表像公用事业，估值给的是软件股的 20 倍，增长靠的是算力订单。这个组合在利率下行期会占便宜，在利率上行期会两头挨打。</p></div><div class="section"><div class="section-title">再平衡纪律</div><p class='txt'>每个月末检查一次两件事：三条触发条件中了几条，赔率是否回到 1 比 1。中了就按档位加，没中就维持 0%。任何一次加仓都要写下理由和证伪条件，写在持仓备注里，不写在脑子里。</p><p class='txt'>这个纪律听起来慢，但它挡掉的是 11 月那种从 250.25 跌到 92.27 的 -63.1% 回撤（粗算）。慢比套牢快。</p><p class='txt'>检查的时点固定在财报后一周与每个月末，避免在盘中做决定。盘中做的决定，一半是情绪。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>仓位 0%，评级观察。四档仓位规则写死，1%、2%、3%，触发条件明确。硬否决一条，评级下调至投机级即出局。价格跌到 100 以下且指引不变，开始试仓。 评级观察，不建仓。 六关 43 分。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大师精读（巴菲特）：所有者盈余怎么算 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261225/8-财报团队解读/美光科技-大师精读-巴菲特.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/8-財報團隊解讀/美光科技-財報團隊解讀-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/8-Earnings-Team-Read/Micron Technology-Earnings Team-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>大师精读（巴菲特）：所有者盈余怎么算 — 美光科技</h1>
+  <div class="subtitle">读 FY2027Q1 财报</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $771.03（-0.37%，12/23 收盘） &nbsp;·&nbsp; 市值 约 8,713 亿美元（11.3 亿股） &nbsp;·&nbsp; PE(TTM) 约 7.0x（前瞻约 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261225/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>巴菲特读财报的顺序和多数人相反：先看资产负债表，再看现金流量表，最后才看利润表。按这个顺序读美光，结论会从「7 倍 PE 很便宜」变成一个更冷静的数字：所有者盈余 1,019 亿，对应 8.6 倍。</p></div><table class="dt"><caption>巴菲特式所有者盈余（粗算）</caption><thead><tr><th>项目</th><th>金额</th><th>口径</th></tr></thead><tbody><tr><td>经营现金流</td><td>1,295.1 亿</td><td>TTM</td></tr><tr><td>资本开支</td><td>385.3 亿</td><td>反推</td></tr><tr><td>维持性资本开支</td><td>250 亿</td><td>按 65% 粗算</td></tr><tr><td>所有者盈余</td><td>1,019 亿</td><td>经营现金流减维持性开支</td></tr><tr><td>市值／所有者盈余</td><td>8.6 倍</td><td>8,713 ÷ 1,019</td></tr></tbody></table><div class="note">维持性开支比例为粗算，公司未单独披露。</div><div class="section"><div class="section-title">先看资产表：这张表在存储业里是异类</div><p class='txt'>现金及投资 1,226.4 亿，总债务 47.4 亿，净现金 1,179 亿。市值 8,713 亿，扣掉净现金剩 7,534 亿，这是你为这门生意真正付的钱。对应 1,269.4 亿的 TTM 净利，是 5.9 倍。对应 1,019 亿的所有者盈余，是 7.4 倍。</p><p class='txt'>他会注意到一件事：这张表是过去十二个月造出来的。按 PB 4.75 倍反推，期末净资产 1,834 亿，现金占 67%。也就是说这家公司现在的资产里，三分之二是它在最高点赚的现金，还没被下一轮资本开支花掉。存储业的现金在行业里本来就不是股东的，是下一个产能的预算。</p><p class='txt'>他会把 2018 到 2019 财年那张表找出来对照。那一年也有大量现金，也有回购，随后资本开支上修，两年后净利从 141 亿掉到 27 亿。历史不会重复，但存储业的资本开支规律会。</p></div><div class="section"><div class="section-title">再看现金流：385 亿的资本开支是低还是高</div><p class='txt'>经营现金流 1,295.1 亿，资本开支 385.3 亿，自由现金流 909.8 亿，FCF 收益率 10.4%。单看这个数字，美光在 8,713 亿市值上提供 10.4% 的自由现金流收益率，这在标普 500 里能排进前十。这是估值最有力的多头论据。</p><p class='txt'>巴菲特会追问一个数字：这 385 亿里，多少是维持现有产能必须花的，多少是扩张。公司没有披露。按行业惯例，维持性开支大概是资本开支的六到七成，取 65% 得到 250 亿，所有者盈余 1,019 亿（粗算）。这个数字比净利 1,269.4 亿低 20%，比 FCF 909.8 亿高 12%。</p><p class='txt'>他会说，所有者盈余才是能装进口袋的钱。1,019 亿对应 8.6 倍，比 7 倍 PE 贵，比 4.75 倍 PB 的含义好。三个数字，他选中间那个。</p></div><div class="section"><div class="section-title">最后才看利润表：他会把 86.7% 打掉多少</div><p class='txt'>86.7% 的毛利率，他不会接受作为常态假设。1980 年以来存储业的长期毛利率中枢大概 30% 出头（粗算），最好的年份 55% 到 60%，最差的年份是负的。这一轮 86.7% 比历史最好的年份还高 28 个点，高的原因只有一个：HBM 供不应求。</p><p class='txt'>他会做一件很朴素的事：把毛利率打回 45%，营收按 1,831.6 亿的 TTM 算，毛利 824 亿，扣掉费用和税，净利大概 600 亿，EPS 约 53 美元。按 7 倍算 371 美元，按 10 倍算 530 美元。这就是悲观情景 480 美元的算术来源（粗算）。</p><p class='txt'>他没有否定 2027 年。他否定的是用 2027 年给 2030 年定价。所以他的动作是不卖也不买。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>巴菲特读这份财报，得出三个数：净现金口径的市盈率 5.9 倍，所有者盈余口径 8.6 倍，正常化毛利率口径 480 美元的下限。他喜欢这张资产表，尊重这门生意的现金创造能力，不接受 771 美元这个价格里的假设。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

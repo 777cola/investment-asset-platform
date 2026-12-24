@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>認知重置：三個關於 CoreWeave 的成見 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/16-八篇深度长文/CoreWeave-01-认知重置.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/16-八篇深度長文/CoreWeave-八篇長文-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/16-Eight-Long-Essays/CoreWeave-Eight Essays-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>認知重置：三個關於 CoreWeave 的成見 — CoreWeave</h1>
+  <div class="subtitle">營收翻倍、跌了六成、訂單千億，三句話都只對一半</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>關於 CoreWeave 有三個流行的成見：營收翻倍就是好公司，跌了六成就便宜，backlog 就是未來的現金。三個成見在同一個地方出錯，把損益表的上半部分當成了整張報表。認知重置要從另外兩張表開始。</p></div><div class="section"><div class="section-title">成見一：營收 +168%，所以是好公司</div><p class='txt'>36.61億美元的單季營收，同比 +168%，環比 +42%，確實漂亮。同一家公司過去十二個月花掉 276.2億美元買設備，營業現金流只有 72.0億美元，淨負債 619.9億美元，淨資產 40.4億美元。它用 40億股東權益撐著 662.2億美元債務和 1.7GW 機器。這不是一門好生意，是一門正在建設的生意。</p><p class='txt'>蓋工廠的年代裡，最缺的往往不是訂單，是錢。CoreWeave 的錢來自三處：客戶預付款，未來三個月要收 90億美元，與合約匹配的 DDTL，覆蓋相關資本開支的 70% 至 100%，股本，一年增了 45.7%。每一處都要還。股東是最後還的那一個。</p><p class='txt'>所以營收增速不能用來判斷好壞，只能用來判斷需求。需求是真的，好壞是另一回事。這兩件事在過去兩年被混在一起，是市場給它 7 倍以上 EV/營收的全部理由。</p></div><div class="section"><div class="section-title">成見二：跌了 59.7%，所以便宜</div><p class='txt'>股價 55.74美元，52 週高 138.25美元，回撤 59.7%。看估值：EV 940.5億美元，EV/2026E 營收 7.15倍，PB 7.67倍，EV-EBITDA 18.03倍。拿甲骨文做對照，同口徑 EV/營收 6.72倍，ROE 31.6%，利息覆蓋 4.92 倍。跌了六成之後，它還是比甲骨文貴 6%。</p><p class='txt'>便宜的定義不是「比最高點低」，是「價格低於價值」。它的價值要看 2028 年的盈利，2028 年還沒到。所以現在沒有「便宜」這個判斷，只有「賭不賭它撐到 2028 年」這個選擇。</p><p class='txt'>還有一個細節值得記住：12/14 跌到 39.55美元那天，比中性目標 48美元還低 18%。那時候我們給的是迴避。七天後漲到 55.74美元，比中性目標高 16%，我們還是迴避。同一個評級，兩種賠率，中間只隔了一個 43億美元貸款的消息。</p></div><div class="section"><div class="section-title">成見三：在手訂單 1,325 億元，等於未來的現金</div><p class='txt'>backlog 是真的，合約也是真的。但這 1,325億美元需要用資本開支去交付：其中約 430億預計兩年內確認，剩下的在後面。按 2026 年營收指引中值 131.5億 與資本開支 276.2億 算，每 1 美元營收背後要投 2.1 美元設備（粗算）。backlog 越大，需要的融資越多，股東攤得越薄。</p><p class='txt'>更要緊的是這批合約的信用品質。2027 年之前超過 75% 的承諾資本開支與投資級及企業客戶相關，剩下四分之一與 AI 實驗室和 AI 原生公司相關。四分之一裡最大的兩家是 OpenAI 和 Anthropic，它們付錢的錢來自融資。backlog 不是國債，是公司債，而且是集中在少數幾家公司的公司債。</p><p class='txt'>把 backlog 當成現金，會得出一個錯誤結論：它已經贏了。把它當成「需要花錢才能兌現的收入」，會得出另一個結論：它還得再贏兩次，一次是交付，一次是續約。</p></div><div class="section"><div class="section-title">重置之後，只剩三個問題</div><p class='txt'>問題一，自由現金流什麼時候轉正，靠什麼轉正。老機組續約漲價是一個答案（2027 年 13 萬張 GPU 到期，公司說能多出接近 40 億美元年化收入），但那是 2027 年的事，不是已經發生的事。</p><p class='txt'>問題二，如果融資窗口關上，它能撐多久。流動比率 0.44，2026 年 6 月底現金加未動用額度 156 億美元，2027 年底前到期債務 106 億美元，利息一年約 26 億。短期夠用，中期要靠再融資。</p><p class='txt'>問題三，股東在這 662.2 億美元債務裡還剩多少。淨資產 40.4 億美元，市值 310 億，PB 7.67 倍。市場給股東權益的定價，是帳面價值的 7.67 倍，而這份帳面價值還在被虧損侵蝕。</p><p class='txt'>這三個問題一個都不在損益表上。所以這份報告從頭到尾讀的都是另外兩張表。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>三個成見都錯在同一個地方：把需求當生意，把跌幅當估值，把訂單當現金。重置之後，問題只剩三個，都在資產負債表和現金流量表上。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

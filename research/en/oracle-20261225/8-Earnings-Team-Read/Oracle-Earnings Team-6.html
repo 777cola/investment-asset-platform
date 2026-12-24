@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edited and polished version — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/8-财报团队解读/甲骨文-编辑润色版.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/8-財報團隊解讀/甲骨文-財報團隊解讀-6.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261225/8-Earnings-Team-Read/Oracle-Earnings Team-6.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Edited and polished version — Oracle</h1>
+  <div class="subtitle">Ready-to-publish final draft</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $117.82 (-0.20%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 370 billion (3.14 billion shares) &nbsp;·&nbsp; PE(TTM) Around 20x (forward around 13.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261225/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Lead-in</h3><p class='txt'>Oracle's earnings report: the top half looks good, the bottom half is where the accounting shows. The top half: revenue of USD 22.089 billion, up 37.6% year over year; OCI revenue of USD 10.04 billion, up 146% year over year; Q3 guidance of 36% to 40%. The bottom half: capital expenditure of USD 30.83 billion, quarterly free cash flow of -USD 24.42 billion, and net debt of USD 153.12 billion. The market bought the top half first, with the stock up 21.7% over three trading sessions. This report is about the bottom half.</p><p class='txt'>It is neither a bearish report nor a bullish one; it is a report that does the math.</p></div><div class="section"><div class="section-title">Three numbers worth putting on the same line</div><p class='txt'>The first is +37.6%, this quarter's revenue growth rate, the highest in seven quarters. The second is -RMB 24.42 billion, this quarter's free cash flow. The third is RMB 153.12 billion, net debt. Put these three numbers on one line and anyone who has run a business will frown: in its fastest-growing quarter, a company is bleeding the most cash and carrying the heaviest debt.</p><p class='txt'>This is not an accounting issue; it is a business-model issue. It is using the most expensive money of the moment to buy revenue three years out.</p></div><div class="section"><div class="section-title">Bulls look at the contracts, bears look at the bills</div><p class='txt'>The bulls have a point. RPO of RMB 638.0 billion, up RMB 115.0 billion year over year, with RMB 42.0 billion in new signings this quarter and customers naming Google and Meta. 15% of contracts convert to revenue within 12 months, 39% within 13 to 36 months. That money is real and coming. The database business has gone four decades undefeated, and the non-OCI business at RMB 12.05 billion is the ballast.</p><p class='txt'>The bears have a point too. Quarterly capex of RMB 30.83 billion, above the consensus of 52.6%, and free cash flow of -RMB 24.42 billion. Total debt of RMB 187.85 billion, net debt of RMB 153.12 billion, Debt/EBITDA of 4.30x, interest coverage of 4.92x, and annual interest of RMB 8.88 billion, more than the annual dividend of RMB 6.28 billion. RPO also fell RMB 26.0 billion quarter over quarter, implying at least RMB 45.9 billion must be explained by new-rule exclusions (rough calculation, lower bound).</p></div><div class="section"><div class="section-title">One overlooked number: 0.7%</div><p class='txt'>Strip out OCI and the remaining businesses post RMB 12.05 billion, up only 0.7% year on year (rough calculation). That means 99% of the +37.6% revenue increase comes from compute leasing. The old business is not growing, and the new business consumes capital — this is the single most important point in this report.</p><p class='txt'>Because it determines the valuation anchor. The market's 20x TTM is a software-company multiple. If half of revenue comes from compute leasing, the valuation should be that of infrastructure. The gap between the two anchors is a factor of two.</p></div><div class="section"><div class="section-title">A bet that can be validated next quarter</div><p class='txt'>If Q3 capex falls below RMB 22 billion while revenue growth stays above 36%, that means these buildings are being built cheaper than expected, and we will upgrade from Watch to Pilot Position at a 2% position size. If Q3 capex is still above RMB 30 billion, the probability of the bear case rises from 30% to 40%, the bull case falls from 20% to 10%, and expected value drops from USD 124 to USD 112 (rough calculation).</p><p class='txt'>Neither outcome requires forecasting AI demand; both require watching a single number. That is why we are willing to wait. The cost of waiting is possibly missing a 20% rebound; the cost of not waiting is possibly absorbing a 40% drawdown. We choose the former.</p></div><div class="section"><div class="section-title">How we see it</div><p class='txt'>Rating watch, no position, position 0%. Six-gate score 43, three scenarios USD 70, 130, 190; neutral USD 130 implies +10.3% versus the current price, bear case USD 70 implies -40.6%, payoff ratio 0.25 to 1. Weighted at 30%, 50%, 20%, expected value is USD 124, only +5.3%.</p><p class='txt'>If either of two conditions is met, upgrade to a trial position with a 2% position cap: free cash flow improves for two consecutive quarters, or the price returns to USD 100 with H2 guidance unchanged. One veto: if any rating agency downgrades it to speculative grade, walk away regardless of price.</p><p class='txt'>The most honest line in this earnings report is the company's own: H2 FY2027 free cash flow of about -RMB 5 billion. Q2 was -RMB 24.42 billion; moving to -RMB 5 billion within two quarters implies an improvement of RMB 21.9 billion per quarter (rough calculation). We choose to wait for this number to be verified rather than pre-computing it on the company's behalf.</p><p class='txt'>One more thing in this report is worth remembering. Management voluntarily wrote its ugliest number into guidance: H2 free cash flow of about -RMB 5 billion. Few companies are willing to put bad news into guidance, and that earns it a point. A point earned is still a point earned, but the number has to be delivered to count.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>The orders are real, and so are the bills. Wait for the bottom half of the table to give the answer, then look at what the top half of the table is worth.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/25</div>
+</body>
+</html>

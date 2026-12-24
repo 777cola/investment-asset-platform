@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四大師研究 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/4-四大师深度研究/CoreWeave-四大师研究.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/4-四大師深度研究/CoreWeave-四大師研究-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/4-Four-Masters/CoreWeave-Four Masters-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>四大師研究 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 四大師研究</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>四位大師的結論罕見地一致，理由各不相同。段永平承認它漲價、承認訂單，但不認這是能力圈裡的生意。巴菲特用 owner earnings 一算，資本支出 276.2億美元，自由現金流 -204.2億，直接劃掉。芒格反過來問「怎麼才會永久損失本金」，三條路每條都通。李錄承認 AI 算力是文明級投資，然後指出價值被上游的輝達和美光拿走了。四票全否。三情景 18、48、90美元，機率加權 45.9美元，低於現價 55.74美元。</p></div><table class="dt"><caption>三情景估值（EV/2026E 營收倍數法）</caption><thead><tr><th>情境</th><th>核心假設</th><th>目標價</th><th>相對於當前 55.74美元</th></tr></thead><tbody><tr><td>悲觀</td><td>融資窗口收緊，新 DDTL 定價升至 SOFR 加 500 個基點以上，2027 年續約價低於當前，估值給到 EV/2026E 營收 5.6 倍</td><td>18美元（市值 100億美元）</td><td>-67.7%</td></tr><tr><td>中性</td><td>43億美元投資級貸款落地壓低成本，Q4 營收落在指引區間，估值回到甲骨文那一檔 6.8 倍</td><td>48美元（市值 267億美元）</td><td>-13.9%</td></tr><tr><td>樂觀</td><td>2028 年上半年調整後淨利轉正提前，2027 年 13 萬張 GPU 按當前價續約，新貸款降到 SOFR 加 225 個基點</td><td>90美元（市值 500億美元）</td><td>+61.5%</td></tr></tbody></table><div class="note">2026 年營收採用公司指引 130 至 133 億美元中值 131.5 億。目標價 =（目標 EV − 淨負債 619.9 億 − 其他 10.6 億）÷ 5.5613 億股。中性 48 美元對應 EV 897.5 億、EV/營收 6.83 倍。公司未給 2027 年營收指引，本表不用 2027 年數字</div><div class="section"><div class="section-title">段永平：漲價是真的，生意模式不是好生意</div><p class='txt'>段永平看生意先問兩件事：這門生意憑什麼賺錢，十年後它還在不在。CoreWeave 在前半個問題上給得出答案。7 月全線漲價約 25%，季末再漲 10%，第四季還在漲，H100 這種老卡第三季價格環比漲 30% 至 50%，比最初合約價還高。能對微軟、OpenAI、Meta 漲價，說明它手裡有稀缺的東西。毛利率 67.7%，也確實是好生意的樣子。</p><p class='txt'>後半個問題上它就露底了。這門生意是「借別人的錢，買會折舊的機器，按四到五年的合約租出去」。GPU 按六年折舊，合約到期時機器只剩殘值，要活下去就得再融一筆錢買下一批。它賺的不是複購，是利差和期限錯配。段永平說過，好的生意模式是「長時間裡能持續賺錢，而且不太需要追加很多錢」。這家公司反向符合：賺錢要等 2028 年，追加的錢一年 276.2億美元。</p><p class='txt'>還有一層他一定會提：客戶。前三大客戶占 2026Q2 營收 72%，微軟一家 2025 年占 67%。顧客離不開的是輝達的卡，不是 CoreWeave 的服務。段永平的話翻成大白話：漲價能看懂，十年後的資產負債表看不懂，那就不在能力圈裡，不在能力圈就不投，不給估值。</p></div><div class="section"><div class="section-title">巴菲特：這是一次高槓桿擴張，不是一筆投資</div><p class='txt'>巴菲特先算 owner earnings。2026Q3 淨虧 7.09億美元，折舊攤銷在營業成本裡，資本支出 276.2億美元（TTM，反推），經營現金流 72.0億，自由現金流 -204.2億。他習慣把折舊當真實成本，因為 GPU 六年就要換一代，今天帳上的 1.7GW 機隊到 2032 年得整體重買。這麼算下來，股東能拿走的錢是負 204億。</p><p class='txt'>再看資產負債表。總債務 662.2億美元，淨負債 619.9億美元，現金 42.3億，流動比率 0.44，標普評級 B+，無擔保債收益率超過 15%。淨資產只有 40.4億美元，等於每 1 美元股東權益對應 16 美元債務（粗算）。加權債務成本 7.9%，比一年前降了 250 個基點，這是真進步，但 7.9% 的借錢成本要去買年化回報不確定的機器，利差很薄。</p><p class='txt'>他會說一句更狠的：一家公司如果需要不斷發債、發股、收客戶預付款才能維持增長，它就不是一筆投資，是一次槓桿收購，而股東是這筆收購裡最沒有話語權的那一層。巴菲特從不給高槓桿、負現金流、客戶高度集中的公司估值。他在 1999 年講過的道理放到這裡一樣：真正的護城河是「不用融資也能打」，CRWV 的護城河要靠融資才立得起來。</p></div><div class="section"><div class="section-title">芒格：反過來想，三條路都能讓股東歸零</div><p class='txt'>芒格的方法是倒過來問：這家公司怎麼才會讓我永久損失本金。三條路，任何一條走通就夠。第一條，融資窗口關上。公司自己說 2027 年底前不打算用無擔保債，因為收益率不划算，10 月中它的無擔保債收益率超過 15%，信用違約互換約 1,000 個基點，隱含五年違約機率約 63%（LSEG 口徑）。第二條，大客戶不付錢。微軟 2025 年占營收 67%，貸款文件裡寫著客戶合約出問題時可以扣留現金。第三條，GPU 殘值。今天老卡還在漲價，2027 年 13 萬張到期、2028 年約 17 萬張到期，都要找到下一輪買家，沒人續約就是一堆折舊完的鐵。</p><p class='txt'>這三條不需要同時發生。芒格還會補一刀：管理層 71% 的表決權、創辦人在 IPO 後賣出 33億美元、三名獨立董事全在上市前加入、90億美元收購被股東否掉，這些都是他自己最愛看的「激勵結構」信號。當管理層和股東的錢不在一個方向上，統計上出事的機率更高。</p><p class='txt'>空頭 9,756萬股、占流通 17.5%，他大概會說這不是散戶在賭，是有人認真算過。芒格不會給目標價，他只會說一句：這個賠率，不參與。</p></div><div class="section"><div class="section-title">李錄：鐵路修成了，股東不一定賺錢</div><p class='txt'>李錄看的是文明級別的變化。1.7GW 已經上線的算力、4.6GW 簽下的電力、2027 年前的容量賣完，這些不是概念，是 AI 訓練和推理真實吃掉的電。他會承認這輪基建的規模是 19 世紀鐵路、20 世紀 90 年代電信光纖那個量級，也會承認 CoreWeave 在其中的位置：最早、最大、跑得最快的一家獨立算力出租商。</p><p class='txt'>但他緊接著會問價值分配。這條鏈條上，上游的輝達毛利率 74.8%、ROE 117.4%，美光毛利率 86.7%、ROE 104.5%，兩家把現金先拿走。中游的租賃環節是重資產的公用事業，1.7GW 的機房、4.6GW 的電力合約、662.2億美元債務，長期資本回報率會向加權資金成本收斂。鐵路修成了，鐵路股東賺得不多，因為資本開支先被債權人拿走了，光纖也一樣。CoreWeave 現在就在這個位置上。</p><p class='txt'>李錄的結論不會是「看空」，而是「這條賽道的價值在上游，或者在這個環節的資產負債表修復之後」。他會把 CRWV 放進長期觀察，同時提醒一句：技術變遷裡賺錢的常常不是修路的人，是賣鐵軌和火車頭的人。</p></div><div class="section"><div class="section-title">反面意見：多頭會怎麼說，我們為什麼還是說不</div><p class='txt'>多方有三條站得住腳的理由，必須寫下來。第一，2027 年 13 萬張 GPU 到期，這批卡在 DDTL 結構下已經還清貸款，續約收入幾乎不用新增資本支出，公司說能多出接近 40 億美元年化收入，2028 年累計接近 100 億。第二，預付款正在替代無擔保債：未來三個月收 90 億美元，70% 的交易有預付款，這是拿客戶的錢做資本支出，比發債便宜。第三，利息負擔在改善：加權債務成本從一年前降了 250 個基點到現在 7.9%，12/14 當週又簽了 43 億美元投資級貸款，最早兩筆最貴的貸款還掉近一半。</p><p class='txt'>這三條如果全兌現，2028 年真會出現一份調整後淨利為正的報表，市場會把它當雲公司重新定價。我們的保留意見是時間：三條都要到 2027 至 2028 年才驗得了，而 2026Q4 到 2027Q2 之間公司還要再融一輪錢，股本還會增加。多方講的是三年後的故事，我們要的是今天能核對的數。兩邊不衝突，只是價格不同：同樣的故事，48 美元買是交易，55.74 美元買是接盤。</p></div><div class="section"><div class="section-title">三情景估值與賠率：現價已高於中性目標</div><p class='txt'>方法只有一個：EV/2026E 營收。這家公司 GAAP 虧損，PE 無意義，EV/EBITDA 在 TTM 與年化兩個口徑之間擺動太大，市銷率是唯一口徑穩定的尺子。2026 年營收用公司指引 130 至 133 億美元的中值 131.5 億。中性 48 美元對應 EV/2026E 營收 6.83 倍，正好是甲骨文今天的水平。樂觀 90 美元對應 8.6 倍，需要 2028 年上半年調整後淨利轉正的承諾提前兌現。悲觀 18 美元對應 5.6 倍，是信用重新定價時的水平。</p><p class='txt'>賠率不好看。向上到 90 美元是 +61.5%，向下到 18 美元是 -67.7%，輸贏幅度接近 1 比 1.1，但輸的一側機率更高。給三個情景配 35%、45%、20% 的權重，機率加權目標 45.9 美元，比 55.74 美元低 17.6%（粗算）。也就是說，今天買入，等的不是「漲多少」，是「能不能撐到 2028 年」。</p><p class='txt'>還有一個逆向的錨：12/14 跌到 39.55 美元時，比中性目標低 18%，比機率加權目標低 14%，那時我們仍然給迴避。現在反彈到 55.74 美元，價格從中性以下跑到中性以上，賠率是變差，不是變好。四大師裡沒有一位會在 55 美元報買入價。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>四票全否，理由不同，結論相同：這門生意的需求是真的，價值分配對股東不利。評級「迴避，不建倉」，三情景 18、48、90美元，機率加權 45.9美元。改口條件：自由現金流單季轉正、淨負債/EBITDA 低於 3 倍、利息覆蓋高於 3 倍，或者價格跌破 30美元並且上述三項出現改善跡象。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

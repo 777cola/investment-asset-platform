@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>风险评估（李录视角） — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/5-四角色并行分析/甲骨文-风险评估-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/5-四角色並行分析/甲骨文-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/5-Four-Role-Analysis/Oracle-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>风险评估（李录视角） — 甲骨文</h1>
+  <div class="subtitle">六个风险，一个比一个大</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>风险清单里最硬的三条是信用、现金流、订单。净负债 1,531.2 亿、Debt/EBITDA 4.30 倍、利息覆盖 4.92 倍，任何一条评级动作都会引发被动卖出。单季自由现金流 -244.2 亿，公司指引下半年合计 -50 亿，等于要求每季改善 219 亿。RPO 环比少了 260 亿，按新签 420 亿与本季确认 221 亿倒推，至少还有 459 亿要靠新规剔除来解释（粗算，下限）。</p></div><table class="dt"><caption>风险清单与触发条件</caption><thead><tr><th>风险</th><th>当前数值</th><th>触发条件</th><th>影响</th></tr></thead><tbody><tr><td>信用与再融资</td><td>净负债 1,531.2 亿，Debt/EBITDA 4.30</td><td>评级下调至投机级</td><td>被动资金卖出，PE 从 20 倍压到 8 到 10 倍</td></tr><tr><td>现金流缺口</td><td>单季 -244.2 亿，TTM -431.7 亿</td><td>Q3 自由现金流差于 -100 亿</td><td>需再发债，净负债突破 1,700 亿</td></tr><tr><td>订单与客户集中</td><td>RPO 6,380 亿，环比 -260 亿</td><td>连续两季 RPO 环比下降</td><td>2027 年收入确认将低于指引</td></tr><tr><td>地缘与监管</td><td>11 月新规剔除部分合同</td><td>新规扩围到更多海外数据中心</td><td>RPO 再减几百亿，合同无法执行</td></tr><tr><td>资本开支执行</td><td>308.3 亿，超预期 52.6%</td><td>连续两季超 300 亿且缺口不收窄</td><td>利息覆盖先跌破 4 倍</td></tr><tr><td>利率与再融资成本</td><td>平均票息约 4.7%（粗算）</td><td>平均融资成本升到 5.5% 以上</td><td>年利息多出约 15 亿，净利再压 8%</td></tr></tbody></table><div class="note">平均票息 4.7% = 88.8 亿 ÷ 1,878.5 亿（按利息覆盖 4.92 倍反推）。年利息对净利的影响按 15 亿除 184.3 亿（TTM 净利）粗算约 8%。</div><div class="section"><div class="section-title">第一层：利息与股息同时要钱</div><p class='txt'>一年利息 88.8 亿（粗算），一年股息 62.8 亿（粗算），两项合计 151.6 亿。TTM 经营现金流 512.8 亿，看起来能覆盖，但资本开支 TTM 944.5 亿，缺口 431.7 亿。这意味着公司每一年都要为 151.6 亿的固定支出再加一次融资。</p><p class='txt'>利率敏感度算一遍。债务 1,878.5 亿，若再融资 500 亿，成本从 4.7% 升到 5.7%，一年多 5 亿利息（粗算），对 TTM 净利 184.3 亿是 2.7% 的削减。数字不大，问题是方向，利率每上一个台阶，利息覆盖就往下走一步，4.92 倍这个缓冲只有 0.08 倍就到门槛。</p></div><div class="section"><div class="section-title">第二层：下半年 -50 亿的指引经不起算术</div><p class='txt'>公司说 FY2027 下半年自由现金流约 -50 亿，靠逾 1,100 亿客户预付款与供应商融资可以对冲到 FY2029 之后。按 Q2 的季均缺口 -244.2 亿外推，下半年是 -488 亿，两个数字差 438 亿（粗算）。</p><p class='txt'>要兑现这个指引，只有两条路：资本开支从 308.3 亿大幅回落，或者 1,100 亿预付款开始进现金流量表。两条都没有在 Q2 的数据里出现。李录的读法是，这不是骗人，是管理层用承诺换时间。承诺可以兑现，也可以延期，代价是信用。</p></div><div class="section"><div class="section-title">第三层：RPO 的 459 亿缺口没人解释</div><p class='txt'>6,640 亿减 6,380 亿是 260 亿。本季新签 420 亿，本季确认收入 221 亿，加起来要减掉 641 亿才能降到 6,380 亿。6,640 加 420 减 221 减 6,380 等于 459 亿（粗算）。这 459 亿是下限，因为本季营收里只有一部分来自 RPO。</p><p class='txt'>公司给的唯一解释是 11 月商务部新规，向服务中国大客户的海外数据中心供先进 AI 芯片须申请许可，因此剔除部分合同。一个季度 459 亿的合同消失，相当于本季营收的两倍。客户集中度不披露，合同期限结构只给百分比，市场无法验证剩余 6,380 亿的质量。这是整份报告里最不透明的一处。</p></div><div class="section"><div class="section-title">第四层：估值本身就是一个风险</div><p class='txt'>117.82 美元对应 20 倍 TTM、13.3 倍前瞻、4.85 倍 PB、EV-EBITDA 13.19。便宜是相对软件股说的，不是相对基建股说的。一家自由现金流 -431.7 亿的公司，用 PE 定价本身就是错配。</p><p class='txt'>赔率摆在这里：上行到中性 130 是 10.3%，下行到悲观 70 是 40.6%，0.25 比 1。李录会问，什么样的基本面变化能让这个赔率变成 1 比 1，答案是价格跌 15% 到 100 美元，或者自由现金流连续两个季度改善。前者靠市场，后者靠公司，两个都需要等。</p><p class='txt'>还有一层是披露。客户集中度、合同终止条款、分部毛利率，三样都没有。RPO 的期限只给 15% 与 39% 两个比例，剩下 46% 留给读者自己算。李录会把这看成一种风险溢价：披露越少，投资者要求的折价越高。这一层进不了模型，却决定模型给出的倍数上限。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>六个风险里三个在资产负债表，两个在订单表，一个在估值。证伪条件写死两条：评级下调至投机级，或连续两季资本开支超 300 亿而 FCF 缺口不收窄。任一条成立，直接放弃。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

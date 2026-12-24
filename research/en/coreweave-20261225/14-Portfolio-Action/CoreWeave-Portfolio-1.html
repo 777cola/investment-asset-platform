@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/14-组合管理建议/CoreWeave-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/14-組合管理建議/CoreWeave-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/coreweave-20261225/14-Portfolio-Action/CoreWeave-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Portfolio — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | Portfolio</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $55.74 (+6.64%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 31 billion (556.13 million shares) &nbsp;·&nbsp; PE(TTM) — (GAAP loss, PE not meaningful)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/coreweave-20261225/00-CoreWeave-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>The portfolio-level answer is simple: 0%. Not out of fear, but because of price. At USD 55.74, the stock trades 16% above the neutral target of USD 48 and 21.4% above the probability-weighted target of USD 45.9. The portfolio already has AI infrastructure exposure, and adding CRWV would only amplify the same risk. Its current role is a "thermometer for the AI credit cycle," not a holding. By contrast, on the same AI infrastructure chain, neither Nvidia nor Micron requires betting on 2028 promises.</p></div><table class="dt"><caption>Positioning recommendations (by scenario)</caption><thead><tr><th>Scenario</th><th>Position</th><th>Rationale</th></tr></thead><tbody><tr><td>Current (USD 55.74)</td><td>0%</td><td>Six gates 27/60, two of seven passed, current price 16% above neutral target, interest coverage negative</td></tr><tr><td>Bear case (USD 18)</td><td>0%</td><td>A drop to USD 18 only takes valuation to 5.6x EV/revenue; the balance sheet is still unrepaired, so we are not buying</td></tr><tr><td>Neutral (USD 48)</td><td>0%</td><td>A neutral valuation corresponds to 6.83x, in line with Oracle, and still requires the financing window to remain open</td></tr><tr><td>Bull case (USD 90)</td><td>Starting at 0%, rising to 1% to 2% once conditions are met</td><td>Requires all three simultaneously: positive FCF, net debt/EBITDA below 3x, and interest coverage above 3x</td></tr><tr><td>After trigger (all three conditions met + share price below USD 40)</td><td>No more than 2%</td><td>As a watchlist position, a single B+ rated company does not merit more than 2%</td></tr></tbody></table><div class="note">Position refers to the share of market value in the equity portfolio. The three trigger conditions are consistent with the sixth gate of the six gates.</div><div class="section"><div class="section-title">Why 0%, not a 0.5% observation position</div><p class='txt'>Some would argue that buying a 0.5% observation position neither loses much nor forces you to keep tracking it. That works for high-quality, expensive companies, but not for CRWV. The reason is that its downside comes from credit rather than valuation: if the DDTL includes a cash retention clause, or a major customer shifts share, the stock does not fall 20% but 50% or more. A 0.5% position would also become a psychological burden at such a moment, leading to poor decisions.</p><p class='txt'>Another reason is that the portfolio already has AI infrastructure exposure. NVIDIA, Micron and Oracle are already in the same risk factor, and CRWV has the highest correlation with them, so the marginal diversification benefit is close to zero. To add it, you would first have to cut something else, and its risk-reward is inferior to upstream names Micron (PE 7.0x, ROE 104.5%) and NVIDIA (PE 15.4x, ROE 117.4%).</p><p class='txt'>So the answer is 0%, consistent with the conclusions of the six gates and seven hard metrics.</p></div><div class="section"><div class="section-title">Price discipline: add, trim and stop-loss levels all specified</div><p class='txt'>Because we have no position, all three price levels are currently "hypothetical," written down so we do not have to decide on the fly later. Add price: the only reasonable entry is "satisfy the three hard conditions first, then look at price" — namely positive FCF, net debt/EBITDA below 3x, and interest coverage above 3x. Until all three are met, even below USD 30 is only a recalculated entry point, not a buy price. If all three are met and the price is below USD 40, we can build a 1% to 2% position.</p><p class='txt'>Trim price: if we build a tracking position, cut it in half once the stock reaches the neutral target of USD 48 or above, and exit entirely near the optimistic target of USD 90, because USD 90 corresponds to 8.6x EV/revenue — a price at which "the promise has already been delivered ahead of schedule."</p><p class='txt'>Stop-loss price: no price stop; use event-based stops instead. An investment-grade customer default, a DDTL triggering a retention clause, or 2026Q4 revenue below USD 4.8 billion — any one of these means exit the entire position, regardless of price.</p></div><div class="section"><div class="section-title">Correlation and portfolio role: it is the same trade as data center power stocks</div><p class='txt'>Correlations fall into three buckets. High correlation with Nvidia, Micron and Oracle: the same pool of AI capex, the same financing environment, the same moment of "AI trade collapse." On November 20, 2026, Nvidia fell 14% in a single day; CRWV closed at USD 39.51 that day, a 71.4% drawdown from its 52-week high (rough calculation), falling far harder than the upstream names, which shows its beta is higher. Low correlation with consumer, internet and financial holdings, but its risk is a "credit event," and when a credit event arrives, correlations across all assets rise.</p><p class='txt'>Its correct role in the portfolio is as a signal, not a position. Three leading indicators to watch: CRWV's unsecured bond yield (above 15% in mid-October, CDS around 1,000 basis points), new DDTL pricing, and the speed at which customer prepayments arrive. If all three deteriorate simultaneously, AI infrastructure financing is starting to contract, and we should review our Oracle, Nvidia and Micron positions rather than buy CRWV on the cheap.</p></div><div class="section"><div class="section-title">Rebalancing discipline: recalculate quarterly; any change of stance requires written conditions</div><p class='txt'>After each quarterly report, recalculate the six gates and seven hard metrics; if a metric cannot be assessed, mark it "not applicable". If the six-gate score stays below 30 for two consecutive quarters, downgrade the stock from the watchlist to the blacklist and stop writing it up the following quarter. Only if the six-gate score jumps above 40 in a given quarter does it re-enter the "worth discussing valuation" list, and even then the position cap must be fixed first (no more than 2%) before any discussion of price.</p><p class='txt'>A final note to my future self: this company's story will grow more compelling every quarter — revenue growth, backlog, price increases, there is news every year. The only thing we need to watch is whether it can fund its own capex. Until adjusted net profit turns positive in the first half of 2028, that statement is unlikely to become fact.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Portfolio conclusion: 0% position, avoid, do not initiate. Adding requires all three hard conditions to be met simultaneously and a price below USD 40; use events rather than price for stop-loss. Its only role in the portfolio is as a thermometer for the AI credit cycle. The add, trim and stop-loss levels are all hypothetical for now, as there is no position yet.</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

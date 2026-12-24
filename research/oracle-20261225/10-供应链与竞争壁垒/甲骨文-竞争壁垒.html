@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>竞争壁垒 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/10-供应链与竞争壁垒/甲骨文-竞争壁垒.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/10-供應鏈與競爭壁壘/甲骨文-競爭壁壘-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/10-Moat-and-Supply-Chain/Oracle-Moat-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>竞争壁垒 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 竞争壁垒</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>五个维度打分，总分 28/50。切换成本 9 分，这是数据库四十年没被攻破的原因。品牌 7 分，成本 5 分，网络 4 分，牌照 3 分。护城河护住的是存量，护不住的是增量：本季非 OCI 业务同比只增长 0.7%（粗算），增量 99% 来自算力租赁，那一块没有护城河。最危险的对手是微软，它同时拿着 SQL Server 的替代路径和 Azure 的成本优势。</p></div><table class="dt"><caption>护城河逐项打分（10 分制）</caption><thead><tr><th>维度</th><th>评分</th><th>依据</th></tr></thead><tbody><tr><td>品牌</td><td>7/10</td><td>企业数据库的代名词，40 年口碑，迁移失败的代价大到客户不敢试。云这一侧品牌弱于 AWS 与 Azure</td></tr><tr><td>成本</td><td>5/10</td><td>规模小于三家云厂，单位成本更高。上游采购 GPU、HBM、电力都没有折扣，一季资本开支 308.3 亿</td></tr><tr><td>网络效应</td><td>4/10</td><td>数据库开发者生态有弱网络效应，但在缩。OCI 没有网络效应，客户按小时比价，谁来都行</td></tr><tr><td>切换成本</td><td>9/10</td><td>核心账务系统迁移要两年，出错要重述财务。这是唯一一条真正硬的门槛</td></tr><tr><td>牌照</td><td>3/10</td><td>没有牌照壁垒，反而受出口管制约束。11 月商务部新规让公司从 RPO 里剔除部分合同</td></tr></tbody></table><div class="note">评分为本报告自定口径，五项简单相加 7+5+4+9+3=28，未加权。评分依据来自 FY2027Q2 财报、11 月商务部新规与上一轮同口径判断。</div><table class="dt"><caption>主要对手与邻近者</caption><thead><tr><th>公司</th><th>定位</th><th>规模与盈利（量级）</th><th>相对甲骨文</th></tr></thead><tbody><tr><td>微软</td><td>Azure 加 SQL Server，企业数据库直接替代品</td><td>市值 3 到 4 万亿美元，毛利率 65% 到 70%，PE 30 到 40 倍</td><td>既抢数据库也抢云，用自己的现金流建，成本线更低</td></tr><tr><td>亚马逊</td><td>AWS，全球最大云基础设施</td><td>市值 2 到 3 万亿美元，毛利率 45% 到 55%，ROE 15% 到 25%</td><td>单位成本最低，自研芯片压低算力价格</td></tr><tr><td>谷歌</td><td>谷歌云加 BigQuery，自研 TPU</td><td>市值 2 到 3 万亿美元，PE 20 到 30 倍</td><td>既是云对手，也是本季新签 420 亿的客户之一</td></tr><tr><td>SAP</td><td>企业应用软件</td><td>市值 2,000 到 3,000 亿美元，毛利率 70% 上下，ROE 10% 到 15%</td><td>应用层对手，Fusion 的直接竞争者</td></tr><tr><td>CoreWeave</td><td>AI 算力租赁纯玩家</td><td>市值 310 亿，毛利率 67.7%，ROE -64%，总债务 662.2 亿</td><td>同一商业模式的更激进版本，Backlog 1,325 亿</td></tr></tbody></table><div class="note">微软、亚马逊、谷歌、SAP 的数字为 2026 年公开量级参考，未与 12/23 同日终端核对，只作定位，不进入估值。CoreWeave 数字来自本批底稿（2026/12/23 收盘 55.74 美元）。</div><div class="section"><div class="section-title">产业链位置：上游的买方，下游的卖方</div><p class='txt'>甲骨文在 AI 基建链条上站在中游偏下，干的是最重的活。上游是英伟达的 GPU、HBM 与电力设备，它按排期、按市价买，没有议价权。下游是模型公司和大厂，它按小时卖算力，按长约签合同，也没有议价权。一季资本开支 308.3 亿，是营收的 139.6%，这笔钱在采购环节付出去，要等五到十年才收回来。</p><p class='txt'>它在这个位置上的唯一筹码是手里那块数据库业务。数据库的毛利率在 65% 到 80%，续费率稳定，是它能把 1,878.5 亿债务扛住的底气。换句话说，链条给它的定价权，全部来自它四十年前做的那件事，不来自它现在修的楼。</p></div><div class="section"><div class="section-title">产业链位置：两块业务，两种议价能力</div><p class='txt'>把两块业务分开看，议价能力完全相反。数据库这一侧，客户换供应商要两年，中途出错要掉脑袋，甲骨文可以年年提价。本季这块收入只增长 0.7%（粗算），不是价格守不住，是客户不增加了。</p><p class='txt'>OCI 这一侧，客户随时可以拿 AWS、Azure、谷歌云的报价来压价，甲骨文能做的只有交付得更快、拿卡更早、电更便宜。它的 6,380 亿 RPO 是同业里最长的承诺之一，代价是 1,878.5 亿债务和单季 -244.2 亿的自由现金流。</p><p class='txt'>一个能提价但不增长，一个能增长但提不了价。这就是这家公司在链条上的完整位置。</p></div><div class="section"><div class="section-title">护城河：只有切换成本这一条是真的</div><p class='txt'>切换成本给 9 分，也是唯一一条硬门槛。数据库这块四十年没被攻破，客户迁移要两年，出错的代价是财务重述和审计意见，这个成本比软件价格本身高得多。品牌 7 分是它的影子，口碑与惯性一起撑着。</p><p class='txt'>成本 5 分，网络 4 分，牌照 3 分。成本这一条最致命，因为 OCI 拼的就是单位成本。同样的 GPU 与电力，AWS 的采购单更大、折旧摊得更薄、电力合同更便宜，甲骨文在同一个市场报价，成本线更高。网络效应只在数据库开发者生态里有一点，在 OCI 那边等于零。</p><p class='txt'>牌照这一条是负分来源。11 月商务部新规，向服务中国大客户的海外数据中心供先进 AI 芯片需申请许可，公司据此从 RPO 里剔除部分合同，一个季度少了 260 亿。护城河原本不设防的地方，现在被政策补上了一道闸门，而这闸门不受公司控制。</p><p class='txt'>护城河的方向是变窄的。数据库这一侧，迁移成本挡住的是「离开」，挡不住「不续费」，本季 0.7% 的增长说明老客户既不换供应商，也不再扩容。OCI 那一侧谈不上护城河，工程能力和交付速度可以雇人补上。唯一在变宽的是客户预付款与长约，但它的前提是算力继续紧缺。</p></div><div class="section"><div class="section-title">供应商这一侧，几乎没有议价权</div><p class='txt'>反过来看采购端，甲骨文对供应商的议价能力也弱。GPU 按英伟达的排期分配，存储按合约价，电力按长期协议，变压器按交期排队。这些上游的毛利率是 74.8%、86.7%、25% 到 35%，都比甲骨文的 58.7% 高。</p><p class='txt'>公司在资本开支上唯一能省的是时间，也就是早拿卡、早通电、早交付。这条能力值钱，但不构成壁垒，因为微软和亚马逊同样在抢。所谓护城河，在这家公司身上只存在于它四十年前做的那件事里。</p></div><div class="section"><div class="section-title">最危险的对手：微软</div><p class='txt'>微软是最危险的，因为它同时进攻两个方向。数据库这边，SQL Server 配 Azure 给出一条迁移路径，成本比换别家便宜，是唯一能说服客户改主意的组合。云这边，Azure 用自有现金流建，成本线更低，还把数据中心建在客户身边。</p><p class='txt'>这不是技术更先进，是财务结构更健康。微软建同样的楼，用自己的钱，利息成本 0，而甲骨文借 1,878.5 亿、付 4.7% 的票息（粗算），一年利息 88.8 亿。同一场报价战，一方每季还在赚自由现金流，另一方每季亏 244.2 亿，撑不住的一方会先降价。</p><p class='txt'>亚马逊是第二个方向的威胁。它自研芯片，长期能把算力单价往下压。算力价格每降一档，甲骨文的营收要更多量才能补回来。</p><p class='txt'>政策算不上对手，但它在报告日前一次就拿走了 260 亿 RPO。微软能让客户迁走，政策能让合同消失。前者是慢的，后者是快的，两种威胁的性质不同，甲骨文对后者完全没有防御。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>护城河 28/50，结论是「存量安全，增量裸奔」。数据库这一块可以拿着，OCI 这一块要靠不断举债才能守住。评级观察，不建仓。等资本开支见顶与自由现金流改善，再谈买。 三情景 70、130、190 美元，中性 130 美元。 六关 43 分。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

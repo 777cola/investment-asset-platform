@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Financial Analysis (Buffett Perspective) — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/5-四角色并行分析/甲骨文-财务分析-巴菲特.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/5-四角色並行分析/甲骨文-四角色-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261225/5-Four-Role-Analysis/Oracle-Four Roles-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Financial Analysis (Buffett Perspective) — Oracle</h1>
+  <div class="subtitle">The income statement belongs to a software company; the cash flow statement belongs to a construction company</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $117.82 (-0.20%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 370 billion (3.14 billion shares) &nbsp;·&nbsp; PE(TTM) Around 20x (forward around 13.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261225/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Buffett's approach is to work back from cash flow to the quality of earnings. FY2027Q2 net profit of RMB 4.877 billion and operating profit of RMB 7.982 billion make it look like a fine machine. One layer down: quarterly capex of RMB 30.83 billion, free cash flow of -RMB 24.42 billion, and TTM free cash flow of -RMB 43.17 billion. One layer further: total debt of RMB 187.85 billion, net debt of RMB 153.12 billion, Debt/EBITDA of 4.30x, and interest coverage of 4.92x. The three statements describe three different companies.</p></div><table class="dt"><caption>Key figures from the three financial statements for FY2027Q2 (financial analysis page)</caption><thead><tr><th>Project</th><th>Numerical value</th><th>Basis of presentation</th></tr></thead><tbody><tr><td>Revenue</td><td>RMB 22.09 billion (+37.6%)</td><td>Above the consensus of RMB 21.32 billion</td></tr><tr><td>Gross profit / gross margin</td><td>RMB 12.97 billion / 58.7%</td><td>60.0% last quarter, down 1.3 percentage points</td></tr><tr><td>Operating profit / margin</td><td>RMB 7.982 billion / 36.1%</td><td>About 34.3% last quarter (back-calculated from the previous round of RMB 19.345 billion)</td></tr><tr><td>Net profit / net margin</td><td>RMB 4.88 billion / 22.1%</td><td>About 24.2% last quarter; operating margin rose while net margin fell</td></tr><tr><td>Capital expenditure</td><td>RMB 30.83 billion</td><td>The market expected RMB 20.2 billion; the result was 52.6% above that</td></tr><tr><td>Free cash flow</td><td>-24.42 billion</td><td>Back out single-quarter operating cash flow of RMB 6.41 billion</td></tr><tr><td>Total debt / net debt</td><td>RMB 187.85 billion / RMB 153.12 billion</td><td>At the end of September, they were RMB 169.1 billion and RMB 132 billion respectively</td></tr></tbody></table><div class="note">Last quarter's operating margin and net margin are derived from the prior working paper's 34.27% and 24.2%. Single-quarter operating cash flow of RMB 6.41 billion = 308.3 - 244.2 (back-solved).</div><div class="section"><div class="section-title">Operating margin is rising while net margin is falling — where did the gap go</div><p class='txt'>This is the most easily overlooked point in the quarterly report. Gross margin fell from 60.0% to 58.7%, yet operating margin rose from about 34.3% to 36.1%, indicating that expense ratios compressed faster than gross margin declined. Backing out from the prior draft's revenue of RMB 19.345 billion and the margin ratios, last quarter's operating profit was about RMB 6.63 billion and net profit about RMB 4.68 billion, with 29.4% lost between operating profit and net profit. This quarter, operating profit was RMB 7.982 billion and net profit RMB 4.877 billion, with 38.9% lost.</p><p class='txt'>The gap of RMB 1.16 billion (rough estimate) is mainly interest and tax. Interest at RMB 8.88 billion annually comes to roughly RMB 2.2 billion per quarter (rough estimate). This is the bill for becoming asset-heavy; it sits in neither gross margin nor operating margin, but is buried in the final layer. The income statement looks good in the upper half; the cost is all in the lower half.</p></div><div class="section"><div class="section-title">Cash flow: RMB 30.83 billion spent in a single quarter</div><p class='txt'>TTM operating cash flow was RMB 51.28 billion, which divided by TTM net profit of RMB 18.43 billion gives 2.78x, which looks comfortable. Subtract TTM capital expenditure of RMB 94.45 billion (rough calculation: 51.28 plus 43.17), and free cash flow is negative RMB 43.17 billion. The same cash: 2.78x on an operating basis, -2.34x on a free cash flow basis. The gap is entirely depreciation that was never deducted, and the equipment was paid for in cash.</p><p class='txt'>This quarter is even more extreme. Operating cash flow, worked back, was RMB 6.41 billion, capital expenditure was RMB 30.83 billion, leaving a gap of RMB 24.42 billion. The market expected capital expenditure of RMB 20.2 billion; actual was RMB 10.6 billion higher. Buffett's test is straightforward: if a company earns less than it spends and can only borrow to cover the difference, its profits are not shareholders' profits but creditors'.</p></div><div class="section"><div class="section-title">Balance sheet: interest of RMB 8.88 billion a year, dividends of RMB 6.28 billion a year</div><p class='txt'>Total debt RMB 187.85 billion, cash RMB 34.74 billion, net debt RMB 153.12 billion. Backing out EBITDA of RMB 43.7 billion at 4.30x, and annual interest of RMB 8.88 billion at 4.92x coverage, implying an average coupon of 4.7% (rough calculation). Net debt equals 41.4% of market cap, and net debt/equity is 2.01x (153.12 divided by 76.3).</p><p class='txt'>How much of the 31.6% ROE is leverage? Equity of RMB 76.3 billion against net debt of RMB 153.12 billion: a return propped up by 2x leverage. Strip out the leverage and it is low double digits, still a pass, but no longer pretty. Meanwhile the company pays USD 2.00 in annual interest, RMB 6.28 billion a year (rough calculation), with a dividend yield of 1.70%. Interest exceeds dividends by RMB 2.6 billion; the pecking order is clear: creditors first, shareholders second.</p></div><div class="section"><div class="section-title">The sequencing problem of shareholder returns</div><p class='txt'>Buffett does not object to using debt to fund growth; he objects to borrowing while paying dividends. Doing both at once means using creditors' money to sustain cash returns to shareholders, shifting risk from shareholders to lenders and then from lenders back to the market.</p><p class='txt'>He would offer a simple metric to watch: free cash flow improving for two consecutive quarters while capital expenditure falls back from RMB 30.83 billion — only then look at shareholder returns. Until then, the dividend is merely a means of propping up the valuation.</p><p class='txt'>Measuring price with his yardstick is simple too. TTM free cash flow of -RMB 43.17 billion does not yield a computable multiple, so he would not calculate it that way. Falling back on enterprise value, RMB 523.1 billion against EBITDA of RMB 43.7 billion is 12x — for a company with 45.4% of revenue from compute leasing, 12x is neither cheap nor expensive. The discount he demands comes from uncertainty, not growth rate. He would put the price condition in one sentence: the stock falls below USD 100 and capital expenditure peaks — both at the same time — and only then would he start reading the annual report in detail.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>The income statement looks good, the cash flow statement looks bad, and the balance sheet looks worst. Watch, do not build a position, and wait for capex to peak and free cash flow to improve at the same time.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/25</div>
+</body>
+</html>

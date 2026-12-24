@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Duan Yongping — Micron Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261225/15-段永平视角/美光科技-段永平视角.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/15-段永平視角/美光科技-段永平視角-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/micron-20261225/15-Duan-Yongping-View/Micron Technology-Duan Yongping-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Duan Yongping — Micron Technology</h1>
+  <div class="subtitle">Micron Technology (MU) | Duan Yongping</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $771.03 (-0.37%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 871.3 billion (1.13 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 7.0x (forward approximately 4.0x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/micron-20261225/00-Micron Technology-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core thesis</h3><p class='txt'>Re-asking the Micron questions in Duan Yongping's Q&A style, six questions in all. His answer would be: this business makes a lot of money at its best, but it is not the kind of business I can hold for ten years.</p><p class='txt'>Two statements matter most to him. First, the 86.7% gross margin does not belong to Micron; it belongs to the industry. Second, I do not like companies that make money by relying on competitors not expanding capacity. Score: 70. Price: 50. Action: no move.</p></div><div class="section"><div class="section-title">Q: Is this a good business</div><p class='txt'>Answer: Good, but not comfortably so. Memory chips are a bit like selling cement: the specs are the same, and customers look only at price and lead time. Three players can make HBM, and their 2027 capacity is fully sold out, with both price and volume locked in. At this point its gross margin is 86.7%, earning RMB 47.2 billion a month, more than many companies earn in a year.</p><p class='txt'>But you need to understand how it earns this money. It is not that customers cannot do without it; it is that customers currently cannot buy from anyone else. These two ways of making money look the same but are very different. The former means customers cannot leave you; the latter means customers temporarily have no choice. Temporary things change sooner or later.</p></div><div class="section"><div class="section-title">Q: Will this company still be around in ten years?</div><p class='txt'>A: I'm not sure whether Micron is in or not, but memory certainly is. AI needs computing power, computing power needs memory, and there are only three ways to supply memory — that I'm quite certain of. But is the Micron of ten years from now the Micron that delivered an 86.7% gross margin, or the Micron that lost RMB 5.8 billion in 2023? I've seen both, both have happened, so how am I supposed to judge?</p><p class='txt'>I have one criterion when buying a company: ten years from now it is still very likely doing the same thing, and doing it better. That's true of Moutai, and true of Apple. That Micron will still be making memory in ten years, I believe. But how much it will earn in ten years, I don't believe I can calculate. That's a big difference.</p></div><div class="section"><div class="section-title">Q: Can you understand this</div><p class='txt'>Answer: I can understand its financial statements; I cannot understand its price. The distinction matters. I can read the statements: RMB 63.6 billion in revenue, an 86.7% gross margin, RMB 47.2 billion in net profit, and RMB 11.4 billion in net cash. These numbers are fixed; run the math once and they are clear.</p><p class='txt'>What I cannot understand is where the price will be this time next year. DRAM contract prices can rise 60% to 70% in a year, and they can also fall 60% — they did in 2022 to 2023. When I said a quarter ago that it would rise, I may have been right. When I said a year ago that it would fall, I may also have been right. In this kind of business I can understand the structure, but not the rhythm. If you cannot understand the rhythm, do not try to guess the rhythm.</p></div><div class="section"><div class="section-title">Q: At what price would you buy?</div><p class='txt'>Answer: at 480 I would look at it, at 620 I would take a small position, at 771 I would not touch it. This is not a precise valuation; it is my feel for the odds. At USD 480, the market cap is roughly USD 540 billion, and for a company earning USD 126.9 billion a year, you are buying it at 4x, with USD 117.9 billion of cash on the books. At that point, even if profit halves next year, I would not be too afraid.</p><p class='txt'>At USD 771, you are buying it at 7x, which looks cheap. But remember that this 7x is calculated on its best year. Once it returns to a normal year, it could be 20x or 30x. The most common mistake in buying cyclicals is treating the P/E of the best year as the normal valuation.</p><p class='txt'>I have bought some cyclicals, and the lesson is not to buy when it is earning the most. When it is earning the most, the newspapers are full of good news about it and your friends are all talking about it, and at that point your judgment has already been skewed.</p></div><div class="section"><div class="section-title">Q: What are you most afraid of?</div><p class='txt'>Answer: Two things worry me most. First, I fear that the contracts signed for 2027 say something different from what I assume. The company says its 2027 HBM is sold out, with both price and volume fixed. What is the fixed price? If the market price rises, does it earn less? If the market price falls, must customers still buy at that price? The company has not addressed either question, and I am not comfortable answering them on its behalf.</p><p class='txt'>Second, I fear the company will spend its profits recklessly. It holds RMB 122.6 billion in cash on its balance sheet, and the company has not said how it will be used. In 2018 it bought back USD 10 billion of stock at the peak, and profits fell afterward. Decisions a company makes at its best moments are often its worst decisions.</p></div><div class="section"><div class="section-title">Q: What if I already hold it?</div><p class='txt'>Answer: Then hold, and don't add. What I'm saying sounds boring, but it's true. Holding a company that earns RMB 126.9 billion a year, you have nothing to worry about. If you add, you're betting against your own valuation, wagering that the price will rise further in 2028. That bet, I'm not confident in.</p><p class='txt'>When to sell? I'll give two conditions. One is the price reaching above 1,150, at which point the risk-reward is unattractive. The other is the company starting to spend recklessly, for example large-scale capacity expansion without explaining why. If either of these occurs, I will cut my position by half.</p><p class='txt'>I'm slow to make decisions, and once made, I don't change them much. If I've bought, I hold for a long time; if I haven't bought, I watch. Watching is fine too—the market is always there, and so are the opportunities.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>After six questions, Duan Yongping's answer is: if you understand the business but not the price, do nothing. His move is to hold without adding, and to consider buying only below 620; his biggest concerns are the long-term agreement terms and where the cash is going. His words boil down to one line: I don't like companies that make money by relying on rivals' restraint, but I don't deny that it is making a lot of money right now.</p></div>
+</div>
+<div class="footer">Micron Technology (MU) · 2026/12/25</div>
+</body>
+</html>

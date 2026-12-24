@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⑤ 行业与竞争：需求是真的，买家在变差 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261225/16-八篇深度长文/英伟达-05-行业与竞争.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/16-八篇深度長文/輝達-八篇長文-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/16-Eight-Long-Essays/NVIDIA-Eight Essays-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>⑤ 行业与竞争：需求是真的，买家在变差 — 英伟达</h1>
+  <div class="subtitle">八篇之五 · 谁在付钱，谁在卡脖子</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $140.81（+4.36%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3.39 万亿美元（240.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.4x（前瞻约 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261225/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>AI 算力行业的需求没有问题，问题在买家结构。上半场付钱的是云厂的经营现金流，下半场加进来的是靠融资的 neocloud。供给端的瓶颈从 GPU 移到了 HBM 和 CoWoS。竞争分两类：AMD 是产品对手，博通与自研 ASIC 是模式对手。</p></div><div class="section"><div class="section-title">需求：三种买家，三种钱</div><p class='txt'>第一种是超大规模云厂，微软、Meta、亚马逊、谷歌、甲骨文。它们的资本开支来自广告、订阅和云收入，最扎实。北美四大云厂 2026 年资本开支大幅上调，这是英伟达本季营收 +103.2% 的需求基础。</p><p class='txt'>第二种是 neocloud，CoreWeave 是代表。它 2026Q3 营收 36.61 亿、同比 +168%，backlog 1,325 亿，但总债务 662.2 亿、净负债 619.9 亿、利息覆盖为负，12 月 21 日被移出纳斯达克 100。第三种是主权 AI 与企业，预算受政治周期影响。三种钱的质量，差一个量级。</p></div><div class="section"><div class="section-title">供给：瓶颈在 HBM 与 CoWoS</div><p class='txt'>GPU 本身不是最紧的，最紧的是 HBM 和 CoWoS 先进封装。美光 12 月 17 日电话会说，2027 年 HBM 产能已全部售罄，价格和数量都已确定，HBM 市场 2027 年 TAM 接近 2,000 亿美元、同比约三倍，供应紧张可能延续到 2028 年。</p><p class='txt'>这个格局对英伟达是双面消息。一方面它拿到了 2027 年的料，另一方面成本被上游锁定，毛利率能不能守住 74.8% 取决于能不能把涨价转给客户。上游越是卖方市场，中游的护城河越要靠软件来撑。</p></div><div class="section"><div class="section-title">竞争：AMD 是产品对手，博通是模式对手</div><p class='txt'>AMD 的 MI 系列参数能对上，生态与系统集成差一截，客户拿它主要用来压价。它抢的是同一块蛋糕里的一块。博通带着定制 ASIC 的阵营，谷歌 TPU、亚马逊 Trainium 都在跑，它们不卖通用 GPU，只服务自己的模型，切走的是毛利率最高的推理订单。</p><p class='txt'>差别在定价权。AMD 抢份额，英伟达还能定价。博通把定价权交回客户，一旦推理主力从通用 GPU 变成定制 ASIC，74.8% 的毛利率就要往下走。所以真正需要盯的不是 AMD 的份额，是博通那条线的客户名单有没有变长。</p></div><div class="section"><div class="section-title">周期：中段还是末段</div><p class='txt'>中段的特征是订单排到明年、资本开支往上加、融资结构变复杂。末段的特征是客户开始砍单、融资成本上升、毛利率下滑。目前出现了第一条和第三条，第二条（砍单）还没有出现。</p><p class='txt'>判断周期最灵敏的指标不是英伟达的订单，是下游杠杆玩家的融资成本和被移出指数的速度。CoreWeave 12 月 21 日被移出纳斯达克 100，从 138.25 的高点跌到 55.74，跌了 59.7%，这已经是末段的信号之一。</p></div><div class="section"><div class="section-title">中国：政策画的天花板</div><p class='txt'>中国市场是唯一一个被政策而不是被技术切分的市场。10-Q 说正在审查对某一未具名客户的「特定受控产品交付」，涉及台湾出货，罚款「合理可能」且可能「重大」，没有计提。2025 年 12 月联邦大陪审团已发传票。</p><p class='txt'>公司的应对是把合规做成产品：12 月 10 日向众议院情报委员会提交书面证词，区域云服务商「端到端合规商业模式」，只租不卖。12 月 17 日特朗普表态愿意扩大对华芯片出口，股价单日 +11.8%。政策能给估值加分，也能在一份文件里扣分。</p></div><div class="section"><div class="section-title">行业结论：谁在这条链上赚钱</div><p class='txt'>把钱按毛利率排一遍：HBM 86.7%（美光）、GPU 与系统 74.8%（英伟达）、算力租赁 67.7%（CoreWeave）、云 58.7%（甲骨文）、代工 58%（台积电）。越低越靠规模，越高越靠不可替代。</p><p class='txt'>行业的结论是四句话：需求不用怀疑，供给有瓶颈，买家在分化，竞争在改道。四句话里最需要盯的是最后一句，因为前三个是周期，第四个是结构，周期会回来，结构不会。</p><p class='txt'>英伟达站在第二高的一格，而且它的客户集中度最低（客户是全世界最有钱的几家公司）。这个位置在周期中段是最舒服的，在周期末段会最先被客户压价。所以行业的结论是：现在持有，等客户开始自己造芯片的时候再说。</p><p class='txt'>行业的结论是四句话：需求不用怀疑，供给有瓶颈，买家在分化，竞争在改道。四句话里最需要盯的是最后一句，因为前三个是周期，第四个是结构，周期会回来，结构不会。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>这个行业的需求没有问题，瓶颈在上游，风险在下游，竞争在侧面。英伟达站在最肥的一格，也站在最容易被议价的一格。评级持有。</p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>管理層縱深 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261225/6-管理层纵深/美光科技-管理层纵深.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261225/6-管理層縱深/美光科技-管理層縱深-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/6-Management-Deep-Dive/Micron Technology-Management-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>管理層縱深 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 管理層縱深</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $771.03（-0.37%，12/23 收盤） &nbsp;·&nbsp; 市值 約 8,713 億美元（11.3 億股） &nbsp;·&nbsp; PE(TTM) 約 7.0x（前瞻約 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261225/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>Sanjay Mehrotra 任內做對了三件事：把 HBM 從落後一年半追到 2027 年產能售罄，把 11 億量級的債務壓到 47.4 億，把淨資產從約 600 億做到 1,834 億。做錯了一件：2018 年在週期頂部大額回購。</p><p class='txt'>管理層整體打分 7 分。扣分不在誠信，在週期感和透明度：1,226 億現金的用途沒有說法，長協的合約性質沒有披露，CEO 今年 70 歲，沒有公開的繼任計劃。</p></div><table class="dt"><caption>關鍵人</caption><thead><tr><th>職務</th><th>持股</th><th>薪酬</th><th>履歷</th></tr></thead><tbody><tr><td>Sanjay Mehrotra，總裁兼 CEO</td><td>約 120 萬股，不足總股本 0.2%（粗算）</td><td>近財年總薪酬約 2,000 萬美元，七成以上為股權（粗算）</td><td>1956 年生，SanDisk 共同創辦人，2017 年 5 月起任執行長</td></tr><tr><td>Mark Murphy，執行副總裁兼財務長</td><td>不足 0.05%（粗算）</td><td>約 800 萬美元（粗算）</td><td>2019 年起任 CFO，此前在 Qorvo、TI 財務體系</td></tr><tr><td>Sumit Sadana，執行副總裁兼首席商務官</td><td>不足 0.05%（粗算）</td><td>約 900 萬美元（粗算）</td><td>負責 HBM 與雲端客戶長約談判，前 SanDisk 高管</td></tr><tr><td>Scott DeBoer，執行副總裁，技術與產品</td><td>不足 0.03%（粗算）</td><td>約 700 萬美元（粗算）</td><td>記憶體製程出身，負責 HBM4 與先進封裝</td></tr><tr><td>April Arnzen，執行副總裁兼首席人事官</td><td>資料未核實</td><td>資料未核實</td><td>負責人才與文化，兼管 ESG 事務</td></tr></tbody></table><div class="note">持股與薪酬為粗算，具體以最新 DEF 14A 委託書為準。</div><div class="section"><div class="section-title">關鍵人物：一位工程師 CEO，和一張他修好的錶</div><p class='txt'>Mehrotra 是 SanDisk 的聯合創辦人之一，2017 年 5 月接任 CEO。那一年美光的淨利是 50 億量級，股價在 30 美元上下，公司剛經歷 2016 年的虧損。九年後 FY2027Q1 單季淨利 472.11 億，股價 771.03，市值 8,713 億。中間的關鍵節點不是估值擴張，是結盟：SK海力士領先的 HBM 認證，美光在 FY2026 追上了。</p><p class='txt'>他任內最被低估的一件事是還債。總債務 47.4 億，現金及投資 1,226.4 億，淨現金 1,179 億。記憶體業的資產負債表長期是週期放大器，高點借錢擴產，低點賣廠求和。能把這一項做到淨現金的 CEO，在記憶體業歷史上只有兩位，另一位是三星的模式。</p><p class='txt'>CFO Mark Murphy、首席商務官 Sumit Sadana、技術負責人 Scott DeBoer，構成一個分工清楚的執行層。Sadana 管客戶和長約，DeBoer 管製程，Murphy 管報表和現金。這個組合在過去 18 個月裡做的唯一決策就是不擴產，然後把 2027 年賣光。這個決策的價值，要到 2028 年才能評價。</p></div><div class="section"><div class="section-title">資本配置：三次決策，兩次對，一次錯</div><p class='txt'>決策一，2013 年約 25 億美元收購爾必達。那一次美光用不到兩週的現金流買下了全球第三大 DRAM 產能，直接把 DRAM 份額從 12% 拉到 25% 左右。這筆交易是記憶體史上最划算的併購之一，代價是背上了沉重的債務，後來花了七年才還清。</p><p class='txt'>決策二，2026 年不擴產。資本支出 385.3 億（反推），佔營業現金流 29.7%，同期把 47.4 億債務留在帳上、1,226.4 億現金攢著。這個選擇的結果是 2027 年 HBM 產能價格和數量全部鎖定，同業供給缺口延續到 2028 年。這是 Mehrotra 任內最賺錢的一次「不作為」。</p><p class='txt'>決策三，2018 年 5 月授權 100 億美元回購，並在 FY2019 的高位執行了大部分。隨後的 FY2019 淨利從 141 億掉到 63 億，FY2020 掉到 27 億。這不是造假，是延遲了一個季度的週期判斷。同一個人在 2018 年和 2026 年做了兩次相反的決策，2018 年買，2026 年存。上一次錯了，這一次可能是對的，但兩次都不是用模型，是用判斷。</p><p class='txt'>這與「不擴產」不矛盾。不擴的是當期產能，擴的是三年後的產線。博伊西的新 DRAM 廠、紐約 Clay 的大型廠、廣島的 EUV 產線，都是 2022 到 2024 年就宣布的項目，交付期落在 2027 到 2030 年。這些項目的資本支出不會出現在 2026 年的 385 億裡，會出現在 2028 年。</p></div><div class="section"><div class="section-title">誠信與治理：報表乾淨，條款不透明</div><p class='txt'>任內沒有會計重述，沒有 SEC 執法案件，沒有高管因個人行為離職。審計意見是標準的無保留，審計機構連續任職多年，這一點沒有異常。董事會按美股標準設置：多數獨立董事、審計委員會全部由獨立董事組成、有高管持股指引。這些是基本盤，美光沒有在這上面失分。</p><p class='txt'>減分項在信息披露的尺度。12/17 電話會給的信息量很足：2027 年 HBM 售罄、FY2027 逾 80% 簽約、FY2028 近一半鎖定、協議延至 2030 年之後。缺的信息同樣關鍵：價格是固定還是浮動、有沒有重新談判條款、違約怎麼辦、這 80% 覆蓋的是收入還是產量。</p><p class='txt'>一個敢把長約簽到 2030 年之後卻不說合同條款的公司，市場會給它打折，這個折價是合理的。它不是誠信問題，是信息不對稱。管理層拿走了 8 分的信息，付錢的一方只能按 6 倍而不是 8 倍再貼現。</p></div><div class="section"><div class="section-title">接班人：70 歲的 CEO，沒有公開的 B 計畫</div><p class='txt'>Mehrotra 1956 年生，2026 年 70 歲，從 2017 年做到現在已經是第九年。記憶體業 CEO 的任期通常到 65 歲上下。公司沒有公開的繼任時間表，這一點在委託書裡的表述只是「董事會有繼任計畫流程」。</p><p class='txt'>內部最接近的兩個人，Sadana 是商務出身，DeBoer 是技術出身，兩人都沒有管過完整的 P&L 和 385 億的資本支出。CFO Murphy 是最像過渡人選的一位。這種結構在好年景裡不是問題，在週期轉向的時候會變成問題：下一代 HBM 的投資決策、1,226 億現金的去向，都要在 CEO 交接的窗口裡做。</p><p class='txt'>這是我不願意在這個價格加碼的第三條理由。前兩條是 PB 4.75 倍和長約條款不透明。三條加起來，觀察倉夠用。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>管理層給 7 分。做對的是還債、HBM 追趕和不擴產三件事，做錯的是 2018 年頂部回購。誠信乾淨，扣分在週期敏感度和資訊披露。接班人是最大的空白：70 歲的 CEO，沒有公開的 B 計畫，而下一代 HBM4 的資本支出決策正好落在交接窗口。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行业漏斗 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/11-行业漏斗对比/甲骨文-行业漏斗.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/11-行業漏斗對比/甲骨文-行業漏斗-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/11-Industry-Funnel/Oracle-Industry Funnel-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>行业漏斗 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 行业漏斗</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这条漏斗从 AI 算力链的六家公司里筛，标准四条：市值 300 亿以上、ROE 15% 以上、毛利率 40% 以上、有可核对的订单或合同。英伟达、美光、CoreWeave 三家在不同环节被淘汰，微软与亚马逊的云业务只是大盘的一部分、弹性太小。终选是甲骨文，理由不是它最好，是它同时在「有存量现金流、有增量订单、估值没有溢价」三项上得分。</p></div><table class="dt"><caption>同行对比：同一套指标，六家公司</caption><thead><tr><th>公司</th><th>市值</th><th>营收增速</th><th>毛利率</th><th>PE</th><th>ROE</th></tr></thead><tbody><tr><td>英伟达</td><td>3.39 万亿美元</td><td>+103.2%（FY2027Q3）</td><td>74.8%</td><td>15.4x</td><td>117.4%</td></tr><tr><td>美光</td><td>8,713 亿美元</td><td>+366%（FY2027Q1）</td><td>86.7%</td><td>7.0x</td><td>104.5%</td></tr><tr><td>CoreWeave</td><td>310 亿美元</td><td>+168%（2026Q3）</td><td>67.7%</td><td>-（GAAP 亏损）</td><td>-64.0%</td></tr><tr><td>甲骨文</td><td>3,700 亿美元</td><td>+37.6%（FY2027Q2）</td><td>58.7%</td><td>20x</td><td>31.6%</td></tr><tr><td>微软</td><td>3 到 4 万亿美元（量级）</td><td>20% 到 40%（量级）</td><td>65% 到 70%（量级）</td><td>30 到 40x（量级）</td><td>30% 到 40%（量级）</td></tr><tr><td>亚马逊</td><td>2 到 3 万亿美元（量级）</td><td>10% 到 25%（量级）</td><td>45% 到 55%（量级）</td><td>25 到 40x（量级）</td><td>15% 到 25%（量级）</td></tr></tbody></table><div class="note">英伟达、美光、CoreWeave、甲骨文四家数字来自本批底稿，均为 2026/12/23 收盘口径。微软、亚马逊为 2026 年公开量级参考，未与同日终端核对，只作定位，不进入估值。</div><div class="section"><div class="section-title">漏斗怎么设</div><p class='txt'>第一层筛行业，选的是 AI 基建这条链，不是整个 TMT。第二层四条硬门槛：市值 300 亿美元以上，确保流动性。ROE 15% 以上，确保股东回报。毛利率 40% 以上，确保不是代工型生意。有可核对的订单或长期合同，确保增长不是预测出来的。</p><p class='txt'>六家过完第二层，英伟达、美光、甲骨文留下，CoreWeave 卡在市值与 ROE，微软、亚马逊的云业务弹性不足。第三层看估值，只筛到一家。</p></div><div class="section"><div class="section-title">三家被淘汰的理由</div><p class='txt'>英伟达被淘汰不是因为不好，是因为不属于同一个问题。它是链上的卖方，毛利率 74.8%、ROE 117.4%、营收 +103.2%，是这条链上最赚钱的公司。它的 10-Q 暴露了内控重大缺陷与多项监管调查，那是另一份报告的主题。在本漏斗里，它的 15.4 倍 PE 对应的是一份风险已经换过位置的资产，不做行业首选。</p><p class='txt'>美光的问题在周期位置。毛利率 86.7%、营收 +366%、PE 7.0 倍，这三个数字放在一起是周期顶的典型组合。7 倍 PE 是市场在用峰值盈利折价，不代表便宜。ROE 104.5% 同样不可持续。</p><p class='txt'>CoreWeave 是资产负债表不过关。市值 310 亿，总债务 662.2 亿，Debt/EBITDA 8.67 倍，流动比率 0.44，ROE -64.0%，TTM 自由现金流 -204.2 亿。Backlog 1,325 亿是真的，问题在它的融资成本比合同收益率跑得更快。</p></div><div class="section"><div class="section-title">终选甲骨文：为什么是它</div><p class='txt'>理由一，同时有存量现金流和增量订单。这是六家里唯一一家。数据库与应用的 120.5 亿收入是压舱石，OCI 100.4 亿、+146% 是增量，RPO 6,380 亿是可核对的长约。英伟达只有增量没有存量，美光只有周期没有合同。</p><p class='txt'>理由二，估值没有给溢价。20 倍 TTM、13.3 倍前瞻、4.75 倍 PS，比微软与亚马逊的 30 倍以上便宜一半。市场把它当基建定价，同时还没完全放弃软件的想象。</p><p class='txt'>理由三，它有可以证伪的时间表。FY2027 下半年 FCF 约 -50 亿的指引、Q3 营收增长 36% 到 40% 的指引，两个数字都能在下一个季度验证。别家的故事要么已经兑现完，要么还要等三年。</p></div><div class="section"><div class="section-title">终选的代价要说清楚</div><p class='txt'>选出来不等于买。甲骨文的问题是它被选中的理由同时也是它的问题：有增量订单，所以有巨额资本开支。有存量现金流，所以市场相信它能撑。撑不撑得住，看的是 1,531.2 亿净负债、4.30 倍杠杆、4.92 倍利息覆盖这三条线。</p><p class='txt'>它的天花板也很清楚。毛利率 58.7%，比微软的 65% 到 70% 低一档，比美光的 86.7% 低两档。收入结构越往 OCI 偏，综合毛利率越低，估值倍数也越低。这是一个用今天的高增长换明天的低毛利的交易。</p><p class='txt'>还有一个口径要提醒。这张表用的是各家最新一季的增速，英伟达 +103.2%、美光 +366% 是周期高位，甲骨文 +37.6% 是扩张中段，三家不能直接比。这也是本报告把 PE 列进来的用意，7 倍的英伟达与 7 倍的美光，含义完全不同。</p></div><div class="section"><div class="section-title">漏斗给的结论</div><p class='txt'>六家比一遍，甲骨文是这条链上「生意质量与价格」最不贵的一家。它比英伟达便宜在估值，比美光稳在合同，比 CoreWeave 健康在资产负债表。</p><p class='txt'>但漏斗只能筛出「值得看」，筛不出「值得买」。买入条件还是要回到赔率：117.82 美元到中性 130 只有 10.3%，到悲观 70 是 -40.6%。评级观察，不建仓。</p><p class='txt'>补一句时间。这份对比用的是 12/23 的市值与最新一季的财务，下一次全部重算要等 2027 年 1 月的财报季，那时候 OCI 的增速与 RPO 的环比会给这个漏斗一次重新排序。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>行业漏斗的终选是甲骨文，理由是存量现金流、增量订单、估值未给溢价三项同时成立。但终选只解决「看哪一家」，不解决「现在买不买」。评级观察，不建仓。 六关 43 分。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

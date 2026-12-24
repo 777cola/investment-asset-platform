@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>论文追踪 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261225/13-持仓论文追踪/英伟达-论文追踪.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/13-持倉論文追蹤/輝達-論文追蹤-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/13-Thesis-Tracking/NVIDIA-Thesis-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>论文追踪 — 英伟达</h1>
+  <div class="subtitle">英伟达 (NVDA) | 论文追踪</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $140.81（+4.36%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3.39 万亿美元（240.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.4x（前瞻约 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261225/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>把持有英伟达的论文拆成五条假设：算力需求继续增长、毛利率维持 70% 以上、客户集中度可控、利润能变成现金、治理能在一年内修复。前两条成立，第三条在恶化，第四条贴线（经营现金流除以净利 0.70），第五条没有时间表。这不是一份健康的论文，是一份「还有效但需要盯紧」的论文。论文的证伪条件写得很具体：Q4 毛利率跌破 70%、现金流转化跌破 0.6、罚款计提超过 100 亿美元、出现重述。</p></div><table class="dt"><caption>核心假设与验证状态</caption><thead><tr><th>假设</th><th>当前证据</th><th>验证指标</th><th>状态</th></tr></thead><tbody><tr><td>AI 算力需求 2027 年继续增长</td><td>FY27Q3 营收 1,158.44 亿，+103.2%，Vera Rubin 全面投产</td><td>下季营收指引，四大云厂 2027 年资本开支</td><td>成立</td></tr><tr><td>毛利率维持 70% 以上</td><td>74.8%，但 HBM 2027 年产能售罄、价格已定</td><td>下季毛利率指引</td><td>成立，有压力</td></tr><tr><td>客户集中度可控</td><td>两家客户占应收 810 亿的 35%，应收比 1 月增 425 亿</td><td>客户占比，应收周转天数</td><td>恶化</td></tr><tr><td>利润能变成现金</td><td>OCF 1,588.6 亿 / 净利 2,262.6 亿 = 0.70，递延收入 64 亿降至 49 亿</td><td>OCF 除以净利，递延收入</td><td>贴线</td></tr><tr><td>治理与内控一年内修复</td><td>四项重大缺陷，整改无时间表，罚款未计提</td><td>2027 年 2 月 10-K 内控意见</td><td>未验证</td></tr></tbody></table><div class="note">证据来自 FY2027Q3 财报（11/17）与 10-Q（12/9）。状态为本报告判断。</div><div class="section"><div class="section-title">五条假设，两条硬、两条软、一条悬着</div><p class='txt'>硬的两条是需求和毛利率。FY2027Q3 营收 1,158.44 亿、同比 +103.2%，毛利率 74.8%，Vera Rubin 在 12 月 21 日确认全面投产，需求这条暂时没有反证。毛利率这条成立但有压力，美光说 2027 年 HBM 产能全部售罄、价格和数量都已确定，上游涨价会给成本端带来两到三个点的压力。</p><p class='txt'>软的两条是客户集中和现金转化。两家客户占应收 35%，应收从 1 月的 385 亿涨到 810 亿，这两项都在往坏的方向走。经营现金流除以净利 0.70，刚好压在门槛上，递延收入从 64 亿降到 49 亿，方向也不对。悬着的那条是治理，10-Q 说整改没有时间表，罚款没有计提，这两件事在 2027 年 2 月之前不会有答案。</p></div><div class="section"><div class="section-title">证伪条件：四条，写得越具体越好</div><p class='txt'>第一条，Q4 毛利率跌破 70%。这意味着 HBM 与 CoWoS 的涨价转嫁不出去，74.8% 就是峰值，估值要按周期股重算。第二条，经营现金流除以净利跌破 0.6。这意味着应收继续膨胀，利润的成色要重估，去劣筛选的第 5 条从贴线变成不过。第三条，出口管制罚款一次性计提超过 100 亿美元。按 241.8 亿摊薄股本，相当于每股 0.41 美元，占前瞻 EPS 14.2 美元的 2.9%，超过这个数就伤到 EPS 本身。</p><p class='txt'>第四条，出现财务重述。这是最严重的一条，一旦收入确认被重新表述，EPS 和 PE 同时失效，估值要推倒重来。第四条的概率最低，但它是唯一一条会让人彻底退出而不是减仓的理由。把四条写下来，是为了在事情发生时能按计划动作，而不是临时判断。</p></div><div class="section"><div class="section-title">观察日历：接下来 90 天看什么</div><p class='txt'>2027 年 1 月上旬 CES，看 Vera Rubin 的客户名单和出货节奏。1 月底，黄仁勋的 1 美元年薪生效，同时看他是否兑现「2028 年 1 月底前不要新激励」的承诺。2 月中下旬，FY2027Q4 财报与 10-K，这是全年最重要的一份文件，PwC 的内控审计意见会不会恢复，决定了中性倍数能不能从 12 倍抬到 14 倍。</p><p class='txt'>3 月 GTC，看下一代产品线与推理侧的产品策略，这一场主要回答博通与自研 ASIC 的威胁。4 月，FY2028Q1 财报。这张日历里最不值得看的是每月的股价，最值得看的是 2 月那份 10-K 的内控意见。</p></div><div class="section"><div class="section-title">论文的薄弱点在哪</div><p class='txt'>薄弱点不在需求，在付款方。整份论文建立在「2027 年资本开支继续增长」这个假设上，而资本开支的增量越来越依赖 neocloud 与主权 AI 的融资能力。CoreWeave 2026Q3 营收 36.61 亿、同比 +168%，但总债务 662.2 亿、净负债 619.9 亿、利息覆盖为负，12 月 21 日被移出纳斯达克 100。这类客户的支付能力一旦出问题，英伟达的应收和收入会同时受冲击。</p><p class='txt'>补一句时间感。这份论文上一次修订是 12 月 13 日，当时股价 127.53 美元，中性情景 173 美元，结论是持有观察、不追跌。十天后 10-Q 交了，股价 140.81 美元，中性情景降到 170 美元。论文的方向没变，价格和证据变了，这就是为什么追踪要按月做，不是按年做。</p><p class='txt'>第二个薄弱点是时间。论文的五条假设里，只有治理那条有明确的验证时间，其余四条都是「继续观察」。这意味着论文可能在很长时间里既不成立也不证伪，股价在区间里来回。对持仓者来说，最大的成本不是亏损，是时间成本与耐心的消耗。这就是为什么仓位要压在 2% 以内。</p><p class='txt'>补一句时间感。这份论文上一次修订是 12 月 13 日，当时股价 127.53 美元，中性情景 173 美元，结论是持有观察、不追跌。十天后 10-Q 交了，股价 140.81 美元，中性情景降到 170 美元。论文的方向没变，价格和证据变了，这就是为什么追踪要按月做，不是按年做。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>五条假设，两条成立、一条有压力、一条贴线、一条未验证。论文还有效，但不再舒服。证伪条件写清楚，观察日历排好，仓位控制在 2% 以内。评级持有，反弹不追。</p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>去劣篩選 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/2-七条硬指标去劣/CoreWeave-去劣筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/2-七條硬指標去劣/CoreWeave-去劣篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/2-Seven-Hard-Metrics/CoreWeave-Quality Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>去劣篩選 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 去劣篩選</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>七條硬指標是排除工具，不是打分遊戲。CoreWeave 過兩條：毛利率 67.7%、營收 +168%。不過五條：ROE -64.0%、營業利益率 5.7%、淨負債/EBITDA 8.67 倍、利息覆蓋為負、TTM 自由現金流 -204.2億美元。五條不過指向同一個地方，這家公司還在用股東和債權人的錢買增長，沒有把增長變成股東回報。按紀律，它被排除，不進深度池。</p></div><table class="dt"><caption>七條硬指標（去劣篩選）</caption><thead><tr><th>指標</th><th>公司數值</th><th>門檻</th><th>判定</th></tr></thead><tbody><tr><td>ROE</td><td>-64.0%</td><td>大於 15%</td><td>不過</td></tr><tr><td>毛利率</td><td>67.7%（2026Q3）</td><td>大於 40%</td><td>過</td></tr><tr><td>營業利益率</td><td>5.7%（營業利益 2.07億 ÷ 營收 36.61億）</td><td>大於 15%</td><td>不過</td></tr><tr><td>淨負債/EBITDA</td><td>8.67 倍（總債務 662.2億 ÷ 年化 EBITDA 76.4億），按 TTM EBITDA 口徑 11.9 倍（粗算）</td><td>小於 3 倍</td><td>不過</td></tr><tr><td>利息覆蓋</td><td>為負（營業利益 2.07億美元，年化淨利息約 26億美元）</td><td>大於 3 倍</td><td>不過</td></tr><tr><td>自由現金流</td><td>TTM -204.2億美元（營業現金流 72.0億，資本支出約 276.2億）</td><td>轉正</td><td>不過</td></tr><tr><td>營收增速</td><td>+168%（2026Q3，同比）</td><td>大於 15%</td><td>過</td></tr></tbody></table><div class="note">門檻為本報告自訂。EBITDA 反推：662.2 ÷ 8.67 = 76.4 億美元（按 Q3 年化口徑）。TTM 口徑 940.5 ÷ 18.03 = 52.2 億美元</div><div class="section"><div class="section-title">五條不過，過不去的是同一個地方</div><p class='txt'>把五條不過的指標排一排，它們說的是同一件事：這家公司的收入在漲，利潤不在。營收 36.61億美元，毛利率 67.7%，看著是一門好生意。往下走一層，毛利 24.78億，經營利潤 2.07億，營業利潤率 5.7%，離 15% 的門檻差三分之二。再往下，淨虧 7.09億美元，ROE -64.0%。</p><p class='txt'>差額去哪了？折舊進了營業成本，利息進了營業外。加權平均債務成本 7.9%，總債務 662.2億美元，一年現金利息粗算 52億美元，報表上資本化掉一部分，剩下約 26億美元淨利息，仍然比全年經營利潤高出一個數量級。淨負債/EBITDA 8.67 倍，利息覆蓋為負，這兩條不是週期問題，是結構問題。</p><p class='txt'>自由現金流是最硬的一條。TTM 經營現金流 72.0億美元，資本支出約 276.2億（按 72.0 加 204.2 反推），缺口 204.2億美元。這個缺口過去一年靠三樣東西補：債務、可轉債、股本。股本從約 3.82億股增到 5.5613億股（按同比 +45.7% 反推），空頭 9,756萬股、佔流通 17.5%。指標裡的 ROE 是負數，股民手裡的股數還在變多，這兩件事同時發生。</p></div><div class="section"><div class="section-title">兩條過的也不是白給</div><p class='txt'>毛利率 67.7% 能過關，是因為這門生意的單位經濟確實好：長期合約每兆瓦每年 2,000 萬至 2,500 萬美元（四到五年期），短期合約超過 4,000 萬美元，公司 7 月全線漲價約 25%、季末再漲 10%，老一代 H100 一個季度漲 30% 至 50%。電力、機櫃、網路都自己設計，毛利率自然高。</p><p class='txt'>營收 +168% 能過關，是因為需求端真的缺算力。backlog 1,325億美元，單季新增 285億，同比 +138%，2027 年前的容量基本賣完。但這兩條過關的指標有一個共同點：它們都發生在損益表的上半部分，都還沒走完折舊和利息。用一句更直白的話，毛利率是「租出去的價格減營運成本」，淨利率才是「股東最後剩下什麼」。</p></div><div class="section"><div class="section-title">不過是否致命：公司不會立刻死，股東回報是已經死了</div><p class='txt'>七條不過五條，不等於公司明天倒閉。它有 1.7GW 已上線電力、4.6GW 簽約電力、1,325億美元在手合約，2026 年營收指引 130 至 133億美元，未來三個月還能收 90億美元預付款，12/14 當週又拿到 43億美元投資級貸款。現金 42.3億美元，流動比率 0.44 說明短期要滾動融資，說明不了償付能力。</p><p class='txt'>致命的地方在股東這一層。公司已經不靠無擔保債融資，理由是收益率不划算，同期它的無擔保債收益率超過 15%，信用違約互換報價約 1,000 個基點到 2026 年 10 月中（LSEG 口徑隱含五年違約機率約 63%），標普評級 B+。這種融資結構下，新增的價值先歸債權人，股東拿到的是波動。七條裡 ROE、自由現金流、利息覆蓋三條同時不過，對股東就是致命組合。</p></div><div class="section"><div class="section-title">去劣篩的用法：過了就留下，不過就劃掉</div><p class='txt'>七條硬指標的作用不是給公司排隊，是省時間。CoreWeave 在第一條和最後一條上很亮，中間五條全部亮紅燈，這種組合在篩選裡的含義很清楚：它是「高增長的重資產」，不是「一流的賺錢機器」。這類公司在牛市裡漲得最快，在融資收緊時跌得最狠，2026 年 11 月那一輪已經演示過一次，股價從 52 週高 138.25美元跌到 11/20 的 39.51美元，回撤 71.4%（粗算）。</p><p class='txt'>所以這份報告的處理是：劃掉，放進觀察名單，等它自己把五條裡的三條變綠再談。變綠的順序大概率是利息覆蓋先動（債務成本降 250 個基點、舊貸款還掉一半），然後毛利率維持、自由現金流最後轉正。在自由現金流轉正之前，七條裡永遠是過兩條。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>七條過兩條，CoreWeave 被去劣篩排除。毛利率 67.7% 和營收 +168% 是真的，ROE -64.0%、利息覆蓋為負、TTM 自由現金流 -204.2億美元也是真的。這不構成做空理由，也不構成買入理由，只構成「現在不研究它值多少錢」的理由。等自由現金流拐點出現，再把這七條重算一遍。評級維持「迴避，不建倉」，0% 倉位，等自由現金流出現拐點再重算這七條。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

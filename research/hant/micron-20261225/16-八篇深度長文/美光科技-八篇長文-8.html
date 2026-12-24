@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>08 決策框架：三個數字，三條線，一個動作 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261225/16-八篇深度长文/美光科技-08-决策框架.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261225/16-八篇深度長文/美光科技-八篇長文-8.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/16-Eight-Long-Essays/Micron Technology-Eight Essays-8.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>08 決策框架：三個數字，三條線，一個動作 — 美光科技</h1>
+  <div class="subtitle">8 篇系列之八</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $771.03（-0.37%，12/23 收盤） &nbsp;·&nbsp; 市值 約 8,713 億美元（11.3 億股） &nbsp;·&nbsp; PE(TTM) 約 7.0x（前瞻約 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261225/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>前七篇拆解完之後，決策可以壓縮成三個數字、三條線、一個動作。三個數字是 480、980、1,450。三條線是加倉 620、減倉 1,150、證偽是毛利率 75% 和 capex 占營業現金流 45%。一個動作是持有，不追高。</p></div><table class="dt"><caption>決策表</caption><thead><tr><th>條件</th><th>價格或指標</th><th>動作</th><th>倉位</th></tr></thead><tbody><tr><td>現在</td><td>771.03 美元</td><td>持有，不加</td><td>0.5% 觀察倉</td></tr><tr><td>回落且無證偽</td><td>620 美元以下</td><td>加倉</td><td>3%</td></tr><tr><td>長約條款披露為固定價</td><td>不限價格</td><td>加碼</td><td>3%</td></tr><tr><td>升破</td><td>1,150 美元以上</td><td>減倉</td><td>減半</td></tr><tr><td>毛利率跌破</td><td>75%</td><td>減半</td><td>減半</td></tr><tr><td>資本支出占營業現金流超</td><td>45%</td><td>減半</td><td>減半</td></tr></tbody></table><div class="note">倉位為佔股票資產比例的建議值。</div><div class="section"><div class="section-title">三個數字是怎麼來的</div><p class='txt'>用一個 EPS 錨：FY2027 全年約 160 美元（粗算，Q1 已實現 41.19，Q2 指引中值 680 億）。給 3 倍、6 倍、9 倍，得到 480、980、1,450。三個倍數不是隨便給的，它們對應 2027 年末淨資產約 3,600 億的 1.5 倍、3.1 倍、4.6 倍市淨率，全部落在記憶體股 1.2 到 4.5 倍的歷史區間裡。</p><p class='txt'>480 這個數字還有第二個算法：毛利率打回 45%，EPS 約 53 美元，給 9 倍得到 477。兩個算法落在同一個位置，說明這個下限不是隨便定的。</p><p class='txt'>1,450 這個數字的算法：FY2028 EPS 到 181 美元，給 8 倍。這需要 HBM 2028 年繼續漲價，機率不高。所以我把 1,450 放在 25% 的機率上，而不是 50%。</p></div><div class="section"><div class="section-title">三條線是怎麼定的</div><p class='txt'>加碼 620。這個價格是中性 980 的 6.3 折，是 FY2027 EPS 160 的 3.9 倍，是 2027 年末淨資產 3,600 億的 1.9 倍市淨率。三個口徑都在「便宜但不極端」的區間。這個位置的賠率是 1,450 對 480 的 2.3 比 1，但位置從 55% 分位降到了 18% 分位（粗算）。</p><p class='txt'>減碼 1,150。這個價格是 7.2 倍 FY2027 EPS，是樂觀 1,450 的 79%。從這個位置往上只剩 26% 空間，往下有 58%，賠率 0.45 比 1。減碼的理由不是看空，是賠率變差。</p><p class='txt'>證偽兩條：毛利率 75%、capex 佔經營現金流 45%。這兩條不看價格，觸發就減半。理由是一條針對盈利，一條針對紀律。毛利率 75% 是 Q1 86.7% 減 11.7 個點，說明產能利用率或價格至少有一個轉向。capex 45% 是歷史週期頂的水平，說明管理層在擴產。</p></div><div class="section"><div class="section-title">一個動作，和三個不做</div><p class='txt'>一個動作是持有，不追高。持有是因為 2027 年被長約鎖住、淨現金 1,179 億、賠率 2.3 比 1。不追高是因為位置在區間中上部，PB 4.75 倍在歷史高位，且三項關鍵資訊（長約條款、現金用途、HBM4 份額）都還沒披露。</p><p class='txt'>三個不做：不做空。7 倍本益比加上 1,179 億淨現金，做空的賠率很差，2027 年被鎖住意味著至少還有兩個季度的財報會很好看。不滿倉。單季波動 10% 是常態，滿倉會被波動打出。不做定期定額。週期股不適合定投，定投會在頂部買最多。</p><p class='txt'>還有一條：不在財報日前後調倉。12/17 盤後 -8%、12/18 -6.2%，這種波動裡做的決定事後看大概率是錯的。財報後至少等三個交易日。</p></div><div class="section"><div class="section-title">框架的失效條件</div><p class='txt'>這個框架有兩個失效條件，寫在這裡是為了日後能回頭檢查。第一，如果長約被披露為固定價格且不可撤銷，那 2027 年的確定性會大幅上升，中性可以從 980 上修到 1,300 以上，三條線要整體上移。第二，如果 HBM4 的份額在 2027 年明確倒向 SK海力士，那 EPS 錨 160 就不成立，三個數字要整體下修。</p><p class='txt'>兩個條件裡，第一個是利好，第二個是利空。它們的時間點都在 2027 年，都不在眼下。所以眼下的動作不需要改：持有，不追高，等。</p></div><div class="section"><div class="section-title">用這套框架解讀接下來三個月的價格</div><p class='txt'>三個月裡能看到的資訊只有三類：2027 年 1 月下旬四大雲廠的 2027 capex 指引、2 月上旬 SK海力士的 Q4 財報、3 月下旬美光的 FY2027Q2 財報。三類資訊裡，第一類決定 2028 年需求的輪廓，第二類決定 HBM 份額的格局，第三類決定毛利率的成色。</p><p class='txt'>把這三個日期寫在日曆上，其餘時間不看盤。這樣做的好處是：價格的波動會被自動過濾成噪音，只有這三類資訊會觸發動作。如果三個月裡三類資訊都是好的，價格到 1,150 就減。如果都是壞的，價格到 620 也不加，等證偽線先觸發。</p></div><div class="section"><div class="section-title">最後一句</div><p class='txt'>這份研究的結論可以用一句話說完：這是一家被修好了資產負債表的週期公司，站在週期最賺錢的那個季度，市場用 7 倍市盈率給了它一個「不信」的價格，用 4.75 倍市淨率給了它一個「太貴」的價格。兩個價格都是對的，區別只在於你用哪個分母。</p><p class='txt'>所以動作是持有，不追高。等 620，或者等長協條款講清楚，或者等毛利率掉到 75%。三件事裡任何一件發生，這套框架才有下一步。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>三個數字 480、980、1,450。三條線：620 加、1,150 減、毛利率 75% 或資本支出 45% 減半。一個動作：持有，不追高。兩個失效條件寫在紙上，等 2027 年驗證。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

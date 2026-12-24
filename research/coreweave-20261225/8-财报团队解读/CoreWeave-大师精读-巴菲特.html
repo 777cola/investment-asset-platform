@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大师精读（巴菲特）：现金流表才是正文 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/8-财报团队解读/CoreWeave-大师精读-巴菲特.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/8-財報團隊解讀/CoreWeave-財報團隊解讀-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/8-Earnings-Team-Read/CoreWeave-Earnings Team-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>大师精读（巴菲特）：现金流表才是正文 — CoreWeave</h1>
+  <div class="subtitle">利润表是观点，现金流量表是事实</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>利润表可以讲故事，现金流量表只能说事实。这份三季报的现金流量表说的事实是：经营现金流 72.0亿美元，资本开支 276.2亿，缺口 204.2亿。再看资产负债表：总债务 662.2亿，净资产 40.4亿。巴菲特读完这两张表，会把利润表合上。</p></div><div class="section"><div class="section-title">自由现金流：负 204.2亿美元</div><p class='txt'>TTM 经营现金流 72.0亿美元，资本开支 276.2亿（现金流口径，反推），自由现金流 -204.2亿。三个季度里没有改善的迹象：Q2 上半年设备支出 141亿、经营现金流约 37亿，Q3 单季资本开支 145亿。再投比 3.8 比 1，每收 1 块钱现金就投出去 3.8 块。</p><p class='txt'>巴菲特会算 owner earnings。他的定义是「净利加折旧摊销，减去维持竞争地位所需的资本开支」。这家公司的「维持性资本开支」是折旧加残值，因为 GPU 六年换代，维持 1.7GW 的机队每年要买新卡。全部资本开支都算维持性支出，owner earnings 就是 -204.2亿。</p><p class='txt'>有人会说这是成长型资本开支，未来会有回报。问题是这个未来已经被写进了 1,325亿 backlog，而 backlog 对应的交付还需要继续投钱。在现金流为正之前，「成长」和「维持」没有区别，都是消耗。</p></div><div class="section"><div class="section-title">资本结构：五层钱，股东排最后</div><p class='txt'>把这台机器的钱按清偿顺序排一遍：最前面是客户预付款，未来三个月要收 90亿，这是客户的钱，本质是收入提前到账，不是负债，但也不能随便动。第二层是 43亿美元投资级 DDTL，有客户合同做抵押，最安全。第三层是债务本金 356亿美元与租赁负债 163亿美元，到 9 月 30 日合计 662.2亿。第四层是 72亿美元可转债（4 月 35亿 1.75%、9 月 37亿 2.875%），股价涨上去就转成股本。最后一层是股东权益，40.4亿美元。</p><p class='txt'>巴菲特会指出一个常被忽略的点：DDTL 和租赁负债的抵押品就是机队与客户合同，一旦某个合同出问题，贷款条款允许扣留现金。这意味着最安全的钱（有抵押）在最前面，最不安全的钱（普通股）在最后面，而股东权益只占总资产的 6% 左右（40.4 ÷ 702.5 粗算）。</p><p class='txt'>他最反对的就是这种结构下的增长。增长带来的每一块钱溢价，先给有抵押的债权人，普通股东拿到的是剩下的一点点。</p></div><div class="section"><div class="section-title">折旧年限与残值：六年之后这批卡值多少</div><p class='txt'>公司在电话会上说 GPU 按六年折旧，2027 年 13 万张到期、2028 年约 17 万张。巴菲特会问：六年之后这批卡值多少钱？今天的答案是「值钱」，因为 H100 三季度还在涨价 30% 至 50%。六年后的答案没人知道。</p><p class='txt'>会计上的处理是直线折旧，残值接近零，这在牛市里是保守的，在技术迭代里也是保守的。保守的折旧意味着前几年利润被压、后几年利润释放。2027 年那 13 万张到期，就是折旧释放的时刻，公司说能带来接近 40亿美元年化增量收入，几乎全是利润。</p><p class='txt'>这套设计在财务上是聪明的，也是脆弱的。聪明在债随合同走，合同到期债还清，设备归公司。脆弱在同一批设备，如果 2027 年没有人续约，公司的乐观情景就蒸发了。巴菲特的判断标准很简单：如果一笔投资收益依赖「六年后有人愿意以今天的价格租我的旧机器」，这笔投资就不该用今天的利润表去估值。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>巴菲特读完现金流表就会合上文件：owner earnings -204.2亿美元，股东权益占资产 6%，债务 662.2亿。他会说这是一次杠杆收购，不是一笔投资，不给买入价。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

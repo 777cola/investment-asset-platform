@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team Lead summary — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/5-四角色并行分析/甲骨文-TeamLead-汇总.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/5-四角色並行分析/甲骨文-四角色-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261225/5-Four-Role-Analysis/Oracle-Four Roles-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Team Lead summary — Oracle</h1>
+  <div class="subtitle">Four points of divergence across four perspectives, and the final verdict</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $117.82 (-0.20%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 370 billion (3.14 billion shares) &nbsp;·&nbsp; PE(TTM) Around 20x (forward around 13.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261225/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Four analysts each wrote a piece. Their conclusions point the same way; they diverge on reasoning and weighting. The commercial view holds that the orders are real; the risk view holds that the quality of those orders is unclear. The financial view calls capex a bottomless pit; the industry view calls it a toll that must be paid. With four points of divergence, the Team Lead ruled on each one, and all of them landed on the same action: watch, do not build a position. The rulings rested not on who argued loudest but on which claim the next quarter's numbers can verify.</p></div><div class="section"><div class="section-title">Disagreement 1: Is the growth real or bought</div><p class='txt'>The business analyst argues the growth is real: revenue of RMB 22.09 billion came in above the consensus of RMB 770 million, Q3 guidance of 36% to 40% is above the market expectation of 35.8%, RPO is up RMB 115 billion year over year, and OCI is up 146%. The risk analyst's response is a single number: strip out OCI and the rest of the business grew only 0.7% year over year (rough calculation).</p><p class='txt'>The verdict sides with the risk analyst, but the conclusion is not that "the growth is fake." The growth is real, and so is its cost. 99% of the revenue increment comes from OCI (rough calculation: non-OCI added only RMB 80 million against a total increment of RMB 6.04 billion), and this business carries lower gross margins and heavier capex. The real issue is not whether the orders are genuine, but that this business has switched to a different growth model, and the valuation anchor must shift with it. The verdict is therefore: growth is real, quality has declined, and no software-stock multiple is warranted.</p></div><div class="section"><div class="section-title">Divergence 2: Is the RMB 30.83 billion capex a moat or a bottomless pit</div><p class='txt'>Industry analysts see this as a toll that must be paid. Without building, there is no OCI; without OCI, there is no +146% growth, and the RPO of RMB 638.0 billion would be out of the question. Financial analysts see it as a bottomless pit: RMB 30.83 billion in a single quarter, above the consensus of 52.6%, free cash flow of -RMB 24.42 billion covered by debt issuance, total debt of RMB 187.85 billion and net debt of RMB 153.12 billion.</p><p class='txt'>Verdict: both are right; the difference is timing. If capex peaks in the second half of FY2027, it is the cost of building a moat and impairment is acceptable. If it keeps rising in FY2028, it is a bottomless pit. The company's signal is FCF of about -RMB 5 billion in the second half; if that number is delivered, the answer is the former. So the verdict on this point is: pending verification, with the test being whether Q3 capex falls back from RMB 30.83 billion.</p></div><div class="section"><div class="section-title">Divergence 3: Is a 20x PE cheap or a trap</div><p class='txt'>The commercial view holds that 20x TTM and 13.3x forward are a discount for a company growing revenue +37.6%. The financial view holds that this PE is unusable: of RMB 4.877 billion in net profit, RMB 1.44 billion is adjustments (rough estimate), and free cash flow on a true cash basis is -RMB 43.17 billion, so PE breaks down in the face of negative cash flow.</p><p class='txt'>The verdict sides with the financial view. The primary valuation anchor shifts to EV-EBITDA of 13.19 and free cash flow, with PE as reference only. On the primary anchor, enterprise value of RMB 523.1 billion against EBITDA of RMB 43.7 billion is 12x — not a software company's multiple, but near the ceiling for an infrastructure company. So "cheap" does not hold; it is merely not expensive.</p></div><div class="section"><div class="section-title">Divergence 4: Prices are up 21% — should the previous conclusion be revised?</div><p class='txt'>The risk analyst notes that the conclusion of the previous report on 12/13 was to watch without building a position, when the share price was 97.18 and the six-gate score was 40. Now the price is 117.82, up 21.2% (rough calculation), and the six-gate score is 43. The score has risen and so has the price—should the stance be changed?</p><p class='txt'>Ruling: no change. The rise to 43 comes from information completeness, with discipline recovering from 4 to 7, while the margin of safety falling from 7 to 6 exactly offsets the price gain. None of the three trigger conditions (rating outlook stabilizing, free cash flow turning positive, Debt/EBITDA peaking and rolling over) has been met. The higher the price, the worse the odds, so the conclusion can only be more conservative, never more aggressive.</p></div><div class="section"><div class="section-title">Final verdict: watch, do not build a position</div><p class='txt'>Four perspectives, one sentence: the orders are real, and so is the negative cash flow. The former is why this company belongs at the top of the list; the latter is why we cannot buy now. Rating: Watch. No position, 0% allocation.</p><p class='txt'>Two triggers, either one upgrades it to a trial position with a 2% cap: free cash flow improving for two consecutive quarters, or the price returning to USD 100 with H2 FCF guidance unchanged. One veto: any rating agency downgrading it to speculative grade means we walk away outright, regardless of price.</p><p class='txt'>One more time discipline. Even if either trigger is met, we wait until after February 2027; no position and no short during this period. The reason for not shorting is that volatility is unpredictable: peer CoreWeave fell more than 70% from its high and still posted a single-day +14.3% rebound in December. First on the list, 0 position, waiting for the numbers.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>The verdict matches the previous round: rating under review, no position. The disagreement is not about direction but about timing. The next validation point is FY2027Q3 capex and quarter-on-quarter RPO; these two figures will determine whether this score of 43 moves toward 50 or toward 30.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/25</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>管理層縱深 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/6-管理层纵深/英伟达-管理层纵深.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/6-管理層縱深/輝達-管理層縱深-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/6-Management-Deep-Dive/NVIDIA-Management-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>管理層縱深 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 管理層縱深</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>英偉達的管理層問題不是能力問題，是制度問題。黃仁勳 1993 年創立公司，至今掌舵，持股約 3.5%，本季把基本年薪從 150 萬美元降到 1 美元、放棄約 1.89 億美元未歸屬股權，2028 年 1 月底前不要新股權。這是把個人利益押回公司的動作。另一邊，董事會批准了他因違反《行為準則》《利益衝突政策》短暫辭職後的復職，10-Q 承認財務報告內控存在重大缺陷、披露控制無效，整改沒有時間表。能力滿分，制度零分，兩者同時成立。</p></div><table class="dt"><caption>關鍵人（持股與薪酬為公開披露口徑）</caption><thead><tr><th>姓名 / 機構</th><th>職務</th><th>持股</th><th>薪酬</th><th>履歷</th></tr></thead><tbody><tr><td>黃仁勳</td><td>創始人、總裁兼 CEO</td><td>約 3.5%（約 8.6 億股，粗算）</td><td>基本年薪 1 美元（原 150 萬美元），放棄約 1.89 億美元未歸屬股權</td><td>1993 年共同創立，任 CEO 至今，經歷 2000 年、2008 年、2022 年三輪深度回撤</td></tr><tr><td>Colette Kress</td><td>執行副總裁兼 CFO</td><td>低於 0.1%（粗算）</td><td>未單獨披露</td><td>2013 年加入，2018 年起任 CFO</td></tr><tr><td>Jay Puri</td><td>執行副總裁，全球現場營運</td><td>未披露</td><td>未披露</td><td>長期負責全球銷售與渠道組織</td></tr><tr><td>董事會審計委員會</td><td>監督財務報告與內控</td><td>不適用</td><td>董事薪酬</td><td>獨立董事占多數，對 10-Q 延期與內控缺陷負監督責任</td></tr></tbody></table><div class="note">持股與薪酬為公開資料口徑，粗算部分已標註。審計委員會不單獨披露成員姓名，本表按機構列示。</div><table class="dt"><caption>資本配置紀錄（近 12 個月）</caption><thead><tr><th>項目</th><th>金額 / 動作</th><th>佔市值或利潤</th><th>評價</th></tr></thead><tbody><tr><td>股利</td><td>季度每股 0.01 美元，年化約 9.6 億（粗算）</td><td>股息率 0.03%</td><td>聊勝於無，不是回報股東的主要方式</td></tr><tr><td>回購</td><td>本季 222 億，剩餘額度 2,273 億</td><td>剩餘額度占市值 6.7%（粗算）</td><td>力度大，但同期在發債</td></tr><tr><td>發債</td><td>長期債務 75 億增至 324 億，年內新發 250 億票據</td><td>總債務 387.1 億元</td><td>淨現金 380.2 億仍發債，用途要問</td></tr><tr><td>表外承諾</td><td>5,180 億承諾投資 + 320 億 neocloud 協議 + 1,100 億擔保</td><td>合計 6,680 億元，占市值 19.7%（粗算）</td><td>風險歸屬不清，是最大的資本配置未知數</td></tr><tr><td>擴產與技術</td><td>Vera Rubin 全面投產（12/21 年終信），SpaceX 太空算力平台 2027 年發射</td><td>研發與生態投入</td><td>以承諾換產能，以合作換場景</td></tr></tbody></table><div class="note">回購、債務、承諾數據來自 10-Q（12/9）。年化股息 0.04 美元乘 240.6 億股得 9.6 億，為粗算。</div><div class="section"><div class="section-title">關鍵人物：一套班子撐了三十年</div><p class='txt'>輝達的權力結構非常集中。黃仁勳 1993 年創立公司，任 CEO 至今，持股約 3.5%、約 8.6 億股（粗算），按 140.81 美元計算市值約 1,211 億美元（粗算）。CFO Colette Kress 2013 年加入、2018 年上任，任內經歷了營收從百億到三千多億的擴張，也是這份 10-Q 的簽署人。全球銷售由 Jay Puri 長期負責。這套班子的優點是穩定，缺點是穩定到沒有第二個人能替代 CEO 對外講話。2026 年 11 月 11 日他短暫辭職又復職的那幾個小時，公司沒有給出繼任安排，市場也沒有得到任何解釋，這件事本身就說明了治理的彈性有多低。</p></div><div class="section"><div class="section-title">資本配置：回購大方，融資更值得問</div><p class='txt'>近 12 個月的動作可以分三塊。回報股東這塊，本季回購 222 億，剩餘額度 2,273 億，按 140.81 美元能買回約 16.1 億股、占股本 6.7%（粗算），力度不小。季度股息每股 0.01 美元，年化約 9.6 億（粗算），股息率 0.03%，基本可以忽略。擴張這塊，Vera Rubin 在 12 月 21 日年終信裡確認全面投產，太空算力平台與 SpaceX 合作，2027 年發射，屬於長週期投入。最該問的是融資這塊：淨現金 380.2 億，長期債務卻從 75 億加到 324 億，年內新發 250 億票據。要麼表外的 5,180 億承諾投資需要彈藥，要麼債務成本比調回海外現金便宜。10-Q 沒有解釋，這是下一份 10-K 必須讀的一頁。</p></div><div class="section"><div class="section-title">誠信與治理事件，按時間排</div><p class='txt'>11 月 11 日，黃仁勳因違反《行為準則》《利益衝突政策》短暫辭職，隨即復職。11 月 17 日發布 FY2027Q3 財報，營收 1,158.44 億。12 月 4 日公告 10-Q 延期。12 月 9 日下午 4 點 41 分壓線提交，季度結束後第 45 天，核心數據零重述，但首次披露財務報告內控存在「重大缺陷」，四項分別是高層基調缺失、高管個人關係未申報、資訊未有效傳至財務、舉報熱線未及時升級，披露控制被判「無效」。PwC 已審，此前撤回的 2026 財年內控審計意見沒有恢復，整改沒有時間表。同期披露 SEC、DOJ、商務部及多州調查，2025 年 12 月北加州聯邦大陪審團已發傳票，涉 Megaspeed。兩起證券集體訴訟、至少五起股東派生訴訟，其中一起在德拉瓦州衡平法院，針對董事會批准他復職。</p></div><div class="section"><div class="section-title">薪酬設計的信號：他把錢押回去了</div><p class='txt'>黃仁勳的基本年薪從 150 萬美元降到 1 美元，同時放棄約 1.89 億美元未歸屬股權，2028 年 1 月底前不要新的股權和現金激勵。這套安排的資訊量很大。第一，它把 CEO 的報酬和股價完全解耦，短期內他沒有任何靠市值管理的動機。第二，它在時間上覆蓋了內控整改、監管調查、10-K 審計意見這幾個關鍵節點，等於告訴董事會「這段時間我不拿錢」。第三，1 美元年薪在美國是有先例的訊號，通常出現在創辦人面對信任危機、需要自證清白的時候。這件事對評價管理層是加分，但它不能替代制度：薪酬是姿態，內控是流程，前者修不了後者。</p></div><div class="section"><div class="section-title">接班人：沒有公開計劃，這是風險溢價的一部分</div><p class='txt'>黃仁勳 1963 年生，2026 年 63 歲。公司在 10-Q 裡沒有披露任何 CEO 繼任計畫，公開資料裡也沒有明確的二號人物。2026 年 11 月 11 日那次短暫辭職，董事會幾小時就讓他復職，說明連一個臨時接替方案都沒有走完。這件事的估值含義不是「他會不會出事」，而是「如果他不在了，公司值多少錢」。按 15.4 倍 TTM 算，市場已經給了一份創辦人風險折價，但折價的理由寫在別處，內控、調查、罰款。接班人是另一條獨立的風險線，目前無法量化，只能用倉位控制。可以在 10-K 的 risk factors 裡找一句話，看公司是否把 key personnel 單列，這是最省事的驗證。</p></div><div class="section"><div class="section-title">董事會與審計師：合規，但沒兜底</div><p class='txt'>董事會與審計師的位置也要說清楚。10-Q 由 PwC 審閱，公司同時披露內控重大缺陷與披露控制無效，也就是說審計師並沒有把這份文件判為「不可用」，而是把它的问题寫在了備註裡。這種處理在會計上合規，在治理上等於把判斷交給投資者。董事會層面，批准復職的決定已經被特拉華州衡平法院的派生訴訟挑戰，審計委員會對 10-Q 延期和內控缺陷負有監督責任，但公司沒有公布任何整改時間表。一個董事會在幾個小時裡決定讓 CEO 復職，又用 45 天交不出一份季報，這兩件事之間的張力，就是 4 分的來源。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>管理層評分 4 分。能力與投入沒有爭議，1 美元年薪和 1.89 億股權放棄是明確的利益綁定。制度層面失守：內控重大缺陷、披露控制無效、復職被訴、無接班人計劃。結論是不看衰這個人，也不相信這套制度。執行上體現為倉位上限 2%，並把 2027 年 2 月 10-K 的內控審計意見作為唯一硬驗證點。對應 140.81 美元股價與 170 美元中性情景，持有不加倉。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

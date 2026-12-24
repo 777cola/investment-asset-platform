@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>④ Financial reality: the profit is real, the cash deserves a discount, and the off-balance-sheet items are opaque — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/16-八篇深度长文/英伟达-04-财务真相.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/16-八篇深度長文/輝達-八篇長文-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261225/16-Eight-Long-Essays/NVIDIA-Eight Essays-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>④ Financial reality: the profit is real, the cash deserves a discount, and the off-balance-sheet items are opaque — NVIDIA</h1>
+  <div class="subtitle">Part 8 of 8 · This piece is the foundation of the entire report series</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $140.81 (+4.36%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 3.39 trillion (24.06 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.4x (forward approximately 9.9x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261225/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>The FY2027Q3 income statement leaves nothing to fault: revenue of RMB 115.844 billion, a 74.8% gross margin and net profit of RMB 65.287 billion. The problem lies in the three statements below: TTM operating cash flow of RMB 158.86 billion against net profit of RMB 226.26 billion, a ratio of 0.70. Receivables of RMB 81 billion. Off-balance-sheet commitments and guarantees of RMB 668 billion. The profit is real, but the quality of the cash deserves a discount.</p></div><div class="section"><div class="section-title">Income statement: the growth is real</div><p class='txt'>Quarterly revenue RMB 115.844 billion, +103.2% YoY; gross profit RMB 86.676 billion, gross margin 74.8%; operating profit RMB 77.520 billion; net profit RMB 65.287 billion; EPS 2.70. TTM revenue RMB 361.81 billion, TTM net profit RMB 226.26 billion. Operating margin 66.9% (rough calculation), indicating expenses are not out of control.</p><p class='txt'>The credibility of this income statement rests on two points: first, zero restatements — the core figures in the 10-Q match the press release exactly, with two-source reconciliation deviation within 0.5%. Second, customers are real: revenue comes from racks actually sold, not related-party transactions. Both points were confirmed in the December 9 10-Q.</p></div><div class="section"><div class="section-title">Cash: where 0.70 comes from</div><p class='txt'>TTM net profit was RMB 226.26 billion and operating cash flow RMB 158.86 billion, a ratio of 0.702, just above the 0.7 threshold. The RMB 67.4 billion gap (rough estimate) sits entirely in working capital: receivables rose from RMB 38.5 billion in January to RMB 81 billion, an increase of RMB 42.5 billion; inventory was RMB 39.7 billion; deferred revenue fell from RMB 6.4 billion in July to RMB 4.9 billion.</p><p class='txt'>This is not fraud but a typical feature of an upcycle: orders are recognized first and cash collected later. The danger lies in direction: if growth slows, receivables go uncollected and recognized profit must be written down. Deferred revenue is the leading indicator, and its consecutive decline means advance orders are shrinking.</p></div><div class="section"><div class="section-title">Asset side: RMB 81.0 billion in receivables and RMB 39.7 billion in inventory</div><p class='txt'>Accounts receivable of RMB 81 billion, with two customers accounting for 35% (roughly RMB 28.4 billion, on a rough calculation). Inventory of RMB 39.7 billion, enough to cover 1.36 quarters of this quarter's cost of goods sold of RMB 29.17 billion. Neither figure is outrageous in itself; what is outrageous is the speed of change: receivables rose 110.4% in a year, and inventory is piling up too.</p><p class='txt'>The investor's question is not whether these two items can be collected, but who owes the money. If it is a cloud provider, the risk is low. If it is a neocloud, the risk is high. The 10-Q does not name names, and that is the information gap. The existence of that gap is itself one reason for the valuation discount.</p></div><div class="section"><div class="section-title">Off-balance-sheet: RMB 668.0 billion in commitments and guarantees</div><p class='txt'>RMB 668 billion = RMB 518 billion committed investments + RMB 32 billion neocloud agreements + RMB 110 billion guarantees. It does not enter liabilities, OCF or any ratio, but it is a real funding obligation. Treat it as a quasi-liability and net cash of RMB 38.02 billion immediately turns into net debt, with exposure equivalent to 19.7% of market cap (rough calculation).</p><p class='txt'>The more important question is its relationship to debt issuance. The company holds RMB 76.73 billion in cash and RMB 38.02 billion in net cash, yet issued RMB 25 billion of notes during the year and raised long-term debt from RMB 7.5 billion to RMB 32.4 billion. RMB 22.2 billion of buybacks on one hand, RMB 25 billion of debt issuance on the other. Put these three together and there is an off-balance-sheet account still unexplained.</p></div><div class="section"><div class="section-title">How to read these financials</div><p class='txt'>The correct way to read this: the income statement shows the business, cash flow shows quality, and off-balance-sheet items show risk. The business is first-rate (74.8% gross margin), quality is discounted (0.70), and risk is opaque (RMB 668 billion + unaccrued fines). The three layers cannot offset each other, nor can you look at only one layer.</p><p class='txt'>Mapped to valuation: the neutral case assigns 12x forward PE rather than 15x or more precisely because the third layer is opaque. Looking only at the first layer would lead to the conclusion that "15x is far too cheap." Looking only at the third layer would lead to "completely untouchable." Looking at both layers, the conclusion is hold without adding.</p></div><div class="section"><div class="section-title">A simple three-sentence test</div><p class='txt'>Any research report that cannot be summed up in three sentences has not been thought through. Nvidia's three sentences are: the business scores 10, the financial statements score 4, the price scores 6. The three sentences map to three layers: wanting to hold long term, wanting short-term peace of mind, wanting to buy now.</p><p class='txt'>One last point: every number on the statements is real; the problem lies in the distance between the numbers. Between profit and cash lies RMB 67.4 billion; between cash and commitments lies RMB 668 billion. Distance is risk, risk is a discount, and the discount is 15.4x rather than 25x.</p><p class='txt'>So when reading Nvidia's financials, the order should be: first the cash conversion ratio, then the direction of receivables and deferred revenue, and only last revenue and gross margin. Reverse the order and growth will carry you along.</p><p class='txt'>One last point: every number on the statements is real; the problem lies in the distance between the numbers. Between profit and cash lies RMB 67.4 billion; between cash and commitments lies RMB 668 billion. Distance is risk, risk is a discount, and the discount is 15.4x rather than 25x.</p><p class='txt'>Two of the three layers fail, so the answer is hold without adding. If the statements one day improve from 4 to 8, the three sentences become 10, 8, 6, and the answer becomes add. That is how you write a judgment in testable form.</p><p class='txt'>One last point: every number on the statements is real; the problem lies in the distance between the numbers. Between profit and cash lies RMB 67.4 billion; between cash and commitments lies RMB 668 billion. Distance is risk, risk is a discount, and the discount is 15.4x rather than 25x.</p><p class='txt'>So when reading Nvidia's financials, the order should be: first the cash conversion ratio, then the direction of receivables and deferred revenue, and only last revenue and gross margin. Reverse the order and growth will carry you along.</p><p class='txt'>One last point: every number on the statements is real; the problem lies in the distance between the numbers. Between profit and cash lies RMB 67.4 billion; between cash and commitments lies RMB 668 billion. Distance is risk, risk is a discount, and the discount is 15.4x rather than 25x.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>The profit is real, the cash deserves a discount, and the off-balance-sheet items are opaque. Three statements map to three actions: accept the 74.8% gross margin, accept the 0.70 cash conversion, and accept a neutral PE of 12x.</p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/25</div>
+</body>
+</html>

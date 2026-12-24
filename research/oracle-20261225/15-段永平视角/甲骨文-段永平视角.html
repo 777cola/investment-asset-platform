@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>段永平视角 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/15-段永平视角/甲骨文-段永平视角.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/15-段永平視角/甲骨文-段永平視角-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/15-Duan-Yongping-View/Oracle-Duan Yongping-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>段永平视角 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 段永平视角</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>他在想什么</h3><p class='txt'>六个问题，他都用大白话回答。生意好不好，他说要分开看，数据库是好生意，OCI 不是。十年后还在不在，他说收费站在，路上的车不一定。看不看得懂，他说老生意看得懂，新生意看不懂三年后。什么价格买，他说一百块以下再谈。最怕什么，他说怕借钱借到停不下来。为什么不卖空，他说看不懂的事不做两遍。</p></div><div class="section"><div class="section-title">问一：这门生意好吗</div><p class='txt'>生意好不好，要分开说。数据库那部分是好生意，客户换不掉，一套账务系统换供应商要两年，换错了要重述报表，没人敢赌。毛利率 60% 上下，边际成本接近零，不需要什么资本开支。</p><p class='txt'>OCI 那部分我看了半天，是一块钱收入要花两块钱资本开支的生意。FY2027Q2 营收 220.89 亿，资本开支 308.3 亿，单季自由现金流 -244.2 亿。这种生意要么上游给你账期，要么客户给你预付，要么你自己去借。它现在靠的是第三条，总债务 1,878.5 亿。</p><p class='txt'>所以这门生意是好的那一半，加上我不太喜欢的那一半。合起来叫一般。</p><p class='txt'>我再补一句。生意好不好，不光看赚多少，也看花多少。它一年经营现金流 512.8 亿，资本开支 944.5 亿，缺口 431.7 亿。赚钱的公司不会这样花钱，除非它认为明天更值钱。</p></div><div class="section"><div class="section-title">问二：十年后这家公司还在吗</div><p class='txt'>公司肯定在。数据库这套东西在中国叫「不用不行」，在美国也一样，企业的账都在里面，换的成本太高。这部分业务一年 120 亿上下的收入，毛利高，跑不掉。</p><p class='txt'>但是十年后的甲骨文是不是今天这家甲骨文，我不确定。今天这家公司有一半的收入在卖算力，客户是几家还在烧钱的模型公司。十年后算力是不是还这么缺，是不是还这么贵，谁说得清。11 月商务部一条新规，一个季度就从 RPO 里拿走了 260 亿。</p><p class='txt'>收费站在，路上的车不一定。这句话我说过好几次。</p><p class='txt'>再补一句关于 2029 年。公司说预付款能对冲到 2029 年之后。这句话的意思不是 2029 年前没事，是 2029 年前它需要一直借得到钱。借得到，就有事。借不到，就没事了。</p></div><div class="section"><div class="section-title">问三：你看得懂吗</div><p class='txt'>老生意我看得懂，就是收过路费。新生意我看得懂现在，看不懂三年后。RPO 6,380 亿，只有 15% 在 12 个月内转收入，39% 在 13 到 36 个月，剩下 46% 在三年之后。三年后谁付钱，付不付得起，我不知道。</p><p class='txt'>看不懂的东西，我一般就不碰。不是它不好，是我没有那个本事判断。承认自己不懂，比假装看懂要省钱。</p></div><div class="section"><div class="section-title">问四：什么价格你会买</div><p class='txt'>现在 117.82 美元，我不会买。市值 3,700 亿，扣掉净负债 1,531.2 亿，企业价值 5,231 亿，对应 EBITDA 437 亿是 12 倍。12 倍买一个一半收入在卖算力的公司，不便宜。</p><p class='txt'>我会等到 100 美元以下。那时候上行到 130 有三成，下行到 70 也是三成，赔率是一比一，才算公平。或者不用等价格，等公司自己把账做平，自由现金流连续两个季度改善，我也可以加点。</p><p class='txt'>买股票不是买便宜，是买合算。合算的意思是，你看错了亏得少，看对了赚得多。</p><p class='txt'>还有一条，我不太喜欢用市盈率看这种公司。20 倍、13 倍都是拿利润算的，可它的自由现金流是负的。我宁愿拿企业价值比 EBITDA，12 倍，不便宜。</p></div><div class="section"><div class="section-title">问五：你最怕什么</div><p class='txt'>我最怕它停不下来。盖楼这件事，开始容易，停下来难。停了，收入确认不了，RPO 变不成营收，评级要降。不停，一个季度 308.3 亿，一年一千多亿，债越滚越大。</p><p class='txt'>现在一年利息 88.8 亿，一年股息 62.8 亿。利息比股息还多 26 亿。一门生意做到这个地步，说明它先照顾了债主，再照顾了股东，最后才轮到它自己。</p><p class='txt'>还有一层怕，是它说自己能撑到 2029 年。1,100 亿客户预付款与供应商融资，这句话我信一半。预付款是真的钱，供应商融资是别人的钱，两种钱的性质不一样。</p><p class='txt'>最怕的第三件事，是它把股东的钱当成免费的。一年付 62.8 亿股息，同时借 1,878.5 亿，这不是股东回报，是把风险换了个地方放。真正的股东回报是自由现金流变多，不是股息变多。</p></div><div class="section"><div class="section-title">问六：为什么不干脆做空</div><p class='txt'>不做空。第一，我看不懂它的波动，52 周从 250.25 跌到 92.27，跌了 63%，然后又从 98.60 涨到 120.01，涨了 21.7%。这种股票，方向看对了也可能被抬出去。第二，做空赚的是别人犯错的钱，我不喜欢这种钱。</p><p class='txt'>不做多也不做空，就放在那里看着。看懂了再动手，看不懂就看着。这个市场里，等也是一种本事。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>他的回答合起来就是一句话：这门生意一半好一半看不懂，117.82 美元不便宜，100 美元以下再谈。评级观察，不建仓。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

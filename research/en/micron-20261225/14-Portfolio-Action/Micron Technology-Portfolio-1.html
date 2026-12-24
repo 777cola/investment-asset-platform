@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Micron Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261225/14-组合管理建议/美光科技-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/14-組合管理建議/美光科技-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/micron-20261225/14-Portfolio-Action/Micron Technology-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Portfolio — Micron Technology</h1>
+  <div class="subtitle">Micron Technology (MU) | Portfolio</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $771.03 (-0.37%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 871.3 billion (1.13 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 7.0x (forward approximately 4.0x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/micron-20261225/00-Micron Technology-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core thesis</h3><p class='txt'>A 2.3-to-1 reward-to-risk ratio supports holding; a position at the 55th percentile of the 480 to 1,450 range does not support adding. The two conclusions are not contradictory: in position terms, they mean a 3% cap and 0.5% today.</p><p class='txt'>Add line at USD 620 (a 6.3x discount to the neutral 980, 3.9x FY2027 EPS of 160), trim line at USD 1,150 (7.2x), and falsification triggers are a gross margin of 75% and capex at 45% of operating cash flow; either trigger means halving the position regardless of price.</p><p class='txt'>The most important point is not about Micron itself: if the portfolio already holds AI capex exposure such as Nvidia or Oracle, Micron is a third bet on the same factor, and positions must be aggregated.</p></div><table class="dt"><caption>Positioning recommendation</caption><thead><tr><th>Scenario</th><th>Position</th><th>Rationale</th></tr></thead><tbody><tr><td>Not held</td><td>0.5% tracking position</td><td>The odds are sufficient, but the positioning is not; the observation position buys information rights</td></tr><tr><td>Verified long-term agreement terms (fixed price, irrevocable)</td><td>Increase to 3%</td><td>Uncertainty removed; Neutral could be upgraded to above 1,300</td></tr><tr><td>Falls back below USD 620 with no falsification</td><td>Increase to 3%</td><td>Neutral, 63% of 980, margin of safety in place</td></tr><tr><td>Gross margin falling below 75% or capex exceeding 45% of cash flow</td><td>Halving</td><td>Falsification, regardless of price</td></tr><tr><td>Breaks above USD 1,150</td><td>Halving</td><td>7.2x FY2027 EPS, close to 79% of the optimistic scenario</td></tr><tr><td>Portfolio AI capex exposure has exceeded 25%</td><td>Cap compressed to 1%</td><td>Stack the same factors and calculate exposure on a combined basis</td></tr></tbody></table><div class="note">Position sizes are expressed as a percentage of equity assets.</div><div class="section"><div class="section-title">Position: why 0.5%, not 3%</div><p class='txt'>The 0.5% figure is not a judgment on the company; it is a judgment on the entry point. At USD 771.03, the stock sits at the 55th percentile of the 480 to 1,450 range. A 2.3-to-1 reward-to-risk ratio looks attractive, but the 88% upside requires FY2028 price increases to continue, customers to lock in 2028 volumes early, and all three suppliers to refrain from expanding capacity — all three conditions must hold. The 38% downside requires only that the market believe the cycle is over.</p><p class='txt'>The 0.5% observation position buys information rights: once you hold it, you will closely track quarterly gross margins, capex and long-term agreement terms. That information value does not exist at a 0 position. Wait until the stock falls below USD 620, or until the long-term agreement terms are clarified, before raising the position to 3%.</p><p class='txt'>The cap is 3% rather than 5% for two reasons. First, single-quarter volatility is too high: from 12/17 to 12/23 the stock fell 10.3% in one week (rough calculation), and a 5% position would become a 6.5% actual exposure under such volatility. Second, it is highly correlated with the AI capex factor, so the position's marginal risk is greater than volatility alone would suggest.</p></div><div class="section"><div class="section-title">Price levels: three numbers, one fixed point</div><p class='txt'>Add to the position at USD 620. This price corresponds to a 6.3x discount to the neutral case of 980, 3.9x FY2027 EPS of 160, and 1.9x book value based on end-2027 net assets of RMB 360 billion. All three measures fall in the "cheap but not extreme" range. The trigger is the price being reached, with gross margin and long-term contracts still intact.</p><p class='txt'>Trim the position at USD 1,150. This price is 7.2x FY2027 EPS and 79% of the optimistic case of 1,450. The reason to trim is not a bearish view but deteriorating risk-reward: from 1,150 to 1,450 there is only 26% upside, while from 1,150 to 480 there is 58% downside, turning the risk-reward ratio from 2.3 to 1 into 0.45 to 1.</p><p class='txt'>No stop-loss is needed. The volatility of a cyclical stock will knock out any fixed-percentage stop; in 2026 this stock ranged from 272.32 to 1,255.00, and any 20% drawdown in between occurred. Instead, use falsification-based halving: if gross margin falls below 75%, or capex exceeds 45% of operating cash flow, halve the position regardless of price.</p></div><div class="section"><div class="section-title">Correlation: which bet on the same factor is this</div><p class='txt'>Micron and Nvidia have been highly correlated over the past two years because their demand comes from the same pool of money: capex at the four major North American cloud providers. Micron's correlation with Oracle is also rising, because Oracle's RPO comes from the same pool of money. Micron's correlation with CoreWeave is the highest, because CoreWeave's customers are those same cloud providers.</p><p class='txt'>So the right way to size this at the portfolio level is not "3% in Micron" but "how much total AI capex exposure do we have." If 20% is already in this factor, a 3% Micron position takes combined exposure to 23%, which is a different order of risk. In that case Micron's cap should be cut to 1%.</p><p class='txt'>The negatively correlated side is cash and short-dated bonds. In the "AI capex revised down" scenario, Micron, Nvidia and Oracle fall together, and only cash does not. That is also why a 0.5% observation position suits the current setup better than a 3% position: it preserves ammunition to add below 620.</p></div><div class="section"><div class="section-title">Rebalancing discipline</div><p class='txt'>Run a check after each quarterly earnings report, answering only three questions: is the gross margin above 70%, is capex below 45% of operating cash flow, and have the long-term agreements been renegotiated. If all three are yes, hold the position unchanged. If any one is no, execute according to the falsification line.</p><p class='txt'>Price triggers are executed separately and not mixed with management actions. Add at 620, trim at 1,150, regardless of market sentiment at the time. The value of this discipline is that it turns the decision from "should I do it now" into "do it when the level is hit", reducing the chance for one-off judgment calls.</p><p class='txt'>One reminder: do not adjust positions around earnings dates. Down -8% after the close on 12/17 and -6.2% on 12/18 — decisions made amid such volatility are, in hindsight, most likely wrong. Wait at least three trading days after earnings to let both price and sentiment settle.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Position cap 3%, currently 0.5%. Add on 620, trim on 1,150, halve the position if the thesis is falsified, regardless of price. The three falsification lines are gross margin of 75%, capex at 45% of operating cash flow, and renegotiation of long-term agreements. At the portfolio level, first calculate the combined AI capex exposure; Micron is the Nth bet on this factor, not a diversification.</p></div>
+</div>
+<div class="footer">Micron Technology (MU) · 2026/12/25</div>
+</body>
+</html>

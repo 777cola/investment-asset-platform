@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Financial Analysis (Buffett Perspective) — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/5-四角色并行分析/英伟达-财务分析-巴菲特.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/5-四角色並行分析/輝達-四角色-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261225/5-Four-Role-Analysis/NVIDIA-Four Roles-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Financial Analysis (Buffett Perspective) — NVIDIA</h1>
+  <div class="subtitle">Examine the income statement, cash flow statement and balance sheet one by one</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $140.81 (+4.36%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 3.39 trillion (24.06 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.4x (forward approximately 9.9x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261225/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Bottom line first: the income statement reflects a first-class business, the cash flow statement warrants a 30% haircut, and an invisible finance company stands outside the balance sheet. TTM net profit was RMB 226.26 billion against operating cash flow of RMB 158.86 billion, a ratio of 0.70. The RMB 668 billion of commitments and guarantees is neither debt nor expense, yet it is real risk exposure.</p></div><table class="dt"><caption>Key figures from the three financial statements (TTM and FY2027Q3)</caption><thead><tr><th>Project</th><th>Numerical value</th><th>Basis of presentation</th></tr></thead><tbody><tr><td>Revenue</td><td>RMB 361.81 billion (TTM)</td><td>Q3 single-quarter revenue of RMB 115.84 billion, +103.2%</td></tr><tr><td>Net profit</td><td>RMB 226.26 billion (TTM)</td><td>Q3 single-quarter RMB 65.29 billion</td></tr><tr><td>Operating cash flow</td><td>RMB 158.86 billion (TTM)</td><td>Net profit ratio 0.70</td></tr><tr><td>Free cash flow</td><td>RMB 148.72 billion (TTM)</td><td>Capex of RMB 10.14 billion is derived</td></tr><tr><td>Net cash</td><td>+RMB 38.02 billion</td><td>Cash 767.3 less debt 387.1</td></tr><tr><td>Long-term debt</td><td>RMB 32.4 billion</td><td>RMB 7.5 billion in January, RMB 25 billion of new notes issued during the year</td></tr><tr><td>Off-balance-sheet commitments and guarantees</td><td>RMB 668 billion</td><td>5,180+320+1,100</td></tr><tr><td>Accounts receivable / inventory / deferred revenue</td><td>810 / 397 / RMB 4.9 billion</td><td>Deferred revenue was RMB 6.4 billion in July</td></tr></tbody></table><div class="note">Data from the FY2027Q3 earnings report and 10-Q (12/9).</div><div class="section"><div class="section-title">Income statement: growth and margins are both real</div><p class='txt'>FY2027Q3 revenue was RMB 115.844 billion, up 103.2% year on year, with gross profit of RMB 86.676 billion, operating profit of RMB 77.520 billion, net profit of RMB 65.287 billion and EPS of USD 2.70. TTM revenue was RMB 361.81 billion and TTM net profit RMB 226.26 billion. What gives these numbers their quality is the cost side: an operating margin of 66.9% (rough calculation) shows that R&D and selling expenses have not inflated in step with revenue. ROE was 117.4%, and capex was only RMB 10.14 billion (derived), or 8.8% of revenue (rough calculation). The heavy assets sit with TSMC, SK hynix and CoWoS; the company builds no fabs of its own. This is why it resembles a software company more than a typical manufacturer.</p></div><div class="section"><div class="section-title">Cash flow statement: the 0.70 figure needs to be explained clearly</div><p class='txt'>TTM net profit was RMB 226.26 billion and operating cash flow RMB 158.86 billion, a ratio of 0.702, just above the 0.7 threshold of the quality screen. The RMB 67.4 billion gap (rough estimate) sits in working capital. Receivables rose from RMB 38.5 billion in January to RMB 81 billion, an increase of RMB 42.5 billion, equal to 65% of this quarter's net profit. Inventory of RMB 39.7 billion covers 1.36 quarters of this quarter's cost of sales of RMB 29.17 billion. Deferred revenue fell from RMB 6.4 billion in July to RMB 4.9 billion, moving opposite to revenue growth of +103.2%. Free cash flow of RMB 148.72 billion is enormous in itself, and RMB 148.72 billion less capex of RMB 10.14 billion also reconciles. Buffett would accept this cash, but he would discount the growth rate because the cash has not yet been fully collected.</p></div><div class="section"><div class="section-title">Balance sheet: a manufacturer with a finance subsidiary</div><p class='txt'>Cash of RMB 76.73 billion, total debt of RMB 38.71 billion, net cash of RMB 38.02 billion — it looks clean. Scroll down: long-term debt rose from RMB 7.5 billion in January to RMB 32.4 billion, with RMB 25 billion of notes issued during the year. Why would a company with RMB 38 billion of net cash issue RMB 25 billion of debt? The money most likely went off balance sheet. The RMB 668 billion of commitments and guarantees breaks down into RMB 518 billion of committed investments, RMB 32 billion of neocloud agreements and RMB 110 billion of guarantees. Treat it as debt and the leverage ratio flips instantly from net cash to net debt. Treat it as operating commitments and it is a prepaid bet on 2027 demand. Both readings point to the same thing: this balance sheet is far more complex than it looks.</p></div><div class="section"><div class="section-title">Buybacks and capital allocation</div><p class='txt'>Buybacks this quarter totaled RMB 22.2 billion, with RMB 227.3 billion remaining, equal to roughly 6.7% of market cap (back-of-envelope). At USD 140.81, fully using the remaining authorization would repurchase about 161 million shares (back-of-envelope), or 6.7% of 2.406 billion shares. The question is where the money comes from. TTM free cash flow is RMB 148.72 billion, and this quarter's buyback is only a small slice of it, which looks sustainable. But over the same period long-term debt rose from RMB 7.5 billion to RMB 32.4 billion — buying back stock while issuing debt. Buffett would ask one more question about that combination: is the stock simply too cheap, or is cash trapped overseas or off balance sheet? The 10-Q gives no answer; follow up next quarter. One more detail. Buybacks this quarter were RMB 22.2 billion, but the 10-Q gives no quarterly breakdown, only the RMB 227.3 billion remaining. The authorization signals intent, not execution pace. Buffett recognizes only one test for buybacks: repurchases are shareholder-friendly when the price is below intrinsic value, and when it is above intrinsic value management is propping up its own stock. At USD 140.81 and forward EPS of USD 14.2, 9.9x is not expensive, but it is not "clearly below intrinsic value" either. Look once more at the cash flow structure. The largest positive contribution in operating cash flow is net income of RMB 226.26 billion; the largest negative is a RMB 42.5 billion increase in receivables. Rising receivables are not a bad thing — when orders grow, you book first and collect later. The bad thing is failing to collect when growth slows, forcing restatement of already-recognized profit. That is why 0.70 is more worth watching than the 117.4% ROE.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Buffett would say: this is a business I would own at today's price, but only once the financials can be cleanly valued. Buybacks of RMB 22.2 billion this quarter and RMB 227.3 billion remaining under the authorization show management thinks the stock is cheap; that is not a reason for me to buy.</p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/25</div>
+</body>
+</html>

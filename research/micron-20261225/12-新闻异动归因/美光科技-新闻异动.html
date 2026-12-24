@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新闻异动 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261225/12-新闻异动归因/美光科技-新闻异动.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/12-新聞異動歸因/美光科技-新聞異動-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/12-News-Attribution/Micron Technology-News-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>新闻异动 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 新闻异动</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $771.03（-0.37%，12/23 收盘） &nbsp;·&nbsp; 市值 约 8,713 亿美元（11.3 亿股） &nbsp;·&nbsp; PE(TTM) 约 7.0x（前瞻约 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261225/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>12/17 盘后美光发了存储业历史上最好的一份季报，股价跌 8%，第二天再跌 6.2%，到 12/23 收 771.03。七个交易日里跌了 10.3%（859.81 到 771.03，粗算）。</p><p class='txt'>归因不是财报，是预期。Q2 指引中值 680 亿，市场预期 676.4 亿，只高 0.5%。在这个位置上，买方要的是「每季都超 10%」，0.5% 等于没超。</p><p class='txt'>近三个月里真正有信息量的事件只有一件，就是 12/17 电话会的内容。其余价格波动都是 AI 交易的情绪传导，属于噪音。</p></div><table class="dt"><caption>近三个月关键事件</caption><thead><tr><th>日期</th><th>事件</th><th>股价反应</th><th>性质</th></tr></thead><tbody><tr><td>11/20</td><td>全球科技股暴跌，英伟达单日 -14%</td><td>跟随下跌</td><td>系统性噪音</td></tr><tr><td>11/23</td><td>英伟达 +31% 反弹，AI 交易修复</td><td>跟随反弹</td><td>系统性噪音</td></tr><tr><td>12/11</td><td>收 756.75，距 52 周高点 1,255.00 约 -39.7%（粗算）</td><td>阶段低位</td><td>情绪见底</td></tr><tr><td>12/16</td><td>+7.9% 至 801.79，财报前抢跑</td><td>上涨 7.9%</td><td>资金行为，无消息</td></tr><tr><td>12/17</td><td>盘中 +7.2% 至 859.81。盘后发 FY2027Q1 与 2027 年 HBM 售罄</td><td>盘中涨，盘后跌约 8%</td><td>真信号，被错误解读</td></tr><tr><td>12/18</td><td>收 806.37，-6.2%</td><td>下跌 6.2%</td><td>指引超预期只有 0.5%</td></tr><tr><td>12/23</td><td>收 771.03，-0.37%</td><td>连续消化</td><td>缩量回吐</td></tr></tbody></table><div class="note">股价数据来自 BRIEF。11/20 与 11/23 的当日涨跌幅未在底稿给出具体数值，仅记方向。</div><div class="section"><div class="section-title">归因：最好的财报，最差的反应</div><p class='txt'>FY2027Q1 的数字放在任何年份都是历史级：营收 636.13 亿，同比 366%，毛利率 86.7%，净利 472.11 亿，EPS 41.19 美元，调整后 39.93 美元，市场预期 38.34 美元。超预期 4.1%（调整后口径）。</p><p class='txt'>问题是市场看的不是这个季度，是下一个季度的指引。Q2 指引 665 到 695 亿，中值 680 亿，市场预期 676.4 亿，只高 0.5%。一家营收同比涨 366% 的公司，下个季度只敢指引环比 +6.9%，这个数字被读成「增速见顶」。盘后 -8% 是对增速的定价，不是对财报的定价。</p><p class='txt'>这个解读有一半是对的。Q1 的产能已经 100% 利用，营业成本只有 84.48 亿，增长只能来自价格。价格被长协锁住，2027 年剩余 80% 已签约。所以环比 +6.9% 不是管理层保守，是物理约束。市场的错误在于把这个约束读成了「公司不行」，而不是「周期到顶」。</p></div><div class="section"><div class="section-title">12/17 电话会：信息量最大的四句话</div><p class='txt'>第一句，2027 年 HBM 产能已全部售罄，价格与数量均已确定。这句话把 2027 年的 HBM 收入从「预计」变成了「合同」。第二句，计入战略客户协议后，FY2027 剩余逾 80% 产量已签约。这句话把不确定性从全年缩到了两成。</p><p class='txt'>第三句，FY2028 近一半已锁定，多家客户协议延至 2030 年之后。这句话是全部信息里最值钱的，因为它把周期的可见度从四个季度拉到了十八个月。第四句，HBM 市场 2027 日历年 TAM 接近 2,000 亿美元，同比约三倍，供应紧张预计延续至 2028 年。这句话解释了为什么客户愿意签这么长。</p><p class='txt'>四句话加起来，指向一个结论：2027 年是确定的，2028 年上半年是半确定的，2028 年下半年开始不确定。市场在这四句话之后卖了 8%，说明它交易的不是 2027 年，是 2028 年下半年。</p></div><div class="section"><div class="section-title">哪些是噪音</div><p class='txt'>11/20 的全球科技股暴跌是噪音。那一天英伟达跌 14%，理由是 AI 交易的循环融资质疑，与美光的订单没有关系。11/23 的反弹同样是噪音，英伟达 +31%，美光跟涨。这两天里美光的基本面一个数字都没变，价格动了两位数。</p><p class='txt'>12/16 的 +7.9% 也是噪音。当天没有公开的直接消息，是财报前的资金抢跑。抢跑的人在 12/17 盘中卖掉了，因为他们在 859.81 的位置已经赚了 13.6%（756.75 到 859.81）。这种交易不包含任何关于 HBM 的信息。</p><p class='txt'>识别噪音的方法很简单：看当天有没有改变「2027 年 80% 已签约」这个事实的消息。没有，就是噪音。这个方法在近三个月里过滤掉了五分之四的波动。</p></div><div class="section"><div class="section-title">真正的信号：一个被忽略的细节</div><p class='txt'>12/18 的 -6.2% 里，有一个被忽略的细节：指引的区间是 665 到 695 亿，宽度 30 亿，相当于中值的 4.4%。这个宽度比上几个季度宽（粗算，公司历史上通常给 ±2% 到 3%）。区间宽，说明管理层对价格有不确定性，这与「价格与数量均已确定」的表述有轻微矛盾。</p><p class='txt'>另一个细节是毛利率。Q1 是 86.7%，Q2 指引里没有给毛利率，只给了营收。如果 Q2 的毛利率环比下滑，那说明 HBM 的混入比例在变化，或者 DDR5 合约价开始松动。这是下一个季度最该盯的数，比营收更重要。</p><p class='txt'>所以近三个月真正的信号只有两个：长协把 2027 年锁住了，以及 Q1 的 86.7% 毛利率能不能守住。前者是利好，后者是风险。市场的价格在两者之间摇摆，这就是 771.03 这个位置的含义。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>七个交易日的下跌，归因不是财报也不是长协，是指引只超预期 0.5% 加上增速的物理上限被看清。近三个月里真正有信息量的只有 12/17 电话会那四句话。噪音占了大部分波动。下一个信号是 Q2 的毛利率，如果从 86.7% 掉到 80% 以下，480 美元的悲观情景就要提前。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

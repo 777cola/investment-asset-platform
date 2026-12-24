@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财务分析（巴菲特视角） — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/5-四角色并行分析/CoreWeave-财务分析-巴菲特.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/5-四角色並行分析/CoreWeave-四角色-2.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/5-Four-Role-Analysis/CoreWeave-Four Roles-2.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财务分析（巴菲特视角） — CoreWeave</h1>
+  <div class="subtitle">owner earnings、资本开支与杠杆</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>把这张报表当成自己的公司来读：营收 36.61亿，毛利 24.78亿，经营利润 2.07亿，净亏 7.09亿。一年经营现金流 72.0亿，资本开支 276.2亿，自由现金流 -204.2亿。总债务 662.2亿，净资产 40.4亿。这不是一家在赚钱的公司，是一家在建设的公司，钱来自债权人和股东的新增出资。巴菲特只问一个问题：这些机器的折旧，是不是真实的成本。</p></div><div class="section"><div class="section-title">利润表：从毛利 24.78亿到净亏 7.09亿</div><p class='txt'>2026Q3 营收 36.61亿美元，毛利 24.78亿，毛利率 67.7%。往下，经营利润 2.07亿，营业利润率 5.7%。公司在电话会上强调调整后经营利润 3.79亿，两者差 1.72亿，主要是股权激励和收购摊销。这不是造假，是口径。巴菲特会坚持看 GAAP：股权激励是真实成本，因为它多发了两成股份。</p><p class='txt'>再往下就是利息。Q2 单季净利息 6.40亿，年化约 26亿美元，比 Q2 调整后经营利润 1.28亿高出四倍。Q3 经营利润 2.07亿，净亏 7.09亿，中间差 5.02亿，主要是利息净支出与其他项。加权平均债务成本 7.9%，比一年前降 250 个基点，这是实打实的进步，但 7.9% 对一家毛利 67.7% 的公司不算低。</p><p class='txt'>结果就是 ROE -64.0%，TTM 每股亏 7.59美元。一家毛利率 67.7%、营收增速 168% 的公司，股东回报是负 64%，原因只有一个：折旧和利息的位置比毛利低，但都在股东之前。</p></div><div class="section"><div class="section-title">现金流：72.0亿经营现金流与 276.2亿资本开支</div><p class='txt'>TTM 经营现金流 72.0亿美元，资本开支 276.2亿（按经营现金流 72.0 与自由现金流 -204.2 相减反推，现金流口径），自由现金流 -204.2亿。再投比是 3.8 比 1（粗算），每收 1 块钱现金流就花掉 3.8 块钱买设备。这不是坏公司，是重资产扩张期的公司。</p><p class='txt'>钱从哪来？三处。一是预付款：公司说未来三个月收 90亿美元预付款与押金，其中超过 30亿来自已折旧完毕机组的续约，70% 的交易收了预付款，部分客户预付到 100%。二是资产抵押贷款：DDTL 覆盖相关资本开支的 70% 至 100%，定价 SOFR 加 225 至 550 个基点。三是股本：股本一年 +45.7%，创始人 IPO 后卖出 33亿美元。</p><p class='txt'>巴菲特会注意到一个细节：这些安排让股东排在最后。客户的钱先到，债主的钱跟着到，股东的钱补缺口。他喜欢先钱后货的生意，比如保险浮存金，但那种钱是没有硬性到期日的。CoreWeave 拿的是客户预付款和有到期日的债，性质完全不同。</p></div><div class="section"><div class="section-title">资产负债表：40.4亿净资产压着 662.2亿债务</div><p class='txt'>总债务 662.2亿美元，现金 42.3亿，净负债 619.9亿，流动比率 0.44。估值数据给的 Debt/EBITDA 8.67 倍，若按 EV-EBITDA 18.03 倍反推的 TTM EBITDA 52.2亿计算，净负债/EBITDA 是 11.9 倍（粗算）。两个口径都远高于投资级的 3 倍。标普评级 B+。</p><p class='txt'>净资产 40.4亿美元（市值 310亿除以 PB 7.67 反推）。把这四个数放在一起：662.2亿债务、40.4亿净资产、7.9% 的债务成本、26亿的年净利息。这是一张杠杆收购的资产负债表，不是一家普通公司的。</p><p class='txt'>巴菲特会怎么处理？他会问「如果三年借不到钱会怎样」。答案是这台机器立刻停转：流动比率 0.44 说明短期靠滚动融资，2027 年底前到期的债务约 106亿美元（2026 年 6 月 30 日口径），在手现金与未动用额度 156亿，利息一年约 26亿。能撑住，但撑住需要资本市场配合。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>财务结论：这是一份建设期报表，不是盈利期报表。经营现金流 72.0亿，资本开支 276.2亿，缺口 204.2亿靠债务、可转债、预付款和股本补。巴菲特不会给它估值，因为 owner earnings 是负的。观察指标只有一个：自由现金流什么时候转正。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

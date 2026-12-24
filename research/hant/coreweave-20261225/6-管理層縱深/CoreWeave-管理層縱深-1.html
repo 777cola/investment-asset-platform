@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>管理層縱深 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/6-管理层纵深/CoreWeave-管理层纵深.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/6-管理層縱深/CoreWeave-管理層縱深-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/6-Management-Deep-Dive/CoreWeave-Management-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>管理層縱深 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 管理層縱深</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>三位前商品交易員 2017 年從挖以太坊起步，2022 年關掉挖礦，把機房改成 GPU 雲，2025 年 3 月 IPO。經營執行力沒得挑，2026 年四個季度營收都達標。資本配置是另一回事：債務從 88億美元擴到 662.2億，股本一年增 45.7%，創辦人 IPO 後賣出 33億美元，董監高零買入，零回購，零分紅。治理上 71% 表決權集中在三人手裡，2025 年下修指引後吃了集體訴訟。給 5 分。</p></div><table class="dt"><caption>關鍵人與治理結構</caption><thead><tr><th>姓名</th><th>職務</th><th>持股</th><th>薪酬</th><th>履歷</th></tr></thead><tbody><tr><td>Michael Intrator</td><td>聯合創辦人、董事長兼 CEO</td><td>三人合計控制約 71% 表決權（約兩成股本，2026/4 口徑）</td><td>底稿未核實</td><td>Natsource 排放額度交易約 16 年，2013 至 2018 年與 Venturo 合辦 Hudson Ridge 天然氣對沖基金，2017 年創辦 Atlantic Crypto，IPO 後賣出 9.75 億美元</td></tr><tr><td>Brian Venturo</td><td>聯合創辦人、策略負責人、董事</td><td>同上，每股 10 票超級表決權</td><td>底稿未核實</td><td>商品交易員出身，2017 年共同創辦 Atlantic Crypto，負責技術與機隊，IPO 後賣出 12.1 億美元</td></tr><tr><td>Brannin McBee</td><td>聯合創辦人、發展負責人</td><td>同上</td><td>底稿未核實</td><td>商品交易員出身，對外負責融資敘事與資本市場溝通，IPO 後賣出 10.8億美元</td></tr><tr><td>Nitin Agrawal</td><td>財務長（2024/3 起）</td><td>未披露</td><td>底稿未核實</td><td>曾任 Google Cloud 與 AWS 財務職位、Mapbox 財務長，主導 DDTL 與可轉債融資，IPO 後賣出 6,400 萬美元（約一半繳稅）</td></tr><tr><td>Glenn Hutchins</td><td>首席獨立董事、薪酬委員會主席</td><td>IPO 前買入約 2,000萬美元</td><td>底稿未核實</td><td>資深投資人，2025 年 IPO 前夕加入董事會</td></tr><tr><td>Karen Boone</td><td>審計委員會主席</td><td>IPO 前買入約 50萬美元，後賣出 120萬</td><td>底稿未核實</td><td>2025 年 IPO 前夕加入，審計簽字責任在她</td></tr><tr><td>Meg Whitman</td><td>提名委員會主席</td><td>持有約 7,800 股，全部來自董事薪酬</td><td>底稿未核實</td><td>未買未賣，提名與繼任事務由該委員會負責</td></tr></tbody></table><div class="note">持股與減持口徑為 Form 4 彙總，區間為 2025/3/28 IPO 至 2026/10/16。薪酬一列底稿與公開報導未能核實到具體數字，故留空</div><div class="section"><div class="section-title">三位前商品交易員，九年做到 1.7GW</div><p class='txt'>公司的起點並不體面。2017 年，Michael Intrator、Brian Venturo、Brannin McBee 三個人辭掉 Natsource 的工作，用個人信用卡買顯示卡挖以太坊，機房放在 Venturo 祖父的車庫裡，公司叫 Atlantic Crypto。Intrator 在 Natsource 做了約 16 年排放額度交易，2013 至 2018 年還和 Venturo 合辦過一家天然氣對沖基金 Hudson Ridge。挖礦業務 2022 年關掉，機隊轉去做 AI 算力。</p><p class='txt'>這個履歷解釋了兩件事。一是他們懂週期和合約，商品交易員出身的團隊對「鎖價格、鎖期限、鎖供電」有本能的敏感。二是他們不懂雲、不懂軟體，所以公司早期的定位就是賣裸金屬算力，不做平台生態，這一點到今天也沒變。2025 年 3 月 27 日 IPO 定價 40美元，賣出 3,750 萬股，募資 15億美元，估值約 190億美元，比原先 47 至 55美元的區間低了不少。</p><p class='txt'>經營成績是硬的。2026 年四個季度營收都達到或超過指引，Q3 超上限，全年指引上調到 130 至 133億美元。活躍電力從年初翻倍到 1.7GW，簽約電力 4.6GW。第一家交付英偉達 Vera Rubin 到生產環境。這份執行力配得上 8 分的經營評分，問題是資本配置不在這張表裡。</p></div><div class="section"><div class="section-title">資本配置：所有資金都投入擴產，股東排在最後</div><p class='txt'>過去 18 個月，債務本金從 2025 年 3 月的 88億美元漲到 2026 年 6 月 30 日的 356億美元，加上租賃負債 163億美元，到 9 月 30 日總債務 662.2億美元。2026 年 3 月拿 85億美元 DDTL，5 月 31億，8 月 26億，4 月發 35億美元 1.75% 可轉債，9 月再發 37億美元 2.875% 可轉債，12/14 當週又簽 43億美元投資級貸款。每一筆錢都進了機房和設備，沒有一分錢回到股東口袋。</p><p class='txt'>回購是零，分紅是零，這在同規模的美股公司裡很少見。相比之下，稀釋非常實在：股本 5.5613億股，同比 +45.7%，公司寫明來自股權激勵與增發。把減持和回購放在一起看更刺眼：創始人三人 IPO 後賣出 33億美元，高管合計 41億美元，沒有一位董事或高管在公開市場買過。</p><p class='txt'>兩筆收購記錄也值得說。2025 年 3 月宣布以約 17億美元收購 Weights & Biases，5 月完成，拿到軟體層與客戶入口。2025 年 7 月宣布以約 90億美元全股票收購 Core Scientific，2025 年 10 月 30 日 Core Scientific 股東投票未通過，交易終止。被否的原因很清楚：0.1235 的換股比例換的是當時還沒證明自己的股票，對方股東嫌便宜。這是股東第一次否決管理層的資本配置，也是一次提醒。</p></div><div class="section"><div class="section-title">誠信與治理：三件必須扣分的事</div><p class='txt'>第一件是 2025 年 11 月的指引下調。公司把 2025 年營收指引下調，理由是第三方資料中心開發商進度落後。設備支出指引當年 8 月還是 200 至 230億美元，11 月下調到 120 至 140億美元，最終實際支出 103億美元，連下調後的區間都沒達到。2026 年 1 月有股東提起集體訴訟，指控相關披露失實，公司回應稱指控沒有依據並將積極抗辯，案子至今未結。</p><p class='txt'>第二件是控制權。三位創始人透過每股 10 票的超級表決權股，以約兩成股本掌握約 71% 的表決權（2026 年 4 月口徑）。這意味著任何保護外部股東的提案都過不了關，也意味著 Core Scientific 那次否決是靠對方股東身份才發生的。三名獨立董事 Glenn Hutchins、Karen Boone、Meg Whitman 都在 IPO 前夕加入，審計委員會主席的個人交易（買入約 50萬美元，賣出 120萬美元）記錄在案。</p><p class='txt'>第三件是披露透明度。管理層對電話會上的營運數據非常大方，1.7GW、4.6GW、13 萬張 GPU 到期、每兆瓦 2,000 萬至 2,500 萬美元，口徑豐富。但薪酬、SBC 的具體去向、租賃負債的到期分布在底稿層面核不實。慷慨公布好消息，不主動說清成本結構，這也是治理信號。</p></div><div class="section"><div class="section-title">接班人：沒有 Plan B</div><p class='txt'>該公司沒有公開的繼任計劃。三位創始人分別掌握 CEO、戰略、發展三個位置，Intrator 同時是董事長。CFO Nitin Agrawal 2024 年 3 月才上任，此前在 Google Cloud 與 AWS 做財務、在 Mapbox 做 CFO，資歷夠但任期短。一名 CFO 要同時管理 662.2億美元債務、二十幾家貸款行、可轉債和可遞交的 10-Q，本身就是關鍵人風險。</p><p class='txt'>更現實的約束是，這套商業模式和創始人的信用綁得很緊。客戶簽四到五年合約，債主做 DDTL 定價，看的都是同一個管理團隊交付 1.7GW 電力的記錄。換人會讓融資成本的談判重新開始，這在 7.9% 的加權成本已經很吃力的背景下，風險不小。</p><p class='txt'>治理評分 5 分，不低不高。經營給 8，資本配置給 3，治理給 4，平均下來 5。若 2026 年報出現內控重大缺陷或者訴訟和解金額披露，這一關還要再降。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>管理層結論：能打、能融、能交付，但對股東不夠厚道。持股集中、減持 33億美元、零回購、股本 +45.7%，這些是治理折價的直接來源。第四關 5/10，不構成買入理由。觀察 CFO 掛印、內控披露、2026 年報三件事。管理層這一關 5/10，不構成買入理由，評級「迴避，不建倉」。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

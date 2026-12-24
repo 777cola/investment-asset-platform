@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>公众号文案 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/18-公众号宣传文案/甲骨文-公众号文案.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/18-公眾號宣傳文案/甲骨文-公眾號文案-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/18-WeChat-Article/Oracle-WeChat Copy-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>公众号文案 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 公众号文案</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>标题</h3><p class='txt'>营收涨 37.6%，一个季度亏掉 244 亿美元现金：甲骨文这份财报，聪明钱只看下半张</p></div><div class="section"><div class="section-title">开篇：一份被读了上半张的财报</div><p class='txt'>12 月 14 日，甲骨文发布 FY2027Q2 财报。营收 220.89 亿美元，同比 +37.6%，比市场预期多 7.7 亿。云基础设施 OCI 收入 100.4 亿美元，同比 +146%。下一季指引 36% 到 40%，市场预期只有 35.8%。</p><p class='txt'>三个数全超预期。股价第二天涨 9.9%，三个交易日从 98.60 美元涨到 120.01 美元，涨幅 21.7%。</p><p class='txt'>这是一份好财报。问题在于，它不是一份只有好消息的财报。</p><p class='txt'>三个月前它还在 250.25 美元，现在是 117.82 美元，腰斩还多。上一轮财报出来的时候，市场还在讨论它的信用，这一次只讨论了它的增长。同一家公司，两周之间，两种叙事。</p></div><div class="section"><div class="section-title">同一份财报里的另外三个数</div><p class='txt'>第一个，资本开支 308.3 亿美元。市场预期 202 亿，超了 106 亿，超 52.6%。</p><p class='txt'>第二个，单季自由现金流 -244.2 亿美元。过去十二个月自由现金流 -431.7 亿美元。</p><p class='txt'>第三个，净负债 1,531.2 亿美元，Debt/EBITDA 4.30 倍，利息覆盖 4.92 倍。9 月末这个数是 1,320 亿，一个季度多了约 211 亿。</p><p class='txt'>把六个数字放在一起，你会看到一个很清楚的画面：这家公司在营收增速最快的一个季度，现金流出最多，债务最重。</p><p class='txt'>再说一个被忽略的对比。去年这个时候，OCI 只占营收 25.4%，现在是 45.4%，一年提了 20 个百分点。占比提得越快，综合毛利率越低，本季已经从 60.0% 降到 58.7%。</p></div><div class="section"><div class="section-title">多头说的没错</div><p class='txt'>订单是真的。RPO 6,380 亿美元，同比多出 1,150 亿。本季新签 420 亿，客户点名 Google、Meta。15% 的合同会在 12 个月内变成收入，39% 在 13 到 36 个月。</p><p class='txt'>老生意也还在。数据库这一块四十年没被攻破，剩下的应用软件业务一年 120.5 亿美元，是压舱石。</p><p class='txt'>所以多头有理由说，这是一次有终点的投资。公司自己给的说法是，FY2027 下半年自由现金流约 -50 亿，还有逾 1,100 亿客户预付款与供应商融资可以对冲到 FY2029 之后。</p><p class='txt'>还有一个数可以加在这里。按 3,700 亿市值，扣掉净负债 1,531.2 亿，企业价值 5,231 亿，对应 EBITDA 437 亿是 12 倍。12 倍买一家有 6,380 亿订单的公司，多头觉得便宜。</p><p class='txt'>多头还有一条。公司说 FY2027 下半年自由现金流约 -50 亿，比这个季度的 -244.2 亿大幅收窄。如果这是真的，现在的现金流缺口就是谷底。问题是这句话要和 308.3 亿的资本开支对得上，公司没给对上的路径。</p></div><div class="section"><div class="section-title">空头说的也没错</div><p class='txt'>把 OCI 拿掉，其余业务同比只增长 0.7%。120.5 亿的收入，一年只多了 0.8 亿。也就是说，+37.6% 的增量 99% 来自算力租赁，一块毛利率更低、资本开支更重的生意。</p><p class='txt'>RPO 环比少了 260 亿。6,640 亿减到 6,380 亿。按新签 420 亿、本季确认收入 221 亿倒推，至少 459 亿要靠新规剔除来解释。公司给的唯一解释是 11 月商务部新规，没有金额，没有客户，没有期限。</p><p class='txt'>还有一笔账。一年利息 88.8 亿美元，一年股息 62.8 亿美元。利息比股息多 26 亿。这门生意现在先照顾债主，再照顾股东。</p><p class='txt'>空头还有一个数，利息。一年利息 88.8 亿，一个季度 22.2 亿。这项支出不出现在毛利率里，也不出现在经营利润率里，它只在最后一行。本季经营利润率从 34.3% 升到 36.1%，净利率却从 24.2% 降到 22.1%，差额就在这里。</p></div><div class="section"><div class="section-title">我们的看法</div><p class='txt'>评级观察，不建仓。三情景：悲观 70 美元，中性 130 美元，乐观 190 美元。现价 117.82 美元，到中性只有 10.3%，到悲观是 -40.6%，赔率 0.25 比 1。</p><p class='txt'>按 30%、50%、20% 的概率加权，期望值 124 美元，只比现价高 5.3%。为了 5.3% 的期望去承担 40.6% 的尾部，这笔账算不过来。</p><p class='txt'>什么时候改主意？价格跌到 100 美元以下，或者自由现金流连续两个季度改善。什么时候彻底放弃？任何一家评级机构把它下调到投机级。</p><p class='txt'>再说一句赔率。现在的价格，看对了到中性 130 赚 10.3%，看错了到悲观 70 亏 40.6%。一笔投资如果上涨空间只有下跌空间的三分之一，那不叫投资，叫赌运气。</p><p class='txt'>还有一句要说明。我们不是不看好这家公司，是不看好这个价格。价格下来，或者现金流上来，态度立刻会变。</p></div><div class="section"><div class="section-title">一句话</div><p class='txt'>这家公司的订单是真的，账单也是真的。订单决定它值得进名单，账单决定现在不能买。</p><p class='txt'>下一个数字，看 FY2027Q3 的资本开支。如果它从 308.3 亿回落，这家公司还有故事。如果没有，那就不是投资，是接力。</p><p class='txt'>报告日 2026/12/25，股价用 12/23 收盘 117.82 美元。</p><p class='txt'>如果想跟踪这家公司，只看三个数就够了：季度资本开支、季度自由现金流、RPO 环比。三个数都在变好，故事成立。有一个不变好，就要重新算账。</p><p class='txt'>最后一句话送给还在犹豫的人。看不懂的时候不买，不会亏钱。看懂了才买，才可能赚钱。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>以上为公众号文案，可直接复制发布。所有数字与研究报告统一口径，不构成投资建议。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

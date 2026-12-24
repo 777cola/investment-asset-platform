@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team Lead 汇总 — 英伟达</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/nvidia-20261225/5-四角色并行分析/英伟达-TeamLead-汇总.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/5-四角色並行分析/輝達-四角色-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/5-Four-Role-Analysis/NVIDIA-Four Roles-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Team Lead 汇总 — 英伟达</h1>
+  <div class="subtitle">四个视角的分歧与裁决</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $140.81（+4.36%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3.39 万亿美元（240.6 亿股） &nbsp;·&nbsp; PE(TTM) 约 15.4x（前瞻约 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/nvidia-20261225/00-英伟达研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四个视角给出了同一家公司的四种读法。生意、财务、行业三份报告在「这是好生意」上一致，风险报告在「报表不能信」上单独拉响警报。分歧不在事实，在权重。下面逐条裁决，最后落到评级和价格。</p></div><table class="dt"><caption>四视角打分</caption><thead><tr><th>视角</th><th>结论</th><th>关键依据</th></tr></thead><tbody><tr><td>商业（段永平）</td><td>好生意，报表要看三年</td><td>毛利率 74.8%，表外 6,680 亿</td></tr><tr><td>财务（巴菲特）</td><td>利润一流，现金 0.70，表外复杂</td><td>OCF/净利 0.70，长期债务 324 亿</td></tr><tr><td>行业（芒格）</td><td>需求真，买家质量在变差</td><td>neocloud 杠杆，HBM 2027 售罄</td></tr><tr><td>风险（李录）</td><td>信任风险，罚款未计提</td><td>内控重大缺陷，三路调查</td></tr><tr><td>Team Lead</td><td>持有，反弹不追</td><td>六关 41 分，期望值 155.5 美元</td></tr></tbody></table><div class="note">打分与六关、meta 保持一致。</div><div class="section"><div class="section-title">分歧一：好生意能不能抵掉坏报表</div><p class='txt'>商业和财务两份报告都给出 10 分和 9 分的生意分，风险报告只给治理 4 分。裁决是各算各的，不互相抵。生意的分数决定要不要留在自选池，治理的分数决定仓位上限。这只票的仓位上限因此定为 2%，而不是按质量股给 5%。</p></div><div class="section"><div class="section-title">分歧二：9.9 倍前瞻 PE 是不是已经很便宜</div><p class='txt'>财务报告认为自由现金流 1,487.2 亿、FCF 收益率 4.4%（粗算）足以支撑估值。行业报告的提醒是，前瞻 EPS 14.2 美元建立在 2027 年资本开支继续增长的假设上，而 neocloud 的融资已经出问题。裁决：便宜是共识盈利的便宜，不是现金流底部的便宜。中性只给 12 倍，不给 15 倍。</p></div><div class="section"><div class="section-title">分歧三：黄仁勋是资产还是风险</div><p class='txt'>四份报告都承认他是不可替代的创始人，1993 年起掌舵，本季把年薪降到 1 美元、放弃 1.89 亿未归属股权。风险报告指出，董事会批准他复职这件事本身已被特拉华衡平法院的派生诉讼挑战，说明治理机制失灵。裁决：能力值满分，制度值零分，两者同时成立。验证点是 2027 年 2 月 10-K 的内控审计意见。</p></div><div class="section"><div class="section-title">分歧四：12 月 17 日 +11.8% 能不能追</div><p class='txt'>行业报告认为中美元首会晤后的出口表态是真实的政策变量，商业报告认为政策不等于订单。裁决：不追。时间线摆着，12 月 15 日收 119.22 是年内收盘新低，12 月 17 日单日 +11.8% 到 137.77，12 月 23 日 140.81，六个交易日反弹 18.1%（粗算）。追这一段的期望收益低于持有成本。</p></div><div class="section"><div class="section-title">为什么是持有，而不是减持</div><p class='txt'>减持派说治理折价会继续扩大，持有派说 15.4 倍 TTM 已经反映大部分坏消息。裁决选持有，三条理由。第一，生意没坏，Q3 营收 +103.2%，毛利率 74.8%，Vera Rubin 在 12 月 21 日确认全面投产。第二，坏消息已经写进 10-Q，股价从 243.37 跌到 140.81，跌了 42.1%，信息差在缩小。第三，仓位能解决看不清的问题，0 到 2% 的仓位不伤害组合，清仓反而会在内控修复时错过重定价。持有不加，是有纪律的持有。还有一条更现实的考虑。这只票在 2026 年 11 月 20 日单日跌过 14%，11 月 23 日又反弹 31%，波动是它的常态。用 2% 的仓位去承受这种波动，比空仓错过一家收 AI 过路费的公司更合算。持有不加，是承认自己看不清又不愿意放弃的折中办法。真正要卖出的信号不是股价，是 10-K 里的内控意见和罚款计提。另一个角度也要算清楚：如果内控在 2027 年修好，市场会重新按 15 倍以上给估值，那时 170 美元对应 15.8 倍，是减仓点而不是买点。所以持有不加并不矛盾，不加仓是为了等修复，减仓是为了兑现修复。再说一句反方观点。只看 15.4 倍 TTM 和 1,487 亿自由现金流，任何机构都会觉得便宜，这正是问题所在。便宜的东西需要理由，理由已经写在 10-Q 里。市场不是没看到，是看到了才把倍数压到五年最低。持有不加，等于承认自己看懂了理由，还要等更低的价格。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>合议结果：六关 41 分，评级持有，反弹不追。三情景 85/170/225 美元，加权期望值 155.5 美元。执行纪律三条：140 美元以上不加，118 美元以下分批，170 美元以上减三分之一。</p></div>
+</div>
+<div class="footer">英伟达 (NVDA) · 2026/12/25</div>
+</body>
+</html>

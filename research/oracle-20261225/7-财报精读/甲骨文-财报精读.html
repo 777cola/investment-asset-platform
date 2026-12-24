@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财报精读 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/7-财报精读/甲骨文-财报精读.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/7-財報精讀/甲骨文-財報精讀-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/7-Earnings-Deep-Read/Oracle-Earnings Read-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财报精读 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 财报精读</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>这份财报要分两半读。上半张是超预期：营收 220.89 亿、同比 +37.6%，比市场预测的 213.2 亿多 7.7 亿，OCI 收入 100.4 亿、同比 +146%，Q3 指引 36% 到 40% 高于预期 35.8%。下半张是账单：资本开支 308.3 亿、比预期多 106 亿，单季自由现金流 -244.2 亿，净负债 1,531.2 亿。市场选择先买上半张，股价从 98.60 涨到 120.01，三个交易日 +21.7%。</p></div><table class="dt"><caption>利润表：本季与上季</caption><thead><tr><th>项目</th><th>FY2027Q2</th><th>FY2027Q1（反推）</th><th>环比变化</th></tr></thead><tbody><tr><td>营收</td><td>220.89 亿</td><td>193.45 亿</td><td>+14.2%</td></tr><tr><td>毛利</td><td>129.69 亿</td><td>约 116.1 亿</td><td>毛利率 60.0% 降至 58.7%</td></tr><tr><td>经营利润</td><td>79.82 亿（36.1%）</td><td>约 66.3 亿（34.3%）</td><td>+20.4%</td></tr><tr><td>净利</td><td>48.77 亿（22.1%）</td><td>约 46.8 亿（24.2%）</td><td>+4.2%</td></tr><tr><td>每股收益</td><td>1.58 美元（调整后 2.04）</td><td>未披露</td><td>调整后高于预期 1.89</td></tr></tbody></table><div class="note">FY2027Q1 的营收 193.45 亿与利润率 34.27%、24.2% 来自上一轮底稿，本季毛利、经营利润、净利按此反推，属粗算。</div><table class="dt"><caption>现金流：一个季度花掉 308.3 亿</caption><thead><tr><th>项目</th><th>数值</th><th>说明</th></tr></thead><tbody><tr><td>TTM 经营现金流</td><td>512.8 亿</td><td>公司披露口径</td></tr><tr><td>TTM 资本开支</td><td>约 944.5 亿</td><td>粗算：512.8 加 431.7</td></tr><tr><td>TTM 自由现金流</td><td>-431.7 亿</td><td>公司披露口径</td></tr><tr><td>本季资本开支</td><td>308.3 亿</td><td>市场预期 202 亿，超 52.6%</td></tr><tr><td>本季自由现金流</td><td>-244.2 亿</td><td>公司披露口径</td></tr><tr><td>本季经营现金流</td><td>约 64.1 亿</td><td>反推：308.3 减 244.2</td></tr><tr><td>本季资本开支 / 营收</td><td>139.6%</td><td>粗算：308.3 除 220.89</td></tr></tbody></table><div class="note">反推项只作方向判断，不作预测基础。资本开支含数据中心建设、GPU 与电力设备。</div><table class="dt"><caption>收入结构：增量全部来自 OCI</caption><thead><tr><th>项目</th><th>本季收入</th><th>同比</th><th>占比</th></tr></thead><tbody><tr><td>OCI（云基础设施）</td><td>100.4 亿</td><td>+146%</td><td>45.4%</td></tr><tr><td>其余业务（数据库、应用、硬件、服务）</td><td>约 120.5 亿</td><td>+0.7%（粗算）</td><td>54.6%</td></tr><tr><td>合计</td><td>220.89 亿</td><td>+37.6%</td><td>100%</td></tr></tbody></table><div class="note">其余业务同比按总营收 +37.6% 与 OCI +146% 双向反推：去年同期合计 160.5 亿、OCI 40.8 亿，其余 119.7 亿，本季 120.5 亿，增速 0.7%。分部口径以公司披露的 OCI 收入为准，其余业务含硬件与服务。</div><div class="section"><div class="section-title">第一层 收入结构：45.4% 与 0.7%</div><p class='txt'>OCI 收入 100.4 亿、同比 +146%，占总营收 45.4%。上一轮报告里 OCI 还是配角，这一季它已经是第一大收入来源的方向。本季新签 420 亿，客户点名了 Google、Meta 等。</p><p class='txt'>把 OCI 拿掉，其余业务 120.5 亿、同比 +0.7%（粗算）。数据库、应用、硬件、服务合起来几乎零增长。这个结构说明一件事：营收 +37.6% 的增量 60.4 亿里，OCI 贡献约 59.6 亿，占比 99%（粗算）。</p><p class='txt'>RPO 6,380 亿，同比 +1,150 亿，环比从 6,640 亿减少 260 亿。做一道桥：6,640 加本季新签 420，减本季确认收入 221，等于 6,839，要落到 6,380，中间还要减 459 亿（粗算，下限）。公司给的解释是 11 月商务部新规剔除部分合同，没给金额。</p><p class='txt'>客户结构也变了。上一轮报告写过，传统云的客户是企业，一年一签，付款准时。这一轮的客户是模型公司和算力租赁商，合同三到五年，付款能力取决于融资。本季新签 420 亿点名 Google、Meta，说明大厂也是客户，大厂有钱，付款风险低，但它们同时是 AWS、Azure、谷歌云的对手方，议价能力强，毛利被压是必然。硬件与服务也在其余业务那 120.5 亿里，毛利率最低，OCI 交付越快，它占比越高，综合毛利率越低。</p><p class='txt'>还有一个对照。去年同期 OCI 40.8 亿、占比 25.4%，今年 45.4%，一年提了 20 个百分点（粗算）。这个占比每提一档，综合毛利率就往下走一档。</p></div><div class="section"><div class="section-title">第二层 毛利：58.7% 是结构，不是意外</div><p class='txt'>毛利率 58.7%，比上季 60.0% 降 1.3 个百分点。毛利 129.69 亿，比反推的上季 116.1 亿多 13.6 亿，绝对额在涨，比率在跌。</p><p class='txt'>原因在结构。OCI 一季度 100.4 亿，占 45.4%，这块业务带硬件、带电力、带折旧，毛利率低于数据库与许可证。OCI 占比每上一个台阶，综合毛利率下一个台阶。按 220.89 亿营收算，毛利率每降 1 个百分点是 2.2 亿的毛利（粗算）。</p><p class='txt'>这条趋势不会自己反转。除非 OCI 的规模效应真的出现，或者数据库业务重新加速，两个都没有在本季发生。</p><p class='txt'>绝对额也要看。本季毛利 129.69 亿，比反推的上季 116.1 亿多 13.6 亿，同比也是涨的。所以这不是价格战，是结构变重。真正要盯的是 OCI 的规模效应有没有出现：如果 OCI 收入翻倍而毛利率不降，说明折旧被摊薄了。如果每季都降 1 个百分点，说明它在用价格换订单。本季是后者，降了 1.3 个百分点。</p></div><div class="section"><div class="section-title">第三层 费用与利润：上面在省，下面在漏</div><p class='txt'>经营利润率从约 34.3% 升到 36.1%，说明费用控制得住，收入增长摊薄了固定费用。经营利润 79.82 亿，比上季反推的 66.3 亿多 13.5 亿。</p><p class='txt'>但净利只从 46.8 亿升到 48.77 亿，环比 +4.2%，远低于营收的 +14.2%。经营利润到净利之间漏掉 31.05 亿，占经营利润的 38.9%，上季是 29.4%。多漏了 11.6 亿（粗算），主要是利息和税，按年利息 88.8 亿算，一季约 22.2 亿（粗算）。</p><p class='txt'>净利率 22.1%，比上季 24.2% 降 2.1 个百分点。这是本季报最诚实的一个数，收入在涨，利润率在退，退在最后一层。</p><p class='txt'>税和利息拿走了 31.05 亿里的多少，公司没有单列。按年利息 88.8 亿折算单季约 22.2 亿，剩下约 8.9 亿是税和少数股东（粗算）。这个结构意味着，只要债务继续增加，净利率还会往下走，跟营收增速没关系。管理层在营收和利率之间做选择，它选了营收。</p></div><div class="section"><div class="section-title">第四层 现金流与资产负债：真正的本期新闻</div><p class='txt'>资本开支 308.3 亿，是营收的 139.6%。市场预期 202 亿，超了 106 亿，超 52.6%。单季自由现金流 -244.2 亿，TTM 自由现金流 -431.7 亿。</p><p class='txt'>钱从哪来。总债务 1,878.5 亿，比 9 月末的 1,691 亿多约 187 亿。现金 347.4 亿。净负债 1,531.2 亿，比 9 月末的 1,320 亿多约 211 亿（对比上一轮底稿）。Debt/EBITDA 4.30 倍，利息覆盖 4.92 倍。</p><p class='txt'>公司给的对冲是逾 1,100 亿客户预付款与供应商融资，可以对冲到 FY2029 之后，以及 FY2027 下半年 FCF 约 -50 亿的指引。这个指引和 Q2 的 -244.2 亿之间差 438 亿（粗算），兑现方式只有 capex 回落或预付款进表两条。</p><p class='txt'>1,100 亿客户预付款与供应商融资这句话要拆开看。客户预付款是客户先掏钱、公司后交付，钱进了现金流量表，但要在未来收入里扣。供应商融资是让供应商替公司垫资，钱不进利润表，但进了负债。两者都能把当期的现金流缺口填上，性质都是把现金压力往后推。对债权人是缓冲，对股东是未来的成本。</p></div><div class="section"><div class="section-title">指引里最硬的一句，和三个没回答的问题</div><p class='txt'>Q3 指引营收增长 36% 到 40%，高于市场预期的 35.8%，这一句有 RPO 6,380 亿做后盾，兑现难度不大。真正硬的是另一句，FY2027 下半年自由现金流约 -50 亿。它要求 capex 从 308.3 亿回落，并且预付款开始进表，两件事公司都没有给出具体数字。</p><p class='txt'>本季报没有回答三个问题。OCI 单独的毛利率是多少，被剔除的 459 亿 RPO 来自哪些客户，FY2027 全年资本开支的上限在哪里。这三个问题不回答，估值只能用保守的锚。</p></div><div class="section"><div class="section-title">读这份财报，我会先看三个数的关系</div><ul><li>营收 220.89 亿涨 37.6%，经营现金流反推只有 64.1 亿，差在资本开支</li><li>净利 48.77 亿，自由现金流 -244.2 亿，同一季度的两个数都是真的</li><li>RPO 6,380 亿是签下来的合同，6,640 到 6,380 的缺口是市场还没定价的风险</li></ul><p class='txt'>三个数放在一起，结论不复杂。这家公司现在卖的是产能，买的是时间。产能要现金买，时间由债权人给。</p><p class='txt'>还有一个数值得单独记下来。本季调整后 EPS 2.04 比 GAAP 的 1.58 高 0.46 美元，市场预期 1.89 是调整后口径。两个口径都超预期，超的幅度不同。看多的人引 2.04，看空的人引 1.58，两边都对，分歧在股权激励算不算成本。本报告用 GAAP，因为它更接近股东真正拿到的那部分。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>财报本身是好的，超预期 7.7 亿，指引再上调。财报的另一半是账单，资本开支 308.3 亿，自由现金流 -244.2 亿，净负债 1,531.2 亿。评级观察，不建仓。下一个数字只看 Q3 的资本开支与 RPO 环比。 三情景 70、130、190 美元，中性 130 美元。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

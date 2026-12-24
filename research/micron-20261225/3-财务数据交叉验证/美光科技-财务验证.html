@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财务验证 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261225/3-财务数据交叉验证/美光科技-财务验证.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/3-財務數據交叉驗證/美光科技-財務驗證-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/3-Financial-Cross-Check/Micron Technology-Financial Check-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财务验证 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 财务验证</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $771.03（-0.37%，12/23 收盘） &nbsp;·&nbsp; 市值 约 8,713 亿美元（11.3 亿股） &nbsp;·&nbsp; PE(TTM) 约 7.0x（前瞻约 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261225/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>八个关键数字做了双源对照，两处偏差超过 1%，都能解释清楚，不影响任何结论。</p><p class='txt'>第一处是 EPS：GAAP 41.19 美元，调整后 39.93 美元，差 3.2%，差额来自股权激励和一次性项目，两套数字公司都披露了，算 PE 用 GAAP。第二处是市值：按 11.3 亿股算是 8,713 亿，按 TTM EPS 反推的 11.46 亿股算是 8,836 亿，差 1.4%，差额是加权平均稀释股数与最新流通股数的时点差。</p><p class='txt'>唯一没有第二来源的是单季资本开支，用经营现金流减 FCF 反推 385.3 亿，只用来说明 FCF 的构成，不进估值。</p></div><table class="dt"><caption>双源对照表（FY2027Q1，截至 2026/12/3）</caption><thead><tr><th>指标</th><th>来源 A（公司披露）</th><th>来源 B（第三方折算）</th><th>偏差</th><th>处理</th></tr></thead><tbody><tr><td>营业收入</td><td>636.13 亿</td><td>636.1 亿</td><td>-0.005%</td><td>采用 636.13 亿</td></tr><tr><td>毛利</td><td>551.65 亿</td><td>551.6 亿</td><td>-0.01%</td><td>采用 551.65 亿，毛利率 86.7%</td></tr><tr><td>净利润</td><td>472.11 亿</td><td>471.9 亿</td><td>-0.04%</td><td>采用 472.11 亿</td></tr><tr><td>每股收益</td><td>41.19（GAAP）</td><td>39.93（调整后）</td><td>+3.2%</td><td>两套并列，PE 用 GAAP</td></tr><tr><td>总市值</td><td>8,713 亿（771.03 × 11.3 亿股）</td><td>8,836 亿（771.03 × 11.46 亿股）</td><td>+1.4%</td><td>采用 8,713 亿，股本写 11.3 亿</td></tr><tr><td>TTM 净利润</td><td>1,269.4 亿</td><td>1,270 亿</td><td>+0.05%</td><td>采用 1,269.4 亿</td></tr><tr><td>净现金</td><td>1,179 亿</td><td>1,226.4－47.4＝1,179.0 亿</td><td>0</td><td>内部勾稽通过</td></tr><tr><td>单季资本开支</td><td>未单独披露</td><td>1,295.1－909.8＝385.3 亿（反推）</td><td>—</td><td>标注反推，不进估值</td></tr></tbody></table><div class="note">来源 A 为公司财报与电话会口径，来源 B 为第三方汇总平台的同口径折算值。偏差为来源 B 相对来源 A。</div><div class="section"><div class="section-title">偏差超过 1% 的两处，全是口径问题</div><p class='txt'>EPS 这 3.2% 的差额是最容易被误读的一条。41.19 美元是 GAAP，39.93 美元是调整后，调整项主要是股权激励费用。公司自己两个都报了，分析师预期 38.34 美元对应的是调整后口径，所以「超预期」这个说法用的是 39.93 比 38.34。用 GAAP 算 PE，771.03 除以 110.78 得 6.96 倍。用调整后算，得 7.2 倍。两个都是 7 倍附近，方向不变。</p><p class='txt'>市值这 1.4% 更有意思。TTM 净利 1,269.4 亿除以 TTM EPS 110.78，反推股本 11.46 亿股。这个数和 11.3 亿股差 1.4%，来源是 EPS 用的是财年内加权平均稀释股数，而市值必须用最新流通股数。做估值时我一律用 11.3 亿股，因为它对应的是现在这一张股票。做 PE 校验时用 11.46 亿股，因为 EPS 本来就是那个口径。混用会得出 PE 6.87 倍这种看起来更便宜但站不住的数字。</p></div><div class="section"><div class="section-title">勾稽验算：三个数字自己是能对上的</div><p class='txt'>毛利率 551.65 除以 636.13 等于 86.72%，与披露的 86.7% 一致。净现金 1,226.4 减 47.4 等于 1,179.0 亿，与披露的 1,179 亿一致。TTM 净利 1,269.4 亿除以 ROE 104.5% 得平均净资产 1,215 亿，与 PB 4.75 倍反推的期末净资产 1,834 亿并列，能推出期初净资产只有约 600 亿。三个等式互相咬得住，说明这套数字内部没有硬伤。</p><p class='txt'>有一点要提醒：ROE 104.5% 这个数用的是平均净资产，不是期末净资产。按期末算，1,269.4 除以 1,834 只有 69.2%。这就是本报告反复讲的那件事，7 倍 PE 和 4.75 倍 PB 不矛盾，它们之间差的正是这一年净资产的增长速度。</p></div><div class="section"><div class="section-title">最终采用的口径</div><p class='txt'>利润表用 GAAP，EPS 双列，市值 8,713 亿配 11.3 亿股，股息与回购用公司公告，资本开支只作反推说明。三情景的 EPS 160 美元是本报告自己的推算，明确标注粗算，不写成公司披露值。</p><p class='txt'>还有一条没有第二来源也没有关系：库存周转 115 天只有公司口径一个来源。这个数字我放在财报精读里讨论，不参与估值。单一来源的数字如果进入估值，整套情景都会跟着晃，不划算。</p></div><div class="section"><div class="section-title">为什么不用别的价格校验</div><p class='txt'>有人会问为什么不直接拿股价校验。12/23 收 771.03 跌 0.37%，12/18 收 806.37 跌 6.2%，12/17 收 859.81 涨 7.2%，三天里价格动了 11%，基本面一个数字都没变。用价格反推基本面，在这三天里只会得出三个互相打架的结论。所以本报告的价格只用于算市值和相对空间，不用于校准盈利。</p><p class='txt'>另一个没做交叉的是 52 周高点 1,255.00 美元对应的时点。这个数在底稿里没有日期，我用它算回撤 38.6%，不用它推断当时发生了什么。数据纪律里有一条是「一个数字一个来源」，还有一条隐含的是「一个数字一个用途」，两件事都得守。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>八行对照，两处偏差分别是 3.2% 和 1.4%，都能归到口径差上，没有实质性数字冲突。可以放心用 636.13 亿营收、86.7% 毛利率、472.11 亿净利、41.19 美元 GAAP EPS 这套数。真正要记住的是 ROE 104.5% 用的是平均净资产，换成期末只有 69.2%，这一条决定了全部估值讨论。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

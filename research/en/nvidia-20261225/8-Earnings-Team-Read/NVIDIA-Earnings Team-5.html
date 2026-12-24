@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synthesis of Views — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/8-财报团队解读/英伟达-观点合成.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/8-財報團隊解讀/輝達-財報團隊解讀-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261225/8-Earnings-Team-Read/NVIDIA-Earnings Team-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Synthesis of Views — NVIDIA</h1>
+  <div class="subtitle">Four close reads, three points of agreement, three points of divergence</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $140.81 (+4.36%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 3.39 trillion (24.06 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.4x (forward approximately 9.9x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261225/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Four close readings of the same quarterly report yield four interpretations. Three points of agreement, three points of divergence, and all converge on the same action: hold, do not add, do not chase the rebound.</p></div><div class="section"><div class="section-title">Three points of consensus</div><p class='txt'>First, the business is sound. All four agree that revenue of RMB 115.844 billion, a 74.8% gross margin and free cash flow of RMB 148.72 billion reflect genuine business quality. Second, the financial statements are problematic. A cash conversion of 0.70, RMB 81 billion in receivables, RMB 668 billion in off-balance-sheet commitments and unaccrued fines are all cited by the four as sources of the valuation discount. Third, the price is neither here nor there. USD 140.81 corresponds to 15.4x TTM and 9.9x forward, 18.1% above the USD 119.22 of December 15 and 42.1% below the 52-week high of USD 243.37 — not extreme enough to commit either way.</p></div><div class="section"><div class="section-title">Three points of disagreement</div><p class='txt'>Disagreement one: is the valuation discount sufficient. Buffett argues that a 0.70 cash conversion rate should lift the PE from 15.4x to 21.3x (rough calculation), so the discount is insufficient. Li Lu argues that 9.9x forward already compensates adequately for governance risk. Disagreement two: is customer concentration fatal. Munger sees two customers accounting for 35% of receivables as a structural risk; Duan Yongping sees it as normal for a large-customer business. Disagreement three: who does time favor. Duan Yongping says wait three years, Li Lu says look out twenty years, Buffett says wait until it can be calculated clearly — three time horizons pointing to the same action.</p></div><div class="section"><div class="section-title">Deliberation and Execution</div><p class='txt'>Synthesized conclusion: Hold; do not chase the rebound. Six-gate score of 41, three scenarios of USD 85/170/225, weighted expected value of USD 155.5 at 30/50/20, 10.4% above the current price — the risk-reward is insufficient. Three execution rules: no adding above USD 140, scale in below USD 118, trim one-third above USD 170. There is only one verification point: PwC's internal control audit opinion in the February 2027 10-K.</p></div><div class="section"><div class="section-title">The Value of the Framework</div><p class='txt'>These four close readings are not four people actually reading the financial statements; they are four people's frameworks applied to examine the same document. The value of a framework is that it forces you to answer questions you would rather avoid. Duan Yongping forces you to answer whether the business will still be around in ten years, Buffett forces you to answer whether the cash has come back, Munger forces you to answer who is fooling whom, and Li Lu forces you to answer whether this is a turning point for civilization. Three of the four questions are answered in the 10-Q; one will not be answered until 2027. One final caveat: this framework itself has blind spots. The shared premise of all four is that capex will not fall sharply in 2027; if that premise is wrong, the disagreements among the four no longer matter. So the variable that truly needs tracking is next year's capex guidance from the four major North American cloud providers, not Nvidia's gross margin for a single quarter.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Four readings, one action. This quarterly report proves Nvidia's business is still there; it does not prove its financial statements are trustworthy. Hold, wait for the filings, wait for the price.</p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/25</div>
+</body>
+</html>

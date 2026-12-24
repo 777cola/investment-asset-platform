@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>管理層縱深 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/6-管理层纵深/甲骨文-管理层纵深.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261225/6-管理層縱深/甲骨文-管理層縱深-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/6-Management-Deep-Dive/Oracle-Management-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>管理層縱深 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 管理層縱深</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $117.82（-0.20%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3,700 億美元（31.4 億股） &nbsp;·&nbsp; PE(TTM) 約 20x（前瞻約 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>這家公司的管理層要分兩段看。2024 年之前是教科書級的資本配置，回購壓股本，分紅年年加，營業利潤率守在 30% 以上。2024 年之後換了一套打法，借錢建資料中心，總債務做到 1,878.5 億，單季自由現金流 -244.2 億。同一個團隊，兩種風格，分水嶺是 AI 訂單。執行力 A，資本配置的邊界 C，兩件事不能互相抵消。</p></div><table class="dt"><caption>關鍵人</caption><thead><tr><th>姓名</th><th>職務</th><th>持股</th><th>薪酬</th><th>履歷</th></tr></thead><tbody><tr><td>賴瑞·艾里森</td><td>創辦人、執行董事長兼 CTO</td><td>約四成（公開報導口徑）</td><td>未取得報告日前口徑</td><td>1977 年創立，1986 年上市，2013 年押注雲，2016 年推出第二代 OCI，技術路線最終由他拍板</td></tr><tr><td>克萊·馬古伊爾克</td><td>聯席 CEO（2025 年 9 月起）</td><td>高管持股未單列</td><td>長期激勵與股價、營收掛鉤（公開口徑）</td><td>OCI 的實際建造者，機房選址、GPU 採購、交付節奏都經他手</td></tr><tr><td>邁克·西西里亞</td><td>聯席執行長（2025 年 9 月起）</td><td>高管持股未單列</td><td>長期激勵與股價、營收掛鉤（公開口徑）</td><td>行業應用負責人，Fusion、NetSuite 出身</td></tr><tr><td>薩芙拉·卡茨</td><td>執行副董事長（2025 年 9 月前為 CEO）</td><td>高管持股未單列</td><td>未取得報告日前口徑</td><td>擔任 CEO 多年，主導回購與分紅政策，財務紀律的象徵</td></tr></tbody></table><div class="note">持股為公開報導口徑，薪酬只寫結構不寫金額，理由是本報告未取得報告日前可核對的代理聲明數字。雙 CEO 安排自 2025 年 9 月生效。</div><table class="dt"><caption>資本配置紀錄</caption><thead><tr><th>時期</th><th>動作</th><th>評價</th></tr></thead><tbody><tr><td>2014 至 2019</td><td>持續回購，股本逐年下降</td><td>好：股價低於內在價值時，回購是最高效的分配</td></tr><tr><td>2020 至 2023</td><td>股利逐年提高，配息率穩定在三成附近</td><td>中性偏正面：軟體現金流撐得住</td></tr><tr><td>2024 至 2026</td><td>舉債建設 AI 資料中心，總債務達 1,878.5 億</td><td>存疑：方向正確，節奏激進，把資產負債表當成融資工具</td></tr><tr><td>FY2027Q2</td><td>單季資本支出 308.3 億元，自由現金流 -244.2 億元，仍付 2.00 美元年息</td><td>值得質疑：最需要現金的季度，把錢分出去 62.8 億（粗算）</td></tr><tr><td>FY2027 下半年</td><td>指引 FCF 約 -50 億，逾 1,100 億客戶預付款與供應商融資對沖至 FY2029 之後</td><td>待驗證：承諾在前，數字在後</td></tr></tbody></table><div class="note">歷史回購金額與分紅絕對額未取得可核對數據，本表只列方向不列金額。年股息 62.8 億元 = 2.00 美元 × 31.4 億股（粗算）。</div><div class="section"><div class="section-title">資本配置：同一支團隊，兩種打法</div><p class='txt'>2024 年之前這家公司的資本配置幾乎沒有爭議。回購把股本壓下去，股利年年加，營業利益率守在 30% 以上，自由現金流每年為正。那是軟體公司應有的樣子。</p><p class='txt'>2024 年之後換了一套。簽下超長的 AI 算力合約，借錢建樓，總債務做到 1,878.5 億元，比 9 月末的 1,691 億元多出約 187 億元（對比上一輪底稿）。FY2027Q2 單季資本支出 308.3 億元，超市場預期 52.6%，自由現金流 -244.2 億元。同一個季度還在付 2.00 美元的年息，一年 62.8 億元（粗算）。</p><p class='txt'>方向上沒有錯，AI 算力的需求是真的，RPO 6,380 億元也是真的。問題在節奏。管理層用一年時間把公司從輕資產複利機器改造成帶槓桿的基建承包商，中間沒有減速帶。</p><p class='txt'>回購停沒停，本輪沒有取到可核對的口徑，能確認的是股利沒有停。一家自由現金流 -244.2 億元的公司如果還在回購，等於用債買股票，那是最壞的資本配置。就按「股利仍在、回購不明」來讀，這個組合在信用市場上通常被解讀為股東優先於債權人。</p></div><div class="section"><div class="section-title">關鍵人物：雙 CEO 是過渡，不是終局</div><p class='txt'>2025 年 9 月的安排值得單獨說。卡茨卸任 CEO 轉任執行副董事長，馬古伊爾克和西西里亞兩個人一起接。前者管 OCI，後者管應用，分工清楚，是一次有準備的交接。</p><p class='txt'>問題在權責。兩個人平級，遇到資源分配衝突誰拍板。AI 訂單要錢，應用要研發，錢只有一個口袋。埃里森在的時候他能拍，他不在的時候這套結構會暴露。歷史上雙 CEO 的公司成功的少，因為最終決策權模糊。</p><p class='txt'>好處是馬古伊爾克是 OCI 的實際建造者，從機房選址到 GPU 採購都經他手。讓造的人來管，比讓財務的人來管更合適，這一條給這套安排加了分。</p></div><div class="section"><div class="section-title">誠信與治理：三條舊賬，一個新問題</div><p class='txt'>舊帳三條。第一，2020 年公司與美國 SEC 就海外子公司合規問題達成和解，罰金約 2,300 萬美元，涉及土耳其、阿聯酋、印度三地，金額不大，性質不輕，說明內控在高速擴張地區是鬆的。第二，公司與埃里森個人投資的公司之間存在業務往來，關聯交易的披露一直是投資者關注點。第三，董事會獨立性偏弱，長期由創始人主導，外部董事話語權有限。</p><p class='txt'>新問題是這一輪的披露品質。RPO 從 6,640 億降到 6,380 億，公司只給了一句解釋，11 月商務部新規導致剔除部分合約，沒有披露剔除的金額、客戶、期限。按新簽 420 億與本季確認 221 億倒推，至少 459 億要靠「剔除」解釋（粗算，下限）。客戶集中度、合約終止條款、分部毛利率，三樣都沒有。</p><p class='txt'>這不是造假，是選擇性披露。對債權人來說，選擇性披露和壞消息的區別只在於知道的時間。</p></div><div class="section"><div class="section-title">薪酬與激勵：錯配在哪</div><p class='txt'>薪酬結構未能在報告日前取得完整口徑，能看到的是結構：長期激勵與股價和營收掛鉤。這兩項指標在擴張期是順風的，收入漲、股價漲，獎金跟著漲，不需要為三年後的折舊負責。</p><p class='txt'>債權人承擔後端的風險，管理層拿前端的獎勵。這種錯配不會寫在財報裡，會體現在行為上：更願意簽長單、更願意加槓桿、更不願意踩煞車。</p><p class='txt'>真正該掛鉤的指標是自由現金流和投入資本回報率。一家做十年資本支出的公司，獎金只看營收和股價，結果一定是規模優先。這條不改，前面說的紀律都是紙上文章。</p></div><div class="section"><div class="section-title">接班人：五年內必須回答的問題</div><p class='txt'>艾里森 82 歲。這件事不能用「他看起來很精神」來迴避。技術路線高度依賴他個人，從資料庫架構到 OCI 的裸金屬設計都帶著他的偏好。他離開之後，公司大概率變成一個更平庸、更財務導向的組織。</p><p class='txt'>雙 CEO 是過渡方案。真正的考驗是下一次技術轉向，比如推理負載從超大叢集遷走，或者資料庫被雲原生替代。那時候需要有人敢做減法。這家公司現在的管理層擅長做加法，做減法的能力還沒有被驗證過。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>管理層評分 6/10，判定存疑。執行力 A，資本配置邊界 C，治理 B 減。觸發條件：下一次財報宣布資本開支放緩並暫停擴張，評分上調到 7。繼續一邊舉債一邊分紅，評分下調到 5，因為這說明管理層把股價排在了償債能力前面。 評級觀察，不建倉。三情景 70、130、190 美元，中性 130 美元。 六關 43 分。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

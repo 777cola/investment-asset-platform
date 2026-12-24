@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team Lead 彙總 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/5-四角色并行分析/英伟达-TeamLead-汇总.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/5-四角色並行分析/輝達-四角色-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/5-Four-Role-Analysis/NVIDIA-Four Roles-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Team Lead 彙總 — 輝達</h1>
+  <div class="subtitle">四個視角的分歧與裁決</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>四個視角給出了同一家公司的四種讀法。生意、財務、行業三份報告在「這是好生意」上一致，風險報告則在「報表不能信」上單獨拉響警報。分歧不在事實，在權重。下面逐條裁決，最後落到評級和價格。</p></div><table class="dt"><caption>四視角評分</caption><thead><tr><th>視角</th><th>結論</th><th>關鍵依據</th></tr></thead><tbody><tr><td>商業（段永平）</td><td>好生意，報表要看三年</td><td>毛利率 74.8%，表外 6,680 億元</td></tr><tr><td>財務（巴菲特）</td><td>利潤一流，現金 0.70，表外複雜</td><td>OCF/淨利 0.70，長期債務 324 億</td></tr><tr><td>行業（蒙格）</td><td>需求真，買家品質在變差</td><td>neocloud 槓桿，HBM 2027 售罄</td></tr><tr><td>風險（李錄）</td><td>信任風險，罰款未計提</td><td>內控重大缺陷，三路調查</td></tr><tr><td>Team Lead</td><td>持有，反彈不追</td><td>六關 41 分，期望值 155.5 美元</td></tr></tbody></table><div class="note">評分與六關、meta 保持一致。</div><div class="section"><div class="section-title">分歧一：好生意能不能抵銷壞報表</div><p class='txt'>商業和財務兩份報告都給出 10 分和 9 分的生意分，風險報告只給治理 4 分。裁決是各算各的，不互相抵。生意的分數決定要不要留在自選池，治理的分數決定倉位上限。這檔股票的倉位上限因此定為 2%，而不是按品質股給 5%。</p></div><div class="section"><div class="section-title">分歧二：9.9 倍前瞻 PE 是不是已經很便宜</div><p class='txt'>財務報告認為自由現金流 1,487.2 億元、FCF 收益率 4.4%（粗算）足以支撐估值。行業報告的提醒是，前瞻 EPS 14.2 美元建立在 2027 年資本支出繼續增長的假設上，而 neocloud 的融資已經出問題。裁決：便宜是共識盈利的便宜，不是現金流底部的便宜。中性只給 12 倍，不給 15 倍。</p></div><div class="section"><div class="section-title">分歧三：黃仁勳是資產還是風險</div><p class='txt'>四份報告都承認他是不可替代的創始人，1993 年起掌舵，本季把年薪降到 1 美元、放棄 1.89 億未歸屬股權。風險報告指出，董事會批准他復職這件事本身已被特拉華衡平法院的派生訴訟挑戰，說明治理機制失靈。裁決：能力值滿分，制度值零分，兩者同時成立。驗證點是 2027 年 2 月 10-K 的內控審計意見。</p></div><div class="section"><div class="section-title">分歧四：12 月 17 日 +11.8% 能不能追</div><p class='txt'>行業報告認為中美元首會晤後的出口表態是真實的政策變數，商業報告認為政策不等於訂單。裁決：不追。時間線擺著，12 月 15 日收 119.22 是年內收盤新低，12 月 17 日單日 +11.8% 到 137.77，12 月 23 日 140.81，六個交易日反彈 18.1%（粗算）。追這一段的期望收益低於持有成本。</p></div><div class="section"><div class="section-title">為什麼是持有，而不是減持</div><p class='txt'>減持派說治理折價會繼續擴大，持有派說 15.4 倍 TTM 已經反映大部分壞消息。裁決選持有，三條理由。第一，生意沒壞，Q3 營收 +103.2%，毛利率 74.8%，Vera Rubin 在 12 月 21 日確認全面投產。第二，壞消息已經寫進 10-Q，股價從 243.37 跌到 140.81，跌了 42.1%，資訊差在縮小。第三，倉位能解決看不清的問題，0 到 2% 的倉位不傷害組合，清倉反而會在內控修復時錯過重定價。持有不加，是有紀律的持有。還有一條更現實的考慮。這檔股票在 2026 年 11 月 20 日單日跌過 14%，11 月 23 日又反彈 31%，波動是它的常態。用 2% 的倉位去承受這種波動，比空倉錯過一家收 AI 過路費的公司更合算。持有不加，是承認自己看不清又不願意放棄的折中辦法。真正要賣出的訊號不是股價，是 10-K 裡的內控意見和罰款計提。另一個角度也要算清楚：如果內控在 2027 年修好，市場會重新按 15 倍以上給估值，那時 170 美元對應 15.8 倍，是減倉點而不是買點。所以持有不加並不矛盾，不加倉是為了等修復，減倉是為了兌現修復。再說一句反方觀點。只看 15.4 倍 TTM 和 1,487 億自由現金流，任何機構都會覺得便宜，這正是問題所在。便宜的東西需要理由，理由已經寫在 10-Q 裡。市場不是沒看到，是看到了才把倍數壓到五年最低。持有不加，等於承認自己看懂了理由，還要等更低的價格。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>合議結果：六關 41 分，評級持有，反彈不追。三情景 85/170/225 美元，加權期望值 155.5 美元。執行紀律三條：140 美元以上不加，118 美元以下分批，170 美元以上減三分之一。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

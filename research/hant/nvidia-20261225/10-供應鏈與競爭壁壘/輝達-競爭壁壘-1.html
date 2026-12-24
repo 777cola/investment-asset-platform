@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>競爭壁壘 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/10-供应链与竞争壁垒/英伟达-竞争壁垒.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/10-供應鏈與競爭壁壘/輝達-競爭壁壘-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/10-Moat-and-Supply-Chain/NVIDIA-Moat-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>競爭壁壘 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 競爭壁壘</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>輝達的護城河不在電晶體，在系統。CUDA 的存量程式碼、NVLink 的互連頻寬、72 顆 GPU 裝進一個機櫃的工程能力，三樣加起來讓客戶換供應商的代價高到不合理。護城河打分 9 分，品牌 9、轉換成本 9、網路效應 8、成本 8、技術 9，牌照只有 3 分，因為出口管制是負資產。最危險的對手不是 AMD，是博通帶著客製化 ASIC 的路線，它切的是毛利率最高的推論訂單。對應 140.81 美元、六關 41 分，評級持有。</p></div><table class="dt"><caption>護城河逐項評分（滿分 10）</caption><thead><tr><th>護城河</th><th>評分</th><th>依據</th><th>趨勢</th></tr></thead><tbody><tr><td>品牌與定價權</td><td>9</td><td>毛利率 74.8%，客戶認「能跑起來」而不是參數</td><td>穩定</td></tr><tr><td>轉換成本</td><td>9</td><td>CUDA 存量程式碼與調校經驗，換平台等於重寫訓練堆疊</td><td>穩定偏強</td></tr><tr><td>網路效應</td><td>8</td><td>開發者生態與函式庫，用的人越多越難離開</td><td>穩定</td></tr><tr><td>成本與規模</td><td>8</td><td>系統級採購攤薄成本，但 HBM 與 CoWoS 漲價會侵蝕</td><td>略有壓力</td></tr><tr><td>技術與系統</td><td>9</td><td>NVLink、機櫃級交付、Vera Rubin 已全面投產</td><td>強</td></tr><tr><td>牌照與政策</td><td>3</td><td>出口管制是負資產，中國市場被政策切分</td><td>惡化</td></tr></tbody></table><div class="note">評分為本報告判斷，依據來自 FY2027Q3 財報、10-Q 與行業公開資訊。</div><table class="dt"><caption>競爭對手比較</caption><thead><tr><th>對手</th><th>主推產品</th><th>主要客戶</th><th>短板</th><th>威脅</th></tr></thead><tbody><tr><td>AMD</td><td>Instinct MI 系列</td><td>雲端廠商、主權 AI、部分企業</td><td>軟體生態與系統整合能力弱</td><td>中，短期</td></tr><tr><td>博通</td><td>客製化 AI ASIC 與交換晶片</td><td>谷歌、Meta、字節等自研客戶</td><td>不掌握訓練軟體堆疊</td><td>高，長期</td></tr><tr><td>谷歌 TPU</td><td>自研 TPU 叢集</td><td>谷歌內部與外部雲租戶</td><td>只服務自家與少數客戶</td><td>高，中長期</td></tr><tr><td>亞馬遜 Trainium</td><td>自研訓練與推理晶片</td><td>AWS 內部</td><td>生態封閉，遷移難度高</td><td>中，中長期</td></tr><tr><td>華為昇騰</td><td>昇騰系列</td><td>中國政企與營運商</td><td>先進製程受限，生態在追趕</td><td>中，區域性</td></tr></tbody></table><div class="note">產品與客戶資訊為公開資料口徑。威脅評級為本報告判斷。</div><div class="section"><div class="section-title">產業鏈位置（一）：上游卡的是產能，不是技術</div><p class='txt'>輝達自己不做製造。它的晶片由台積電代工，先進封裝走 CoWoS，記憶體來自 SK 海力士、美光、三星的 HBM。這三樣裡最難擴的是 HBM 和 CoWoS。美光 12 月 17 日說 2027 年 HBM 產能已全部售罄，價格和數量都已確定，HBM 市場 2027 年 TAM 接近 2,000 億美元，同比約三倍。台積電的 CoWoS 產能是 2025 年以來整條鏈的瓶頸。</p><p class='txt'>這個位置讓輝達在產能分配上擁有優先權，因為它是最大的客戶，也因為它願意用承諾投資去換產能。代價是成本端不由自己決定。HBM 漲價的部分，2027 年會進它的營業成本。它能不能把漲價轉嫁給雲廠，決定了 74.8% 的毛利率還能維持幾個季度。這是 2027 年最值得盯的一條線。</p></div><div class="section"><div class="section-title">產業鏈位置（二）：下游卡的是預算，不是需求</div><p class='txt'>輝達的客戶分三層：超大規模雲端業者、neocloud 與主權 AI、企業與終端。第一層的錢來自廣告、訂閱與雲端收入，最穩。第二層的錢來自融資，最不穩。第三層的錢來自專案預算，最分散。10-Q 披露兩家客戶占 810 億應收的 35%，說明客戶集中度高到可以改變季度節奏。</p><p class='txt'>下游預算的變化會以極快的速度傳到輝達的收入上，因為它的交付週期長、訂單前置。這也是為什麼它的股價對資本支出指引極度敏感：12 月 17 日一句對華出口的表態就能讓股價單日 +11.8%，真正能改變它的是四大雲端業者下一年的預算數字。</p></div><div class="section"><div class="section-title">護城河逐項：為什麼系統比晶片更難抄</div><p class='txt'>抄一顆 GPU 不難，參數對齊就行。抄一套系統很難：72 顆 GPU 透過 NVLink 連成一個域，配套的交換晶片、光模組、電源、散熱、韌體、調度軟體要一起跑起來，還要保證幾週的訓練不中斷。客戶買的不是一個零件，是一個不會出錯的工程結果。這就是轉換成本的真正來源。</p><p class='txt'>軟體是第二層。CUDA 上累積的函式庫、算子、調校經驗和人才，遷移成本高於一次性採購成本。網路效應也在這一層：用的人越多，函式庫越全，函式庫越全，用的人越多。這兩層加起來，構成了 9 分的護城河。唯一一個 3 分的項目是政策：出口管制把中國市場切成了政策變數，這不是競爭能解決的。</p></div><div class="section"><div class="section-title">最危險的對手：博通賣的不是晶片，而是另一條路</div><p class='txt'>AMD 是產品對手：它的 MI 系列在算力與記憶體上能對上參數，客戶拿它來壓價。但生態和系統整合差一截，短期內切不走訓練訂單。博通是商業模式對手：它幫客戶把自研 ASIC 做出來，客戶省掉輝達的毛利率，博通收設計與製造的錢。谷歌 TPU、亞馬遜 Trainium 走的都是這條路。推理側的模型結構收斂之後，ASIC 的性價比優勢會越來越大。</p><p class='txt'>為什麼說它比 AMD 危險：AMD 搶的是同一塊蛋糕裡的一塊，博通是把蛋糕換了一種做法。一旦推理算力的主力從通用 GPU 變成客製化 ASIC，輝達的 74.8% 毛利率就要往下走，因為 ASIC 的定價權在客戶手裡。12 月 21 日與 SpaceX 的太空算力合作、以及「只租不賣」的模式，本質都是在找新的、不由雲廠定價的需求。這條路如果走通，博通的威脅會被攤薄。</p></div><div class="section"><div class="section-title">護城河的反面：三個正在轉弱的地方</div><p class='txt'>第一個轉弱的地方是毛利來源。74.8% 裡有一部分來自供給緊張，HBM 與 CoWoS 都緊缺，誰有貨誰定價。上游產能釋放之後，這一部分會回落。第二個是客戶結構。兩家客戶占應收 35%，集中度高到客戶有能力談條件，自研 ASIC 就是談條件的結果。</p><p class='txt'>所以護城河的準確說法是九分，不是十分：軟體和系統接近滿分，硬體與政策兩項在扣分。這個分數比 2024 年的十分低，原因不是對手突然變強，是它自己走到了被上下游同時議價的位置。</p><p class='txt'>第三個是政策。牌照這一項只給 3 分，因為出口管制不是護城河而是天花板，它限制的是可售市場而不是競爭強度。三個地方疊加，護城河的整體分數從 10 分降到 9 分。不是因為它變窄了，是因為它變複雜了：軟體層還在加固，硬體層開始被客戶和上游兩頭擠壓。</p><p class='txt'>所以護城河的準確說法是九分，不是十分：軟體和系統接近滿分，硬體與政策兩項在扣分。這個分數比 2024 年的十分低，原因不是對手突然變強，是它自己走到了被上下游同時議價的位置。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>護城河 9 分：品牌 9、轉換成本 9、網路效應 8、成本 8、技術 9、牌照 3。它的寬度在於系統與生態，不在於晶片參數。最危險的對手是博通與客製化 ASIC 路線，因為它影響的是毛利率，而非市占率。對應 140.81 美元股價、中性情境 170 美元、六關 41 分，評級持有，反彈不追。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

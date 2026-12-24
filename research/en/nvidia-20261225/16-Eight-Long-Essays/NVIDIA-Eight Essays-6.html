@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⑥ Management: full marks for capability, zero for governance — NVIDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/16-八篇深度长文/英伟达-06-管理层.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/nvidia-20261225/16-八篇深度長文/輝達-八篇長文-6.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/nvidia-20261225/16-Eight-Long-Essays/NVIDIA-Eight Essays-6.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>⑥ Management: full marks for capability, zero for governance — NVIDIA</h1>
+  <div class="subtitle">Part 8 of 6 · A one-man company and a malfunctioning board</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $140.81 (+4.36%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 3.39 trillion (24.06 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 15.4x (forward approximately 9.9x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/nvidia-20261225/00-NVIDIA-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Jensen Huang founded Nvidia in 1993 and built it into a USD 3.39 trillion company; this quarter he cut his base salary to USD 1 and gave up 189 million in unvested equity. His ability and commitment are beyond dispute. On the other side: a brief resignation on November 11 followed by reinstatement hours later, a 10-Q acknowledging material weaknesses in internal controls, a lawsuit over the board's approval of his reinstatement, and no succession plan. The man rates a 10; the system rates a 4.</p></div><div class="section"><div class="section-title">Jensen Huang's Thirty Years</div><p class='txt'>Founded in 1993, he has served as CEO ever since and has weathered three deep drawdowns—in 2000, 2008 and 2022—each time bringing the company back to new highs. He holds roughly 3.5%, or about 860 million shares (rough estimate), worth about USD 121.1 billion at USD 140.81 (rough estimate). This is the classic founder-company structure: his personal fate is tied to the company.</p><p class='txt'>The advantage of a founder structure is long-termism; the drawback is the absence of checks and balances. Nvidia's strength is that it has genuinely built what others cannot, with a gross margin of 74.8%. Its weakness is that when the founder's behavior goes wrong, no mechanism can correct it in time. The events of November 11 show that the corrective mechanism is close to zero.</p></div><div class="section"><div class="section-title">The correct way to read a USD 1 annual salary</div><p class='txt'>Base salary cut from USD 1.5 million to USD 1, forfeiting about USD 189 million in unvested equity, and no new equity or cash incentives until the end of January 2028. This is an arrangement that fully decouples pay from the share price, leaving no short-term incentive to manage the market cap.</p><p class='txt'>The right way to read it: this is a signal, not a system. The signal shows he knows how serious things are and is willing to put his money behind his commitment. A system has to be built on the audit committee, internal control processes and independent directors, and those have not kept pace. Those who value the signal will see him as a good boss; those who value the system will ask why a USD 3.39 trillion company needs its CEO to cut his own salary to rebuild trust.</p></div><div class="section"><div class="section-title">The five hours on November 11</div><p class='txt'>Jensen Huang briefly resigned for violating the Code of Conduct and the Conflicts of Interest Policy, then was immediately reinstated. The company did not disclose in detail the specific provisions violated, nor the board's discussion process. There are two securities class actions and at least five shareholder derivative suits, one of them in the Delaware Court of Chancery, directly targeting the board's approval of the reinstatement.</p><p class='txt'>What this episode reveals is speed. Reinstatement within a few hours shows there was no succession plan and no independent investigation process. For a company with a market capitalization of USD 3.39 trillion, this was a governance stress test, and the result was failure: the company depends on one person, depends on him so heavily that it cannot let him leave for five hours.</p></div><div class="section"><div class="section-title">Board failure</div><p class='txt'>The board approved the reinstatement, and shareholders subsequently sued in the Delaware Court of Chancery. The audit committee bears oversight responsibility for the delayed 10-Q and the internal control deficiencies, yet the company has published no remediation timetable. The 10-Q was filed at 4:41 p.m. on the 45th day after quarter-end, right at the deadline, signaling that the internal financial reporting process has indeed broken down.</p><p class='txt'>The board's job is to say no when the CEO errs. This time it said yes, at the cost of litigation and a trust discount. To judge whether the board is starting to function, watch two actions: whether a remediation timetable is published, and whether audit committee members are replaced. Neither has happened, indicating the failure is ongoing.</p></div><div class="section"><div class="section-title">Succession: A Blank Slate</div><p class='txt'>Jensen Huang was born in 1963 and is 63 in 2026. The 10-Q discloses no CEO succession plan, and public materials identify no clear second-in-command. CFO Colette Kress, in the role since 2018, heads the finance function and is not a business-line successor.</p><p class='txt'>The succession gap has two valuation implications. First, it is a risk line independent of internal controls, and the market is not currently pricing it separately. Second, it makes "founder risk" non-diversifiable. A feasible check is to find the key personnel item in the 10-K risk factors and see how the company describes it.</p></div><div class="section"><div class="section-title">How should management be scored</div><p class='txt'>Score capability and governance separately. Capability: 10 points — three decades of performance, a 74.8% gross margin, and full production ramp of Vera Rubin; no dispute. Governance: 4 points — four internal control deficiencies, ineffective disclosure controls, a lawsuit over his reinstatement, and no succession plan. Combined, weighted across the six gates, the score is 4.</p><p class='txt'>One final note for this management section: capability can be quantified, governance is hard to quantify, but governance has the more lasting impact. One person can take a company to USD 3.39 trillion, and can also cause that company's financial statements to lose credibility within a single quarter. He did both.</p><p class='txt'>This score does not change the respect for Jensen Huang; it only changes the position size. Capability determines whether to hold; governance determines how heavily. The answer is to hold a small position, add nothing, and wait for the internal control opinion in the 10-K.</p><p class='txt'>One final note for this management section: capability can be quantified, governance is hard to quantify, but governance has the more lasting impact. One person can take a company to USD 3.39 trillion, and can also cause that company's financial statements to lose credibility within a single quarter. He did both.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Capability 10, governance 4, management 4. Do not write off a company because of one person, and do not overlook a dysfunctional board because of one person. Rated Hold; do not chase the rebound.</p></div>
+</div>
+<div class="footer">NVIDIA (NVDA) · 2026/12/25</div>
+</body>
+</html>

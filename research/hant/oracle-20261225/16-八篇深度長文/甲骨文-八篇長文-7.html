@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>07 風險清單 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/16-八篇深度长文/甲骨文-07-风险清单.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261225/16-八篇深度長文/甲骨文-八篇長文-7.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/16-Eight-Long-Essays/Oracle-Eight Essays-7.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>07 風險清單 — 甲骨文</h1>
+  <div class="subtitle">六個風險，三個在資產負債表</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $117.82（-0.20%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3,700 億美元（31.4 億股） &nbsp;·&nbsp; PE(TTM) 約 20x（前瞻約 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>風險不是列出來就結束了，要能寫成觸發條件。這份清單裡有六個風險：信用與再融資、現金流缺口、訂單與客戶集中、地緣與監管、資本支出執行、利率。前三個都在資產負債表上，第四個不在公司手裡。每一條都配了可以核對的數字與觸發線。</p></div><table class="dt"><caption>風險清單與觸發條件</caption><thead><tr><th>風險</th><th>當前數值</th><th>觸發條件</th><th>影響</th></tr></thead><tbody><tr><td>信用與再融資</td><td>淨負債 1,531.2 億元，Debt/EBITDA 4.30 倍，利息覆蓋 4.92 倍</td><td>評級下調至投機級</td><td>被動資金賣出，倍數從 20 倍壓到 8 到 10 倍</td></tr><tr><td>現金流缺口</td><td>單季 -244.2 億，TTM -431.7 億</td><td>Q3 自由現金流差於 -100 億</td><td>再發債，淨負債突破 1,700 億</td></tr><tr><td>訂單與客戶集中</td><td>RPO 6,380 億元，環比 -260 億元</td><td>連續兩季 RPO 環比下降</td><td>2027 年收入認列低於指引</td></tr><tr><td>地緣與監管</td><td>11 月新規剔除部分合約</td><td>新規擴圍至更多海外資料中心</td><td>RPO 再減數百億，合同無法執行</td></tr><tr><td>資本支出執行</td><td>308.3 億元，超出預期 52.6%</td><td>連續兩季超 300 億且缺口不收窄</td><td>利息覆蓋率先跌破 4 倍</td></tr><tr><td>利率與再融資成本</td><td>平均票息約 4.7%（粗算）</td><td>融資成本升到 5.5% 以上</td><td>年利息多約 15 億，淨利再壓 8%</td></tr></tbody></table><div class="note">觸發條件為本報告自訂，非公司指引。年利息增加 15 億元按 500 億元再融資、成本上行 100 個基點粗算，對 TTM 淨利 184.3 億元影響約 8%。</div><div class="section"><div class="section-title">風險一：信用，一切風險的入口</div><p class='txt'>淨負債 1,531.2 億元，Debt/EBITDA 4.30 倍，利息覆蓋 4.92 倍。這三個數字決定這家公司還能不能繼續借到錢。投資級公司通常把 4.30 倍守在 3 倍以內，4.92 倍覆蓋對著 5.0 倍的門檻，差 0.08 倍。</p><p class='txt'>一旦評級下調至投機級，被動資金按規則賣出，估值倍數會從 20 倍壓到 8 到 10 倍，那時 70 美元不是悲觀情景，是結果。這條風險不是機率問題，是順序問題，它會在其他風險之前發生。</p><p class='txt'>利息一年 88.8 億元（粗算），對 TTM 淨利 184.3 億元是 48% 的佔比。利息每漲 100 個基點，再融資 500 億元就多 5 億元一年（粗算）。</p><p class='txt'>風險清單還有一條容易被忽略，再融資時間表。淨負債 1,531.2 億元，平均票息 4.7%，如果其中一輪債集中在未來 18 個月到期，而自由現金流仍在 -200 億元的水平，公司只能展期或者增發。展期要付更高票息，增發要攤薄股東。本報告未取得到期結構，這一條只作提示。</p></div><div class="section"><div class="section-title">風險二：現金流缺口 438 億的算術</div><p class='txt'>公司說 FY2027 下半年自由現金流約 -50 億。按 Q2 的季均缺口 -244.2 億外推，下半年是 -488 億，兩個數字差 438 億（粗算）。</p><p class='txt'>要兌現這個指引，只有兩條路：資本支出從 308.3 億大幅回落，或者 1,100 億客戶預付款與供應商融資開始進現金流量表。兩條都沒有在 Q2 的數據裡出現。</p><p class='txt'>如果 Q3 自由現金流差於 -100 億，意味著公司需要再發債。按單季 -150 億的缺口算，兩個季度淨負債會增加 300 億，從 1,531.2 億走到 1,831.2 億，Debt/EBITDA 會破 4.5 倍。</p></div><div class="section"><div class="section-title">風險三：訂單品質看不透</div><p class='txt'>RPO 6,380 億元，環比減少 260 億元。新簽 420 億元（Google、Meta 等），本季確認收入 221 億元，倒推至少 459 億元要靠剔除解釋（粗算，下限）。公司沒有披露金額、客戶、期限。</p><p class='txt'>客戶集中度不披露，合約終止條款不披露，分部毛利率不披露。沒有這三樣，6,380 億元的質量只能靠信任。信任在信用市場是要付溢價的。</p><p class='txt'>期限結構是 15% 在 12 個月內、39% 在 13 到 36 個月、約 46% 在三年之後（粗算 2,934 億元）。越遠的合約越容易被政策或客戶自身的融資狀況改寫。</p></div><div class="section"><div class="section-title">風險四：政策能一次改寫 459 億</div><p class='txt'>11 月商務部新規，向服務中國大客戶的海外資料中心供應先進 AI 晶片需申請許可。一個季度，公司從 RPO 裡剔除了部分合約，淨減 260 億。</p><p class='txt'>這個風險沒有對沖手段。公司不能改變政策，客戶不能保證政策不變。它能做的只是把合約簽得更長，而合約越長，政策風險越大。</p><p class='txt'>風險五與六是執行與利率。資本支出 308.3 億超預期 52.6%，連續兩個季度超 300 億且缺口不收窄，利息覆蓋會先跌破 4 倍。利率上到 5.5% 以上，年利息多約 15 億，淨利再壓 8%。</p><p class='txt'>把所有風險折算成一個數。如果評級下調、RPO 再降、FCF 繼續 -200 億，三個同時發生，中性 130 會變成悲觀 70，市值從 3,700 億掉到 2,200 億。這個機率不高，但它是尾部，尾部要用倉位防，不是用勇氣。</p></div><div class="section"><div class="section-title">證偽條件：寫死，不留解釋空間</div><ul><li>任一家評級機構下調至投機級，放棄，不看價格</li><li>連續兩個季度毛利率低於 58%，證偽「OCI 有規模效應」</li><li>FY2028 資本開支繼續擴張而自由現金流仍為負，證偽「這是一次有終點的投資」</li></ul><p class='txt'>三條任何一句成立，論文作廢。第 2 條距離最近，Q2 毛利率 58.7%，離 58% 只有 0.7 個百分點。</p><p class='txt'>風險清單的作用不是嚇人，是讓人提前知道在哪個數字上認錯。到了就執行，不需要臨場判斷。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>六個風險，三個在資產負債表，一個在政策，兩個在價格。證偽條件三條寫死。評級觀察，不建倉。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

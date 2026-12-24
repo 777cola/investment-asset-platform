@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四大師研究 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/4-四大师深度研究/甲骨文-四大师研究.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261225/4-四大師深度研究/甲骨文-四大師研究-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/4-Four-Masters/Oracle-Four Masters-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>四大師研究 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 四大師研究</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $117.82（-0.20%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3,700 億美元（31.4 億股） &nbsp;·&nbsp; PE(TTM) 約 20x（前瞻約 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>四個人問的問題不一樣，結論卻撞到了一起：資料庫是好資產，OCI 是好故事，資產負債表是壞帳本，117.82 美元的價格沒有為這三件事的混合體給出補償。段永平會把兩塊業務分開算，發現市值裡已經替 OCI 付了錢。巴菲特會盯住 1,531.2 億淨負債與 4.92 倍利息覆蓋。芒格會問客戶集中度為什麼不披露。李錄會把 11 月商務部新規當成一個長期變數。三情景加權期望值 124 美元，比現價高 5.3%，賠率不到一比四。</p></div><table class="dt"><caption>三情景估值（單位：美元）</caption><thead><tr><th>情境</th><th>核心假設</th><th>目標價</th><th>相對於當前</th></tr></thead><tbody><tr><td>悲觀</td><td>FY2028 營收增速降到 10% 以下，OCI 大單延期或取消，評級下調至投機級，Debt/EBITDA 突破 5 倍。按 12 倍 TTM EPS 5.87（粗算）</td><td>70</td><td>-40.6%</td></tr><tr><td>中性</td><td>FY2027 下半年 FCF 按指引 -50 億元兌現，淨負債見頂，OCI 增速維持三位數。按 14.7 倍前瞻 EPS 8.86（粗算）</td><td>130</td><td>+10.3%</td></tr><tr><td>樂觀</td><td>FY2028 自由現金流轉正，RPO 環比恢復增長，Debt/EBITDA 回落至 3.5 倍以下。按 21.4 倍前瞻 EPS 8.86（粗算）</td><td>190</td><td>+61.3%</td></tr></tbody></table><div class="note">前瞻 EPS 8.86 美元按 117.82 除以 13.3 倍反推，對應淨利約 278 億（粗算）。三情景目標價沿用統一標準，與 BATCH 底稿一致。機率賦值：悲觀 30%、中性 50%、樂觀 20%，加權期望值 124 美元。</div><div class="section"><div class="section-title">段永平：兩塊生意，一個價格</div><p class='txt'>段永平會先問，這門生意十年後還在不在。答案幾乎肯定在，但十年後的甲骨文還是不是今天這家甲骨文，他大概會打個問號。資料庫與授權這塊他看得懂：客戶換不掉，一套核心帳務系統遷移要兩年，價格年年提，邊際成本接近零，這是一門收過路費的生意。OCI 這塊他看不懂，客戶是幾家還在燒錢的模型公司，付款能力取決於下一輪融資，這不在能力圈裡。</p><p class='txt'>他的做法大概是把兩塊分開算。按 3,700 億市值，扣掉淨負債 1,531.2 億，企業價值 5,231 億，對應 EBITDA 437 億是 12 倍（粗算）。這個價格裡已經替 OCI 付了錢，而且付得不便宜，因為這塊業務一個季度要吃掉 308.3 億資本支出。他會說，生意是好生意，價格不是好價格。等哪天市值只等於資料庫那塊、OCI 白送，再談買。</p><p class='txt'>他還會補一句關於定價權的話。資料庫客戶容忍漲價，靠的是遷移成本，不是產品好，這個定價權在慢慢縮：客戶上雲越多，越可能順手把一部分負載放到別家。這門生意毛利率長期在 60% 上下，收入增速只有中個位數，說明提價空間已經用得差不多。OCI 是另一種生意，客戶按小時比價，沒有定價權，只有交付速度。兩種生意裝在同一個資產負債表裡，用同一個價格估值，是這筆投資最容易搞錯的地方。</p></div><div class="section"><div class="section-title">巴菲特：前半段像浮存金，後半段像鐵路</div><p class='txt'>巴菲特會喜歡前半段。客戶預付款、三到十年的長約、續費率，RPO 6,380 億，公司說有逾 1,100 億客戶預付款與供應商融資可以對沖到 FY2029 之後。這些是別人先付錢、公司後幹活的錢，接近浮存金的結構，也是他最喜歡的那種。他也會承認資料庫的護城河是真的，四十年沒人攻破。</p><p class='txt'>他不喜歡後半段。資本支出 308.3 億一個季度，自由現金流 -244.2 億，錢不夠就發債，總債務做到 1,878.5 億，淨負債 1,531.2 億，Debt/EBITDA 4.30 倍，利息覆蓋 4.92 倍。他會翻到資產負債表那頁，問一句明年再融資的票息是 4.7% 還是 6%。歷史上他買過類似結構的公司，賺錢的都是資本支出見頂之後買的。他還有一條原則，用債務買增長可以，一邊借一邊付股息不行，這家公司兩件事同時在做。</p><p class='txt'>他還會看一眼價格。4.85 倍 PB、20 倍 TTM、13.3 倍前瞻，一家自由現金流為負的公司，PB 4.85 等於市場按五倍給資產負債表上的資產計價，這個倍數只在他相信資產回報率能回升時才成立。他寧可等價格打七折，也不願意為管理層的承諾多付一分。他有個習慣，把承諾和已經發生的現金流分開記帳，這家公司已經發生的那一欄寫著 -431.7 億。</p></div><div class="section"><div class="section-title">芒格：反過來想，誰會把它逼到這一步</div><p class='txt'>芒格會用倒推法。什麼情況下一家資料庫公司會變成負債 1,878.5 億的基建公司，答案是被一個足夠大的訂單推著走。他會盯住激勵：管理層的獎金對著營收和股價，不對著自由現金流和投入資本回報率，行為就會自然偏向簽長單、加槓桿、不踩煞車。</p><p class='txt'>他還會問一個別人不問的問題，RPO 6,380 億裡有多少來自同一家客戶，客戶集中度為什麼不披露。不披露本身就是資訊。他大概會承認這不是蠢，是被自己的成功綁住了，一家四十年高毛利率、低資本密度的公司突然要做五年重資產，組織能力未必跟得上。他的結論會是，護城河的另一邊是懸崖，別把兩者搞混。這門生意值得持有，這個價格不值得。</p><p class='txt'>他還會追問一個商業模式問題：6,380 億 RPO 裡，15% 在 12 個月內轉收入，39% 在 13 到 36 個月，剩下約 46% 在三年之後（粗算 2,934 億）。期限越長，合約價格、終止條款、違約賠償越關鍵，而這些一個字都不披露。一個承諾十年後才付錢的客戶，等於一張信用債。他用一句話概括這筆帳，股東用自己的信用，換來了客戶的信用。</p></div><div class="section"><div class="section-title">李錄：算力週期很長，但長單有政治風險</div><p class='txt'>李錄會把這件事放進更大的圖裡。AI 基建是這一代人能看見的最大的資本支出週期，雲端運算是入口，甲骨文是這條鏈上少數同時握著存量軟體現金流和增量算力合約的公司。他關心兩個長期變數：算力需求是不是真的能持續二十年，這家公司能不能把 6,380 億的合約變成 6,380 億的現金。前者他大概相信，後者他不確定。</p><p class='txt'>他會提一條別人少提的。11 月商務部新規要求向服務中國大客戶的海外資料中心供應先進 AI 晶片須申請許可，公司據此從 RPO 裡剔除了部分合約，一個季度少了 260 億。這說明這類長約的法律與地緣風險沒有在估值裡定價。他的風格是等，等到賠率合適再動手。117.82 美元對應上行 10.3%、下行 40.6%，這個賠率他不會下手。</p><p class='txt'>他見過太多大趨勢裡賺錢的不是修路的人。鐵路那一輪，修路的破產，賣鐵軌和機車的賺錢。這一輪 AI 基建，賣 GPU 的輝達毛利率 74.8%、ROE 117.4%，買 GPU 建樓的甲骨文單季自由現金流 -244.2 億。這個分配本身就說明鏈條裡誰在拿現金。他要找的是能穿越二十年週期、不需要持續外部融資的公司，甲骨文現在不符合這一條，但它手裡的資料庫資產符合，所以它留在名單裡，不在持倉裡。</p></div><div class="section"><div class="section-title">賠率：期望值 124 美元，不值得為 5.3% 承擔 40.6%</div><p class='txt'>把三個情景按悲觀 30%、中性 50%、樂觀 20% 加權，期望值 0.3 乘 70 加 0.5 乘 130 加 0.2 乘 190，等於 124 美元，比 117.82 高 5.3%（粗算）。這個數字是正的，但小得沒有意義，因為它要求你接受 -40.6% 的尾部去換 +5.3% 的期望。</p><p class='txt'>賠率要到 1 比 1，價格得落在中性 130 與悲觀 70 的中點，也就是 100 美元。到 100 美元，上行 30%、下行 30%，才算是公平的賭局。現在 117.82 美元的位置，上行只有 10.3%，下行 40.6%，是 0.25 比 1。</p><p class='txt'>四個人裡沒有一個人主張在這個價格買。段永平會等兩塊生意分開算得清，巴菲特會等資本支出見頂，芒格會等客戶集中度披露，李錄會等地緣風險定價。四個等待的理由不同，指向同一個動作，觀察，不建倉。</p><p class='txt'>還有一層時間成本。三條觸發條件裡任何一條落地，都要等到 2027 年 2 月之後的財報或評級窗口。這段時間資金被佔用，同樣的錢在別的持倉上有更好的賠率。組合的機會成本是真實的成本，不是會計概念。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>四大師合議結論，評級觀察，不建倉。理由是三件事疊在一起：1,531.2 億淨負債、單季 -244.2 億自由現金流、117.82 美元下 0.25 比 1 的賠率。觸發條件寫兩條，價格回到 100 美元且 FCF 指引不變，或者自由現金流連續兩個季度改善。兩條都不到，就不動。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

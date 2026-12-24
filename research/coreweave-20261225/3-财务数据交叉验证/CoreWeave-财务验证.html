@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>财务验证 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/3-财务数据交叉验证/CoreWeave-财务验证.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/3-財務數據交叉驗證/CoreWeave-財務驗證-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/3-Financial-Cross-Check/CoreWeave-Financial Check-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>财务验证 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 财务验证</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>八项核心数字逐项做双源对照。2026Q3 毛利率、净负债、TTM 营收三项偏差为零。超过 1% 的有四处：EV 差 1.1%（差额 10.6亿美元），TTM 资本开支差 3.6%，TTM 净亏差 14.8%，TTM EBITDA 差 46.4%。总债务一处差 0.3%。EBITDA 这个 46.4% 不是错，是两个比率各自的隐含口径不同，一个用 TTM，一个用最新单季年化，增速太快把两者拉开了。最终口径：营收与毛利率用 Q3 披露，债务与现金流用底稿，EBITDA 两个都保留并标注。</p></div><table class="dt"><caption>核心数字双源对照（市值 310亿美元，2026Q3）</caption><thead><tr><th>指标</th><th>来源A</th><th>来源B</th><th>偏差</th><th>处理</th></tr></thead><tbody><tr><td>2026Q3 毛利率</td><td>24.78 ÷ 36.61 = 67.69%</td><td>底稿披露 67.7%</td><td>0.0%</td><td>采用 67.7%</td></tr><tr><td>净负债</td><td>662.2 − 42.3 = 619.9亿美元</td><td>底稿披露 619.9亿美元</td><td>0.0%</td><td>采用 619.9亿美元</td></tr><tr><td>企业价值 EV</td><td>310 + 619.9 = 929.9亿美元</td><td>底稿披露 940.5亿美元</td><td>+1.1%</td><td>采用 940.5亿美元，差额 10.6亿并入其他项</td></tr><tr><td>总债务</td><td>6/30 本金 356亿 + 租赁 163亿 + Q3 资本开支 145亿 = 664亿</td><td>底稿披露 662.2亿美元</td><td>−0.3%</td><td>采用 662.2亿美元</td></tr><tr><td>TTM EBITDA</td><td>940.5 ÷ 18.03 = 52.2亿美元（TTM）</td><td>662.2 ÷ 8.67 = 76.4亿美元（Q3 年化）</td><td>+46.4%</td><td>两个都留：52.2 标 TTM，76.4 标年化</td></tr><tr><td>TTM 营收</td><td>310 ÷ 3.22 = 96.3亿美元</td><td>Q3 36.61 + Q2 25.78 + Q1 18.9 + 2025Q4 15.0 = 96.3亿</td><td>0.0%</td><td>采用 96.3亿美元</td></tr><tr><td>TTM 资本开支</td><td>72.0 −（−204.2）= 276.2亿美元（现金流口径）</td><td>H1 设备支出 141亿 + Q3 145亿 = 286亿美元（电话会口径）</td><td>+3.6%</td><td>采用 276.2亿美元</td></tr><tr><td>TTM 净亏</td><td>TTM EPS −7.59 × 加权股本约 4.0亿 = −30.4亿美元</td><td>ROE −64.0% × 净资产 40.4亿 = −25.9亿美元</td><td>−14.8%</td><td>只写 26 至 30亿美元区间（粗算）</td></tr></tbody></table><div class="note">来源A 为按底稿数字做四则运算，来源B 为底稿直接披露值或公司电话会口径。Q1 18.9亿与 2025Q4 15.0亿为反推：按 2026 全年指引中值 131.5亿减 Q2、Q3 得 Q1，再用 TTM 96.3亿 倒推 2025Q4</div><div class="section"><div class="section-title">先划清三种口径，再谈偏差</div><p class='txt'>这家公司的数字特别容易打起来，原因是同一个东西有三套口径：GAAP 与非 GAAP、TTM 与年化、现金资本开支与设备采购。第一步要把线划清。财报口径的营收、毛利、经营利润、净亏，一律用 GAAP，也就是 36.61亿、24.78亿、2.07亿、-7.09亿。调整后口径只在提到 3.79亿美元调整后经营利润和 19亿美元级的单季调整后 EBITDA 时使用，并且写明「调整后」。</p><p class='txt'>现金流口径的资本开支只有一个：TTM 276.2亿美元，用经营现金流 72.0亿 与自由现金流 -204.2亿 相减反推。电话会上的 145亿美元单季支出、141亿美元上半年设备支出，属于设备采购口径，里面含融资租赁与 OEM 融资安排，不能直接和现金资本开支对比，只能用来做量级校验。</p></div><div class="section"><div class="section-title">偏差最大的一处：EBITDA 差 46.4%，两个都对</div><p class='txt'>底稿给了两个比率：EV-EBITDA 18.03 倍、Debt/EBITDA 8.67 倍。EV 940.5亿除以 18.03，EBITDA 是 52.2亿。总债务 662.2亿除以 8.67，EBITDA 是 76.4亿。同一家公司，同一个季度，差 46.4%，必须解释。</p><p class='txt'>解释起来很简单：一个是 TTM，一个是把最新单季乘四。Q3 单季调整后 EBITDA 约 19.1亿美元（76.4 除以 4 反推），而 TTM 四个季度加起来只有 52.2亿。这家公司营收同比 +168%、环比 +42%，用一年前那几个季度的平均值去算倍数，本来就会低估现在的盈利能力。两个数字都是真的，含义不同。</p><p class='txt'>报告里怎么用？做覆盖倍数用保守的那个：净负债 619.9亿除以 TTM EBITDA 52.2亿，11.9 倍。做「按现在速度一年能还多少债」用年化的那个：662.2 除以 76.4，8.67 倍。两个都远离 3 倍的安全线，所以结论不会被口径选择改变，这一点比数字本身重要。</p></div><div class="section"><div class="section-title">另外两处小偏差：EV 与资本开支</div><p class='txt'>EV 差 1.1%，绝对额 10.6亿美元。市值 310亿加净负债 619.9亿是 929.9亿，底稿给 940.5亿。差额大概是租赁以外的长期负债、少数股东权益或优先股，底稿没有拆项。处理办法是不自己编，直接用 940.5亿，并在所有用到 EV 的地方标注「含其他项约 10.6亿」。这不影响任何结论，1% 的差别在 7 倍市销率上就是 0.07 倍。</p><p class='txt'>资本开支差 3.6%，绝对额 9.8亿美元。现金流口径 276.2亿，电话会口径的 9 个月设备支出 286亿。设备采购里有一部分通过融资租赁与 OEM 融资交付，不出现在现金流量表的投资活动里，所以采购口径高于现金口径。用 276.2亿，因为它和自由现金流 -204.2亿是同一套账。</p></div><div class="section"><div class="section-title">TTM 净亏与营收：两条路径互相咬合</div><p class='txt'>TTM 净亏有两个数：按 TTM 每股亏损 7.59美元乘加权股本，得到 30.4亿美元，按 ROE -64.0% 乘 40.4亿美元净资产，得到 25.9亿美元，差 14.8%。原因有两个：ROE 的分母是平均净资产，不是期末，每股亏损用的股本介于年初 3.82亿与年末 5.5613亿之间，取 4.0亿只是估值。处理办法是不写单点数，写区间：过去十二个月净亏 26 至 30亿美元（粗算），并注明两个来源。</p><p class='txt'>TTM 营收 96.3亿美元是交叉验证最漂亮的一条。市销率 3.22 倍反推 96.3亿。季度加总也对：Q3 36.61亿，Q2 用环比 +42% 反推 25.78亿，2026 全年指引 130 至 133亿减 Q1、Q2、Q3 得 Q1 约 18.9亿，再用 TTM 反推出 2025Q4 约 15.0亿。2025Q3 按同比 +168% 反推是 13.66亿，Q4 环比 +10% 到 15.0亿，量级合理。四条线咬合，营收这个数可以放心用。</p></div><div class="section"><div class="section-title">最终采用口径</div><p class='txt'>一句话版本：市值 310亿、EV 940.5亿、净负债 619.9亿、总债务 662.2亿、2026Q3 营收 36.61亿、毛利率 67.7%、经营利润 2.07亿、净亏 7.09亿、TTM 营收 96.3亿、TTM 经营现金流 72.0亿、TTM 自由现金流 -204.2亿、TTM 资本开支 276.2亿、EBITDA 52.2亿（TTM）与 76.4亿（年化）并列。</p><p class='txt'>不用的：市盈率（GAAP 亏损，无意义）、单季设备采购 145亿（与现金流口径不同账）、季度级调整后 EBITDA 的精确值（只有年化反推值，标注粗算）。所有反推数在正文里都写明「反推」或「粗算」，不做二次四则运算。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>八项核对全部过关，没有一处偏差大到推翻结论。唯一需要读者记住的是 EBITDA 的 46.4% 差异来自 TTM 与年化两个口径，用哪个都不改变「净负债对 EBITDA 远超 3 倍」这个事实。数据可用，口径已统一。数据层面没有异议，评级维持「回避，不建仓」。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

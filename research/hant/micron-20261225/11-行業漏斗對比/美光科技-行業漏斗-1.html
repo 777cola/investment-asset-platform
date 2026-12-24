@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>行業漏斗 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261225/11-行业漏斗对比/美光科技-行业漏斗.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261225/11-行業漏斗對比/美光科技-行業漏斗-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/11-Industry-Funnel/Micron Technology-Industry Funnel-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>行業漏斗 — 美光科技</h1>
+  <div class="subtitle">美光科技 (MU) | 行業漏斗</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $771.03（-0.37%，12/23 收盤） &nbsp;·&nbsp; 市值 約 8,713 億美元（11.3 億股） &nbsp;·&nbsp; PE(TTM) 約 7.0x（前瞻約 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261225/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>把全球記憶體供應鏈上 5 家可比公司拉出來排隊。粗篩階段淘汰 4 家，留下美光和 SK 海力士。終選美光，理由不是它的業務更好，SK 海力士在 HBM 份額和毛利率上都更強，理由是它的可投資性更好：美股上市、流動性足、淨現金 1,179 億、DRAM 加 NAND 的雙結構能對沖單一品類的價格風險。</p><p class='txt'>這個選擇帶一個明確的讓步：如果要的是 HBM 的純度，應該買 SK 海力士。如果要的是一個不需要判斷 HBM4 誰贏的倉位，美光更合適。</p></div><table class="dt"><caption>行業漏斗對比（量級估計）</caption><thead><tr><th>公司</th><th>市值</th><th>最新季度營收增速</th><th>毛利率</th><th>PE</th><th>ROE</th></tr></thead><tbody><tr><td>美光</td><td>8,713 億美元</td><td>+366%（FY2027Q1）</td><td>86.7%</td><td>7.0x</td><td>104.5%</td></tr><tr><td>SK海力士</td><td>約 4,000 到 4,800 億美元（粗算）</td><td>約 +150%（粗算）</td><td>70% 以上</td><td>約 5x</td><td>60% 以上（粗算）</td></tr><tr><td>三星電子</td><td>約 5,000 到 6,000 億美元（粗算）</td><td>記憶體部門約 +120%（粗算）</td><td>記憶體部門約 70%</td><td>約 9x</td><td>20% 左右</td></tr><tr><td>鎧俠</td><td>約 400 到 600 億美元（粗算）</td><td>約 +70%（粗算）</td><td>約 50%</td><td>約 7x</td><td>30% 左右（粗算）</td></tr><tr><td>SanDisk</td><td>約 350 到 500 億美元（粗算）</td><td>約 +80%（粗算）</td><td>約 50%</td><td>約 6x</td><td>25% 左右（粗算）</td></tr><tr><td>長鑫存儲</td><td>未上市</td><td>未披露</td><td>未披露</td><td>—</td><td>—</td></tr></tbody></table><div class="note">同業市值為量級估計（粗算），只用於相對排序，不支持絕對比較。美光資料為 BRIEF 口徑。</div><div class="section"><div class="section-title">粗篩：四家為何被淘汰</div><p class='txt'>鎧俠被淘汰的理由是純度。它是 NAND 純玩家，沒有 DRAM 對沖。2026 年 NAND 漲超 100%，它的報表會很好看，但 NAND 六家分，集中度低於 DRAM，價格彈性大且跌得比 DRAM 深。買它等於買一個沒有 HBM 故事的价格周期。</p><p class='txt'>SanDisk 被淘汰的理由相同，外加一條：它 2025 年才從西部數據分拆，獨立運營的資本配置記錄太短，而且它的產能和鎧俠有合資關係，治理結構比美光複雜。</p><p class='txt'>三星電子被淘汰的理由是存儲只佔它的一部分。它的手機、面板、代工三條線會把存儲的彈性攤薄，買三星存儲的邏輯要繞過三個不相關的業務。而且它的 HBM 落後一到兩代，在 2027 年 HBM 售罄的窗口裡，它不是受益最多的那一家。</p><p class='txt'>長鑫存儲被淘汰的理由是無法買入。它未上市，最近的融資與 IPO 進度不在本報告的核實範圍。它對美光的意義是供給側的價格變量，不是可選標的。</p></div><div class="section"><div class="section-title">最終選擇：為什麼是美光，而不是 SK 海力士</div><p class='txt'>單看業務，SK海力士是更好的公司。HBM 全球第一，約五成市佔（粗算），和台積電合作 HBM4，2026 年的毛利率在 70% 以上。但它有三個問題：市值約 4,000 到 4,800 億美元（粗算）而交易在約 5 倍市盈率，說明市場已經把週期頂算進去了。韓股上市，對多數投資者有匯率和准入成本。它的產品結構更純，意味著週期下行的跌幅更深。</p><p class='txt'>美光的優勢是三個字：可投資。美股上市，8,713 億市值帶來的流動性，1,226.4 億現金和 47.4 億債務組成的淨現金 1,179 億。淨現金這個變數在週期下行時的保護，比任何毛利率都實。DRAM 八成、NAND 兩成的結構也提供了對沖：NAND 的價格週期和 DRAM 不完全同步，2019 年和 2023 年都是這樣。</p><p class='txt'>還有一個便宜的理由。美光的市盈率 7.0 倍，SK海力士約 5 倍，看著美光更貴。但美光有 1,179 億淨現金，扣掉現金後市值 7,534 億，對應 TTM 淨利 1,269.4 億是 5.9 倍，和 SK海力士的 5 倍幾乎一樣。現金這個變數，把估值差抹平了。</p></div><div class="section"><div class="section-title">為什麼是它：一句話的答案</div><p class='txt'>這個漏斗的終點不是「美光是最好的記憶體公司」，是「美光是這個時點上，用同樣的錢能買到的最完整的一個記憶體曝險」。它的業務品質排第二，可投資性排第一，估值扣現金後排第一。三個排序裡贏了兩個，所以是它。</p><p class='txt'>讓步寫清楚：如果你能買韓股，且願意承擔單一 HBM 品類的風險，SK海力士的業務品質和 HBM 純度更高。如果你要在美股裡買一個不需要判斷 HBM4 誰贏的倉位，美光更合適。這不是一個關於誰更強的判斷，是一個關於你想承擔什麼風險的判斷。</p></div><div class="section"><div class="section-title">漏斗的邊界：這個終選會被什麼推翻</div><p class='txt'>三條。第一，如果 HBM4 的勝負在 2027 年明確倒向 SK海力士，美光的份額掉到 15% 以下，那美光的業務質量會退到第三位，這個終選會被推翻。第二，如果美光的 1,226.4 億現金在 2027 年被用於大規模擴產而不是股東回報，淨現金的保護會消失。第三，如果三星的 HBM 追上，三家的價格競爭提前，所有存儲股（包括 SK海力士）的估值都會被重估。</p><p class='txt'>三條裡第一條最關鍵，因為它是唯一一個不依賴週期的變量。份額是李錄唯一盯的變量，也是這個漏斗唯一需要每季度更新的輸入。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>六家裡淘汰四家，終選美光。它不是最好的記憶體公司，SK 海力士的業務更好。它是這個時點用同樣的錢能買到的最完整的記憶體曝險：美股、淨現金 1,179 億、DRAM 加 NAND 雙結構、扣現金後 5.9 倍。這是個關於承擔什麼風險的選擇，不是關於誰更強的判斷。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

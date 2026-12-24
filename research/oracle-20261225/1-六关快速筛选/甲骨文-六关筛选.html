@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>六关筛选 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/oracle-20261225/1-六关快速筛选/甲骨文-六关筛选.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/1-六關快速篩選/甲骨文-六關篩選-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/1-Six-Gate-Screen/Oracle-Six-Gate Screen-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>六关筛选 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 六关筛选</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $117.82（-0.20%，12/23 收盘） &nbsp;·&nbsp; 市值 约 3,700 亿美元（31.4 亿股） &nbsp;·&nbsp; PE(TTM) 约 20x（前瞻约 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/oracle-20261225/00-甲骨文研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>六关打 43 分，比上一轮高 3 分，加分加在订单和纪律，扣分扣在赔率，评级维持观察，不建仓。营收端没有问题，FY2027Q2 营收 220.89亿美元、同比 +37.6%，OCI 收入 100.4 亿、同比 +146%，RPO 6,380 亿，同比多出 1,150 亿。问题在另一侧：单季资本开支 308.3 亿，单季自由现金流 -244.2 亿，净负债 1,531.2 亿，Debt/EBITDA 4.30 倍。价格从上一轮 97.18 涨到 117.82，到中性 130 只剩 10.3% 空间，到悲观 70 是 -40.6%。这个分数说的是「值得继续看」，不是「值得买」。</p></div><table class="dt"><caption>六关筛选（10 分制，综合 60 分）</caption><thead><tr><th>关卡</th><th>判定</th><th>评分</th><th>依据</th></tr></thead><tbody><tr><td>第一关：能力圈</td><td>通过</td><td>9/10</td><td>数据库、OCI、应用三块业务一句话说得清。扣 1 分在 OCI 大单的付款方：RPO 6,380 亿里只有 15% 在 12 个月内转收入，约 46% 在 36 个月之后（粗算）</td></tr><tr><td>第二关：好生意</td><td>通过</td><td>7/10</td><td>毛利率 58.7%、营业利润率 36.1%、净利率 22.1%，OCI 收入 100.4 亿、+146%。扣 3 分在资本密度：单季资本开支 308.3 亿，是营收的 139.6%（粗算）</td></tr><tr><td>第三关：护城河</td><td>通过</td><td>8/10</td><td>数据库迁移成本四十年未被攻破，RPO 同比 +1,150 亿说明能签下超长约。OCI 侧拼电、地、GPU，没有同等级壁垒</td></tr><tr><td>第四关：管理层</td><td>存疑</td><td>6/10</td><td>交付执行力强，营收增速从 +29.6% 加到 +37.6%。扣分在自由现金流 -244.2 亿的季度照付 2.00 美元年息（一年约 62.8 亿，粗算）并继续举债</td></tr><tr><td>第五关：安全边际</td><td>存疑</td><td>6/10</td><td>20 倍 TTM、13.3 倍前瞻、4.75 倍 PS，距高点 -52.9%。但价格涨到 117.82 后，到中性 130 只有 +10.3%，到悲观 70 是 -40.6%</td></tr><tr><td>第六关：纪律</td><td>通过</td><td>7/10</td><td>退出条件能写成数字：Debt/EBITDA 4.30、利息覆盖 4.92 倍、FY2027 下半年 FCF 指引 -50 亿、RPO 12 个月转化 957 亿（粗算）</td></tr><tr><td>综合</td><td>观察，不建仓</td><td>43/60</td><td>三条触发条件（评级展望回稳、自由现金流转正、杠杆见顶回落）本轮一条都没到，等</td></tr></tbody></table><div class="note">评分为本报告自定口径，逐项相加 9+7+8+6+6+7=43。数据来源：甲骨文 FY2027Q2 财报与电话会（2026 年 12 月 14 日）、行情终端（2026/12/23 收盘 117.82 美元）、上一轮报告（2026 年 12 月 13 日，六关 40 分）。</div><div class="section"><div class="section-title">总分 43：加分加在订单，扣分扣在赔率</div><p class='txt'>七行表里的加法很简单。营收增速从上一轮的 +29.6% 抬到 +37.6%，Q3 指引 36% 到 40%，高于市场预期的 35.8%。RPO 6,380 亿，同比多出 1,150 亿。好生意从 6 分加到 7 分，理由只有一条：订单的可见度真的变长了。</p><p class='txt'>另一处加分在第六关。上一轮纪律只给 4 分，因为债务到期结构和平均票息没有公开口径，退出信号写不出来。这一轮 Debt/EBITDA 4.30、利息覆盖 4.92 倍、FY2027 下半年 FCF 指引 -50 亿、RPO 12 个月转化 957 亿，四个数字都能核对，纪律从 4 分回到 7 分。</p><p class='txt'>减法只有一处。安全边际从 7 分降到 6 分：97.18 美元时到中性 130 有 33.8% 空间，117.82 美元时只剩 10.3%（粗算）。企业的价值没有在一个星期里多出 21%，多出来的是预期修复和空头平仓。40 加 1 加 3 减 1，等于 43。</p></div><div class="section"><div class="section-title">前三关：生意还是好生意，资产更重了</div><p class='txt'>第一关能力圈 9 分。三块业务一句话说得清：数据库与许可证、OCI 算力、Fusion 与 NetSuite 应用。扣 1 分的地方没有变，OCI 大单的另一头是谁在付钱。RPO 6,380 亿里，15% 在 12 个月内转收入，39% 在 13 到 36 个月，剩下约 46%（粗算 2,934 亿）在三年之后。时间越远，付款方的信用越难看清。</p><p class='txt'>第二关好生意 7 分，比上轮加 1 分。毛利率 58.7%、营业利润率 36.1%、净利率 22.1%，三项仍是软件公司的骨架。加分靠订单：RPO 6,380 亿，相当于按 PS 4.75 反推的 TTM 营收 779 亿的 8.2 倍（粗算）。扣 3 分的理由也没变，资本密度。单季资本开支 308.3 亿，是营收的 139.6%，比市场预期的 202 亿多出 106 亿。盖楼的钱先付，租金后收。</p><p class='txt'>第三关护城河 8 分。数据库的迁移成本是这家公司真正的资产，一套核心账务系统换供应商要两年，中途出错要掉脑袋。RPO 同比 +1,150 亿说明它还能签下五到十年的超长约。OCI 这边没有同等级的壁垒，拼的是电、地、GPU 和交付速度，客户随时拿别家的报价来压价。护城河护住了存量，护不住增量。</p></div><div class="section"><div class="section-title">第四关：管理层选了增长，也选了债</div><p class='txt'>第四关管理层 6 分，判定存疑。执行力挑不出毛病：Q2 营收 220.89 亿，超预期 7.7 亿，Q3 指引 36% 到 40%，OCI 收入 100.4 亿、同比 +146%。上一轮营收增速是 +29.6%，一个季度加了 8 个百分点。</p><p class='txt'>扣分在资本配置的优先级。自由现金流 -244.2 亿的同一个季度，公司照付 2.00 美元的年化股息，按 31.4 亿股算一年 62.8 亿（粗算），还照旧发债，总债务做到 1,878.5 亿，比 9 月末的 1,691 亿多出约 187 亿（对比上一轮底稿）。钱不够就借，借来的钱一部分付利息，一部分付股息。</p><p class='txt'>利息一年约 88.8 亿（按利息覆盖 4.92 倍反推），比一年股息多出 26 亿。这个顺序说明管理层把股价排在了评级前面。不是违法，是治理结构决定的偏好。</p></div><div class="section"><div class="section-title">第五关：价格涨了 21%，赔率被吃掉一半</div><p class='txt'>第五关安全边际 6 分。117.82 美元对应 20 倍 TTM、13.3 倍前瞻、4.85 倍 PB、4.75 倍 PS。绝对估值不贵，一家营收 +37.6% 的公司给 13.3 倍前瞻，账面上是折价。问题在赔率：中性 130 对应 +10.3%，悲观 70 对应 -40.6%，一比四（粗算）。按 30%、50%、20% 的概率给三个情景加权，期望值 124 美元，只有 +5.3%。看对了赚一成，看错了亏四成。</p><p class='txt'>另一层是安全边际的锚。净利 48.77 亿是 GAAP 口径，调整后 EPS 2.04 比 GAAP 的 1.58 高 0.46 美元，按 31.4 亿股折回是 14.4 亿的差额（粗算）。真按现金算，TTM 自由现金流是 -431.7 亿。用净利给一家自由现金流为负的公司算 PE，等于把折旧当成了不存在，这一关给 6 分已经不低。</p></div><div class="section"><div class="section-title">第六关：退出条件终于写得出来了</div><p class='txt'>第六关纪律 7 分，从上一轮的 4 分回来。加的不是态度，是信息。上一轮写不出退出信号，因为债务到期结构和平均票息没有公开口径。这一轮有了四个可核对的数字：Debt/EBITDA 4.30、利息覆盖 4.92 倍、FY2027 下半年 FCF 指引 -50 亿、RPO 12 个月转化 957 亿（粗算）。四个数字任意一个恶化，都能写成一条退出条件。</p><p class='txt'>这只代表纪律能执行，不代表现在该进场。上一轮写下的三条触发条件一条都没到：评级展望没有明确回稳，自由现金流没有转正，Debt/EBITDA 没有从 4.30 往下走。按规则，不到就不动，这一条比分数重要。</p></div><div class="section"><div class="section-title">否决项与待验证项</div><p class='txt'>否决项两条，任一条成立直接放弃，不看价格。第一条，任一家评级机构把公司调至投机级。净负债 1,531.2 亿、Debt/EBITDA 4.30 倍，离这条线只差一次评级委员会会议。第二条，季度资本开支连续两个季度超过 300 亿而自由现金流缺口没有收窄，说明公司停不下来，逾 1,100 亿客户预付款与供应商融资只是把到期日往后推。</p><p class='txt'>待验证项三条，按重要性排。第一，FY2027Q3 资本开支是否从 308.3 亿回落，这决定下半年 FCF -50 亿的指引是真是假。按 Q2 单季缺口 -244.2 亿外推，下半年两个季度合计只流出 50 亿，等于每季要改善约 219 亿（粗算）。第二，RPO 环比能否由负转正。6,640 到 6,380 的 260 亿缺口里，扣掉新签 420 亿和本季确认的 221 亿营收，还有至少 459 亿要靠新规剔除、汇率或取消来解释（粗算，下限）。第三，OCI 毛利率能否单独披露。没有分部毛利，58.7% 这个综合数看不出是数据库在补贴，还是 OCI 开始赚钱。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>综合 43/60，总评观察，不建仓。43 分的意思是这门生意值得放在名单第一位，不是这个价格值得买。三条触发条件里出现两条，评级上调到试仓，仓位上限 2%。任一家机构下调至投机级，直接放弃，不看价格。价格上还有一条独立门槛：跌回 92 到 100 美元区间且 FCF 指引不变，赔率才回到一比一以上（粗算）。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

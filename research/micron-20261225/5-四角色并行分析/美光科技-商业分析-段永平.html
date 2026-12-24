@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商业分析（段永平视角） — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261225/5-四角色并行分析/美光科技-商业分析-段永平.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/5-四角色並行分析/美光科技-四角色-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/5-Four-Role-Analysis/Micron Technology-Four Roles-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>商业分析（段永平视角） — 美光科技</h1>
+  <div class="subtitle">这门生意靠什么赚钱，以及它能不能一直这样赚</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $771.03（-0.37%，12/23 收盘） &nbsp;·&nbsp; 市值 约 8,713 亿美元（11.3 亿股） &nbsp;·&nbsp; PE(TTM) 约 7.0x（前瞻约 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261225/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>美光做的是两件生意。一件是把标准化的存储颗粒批发给全世界，拼产能和制程。另一件是把 HBM 定制给 GPU 厂，拼认证和迭代。前一件生意段永平看过一百遍，不喜欢。后一件是他愿意坐下来听的那一种。他把两件加在一起，给出的评语是：生意 70 分，价格 50 分。</p></div><div class="section"><div class="section-title">一句话说清：把硅做成仓库，再卖给缺仓库的人</div><p class='txt'>计算机和 AI 缺的从来不是算力，是把算力和数据搬来搬去的那条路。DRAM 是内存，NAND 是硬盘，HBM 是把一堆 DRAM 叠起来贴在 GPU 旁边。美光 1978 年在爱达荷州博伊西成立，做存储做了四十八年，现在 FY2027Q1 一个季度卖 636.13 亿美元，同比 366%，净赚 472.11 亿。</p><p class='txt'>这门生意的商业模式干净到可以被一句话说完：产能是一块一块的，价格是每天变的，客户是月初下单月底提货的。干净归干净，它有一个段永平最不喜欢的特征，产能必须提前三年投，价格必须每天认。你今天的利润是三年后的产能决定的，三年后的价格是今天的扩产决定的。</p></div><div class="section"><div class="section-title">收入结构：八成是 DRAM，两成是 NAND，HBM 是 DRAM 里的尖子</div><p class='txt'>按季度收入粗算，DRAM 占八成左右，NAND 占两成。这个比例在过去十年没有大变化，变的是 DRAM 里面的结构：HBM、DDR5、LPDDR5X、GDDR7 都是 DRAM，但毛利率完全不同。HBM 要和 GPU 一起设计，认证 12 到 18 个月，价格是项目制的。标准 DDR5 是合约价，客户下个月就能换三星。</p><p class='txt'>这就是为什么 86.7% 的毛利率不能简单外推。它里面有一部分是 HBM 的定制溢价，有一部分是 DDR5 合约价在 2026 年初涨 60% 到 70% 之后的惯性。前者能守住，后者守不住。段永平会问的第一个问题就是：这 86.7% 里，多少是客户离不开你，多少是客户暂时买不到别人的。</p></div><div class="section"><div class="section-title">客户与议价权：上游只有三家，下游只有五家</div><p class='txt'>这个行业最不寻常的地方是两头的集中度都很高。供给端能做 HBM 的只有美光、SK海力士、三星三家。需求端愿意为一颗 HBM 付高价的，只有英伟达和四家北美云厂。三对五，议价权看似在中游，实际在下游，因为五家客户的采购量占掉全部产能，而三家的产能是不能挪作他用的。</p><p class='txt'>12/17 电话会给的数字印证了这个判断：2027 年 HBM 产能全部售罄，价格与数量都已确定，计入战略客户协议后 FY2027 剩余逾 80% 产量已签约，FY2028 近一半已锁定，多家客户协议延至 2030 年之后。签这么长，说明客户怕的是买不到，不是怕买贵。这种需求端的恐慌，是美光这轮利润的真实来源。</p></div><div class="section"><div class="section-title">段永平会怎么看：护城河在对手的克制里，这是最不稳的一种</div><p class='txt'>他会说，我喜欢的那种护城河，是用户离不开我，比如苹果的系统和茅台的宴席。美光这种护城河是同行离不开这个价格，三家一起不扩产，大家一起赚 86% 的毛利。这种护城河的寿命，取决于最想扩产那一家的董事会什么时候开。</p><p class='txt'>他给的分数大概是 70 分：产品是真的，客户是真的，技术是真的，唯一的假的是利润的持久性。价格打 50 分，771 美元、PF 4.75 倍、单季 86.7% 毛利率都在告诉他这是别人赚钱的时候。他的原话会是：「等行业难看的时候，我再来看看这家公司还剩什么。」</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>生意算得清，护城河靠供给格局撑着，靠对手的克制吃饭。段永平给生意 70 分，给价格 50 分，动作是不动。等的是行业难看的那个季度，那时候毛利率和股价会同时下来，判断的时候不用再猜。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

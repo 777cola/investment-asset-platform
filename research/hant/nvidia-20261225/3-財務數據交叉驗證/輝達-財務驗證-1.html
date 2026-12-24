@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>財務驗證 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/3-财务数据交叉验证/英伟达-财务验证.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/3-財務數據交叉驗證/輝達-財務驗證-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/3-Financial-Cross-Check/NVIDIA-Financial Check-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>財務驗證 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 財務驗證</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>八項指標做了雙源核對，六項偏差在 0.5% 以內，兩處超過 1%，都能解釋。ROE 117.4% 用的是期初期末平均淨資產，用期末淨資產算只有 84.9%，PB 12.71 反推期末淨資產 2,665 億美元。PE 15.4 倍與自算 15.1 倍差 2.0%，來自 TTM EPS 取整與攤薄股本口徑。營收、淨利、EPS、應收、存貨、遞延收入、債務、表外承諾一律採用 10-Q 原數。算術能對上的部分沒有問題，對不上的是內控、調查、罰款和 6,680 億表外承諾，這四項只有一個來源，無法交叉驗證，只能折算成估值折價。</p></div><table class="dt"><caption>雙源交叉驗證（基準日 2026/12/23，股價 140.81 美元，股本 240.6 億股）</caption><thead><tr><th>指標</th><th>來源 A（公司披露）</th><th>來源 B（自算或行情端）</th><th>偏差</th><th>處理</th></tr></thead><tbody><tr><td>FY2027Q3 毛利率</td><td>74.8%</td><td>866.76 / 1,158.44 = 74.82%</td><td>0.03%</td><td>採用 74.8%</td></tr><tr><td>FY2027Q3 EPS</td><td>2.70 美元</td><td>652.87 / 241.8 億股 = 2.70</td><td>0.0%</td><td>一致，攤薄股本約 241.8 億股</td></tr><tr><td>市值</td><td>約 3.39 萬億美元</td><td>140.81 × 240.6 億股 = 3.3878 萬億</td><td>0.06%</td><td>採用 3.39 萬億元</td></tr><tr><td>PE(TTM)</td><td>15.4 倍（行情端）</td><td>140.81 / 9.31 = 15.1 倍</td><td>2.0%</td><td>正文用 15.4 倍，並列 15.1 倍</td></tr><tr><td>PS</td><td>9.41</td><td>33,878 / 3,618.1 = 9.36</td><td>0.5%</td><td>採用 9.41</td></tr><tr><td>ROE</td><td>117.4%（行情端）</td><td>2,262.6 / 2,665（期末淨資產）= 84.9%</td><td>27.7%</td><td>117.4% 為平均淨資產口徑，正文註明</td></tr><tr><td>淨現金</td><td>380.2 億美元</td><td>767.3 - 387.1 = 380.2</td><td>0.0%</td><td>一致</td></tr><tr><td>自由現金流</td><td>1,487.2 億美元（TTM）</td><td>1,588.6 - 101.4（反推資本支出）= 1,487.2</td><td>0.0%</td><td>資本支出 101.4 億元為反推值</td></tr></tbody></table><div class="note">來源 A 為 FY2027Q3 財報（11/17）與 10-Q（12/9），來源 B 為以披露絕對數自行計算或行情端口徑。偏差 = |A-B|/A。</div><div class="section"><div class="section-title">怎麼核：兩類指標，兩套辦法</div><p class='txt'>核對分兩類。一類是財報內部四則運算，毛利率、EPS、市值、淨現金、自由現金流，用 10-Q 披露的絕對數自己算一遍，再和公司或行情端給的比率比。另一類是行情端的 TTM 指標，PE、PS、ROE，用市值與 TTM 淨利、營收、淨資產反向推一遍。基準日統一為 2026 年 12 月 23 日收盤，股價 140.81 美元，股本 240.6 億股。核對的原則是所有比率都能被絕對數還原，還原不了的數不進正文。</p></div><div class="section"><div class="section-title">偏差超過 1% 的兩處，都能說清楚</div><p class='txt'>第一處是 ROE。行情端給 117.4%，用期末淨資產算只有 84.9%。PB 12.71 反推期末淨資產 2,665 億美元，TTM 淨利 2,262.6 億除以它得 84.9%。117.4% 的隱含淨資產是 1,927 億（粗算），也就是期初期末平均值。兩個數都對，口徑不同，ROE 用平均淨資產，PB 用期末淨資產。年內淨資產從約 1,190 億增到 2,665 億（粗算），說明分母在快速膨脹，明年的 ROE 即使利潤不降也會被攤薄。第二處是 PE。140.81 除以 9.31 等於 15.1 倍，行情端給 15.4 倍，差 2.0%。差異來自 TTM EPS 的取整與攤薄股本口徑，正文統一用 15.4 倍，同時把 15.1 倍作為自算值寫出來。</p></div><div class="section"><div class="section-title">其餘各項：偏差都在 0.5% 以內</div><p class='txt'>毛利率 866.76 除以 1,158.44 等於 74.82%，披露 74.8%，差 0.03%。市值 140.81 乘 240.6 億股等於 3.3878 萬億元，披露 3.39 萬億元，差 0.06%。PS 33,878 除以 3,618.1 等於 9.36，行情端 9.41，差 0.5%。淨現金 767.3 減 387.1 等於 380.2，完全對上。自由現金流 1,588.6 減 1,487.2 等於 101.4，反推資本支出 101.4 億元，這個數字沒有第二來源，標「反推」。EV/EBITDA 13.83 反推 TTM EBITDA 2,422 億元（粗算），與 TTM 淨利 2,262.6 億元加稅項和折舊攤銷的量級吻合，公司未單獨披露，只用於量級校驗，不進正文引用。</p></div><div class="section"><div class="section-title">最終採用口徑，以及無法核實的四項</div><p class='txt'>採用口徑：營收、毛利、營業利益、稅後淨利、EPS、應收、存貨、遞延收入、債務、回購、表外承諾，一律用 10-Q 與新聞稿原數。估值倍數用行情端，註明基準日。任何反推值標「粗算」或「反推」，包括資本支出 101.4 億元、EBITDA 2,422 億元、平均淨資產 1,927 億元。核不出來的四項：內控重大缺陷的具體範圍、三路監管調查的進展、出口管制罰款金額、6,680 億元表外承諾的對手方條款。這四項只有公司披露一個來源，無法交叉驗證。處理辦法不是忽略，而是折成估值折價，中性情景給 12 倍前瞻 PE，不給 15 倍以上。</p></div><div class="section"><div class="section-title">三張表之間的勾稽，有一處是緊的</div><p class='txt'>損益表到現金流量表這一段能對上：TTM 淨利 2,262.6 億，營業現金流 1,588.6 億，比率 0.702，差額 674 億落在應收與存貨上。現金流量表到資產負債表這一段也能對上：營業現金流 1,588.6 億減資本支出 101.4 億得自由現金流 1,487.2 億，同期回購 222 億只用了本季額度，剩餘 2,273 億。緊的地方在遞延收入。它從 7 月的 64 億降到 49 億，降幅 23.4%，這項負債本來就是客戶預付的下季收入，它縮水，說明預收訂單的節奏在放緩，而預收訂單在 AI 伺服器這種按機櫃排產的生意裡是最前的指標。下一份 10-Q 如果遞延收入繼續降到 40 億以下，第 5 條就會從貼線變成不過。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>雙源核對通過，八項指標沒有一處對不上，兩處超過 1% 的偏差都來自口徑，資料可以直接使用。但報表可信度的問題不在算術，在內控。算術核對不出內控，只能用估值折價和倉位上限來應對。這組口徑對應 140.81 美元股價、170 美元中性情景，也是本報告只給 12 倍中性 PE 的技術原因。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

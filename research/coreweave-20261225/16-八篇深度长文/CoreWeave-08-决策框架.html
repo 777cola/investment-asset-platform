@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>决策框架：什么价格买，什么条件不买 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/16-八篇深度长文/CoreWeave-08-决策框架.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/16-八篇深度長文/CoreWeave-八篇長文-8.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/16-Eight-Long-Essays/CoreWeave-Eight Essays-8.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>决策框架：什么价格买，什么条件不买 — CoreWeave</h1>
+  <div class="subtitle">三层筛、三情景、一条纪律</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>把这份报告收成一个可执行的框架：先过六关（27/60，不过），再过七条硬指标（过两条，不过），最后用 EV 比营收定三情景（18、48、90，概率加权 45.9）。结论是 0% 仓位，三条硬条件满足才重开讨论。</p></div><div class="section"><div class="section-title">第一层与第二层：六关 27，七条过二</div><p class='txt'>六关 27/60：能力圈 7、好生意 4、护城河 5、管理层 5、安全边际 3、纪律 3。过的只有能力圈，好生意与安全边际不过，护城河、管理层、纪律存疑。七条硬指标过两条：毛利率 67.7% 与营收 +168% 过，ROE -64.0%、营业利润率 5.7%、净负债/EBITDA 8.67倍、利息覆盖为负、TTM 自由现金流 -204.2亿美元不过。</p><p class='txt'>这两层的意义是排除，不是排名。六关低于 30 分、七条过不到三条，就说明它不在「值得讨论估值」的范围里。后面所有的估值数字都是给「万一它修好了」用的，不是给现在用的。</p><p class='txt'>估值这一层仍然要做，因为要做追踪：EV 940.5亿美元，2026 年营收指引中值 131.5亿，EV/营收 7.15倍。这个倍数是后面三情景的唯一尺子。</p></div><div class="section"><div class="section-title">第三层：三情景 18、48、90，加权 45.9</div><p class='txt'>悲观 18美元：融资窗口收紧，新 DDTL 定价上到 SOFR 加 500 个基点以上，2027 年续约价低于当前，给 EV/2026E 营收 5.6 倍，市值 100亿美元。中性 48美元：43亿美元投资级贷款压低成本，Q4 营收落在指引区间，估值回到甲骨文那一档 6.8 倍，市值 267亿美元。乐观 90美元：2028 年上半年调整后净利转正提前，13 万张 GPU 按当前价续约，新贷款降到 SOFR 加 225 个基点，给 8.6 倍，市值 500亿美元。</p><p class='txt'>概率 35%、45%、20%，加权目标 45.9美元，比现价 55.74美元低 17.6%。向上 +61.5%，向下 -67.7%，赢面幅度与输面接近，但输的概率更高。这不是一个值得下注的赔率。</p><p class='txt'>注意中性 48美元的含义：它正好是回到甲骨文当前的 EV/营收 倍数。也就是说，即使股价跌到 48美元，市场也只是把它当成一家「和甲骨文一样值钱的云公司」，而不是打折。</p></div><div class="section"><div class="section-title">纪律：0% 仓位，事件止损</div><p class='txt'>仓位 0%。不设价格止损，因为没有仓位。如果未来建了 1% 至 2% 的观察仓，止损用事件：投资级客户违约、DDTL 触发现金留存条款、2026Q4 营收低于 48亿美元，任何一条出现就清仓，不问价格。</p><p class='txt'>买入的三条硬条件写死：TTM 自由现金流季度转正、净负债/EBITDA 低于 3 倍、利息覆盖高于 3 倍。三条同时满足之前，价格跌到 30美元以下也只是「重新算一遍」的入口，不是买入信号。三条满足后，价格上限 40美元，仓位上限 2%。</p><p class='txt'>这条纪律看起来死板，它防的是两件事：一是在「跌了很多」的时候抄底，二是在「涨了很多」的时候追高。CoreWeave 在 2026 年把这两件事都演了一遍，39.55 和 55.74 之间只隔了七个交易日。</p></div><div class="section"><div class="section-title">复盘节拍：每季三个数，每年一次重估</div><p class='txt'>每季三个数：2026Q4 营收是否在 48.7 至 51.7亿美元，backlog 是否继续增长，季度自由现金流缺口是否收窄。这三个数决定第二季度的六关分数，分数决定要不要继续写。</p><p class='txt'>每年一次重估：2027 年年初做一次完整的六关与七条复核，重点看 2027 年 13 万张 GPU 续约的进度、新 DDTL 的定价、股本季度增量。若六关分数连续两个季度低于 30 分，把它从观察名单降到黑名单。</p><p class='txt'>最后一句：这家公司的故事每季度都会变得更动人。我们只盯一件事，它能不能自己养活自己的资本开支。在那之前，它的股东回报是别人决定的。</p></div><div class="section"><div class="section-title">第零层：这份报告在什么情况下作废</div><p class='txt'>任何框架都有失效条件，写出来比藏起来好。第一种情况是投资级客户出现合同违约，或者 DDTL 触发现金留存条款。这不是「风险变大」，是「事实变了」，那种情况下 1,325亿美元 backlog 的信用要重算，本报告所有估值作废，只记录事实。</p><p class='txt'>第二种情况是公司拿到一份不需要客户合同抵押的无担保融资，票息低于 9%。这说明信用市场重新给它开了门，我们对它融资成本的假设要整体下调，中性目标 48美元需要重估。</p><p class='txt'>第三种情况是 2027 年 13 万张 GPU 的续约价高于今天的合同价，且公司在 2027 年前实现自由现金流单季转正。这两件事同时出现，说明这门生意的「时间差」比我们假设的更值钱，乐观情景 90美元就从尾部变成基准。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>决策框架：六关 27、七条过二、EV 营收 7.15倍，三情景 18、48、90，加权 45.9。0% 仓位，回避，不建仓。要改口，先看到三条硬条件同时满足。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

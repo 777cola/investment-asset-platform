@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Industry Funnel — Micron Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261225/11-行业漏斗对比/美光科技-行业漏斗.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/11-行業漏斗對比/美光科技-行業漏斗-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/micron-20261225/11-Industry-Funnel/Micron Technology-Industry Funnel-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Industry Funnel — Micron Technology</h1>
+  <div class="subtitle">Micron Technology (MU) | Industry Funnel</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $771.03 (-0.37%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 871.3 billion (1.13 billion shares) &nbsp;·&nbsp; PE(TTM) Approximately 7.0x (forward approximately 4.0x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/micron-20261225/00-Micron Technology-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core thesis</h3><p class='txt'>Line up the 5 comparable companies across the global memory chain. The rough screen eliminates 4, leaving Micron and SK hynix. The final pick is Micron, not because its business is better — SK hynix is stronger on both HBM share and gross margin — but because its investability is better: a US listing, ample liquidity, net cash of RMB 117.9 billion, and a dual DRAM-plus-NAND structure that hedges single-category price risk.</p><p class='txt'>This choice carries an explicit concession: if what you want is pure HBM exposure, buy SK hynix. If what you want is a position that does not require calling who wins in HBM4, Micron is the better fit.</p></div><table class="dt"><caption>Industry funnel comparison (order-of-magnitude estimates)</caption><thead><tr><th>Company</th><th>Market cap</th><th>Latest-quarter revenue growth rate</th><th>Gross margin</th><th>PE</th><th>ROE</th></tr></thead><tbody><tr><td>Micron</td><td>USD 871.3 billion</td><td>+366% (FY2027Q1) </td><td>86.7%</td><td>7.0x</td><td>104.5%</td></tr><tr><td>SK hynix</td><td>Roughly USD 400–480 billion (rough estimate)</td><td>Approximately +150% (rough estimate)</td><td>More than 70%</td><td>Approximately 5x</td><td>More than 60% (rough estimate)</td></tr><tr><td>Samsung Electronics</td><td>Roughly USD 500–600 billion (rough estimate)</td><td>Memory division roughly +120% (rough estimate)</td><td>Memory division around 70%</td><td>Approximately 9x</td><td>Around 20%</td></tr><tr><td>Kioxia</td><td>Roughly USD 40 to 60 billion (rough estimate)</td><td>Approximately +70% (rough estimate)</td><td>Approximately 50%</td><td>Approximately 7x</td><td>Around 30% (rough estimate)</td></tr><tr><td>SanDisk</td><td>Roughly USD 35 billion to 50 billion (rough estimate)</td><td>Approximately +80% (rough estimate)</td><td>Approximately 50%</td><td>Approximately 6x</td><td>Around 25% (rough estimate)</td></tr><tr><td>ChangXin Memory Technologies</td><td>Not listed</td><td>Undisclosed</td><td>Undisclosed</td><td>—</td><td>—</td></tr></tbody></table><div class="note">Peer market caps are order-of-magnitude estimates (rough calculations), used only for relative ranking and not to support absolute comparisons. Micron data are on a BRIEF basis.</div><div class="section"><div class="section-title">Initial screen: why the four were eliminated</div><p class='txt'>Kioxia is excluded for its lack of purity. It is a pure-play NAND player with no DRAM hedge. With NAND prices up more than 100% in 2026, its financials will look strong, but NAND is split among six players, giving it lower concentration than DRAM, greater price elasticity and deeper declines than DRAM. Buying it means buying a price cycle with no HBM story.</p><p class='txt'>SanDisk is excluded for the same reason, plus one more: it was only spun off from Western Digital in 2025, so its track record of capital allocation as an independent operator is too short, and its capacity is tied to Kioxia through a joint venture, making its governance structure more complex than Micron's.</p><p class='txt'>Samsung Electronics is excluded because memory accounts for only part of it. Its handset, display and foundry businesses dilute the memory upside, and the case for buying Samsung's memory requires looking past three unrelated businesses. Its HBM also lags by one to two generations, so it is not the biggest beneficiary in a window where HBM is sold out in 2027.</p><p class='txt'>CXMT is excluded because it cannot be bought. It is unlisted, and its latest financing and IPO progress fall outside the verification scope of this report. Its significance for Micron is as a supply-side price variable, not as an investable option.</p></div><div class="section"><div class="section-title">Final pick: why Micron, not SK hynix</div><p class='txt'>On business fundamentals alone, SK hynix is the better company. It ranks first globally in HBM with roughly a 50% share (rough estimate), partners with TSMC on HBM4, and its 2026 gross margin is above 70%. But it has three problems: its market cap of roughly USD 400 to 480 billion (rough estimate) trades at about 5x earnings, meaning the market has already priced in the cycle peak. It is listed in Korea, which carries FX and access costs for most investors. Its purer product mix means a deeper decline in a downturn.</p><p class='txt'>Micron's advantage comes down to one word: investability. It is listed in the US, with liquidity from a market cap of USD 871.3 billion, and net cash of USD 117.9 billion made up of USD 122.64 billion in cash and USD 4.74 billion in debt. In a downturn, net cash protects better than any gross margin. Its mix of 80% DRAM and 20% NAND also provides a hedge: NAND's price cycle is not fully synchronized with DRAM's, as seen in 2019 and 2023.</p><p class='txt'>There is another reason it looks cheap. Micron trades at 7.0x earnings versus about 5x for SK hynix, which makes Micron look more expensive. But Micron holds USD 117.9 billion in net cash; excluding cash, its market cap is USD 753.4 billion, or 5.9x TTM net profit of USD 126.94 billion, almost the same as SK hynix's 5x. Cash is the variable that erases the valuation gap.</p></div><div class="section"><div class="section-title">Why it: the one-sentence answer</div><p class='txt'>The endpoint of this funnel is not "Micron is the best memory company" but "Micron is, at this point in time, the most complete memory exposure you can buy for the same money." It ranks second on business quality, first on investability, and first on valuation after deducting cash. It wins two of the three rankings, so it is the pick.</p><p class='txt'>To state the concession clearly: if you can buy Korean stocks and are willing to bear single-category HBM risk, SK hynix has higher business quality and greater HBM purity. If you want a US-listed position that does not require you to judge who wins in HBM4, Micron is the better fit. This is not a judgment about who is stronger; it is a judgment about what risk you want to take.</p></div><div class="section"><div class="section-title">The funnel's boundary: what would overturn this final selection</div><p class='txt'>Three points. First, if the HBM4 contest clearly tilts to SK hynix in 2027 and Micron's share falls below 15%, Micron's business quality would drop to third place, and this final selection would be overturned. Second, if Micron's RMB 122.64 billion in cash is used for large-scale capacity expansion in 2027 rather than shareholder returns, the protection of net cash would disappear. Third, if Samsung catches up in HBM and price competition among the three begins earlier, all memory stocks (including SK hynix) would be revalued.</p><p class='txt'>Of the three, the first is the most critical, because it is the only variable that does not depend on the cycle. Share is the only variable Li Lu tracks, and the only input in this funnel that needs quarterly updating.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Four of six were eliminated, leaving Micron as the final pick. It is not the best memory company; SK hynix has the better business. It is the most complete memory exposure available for the same money at this point in time: a US listing, net cash of RMB 117.9 billion, a dual DRAM-plus-NAND structure, and 5.9x after deducting cash. This is a choice about which risks to take on, not a judgment about who is stronger.</p></div>
+</div>
+<div class="footer">Micron Technology (MU) · 2026/12/25</div>
+</body>
+</html>

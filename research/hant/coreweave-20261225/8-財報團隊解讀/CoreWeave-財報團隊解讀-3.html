@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大師精讀（蒙格）：這份財報裡最危險的一句話 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/8-财报团队解读/CoreWeave-大师精读-芒格.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/8-財報團隊解讀/CoreWeave-財報團隊解讀-3.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/8-Earnings-Team-Read/CoreWeave-Earnings Team-3.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>大師精讀（蒙格）：這份財報裡最危險的一句話 — CoreWeave</h1>
+  <div class="subtitle">會計的軟地方、指引的下限、以及逆向推演</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>芒格讀財報的方法是找「最可能出錯的那一行」。這份三季報裡，最危險的不是淨虧 7.09億，而是那句「2027 年之前超過 75% 的承諾資本開支與投資級及企業客戶相關」。它說明有四分之一跟信用更低的 AI 實驗室綁在一起，而這四分之一正好決定公司的上行空間。</p></div><div class="section"><div class="section-title">財務有三處軟肋：資本化、調整後、折舊</div><p class='txt'>第一處是利息資本化。662.2億美元債務按加權成本 7.9% 計算，一年現金利息約 52億美元，但報表上淨利息只有約 26億，差的一半被資本化進了在建工程。資本化不是錯，會計準則允許，但它讓損益表看起來比實際輕，把成本推到未來折舊裡。芒格會記下這一筆：利息總有一天要認。</p><p class='txt'>第二處是調整後口徑。調整後營業利益 3.79億美元與 GAAP 的 2.07億差 1.72億，主要是股權激勵。公司用這個口徑強調「經營效率進入兩位數」，但同一季度股本增了 45.7%。芒格會說，把工資換成股票發出去，不算省錢。</p><p class='txt'>第三處是折舊年限。六年直線、殘值近零，在 H100 還在漲價的季度顯得保守，但在 2027 至 2028 年 30 萬張卡集中到期的時點，折舊年限的假設決定了那兩年的損益表長什麼樣。</p></div><div class="section"><div class="section-title">最危險的一句話：四分之一沒評到投資級</div><p class='txt'>管理層的原話是「2027 年之前超過 75% 的承諾資本開支與投資級及企業客戶相關，其餘跟全球領先的 AI 實驗室和 AI 原生公司相關」。翻成風險語言：四分之一的資本開支對應的客戶沒有投資級評級，融資工具給他們的定價在 SOFR 加 550 個基點的區間上沿。</p><p class='txt'>AI 實驗室的問題不是沒有錢，是錢來自融資。OpenAI 累計簽了約 224億美元，Anthropic 2026 年 4 月簽約條款未披露，這些公司的支付能力取決於它們自己能不能融到下一輪錢。2026 年 12 月 21 日有報導說 Anthropic 在籌備約 170億美元融資買輝達晶片，聽起來是好事，反過來也說明買單的錢是借來的。</p><p class='txt'>蒙格會把這句話和另一件事放在一起看：貸款條款允許在客戶合約出問題時扣留現金。這說明貸款行也在防同一件事，他們比股東更早看到了這個風險。</p></div><div class="section"><div class="section-title">逆向推演：Q4 只做 45 億美元會怎樣</div><p class='txt'>全年指引 130 至 133億美元，前三季約 81.3億，Q4 必須做到 48.7 至 51.7億。假設 Q4 只做到 45億，全年 126.3億，低於指引下限 3.7億，缺口 2.8%。一家連續四個季度達標、剛剛上調指引的公司，第一次跌出區間會發生什麼？</p><p class='txt'>股票會被重新按「信用故事」定價，因為估值錨是 2026 年營收 131.5億這個數。差 2.8% 會讓 EV/營收 從 7.15 倍變成 7.35 倍，看起來差別不大，但市場會懷疑 2027 年的通膨和續約假設，一懷疑，DDTL 的定價就會往上走，淨利息上升，然後損益表更差。這是一個自我強化的下跌路徑。</p><p class='txt'>蒙格喜歡的做法是先想清楚什麼情況會讓人虧錢。這裡最直接的答案是「一份差 3% 的季報」，它足以讓 662.2億美元債務的再定價提前發生。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>芒格讀這份財報只記住三件事：四分之一的資本支出客戶沒有投資級評級，一半的利息被資本化，Q4 差 3% 就能觸發信用重定價。這三件事都不在損益表上。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

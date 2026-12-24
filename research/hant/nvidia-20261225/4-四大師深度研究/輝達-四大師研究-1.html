@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四大師研究 — 輝達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/nvidia-20261225/4-四大师深度研究/英伟达-四大师研究.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/nvidia-20261225/4-四大師深度研究/輝達-四大師研究-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/nvidia-20261225/4-Four-Masters/NVIDIA-Four Masters-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>四大師研究 — 輝達</h1>
+  <div class="subtitle">輝達 (NVDA) | 四大師研究</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $140.81（+4.36%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3.39 萬億美元（240.6 億股） &nbsp;·&nbsp; PE(TTM) 約 15.4x（前瞻約 9.9x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>四個人的結論一致：這是一門少見的好生意，配得上 10 分，也是一份少見的難以信任的報表，只配 4 分。段永平看到生意模式清楚但風險邊界模糊，巴菲特看到利潤一流、現金打七折、表外藏著 6,680 億美元承諾，芒格反過來問「這麼便宜為什麼沒人要」，答案是治理，李錄把它放在 AI 基建二十年的尺度上，認為治理折價是入場券。四個人都不反對買這門生意，都反對在 140.81 美元這個位置買這份報表。三情景 85/170/225 美元，加權期望值 155.5 美元，賠率不夠，評級持有，反彈不追。</p></div><table class="dt"><caption>三情景估值（錨定前瞻 EPS 14.2 美元）</caption><thead><tr><th>情境</th><th>核心假設</th><th>目標價</th><th>相對 140.81</th><th>機率</th></tr></thead><tbody><tr><td>悲觀</td><td>治理折價擴大，罰款或重述落地，AI 資本支出 2027 年見頂，給 6.0 倍前瞻 PE</td><td>85 美元</td><td>-39.6%</td><td>30%</td></tr><tr><td>中性</td><td>內控按期整改，收入增速回落至 20% 至 30%，給予 12.0 倍前瞻 PE</td><td>170 美元</td><td>+20.7%</td><td>50%</td></tr><tr><td>樂觀</td><td>Vera Rubin 順利放量，罰款可控，估值回到 15.8 倍前瞻 PE</td><td>225 美元</td><td>+59.8%</td><td>20%</td></tr></tbody></table><div class="note">前瞻 EPS 14.2 美元由 140.81 除以 9.9 倍前瞻 PE 反推。加權期望值 0.3×85+0.5×170+0.2×225=155.5 美元。52 週高點 243.37 美元對應約 17.1 倍前瞻 PE，為粗算。</div><div class="section"><div class="section-title">段永平：賺錢的方式清楚了，賠錢的方式還沒清楚</div><p class='txt'>段永平看公司只問三件事：生意好不好，能不能看懂，價格對不對。輝達前兩問都不難。生意是賣算力基建，FY2027Q3 一季 1,158.44 億美元，毛利率 74.8%，客戶買了機櫃還要在 CUDA 上寫程式，換掉它的代價不是採購價差，是把訓練堆疊重寫一遍。看得懂的部分是它怎麼賺錢。看不懂的部分是它的風險去哪了：6,680 億美元表外承諾與擔保，其中 5,180 億是給客戶和供應鏈的承諾投資，320 億是 neocloud 協議，1,100 億是擔保，相當於市值的 19.7%（粗算）。12 月 10 日他給眾議院情報委員會的證詞說，對區域性雲端服務商採用「只租不賣」，輝達保留系統所有權。這等於把一部分設備銷售變成了帶租約和殘值假設的生意。段永平會說，賺錢的方式清楚了，賠錢的方式還沒清楚。所以他的動作是等。15.4 倍 TTM 不算貴，他買的是確定性，不是折價，這種報表要等內控修好、罰款落地、10-K 出來再說。再往下想一層，輝達賣的其實是「確定性」：客戶花約三千萬美元買一個機櫃，買的是訓練按時跑完、不中斷、不返工。這種確定性在缺貨年份可以賣高價，在產能過剩年份會被壓價。段永平會把毛利率 74.8% 拆成兩半，一半是技術，一半是稀缺，前者會留下，後者會走。</p></div><div class="section"><div class="section-title">巴菲特：損益表一流，現金流量表要打折，表外看不清</div><p class='txt'>巴菲特先看經濟特徵。ROE 117.4%，毛利率 74.8%，TTM 自由現金流 1,487.2 億元，資本支出只有 101.4 億元（反推），淨現金 380.2 億元，這組數字放在任何年份都是頂級生意。接下來他會翻到現金流量表的最後幾頁。TTM 淨利 2,262.6 億元，營業現金流 1,588.6 億元，比值 0.70，利潤裡有一部分還掛在應收帳款上，應收從 385 億元漲到 810 億元，兩家客戶占 35%。然後他會問：一家淨現金 380 億元的公司為什麼年內新發 250 億元票據，把長期債務從 75 億元推到 324 億元？答案大概率在表外，6,680 億元承諾與擔保裡，1,100 億元是擔保，5,180 億元是對客戶的承諾投資。這已經不像純粹的製造商，更像一家帶著金融子公司的製造商。巴菲特對這類結構的要求是看得見、算得清，現在的英偉達夠不上。加分項是黃仁勳把年薪降到 1 美元、放棄 1.89 億元未歸屬股權，本季還回購了 222 億元。他的結論會是：生意我想擁有，價格我也認，但報表要我等到能算清為止。有一件事他會特別在意：公司自己披露內控重大缺陷，說明連它自己的審計委員會都認為帳目流程有漏洞。這不是每股盈餘差幾分錢的問題，是折現率的問題。同樣的 2,262.6 億元淨利，放在一家報表乾淨的公司身上配 20 倍，放在這裡只能配 12 倍。</p></div><div class="section"><div class="section-title">芒格：反過來想，這麼便宜為什麼沒人要</div><p class='txt'>芒格的習慣是先問「怎麼才會虧錢」。輝達虧錢的路徑有三條，都不在財報的正面。第一條，罰款。出口管制正在審查對某一未具名客戶的「特定受控產品交付」，涉及台灣出貨，10-Q 裡的措辭是罰款「合理可能」且可能「重大」，而且沒有計提。第二條，需求方的支付能力。5,180 億承諾投資本質是對 2027 年需求的槓桿式押注，客戶裡有一部分是 neocloud，它們的錢來自融資而不是經營現金流。CoreWeave 從高點回撤超過 70%（見同期報告），先出問題的總是槓桿最高那一層。第三條，客戶自研。訓練側離不開 CUDA，推理側可以自己流片，博通是賣鏟人。芒格也會問一句：15.4 倍 TTM、9.9 倍前瞻，為什麼市場給不出更高倍數？答案已經寫在 10-Q 裡，內控重大缺陷、披露控制無效、三路調查。估值折價不是錯殺，是定價。他的結論是：這是一家被正確懷疑的公司，不是一家被誤解的公司。用芒格的檢查清單過一遍：管理層誠信有污點（未申報的高管個人關係、舉報熱線未升級），激勵機制尚可（CEO 年薪 1 美元），護城河在變寬，估值不貴。四項裡有一項不過關，結論就是「值得跟蹤，不值得重倉」，而不是一票否決。</p></div><div class="section"><div class="section-title">李錄：放在二十年尺度上是核心資產，放在五年尺度上是治理折價</div><p class='txt'>李錄的框架是文明級別的技術變遷。AI 算力是這一代的基礎設施，和鐵路、電力、網際網路在各自年代的位次相同。基礎設施的受益者有兩類：修路的人和收費的人。輝達同時是兩類，它賣機櫃，也賣 CUDA 這張過路票，所以它的毛利率能到 74.8%，TTM 淨利 2,262.6 億。從這個角度看，3.39 萬億市值不是終點，2027 年 Vera Rubin 全面投產（12 月 21 日年終信口徑）給了它下一條產品曲線。他的擔憂在制度層面：一家收全球 AI 基建過路費的公司，內控被自家審計師判重大缺陷，披露控制無效，整改沒有時間表，這不是技術風險，是信任風險。李錄處理信任風險的辦法歷來明確，要麼治理結構給出可驗證的改善，要麼用足夠低的估值買下不確定性。當前 9.9 倍前瞻 PE 給了折扣，但 140.81 美元只比 12 月 15 日的 119.22 美元高 18.1%（粗算），折扣不夠。他的結論是：方向上這是核心資產，節奏上現在不是，等 10-K 的內控審計意見。李錄還有一個習慣，把公司放回它的國家。出口管制是它繞不過去的天花板，2025 年 12 月北加州聯邦大陪審團已發傳票，涉 Megaspeed。中國的算力自給率在往上走，這意味著它在中國市場的長期份額是單向下滑的。</p></div><div class="section"><div class="section-title">三情景怎麼算出來的</div><p class='txt'>錨是前瞻 EPS 14.2 美元，用 140.81 除以 9.9 倍前瞻 PE 反推，不是自己拍的盈利預測。三個情景只動倍數，不動 EPS，好處是可驗證、可複算。悲觀給 6.0 倍，含義是市場把治理折價和週期折價一次打完，效果等同於假定盈利腰斬而倍數不變（粗算）。中性給 12.0 倍，比現在的 15.4 倍 TTM 低一檔，對應「內控整改按期、增速回落到 20% 到 30%」的組合。樂觀給 15.8 倍，對應 Vera Rubin 放量、罰款計提後不確定性出清。對照一下，52 週高點 243.37 美元對應約 17.1 倍前瞻 PE（粗算），說明即使樂觀情景也沒有回到前高估值。</p></div><div class="section"><div class="section-title">賠率判斷：三比一，方向不對</div><p class='txt'>按 30/50/20 加權，期望值 155.5 美元，相對 140.81 美元只有 10.4% 的空間。再看單邊：向上到中性 170 美元是 20.7%，向下到悲觀 85 美元是 39.6%，賠率約 1 比 1.9，不佔優。把樂觀機率提到 25%、悲觀降到 25%，期望值 162.5 美元，空間也只有 15.4%，還是不夠覆蓋治理風險。要拿到好賠率，要麼價格回到 118 美元附近，期望值對應 31.8% 的空間（粗算），要麼 10-K 把內控修好，讓中性倍數從 12 倍抬到 14 倍。第一個條件靠市場給，第二個條件靠公司交。現在兩個都沒有。</p></div><div class="section"><div class="section-title">四個人的共同點，和一個共同盲區</div><p class='txt'>四個人的說法不同，落點一樣：這門生意的品質已經被市場充分認可，值得爭議的只有報表和價格。共同盲區是時間。他們都假設 2027 年資本支出還會增長，只是增長多少的問題。如果北美四大雲廠在 2027 年把 AI 伺服器採購砍掉兩成，前瞻 EPS 14.2 美元立刻站不住，三位數增長的故事會變成「增長但降速」，15.4 倍 TTM 也就不再便宜。這個盲區不屬於四個人，屬於所有用快照估值的人。處理辦法是把倉位壓小，把觸發條件寫清，而不是把 EPS 猜得更準。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>四大師合議：生意可以買，報表要等，價格也要等。六關 41 分，三情景 85/170/225 美元，加權期望值 155.5 美元，比 140.81 美元只多 10.4%。向上要看到 10-K 內控審計意見恢復，向下要防 Q4 毛利率跌破 70% 或罰款計提超過 100 億美元。跌破 118 美元可以開始分批，170 美元以上減三分之一。評級持有，反彈不追。</p></div>
+</div>
+<div class="footer">輝達 (NVDA) · 2026/12/25</div>
+</body>
+</html>

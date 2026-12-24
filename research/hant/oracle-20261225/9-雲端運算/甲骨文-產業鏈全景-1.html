@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>產業鏈全景 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/9-云计算/甲骨文-产业链全景.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261225/9-雲端運算/甲骨文-產業鏈全景-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/9-Cloud-computing/Oracle-Industry Chain-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>產業鏈全景 — 甲骨文</h1>
+  <div class="subtitle">甲骨文 (ORCL) | 產業鏈全景</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $117.82（-0.20%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3,700 億美元（31.4 億股） &nbsp;·&nbsp; PE(TTM) 約 20x（前瞻約 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>AI 基建這條鏈上，錢集中在兩頭，一頭是 GPU 與 HBM，一頭是模型與應用。中間的雲端基礎設施和建設環節，投入最大、毛利最薄、週期最長。甲骨文站在中間偏下的位置，幹的是最重的活。FY2027Q2 資本支出 308.3 億，是營收的 139.6%，上游被 GPU 和記憶體卡著，下游被客戶集中度壓著，只有一個環節能收過路費，就是資料庫。投資這檔股票，賭的是資料庫能補貼 OCI 多久。</p></div><table class="dt"><caption>AI 基建鏈條的價值分布</caption><thead><tr><th>環節</th><th>代表公司</th><th>價值量或毛利率</th><th>議價權</th></tr></thead><tbody><tr><td>GPU / ASIC</td><td>輝達、AMD、博通、大廠自研</td><td>毛利率 60% 到 75%，輝達 FY2027Q3 為 74.8%</td><td>極強，產能決定分配</td></tr><tr><td>HBM／記憶體</td><td>SK 海力士、三星、美光</td><td>35% 到 55%，美光 FY2027Q1 為 86.7%</td><td>強，供不應求</td></tr><tr><td>光模組 / 網路</td><td>中際旭創、Coherent、Arista</td><td>25% 到 40%</td><td>中偏強</td></tr><tr><td>伺服器代工</td><td>鴻海、戴爾、超微</td><td>5% 到 12%</td><td>弱</td></tr><tr><td>電力設備 / 變壓器</td><td>施耐德、伊頓、日立能源</td><td>25% 到 35%，交期長</td><td>強</td></tr><tr><td>資料中心建設</td><td>工程商、REITs</td><td>10% 到 20%</td><td>中</td></tr><tr><td>雲端基礎設施</td><td>AWS、Azure、Google Cloud、OCI、CoreWeave</td><td>30% 到 45%</td><td>中，規模決定成本</td></tr><tr><td>資料庫 / 中介軟體</td><td>甲骨文、SAP、微軟</td><td>65% 到 80%</td><td>極強，遷移成本高</td></tr><tr><td>模型 / 應用</td><td>OpenAI、Anthropic、企業軟體</td><td>分化極大，部分為負</td><td>看產品</td></tr></tbody></table><div class="note">毛利率為行業量級區間與同批底稿披露值，非單家公司全口徑。英偉達與美光數字來自同批底稿，甲骨文的 OCI 收入 100.4 億、+146% 來自 FY2027Q2 財報。</div><div class="section"><div class="section-title">上游：錢在這裡，甲骨文是買方</div><p class='txt'>鏈條最上游是 GPU 和 HBM。英偉達毛利率 74.8%、ROE 117.4%，美光毛利率 86.7%、ROE 104.5%，兩家拿走了 AI 基建增量價值的一大半。原因是供給稀缺，產能排期決定分配，買方沒有議價權。</p><p class='txt'>這一輪更狠的是記憶體。2026 年初 DRAM 合約價漲 60% 到 70%，NAND 漲超 100%，HBM 供不應求，機構預計緊缺延續到 2027 年。甲骨文在這個位置是純買方：要建 OCI 的 AI 叢集，就得按英偉達的排期拿卡，按市價買 HBM，按交期等變壓器。它沒有能力把成本轉嫁出去，因為下游客戶按小時比價。</p><p class='txt'>本季資本支出 308.3 億，比市場預期多 106 億，這個超支裡有需求因素，也有單價因素。兩頭一擠，就是 OCI 毛利率上不去的原因。</p></div><div class="section"><div class="section-title">中游：投入最大的一段，先花錢後收錢</div><p class='txt'>中游是雲端基礎設施，也是這條鏈上資本最密集的一段。建一座千兆瓦級園區，投入在百億美元量級，建設週期兩到三年，收入按合約分五到十年確認。特點是先花錢、後收錢，中間靠融資支撐。</p><p class='txt'>參與者分兩類。一類是 AWS、Azure、谷歌雲，用自己的營業現金流建，規模大、單位成本低。一類是 OCI 與 CoreWeave，靠長期合約融資建，規模小、單位成本高。兩類玩家在同一個市場報價，前者的成本線是後者的七折，這就是價格戰的底氣。</p><p class='txt'>甲骨文的特殊之處是它同時在上游有一塊高毛利的資料庫業務。這塊業務一年貢獻幾百億現金流，被拿來補貼 OCI。這是它的優勢，也是它的風險，因為補貼的錢有上限，OCI 的資本支出沒有上限。</p></div><div class="section"><div class="section-title">下游：客戶從企業變成模型公司</div><p class='txt'>傳統雲的客戶是企業，需求穩定，付款準時，合約一年一簽。AI 雲的客戶是模型公司和算力租賃商，需求爆發式，付款取決於融資，合約三到五年。這一季新簽 420 億，點名 Google、Meta，說明大廠也在買。</p><p class='txt'>這個變化對甲骨文是雙刃劍。好處是訂單大，一簽幾十億，收入曲線陡。壞處是集中度高，一家客戶出問題，整條曲線斷。11 月商務部新規一出，公司就從 RPO 裡剔除了部分合約，環比少了 260 億，這就是集中度風險的現實版本。</p><p class='txt'>再往下是模型與應用，這一層毛利分化極大，OpenAI 一類公司還在燒錢。整條鏈條的現金流，最終要由這一層的收入來還。這一層不賺錢，上面所有的投入都是懸空的。</p></div><div class="section"><div class="section-title">週期位置：建設高峰的中後段</div><p class='txt'>按鐵路、電網、光纖三輪基建週期的經驗，現在相當於鋪軌階段的中後段。特徵是資本支出的絕對額還在漲，增速開始放緩，融資條件從寬鬆轉向挑剔，參與者的資產負債表開始分化。</p><p class='txt'>這個階段的市場表現有規律。龍頭先跌，因為預期最滿。二線後跌，因為訂單還在。11 月 20 日全球科技股單日暴跌，輝達跌 14%，CoreWeave 從高點回撤逾 70%，市場主線從 AI 敘事轉向現金流與股東回報，這就是週期在換檔。</p><p class='txt'>甲骨文現在處在訂單還在、融資變貴的夾層裡。這個夾層能持續多久，取決於兩個變數：AI 應用的收入什麼時候起來，利率什麼時候往下走。兩個都不在公司手裡。</p></div><div class="section"><div class="section-title">甲骨文的真實位置：一條鏈上兩種生意</div><p class='txt'>把甲骨文放進這張表，它同時在兩個格子裡。資料庫與中介軟體那一格，毛利率 65% 到 80%，議價權極強，它是賣方。雲端基礎設施那一格，毛利率 30% 到 45%，議價權中等，它是買方。</p><p class='txt'>本季數據把這個分裂擺得很清楚。OCI 收入 100.4 億、+146%，占 45.4%。其餘業務 120.5 億、同比 +0.7%（粗算）。極強議價權的那一格不成長，中等議價權的那一格貢獻了 99% 的營收增量。</p><p class='txt'>所以它在鏈條上的位置不是「中游」，是「上游的買方、下游的賣方、中間的重資產營運商」，三件事擠在一張報表裡。給這種公司估值，最忌諱用一個統一的倍數。</p><p class='txt'>再補一個數。上游輝達單季營收 1,158 億、同比 +103%，美光 636 億、+366%，兩家加起來的季度營收約為甲骨文的 8 倍（粗算），毛利率還高出一兩檔。這條鏈上誰在賺錢，數字寫得比文字清楚。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>產業鏈判斷：甲骨文站在中游，賺的是規模錢不是稀缺錢。上游被 GPU 和 HBM 卡著，下游被客戶集中度卡著，中間被資本支出卡著。唯一的例外是資料庫，那是真正的稀缺資產。評級觀察，不建倉。 三情景 70、130、190 美元，中性 130 美元。 六關 43 分。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

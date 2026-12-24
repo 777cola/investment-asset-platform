@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>07 Risk list — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/16-八篇深度长文/甲骨文-07-风险清单.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/16-八篇深度長文/甲骨文-八篇長文-7.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261225/16-Eight-Long-Essays/Oracle-Eight Essays-7.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>07 Risk list — Oracle</h1>
+  <div class="subtitle">Six risks, three on the balance sheet</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $117.82 (-0.20%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 370 billion (3.14 billion shares) &nbsp;·&nbsp; PE(TTM) Around 20x (forward around 13.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261225/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>Listing risks is not enough; each must be written as a trigger condition. This list contains six risks: credit and refinancing, cash flow shortfall, order and customer concentration, geopolitics and regulation, capex execution, and interest rates. The first three sit on the balance sheet; the fourth is not in the company's hands. Each comes with verifiable figures and trigger levels.</p></div><table class="dt"><caption>Risk checklist and trigger conditions</caption><thead><tr><th>Risk</th><th>Current value</th><th>Trigger conditions</th><th>Impact</th></tr></thead><tbody><tr><td>Credit and refinancing</td><td>Net debt of RMB 153.12 billion, Debt/EBITDA of 4.30x, interest coverage of 4.92x</td><td>Rating downgraded to speculative grade</td><td>Passive funds selling, compressing the multiple from 20x to 8-10x</td></tr><tr><td>Cash flow gap</td><td>Quarterly -RMB 24.42 billion, TTM -RMB 43.17 billion</td><td>Q3 free cash flow worse than -RMB 10 billion</td><td>Issues more debt, net debt tops RMB 170 billion</td></tr><tr><td>Order and customer concentration</td><td>RPO RMB 638 billion, down RMB 26 billion QoQ</td><td>RPO declined quarter-on-quarter for two consecutive quarters</td><td>2027 revenue recognition below guidance</td></tr><tr><td>Geopolitics and regulation</td><td>November rules exclude certain contracts</td><td>New rules extend to more overseas data centres</td><td>RPO falls by another several tens of billions; contracts cannot be executed</td></tr><tr><td>Capex execution</td><td>RMB 30.83 billion, above the consensus of 52.6%</td><td>Two consecutive quarters above RMB 30 billion with the gap not narrowing</td><td>Interest coverage first falls below 4x</td></tr><tr><td>Interest rates and refinancing costs</td><td>Average coupon of about 4.7% (rough estimate)</td><td>Financing costs rose above 5.5%</td><td>Annual interest rises by about RMB 1.5 billion, cutting net profit by a further 8%</td></tr></tbody></table><div class="note">Trigger conditions are defined by this report, not company guidance. The RMB 1.5 billion annual interest increase is a rough estimate based on RMB 50 billion of refinancing at 100 bp higher cost, representing about 8% of TTM net profit of RMB 18.43 billion.</div><div class="section"><div class="section-title">Risk 1: Credit, the entry point for all risks</div><p class='txt'>Net debt of RMB 153.12 billion, Debt/EBITDA of 4.30x, interest coverage of 4.92x. These three numbers determine whether the company can keep borrowing. Investment-grade companies typically keep 4.30x within 3x, and 4.92x coverage sits against a 5.0x threshold, short by 0.08x.</p><p class='txt'>Once the rating is cut to speculative grade, passive funds sell by rule, and valuation multiples compress from 20x to 8-10x; at that point USD 70 is not a bear case, it is the outcome. This risk is not a matter of probability but of sequence: it will occur before the other risks.</p><p class='txt'>Annual interest is RMB 8.88 billion (rough estimate), equal to 48% of TTM net profit of RMB 18.43 billion. Every 100 bp rise in interest rates adds RMB 0.5 billion a year on RMB 50 billion of refinancing (rough estimate).</p><p class='txt'>One more item on the risk list is easily overlooked: the refinancing schedule. With net debt of RMB 153.12 billion and an average coupon of 4.7%, if one tranche of debt matures within the next 18 months while free cash flow remains at -RMB 20 billion, the company can only extend maturities or issue equity. Extension means a higher coupon; equity issuance means shareholder dilution. This report did not obtain the maturity profile, so this item is flagged for attention only.</p></div><div class="section"><div class="section-title">Risk 2: The arithmetic behind the RMB 43.8 billion cash flow gap</div><p class='txt'>Management guides H2 FY2027 free cash flow at roughly -RMB 5 billion. Extrapolating the Q2 quarterly average shortfall of -RMB 24.42 billion gives -RMB 48.8 billion for the half, a gap of RMB 43.8 billion between the two figures (rough calculation).</p><p class='txt'>Meeting this guidance requires one of two paths: a sharp pullback in capex from RMB 30.83 billion, or RMB 110 billion of customer prepayments and supplier financing starting to flow into the cash flow statement. Neither appears in the Q2 data.</p><p class='txt'>If Q3 free cash flow comes in worse than -RMB 10 billion, the company will need to issue more debt. Assuming a quarterly shortfall of -RMB 15 billion, net debt would rise by RMB 30 billion over two quarters, from RMB 153.12 billion to RMB 183.12 billion, pushing Debt/EBITDA above 4.5x.</p></div><div class="section"><div class="section-title">Risk 3: Order quality is opaque</div><p class='txt'>RPO of RMB 638 billion, down RMB 26 billion quarter on quarter. New signings of RMB 42 billion (Google, Meta and others), revenue recognized this quarter of RMB 22.1 billion, implying at least RMB 45.9 billion must come from exclusions (rough calculation, lower bound). The company disclosed no amounts, customers or durations.</p><p class='txt'>No customer concentration disclosure, no contract termination terms, no segment gross margins. Without these three, the quality of the RMB 638 billion rests on trust alone. Trust commands a premium in credit markets.</p><p class='txt'>Maturity structure: 15% within 12 months, 39% in 13 to 36 months, and about 46% beyond three years (roughly RMB 293.4 billion). Contracts further out are more easily rewritten by policy or by customers' own financing conditions.</p></div><div class="section"><div class="section-title">Risk 4: Policy can rewrite RMB 45.9 billion in one stroke</div><p class='txt'>Under the Ministry of Commerce's new rules in November, supplying advanced AI chips to overseas data centers serving major Chinese customers requires a license. In one quarter, the company removed some contracts from RPO, a net reduction of RMB 26 billion.</p><p class='txt'>There is no hedge against this risk. The company cannot change the policy, and customers cannot guarantee the policy will stay unchanged. All it can do is sign longer contracts, and the longer the contract, the greater the policy risk.</p><p class='txt'>Risks five and six are execution and interest rates. Capex of RMB 30.83 billion was 52.6% above the consensus, exceeding RMB 30 billion for two consecutive quarters with the gap not narrowing; interest coverage will fall below 4x first. If rates rise above 5.5%, annual interest costs increase by about RMB 1.5 billion, cutting net profit by a further 8%.</p><p class='txt'>Fold all the risks into a single number. If a rating downgrade, a further RPO decline and FCF staying at -RMB 20 billion occur simultaneously, the neutral case of 130 becomes a bear case of 70, and market cap falls from RMB 370 billion to RMB 220 billion. The probability is not high, but it is a tail risk, and tail risks are defended with position sizing, not courage.</p></div><div class="section"><div class="section-title">Falsification conditions: state them definitively, leaving no room for interpretation</div><ul><li>Any rating agency downgrades to speculative grade: exit, regardless of price</li><li>Gross margin below 58% for two consecutive quarters: falsifies "OCI has scale effects"</li><li>FY2028 capex continues to expand while free cash flow remains negative: falsifies "this is an investment with an endpoint"</li></ul><p class='txt'>If any one of these three holds, the thesis is void. Condition 2 is closest: Q2 gross margin was 58.7%, just 0.7 percentage points from 58%.</p><p class='txt'>The purpose of a risk list is not to frighten but to make clear in advance at which number to admit error. When it is hit, act on it; no on-the-spot judgment needed.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Six risks: three on the balance sheet, one in policy, two in price. Three falsification conditions are fixed. Rating under review; no position.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/25</div>
+</body>
+</html>

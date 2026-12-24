@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/14-组合管理建议/甲骨文-组合管理.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/14-組合管理建議/甲骨文-組合管理-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261225/14-Portfolio-Action/Oracle-Portfolio-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Portfolio — Oracle</h1>
+  <div class="subtitle">Oracle (ORCL) | Portfolio</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $117.82 (-0.20%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 370 billion (3.14 billion shares) &nbsp;·&nbsp; PE(TTM) Around 20x (forward around 13.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261225/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>The question is no longer whether to buy but how much, and the answer is 0%. At USD 117.82, the neutral case of 130 implies just 10.3% upside, while the bear case of 70 implies -40.6%, an odds ratio of 0.25 to 1. None of the three triggers (rating outlook stabilized, free cash flow turning positive, Debt/EBITDA peaking) has been met. Position sizing is set in four tiers: 0% now, a 1% starter position below 100, 2% if FCF improves for two consecutive quarters, and a 3% cap if both are met. A downgrade to speculative grade is a hard veto.</p></div><table class="dt"><caption>Position recommendation (by scenario)</caption><thead><tr><th>Scenario</th><th>Position</th><th>Rationale</th></tr></thead><tbody><tr><td>Currently USD 117.82</td><td>0%</td><td>Odds of 0.25 to 1, none of the three trigger conditions met</td></tr><tr><td>Falls below USD 100 with FCF guidance unchanged</td><td>1% (trial position)</td><td>Midpoint of neutral 130 and bearish 70; risk-reward back to 1 to 1</td></tr><tr><td>FCF improved for two consecutive quarters</td><td>2%</td><td>Credit risk begins to clear, the first hard evidence for the thesis</td></tr><tr><td>Both hit, and Debt/EBITDA has begun to decline</td><td>3% cap</td><td>Both leverage peaking and the other condition must be met; without one, no addition</td></tr><tr><td>Rating downgraded to speculative grade</td><td>0%, prohibited</td><td>Hard veto, regardless of price</td></tr><tr><td>Prices rose above USD 150</td><td>No add; consider trimming</td><td>16.9x forward, risk-reward turns negative</td></tr></tbody></table><div class="note">Positions are shown as a percentage of portfolio market value; the cap refers to the single-stock limit. Forward 16.9x = 150 ÷ 8.86 (rough calculation; forward EPS of 8.86 is derived from 117.82 ÷ 13.3).</div><table class="dt"><caption>Correlation with other holdings</caption><thead><tr><th>Related assets</th><th>Correlation</th><th>Note</th></tr></thead><tbody><tr><td>AI compute chain (NVIDIA, Micron, CoreWeave)</td><td>High, same direction</td><td>Shared AI capex cycle, both rate-sensitive long-duration assets</td></tr><tr><td>Interest rates and investment-grade credit spreads</td><td>Negative correlation</td><td>Net debt of RMB 153.12 billion, annual interest of RMB 8.88 billion; rising financing costs directly weigh on net profit</td></tr><tr><td>Large cloud providers (Microsoft, Amazon)</td><td>Among them, substitutable</td><td>Same order pool, same compute price war</td></tr><tr><td>Utilities and Infrastructure</td><td>Low, similar in form but not in spirit</td><td>The balance sheet resembles that of a utility, but the valuation and growth do not</td></tr></tbody></table><div class="note">Correlation is a qualitative judgment; no historical return regression was run. If the portfolio already holds more than 10% in the AI computing chain, the position cap for this name should be lowered from 3% to 2%.</div><div class="section"><div class="section-title">Why is it 0% now?</div><p class='txt'>Three numbers determine the 0%. First, the odds: 10.3% upside versus 40.6% downside, 0.25 to 1. Second, the triggers: rating outlook revised to stable, free cash flow turning positive, Debt/EBITDA peaking — zero out of three met. Third, position size must match certainty: for a company with quarterly free cash flow of -RMB 24.42 billion and net debt of RMB 153.12 billion, any position must be able to withstand a 40% drawdown.</p><p class='txt'>0% is not bearish. It is "don't pay when you can't see clearly." The previous report on 12/13 also had 0%, and that decision has not changed in two weeks, during which the share price rose 21.2% (rough calculation).</p><p class='txt'>By the way, another benefit of 0% is a free option. Without a position, the stock stays on the watchlist, and any single trigger being met allows an immediate position to be built — no need to lose money first to earn the right to buy.</p></div><div class="section"><div class="section-title">Three price levels and conditions for adding to the position</div><p class='txt'>First tranche at USD 100, position 1%. This level is the midpoint between the neutral case of 130 and the bear case of 70, bringing the risk-reward back to exactly 1 to 1. The condition is that FCF guidance must not deteriorate; if the price falls to 100 because the company cuts FCF guidance from -RMB 5 billion to -RMB 20 billion, that is not cheapness, that is the thesis breaking.</p><p class='txt'>Second tranche: FCF improves for two consecutive quarters, raise the position to 2%. Look at the numbers, not the price; this is the first hard piece of evidence for the thesis. Third tranche: the first two conditions are both met and Debt/EBITDA begins to decline, cap at 3%. If the three are not met simultaneously, do not add.</p></div><div class="section"><div class="section-title">Trim positions and cut losses</div><p class='txt'>The trim level is above USD 150, which on forward EPS of 8.86 is roughly 16.9x; upside to the optimistic 190 would then be only 26.7%, turning the risk-reward negative. The other trim trigger is Debt/EBITDA breaching 5x; at that point it is no longer a price issue but an asset-quality issue.</p><p class='txt'>There is only one stop-loss: a break below the 52-week low of 92.27 combined with a further sequential decline in RPO; exit only when both conditions hold. A break below 92.27 alone is not a stop-loss reason, because price signals fail in a credit story.</p></div><div class="section"><div class="section-title">Correlation and position in the portfolio</div><p class='txt'>Oracle moves in tandem with the AI compute chain. Nvidia, Micron and CoreWeave all rebounded together in the December 15-17 rally, showing that capital treats them as a single basket. If the portfolio already holds more than 10% in the AI chain, the position cap on this name should be cut from 3% to 2%.</p><p class='txt'>Negatively correlated with rates. Net debt of RMB 153.12 billion, average coupon of 4.7% (rough estimate); refinancing RMB 50 billion at a cost 100 basis points higher adds RMB 500 million a year. Each step up in rates thins the 4.92x interest coverage a little further.</p><p class='txt'>Resembles a utility in form, not in substance. The balance sheet looks like a utility's, the valuation is a software stock's 20x, and growth depends on compute orders. This combination benefits when rates fall and gets hit from both sides when rates rise.</p></div><div class="section"><div class="section-title">Rebalancing discipline</div><p class='txt'>Check two things once at the end of each month: how many of the three trigger conditions have been met, and whether the odds have returned to 1 to 1. If triggered, add according to the tier; if not, hold at 0%. Every add must have its rationale and falsification conditions written down in the position notes, not kept in your head.</p><p class='txt'>This discipline sounds slow, but it is what avoided a -63.1% drawdown from 250.25 to 92.27 in November (rough calculation). Slow is faster than being trapped.</p><p class='txt'>The check timings are fixed at one week after earnings and at each month-end, to avoid making decisions intraday. Half of intraday decisions are emotion.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>Position 0%, rating under review. The four-tier position rule is fixed: 1%, 2%, 3%, with clear trigger conditions. One hard veto: a downgrade to speculative grade means exit. If the price falls below 100 and guidance is unchanged, start a trial position. Rating under review, no position built. Six gates: 43 points.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/25</div>
+</body>
+</html>

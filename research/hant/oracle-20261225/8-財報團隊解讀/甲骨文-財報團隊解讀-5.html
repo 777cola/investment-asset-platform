@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>觀點合成 — 甲骨文</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/8-财报团队解读/甲骨文-观点合成.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/oracle-20261225/8-財報團隊解讀/甲骨文-財報團隊解讀-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/oracle-20261225/8-Earnings-Team-Read/Oracle-Earnings Team-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>觀點合成 — 甲骨文</h1>
+  <div class="subtitle">四個人在同一份財報裡看到了什麼</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $117.82（-0.20%，12/23 收盤） &nbsp;·&nbsp; 市值 約 3,700 億美元（31.4 億股） &nbsp;·&nbsp; PE(TTM) 約 20x（前瞻約 13.3x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>四個人的著眼點不同，結論一致。段永平看到生意變重，巴菲特看到三張表各說各話，芒格看到每一層都往好看的方向挪，李錄看到政策能一次改寫 459 億合同。合成一句話：這份財報證明訂單是真的，也證明現金流是真的負。</p></div><table class="dt"><caption>四位大師的讀數對照</caption><thead><tr><th>讀的人</th><th>最在意的一個數字</th><th>結論</th></tr></thead><tbody><tr><td>段永平</td><td>非 OCI 業務同比 +0.7%（粗算）</td><td>老生意不成長，新生意吃資本，估值要換錨</td></tr><tr><td>巴菲特</td><td>自由現金流 -244.2 億元（單季）</td><td>利息 88.8 億元比股息 62.8 億元多，股東排在債主後面</td></tr><tr><td>芒格</td><td>調整後 EPS 與 GAAP 相差 0.46 美元</td><td>每一層都往好看的方向挪，折舊還沒到</td></tr><tr><td>李錄</td><td>RPO 環比 -260 億元，缺口至少 459 億元</td><td>政策能一次改寫合約，長期風險沒定價</td></tr></tbody></table><div class="note">四人的分析口徑統一為 FY2027Q2 財報（2026 年 12 月 14 日）與 2026 年 12 月 23 日收盤數據。</div><div class="section"><div class="section-title">共識一：成長是真的</div><p class='txt'>四個人都承認訂單是真的。營收 220.89 億元超預期 7.7 億元，OCI +146%，Q3 指引 36% 到 40% 高於預期 35.8%，RPO 6,380 億元同比多 1,150 億元。這些不是故事，是合約和已經確認的收入。</p><p class='txt'>也沒有人認為這門生意會崩。資料庫這塊四十年未被攻破，續費率穩定，非 OCI 業務 120.5 億元的體量是壓艙石。</p></div><div class="section"><div class="section-title">共識二：代價也是真的</div><p class='txt'>資本支出 308.3 億，超預期 52.6%，單季自由現金流 -244.2 億，TTM -431.7 億，總債務 1,878.5 億，淨負債 1,531.2 億，Debt/EBITDA 4.30 倍。四個人對這四個數的讀法不同，判斷相同，這些是硬支出，不是可以用口徑調掉的。</p><p class='txt'>分歧只在時間。段永平覺得這門生意長期變重了，巴菲特覺得這筆債要還十年，芒格覺得折舊還沒到，李錄覺得政策風險沒定價。四個人都在等，等的觸發條件不完全一樣。</p></div><div class="section"><div class="section-title">對上一輪的三條觸發條件做一次點名</div><p class='txt'>上一輪報告寫下三條觸發條件，本輪逐條點名。評級展望回穩，報告日前沒有新的公開資訊支持，未打勾。自由現金流轉正，本季 -244.2 億元、TTM -431.7 億元，未打勾。Debt/EBITDA 從 4.7 倍見頂回落，本季終端口徑 4.30 倍，但淨負債從 9 月末的 1,320 億元升到 1,531.2 億元，未打勾。三條零中。</p><p class='txt'>合成時最大的分歧是對「便宜」的定義。看 PE 的人說 20 倍、前瞻 13.3 倍便宜，看現金流的人說自由現金流 -431.7 億元，PE 沒有意義。本報告站後者，因為一家正在借錢的公司的估值錨只能是企業價值與現金流。</p></div><div class="section"><div class="section-title">合成：一項判斷，兩個條件</div><p class='txt'>綜合後的判斷是觀察，不建倉。理由寫成三行：1,531.2 億元淨負債、單季 -244.2 億元自由現金流、117.82 美元下 0.25 比 1 的賠率。</p><p class='txt'>兩個條件任一條成立，上調到試倉，倉位上限 2%。條件一，自由現金流連續兩個季度改善。條件二，價格回到 100 美元且下半年 FCF 指引不變。一條否決條件，評級下調至投機級，直接放棄。</p><p class='txt'>還有一件事四個人都沒能解決，客戶集中度。RPO 6,380 億元裡有多少來自同一家客戶，公司不披露。分析裡都提到了，模型裡都算不出來。這個空白只能靠折價補，也是本報告估值不給溢價的理由之一。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>四個人的分歧在理由，不在動作。觀察，不建倉。</p></div>
+</div>
+<div class="footer">甲骨文 (ORCL) · 2026/12/25</div>
+</body>
+</html>

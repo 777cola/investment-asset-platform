@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新聞異動 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/coreweave-20261225/12-新闻异动归因/CoreWeave-新闻异动.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/coreweave-20261225/12-新聞異動歸因/CoreWeave-新聞異動-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/12-News-Attribution/CoreWeave-News-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>新聞異動 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 新聞異動</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $55.74（+6.64%，12/23 收盤） &nbsp;·&nbsp; 市值 約 310 億美元（5.5613 億股） &nbsp;·&nbsp; PE(TTM) —（GAAP 虧損，PE 無意義）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>9 月底以來真正的訊號只有三個：Q3 財報證明訂單在（11/10 發布），一筆 43億美元投資級貸款壓低了融資成本（12/14 當週），納斯達克 100 在 12/21 正式把它移出。剩下的都是情緒：11/20 AI 交易崩塌跌到 39.51美元，12/16 到 12/18 三天漲 34.5%，12/22 跌 4.7% 再 12/23 漲 6.64%。從 12/14 的 39.55 到 12/23 的 55.74，七個交易日 +40.9%，中間沒有任何一份新財報。</p></div><table class="dt"><caption>近三個月關鍵事件與股價反應</caption><thead><tr><th>日期</th><th>事件</th><th>股價反應</th><th>性質</th></tr></thead><tbody><tr><td>11/10</td><td>2026Q3 財報：營收 36.61億美元，同比 +168%，在手訂單 1,325億美元，淨虧 7.09億美元，全年指引上調至 130 至 133億美元</td><td>財報後一週隨 AI 板塊下行，11/20 收 39.51 美元，較 52 週高 138.25 美元回撤 71.4%（粗算）</td><td>訊號：訂單真實</td></tr><tr><td>11/20</td><td>全球科技股暴跌，AI 交易崩塌，輝達單日 -14%</td><td>收 39.51美元，本系列上一版六關 20/60，評級迴避</td><td>情緒：流動性衝擊</td></tr><tr><td>12/14</td><td>股價跌破 40美元 IPO 發行價，收 39.55美元，同週簽下 43億美元投資級貸款</td><td>收 39.55美元，階段新低</td><td>訊號：融資成本改善，同時是情緒底</td></tr><tr><td>12/16</td><td>反彈起點</td><td>單日 +14.3% 至 47.16美元</td><td>超跌反彈與空頭回補</td></tr><tr><td>12/17 至 12/18</td><td>無新公告</td><td>+9.4%、+7.6%，12/15 至 12/18 累計 +34.5%（粗算）</td><td>情緒：槓桿與空頭擠壓</td></tr><tr><td>12/21</td><td>正式被移出納斯達克 100（6/22 加入），加入以來市值蒸發約 650億美元</td><td>當日 -1.2%，收 54.84美元（粗算）</td><td>已預告事件，影響鈍化</td></tr><tr><td>12/21</td><td>媒體報導 Anthropic 正籌備約 170億美元融資購買輝達晶片</td><td>無直接反應，與 CRWV 無披露合約</td><td>噪音</td></tr></tbody></table><div class="note">股價按 12/23 收盤 55.74美元回推。12/15 收盤 41.26、12/16 47.16、12/17 51.59、12/18 55.51、12/21 54.84、12/22 52.26 均為按當日漲跌幅反推，非原始行情</div><div class="section"><div class="section-title">歸因：這輪反彈靠三件事，沒有一件是基本面重估</div><p class='txt'>12/14 收 39.55美元，跌破 40美元發行價。12/23 收 55.74美元。七個交易日 +40.9%，這段行情可以拆成三塊。第一塊是 43億美元投資級貸款。這條消息的重量不在金額本身。加權債務成本 7.9%，這筆錢按 100 個基點的降幅算，一年只省約 4,300 萬美元，對 26億美元淨利息來說不大。市場買的不是這點利息，是它證明了「以客戶合約抵押的專案融資」這條路還通。</p><p class='txt'>第二塊是空頭回補。空頭 9,756萬股、占流通 17.5%，股價從 138.25美元跌到 39.55美元，空頭賺得足夠多。一個 43億美元的好消息就能觸發平倉，平倉又推動上漲，上漲再觸發更多平倉。12/16 單日 +14.3%，12/17 再 +9.4%，這個速度不像是有新買方進場，像是有人被迫離場。</p><p class='txt'>第三塊是超跌。52 週高 138.25美元到 39.55美元，回撤 71.4%，市值從當時的高位掉到 220億美元（粗算，按當前 5.5613億股），任何一點利好都會被放大。反過來，這輪反彈沒有改變任何一個財務事實：淨負債還是 619.9億，自由現金流還是 -204.2億，股本還是 +45.7%。</p></div><div class="section"><div class="section-title">哪些是訊號：三件事值得記下來</div><p class='txt'>訊號一，43億美元投資級貸款。這是整個 12 月最重要的一條。公司此前說 2027 年底前不用無擔保債，靠預付款和 DDTL，新貸款證明「以客戶合約抵押的專案融資」這條路還能走，且能拿到投資級定價。如果它的定價落在 SOFR 加 300 個基點以內，2027 年淨利息會明顯下降。</p><p class='txt'>訊號二，12/21 移出納斯達克 100。6/22 加入，12/21 移出，加入以來市值蒸發約 650億美元，這個數字被媒體反覆引用，但它對基本面沒有影響。真正的影響是被動資金的賣壓在 12 月上旬到 12 月下旬釋放完畢，這一段籌碼是乾淨的，也是 12/16 之後反彈更快的原因之一。</p><p class='txt'>訊號三，11/10 電話會上的兩個數：未來三個月 90億美元預付款，其中超過 30億來自已折舊完畢機組的續約。這條如果兌現，說明 2027 年那 13 萬張 GPU 的續約不是故事。它會在 2026Q4 財報裡第一次被驗證。</p></div><div class="section"><div class="section-title">哪些是雜訊：把無關的事當成利多很危險</div><p class='txt'>12/21 那則 Anthropic 籌備約 170億美元融資買輝達晶片的報導，是典型噪音。那是別人的融資，說明 AI 實驗室還在花錢買卡，但沒有說明任何一筆錢會進 CoreWeave。CoreWeave 與 Anthropic 的合約是 2026 年 4 月簽的多年協議，條款未披露，規模未披露。把這條新聞當利好，等於用一條同行的融資給一家租賃公司的股價找理由。</p><p class='txt'>另一類是單日波動。12/22 -4.7%、12/23 +6.64%，兩天之內市值波動超過 30億美元，沒有對應的公司事件。這種波動只說明空頭還沒走完、籌碼還不穩定。把每天的漲跌當信號，最後會被迫在最高點買、最低點賣。</p><p class='txt'>還有一類是分析師的共識目標。10 月中旬的均值目標價在 111美元附近（43 位分析師，OUTPERFORM），比我們的中性目標 48美元高一倍多。這不構成反駁，只說明賣方和買方對「債務能不能滾下去」的假設不同。我們的假設是：滾得下去，但要付利息。</p></div><div class="section"><div class="section-title">兩個價格點，兩個倍數，說明定價錨是流動性</div><p class='txt'>11/20 的 39.51美元，按 5.5613億股算市值 219.7億美元，EV 850.2億，對應 EV/2026E 營收 6.5 倍。12/23 的 55.74美元，市值 310億，EV 940.5億，對應 7.15 倍。一個多月裡，市值從 220億走到 310億，營收指引始終是 130 至 133億美元，沒有變過。</p><p class='txt'>這說明兩件事。第一，市場給這家公司的定價錨不是盈利，是流動性與風險偏好，一個 43億美元貸款的消息就能讓市值多出 90億美元。第二，倍數在 6.5 到 7.2 倍之間擺動，區間不小，所以「跌夠了」和「漲太多了」都不可靠，只有資產負債表是可靠的。</p><p class='txt'>對決策的含義：任何 7 倍以上的 EV/營收，都要求融資窗口保持打開。窗口一關，6.5 倍先到，然後才是 5.6 倍（悲觀 18美元）。反過來，只要 DDTL 還在定價、預付款還在到帳，股價可以在 6.5 到 7.2 倍之間來回很多次，這跟買不買沒有關係。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>異動結論：12 月的反彈是融資消息加空頭回補加超跌，沒有基本面重估。訊號只有 43億美元貸款定價與 90億美元預付款到帳兩件。評級維持「迴避，不建倉」，若股價因為空頭回補繼續衝高，那是更好的減倉機會，不是買入機會。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>

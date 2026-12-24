@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>观点合成：四个人在财报里读到了什么 — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/micron-20261225/8-财报团队解读/美光科技-观点合成.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/micron-20261225/8-財報團隊解讀/美光科技-財報團隊解讀-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/8-Earnings-Team-Read/Micron Technology-Earnings Team-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>观点合成：四个人在财报里读到了什么 — 美光科技</h1>
+  <div class="subtitle">四份精读的交叉点与分歧</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $771.03（-0.37%，12/23 收盘） &nbsp;·&nbsp; 市值 约 8,713 亿美元（11.3 亿股） &nbsp;·&nbsp; PE(TTM) 约 7.0x（前瞻约 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/micron-20261225/00-美光科技研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>核心判断</h3><p class='txt'>四份精读放一起，有四个共同发现和两处分歧。共同发现是：86.7% 的毛利率来自产能利用率而非定价权、80% 签约没披露价格条款、1,226 亿现金没有股东回报方案、2027 年锁住而 2028 年只有一半。分歧只有两个：正常化利润该给多少倍，以及这件「坏事」什么时候到。</p></div><table class="dt"><caption>四份精读的交叉与分歧</caption><thead><tr><th>议题</th><th>段永平</th><th>巴菲特</th><th>芒格</th><th>李录</th></tr></thead><tbody><tr><td>86.7% 毛利率</td><td>行业给的，不是公司给的</td><td>常态应打回 45%</td><td>公开邀请扩产</td><td>HBM 定制的真实溢价</td></tr><tr><td>80% 签约</td><td>没披露价格条款</td><td>不改变所有者盈余</td><td>合同保护不了 2028</td><td>份额比合同重要</td></tr><tr><td>1,226 亿现金</td><td>没变成股东的钱</td><td>默认用来买设备</td><td>下一个扩产预算</td><td>战略资产的一部分</td></tr><tr><td>合理倍数</td><td>不给，我拿不住十年</td><td>8.6 倍所有者盈余</td><td>不给，等邀请函回信</td><td>8 到 10 倍</td></tr></tbody></table><div class="note">四列为主观判断，不代表公司口径。</div><div class="section"><div class="section-title">四个共同发现</div><p class='txt'>第一个共同发现：86.7% 毛利率的结构是产能利用率加 HBM 溢价，四个人没有一个接受它作为常态。区别只在打回多少，巴菲特说 45%，芒格说等邀请函，段永平说这是行业给的，李录说 HBM 那部分是真实的。四个人里三个人认为需要打折，一个人认为打折 40 个点以内是合理的。</p><p class='txt'>第二个共同发现：80% 签约这句话的信息价值，全在它没说的地方。段永平问价格条款，巴菲特问它是否改变所有者盈余，芒格问它能不能保护 2028，李录问份额。四个问题指向同一件事：这份合同的价值区间太宽，宽到必须用倍数折价来对冲。</p><p class='txt'>第三个共同发现：1,226 亿现金不是股东的。四个人都同意，区别在于用途判断。段永平和巴菲特看成管理层的选择权，芒格看成下一个扩产预算，李录看成战略资产。没有一个人认为它现在是股东可以拿走的钱。</p><p class='txt'>第四个共同发现：2027 年锁住了，2028 年只有一半。这个结构决定了估值的形状不是一个点，是两个区间的拼接。2027 年的盈利给 6 到 9 倍，2028 年之后的盈利给 3 到 5 倍，拼起来就是 480 到 1,450。</p></div><div class="section"><div class="section-title">两处分歧：倍数与时间</div><p class='txt'>第一处分歧在合理倍数。巴菲特的 8.6 倍来自所有者盈余 1,019 亿，李录的 8 到 10 倍来自十年需求，段永平和芒格不给倍数，他们给的是拒绝。四个人的加权，得到的中位数在 7 到 8 倍。这一点对中性情景 980 美元有利，因为它用的是 6 倍，比四个人的中位数还保守。</p><p class='txt'>第二处分歧在时间。芒格认为 2028 年就会看到扩产的回应，李录认为答案在 2030 年之后的份额，巴菲特不预测时间只看价格，段永平不预测时间只看生意。四个人在时间上没有共识，这正好说明一件事：时间在这类判断里是最不可靠的变量，能用的是价格和仓位。</p></div><div class="section"><div class="section-title">合成结论：把这四个人的语言翻译成数字</div><p class='txt'>把四个人的话翻译成三个数字。中性 980 美元，用的是 6 倍 FY2027 EPS 160，这个倍数比巴菲特的所有者盈余倍数低 30%，比李录的十年倍数低 25%，说明中性情景已经把四个人的悲观都装进去了。悲观 480 美元，用的是 3 倍，也比巴菲特的正常化毛利率算式低。乐观 1,450 美元需要用 9 倍，这是唯一一个高于四个人中位数的情景。</p><p class='txt'>所以这套三情景的分布是往下偏的。这不是刻意保守，是四个人读财报读出来的自然结果。读完之后最普遍的反应是「财报很好，价格不好」，这个反应变成数字就是持有，不追高。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>四份精读有四个共同发现和两处分歧。共同发现全部指向打折扣，分歧全部落在倍数和时间上。合成的结论是中性 980 美元也就是 6 倍，比四个人的中位数保守，乐观 1,450 需要用 9 倍，是四个人里没有一个支持的高倍数。所以持有，不追高。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

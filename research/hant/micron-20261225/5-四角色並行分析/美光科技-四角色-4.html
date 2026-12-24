@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>風險評估（李錄視角） — 美光科技</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/micron-20261225/5-四角色并行分析/美光科技-风险评估-李录.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant active" data-lang="hant" href="/research/hant/micron-20261225/5-四角色並行分析/美光科技-四角色-4.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/micron-20261225/5-Four-Role-Analysis/Micron Technology-Four Roles-4.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>風險評估（李錄視角） — 美光科技</h1>
+  <div class="subtitle">從十年維度看這條頻寬供給，以及會從哪裡斷</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股價 $771.03（-0.37%，12/23 收盤） &nbsp;·&nbsp; 市值 約 8,713 億美元（11.3 億股） &nbsp;·&nbsp; PE(TTM) 約 7.0x（前瞻約 4.0x）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/hant/micron-20261225/00-美光科技研究報告總目錄.html">← 返回總目錄</a>
+<div class="summary-box"><h3>核心判斷</h3><p class='txt'>李錄的風險判斷不是「這家公司會不會倒」。以 1,179 億淨現金和 47.4 億總債務，美光十年內很難倒。他判斷的是「十年之後的份額」和「中途會不會腰斬」。這兩個問題的答案，一個指向供給格局，一個指向雲廠資本開支，都不在這家公司自己手裡。</p></div><table class="dt"><caption>風險清單與觸發訊號</caption><thead><tr><th>風險</th><th>路徑</th><th>可觀測訊號</th><th>影響</th></tr></thead><tbody><tr><td>雲端業者資本支出下修</td><td>2028 年 AI 基建預算砍半</td><td>北美四大 2027 資本支出指引</td><td>HBM 從賣方變買方</td></tr><tr><td>供給回歸</td><td>三星、SK海力士、長鑫擴產</td><td>三家資本支出公告與設備訂單</td><td>DRAM 合約價同比轉負</td></tr><tr><td>技術路線</td><td>客製化 HBM 或光電共封裝替代</td><td>GPU 廠架構白皮書</td><td>認證護城河被繞開</td></tr><tr><td>地緣與管制</td><td>對華出口限制升級</td><td>BIS 規則更新</td><td>市場份額與定價權削弱</td></tr><tr><td>資本支出失控</td><td>資本支出占營業現金流超過 45%</td><td>季度資本支出與全年指引</td><td>自由現金流 909.8 億元被吞掉</td></tr></tbody></table><div class="note">觸發訊號按重要性排序，前三條決定盈虧，後兩條決定幅度。</div><div class="section"><div class="section-title">十年的問題：份額，不是價格</div><p class='txt'>李錄會先算一個十年期的帳。AI 的訓練和推理在往長上下文、高並發、多模態走，每一個方向都在吃頻寬。HBM 2027 年 TAM 接近 2,000 億美元，同比三倍，這是目前能看到最確定的一段。如果 2030 年這個市場是 4,000 億，美光守 20% 到 25% 的份額，那對應 800 到 1,000 億的年收入，比現在的 TTM 1,831.6 億還要多。</p><p class='txt'>反過來，如果 SK海力士把份額拉到 60%，美光掉到 15%，那 2030 年美光的 HBM 收入只有 600 億，而且是在一個增速放緩的市場裡打價格戰。同一個十年趨勢，兩種完全不同的結果，區別只在份額。這是李錄唯一盯的變量，也是他願意為確定性付溢價的地方。</p></div><div class="section"><div class="section-title">風險一：需求端只有五個客戶</div><p class='txt'>FY2027Q1 的 636.13 億元營收，絕大部分來自輝達和四家北美雲端業者。這五家的資本支出決定美光下一年的收入。北美四大雲端業者 2026 年的資本支出大幅上調，這是這輪週期最強勁的需求來源，也是唯一的需求來源。</p><p class='txt'>風險不在 2027 年。2027 年的量已經簽約，價格也已經確定。風險在 2028 年。如果 2027 年 AI 應用層的收入沒有跟上算力投入，雲端業者 2028 年的資本支出指引會往下修正，而美光的 FY2028 只有一半鎖定，另一半就取決於那次下修。李錄的判斷是：AI 的趨勢是真的，但資本支出的節奏從來不是線性的，2028 年出現一次 30% 的下修完全符合歷史規律。</p></div><div class="section"><div class="section-title">風險二：供給端的回應不需要技術突破</div><p class='txt'>很多人把供給風險想複雜了，以為要等長鑫存儲追上 HBM。不需要。三星只要把它的 DDR5 產能從別的地方挪回來，通用 DRAM 的價格就下來了，美光 86.7% 毛利率裡非 HBM 的那一半先受損，而美光的 DRAM 有八成是通用型。這種調整不需要技術進步，只需要一次資本配置決定。</p><p class='txt'>還有一層是地緣。美光的產能分布在台灣、日本、新加坡和美國的博伊西與紐約。台灣的封測產能、日本的廣島廠、新加坡的 NAND 廠，任何一處出問題都會直接影響出貨。同時它是美國晶片法案的主要受益者之一，這既是保護，也意味著它必須承擔政策要求的產能和投資義務。這些義務在經濟下行的時候會變成負擔。</p></div><div class="section"><div class="section-title">風險三：現金的去向與資本紀律</div><p class='txt'>1,226.4 億元現金及投資，47.4 億元總債務。這個結構給了管理層很大的自由度，自由度本身就是風險。記憶體產業的規律是，高點擴產的決策通常由最賺錢的那一年做出。美光 2018 年做過一次，結果是 2019 年淨利腰斬。</p><p class='txt'>李錄會看一個比率：資本支出除以營業現金流。現在是 29.7%（385.3 除以 1,295.1），健康。一旦這個數字在未來四個季度裡升到 45% 以上，說明管理層認定這一輪的持續時間比外界想的更長，而市場通常會在同一時間給這種認定打折扣。這個比率比任何一句管理層表態都可靠。</p></div><div class="summary-box"><h3>結論</h3><p class='txt'>十年維度上這條頻寬供給沒有爭議，爭議在份額和節奏。三個風險按機率排：雲廠 2028 年資本支出下修的概率最高，供給回歸的概率次之，技術路線顛覆的概率最低但影響最大。三個都不影響公司能不能活，都影響股價會不會腰斬。持有，不追高，就是用倉位對沖這三個不確定性。</p></div>
+</div>
+<div class="footer">美光科技 (MU) · 2026/12/25</div>
+</body>
+</html>

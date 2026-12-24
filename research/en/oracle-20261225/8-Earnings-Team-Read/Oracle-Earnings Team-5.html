@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synthesis of Views — Oracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh" data-lang="zh" href="/research/oracle-20261225/8-财报团队解读/甲骨文-观点合成.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/oracle-20261225/8-財報團隊解讀/甲骨文-財報團隊解讀-5.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en active" data-lang="en" href="/research/en/oracle-20261225/8-Earnings-Team-Read/Oracle-Earnings Team-5.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>Synthesis of Views — Oracle</h1>
+  <div class="subtitle">What four people saw in the same earnings report</div>
+  <div class="meta">Research date 2026/12/25 &nbsp;·&nbsp; Price $117.82 (-0.20%, December 23 close) &nbsp;·&nbsp; Market cap Approximately USD 370 billion (3.14 billion shares) &nbsp;·&nbsp; PE(TTM) Around 20x (forward around 13.3x)</div>
+</div>
+<div class="container">
+<a class="back" href="/research/en/oracle-20261225/00-Oracle-Research-Hub.html">← Back to the hub</a>
+<div class="summary-box"><h3>Core view</h3><p class='txt'>The four looked at different things and reached the same conclusion. Duan Yongping saw a business getting heavier, Buffett saw three statements each telling a different story, Munger saw every layer nudged in a flattering direction, and Li Lu saw policy rewrite RMB 45.9 billion of contracts in one stroke. Put in one sentence: this earnings report proves the orders are real, and proves the cash flow is genuinely negative.</p></div><table class="dt"><caption>Comparison of readings from four masters</caption><thead><tr><th>Readers</th><th>The one number that matters most</th><th>Conclusion</th></tr></thead><tbody><tr><td>Duan Yongping</td><td>Non-OCI businesses +0.7% YoY (rough estimate)</td><td>The old business is not growing, the new business consumes capital, and the valuation needs a new anchor</td></tr><tr><td>Buffett</td><td>Free cash flow -RMB 24.42 billion (single quarter)</td><td>Interest of RMB 8.88 billion exceeds dividends of RMB 6.28 billion; shareholders rank behind creditors</td></tr><tr><td>Munger</td><td>Adjusted EPS differs from GAAP by USD 0.46</td><td>Each layer is being shifted to look better, and depreciation has not yet kicked in</td></tr><tr><td>Li Lu</td><td>RPO down RMB 26 billion quarter on quarter, with a shortfall of at least RMB 45.9 billion</td><td>Policy can rewrite contracts overnight, and long-term risk is unpriced</td></tr></tbody></table><div class="note">All four analysts use a unified basis: the FY2027Q2 earnings report (December 14, 2026) and closing data as of December 23, 2026.</div><div class="section"><div class="section-title">Consensus 1: The growth is real</div><p class='txt'>All four acknowledge the orders are real. Revenue of RMB 22.09 billion came in above the consensus of RMB 770 million, OCI grew 146%, Q3 guidance of 36% to 40% was above the consensus of 35.8%, and RPO of RMB 638 billion was up RMB 115 billion year over year. These are not stories; they are contracts and already-recognized revenue.</p><p class='txt'>Nor does anyone think this business will collapse. The database segment has gone four decades undefeated, renewal rates are stable, and the non-OCI business, at RMB 12.05 billion, is the ballast.</p></div><div class="section"><div class="section-title">Consensus 2: The cost is real too</div><p class='txt'>Capex of RMB 30.83 billion, above the consensus of 52.6%; single-quarter free cash flow of -RMB 24.42 billion, TTM -RMB 43.17 billion; total debt of RMB 187.85 billion, net debt of RMB 153.12 billion, Debt/EBITDA 4.30x. The four read these four numbers differently but reach the same judgment: this is hard spending, not something that can be adjusted away through accounting definitions.</p><p class='txt'>The disagreement is only over timing. Duan Yongping thinks the business has become structurally heavier over the long term, Buffett thinks this debt will take a decade to repay, Munger thinks depreciation has not yet caught up, and Li Lu thinks policy risk is not priced in. All four are waiting, though their triggers for acting are not identical.</p></div><div class="section"><div class="section-title">Review the three trigger conditions from the previous round one by one</div><p class='txt'>The previous report set out three trigger conditions; this round addresses each in turn. Rating outlook revised to stable: no new public information supported this before the report date, so not checked. Free cash flow turning positive: -RMB 24.42 billion this quarter and -RMB 43.17 billion TTM, so not checked. Debt/EBITDA peaking and declining from 4.7x: 4.30x this quarter on a terminal basis, but net debt rose from RMB 132 billion at end-September to RMB 153.12 billion, so not checked. Zero out of three.</p><p class='txt'>The biggest disagreement in the synthesis is over the definition of "cheap." Those looking at PE say 20x, or 13.3x forward, is cheap; those looking at cash flow say free cash flow of -RMB 43.17 billion makes PE meaningless. This report sides with the latter, because for a company that is borrowing, the only valid valuation anchor is enterprise value and cash flow.</p></div><div class="section"><div class="section-title">Synthesis: one judgment, two conditions</div><p class='txt'>The combined judgment is to watch, not build a position. The rationale comes down to three lines: RMB 153.12 billion in net debt, negative free cash flow of RMB 24.42 billion in a single quarter, and 0.25-to-1 odds at USD 117.82.</p><p class='txt'>If either of two conditions is met, upgrade to a trial position, capped at 2%. Condition one: free cash flow improves for two consecutive quarters. Condition two: the price returns to USD 100 and the second-half FCF guidance is unchanged. One disqualifying condition: a downgrade to speculative grade means walking away outright.</p><p class='txt'>One issue none of the four could resolve: customer concentration. How much of the RMB 638 billion in RPO comes from a single customer is not disclosed by the company. All the analyses mention it; none of the models can quantify it. That gap can only be covered by a discount, and it is one reason this report assigns no premium in its valuation.</p></div><div class="summary-box"><h3>Conclusion</h3><p class='txt'>The four differ in their reasoning, not their action. Watch, do not build a position.</p></div>
+</div>
+<div class="footer">Oracle (ORCL) · 2026/12/25</div>
+</body>
+</html>

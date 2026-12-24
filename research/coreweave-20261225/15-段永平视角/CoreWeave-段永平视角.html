@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>段永平视角 — CoreWeave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans SC', -apple-system, sans-serif; background: #f5f8fc; color: #1a1a2e; line-height: 1.7; }
+.header { background: linear-gradient(135deg, #1A4B8C 0%, #1a3a6e 100%); color: #fff; padding: 3rem 2rem; text-align: center; position: relative; }
+.header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 0.5rem; }
+.header .subtitle { font-size: 1rem; opacity: 0.85; font-weight: 300; }
+.header .meta { margin-top: 1rem; font-size: 0.85rem; opacity: 0.7; }
+.lang-switch { position: absolute; top: 1rem; right: 1.2rem; display: flex; gap: 2px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22); border-radius: 14px; padding: 3px; }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; width: 92px; height: 26px; border-radius: 11px; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 12px; line-height: 1; white-space: nowrap; overflow: hidden; transition: background .2s ease, color .2s ease; }
+.lang-switch a.active { background: #fff; color: #1A4B8C; font-weight: 600; }
+.lang-switch .full { display: inline-grid; grid-template-columns: 0fr; transition: grid-template-columns .3s ease; margin-left: 2px; }
+.lang-switch a.active .full { grid-template-columns: 1fr; }
+.lang-switch .full > span { overflow: hidden; white-space: nowrap; }
+.container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section-title { font-size: 1.1rem; font-weight: 700; color: #1A4B8C; padding-bottom: 0.6rem; border-bottom: 2px solid #1A4B8C; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+h3.sub { font-size: 0.98rem; color: #1A4B8C; margin: 1.2rem 0 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: transform 0.2s ease, box-shadow 0.2s ease; text-decoration: none; color: inherit; display: flex; flex-direction: column; border: 1px solid #e8edf5; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(26,75,140,0.12); }
+.card .num { font-family: 'Instrument Sans', monospace; font-size: 0.75rem; color: #1A4B8C; font-weight: 600; margin-bottom: 0.3rem; }
+.card .name { font-size: 1.05rem; font-weight: 600; color: #1A4B8C; margin-bottom: 0.3rem; }
+.card .desc { font-size: 0.85rem; color: #666; line-height: 1.5; flex: 1; }
+.card .files { margin-top: 0.6rem; font-size: 0.75rem; color: #999; border-top: 1px solid #f0f0f0; padding-top: 0.5rem; }
+.summary-box { background: #fff; border-radius: 8px; padding: 1.5rem; border: 1px solid #e8edf5; margin-bottom: 2rem; }
+.summary-box h3 { color: #1A4B8C; margin-bottom: 0.8rem; font-size: 1rem; }
+.summary-box table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.summary-box td, .summary-box th { padding: 0.5rem; text-align: left; border-bottom: 1px solid #f0f0f0; }
+.summary-box th { color: #666; font-weight: 500; width: 30%; }
+.summary-box p { font-size: 0.9rem; line-height: 1.8; color: #333; }
+table.dt { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 0.6rem 0 1rem; background: #fff; }
+table.dt thead th { background: #1A4B8C; color: #fff; padding: 0.5rem; text-align: left; font-weight: 500; }
+table.dt td { padding: 0.5rem; border-bottom: 1px solid #e8ecf1; vertical-align: top; }
+table.dt tbody tr:nth-child(even) { background: #f8f9fb; }
+table.dt caption { caption-side: top; text-align: left; font-size: 0.85rem; color: #1A4B8C; font-weight: 600; padding: 0.4rem 0; }
+.note { font-size: 0.78rem; color: #888; margin: -0.4rem 0 1rem; }
+.txt { font-size: 0.9rem; line-height: 1.9; color: #333; margin-bottom: 0.9rem; }
+.txt ul { margin: 0 0 0.9rem 1.2rem; }
+.txt li { margin-bottom: 0.35rem; font-size: 0.9rem; color: #333; }
+.txt b, .summary-box p b { color: #1a1a2e; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+.badge-green { background: #e6f7e6; color: #1a7a1a; }
+.badge-yellow { background: #fff8e6; color: #9a7a1a; }
+.badge-red { background: #ffe6e6; color: #c00; }
+.badge-blue { background: #e6f0ff; color: #1a4b8c; }
+.footer { text-align: center; padding: 2rem; color: #999; font-size: 0.8rem; border-top: 1px solid #e8edf5; }
+.back { display: inline-block; margin-bottom: 1rem; color: #1A4B8C; text-decoration: none; font-size: 0.82rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="lang-switch"><a class="lang zh active" data-lang="zh" href="/research/coreweave-20261225/15-段永平视角/CoreWeave-段永平视角.html"><span>简</span><span class="full"><span>简体中文</span></span></a><a class="lang hant" data-lang="hant" href="/research/hant/coreweave-20261225/15-段永平視角/CoreWeave-段永平視角-1.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a><a class="lang en" data-lang="en" href="/research/en/coreweave-20261225/15-Duan-Yongping-View/CoreWeave-Duan Yongping-1.html"><span>EN</span><span class="full"><span>English</span></span></a></div>
+  <h1>段永平视角 — CoreWeave</h1>
+  <div class="subtitle">CoreWeave (CRWV) | 段永平视角</div>
+  <div class="meta">研究日期 2026/12/25 &nbsp;·&nbsp; 股价 $55.74（+6.64%，12/23 收盘） &nbsp;·&nbsp; 市值 约 310 亿美元（5.5613 亿股） &nbsp;·&nbsp; PE(TTM) —（GAAP 亏损，PE 无意义）</div>
+</div>
+<div class="container">
+<a class="back" href="/research/coreweave-20261225/00-CoreWeave研究报告总目录.html">← 返回总目录</a>
+<div class="summary-box"><h3>段永平会怎么问</h3><p class='txt'>用段永平的问法把这门生意重问一遍：生意好不好，十年后还在不在，看不看得懂，什么价格能买，最怕什么。他的答案通常很短，核心就一句：看不懂就不投。CoreWeave 的涨价他看得懂，662.2亿美元债务怎么还他看不懂，所以不给价格。他的标准只有一条，生意能不能自己持续产生现金，而这家公司的自由现金流是负 204.2亿美元。</p></div><div class="section"><div class="section-title">问：这门生意好吗？</div><p class='txt'>段：一半好，一半不好。好的那半是毛利率 67.7%，营收一年涨 168%，7 月全线涨价 25%，季末再涨 10%，老卡还能涨价卖，说明有人抢。能涨价的生意都是好生意的一部分。</p><p class='txt'>不好的那半是它赚的钱不归自己。毛利 24.78亿美元，经营利润 2.07亿，净亏 7.09亿美元。钱去哪了？利息。662.2亿美元债务，一年现金利息五十多亿。我常说生意模式要看「钱是怎么进来、怎么出去的」。它钱进来靠客户预付款，出去靠买卡买电，中间还得还利息。这不是我说的好生意。好生意的标准是：不太需要花钱，钱还一直进来。</p><p class='txt'>它刚好反着：要一直花钱，钱才进来。这种生意可以做，但只能做股东回报好的那种，比如早年的银行，用别人的钱赚钱。CoreWeave 用别人的钱，赚的钱先给别人，剩下的才留给股东。股东拿到的 ROE 是 -64.0%。这个数字说明一切。</p></div><div class="section"><div class="section-title">问：十年后它还在吗？</div><p class='txt'>段：十年后肯定有人需要算力，这个我不担心。但十年后这笔算力是谁的，我不知道。它的合同是四到五年，2027 年有 13 万张 GPU 到期，2028 年还有 17 万张。到期以后客户还续不续、按什么价续，这是决定它值多少钱的事，而我算不出来。</p><p class='txt'>有人说它跟电力公司一样，签了长期合同。电力公司的合同是二十年，客户是居民和企业，电不会过时。它的合同是四到五年，客户是微软、OpenAI、Meta，卡五年就换一代。这不是一回事。</p><p class='txt'>十年以后，如果客户自己建的机房更便宜，这个中间环节就会消失。如果算力真的像电一样便宜，那赚钱的是有电的人，不是有卡的人。我看不到十年后它的位置在哪儿。看不到，就不能说它十年后还在。</p></div><div class="section"><div class="section-title">问：你看得懂吗？</div><p class='txt'>段：我看得懂它的定价，看不懂它的账。定价这块很清楚：1.7GW 活跃电力，4.6GW 签约电力，2027 年前基本卖完，短期合同每兆瓦 4,000 万美元，长期 2,000 万到 2,500 万。供不应求就涨价，这个逻辑简单。</p><p class='txt'>账这块就麻烦了。662.2亿美元债务，本金 356亿、租赁 163亿，还有可转债、可转换债、预付款、DDTL、OEM 融资。五种钱叠在一起，利率不一样、期限不一样、抵押不一样。我问自己一句：如果明天银行不借钱给它，它能撑几个月？我算不出来。算不出来就是看不懂。</p><p class='txt'>我看不懂的公司，我一般也不会说它坏，只是不买。看不懂的东西，涨十倍也跟我没关系。这不是谦虚，是省事。</p></div><div class="section"><div class="section-title">问：什么价格可以买？</div><p class='txt'>段：我给不出价格，因为我算不出它值多少钱。硬要给个说法，就等它不用融资也能活的那个季度，拿那个季度的自由现金流算。现在的自由现金流是 -204.2亿美元，没法算。</p><p class='txt'>有人说 48 美元是中性价。我们给的三情景是 18、48、90 美元，概率加权 45.9 美元。现在 55.74 美元，比中性价高 16%。这个价格我肯定不买，跌到 30 美元以下我也不会买，因为跌下去的原因通常不是价格，是生意。真到了 30 美元，大概率是它出了什么事。出事的时候我要看那件事是不是可逆的。</p><p class='txt'>我买公司喜欢等它「自己产生现金」的时候，那时候便宜不便宜都好说。靠融资活着的公司，便宜也没用，因为你不知道下一次融资是什么条件。</p></div><div class="section"><div class="section-title">问：最怕的是什么？</div><p class='txt'>段：最怕客户不续。微软 2025 年占它营收 67%，前三家占 72%。它自己说 2027 年有 13 万张 GPU 到期，2028 年 17 万张。这批卡到期，客户换新的、换别人、或者自己建，都是理性选择。只要有一家大客户把份额挪走，它的收入、抵押品、融资成本三样一起动。</p><p class='txt'>第二怕的是它自己。四年里面它一直在扩产，债务从 88 亿扩到 662.2 亿，股本一年增 45.7%。要在这条路上不出错，管理层得每次都对，而且市场得每次都配合。做生意不能靠这个。</p><p class='txt'>我不太怕它死，我怕它活着但一直缺钱。这种公司最耗人，也最耗股东。</p></div><div class="section"><div class="section-title">问：那你为什么不看空它？</div><p class='txt'>段：我不做空，也没这个本事。生意本身是真的，需求是真的，涨价是真的，2027 年前卖完也是真的。这样一个公司，股价从 138 美元跌到 39 美元，再从 39 美元涨到 55 美元，都不奇怪。看空的人赚的是别人的情绪，我赚不到那个钱。</p><p class='txt'>我能做的只有两件事：不买，和把这个逻辑写下来。以后它涨到 90 美元，我也不眼红，因为我知道那 8.6 倍 EV/营收里，有多少是 2028 年的承诺。以后它跌到 18 美元，我也不抄底，因为我知道那 5.6 倍里，有多少是 662.2 亿美元的债。</p><p class='txt'>我们这一行，最重要的不是抓住每一个机会，是不要犯错。CoreWeave 这种机会，看懂了再抓，看不懂就放着。放着也不亏。</p></div><div class="summary-box"><h3>结论</h3><p class='txt'>段永平的六个答案：生意一半好，十年看不清，账看不懂，价格给不出，最怕客户不续，也不看空。落到操作就是一句：不买，0% 仓位，评级回避。不买，也不做空，观察名单里留着。</p></div>
+</div>
+<div class="footer">CoreWeave (CRWV) · 2026/12/25</div>
+</body>
+</html>
