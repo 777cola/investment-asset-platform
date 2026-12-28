@@ -17,6 +17,8 @@ interface LoginPageProps {
   t: (key: I18nKey, params?: Record<string, string | number>) => string;
   bootStatus: SiteBootStatus;
   loading: boolean;
+  errorMessage?: string | null;
+  onClearError?: () => void;
   onLogin: (role: 'investor' | 'admin', identifier: string, password: string) => Promise<void>;
   onEnterDemo: () => Promise<void>;
 }
@@ -25,6 +27,8 @@ export function LoginPage({
   t,
   bootStatus,
   loading,
+  errorMessage,
+  onClearError,
   onLogin,
   onEnterDemo,
 }: LoginPageProps) {
@@ -37,6 +41,7 @@ export function LoginPage({
     setRole(next);
     setIdentifier('');
     setPassword('');
+    onClearError?.();
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -158,7 +163,10 @@ export function LoginPage({
                     className="kh-input h-11"
                     style={{ paddingLeft: '40px' }}
                     value={identifier}
-                    onChange={(e) => setIdentifier(e.target.value)}
+                    onChange={(e) => {
+                      setIdentifier(e.target.value);
+                      if (errorMessage) onClearError?.();
+                    }}
                     placeholder={
                       role === 'investor' ? t('namePlaceholder') : t('adminPlaceholder')
                     }
@@ -181,7 +189,10 @@ export function LoginPage({
                     className="kh-input h-11"
                     style={{ paddingLeft: '40px', paddingRight: '40px' }}
                     value={password}
-                    onChange={(e) => setPassword(e.target.value)}
+                    onChange={(e) => {
+                      setPassword(e.target.value);
+                      if (errorMessage) onClearError?.();
+                    }}
                     placeholder={t('passwordPlaceholder')}
                     autoComplete="current-password"
                     required
@@ -196,6 +207,20 @@ export function LoginPage({
                   </button>
                 </div>
               </div>
+
+              {errorMessage && (
+                <div
+                  role="alert"
+                  className="kh-squircle rounded-[10px] border px-3.5 py-2.5 text-xs font-medium leading-relaxed"
+                  style={{
+                    background: 'var(--down-bg)',
+                    borderColor: 'var(--down-border)',
+                    color: 'var(--down)',
+                  }}
+                >
+                  {errorMessage}
+                </div>
+              )}
 
               {/* 主操作按钮：哑光炭黑（浅色）/ 象牙白（深色），沉稳有质感 */}
               <button

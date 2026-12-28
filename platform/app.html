@@ -13,14 +13,28 @@
     <script>
       (function () {
         try {
+          var host = window.location.hostname || '';
+          var isLocal =
+            host === 'localhost' ||
+            host === '127.0.0.1' ||
+            host === '0.0.0.0' ||
+            host.endsWith('.local') ||
+            /^192\.168\./.test(host) ||
+            /^10\./.test(host);
+          if (window.location.protocol === 'http:' && host && !isLocal) {
+            window.location.replace(
+              'https://' +
+                window.location.host +
+                window.location.pathname +
+                window.location.search +
+                window.location.hash
+            );
+            return;
+          }
           var savedTheme = localStorage.getItem('cj-theme') || 'light';
           document.documentElement.setAttribute('data-theme', savedTheme === 'dark' ? 'dark' : 'light');
-          var urlLang = new URLSearchParams(window.location.search).get('lang');
-          if (urlLang === 'zh' || urlLang === 'zh-hant' || urlLang === 'en') {
-            localStorage.setItem('cj-lang', urlLang);
-          }
-          var lang = localStorage.getItem('cj-lang') || 'zh';
-          document.documentElement.lang = lang === 'zh-hant' ? 'zh-TW' : lang === 'en' ? 'en' : 'zh-CN';
+          localStorage.setItem('cj-lang', 'zh');
+          document.documentElement.lang = 'zh-CN';
         } catch (_) {}
       })();
     </script>

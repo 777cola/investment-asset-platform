@@ -301,9 +301,9 @@ export async function authenticateUser(params: {
     }
   }
 
-  // 2) 过渡兼容：优先拉取远端最新 data/latest.json 校验凭据（避免旧本地草稿锁死已更新的新密码/新别名）
+  // 2) 过渡兼容：直接拉取远端最新 data/latest.json 校验凭据（不依赖前置 HEAD 探测结果，避免首屏竞态或 HEAD 被中止导致无法登录）
   let remoteData: PlatformDataV2 | null = null;
-  if (bootStatus.hasLegacyPlaintext) {
+  if (!bootStatus.hasVaultManifest || bootStatus.hasLegacyPlaintext) {
     const raw = await fetchJsonSafe('./data/latest.json');
     if (raw && typeof raw === 'object') {
       remoteData = upgradeLegacyToV2(raw as Record<string, unknown>);
@@ -512,7 +512,7 @@ export async function restoreTabSession(bootStatus: SiteBootStatus): Promise<{
     // 3) 过渡兼容模式：每次刷新强制无缓存拉取最新 data/latest.json 并复核口令哈希
     if (auth.mode === 'transition' && auth.identifier && auth.passwordHash) {
       let remoteData: PlatformDataV2 | null = null;
-      if (bootStatus.hasLegacyPlaintext) {
+      if (!bootStatus.hasVaultManifest || bootStatus.hasLegacyPlaintext) {
         const raw = await fetchJsonSafe('./data/latest.json');
         if (raw && typeof raw === 'object') {
           remoteData = upgradeLegacyToV2(raw as Record<string, unknown>);

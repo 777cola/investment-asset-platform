@@ -1,7 +1,22 @@
 import { describe, expect, it } from 'vitest';
-import { createOrRewrapVaultEnrollment } from './crypto';
+import { createOrRewrapVaultEnrollment, sha256FallbackHex, sha256Hex } from './crypto';
 import { buildVaultReleaseBundle, unlockVaultFromManifest } from './vault';
 import type { PlatformDataV2 } from './schema';
+
+describe('SHA-256 fallback parity (HTTP safe)', () => {
+  it('matches Web Crypto SHA-256 bit-for-bit across ASCII, UTF-8 Chinese, and empty input', async () => {
+    const cases = ['', '123456', 'Admin#2026!', '戚俊皓-布偶7-恺皓资本', 'a'.repeat(200)];
+    for (const s of cases) {
+      const nativeHash = await sha256Hex(s);
+      const fallbackHash = sha256FallbackHex(s);
+      expect(fallbackHash).toBe(nativeHash);
+    }
+    // RFC / FIPS known test vector for "abc"
+    expect(sha256FallbackHex('abc')).toBe(
+      'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad'
+    );
+  });
+});
 
 describe('PBKDF2 + AES-GCM Hybrid Envelope Vault', () => {
   it('isolates investor slices, hides plaintext names in manifest, and allows admin re-encryption without investor passwords', async () => {

@@ -77,6 +77,7 @@ export function App() {
     platformName: '恺皓资本资产平台',
   });
   const [loading, setLoading] = useState(false);
+  const [loginError, setLoginError] = useState<string | null>(null);
   const [restoringSession, setRestoringSession] = useState<boolean>(() =>
     Boolean(loadTabSessionMeta())
   );
@@ -165,6 +166,7 @@ export function App() {
   const handleLogin = useCallback(
     async (role: 'investor' | 'admin', identifier: string, password: string) => {
       setLoading(true);
+      setLoginError(null);
       try {
         const res = await authenticateUser({
           role,
@@ -173,13 +175,14 @@ export function App() {
           bootStatus,
         });
         if (!res.ok) {
-          if (res.reason === 'locked') {
-            showFlash(t('loginLocked', { n: res.minutesLeft ?? 5 }), 'error');
-          } else if (res.reason === 'no-data') {
-            showFlash(t('loginNoData'), 'error');
-          } else {
-            showFlash(t('loginFailed', { n: res.remaining ?? 0 }), 'error');
-          }
+          const msg =
+            res.reason === 'locked'
+              ? t('loginLocked', { n: res.minutesLeft ?? 5 })
+              : res.reason === 'no-data'
+                ? t('loginNoData')
+                : t('loginFailed', { n: res.remaining ?? 0 });
+          setLoginError(msg);
+          showFlash(msg, 'error');
           return;
         }
         setSession(res.session);
@@ -196,6 +199,13 @@ export function App() {
           window.location.hash = '#/investor/overview';
         }
         showFlash(t('loginSuccess'), 'success');
+      } catch (err) {
+        const msg =
+          err instanceof Error && err.message
+            ? `登录校验失败：${err.message}`
+            : '登录校验异常，请刷新页面或使用 HTTPS 访问后重试';
+        setLoginError(msg);
+        showFlash(msg, 'error');
       } finally {
         setLoading(false);
       }
@@ -205,9 +215,11 @@ export function App() {
 
   const handleEnterDemo = useCallback(async () => {
     setLoading(true);
+    setLoginError(null);
     try {
       const slice = await loadDemoSlice();
       if (!slice) {
+        setLoginError(t('loginNoData'));
         showFlash(t('loginNoData'), 'error');
         return;
       }
@@ -225,6 +237,13 @@ export function App() {
       setInvestorSlice(slice);
       setActiveTab('overview');
       window.location.hash = '#/investor/overview';
+    } catch (err) {
+      const msg =
+        err instanceof Error && err.message
+          ? `进入演示账户失败：${err.message}`
+          : '进入演示账户失败，请稍后重试';
+      setLoginError(msg);
+      showFlash(msg, 'error');
     } finally {
       setLoading(false);
     }
@@ -409,6 +428,8 @@ export function App() {
           t={t}
           bootStatus={bootStatus}
           loading={loading}
+          errorMessage={loginError}
+          onClearError={() => setLoginError(null)}
           onLogin={handleLogin}
           onEnterDemo={handleEnterDemo}
         />
