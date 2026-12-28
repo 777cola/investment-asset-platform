@@ -1,0 +1,2230 @@
+import { useMemo, useState } from 'react';
+import {
+  ArrowLeft,
+  ArrowUpRight,
+  Calendar,
+  Printer,
+  ShieldCheck,
+} from 'lucide-react';
+import type { EChartsCoreOption } from 'echarts/core';
+import { EChartBox, getChartPalette } from '../../components/EChartBox';
+import { PremiumNavChart, type NavChartPoint } from '../../components/PremiumNavChart';
+import { StrategyTransitionFlow } from '../../components/StrategyTransitionFlow';
+import { FixedIncomeVisualCard } from '../../components/FixedIncomeVisualCard';
+import { CapitalJourneyCard } from '../../components/CapitalJourneyCard';
+import { ProductDetailView } from '../../components/ProductDetailView';
+import { NineGridMatrix } from './NineGridMatrix';
+import {
+  NavComparisonCard,
+  alignBenchmarkValue,
+  resolveProductBenchmark,
+} from './NavComparisonCard';
+import {
+  computeInvestorAnalytics,
+  computeProductAnalytics,
+  computeProductStageBreakdown,
+  fmtCurrency,
+  fmtCurrencyCompact,
+  fmtCurrencyExact,
+  fmtNav,
+  fmtPct,
+  fmtShares,
+  fmtSignedPct,
+  todayIso,
+  type ProductStageBreakdown,
+} from '../../core/finance';
+import { resolveInvestorRole, type InvestorSliceV2 } from '../../core/schema';
+import type { I18nKey, Lang } from '../../i18n/dict';
+
+export type InvestorTab = 'overview' | 'positions' | 'interest' | 'notices';
+
+interface InvestorPortalProps {
+  slice: InvestorSliceV2;
+  activeTab: InvestorTab;
+  theme: 'light' | 'dark';
+  lang: Lang;
+  t: (key: I18nKey, params?: Record<string, string | number>) => string;
+  isAdminPreview?: boolean;
+  onReturnToAdmin?: () => void;
+  onWipNotice?: (featureLabel: string) => void;
+}
+
+export function InvestorPortal({
+  slice,
+  activeTab,
+  theme,
+  lang,
+  t,
+  isAdminPreview,
+  onReturnToAdmin,
+  onWipNotice,
+}: InvestorPortalProps) {
+  const {
+    investor,
+    products,
+    interestRecords,
+    profitRecords,
+    commissionRecords = [],
+    benchmarks,
+    snapshotDate,
+  } = slice;
+  const isDemo = investor.demo;
+  const [posPhaseFilters, setPosPhaseFilters] = useState<Record<string, string>>({});
+  const [posChartLayout, setPosChartLayout] = useState<'focus' | 'grid'>('focus');
+  const [focusedPosId, setFocusedPosId] = useState<string>('');
+  const [inspectProductId, setInspectProductId] = useState<string | null>(null);
+
+  const analytics = useMemo(
+    () =>
+      computeInvestorAnalytics(
+        investor,
+        products,
+        interestRecords,
+        profitRecords,
+        isDemo ? investor.lastReview || snapshotDate : snapshotDate
+      ),
+    [investor, products, interestRecords, profitRecords, snapshotDate, isDemo]
+  );
+
+  const productAnalyticsMap = useMemo(() => {
+    const m = new Map<string, ReturnType<typeof computeProductAnalytics>>();
+    for (const p of products) {
+      m.set(p.id, computeProductAnalytics(p, profitRecords));
+    }
+    return m;
+  }, [products, profitRecords]);
+
+  // 拆解各运行策略的「当期在途 + 当期已落袋」与「前序阶段本金回撤 + 中途分红 + 全周期加总」
+  const productBreakdownMap = useMemo(() => {
+    const m = new Map<string, ProductStageBreakdown>();
+    for (const p of products) {
+      const pa = productAnalyticsMap.get(p.id);
+      if (!pa || pa.isClosed || pa.isWindingDown) continue;
+      m.set(p.id, computeProductStageBreakdown(p, pa, profitRecords, commissionRecords, 1));
+    }
+    return m;
+  }, [products, productAnalyticsMap, profitRecords, commissionRecords]);
+
+  // 按投资人在该策略当期本金中的归属比例缩放阶段明细（妈妈与总览均为 100% 持有中信阶段三）
+  const investorBreakdownFor = (pos: {
+    productId: string;
+    costBasis: number;
+  }): ProductStageBreakdown | null => {
+    const prod = products.find((p) => p.id === pos.productId);
+    const pa = productAnalyticsMap.get(pos.productId);
+    if (!prod || !pa || pa.isClosed || pa.isWindingDown) return null;
+    const isAgg = resolveInvestorRole(investor) === 'aggregate';
+    const ratio =
+      isAgg || pa.currentPhaseInvested <= 0
+        ? 1
+        : Math.min(1, pos.costBasis / pa.currentPhaseInvested);
+    if (Math.abs(ratio - 1) < 1e-4) {
+      return productBreakdownMap.get(pos.productId) || null;
+    }
+    return computeProductStageBreakdown(prod, pa, profitRecords, commissionRecords, ratio);
+  };
+
+  const investorStageRetainedFor = (pos: { productId: string; costBasis: number }) =>
+    investorBreakdownFor(pos)?.currentRetained ?? 0;
+
+  const allocationSlices = useMemo(() => {
+    const pal = getChartPalette(theme);
+    const activeNonZero = analytics.activePositions.filter((pos) => pos.marketValue > 0);
+    const total = activeNonZero.reduce((sum, p) => sum + p.marketValue, 0);
+    return activeNonZero.map((pos, idx) => ({
+      id: pos.productId,
+      name: pos.platform ? `${pos.platform} · ${pos.productName}` : pos.productName,
+      value: Math.round(pos.marketValue),
+      pct: total > 0 ? (pos.marketValue / total) * 100 : 0,
+      color: pal.series[idx % pal.series.length],
+    }));
+  }, [analytics.activePositions, theme]);
+
+  const allocationOption: EChartsCoreOption = useMemo(() => {
+    const pal = getChartPalette(theme);
+    return {
+      backgroundColor: 'transparent',
+      tooltip: {
+        trigger: 'item',
+        backgroundColor: pal.tooltipBg,
+        borderColor: pal.tooltipBorder,
+        borderWidth: 1,
+        padding: [8, 12],
+        extraCssText: 'border-radius: 10px; box-shadow: 0 8px 24px rgba(15,23,42,0.12);',
+        textStyle: { color: pal.textStrong, fontSize: 12 },
+        formatter: (p: { name: string; value: number; percent: number }) =>
+          `${p.name}<br/><strong style="font-family:DM Mono,monospace">${fmtCurrency(p.value)}</strong> (${p.percent}%)`,
+      },
+      series: [
+        {
+          type: 'pie',
+          radius: ['58%', '78%'],
+          center: ['50%', '50%'],
+          itemStyle: {
+            borderRadius: 5,
+            borderWidth: 2,
+            borderColor: pal.surface,
+          },
+          label: { show: false },
+          data: allocationSlices.map((s) => ({
+            name: s.name,
+            value: s.value,
+            itemStyle: { color: s.color },
+          })),
+        },
+      ],
+    };
+  }, [allocationSlices, theme]);
+
+  const interestChartOption: EChartsCoreOption = useMemo(() => {
+    const pal = getChartPalette(theme);
+    const sorted = [...interestRecords].sort((a, b) => a.date.localeCompare(b.date));
+    let running = 0;
+    const dates: string[] = [];
+    const single: number[] = [];
+    const cum: number[] = [];
+    for (const r of sorted) {
+      running += r.amount;
+      dates.push(r.date);
+      single.push(r.amount);
+      cum.push(running);
+    }
+    return {
+      backgroundColor: 'transparent',
+      tooltip: {
+        trigger: 'axis',
+        backgroundColor: pal.tooltipBg,
+        borderColor: pal.tooltipBorder,
+        borderWidth: 1,
+        padding: [8, 12],
+        extraCssText: 'border-radius: 10px; box-shadow: 0 8px 24px rgba(15,23,42,0.12);',
+        textStyle: { color: pal.textStrong, fontFamily: 'DM Mono, monospace', fontSize: 12 },
+      },
+      legend: { bottom: 0, textStyle: { color: pal.text, fontSize: 11 } },
+      grid: { left: 58, right: 16, top: 18, bottom: 38 },
+      xAxis: {
+        type: 'category',
+        data: dates,
+        axisLine: { lineStyle: { color: pal.axisLine } },
+        axisTick: { show: false },
+        axisLabel: { color: pal.text, fontFamily: 'DM Mono, monospace', fontSize: 10.5 },
+      },
+      yAxis: {
+        type: 'value',
+        splitLine: { lineStyle: { color: pal.gridLine, type: 'dashed' } },
+        axisLabel: {
+          color: pal.text,
+          fontFamily: 'DM Mono, monospace',
+          fontSize: 10.5,
+          formatter: (v: number) => `¥${(v / 1000).toFixed(0)}k`,
+        },
+      },
+      series: [
+        {
+          name: t('paidInterest'),
+          type: 'line',
+          data: cum,
+          smooth: 0.25,
+          lineStyle: { width: 2.3, color: pal.brand },
+          itemStyle: { color: pal.brand },
+          areaStyle: { color: theme === 'dark' ? 'rgba(91,147,245,0.12)' : 'rgba(26,75,140,0.08)' },
+        },
+        {
+          name: t('amount'),
+          type: 'bar',
+          barMaxWidth: 20,
+          data: single,
+          itemStyle: { color: pal.up, opacity: 0.72, borderRadius: [4, 4, 0, 0] },
+        },
+      ],
+    };
+  }, [interestRecords, t, theme]);
+
+  const catLabel = (cat: string) => {
+    const map: Record<string, I18nKey> = {
+      equity: 'catEquity',
+      fund: 'catFund',
+      futures: 'catFutures',
+      bond: 'catBond',
+      commodity: 'catCommodity',
+      reit: 'catReit',
+      cash: 'catCash',
+      other: 'catOther',
+    };
+    return t(map[cat] || 'catOther');
+  };
+
+  const statusMeta = (status: string) => {
+    if (status === 'closed') {
+      return { label: t('statusClosed'), color: 'var(--down)' };
+    }
+    if (status === 'winding_down') {
+      return { label: t('statusWindingDown'), color: 'var(--warn)' };
+    }
+    return { label: t('statusActive'), color: 'var(--up)' };
+  };
+
+  const effectiveAsOf = isDemo ? investor.lastReview || snapshotDate : snapshotDate;
+  const isProtected = analytics.isPrincipalProtected && investor.fixedRate != null;
+
+  const runningPositions = useMemo(
+    () =>
+      isDemo
+        ? analytics.activePositions
+        : analytics.activePositions.filter((pos) => pos.status !== 'winding_down'),
+    [analytics.activePositions, isDemo]
+  );
+
+  const archivedPositions = useMemo(
+    () =>
+      isDemo
+        ? analytics.closedPositions
+        : [
+            ...analytics.closedPositions,
+            ...analytics.activePositions.filter((pos) => pos.status === 'winding_down'),
+          ],
+    [analytics.activePositions, analytics.closedPositions, isDemo]
+  );
+
+  const chartablePositions = useMemo(
+    () =>
+      [...runningPositions, ...archivedPositions].filter((pos) => {
+        const pa = productAnalyticsMap.get(pos.productId);
+        return Boolean(pa && pa.navSeries.length > 0);
+      }),
+    [runningPositions, archivedPositions, productAnalyticsMap]
+  );
+
+  const activeFocusedPos =
+    chartablePositions.find((p) => p.productId === focusedPosId) || chartablePositions[0] || null;
+
+  const renderAllocationAndPositions = () => {
+    const runningCostTotal = runningPositions.reduce((s, p) => s + p.costBasis, 0);
+    const runningValTotal = runningPositions.reduce((s, p) => s + p.marketValue, 0);
+    const archivedTailTotal = archivedPositions.reduce((s, p) => s + p.marketValue, 0);
+
+    // 若底层实盘策略有阶段投入（总览/实盘视角），同步计算各策略当前新阶段对应投入（中信阶段三 43万、中泰第二阶段 84.3万、股票 0）
+    const isAggregate = resolveInvestorRole(investor) === 'aggregate';
+    const currentStageDisplayCost = (pos: (typeof runningPositions)[number]) => {
+      const pa = productAnalyticsMap.get(pos.productId);
+      if (isAggregate && pa) return pa.currentPhaseInvested;
+      return pos.costBasis;
+    };
+    const stageCostTotal = runningPositions.reduce(
+      (s, p) => s + currentStageDisplayCost(p),
+      0
+    );
+    const stageRetainedTotal = runningPositions.reduce(
+      (s, p) => s + investorStageRetainedFor(p),
+      0
+    );
+    const stageTotalPnl = runningValTotal + stageRetainedTotal - (isAggregate ? stageCostTotal : runningCostTotal);
+    const stageCostBase = isAggregate ? stageCostTotal : runningCostTotal;
+    const stageTotalRet = stageCostBase > 0 ? stageTotalPnl / stageCostBase : 0;
+
+    // 整理前序历史阶段结转记录（如中信期货阶段一/二：150万回落至43万，同时体现中途已落袋净分红 ¥206,664）
+    const priorPhaseBreakdowns = runningPositions
+      .map((pos) => ({ pos, bd: investorBreakdownFor(pos) }))
+      .filter(
+        (item): item is { pos: (typeof runningPositions)[number]; bd: ProductStageBreakdown } =>
+          Boolean(item.bd && item.bd.hasPriorPhaseHistory)
+      );
+
+    return (
+      <div className="grid grid-cols-1 gap-6 xl:grid-cols-[0.64fr_1.56fr] items-stretch">
+        {/* 左：资产配置分布（环形图 + 占比清单） */}
+        <section className="kh-card p-5 sm:p-6 flex flex-col justify-between">
+          <div>
+            <h2 className="kh-section-title">{t('allocationChartTitle')}</h2>
+            <p className="kh-section-sub">{t('allocationChartSub')}</p>
+          </div>
+          {allocationSlices.length > 0 ? (
+            <>
+              <div className="my-2">
+                <EChartBox option={allocationOption} height={192} />
+              </div>
+              <div className="flex flex-col divide-y divide-[var(--border-subtle)] border-t border-[var(--border-subtle)] pt-2">
+                {allocationSlices.map((s) => (
+                  <div key={s.id} className="flex items-center justify-between gap-2 py-2 text-xs">
+                    <span className="flex items-center gap-2 min-w-0">
+                      <span
+                        className="h-2.5 w-2.5 rounded-full shrink-0"
+                        style={{ background: s.color }}
+                      />
+                      <span className="truncate font-medium text-[var(--text-secondary)]">
+                        {s.name}
+                      </span>
+                    </span>
+                    <span className="num shrink-0 font-semibold text-[var(--text-primary)]">
+                      {fmtCurrencyCompact(s.value, lang)}
+                      <span className="ml-2 text-[var(--text-tertiary)] font-normal">
+                        {s.pct.toFixed(1)}%
+                      </span>
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </>
+          ) : (
+            <div className="py-12 text-center text-sm text-[var(--text-tertiary)]">
+              {t('noData')}
+            </div>
+          )}
+        </section>
+
+        {/* 右：持仓份额明细（左侧 1 列策略名 + 右侧上下双分支展示「在途现值 / 当期落袋」与淡色加总，历史阶段归档单列下方） */}
+        <section className="kh-card p-5 sm:p-6 flex flex-col justify-between gap-5">
+          <div>
+            <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+              <div>
+                <div className="flex items-center gap-2">
+                  <span className="h-2 w-2 rounded-full bg-[var(--brand)]" />
+                  <h2 className="kh-section-title">
+                    {t('positionsTableTitle')} · 当前新阶段主力
+                  </h2>
+                </div>
+                <p className="kh-section-sub">
+                  在途账户与当期已落袋利润分列呈现，淡色小字标注当期及全周期加总（历史退出与前序阶段单列下方）
+                </p>
+              </div>
+              {runningPositions.length > 0 && (
+                <span className="num text-xs text-[var(--text-tertiary)]">
+                  在途估值{' '}
+                  <strong className="text-[var(--text-primary)]">
+                    {fmtCurrencyCompact(runningValTotal, lang)}
+                  </strong>
+                  {stageRetainedTotal > 0 && (
+                    <span className="ml-2 text-[var(--up)]">
+                      · 当期落袋 +{fmtCurrencyCompact(stageRetainedTotal, lang)}
+                    </span>
+                  )}
+                </span>
+              )}
+            </div>
+
+            {runningPositions.length > 0 ? (
+              <div className="kh-squircle overflow-hidden rounded-[12px] border border-[var(--border)] bg-[var(--surface)]">
+                {/* 桌面端列头 */}
+                <div className="hidden md:grid md:grid-cols-[minmax(175px,0.92fr)_2.4fr] border-b border-[var(--border)] bg-[var(--surface-2)] text-[0.7rem] font-semibold text-[var(--text-tertiary)]">
+                  <div className="px-4 py-2.5 border-r border-[var(--border-subtle)]">
+                    策略 / 当前阶段
+                  </div>
+                  <div className="grid grid-cols-[88px_1fr_1fr_1.15fr] items-center gap-3 pl-6 pr-4 py-2.5">
+                    <span>分支口径</span>
+                    <span className="text-right">
+                      {isAggregate ? '当期投入' : t('costBasis')} / 明细
+                    </span>
+                    <span className="text-right">当前估值 / 已落袋</span>
+                    <span className="text-right">变动 · 净值与回撤</span>
+                  </div>
+                </div>
+
+                <div className="divide-y divide-[var(--border)]">
+                  {runningPositions.map((pos) => {
+                    const pa = productAnalyticsMap.get(pos.productId);
+                    const bd = investorBreakdownFor(pos);
+                    const costShown = currentStageDisplayCost(pos);
+                    const curNav = pa?.currentPhaseUnitNav ?? pos.latestUnitNav;
+                    const curRet = pa?.currentPhaseReturn ?? pos.returnRate;
+                    const curMdd = pa?.currentPhaseMaxDrawdown ?? 0;
+                    const phaseText = pa?.currentPhase?.label || pos.platform;
+                    const retained = bd?.currentRetained ?? 0;
+                    const directDiff = pos.marketValue - costShown;
+                    const directRet = costShown > 0 ? directDiff / costShown : curRet;
+                    const combinedVal = pos.marketValue + retained;
+                    const combinedPnl = directDiff + retained;
+                    const combinedRet = costShown > 0 ? combinedPnl / costShown : curRet;
+                    const hasDualBranch = retained > 0;
+
+                    return (
+                      <div
+                        key={pos.productId}
+                        className="grid grid-cols-1 md:grid-cols-[minmax(175px,0.92fr)_2.4fr]"
+                      >
+                        {/* 左侧单列：策略名称与运行阶段 */}
+                        <div className="flex flex-col justify-center gap-1 px-4 py-3.5 md:border-r md:border-[var(--border-subtle)] bg-[var(--surface-2)]/35">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="font-semibold text-[0.84rem] text-[var(--text-primary)] leading-snug">
+                              {pos.platform} · {pos.productName}
+                            </span>
+                            <span className="kh-status-dot text-[var(--up)]">
+                              {t('statusActive')}
+                            </span>
+                          </div>
+                          <div className="text-[0.72rem] leading-snug text-[var(--text-tertiary)]">
+                            {phaseText}
+                          </div>
+                        </div>
+
+                        {/* 右侧：有落袋收益时拆为上下两分支 + 底部淡色加总，无落袋收益时保持单行对齐 */}
+                        <div className="flex flex-col justify-center">
+                          {hasDualBranch && bd ? (
+                            <>
+                              <div className="kh-branch-list">
+                                {/* 上分支：当前阶段在途成本与最新估值 */}
+                                <div className="kh-branch-item">
+                                  <div className="grid grid-cols-2 sm:grid-cols-[88px_1fr_1fr_1.15fr] items-center gap-x-3 gap-y-1.5 py-3 pr-4">
+                                    <div className="flex items-center gap-1.5">
+                                      <span className="h-1.5 w-1.5 rounded-full bg-[var(--brand)] shrink-0" />
+                                      <span className="text-xs font-semibold text-[var(--text-primary)]">
+                                        账户在途
+                                      </span>
+                                    </div>
+                                    <div className="num text-right">
+                                      <div className="text-[0.65rem] text-[var(--text-tertiary)] md:hidden">
+                                        {isAggregate ? '当期投入' : t('costBasis')}
+                                      </div>
+                                      <div className="text-[0.82rem] font-medium text-[var(--text-secondary)]">
+                                        {fmtCurrency(costShown)}
+                                      </div>
+                                      <div className="text-[0.66rem] text-[var(--text-tertiary)]">
+                                        期初成本
+                                      </div>
+                                    </div>
+                                    <div className="num text-right">
+                                      <div className="text-[0.65rem] text-[var(--text-tertiary)] md:hidden">
+                                        当前估值
+                                      </div>
+                                      <div className="text-[0.86rem] font-bold text-[var(--text-primary)]">
+                                        {fmtCurrency(pos.marketValue)}
+                                      </div>
+                                      <div className="text-[0.66rem] text-[var(--text-tertiary)]">
+                                        账户现值
+                                      </div>
+                                    </div>
+                                    <div className="num text-right">
+                                      <div
+                                        className="text-xs font-semibold"
+                                        style={{
+                                          color: directDiff >= 0 ? 'var(--up)' : 'var(--down)',
+                                        }}
+                                      >
+                                        {directDiff >= 0 ? '+' : ''}
+                                        {fmtCurrency(directDiff)} ({fmtSignedPct(directRet)})
+                                      </div>
+                                      <div className="text-[0.68rem] text-[var(--text-tertiary)]">
+                                        净值 {fmtNav(curNav)} · 回撤 -{fmtPct(curMdd)}
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+
+                                {/* 下分支：当期已落袋净留存利润 */}
+                                <div className="kh-branch-item border-t border-dashed border-[var(--border-subtle)]">
+                                  <div className="grid grid-cols-2 sm:grid-cols-[88px_1fr_1fr_1.15fr] items-center gap-x-3 gap-y-1.5 py-2.5 pr-4">
+                                    <div className="flex items-center gap-1.5">
+                                      <span className="h-1.5 w-1.5 rounded-full bg-[var(--up)] shrink-0" />
+                                      <span className="text-xs font-semibold text-[var(--up)]">
+                                        当期已落袋
+                                      </span>
+                                    </div>
+                                    <div className="num text-right text-[0.72rem] text-[var(--text-tertiary)]">
+                                      提取 {fmtCurrencyCompact(bd.currentExtracted, lang)} · 分成 -
+                                      {fmtCurrencyCompact(bd.currentCommission, lang)}
+                                    </div>
+                                    <div className="num text-right">
+                                      <div className="text-[0.86rem] font-bold text-[var(--up)]">
+                                        +{fmtCurrency(retained)}
+                                      </div>
+                                      <div className="text-[0.66rem] text-[var(--text-tertiary)]">
+                                        已实现净留存
+                                      </div>
+                                    </div>
+                                    <div className="text-[0.68rem] text-[var(--text-tertiary)] text-right">
+                                      归属本阶段 · 不计入在途现值
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+
+                              {/* 淡色小字加总条：当期合计 + 含前序阶段全周期加总 */}
+                              <div className="border-t border-[var(--border-subtle)] bg-[var(--surface-2)]/55 px-4 py-2 text-[0.7rem] leading-relaxed text-[var(--text-tertiary)] flex flex-col gap-0.5">
+                                <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+                                  <span>
+                                    当期加总：账户 {fmtCurrency(pos.marketValue)} + 已落袋{' '}
+                                    {fmtCurrency(retained)} ={' '}
+                                    <span className="num font-medium text-[var(--text-secondary)]">
+                                      {fmtCurrency(combinedVal)}
+                                    </span>
+                                  </span>
+                                  <span className="num">
+                                    当期净盈亏{' '}
+                                    <span
+                                      className="font-medium"
+                                      style={{
+                                        color: combinedPnl >= 0 ? 'var(--up)' : 'var(--down)',
+                                        opacity: 0.88,
+                                      }}
+                                    >
+                                      {combinedPnl >= 0 ? '+' : ''}
+                                      {fmtCurrency(combinedPnl)} ({fmtSignedPct(combinedRet)})
+                                    </span>
+                                  </span>
+                                </div>
+                                {bd.hasPriorPhaseHistory && (
+                                  <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 opacity-80">
+                                    <span>
+                                      全周期加总（含前序 {fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}
+                                      阶段及中途分红）：账户 {fmtCurrency(pos.marketValue)} + 累计净分红{' '}
+                                      {fmtCurrency(bd.allCycleRetained)} ={' '}
+                                      <span className="num font-medium text-[var(--text-secondary)]">
+                                        {fmtCurrency(bd.allCycleTotalValue)}
+                                      </span>
+                                    </span>
+                                    <span className="num">
+                                      全周期净盈亏{' '}
+                                      <span
+                                        style={{
+                                          color:
+                                            bd.allCycleNetPnl >= 0 ? 'var(--up)' : 'var(--down)',
+                                          opacity: 0.85,
+                                        }}
+                                      >
+                                        {bd.allCycleNetPnl >= 0 ? '+' : ''}
+                                        {fmtCurrency(bd.allCycleNetPnl)} (
+                                        {fmtSignedPct(bd.allCycleNetReturn)})
+                                      </span>
+                                    </span>
+                                  </div>
+                                )}
+                              </div>
+                            </>
+                          ) : (
+                            <div className="grid grid-cols-2 sm:grid-cols-[88px_1fr_1fr_1.15fr] items-center gap-x-3 gap-y-1.5 pl-4 md:pl-6 pr-4 py-3.5">
+                              <div className="flex items-center gap-1.5">
+                                <span className="h-1.5 w-1.5 rounded-full bg-[var(--brand)] shrink-0" />
+                                <span className="text-xs font-semibold text-[var(--text-primary)]">
+                                  账户在途
+                                </span>
+                              </div>
+                              <div className="num text-right">
+                                <div className="text-[0.65rem] text-[var(--text-tertiary)] md:hidden">
+                                  {isAggregate ? '当期投入' : t('costBasis')}
+                                </div>
+                                <div className="text-[0.82rem] font-medium text-[var(--text-secondary)]">
+                                  {fmtCurrency(costShown)}
+                                </div>
+                              </div>
+                              <div className="num text-right">
+                                <div className="text-[0.65rem] text-[var(--text-tertiary)] md:hidden">
+                                  当前估值
+                                </div>
+                                <div className="text-[0.86rem] font-bold text-[var(--text-primary)]">
+                                  {fmtCurrency(pos.marketValue)}
+                                </div>
+                              </div>
+                              <div className="num text-right">
+                                <div
+                                  className="text-xs font-semibold"
+                                  style={{
+                                    color: directDiff >= 0 ? 'var(--up)' : 'var(--down)',
+                                  }}
+                                >
+                                  {directDiff >= 0 ? '+' : ''}
+                                  {fmtCurrency(directDiff)} ({fmtSignedPct(directRet)})
+                                </div>
+                                <div className="text-[0.68rem] text-[var(--text-tertiary)]">
+                                  净值 {fmtNav(curNav)}
+                                  {pa?.currentPhaseDrawdownIsNotional
+                                    ? ` (${fmtSignedPct(curRet)} 名义)`
+                                    : ''}{' '}
+                                  · 回撤 -{fmtPct(curMdd)}
+                                </div>
+                              </div>
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+
+                {/* 当前阶段主力合计底栏 */}
+                <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 border-t border-[var(--border)] bg-[var(--surface-2)] px-4 py-2.5 text-xs">
+                  <span className="font-semibold text-[var(--text-secondary)]">
+                    当前阶段主力合计（股票与基金当期投入 ¥0）
+                  </span>
+                  <div className="num flex flex-wrap items-center gap-x-4 gap-y-1">
+                    <span className="text-[var(--text-tertiary)]">
+                      当期投入{' '}
+                      <strong className="text-[var(--text-primary)]">
+                        {fmtCurrency(stageCostBase)}
+                      </strong>
+                    </span>
+                    <span className="text-[var(--text-tertiary)]">
+                      在途估值{' '}
+                      <strong className="text-[var(--text-primary)]">
+                        {fmtCurrency(runningValTotal)}
+                      </strong>
+                    </span>
+                    {stageRetainedTotal > 0 && (
+                      <span className="text-[var(--up)] font-semibold">
+                        已落袋 +{fmtCurrency(stageRetainedTotal)}
+                      </span>
+                    )}
+                    <span
+                      className="font-bold"
+                      style={{ color: stageTotalPnl >= 0 ? 'var(--up)' : 'var(--down)' }}
+                    >
+                      当期盈亏 {stageTotalPnl >= 0 ? '+' : ''}
+                      {fmtCurrency(stageTotalPnl)} ({fmtSignedPct(stageTotalRet)})
+                    </span>
+                    {archivedTailTotal > 0 && (
+                      <span className="text-[0.7rem] text-[var(--text-tertiary)]">
+                        另含尾仓 {fmtCurrency(archivedTailTotal)}
+                      </span>
+                    )}
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <div className="py-6 text-center text-xs text-[var(--text-tertiary)]">
+                {t('noData')}
+              </div>
+            )}
+          </div>
+
+          {/* 历史退出 / 封盘与前序阶段归档（与当期明确分开：招商银行基金 + 东方财富股票 + 中信前序阶段分红结转） */}
+          {(archivedPositions.length > 0 || priorPhaseBreakdowns.length > 0) && (
+            <div className="border-t border-[var(--border)] pt-4 flex flex-col gap-3.5">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <span className="h-1.5 w-1.5 rounded-full bg-[var(--text-tertiary)]" />
+                  <span className="text-xs font-bold text-[var(--text-secondary)]">
+                    {t('closedArchiveTitle')}（历史策略与前序阶段 · 当期投入 ¥0）
+                  </span>
+                </div>
+                <span className="num text-[0.7rem] text-[var(--text-tertiary)]">
+                  {archivedPositions.length + priorPhaseBreakdowns.length} 项历史归档
+                </span>
+              </div>
+
+              {archivedPositions.length > 0 && (
+                <div className="overflow-x-auto">
+                  <table className="kh-table">
+                    <thead>
+                      <tr>
+                        <th>策略 / 流向</th>
+                        <th>{t('status')}</th>
+                        <th className="text-right">历史原投入</th>
+                        <th className="text-right">{t('transferredOutLabel')}</th>
+                        <th className="text-right">{t('tailPositionLabel')}</th>
+                        <th className="text-right">历史累计盈亏</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {archivedPositions.map((pos) => {
+                        const prod = products.find((p) => p.id === pos.productId);
+                        const st = statusMeta(pos.status);
+                        const isWinding = pos.status === 'winding_down';
+                        const pnl = isWinding ? pos.totalPnl : pos.realizedPnl;
+                        const ret = isWinding ? pos.totalReturnRate : pos.returnRate;
+                        const targetProd = prod?.transition?.targetProductId
+                          ? products.find((p) => p.id === prod.transition?.targetProductId)
+                          : null;
+                        return (
+                          <tr key={pos.productId}>
+                            <td>
+                              <div className="font-semibold text-[var(--text-secondary)]">
+                                {pos.platform} · {pos.productName}
+                              </div>
+                              <div className="mt-0.5 text-xs text-[var(--text-tertiary)]">
+                                当期投入 ¥0
+                                {targetProd && (
+                                  <span className="ml-1.5 text-[var(--brand)]">
+                                    · 转投 → {targetProd.name}
+                                  </span>
+                                )}
+                              </div>
+                            </td>
+                            <td>
+                              <span className="kh-status-dot" style={{ color: st.color }}>
+                                {st.label}
+                              </span>
+                            </td>
+                            <td className="num text-right text-[var(--text-secondary)]">
+                              {fmtCurrency(pos.totalSubscribedCost)}
+                            </td>
+                            <td className="num text-right font-semibold text-[var(--brand)]">
+                              {fmtCurrency(pos.totalRedeemedAmount)}
+                            </td>
+                            <td className="num text-right text-[var(--text-primary)]">
+                              {fmtCurrency(pos.marketValue)}
+                            </td>
+                            <td className="num text-right">
+                              <div
+                                className="font-semibold"
+                                style={{ color: pnl >= 0 ? 'var(--up)' : 'var(--down)' }}
+                              >
+                                {pnl >= 0 ? '+' : ''}
+                                {fmtCurrency(pnl)}
+                              </div>
+                              <div
+                                className="text-[0.7rem]"
+                                style={{ color: ret >= 0 ? 'var(--up)' : 'var(--down)' }}
+                              >
+                                {fmtSignedPct(ret)}
+                              </div>
+                            </td>
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+
+              {/* 前序阶段结转与中途分红披露（如中信期货 150万 -> 43万，体现账面回撤与中途已落袋净分红） */}
+              {priorPhaseBreakdowns.map(({ pos, bd }) => (
+                <div
+                  key={`prior-${pos.productId}`}
+                  className="kh-squircle overflow-hidden rounded-[11px] border border-[var(--border)] bg-[var(--surface-2)]/30"
+                >
+                  <div className="grid grid-cols-1 md:grid-cols-[minmax(175px,0.92fr)_2.4fr]">
+                    <div className="flex flex-col justify-center gap-1 px-4 py-3 md:border-r md:border-[var(--border-subtle)] bg-[var(--surface-2)]/45">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="font-semibold text-[0.82rem] text-[var(--text-secondary)]">
+                          {pos.platform} · {pos.productName}
+                        </span>
+                        <span className="kh-status-dot text-[var(--text-tertiary)]">
+                          前序已结转
+                        </span>
+                      </div>
+                      <div className="text-[0.7rem] leading-snug text-[var(--text-tertiary)]">
+                        前序阶段（{fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}周期
+                        {bd.priorSpanLabel ? ` · ${bd.priorSpanLabel}` : ''}）
+                      </div>
+                    </div>
+
+                    <div className="flex flex-col justify-center">
+                      <div className="kh-branch-list">
+                        {/* 上分支：前序本金结转与账面回撤 */}
+                        <div className="kh-branch-item">
+                          <div className="grid grid-cols-2 sm:grid-cols-[88px_1fr_1fr_1.15fr] items-center gap-x-3 gap-y-1 py-2.5 pr-4">
+                            <div className="flex items-center gap-1.5">
+                              <span className="h-1.5 w-1.5 rounded-full bg-[var(--text-tertiary)] shrink-0" />
+                              <span className="text-xs font-semibold text-[var(--text-secondary)]">
+                                本金结转
+                              </span>
+                            </div>
+                            <div className="num text-right">
+                              <div className="text-[0.8rem] text-[var(--text-secondary)]">
+                                {fmtCurrency(bd.priorPeakPrincipal)}
+                              </div>
+                              <div className="text-[0.65rem] text-[var(--text-tertiary)]">
+                                历史原投入
+                              </div>
+                            </div>
+                            <div className="num text-right">
+                              <div className="text-[0.8rem] font-semibold text-[var(--text-primary)]">
+                                {fmtCurrency(bd.priorAccountEndValue)}
+                              </div>
+                              <div className="text-[0.65rem] text-[var(--text-tertiary)]">
+                                结转至当前阶段
+                              </div>
+                            </div>
+                            <div className="num text-right">
+                              <div className="text-xs font-semibold text-[var(--down)]">
+                                {fmtCurrency(bd.priorAccountLoss)} (
+                                {fmtSignedPct(bd.priorAccountLossRate)})
+                              </div>
+                              <div className="text-[0.66rem] text-[var(--text-tertiary)]">
+                                账面本金回撤
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        {/* 下分支：前序中途已落袋净分红 */}
+                        <div className="kh-branch-item border-t border-dashed border-[var(--border-subtle)]">
+                          <div className="grid grid-cols-2 sm:grid-cols-[88px_1fr_1fr_1.15fr] items-center gap-x-3 gap-y-1 py-2.5 pr-4">
+                            <div className="flex items-center gap-1.5">
+                              <span className="h-1.5 w-1.5 rounded-full bg-[var(--up)] shrink-0" />
+                              <span className="text-xs font-semibold text-[var(--up)]">
+                                中途分红
+                              </span>
+                            </div>
+                            <div className="num text-right text-[0.7rem] text-[var(--text-tertiary)]">
+                              {bd.priorPhaseDetails
+                                .filter((d) => d.ownerRetained > 0)
+                                .map(
+                                  (d) =>
+                                    `${d.label.split('（')[0]} +${fmtCurrency(d.ownerRetained)}`
+                                )
+                                .join(' · ')}
+                            </div>
+                            <div className="num text-right">
+                              <div className="text-[0.84rem] font-bold text-[var(--up)]">
+                                +{fmtCurrency(bd.priorRetained)}
+                              </div>
+                              <div className="text-[0.65rem] text-[var(--text-tertiary)]">
+                                中途已落袋净留存
+                              </div>
+                            </div>
+                            <div className="num text-right text-[0.68rem] text-[var(--text-tertiary)]">
+                              提取 {fmtCurrency(bd.priorExtracted)} · 分成 -
+                              {fmtCurrency(bd.priorCommission)}
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* 淡色小字总和：计入中途分红后的前序实际净损益 */}
+                      <div className="border-t border-[var(--border-subtle)] bg-[var(--surface-2)]/55 px-4 py-2 text-[0.7rem] text-[var(--text-tertiary)] flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+                        <span>
+                          计入中途分红后前序加总：结转 {fmtCurrency(bd.priorAccountEndValue)} +
+                          中途分红 {fmtCurrency(bd.priorRetained)} ={' '}
+                          <span className="num font-medium text-[var(--text-secondary)]">
+                            {fmtCurrency(bd.priorAccountEndValue + bd.priorRetained)}
+                          </span>
+                          （较账面回撤减亏 {fmtCurrency(bd.priorRetained)}）
+                        </span>
+                        <span className="num">
+                          前序净盈亏{' '}
+                          <span
+                            className="font-medium"
+                            style={{
+                              color: bd.priorNetPnlWithDiv >= 0 ? 'var(--up)' : 'var(--down)',
+                              opacity: 0.85,
+                            }}
+                          >
+                            {bd.priorNetPnlWithDiv >= 0 ? '+' : ''}
+                            {fmtCurrency(bd.priorNetPnlWithDiv)} (
+                            {fmtSignedPct(bd.priorNetReturnWithDiv)})
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+      </div>
+    );
+  };
+
+  return (
+    <div className="flex flex-col gap-6">
+      {/* 管理员预览横幅 */}
+      {isAdminPreview && onReturnToAdmin && (
+        <div
+          className="no-print kh-squircle flex flex-wrap items-center justify-between gap-3 rounded-[12px] border px-4 py-2.5 text-xs"
+          style={{
+            borderColor: 'var(--brand-border)',
+            background: 'var(--brand-soft)',
+            color: 'var(--brand)',
+          }}
+        >
+          <span className="font-semibold">
+            {t('adminPreviewBanner')}: {investor.name} (#{investor.id})
+          </span>
+          <button
+            type="button"
+            onClick={onReturnToAdmin}
+            className="kh-btn kh-btn-primary kh-btn-sm"
+          >
+            <ArrowLeft size={13} />
+            <span>{t('returnToAdmin')}</span>
+          </button>
+        </div>
+      )}
+
+      {/* 极简页头（不再套重复的独立白色卡片） */}
+      <div className="no-print flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <h1 className="text-[1.4rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-tight">
+              {investor.name}
+            </h1>
+            {isProtected ? (
+              <span className="inline-flex items-center gap-1 rounded-[7px] bg-[var(--up-bg)] px-2.5 py-0.5 text-xs font-semibold text-[var(--up)]">
+                <ShieldCheck size={12} />
+                {t('protectedProtocolBadge')} · {(investor.fixedRate! * 100).toFixed(2)}%
+              </span>
+            ) : (
+              <span className="rounded-[7px] bg-[var(--brand-soft)] px-2.5 py-0.5 text-xs font-semibold text-[var(--brand)]">
+                {t('verifiedAccess')}
+              </span>
+            )}
+            <span className="num text-xs text-[var(--text-tertiary)]">
+              {t('investorIdLabel')} #{investor.id}
+            </span>
+          </div>
+          <div className="mt-1.5 flex flex-wrap items-center gap-4 text-xs text-[var(--text-tertiary)]">
+            <span className="inline-flex items-center gap-1">
+              <Calendar size={12} />
+              {t('snapshotLabel')}{' '}
+              <strong className="num font-semibold text-[var(--text-secondary)]">
+                {analytics.latestUpdateDate || snapshotDate}
+              </strong>
+            </span>
+            <span>
+              {t('investmentDays')}{' '}
+              <strong className="num font-semibold text-[var(--text-secondary)]">
+                {analytics.investmentDays} {t('daysUnit')}
+              </strong>
+            </span>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          aria-disabled="true"
+          title="打印 / PDF 报表功能正在开发中"
+          onClick={() => onWipNotice?.('打印 / PDF 报表')}
+          className="kh-btn cursor-not-allowed border border-[var(--border)] bg-[var(--surface-2)] text-[var(--text-tertiary)] opacity-70 hover:opacity-85"
+        >
+          <Printer size={14} />
+          <span>{t('printReport')}</span>
+          <span className="rounded-[5px] bg-[var(--surface-3)] px-1.5 py-0.5 text-[0.66rem] font-semibold text-[var(--text-tertiary)]">
+            开发中
+          </span>
+        </button>
+      </div>
+
+      {/* 屏幕端分标签内容 */}
+      <div className="no-print flex flex-col gap-6">
+        {activeTab === 'overview' && (
+          <>
+            {isProtected ? (
+              <>
+                {/* 第一层：协议本金与固定利息核心指标条 */}
+                <section className="kh-kpi-strip grid grid-cols-1 divide-y divide-[var(--border-subtle)] sm:grid-cols-2 sm:divide-y-0 xl:grid-cols-4 xl:divide-x">
+                  <div className="p-5 sm:border-b sm:border-r xl:border-b-0 xl:border-r-0 border-[var(--border-subtle)]">
+                    <div className="kh-label">{t('protectedPrincipal')}</div>
+                    <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
+                      {fmtCurrencyCompact(analytics.netInvested, lang)}
+                    </div>
+                    <div className="mt-2 text-xs font-medium text-[var(--up)]">
+                      {t('protectedGuaranteeTag')}
+                    </div>
+                  </div>
+
+                  <div className="p-5 sm:border-b xl:border-b-0 border-[var(--border-subtle)]">
+                    <div className="kh-label">{t('protectedTotalEquity')}</div>
+                    <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
+                      {fmtCurrencyCompact(analytics.protectedTotalEquity, lang)}
+                    </div>
+                    <div className="num mt-2 text-xs font-semibold text-[var(--up)]">
+                      +{fmtCurrencyExact(analytics.interest.totalAccrued)} (
+                      {analytics.netInvested > 0
+                        ? fmtSignedPct(analytics.interest.totalAccrued / analytics.netInvested)
+                        : '+0.00%'}
+                      )
+                    </div>
+                  </div>
+
+                  <div className="p-5 sm:border-r xl:border-r-0 border-[var(--border-subtle)]">
+                    <div className="kh-label">{t('fixedRate')}</div>
+                    <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--brand)] leading-none">
+                      {(investor.fixedRate! * 100).toFixed(2)}%
+                    </div>
+                    <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
+                      {t('annualEarning')}{' '}
+                      {fmtCurrencyCompact(analytics.netInvested * investor.fixedRate!, lang)}
+                    </div>
+                  </div>
+
+                  <div className="p-5">
+                    <div className="kh-label">
+                      {t('accruedInterest')} / {t('unpaidInterest')}
+                    </div>
+                    <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--up)] leading-none">
+                      {fmtCurrencyExact(analytics.interest.totalAccrued)}
+                    </div>
+                    <div className="num mt-2 flex flex-wrap items-center gap-2 text-xs text-[var(--text-tertiary)]">
+                      <span>
+                        {t('paidInterest')} {fmtCurrency(analytics.interest.totalPaid)}
+                      </span>
+                      <span>·</span>
+                      <span
+                        className="font-semibold"
+                        style={{
+                          color:
+                            analytics.interest.unpaidBalance > 0
+                              ? 'var(--orange-500)'
+                              : 'var(--up)',
+                        }}
+                      >
+                        {t('unpaidInterest')} {fmtCurrency(analytics.interest.unpaidBalance)}
+                      </span>
+                    </div>
+                  </div>
+                </section>
+
+                {/* 保本固息收益走势与利率水平 */}
+                <FixedIncomeVisualCard
+                  fundFlow={investor.fundFlow}
+                  fixedRate={investor.fixedRate!}
+                  interestRecords={interestRecords}
+                  interestSummary={analytics.interest}
+                  netPrincipal={analytics.netInvested}
+                  asOfDate={effectiveAsOf}
+                  theme={theme}
+                  lang={lang}
+                  t={t}
+                />
+
+                {/* 中间独立披露模块：实际资金运作去向与当前留存全览（位于保本固息协议与底层策略披露之间） */}
+                <CapitalJourneyCard
+                  investor={investor}
+                  analytics={analytics}
+                  products={products}
+                  profitRecords={profitRecords}
+                  commissionRecords={commissionRecords}
+                  lang={lang}
+                />
+
+                {/* 第二层透明披露分界区：视觉退居次级，清晰与保本权益区隔 */}
+                <div className="mt-2 border-t border-[var(--border)] pt-6 flex flex-col gap-6">
+                  <div className="max-w-3xl">
+                    <h2 className="text-sm font-bold text-[var(--text-primary)]">
+                      {t('underlyingDisclosureTitle')}
+                    </h2>
+                    <p className="mt-1 text-xs leading-relaxed text-[var(--text-tertiary)]">
+                      {t('underlyingDisclosureDesc')}
+                    </p>
+                  </div>
+
+                  {renderAllocationAndPositions()}
+
+                  <NavComparisonCard
+                    investor={investor}
+                    products={products}
+                    profitRecords={profitRecords}
+                    benchmarks={benchmarks}
+                    theme={theme}
+                    lang={lang}
+                    t={t}
+                  />
+
+                  <StrategyTransitionFlow
+                    products={products}
+                    profitRecords={profitRecords}
+                    investorPositions={analytics.positions}
+                    lang={lang}
+                    t={t}
+                  />
+                </div>
+              </>
+            ) : (
+              <>
+                {/* 非演示实盘权益 / 总览账户：优先呈现「当前新阶段」主指标条，再以次级样式展示「全周期累计」 */}
+                {!isDemo && runningPositions.length > 0 && (() => {
+                  const isAgg = resolveInvestorRole(investor) === 'aggregate';
+                  const stageCost = runningPositions.reduce((sum, pos) => {
+                    const pa = productAnalyticsMap.get(pos.productId);
+                    return sum + (isAgg && pa ? pa.currentPhaseInvested : pos.costBasis);
+                  }, 0);
+                  const stageVal = runningPositions.reduce((sum, pos) => sum + pos.marketValue, 0);
+                  const stageRetained = runningPositions.reduce(
+                    (sum, pos) => sum + investorStageRetainedFor(pos),
+                    0
+                  );
+                  const stageDirectPnl = stageVal - stageCost;
+                  const stagePnl = stageDirectPnl + stageRetained;
+                  const stageRet = stageCost > 0 ? stagePnl / stageCost : 0;
+                  const tailVal = archivedPositions.reduce((sum, pos) => sum + pos.marketValue, 0);
+                  const breakdown = runningPositions
+                    .map((pos) => {
+                      const pa = productAnalyticsMap.get(pos.productId);
+                      const c = isAgg && pa ? pa.currentPhaseInvested : pos.costBasis;
+                      return `${pos.platform.replace('期货', '')} ${fmtCurrencyCompact(c, lang)}`;
+                    })
+                    .join(' + ');
+
+                  return (
+                    <div className="flex flex-col gap-3">
+                      <div className="flex flex-wrap items-baseline justify-between gap-2">
+                        <div className="flex items-center gap-2">
+                          <span className="h-2 w-2 rounded-full bg-[var(--brand)]" />
+                          <span className="text-sm font-bold text-[var(--text-primary)]">
+                            当前新阶段运行概览
+                          </span>
+                        </div>
+                        <span className="text-xs text-[var(--text-tertiary)]">
+                          仅统计当前在途主力策略（股票与已清盘基金当期投入为 ¥0）
+                        </span>
+                      </div>
+                      <section
+                        className="kh-kpi-strip grid grid-cols-1 divide-y divide-[var(--border-subtle)] sm:grid-cols-2 sm:divide-y-0 xl:grid-cols-4 xl:divide-x"
+                        style={{ borderColor: 'var(--brand-border)' }}
+                      >
+                        <div className="p-5 sm:border-b sm:border-r xl:border-b-0 xl:border-r-0 border-[var(--border-subtle)]">
+                          <div className="kh-label">当期主力投入</div>
+                          <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
+                            {fmtCurrencyCompact(stageCost, lang)}
+                          </div>
+                          <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
+                            {breakdown} · 股票 ¥0
+                          </div>
+                        </div>
+                        <div className="p-5 sm:border-b xl:border-b-0 border-[var(--border-subtle)]">
+                          <div className="kh-label">当期最新估值</div>
+                          <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
+                            {fmtCurrencyCompact(stageVal, lang)}
+                          </div>
+                          <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
+                            {runningPositions.length} 只主力策略在途运行
+                          </div>
+                        </div>
+                        <div className="p-5 sm:border-r xl:border-r-0 border-[var(--border-subtle)]">
+                          <div className="kh-label">当期阶段收益</div>
+                          <div className="mt-2 flex items-baseline gap-2">
+                            <span
+                              className="num text-[1.6rem] font-extrabold tracking-[-0.02em] leading-none"
+                              style={{ color: stagePnl >= 0 ? 'var(--up)' : 'var(--down)' }}
+                            >
+                              {stagePnl >= 0 ? '+' : ''}
+                              {fmtCurrencyCompact(stagePnl, lang)}
+                            </span>
+                            <span
+                              className="num text-xs font-bold"
+                              style={{ color: stageRet >= 0 ? 'var(--up)' : 'var(--down)' }}
+                            >
+                              {fmtSignedPct(stageRet)}
+                            </span>
+                          </div>
+                          <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
+                            {stageRetained > 0
+                              ? `市值差 ${stageDirectPnl >= 0 ? '+' : ''}${fmtCurrencyCompact(stageDirectPnl, lang)} · 已落袋 +${fmtCurrencyCompact(stageRetained, lang)}`
+                              : '不含历史已清盘及过往阶段损益'}
+                          </div>
+                        </div>
+                        <div className="p-5">
+                          <div className="kh-label">历史遗留尾仓</div>
+                          <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
+                            {fmtCurrencyCompact(tailVal, lang)}
+                          </div>
+                          <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
+                            含尾仓总估值 {fmtCurrencyCompact(stageVal + tailVal, lang)}
+                          </div>
+                        </div>
+                      </section>
+                    </div>
+                  );
+                })()}
+
+                {/* 全周期累计（实盘账户作为次级浅底区隔，演示账户保持主指标条） */}
+                <div className="flex flex-col gap-3">
+                  {!isDemo && (
+                    <div className="flex flex-wrap items-baseline justify-between gap-2">
+                      <div className="flex items-center gap-2">
+                        <span className="h-1.5 w-1.5 rounded-full bg-[var(--text-tertiary)]" />
+                        <span className="text-xs font-bold text-[var(--text-secondary)]">
+                          历史与全周期累计
+                        </span>
+                      </div>
+                      <span className="text-xs text-[var(--text-tertiary)]">
+                        汇总全部历史出资、已实现损益与在途总估值
+                      </span>
+                    </div>
+                  )}
+                  <section
+                    className={`kh-kpi-strip grid grid-cols-1 divide-y divide-[var(--border-subtle)] sm:grid-cols-2 sm:divide-y-0 xl:grid-cols-4 xl:divide-x ${
+                      !isDemo ? 'bg-[var(--surface-2)]' : ''
+                    }`}
+                  >
+                    <div className="p-5 sm:border-b sm:border-r xl:border-b-0 xl:border-r-0 border-[var(--border-subtle)]">
+                      <div className="kh-label">{t('totalInvested')}</div>
+                      <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
+                        {fmtCurrencyCompact(analytics.netInvested, lang)}
+                      </div>
+                      <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
+                        {fmtCurrency(analytics.netInvested)}
+                      </div>
+                    </div>
+
+                    <div className="p-5 sm:border-b xl:border-b-0 border-[var(--border-subtle)]">
+                      <div className="kh-label">{t('latestValuation')}</div>
+                      <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
+                        {fmtCurrencyCompact(analytics.totalMarketValue, lang)}
+                      </div>
+                      <div
+                        className="num mt-2 text-xs font-semibold"
+                        style={{ color: analytics.totalPnl >= 0 ? 'var(--up)' : 'var(--down)' }}
+                      >
+                        {analytics.totalPnl >= 0 ? '+' : ''}
+                        {fmtCurrency(analytics.totalPnl)}
+                      </div>
+                    </div>
+
+                    <div className="p-5 sm:border-r xl:border-r-0 border-[var(--border-subtle)]">
+                      <div className="kh-label">{t('returnRate')}</div>
+                      <div
+                        className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] leading-none"
+                        style={{ color: analytics.returnRate >= 0 ? 'var(--up)' : 'var(--down)' }}
+                      >
+                        {fmtSignedPct(analytics.returnRate)}
+                      </div>
+                      <div className="mt-2 text-xs text-[var(--text-tertiary)] truncate">
+                        {t('bestPosition')} {analytics.bestPosition?.productName || '-'}
+                      </div>
+                    </div>
+
+                    <div className="p-5">
+                      <div className="kh-label">
+                        {t('realizedPnl')} / {t('unrealizedPnl')}
+                      </div>
+                      <div
+                        className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] leading-none"
+                        style={{
+                          color: analytics.totalRealizedPnl >= 0 ? 'var(--up)' : 'var(--down)',
+                        }}
+                      >
+                        {analytics.totalRealizedPnl >= 0 ? '+' : ''}
+                        {fmtCurrencyCompact(analytics.totalRealizedPnl, lang)}
+                      </div>
+                      <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
+                        {t('unrealizedPnl')}{' '}
+                        {analytics.totalUnrealizedPnl >= 0 ? '+' : ''}
+                        {fmtCurrencyCompact(analytics.totalUnrealizedPnl, lang)}
+                      </div>
+                    </div>
+                  </section>
+                </div>
+
+                {!isDemo && (
+                  <CapitalJourneyCard
+                    investor={investor}
+                    analytics={analytics}
+                    products={products}
+                    profitRecords={profitRecords}
+                    commissionRecords={commissionRecords}
+                    lang={lang}
+                  />
+                )}
+
+                {isDemo ? (
+                  <NineGridMatrix analytics={analytics} lang={lang} t={t} />
+                ) : (
+                  renderAllocationAndPositions()
+                )}
+
+                <NavComparisonCard
+                  investor={investor}
+                  products={products}
+                  profitRecords={profitRecords}
+                  benchmarks={benchmarks}
+                  theme={theme}
+                  lang={lang}
+                  t={t}
+                />
+
+                {!isDemo && (
+                  <StrategyTransitionFlow
+                    products={products}
+                    profitRecords={profitRecords}
+                    investorPositions={analytics.positions}
+                    lang={lang}
+                    t={t}
+                  />
+                )}
+              </>
+            )}
+          </>
+        )}
+
+        {activeTab === 'positions' && inspectProductId && !isDemo && (
+          <ProductDetailView
+            products={products}
+            selectedProductId={inspectProductId}
+            onSelectProduct={setInspectProductId}
+            profitRecords={profitRecords}
+            commissionRecords={commissionRecords}
+            benchmarks={benchmarks}
+            theme={theme}
+            lang={lang}
+            t={t}
+            onBack={() => setInspectProductId(null)}
+          />
+        )}
+
+        {activeTab === 'positions' && !(inspectProductId && !isDemo) && (
+          <>
+            {/* 持仓份额完整表格 */}
+            <section className="kh-card p-5 sm:p-6">
+              <div className="mb-4">
+                <h2 className="kh-section-title">{t('positionsTableTitle')}</h2>
+                <p className="kh-section-sub">{t('positionsTableSub')}</p>
+              </div>
+              <div className="overflow-x-auto">
+                <table className="kh-table">
+                  <thead>
+                    <tr>
+                      <th>{t('productName')}</th>
+                      <th>{t('status')}</th>
+                      <th>{t('category')}</th>
+                      <th className="text-right">{t('shares')}</th>
+                      <th className="text-right">{t('avgCostNav')}</th>
+                      <th className="text-right">{t('latestUnitNav')}</th>
+                      <th className="text-right">{t('cumulativeNav')}</th>
+                      <th className="text-right">{t('marketValue')}</th>
+                      <th className="text-right">{t('returnRate')}</th>
+                      <th className="text-right">{t('maxDrawdown')}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {runningPositions.map((pos) => {
+                      const pa = productAnalyticsMap.get(pos.productId);
+                      const bd = investorBreakdownFor(pos);
+                      const st = statusMeta(pos.status);
+                      const retained = bd?.currentRetained ?? 0;
+                      return (
+                        <tr
+                          key={pos.productId}
+                          onClick={!isDemo ? () => setInspectProductId(pos.productId) : undefined}
+                          className={!isDemo ? 'cursor-pointer group' : undefined}
+                        >
+                          <td>
+                            <div className="font-semibold text-[var(--text-primary)] group-hover:text-[var(--brand)] transition-colors">
+                              {pos.productName}
+                            </div>
+                            <div className="text-xs text-[var(--text-tertiary)]">
+                              {pos.platform}
+                            </div>
+                          </td>
+                          <td>
+                            <span className="kh-status-dot" style={{ color: st.color }}>
+                              {st.label}
+                            </span>
+                          </td>
+                          <td>
+                            <span className="text-xs text-[var(--text-secondary)]">
+                              {catLabel(pos.category)}
+                            </span>
+                          </td>
+                          <td className="num text-right">{fmtShares(pos.shares)}</td>
+                          <td className="num text-right text-[var(--text-secondary)]">
+                            {fmtNav(pos.avgCostNav)}
+                          </td>
+                          <td className="num text-right font-semibold">
+                            {fmtNav(pa?.displayUnitNav ?? pos.latestUnitNav)}
+                          </td>
+                          <td className="num text-right text-[var(--text-secondary)]">
+                            {fmtNav(
+                              pa && pa.totalExtractedProfit > 0
+                                ? pa.latestCumulativeNav
+                                : (pa?.displayUnitNav ?? pos.latestCumulativeNav)
+                            )}
+                          </td>
+                          <td className="num text-right font-semibold">
+                            <div>{fmtCurrency(pos.marketValue)}</div>
+                            {retained > 0 && (
+                              <div className="text-[0.66rem] font-semibold text-[var(--up)]">
+                                另落袋 +{fmtCurrency(retained)}
+                              </div>
+                            )}
+                          </td>
+                          <td
+                            className="num text-right font-bold"
+                            style={{
+                              color:
+                                (retained > 0 && bd ? bd.currentCombinedReturn : pos.returnRate) >=
+                                0
+                                  ? 'var(--up)'
+                                  : 'var(--down)',
+                            }}
+                          >
+                            <div>
+                              {fmtSignedPct(
+                                retained > 0 && bd ? bd.currentCombinedReturn : pos.returnRate
+                              )}
+                            </div>
+                            {retained > 0 && (
+                              <div className="text-[0.66rem] font-normal text-[var(--text-tertiary)]">
+                                含当期落袋
+                              </div>
+                            )}
+                          </td>
+                          <td className="num text-right text-[var(--text-secondary)]">
+                            <div>-{fmtPct(pa?.currentPhaseMaxDrawdown ?? 0)}</div>
+                            {pa?.currentPhase && (
+                              <div className="text-[0.66rem] text-[var(--text-tertiary)]">
+                                {pa.currentPhaseDrawdownIsNotional ? '当前阶段 · 名义' : '当前阶段'}
+                              </div>
+                            )}
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+
+              {/* 已清盘 / 近乎封盘历史策略归档表（招商银行基金 + 东方财富股票） */}
+              {archivedPositions.length > 0 && (
+                <div className="mt-5 border-t border-[var(--border-subtle)] pt-4">
+                  <div className="mb-2.5 flex flex-wrap items-baseline justify-between gap-2">
+                    <span className="text-xs font-bold text-[var(--text-secondary)]">
+                      {t('closedArchiveTitle')}
+                    </span>
+                    <span className="text-[0.72rem] text-[var(--text-tertiary)]">
+                      {t('closedArchiveSub')}
+                    </span>
+                  </div>
+                  <div className="overflow-x-auto">
+                    <table className="kh-table">
+                      <thead>
+                        <tr>
+                          <th>{t('productName')}</th>
+                          <th>{t('status')}</th>
+                          <th>{t('closedDateLabel')}</th>
+                          <th className="text-right">{t('costBasis')}</th>
+                          <th className="text-right">{t('transferredOutLabel')}</th>
+                          <th className="text-right">{t('tailPositionLabel')}</th>
+                          <th className="text-right">{t('realizedPnlLabel')}</th>
+                          <th className="text-right">{t('returnRate')}</th>
+                          <th>{t('rotationRedirectedTo')}</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {archivedPositions.map((pos) => {
+                          const prod = products.find((p) => p.id === pos.productId);
+                          const st = statusMeta(pos.status);
+                          const isWinding = pos.status === 'winding_down';
+                          const pnl = isWinding ? pos.totalPnl : pos.realizedPnl;
+                          const ret = isWinding ? pos.totalReturnRate : pos.returnRate;
+                          const targetProd = prod?.transition?.targetProductId
+                            ? products.find((p) => p.id === prod.transition?.targetProductId)
+                            : null;
+                          return (
+                            <tr
+                              key={pos.productId}
+                              onClick={!isDemo ? () => setInspectProductId(pos.productId) : undefined}
+                              className={!isDemo ? 'cursor-pointer group' : undefined}
+                            >
+                              <td>
+                                <div className="font-semibold text-[var(--text-secondary)] group-hover:text-[var(--brand)]">
+                                  {pos.productName}
+                                </div>
+                                <div className="text-xs text-[var(--text-tertiary)]">
+                                  {pos.platform}
+                                </div>
+                              </td>
+                              <td>
+                                <span className="kh-status-dot" style={{ color: st.color }}>
+                                  {st.label}
+                                </span>
+                              </td>
+                              <td className="num text-xs text-[var(--text-secondary)]">
+                                {prod?.closedAt || pos.latestValueDate || '-'}
+                              </td>
+                              <td className="num text-right text-[var(--text-secondary)]">
+                                {fmtCurrency(pos.totalSubscribedCost)}
+                              </td>
+                              <td className="num text-right font-semibold text-[var(--brand)]">
+                                {fmtCurrency(pos.totalRedeemedAmount)}
+                              </td>
+                              <td className="num text-right text-[var(--text-primary)]">
+                                {fmtCurrency(pos.marketValue)}
+                              </td>
+                              <td
+                                className="num text-right font-bold"
+                                style={{ color: pnl >= 0 ? 'var(--up)' : 'var(--down)' }}
+                              >
+                                {pnl >= 0 ? '+' : ''}
+                                {fmtCurrency(pnl)}
+                              </td>
+                              <td
+                                className="num text-right font-bold"
+                                style={{ color: ret >= 0 ? 'var(--up)' : 'var(--down)' }}
+                              >
+                                {fmtSignedPct(ret)}
+                              </td>
+                              <td className="text-xs font-medium text-[var(--brand)]">
+                                {targetProd ? `→ ${targetProd.platform} · ${targetProd.name}` : '-'}
+                              </td>
+                            </tr>
+                          );
+                        })}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              )}
+            </section>
+
+            {/* 各产品净值与基准对比（默认聚焦大视图，可切全部展开） */}
+            {!isDemo && chartablePositions.length > 0 && (
+              <section className="kh-card p-5 sm:p-6">
+                <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <h2 className="kh-section-title">{t('productNavTrendTitle')}</h2>
+                    <p className="kh-section-sub">{t('navCompareSub')}</p>
+                  </div>
+                  {chartablePositions.length > 1 && (
+                    <div className="kh-segmented">
+                      <button
+                        type="button"
+                        onClick={() => setPosChartLayout('focus')}
+                        className={`kh-segmented-btn ${posChartLayout === 'focus' ? 'is-active' : ''}`}
+                      >
+                        {lang === 'en' ? 'Focus' : lang === 'zh-hant' ? '聚焦視圖' : '聚焦视图'}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setPosChartLayout('grid')}
+                        className={`kh-segmented-btn ${posChartLayout === 'grid' ? 'is-active' : ''}`}
+                      >
+                        {lang === 'en' ? 'Compare All' : lang === 'zh-hant' ? '全部展開' : '全部展开'}
+                      </button>
+                    </div>
+                  )}
+                </div>
+
+                {posChartLayout === 'focus' && activeFocusedPos ? (
+                  <div className="flex flex-col gap-5">
+                    <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 xl:grid-cols-4">
+                      {chartablePositions.map((pos) => {
+                        const pa = productAnalyticsMap.get(pos.productId)!;
+                        const active = pos.productId === activeFocusedPos.productId;
+                        const st = statusMeta(pos.status);
+                        return (
+                          <button
+                            key={pos.productId}
+                            type="button"
+                            onClick={() => setFocusedPosId(pos.productId)}
+                            className="kh-squircle flex flex-col gap-1.5 rounded-[11px] border p-3.5 text-left transition-all cursor-pointer"
+                            style={{
+                              background: active ? 'var(--brand-soft)' : 'var(--surface-2)',
+                              borderColor: active ? 'var(--brand-border)' : 'var(--border-subtle)',
+                            }}
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span
+                                className="truncate text-[0.82rem] font-bold"
+                                style={{ color: active ? 'var(--brand)' : 'var(--text-primary)' }}
+                              >
+                                {pos.platform} · {pos.productName}
+                              </span>
+                              <span
+                                className="h-2 w-2 rounded-full shrink-0"
+                                style={{ background: st.color }}
+                              />
+                            </div>
+                            <div className="flex items-baseline justify-between gap-2">
+                              <span className="num text-xs font-semibold text-[var(--text-secondary)]">
+                                {fmtNav(pa.displayUnitNav)}
+                              </span>
+                              <span
+                                className="num text-xs font-bold"
+                                style={{
+                                  color: pa.displayReturn >= 0 ? 'var(--up)' : 'var(--down)',
+                                }}
+                              >
+                                {fmtSignedPct(pa.displayReturn)}
+                              </span>
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    {(() => {
+                      const pos = activeFocusedPos;
+                      const prod = products.find((p) => p.id === pos.productId)!;
+                      const pa = productAnalyticsMap.get(pos.productId)!;
+                      const idx = chartablePositions.findIndex(
+                        (p) => p.productId === pos.productId
+                      );
+                      const activePhaseId =
+                        posPhaseFilters[prod.id] ?? (prod.phases[0]?.id || 'all');
+                      let seriesPts = pa.navSeries;
+                      if (activePhaseId !== 'all') {
+                        const ph = prod.phases.find((p) => p.id === activePhaseId);
+                        if (ph) {
+                          seriesPts = seriesPts.filter((pt) => {
+                            if (ph.startDate && pt.date < ph.startDate) return false;
+                            if (ph.endDate && pt.date > ph.endDate) return false;
+                            return true;
+                          });
+                        }
+                      }
+                      const resolved = resolveProductBenchmark(prod, products, benchmarks, t);
+                      const sortedBench = [...resolved.data].sort((a, b) =>
+                        a.date.localeCompare(b.date)
+                      );
+                      const exactMap = new Map(sortedBench.map((b) => [b.date, b.value]));
+                      const notionalMap = new Map(
+                        (prod.notionalNavHistory || []).map((n) => [n.date, n.value])
+                      );
+                      const chartPts: NavChartPoint[] = seriesPts.map((pt) => ({
+                        date: pt.date,
+                        primary: pt.displayNav,
+                        notional: notionalMap.get(pt.date) ?? null,
+                        cumulative: null,
+                        benchmark: alignBenchmarkValue(
+                          sortedBench,
+                          exactMap,
+                          pt.date,
+                          resolved.exactOnly
+                        ),
+                      }));
+                      const pal = getChartPalette(theme);
+                      const primaryColor = pal.series[Math.max(0, idx) % pal.series.length];
+                      const phLabel = (ph: { label: string; labelHant?: string; labelEn?: string }) =>
+                        lang === 'en'
+                          ? ph.labelEn || ph.label
+                          : lang === 'zh-hant'
+                            ? ph.labelHant || ph.label
+                            : ph.label;
+
+                      return (
+                        <div className="flex flex-col gap-4">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <span className="text-sm font-bold text-[var(--text-primary)]">
+                              {pos.platform} · {pos.productName}
+                            </span>
+                            <div className="flex items-center gap-2">
+                              {prod.phases.length > 0 && (
+                                <select
+                                  className="kh-input h-8 text-xs w-auto max-w-[220px]"
+                                  value={activePhaseId}
+                                  onChange={(e) =>
+                                    setPosPhaseFilters((prev) => ({
+                                      ...prev,
+                                      [prod.id]: e.target.value,
+                                    }))
+                                  }
+                                >
+                                  <option value="all">{t('allPhases')}</option>
+                                  {prod.phases.map((ph) => (
+                                    <option key={ph.id} value={ph.id}>
+                                      {phLabel(ph)}
+                                    </option>
+                                  ))}
+                                </select>
+                              )}
+                              <button
+                                type="button"
+                                onClick={() => setInspectProductId(prod.id)}
+                                className="kh-btn kh-btn-ghost kh-btn-sm"
+                              >
+                                <span>{t('viewDetail')}</span>
+                                <ArrowUpRight size={13} />
+                              </button>
+                            </div>
+                          </div>
+
+                          <PremiumNavChart
+                            key={`${pos.productId}-${activePhaseId}`}
+                            points={chartPts}
+                            primaryLabel={pos.productName}
+                            benchmarkLabel={resolved.label || undefined}
+                            excessLabel={t('excessReturn')}
+                            navModeLabel={t('navViewMode')}
+                            maxDrawdownLabel={t('maxDrawdown')}
+                            theme={theme}
+                            primaryColor={primaryColor}
+                            height={300}
+                            showRangePills
+                            showZoom={chartPts.length > 60}
+                          />
+                        </div>
+                      );
+                    })()}
+                  </div>
+                ) : (
+                  <div className="grid grid-cols-1 gap-5 xl:grid-cols-2">
+                    {chartablePositions.map((pos, idx) => {
+                      const prod = products.find((p) => p.id === pos.productId)!;
+                      const pa = productAnalyticsMap.get(pos.productId)!;
+                      const activePhaseId =
+                        posPhaseFilters[prod.id] ?? (prod.phases[0]?.id || 'all');
+                      let seriesPts = pa.navSeries;
+                      if (activePhaseId !== 'all') {
+                        const ph = prod.phases.find((p) => p.id === activePhaseId);
+                        if (ph) {
+                          seriesPts = seriesPts.filter((pt) => {
+                            if (ph.startDate && pt.date < ph.startDate) return false;
+                            if (ph.endDate && pt.date > ph.endDate) return false;
+                            return true;
+                          });
+                        }
+                      }
+                      const resolved = resolveProductBenchmark(prod, products, benchmarks, t);
+                      const sortedBench = [...resolved.data].sort((a, b) =>
+                        a.date.localeCompare(b.date)
+                      );
+                      const exactMap = new Map(sortedBench.map((b) => [b.date, b.value]));
+                      const notionalMap = new Map(
+                        (prod.notionalNavHistory || []).map((n) => [n.date, n.value])
+                      );
+                      const chartPts: NavChartPoint[] = seriesPts.map((pt) => ({
+                        date: pt.date,
+                        primary: pt.displayNav,
+                        notional: notionalMap.get(pt.date) ?? null,
+                        cumulative: null,
+                        benchmark: alignBenchmarkValue(
+                          sortedBench,
+                          exactMap,
+                          pt.date,
+                          resolved.exactOnly
+                        ),
+                      }));
+                      const pal = getChartPalette(theme);
+                      const primaryColor = pal.series[idx % pal.series.length];
+                      const phLabel = (ph: { label: string; labelHant?: string; labelEn?: string }) =>
+                        lang === 'en'
+                          ? ph.labelEn || ph.label
+                          : lang === 'zh-hant'
+                            ? ph.labelHant || ph.label
+                            : ph.label;
+
+                      return (
+                        <div
+                          key={pos.productId}
+                          className="kh-subcard flex flex-col gap-3 p-4 sm:p-5 bg-[var(--surface)]"
+                        >
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <span className="text-sm font-bold text-[var(--text-primary)]">
+                              {pos.platform} · {pos.productName}
+                            </span>
+                            <div className="flex items-center gap-2">
+                              {prod.phases.length > 0 && (
+                                <select
+                                  className="kh-input h-8 text-xs w-auto max-w-[180px]"
+                                  value={activePhaseId}
+                                  onChange={(e) =>
+                                    setPosPhaseFilters((prev) => ({
+                                      ...prev,
+                                      [prod.id]: e.target.value,
+                                    }))
+                                  }
+                                >
+                                  <option value="all">{t('allPhases')}</option>
+                                  {prod.phases.map((ph) => (
+                                    <option key={ph.id} value={ph.id}>
+                                      {phLabel(ph)}
+                                    </option>
+                                  ))}
+                                </select>
+                              )}
+                              <button
+                                type="button"
+                                onClick={() => setInspectProductId(prod.id)}
+                                className="kh-btn kh-btn-ghost kh-btn-sm"
+                              >
+                                <ArrowUpRight size={13} />
+                              </button>
+                            </div>
+                          </div>
+                          <PremiumNavChart
+                            key={`${pos.productId}-${activePhaseId}`}
+                            points={chartPts}
+                            primaryLabel={pos.productName}
+                            benchmarkLabel={resolved.label || undefined}
+                            excessLabel={t('excessReturn')}
+                            navModeLabel={t('navViewMode')}
+                            maxDrawdownLabel={t('maxDrawdown')}
+                            theme={theme}
+                            primaryColor={primaryColor}
+                            height={230}
+                            showRangePills
+                            compact
+                          />
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </section>
+            )}
+
+            {/* 份额申赎台账 */}
+            <section className="kh-card p-5 sm:p-6">
+              <h2 className="mb-4 kh-section-title">{t('lotHistoryTitle')}</h2>
+              <div className="overflow-x-auto">
+                <table className="kh-table">
+                  <thead>
+                    <tr>
+                      <th>{t('date')}</th>
+                      <th>{t('productName')}</th>
+                      <th>{t('type')}</th>
+                      <th className="text-right">{t('amount')}</th>
+                      <th className="text-right">{t('tradeNav')}</th>
+                      <th className="text-right">{t('tradeShares')}</th>
+                      <th>{t('note')}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[...investor.positionLots]
+                      .sort((a, b) => b.date.localeCompare(a.date))
+                      .map((lot) => {
+                        const prod = products.find((p) => p.id === lot.productId);
+                        return (
+                          <tr key={lot.id}>
+                            <td className="num text-xs text-[var(--text-secondary)]">{lot.date}</td>
+                            <td className="font-semibold">{prod?.name || lot.productId}</td>
+                            <td>
+                              <span
+                                className="kh-status-dot"
+                                style={{
+                                  color: lot.type === 'subscribe' ? 'var(--up)' : 'var(--down)',
+                                }}
+                              >
+                                {lot.type === 'subscribe' ? t('subscribe') : t('redeem')}
+                              </span>
+                            </td>
+                            <td className="num text-right">{fmtCurrency(lot.amount)}</td>
+                            <td className="num text-right text-[var(--text-secondary)]">
+                              {fmtNav(lot.unitNav)}
+                            </td>
+                            <td className="num text-right">
+                              {lot.type === 'subscribe' ? '+' : '-'}
+                              {fmtShares(lot.shares)}
+                            </td>
+                            <td className="text-xs text-[var(--text-secondary)]">
+                              {lot.note || '-'}
+                            </td>
+                          </tr>
+                        );
+                      })}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </>
+        )}
+
+        {activeTab === 'interest' && (
+          <>
+            {/* 固定利息汇总指标条 */}
+            <section className="kh-kpi-strip grid grid-cols-1 divide-y divide-[var(--border-subtle)] sm:grid-cols-2 sm:divide-y-0 xl:grid-cols-4 xl:divide-x">
+              <div className="p-5 sm:border-b sm:border-r xl:border-b-0 xl:border-r-0 border-[var(--border-subtle)]">
+                <div className="kh-label">{t('fixedRate')}</div>
+                <div className="num mt-2 text-2xl font-extrabold text-[var(--brand)] leading-none">
+                  {investor.fixedRate != null ? `${(investor.fixedRate * 100).toFixed(2)}%` : '-'}
+                </div>
+              </div>
+              <div className="p-5 sm:border-b xl:border-b-0 border-[var(--border-subtle)]">
+                <div className="kh-label">{t('accruedInterest')}</div>
+                <div className="num mt-2 text-2xl font-extrabold text-[var(--text-primary)] leading-none">
+                  {fmtCurrencyExact(analytics.interest.totalAccrued)}
+                </div>
+              </div>
+              <div className="p-5 sm:border-r xl:border-r-0 border-[var(--border-subtle)]">
+                <div className="kh-label">{t('paidInterest')}</div>
+                <div className="num mt-2 text-2xl font-extrabold text-[var(--up)] leading-none">
+                  {fmtCurrencyExact(analytics.interest.totalPaid)}
+                </div>
+              </div>
+              <div className="p-5">
+                <div className="kh-label">{t('unpaidInterest')}</div>
+                <div
+                  className="num mt-2 text-2xl font-extrabold leading-none"
+                  style={{
+                    color:
+                      analytics.interest.unpaidBalance > 0 ? 'var(--orange-500)' : 'var(--up)',
+                  }}
+                >
+                  {fmtCurrencyExact(analytics.interest.unpaidBalance)}
+                </div>
+              </div>
+            </section>
+
+            {investor.fixedRate != null && investor.fixedRate > 0 && (
+              <FixedIncomeVisualCard
+                fundFlow={investor.fundFlow}
+                fixedRate={investor.fixedRate}
+                interestRecords={interestRecords}
+                interestSummary={analytics.interest}
+                netPrincipal={analytics.netInvested}
+                asOfDate={effectiveAsOf}
+                theme={theme}
+                lang={lang}
+                t={t}
+              />
+            )}
+
+            {analytics.interest.segments.length > 0 && (
+              <section className="kh-card p-5 sm:p-6">
+                <h2 className="kh-section-title">{t('interestSegmentsTitle')}</h2>
+                <p className="kh-section-sub">{t('interestSegmentsSub')}</p>
+                <div className="mt-4 overflow-x-auto">
+                  <table className="kh-table">
+                    <thead>
+                      <tr>
+                        <th>{t('segmentRange')}</th>
+                        <th className="text-right">{t('segmentDays')}</th>
+                        <th className="text-right">{t('segmentPrincipal')}</th>
+                        <th className="text-right">{t('fixedRate')}</th>
+                        <th className="text-right">{t('segmentInterest')}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {analytics.interest.segments.map((seg, idx) => (
+                        <tr key={`${seg.startDate}-${idx}`}>
+                          <td className="num text-xs text-[var(--text-secondary)]">
+                            {seg.startDate} ~ {seg.endDate}
+                          </td>
+                          <td className="num text-right">{seg.days}</td>
+                          <td className="num text-right">{fmtCurrency(seg.principal)}</td>
+                          <td className="num text-right text-[var(--text-secondary)]">
+                            {(seg.rate * 100).toFixed(2)}%
+                          </td>
+                          <td className="num text-right font-semibold text-[var(--up)]">
+                            {fmtCurrencyExact(seg.interest)}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+            )}
+
+            {interestRecords.length > 0 && (
+              <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
+                <section className="kh-card p-5 sm:p-6">
+                  <h2 className="mb-3 kh-section-title">{t('interestTrendTitle')}</h2>
+                  <EChartBox option={interestChartOption} height={240} />
+                </section>
+
+                <section className="kh-card p-5 sm:p-6">
+                  <h2 className="mb-3 kh-section-title">{t('interestRecordsTitle')}</h2>
+                  <div className="max-h-[260px] overflow-y-auto">
+                    <table className="kh-table">
+                      <thead>
+                        <tr>
+                          <th>{t('date')}</th>
+                          <th>{t('platform')}</th>
+                          <th className="text-right">{t('amount')}</th>
+                          <th>{t('note')}</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {[...interestRecords]
+                          .sort((a, b) => b.date.localeCompare(a.date))
+                          .map((r) => (
+                            <tr key={r.id}>
+                              <td className="num text-xs text-[var(--text-secondary)]">{r.date}</td>
+                              <td className="text-xs">{r.platform}</td>
+                              <td className="num text-right text-xs font-semibold text-[var(--up)]">
+                                +{fmtCurrency(r.amount)}
+                              </td>
+                              <td className="text-xs text-[var(--text-secondary)]">
+                                {r.note || '-'}
+                              </td>
+                            </tr>
+                          ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+              </div>
+            )}
+
+            <section className="kh-card p-5 sm:p-6">
+              <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+                <h2 className="kh-section-title">{t('fundFlowTitle')}</h2>
+                <div className="flex items-center gap-4 text-xs">
+                  <span className="num text-[var(--up)] font-semibold">
+                    {t('totalDeposit')} +{fmtCurrency(analytics.totalDeposits)}
+                  </span>
+                  <span className="num text-[var(--down)] font-semibold">
+                    {t('totalWithdrawal')} -{fmtCurrency(analytics.totalWithdrawals)}
+                  </span>
+                </div>
+              </div>
+              <div className="overflow-x-auto">
+                <table className="kh-table">
+                  <thead>
+                    <tr>
+                      <th>{t('date')}</th>
+                      <th>{t('type')}</th>
+                      <th className="text-right">{t('amount')}</th>
+                      <th>{t('note')}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[...investor.fundFlow]
+                      .sort((a, b) => b.date.localeCompare(a.date))
+                      .map((f) => (
+                        <tr key={f.id}>
+                          <td className="num text-xs text-[var(--text-secondary)]">{f.date}</td>
+                          <td>
+                            <span
+                              className="kh-status-dot"
+                              style={{ color: f.type === 'deposit' ? 'var(--up)' : 'var(--down)' }}
+                            >
+                              {f.type === 'deposit' ? t('deposit') : t('withdrawal')}
+                            </span>
+                          </td>
+                          <td
+                            className="num text-right font-semibold"
+                            style={{ color: f.type === 'deposit' ? 'var(--up)' : 'var(--down)' }}
+                          >
+                            {f.type === 'deposit' ? '+' : '-'}
+                            {fmtCurrency(f.amount)}
+                          </td>
+                          <td className="text-xs text-[var(--text-secondary)]">{f.note || '-'}</td>
+                        </tr>
+                      ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </>
+        )}
+
+        {activeTab === 'notices' && (
+          <section className="kh-card p-5 sm:p-6">
+            <h2 className="kh-section-title">{t('noticesTitle')}</h2>
+            <p className="kh-section-sub">{t('noticesSub')}</p>
+            <div className="mt-5 flex flex-col divide-y divide-[var(--border-subtle)]">
+              {investor.notices.length > 0 ? (
+                [...investor.notices]
+                  .sort((a, b) => b.date.localeCompare(a.date))
+                  .map((n, idx) => (
+                    <article key={n.id || idx} className="py-4 first:pt-1 last:pb-1">
+                      <div className="flex flex-wrap items-baseline justify-between gap-3">
+                        <h3 className="text-sm font-bold text-[var(--text-primary)]">{n.title}</h3>
+                        <span className="num text-xs text-[var(--text-tertiary)]">{n.date}</span>
+                      </div>
+                      <p className="mt-1.5 text-sm leading-relaxed text-[var(--text-secondary)] whitespace-pre-wrap">
+                        {n.detail}
+                      </p>
+                    </article>
+                  ))
+              ) : (
+                <div className="py-10 text-center text-sm text-[var(--text-tertiary)]">
+                  {t('noNotices')}
+                </div>
+              )}
+            </div>
+          </section>
+        )}
+      </div>
+
+      {/* 专用 A4 矢量打印报表 */}
+      <article className="print-only text-[#0f172a]">
+        <div className="border-b-2 border-[#0f172a] pb-3 mb-5 flex items-end justify-between">
+          <div>
+            <div className="text-lg font-extrabold">
+              {t('brandName')} · {t('reportTitle')}
+            </div>
+            <div className="text-xs text-[#475569] mt-1">
+              {investor.name} (#{investor.id}) · {t('snapshotLabel')}:{' '}
+              {analytics.latestUpdateDate || snapshotDate}
+            </div>
+          </div>
+          <div className="num text-xs text-[#475569]">
+            {t('reportGeneratedAt')}: {todayIso()}
+          </div>
+        </div>
+
+        <div className="grid grid-cols-4 gap-3 mb-5">
+          <div className="border border-[#cbd5e1] rounded-lg p-3">
+            <div className="text-[11px] text-[#64748b]">
+              {isProtected ? t('protectedPrincipal') : t('totalInvested')}
+            </div>
+            <div className="num text-base font-bold mt-1">{fmtCurrency(analytics.netInvested)}</div>
+          </div>
+          <div className="border border-[#cbd5e1] rounded-lg p-3">
+            <div className="text-[11px] text-[#64748b]">
+              {isProtected ? t('protectedTotalEquity') : t('latestValuation')}
+            </div>
+            <div className="num text-base font-bold mt-1">
+              {fmtCurrency(isProtected ? analytics.protectedTotalEquity : analytics.totalMarketValue)}
+            </div>
+          </div>
+          <div className="border border-[#cbd5e1] rounded-lg p-3">
+            <div className="text-[11px] text-[#64748b]">
+              {isProtected ? t('accruedInterest') : t('totalPnl')}
+            </div>
+            <div className="num text-base font-bold mt-1">
+              {isProtected
+                ? `+${fmtCurrencyExact(analytics.interest.totalAccrued)}`
+                : `${analytics.totalPnl >= 0 ? '+' : ''}${fmtCurrency(analytics.totalPnl)}`}
+            </div>
+          </div>
+          <div className="border border-[#cbd5e1] rounded-lg p-3">
+            <div className="text-[11px] text-[#64748b]">
+              {isProtected ? t('fixedRate') : t('returnRate')}
+            </div>
+            <div className="num text-base font-bold mt-1">
+              {isProtected
+                ? `${(investor.fixedRate! * 100).toFixed(2)}%`
+                : fmtSignedPct(analytics.returnRate)}
+            </div>
+          </div>
+        </div>
+
+        <h3 className="text-sm font-bold mb-2">
+          {isProtected ? t('underlyingDisclosureTitle') : t('positionsTableTitle')}
+        </h3>
+        <table className="kh-table mb-5 border border-[#cbd5e1]">
+          <thead>
+            <tr>
+              <th>{t('productName')}</th>
+              <th>{t('status')}</th>
+              <th className="text-right">{t('shares')}</th>
+              <th className="text-right">{t('latestUnitNav')}</th>
+              <th className="text-right">{t('costBasis')}</th>
+              <th className="text-right">{t('marketValue')}</th>
+              <th className="text-right">{t('returnRate')}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {analytics.positions.map((p) => (
+              <tr key={p.productId}>
+                <td>
+                  {p.platform ? `${p.platform} · ` : ''}
+                  {p.productName}
+                </td>
+                <td>{statusMeta(p.status).label}</td>
+                <td className="num text-right">{fmtShares(p.shares)}</td>
+                <td className="num text-right">{fmtNav(p.latestUnitNav)}</td>
+                <td className="num text-right">
+                  {fmtCurrency(p.isClosed ? p.totalSubscribedCost : p.costBasis)}
+                </td>
+                <td className="num text-right">{fmtCurrency(p.marketValue)}</td>
+                <td className="num text-right">{fmtSignedPct(p.returnRate)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+
+        {analytics.interest.segments.length > 0 && (
+          <div className="print-break-avoid mb-5">
+            <h3 className="text-sm font-bold mb-2">
+              {t('interestSegmentsTitle')} ({t('accruedInterest')}:{' '}
+              {fmtCurrencyExact(analytics.interest.totalAccrued)} / {t('paidInterest')}:{' '}
+              {fmtCurrencyExact(analytics.interest.totalPaid)})
+            </h3>
+            <table className="kh-table border border-[#cbd5e1]">
+              <thead>
+                <tr>
+                  <th>{t('segmentRange')}</th>
+                  <th className="text-right">{t('segmentDays')}</th>
+                  <th className="text-right">{t('segmentPrincipal')}</th>
+                  <th className="text-right">{t('segmentInterest')}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {analytics.interest.segments.map((s, idx) => (
+                  <tr key={idx}>
+                    <td className="num">
+                      {s.startDate} ~ {s.endDate}
+                    </td>
+                    <td className="num text-right">{s.days}</td>
+                    <td className="num text-right">{fmtCurrency(s.principal)}</td>
+                    <td className="num text-right">{fmtCurrencyExact(s.interest)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+
+        <p className="mt-6 border-t border-[#cbd5e1] pt-3 text-[11px] text-[#64748b]">
+          {t('reportDisclaimer')}
+        </p>
+      </article>
+    </div>
+  );
+}

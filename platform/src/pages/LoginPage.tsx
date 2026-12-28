@@ -1,0 +1,281 @@
+import React, { useState } from 'react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  Eye,
+  EyeOff,
+  Lock,
+  Shield,
+  ShieldCheck,
+  Sparkles,
+  User,
+} from 'lucide-react';
+import type { I18nKey } from '../i18n/dict';
+import type { SiteBootStatus } from '../core/storage';
+
+interface LoginPageProps {
+  t: (key: I18nKey, params?: Record<string, string | number>) => string;
+  bootStatus: SiteBootStatus;
+  loading: boolean;
+  onLogin: (role: 'investor' | 'admin', identifier: string, password: string) => Promise<void>;
+  onEnterDemo: () => Promise<void>;
+}
+
+export function LoginPage({
+  t,
+  bootStatus,
+  loading,
+  onLogin,
+  onEnterDemo,
+}: LoginPageProps) {
+  const [role, setRole] = useState<'investor' | 'admin'>('investor');
+  const [identifier, setIdentifier] = useState('');
+  const [password, setPassword] = useState('');
+  const [showPwd, setShowPwd] = useState(false);
+
+  const toggleRole = (next: 'investor' | 'admin') => {
+    setRole(next);
+    setIdentifier('');
+    setPassword('');
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!identifier.trim() || !password.trim() || loading) return;
+    await onLogin(role, identifier, password);
+  };
+
+  return (
+    <div className="flex flex-col items-center justify-center w-full py-2 sm:py-4">
+      {/* 方向 B：左右严格等高的私行对开画布（哑光黑曜石 + 浅香槟金点缀） */}
+      <div
+        className="kh-squircle w-full max-w-[960px] grid grid-cols-1 lg:grid-cols-[1.06fr_0.94fr] items-stretch overflow-hidden border border-[var(--border)] bg-[var(--surface)]"
+        style={{ borderRadius: '22px', boxShadow: 'var(--shadow-md)' }}
+      >
+        {/* 左侧：哑光炭黑私行品牌画布（克制沉稳，浅深主题均高级耐看） */}
+        <section
+          className="relative flex flex-col justify-between gap-8 p-8 sm:p-11 text-[#f5f3ef]"
+          style={{
+            background:
+              'radial-gradient(ellipse 85% 55% at 12% 0%, rgba(212, 180, 131, 0.11), transparent 62%), linear-gradient(160deg, #1b1e24 0%, #13151a 56%, #0e1014 100%)',
+          }}
+        >
+          <div>
+            <div className="inline-flex items-center gap-2 text-[0.7rem] font-semibold tracking-[0.16em] uppercase text-[#d4b483]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#d4b483]" />
+              <span>
+                {t('brandSubtitle')} · {t('portalEyebrow')}
+              </span>
+            </div>
+
+            <h1 className="mt-5 text-[1.75rem] sm:text-[2.05rem] font-extrabold tracking-[-0.025em] leading-[1.24] text-[#f8f7f4]">
+              {t('portalHeading')}
+            </h1>
+            <p className="mt-3 max-w-[34ch] text-[0.88rem] leading-relaxed text-[#a8adb8]">
+              {t('portalDesc')}
+            </p>
+
+            {/* 三条朴素直观的客户服务说明 */}
+            <div className="mt-9 flex flex-col divide-y divide-white/[0.08] border-t border-white/[0.08]">
+              <div className="py-4">
+                <div className="flex items-center gap-2 text-[0.85rem] font-semibold text-[#f3f1ec]">
+                  <span className="h-1 w-1 rounded-full bg-[#d4b483]" />
+                  <span>本金与收益，一目了然</span>
+                </div>
+                <div className="mt-1 pl-3 text-xs leading-relaxed text-[#8d93a0]">
+                  当前投入、最新估值与历史账目清晰分列，无需金融背景也能轻松读懂。
+                </div>
+              </div>
+              <div className="py-4">
+                <div className="flex items-center gap-2 text-[0.85rem] font-semibold text-[#f3f1ec]">
+                  <span className="h-1 w-1 rounded-full bg-[#d4b483]" />
+                  <span>利息与流水，逐笔可查</span>
+                </div>
+                <div className="mt-1 pl-3 text-xs leading-relaxed text-[#8d93a0]">
+                  每笔资金进出与利息发放完整留档，随时支持导出清晰对账单。
+                </div>
+              </div>
+              <div className="pt-4">
+                <div className="flex items-center gap-2 text-[0.85rem] font-semibold text-[#f3f1ec]">
+                  <span className="h-1 w-1 rounded-full bg-[#d4b483]" />
+                  <span>专属账户，独立加密</span>
+                </div>
+                <div className="mt-1 pl-3 text-xs leading-relaxed text-[#8d93a0]">
+                  每位客户独立凭证访问，您的个人资产明细仅自己可见。
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="flex items-center justify-between border-t border-white/[0.08] pt-4 text-xs text-[#7e8594]">
+            <span className="inline-flex items-center gap-2 text-[#c8ccd4]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#34d399]" />
+              <span>{t('brandName')}</span>
+            </span>
+            <span className="num text-[#a8adb8]">
+              {t('snapshotLabel')} {bootStatus.snapshotDate}
+            </span>
+          </div>
+        </section>
+
+        {/* 右侧：纯净对称登录区 + 显眼克制的体验账户入口 */}
+        <section className="flex flex-col justify-between gap-7 p-8 sm:p-11 bg-[var(--surface)]">
+          <div>
+            <div className="mb-7 flex items-start justify-between gap-3">
+              <div>
+                <h2 className="text-[1.3rem] font-extrabold tracking-tight text-[var(--text-primary)]">
+                  {role === 'investor' ? t('investorLogin') : t('adminLogin')}
+                </h2>
+                <p className="mt-1 text-xs text-[var(--text-tertiary)]">
+                  {role === 'investor'
+                    ? '请输入您的姓名与密码，进入个人资产视图'
+                    : '管理员身份登录，维护估值与发布数据'}
+                </p>
+              </div>
+              {role === 'admin' && (
+                <button
+                  type="button"
+                  onClick={() => toggleRole('investor')}
+                  className="inline-flex items-center gap-1 bg-transparent border-0 text-xs text-[var(--text-tertiary)] hover:text-[var(--text-primary)] cursor-pointer shrink-0 pt-1 transition-colors"
+                >
+                  <ArrowLeft size={12} />
+                  <span>返回</span>
+                </button>
+              )}
+            </div>
+
+            <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+              <div>
+                <label className="mb-1.5 block text-xs font-semibold text-[var(--text-secondary)]">
+                  {role === 'investor' ? t('nameOrAlias') : t('adminUsername')}
+                </label>
+                <div className="relative">
+                  <span className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--text-muted)]">
+                    {role === 'investor' ? <User size={15} /> : <Shield size={15} />}
+                  </span>
+                  <input
+                    type="text"
+                    className="kh-input h-11"
+                    style={{ paddingLeft: '40px' }}
+                    value={identifier}
+                    onChange={(e) => setIdentifier(e.target.value)}
+                    placeholder={
+                      role === 'investor' ? t('namePlaceholder') : t('adminPlaceholder')
+                    }
+                    autoComplete="username"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label className="mb-1.5 block text-xs font-semibold text-[var(--text-secondary)]">
+                  {t('password')}
+                </label>
+                <div className="relative">
+                  <span className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--text-muted)]">
+                    <Lock size={15} />
+                  </span>
+                  <input
+                    type={showPwd ? 'text' : 'password'}
+                    className="kh-input h-11"
+                    style={{ paddingLeft: '40px', paddingRight: '40px' }}
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    placeholder={t('passwordPlaceholder')}
+                    autoComplete="current-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setShowPwd((v) => !v)}
+                    className="absolute right-2.5 top-1/2 -translate-y-1/2 inline-flex h-8 w-8 items-center justify-center rounded-[7px] text-[var(--text-tertiary)] hover:text-[var(--text-primary)] bg-transparent border-0 cursor-pointer"
+                    aria-label="Toggle password visibility"
+                  >
+                    {showPwd ? <EyeOff size={15} /> : <Eye size={15} />}
+                  </button>
+                </div>
+              </div>
+
+              {/* 主操作按钮：哑光炭黑（浅色）/ 象牙白（深色），沉稳有质感 */}
+              <button
+                type="submit"
+                disabled={loading}
+                className="kh-squircle mt-2 inline-flex h-11 w-full items-center justify-center gap-2 rounded-[10px] border-0 text-[0.9rem] font-semibold cursor-pointer transition-opacity hover:opacity-90 disabled:opacity-50"
+                style={{
+                  background: 'var(--text-primary)',
+                  color: 'var(--surface)',
+                }}
+              >
+                <span>{loading ? t('loading') : t('login')}</span>
+                {!loading && <ArrowRight size={15} />}
+              </button>
+            </form>
+
+            {/* 显眼且高级的体验账户入口 */}
+            {bootStatus.hasDemoData && role === 'investor' && (
+              <div className="mt-5">
+                <div className="relative mb-4 flex items-center justify-center">
+                  <span className="w-full border-t border-[var(--border-subtle)]" />
+                  <span className="bg-[var(--surface)] px-3 text-[0.7rem] text-[var(--text-muted)] shrink-0">
+                    或先体验界面
+                  </span>
+                  <span className="w-full border-t border-[var(--border-subtle)]" />
+                </div>
+
+                <button
+                  type="button"
+                  disabled={loading}
+                  onClick={onEnterDemo}
+                  className="kh-squircle group flex w-full items-center justify-between gap-3 rounded-[12px] border px-4 py-3 text-left transition-all cursor-pointer"
+                  style={{
+                    borderColor: 'rgba(212, 180, 131, 0.45)',
+                    background: 'rgba(212, 180, 131, 0.08)',
+                  }}
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <span
+                      className="kh-squircle flex h-8 w-8 shrink-0 items-center justify-center rounded-[8px]"
+                      style={{
+                        background: 'rgba(212, 180, 131, 0.18)',
+                        color: '#b58d52',
+                      }}
+                    >
+                      <Sparkles size={15} />
+                    </span>
+                    <div className="min-w-0">
+                      <div className="text-[0.84rem] font-bold text-[var(--text-primary)] leading-tight">
+                        免密体验演示账户
+                      </div>
+                      <div className="mt-0.5 truncate text-[0.72rem] text-[var(--text-tertiary)]">
+                        直接浏览模拟资产视图与对账单，无需密码
+                      </div>
+                    </div>
+                  </div>
+                  <ArrowRight
+                    size={15}
+                    className="shrink-0 text-[#b58d52] transition-transform group-hover:translate-x-0.5"
+                  />
+                </button>
+              </div>
+            )}
+          </div>
+
+          <div className="flex items-center justify-between border-t border-[var(--border-subtle)] pt-4 text-xs text-[var(--text-tertiary)]">
+            <span className="inline-flex items-center gap-1.5">
+              <ShieldCheck size={13} className="text-[var(--up)] shrink-0" />
+              <span>专属加密访问</span>
+            </span>
+            <button
+              type="button"
+              onClick={() => toggleRole(role === 'investor' ? 'admin' : 'investor')}
+              className="bg-transparent border-0 text-[var(--text-tertiary)] hover:text-[var(--text-primary)] cursor-pointer transition-colors"
+            >
+              {role === 'investor' ? t('adminLogin') : t('investorLogin')}
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+  );
+}

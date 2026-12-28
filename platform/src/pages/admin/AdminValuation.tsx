@@ -1,0 +1,736 @@
+import React, { useMemo, useRef, useState } from 'react';
+import { Check, FileSpreadsheet, Pencil, Plus, Save, Trash2, X } from 'lucide-react';
+import {
+  computeProductAnalytics,
+  fmtCurrency,
+  fmtNav,
+  fmtSignedPct,
+  todayIso,
+  visibleRealProducts,
+} from '../../core/finance';
+import { parseFuturesAiExcel, type ParsedFuturesWorkbook } from '../../core/excelFutures';
+import { generateUniqueId } from '../../core/storage';
+import type { PlatformDataV2 } from '../../core/schema';
+import type { I18nKey } from '../../i18n/dict';
+
+interface AdminValuationProps {
+  data: PlatformDataV2;
+  onUpdateData: (updater: (prev: PlatformDataV2) => PlatformDataV2, message?: string) => void;
+  t: (key: I18nKey) => string;
+}
+
+export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
+  const [tab, setTab] = useState<'batch' | 'profit' | 'benchmarks'>('batch');
+  const realProducts = useMemo(() => visibleRealProducts(data.products), [data.products]);
+
+  // 批量估值录入状态
+  const [batchDate, setBatchDate] = useState(todayIso());
+  const [batchValues, setBatchValues] = useState<Record<string, string>>({});
+
+  // 单产品历史查看与编辑
+  const [inspectProductId, setInspectProductId] = useState<string>(realProducts[0]?.id || '');
+  const [editingDate, setEditingDate] = useState<string | null>(null);
+  const [editingVal, setEditingVal] = useState<string>('');
+
+  // 利润提取表单
+  const riskProducts = useMemo(
+    () => realProducts.filter((p) => !p.excludeFromRiskTotal && p.category !== 'cash'),
+    [realProducts]
+  );
+  const [profitProdId, setProfitProdId] = useState<string>(riskProducts[0]?.id || '');
+  const [profitDate, setProfitDate] = useState(todayIso());
+  const [profitAmount, setProfitAmount] = useState('');
+  const [profitNote, setProfitNote] = useState('');
+
+  // 基准指数表单
+  const [benchKey, setBenchKey] = useState<'csi1000' | 'cta' | 'citicComposite' | 'zhongtaiComposite'>('csi1000');
+  const [benchDate, setBenchDate] = useState(todayIso());
+  const [benchVal, setBenchVal] = useState('');
+  const excelSyncInputRef = useRef<HTMLInputElement | null>(null);
+
+  const handleSyncFuturesExcel = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const files = Array.from(e.target.files || []);
+    if (files.length === 0) return;
+    try {
+      const results: ParsedFuturesWorkbook[] = [];
+      for (const file of files) {
+        const buf = await file.arrayBuffer();
+        results.push(await parseFuturesAiExcel(buf, file.name));
+      }
+      onUpdateData((prev) => {
+        let nextProducts = [...prev.products];
+        let nextBenchmarks = { ...prev.benchmarks };
+        let nextSnapshot = prev.snapshotDate;
+        for (const r of results) {
+          if (r.removeProductIds?.length) {
+            const toRemove = new Set(r.removeProductIds);
+            nextProducts = nextProducts.filter((p) => !toRemove.has(p.id));
+          }
+          const exists = nextProducts.some((p) => p.id === r.product.id);
+          nextProducts = exists
+            ? nextProducts.map((p) => (p.id === r.product.id ? r.product : p))
+            : [r.product, ...nextProducts];
+          if (r.benchmarkKey && r.benchmarkSeries.length > 0) {
+            nextBenchmarks = { ...nextBenchmarks, [r.benchmarkKey]: r.benchmarkSeries };
+          }
+          if (r.latestDate && r.latestDate > nextSnapshot) {
+            nextSnapshot = r.latestDate;
+          }
+        }
+        return {
+          ...prev,
+          snapshotDate: nextSnapshot,
+          products: nextProducts,
+          benchmarks: nextBenchmarks,
+        };
+      }, `已同步 ${results.map((r) => `${r.product.platform}·${r.product.name}(${r.product.valueHistory.length}日)`).join('、')}`);
+    } catch (err) {
+      alert(`同步期货 Excel 失败：${err instanceof Error ? err.message : String(err)}`);
+    } finally {
+      e.target.value = '';
+    }
+  };
+
+  const analyticsMap = useMemo(() => {
+    const m = new Map<string, ReturnType<typeof computeProductAnalytics>>();
+    for (const p of realProducts) {
+      m.set(p.id, computeProductAnalytics(p, data.profitRecords));
+    }
+    return m;
+  }, [realProducts, data.profitRecords]);
+
+  const handleSaveBatch = (e: React.FormEvent) => {
+    e.preventDefault();
+    const updates: Array<{ productId: string; value: number }> = [];
+    for (const p of realProducts) {
+      const raw = (batchValues[p.id] || '').trim();
+      if (!raw) continue;
+      const num = parseFloat(raw);
+      if (Number.isFinite(num) && num >= 0) {
+        updates.push({ productId: p.id, value: num });
+      }
+    }
+    if (updates.length === 0) return;
+
+    onUpdateData((prev) => {
+      const map = new Map(updates.map((u) => [u.productId, u.value]));
+      const nextProducts = prev.products.map((p) => {
+        const nextVal = map.get(p.id);
+        if (nextVal === undefined) return p;
+        const exists = p.valueHistory.some((h) => h.date === batchDate);
+        const nextHistory = exists
+          ? p.valueHistory.map((h) => (h.date === batchDate ? { ...h, value: nextVal } : h))
+          : [...p.valueHistory, { date: batchDate, value: nextVal }];
+        nextHistory.sort((a, b) => a.date.localeCompare(b.date));
+        return { ...p, valueHistory: nextHistory };
+      });
+      const nextSnapshot = batchDate > prev.snapshotDate ? batchDate : prev.snapshotDate;
+      return { ...prev, snapshotDate: nextSnapshot, products: nextProducts };
+    }, `已批量更新 ${updates.length} 个产品 ${batchDate} 的估值`);
+    setBatchValues({});
+  };
+
+  const inspectedProduct = realProducts.find((p) => p.id === inspectProductId) || null;
+  const inspectedHistory = useMemo(() => {
+    if (!inspectedProduct) return [];
+    return [...inspectedProduct.valueHistory].sort((a, b) => b.date.localeCompare(a.date));
+  }, [inspectedProduct]);
+
+  const handleSaveHistoryEdit = (date: string) => {
+    if (!inspectedProduct) return;
+    const num = parseFloat(editingVal);
+    if (!Number.isFinite(num) || num < 0) return;
+    onUpdateData(
+      (prev) => ({
+        ...prev,
+        products: prev.products.map((p) =>
+          p.id === inspectedProduct.id
+            ? {
+                ...p,
+                valueHistory: p.valueHistory.map((h) =>
+                  h.date === date ? { ...h, value: num } : h
+                ),
+              }
+            : p
+        ),
+      }),
+      `已修改 ${inspectedProduct.name} ${date} 估值`
+    );
+    setEditingDate(null);
+  };
+
+  const handleDeleteHistoryPoint = (date: string) => {
+    if (!inspectedProduct || !confirm(`确定删除 ${inspectedProduct.name} 在 ${date} 的估值记录吗？`)) {
+      return;
+    }
+    onUpdateData(
+      (prev) => ({
+        ...prev,
+        products: prev.products.map((p) =>
+          p.id === inspectedProduct.id
+            ? { ...p, valueHistory: p.valueHistory.filter((h) => h.date !== date) }
+            : p
+        ),
+      }),
+      `已删除 ${date} 估值记录`
+    );
+  };
+
+  const handleAddProfit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const amt = parseFloat(profitAmount);
+    if (!profitProdId || !profitDate || !Number.isFinite(amt) || amt <= 0) return;
+    onUpdateData(
+      (prev) => ({
+        ...prev,
+        profitRecords: [
+          ...prev.profitRecords,
+          {
+            id: generateUniqueId('PROF'),
+            productId: profitProdId,
+            date: profitDate,
+            amount: amt,
+            note: profitNote.trim(),
+          },
+        ],
+      }),
+      '已保存利润提取记录'
+    );
+    setProfitAmount('');
+    setProfitNote('');
+  };
+
+  const handleDeleteProfit = (id: string) => {
+    if (!confirm('确认删除该笔利润提取记录？')) return;
+    onUpdateData(
+      (prev) => ({
+        ...prev,
+        profitRecords: prev.profitRecords.filter((r) => r.id !== id),
+      }),
+      '已删除利润提取记录'
+    );
+  };
+
+  const handleSaveBenchmark = (e: React.FormEvent) => {
+    e.preventDefault();
+    const num = parseFloat(benchVal);
+    if (!benchDate || !Number.isFinite(num) || num <= 0) return;
+    onUpdateData(
+      (prev) => {
+        const list = prev.benchmarks[benchKey];
+        const exists = list.some((p) => p.date === benchDate);
+        const nextList = exists
+          ? list.map((p) => (p.date === benchDate ? { date: benchDate, value: num } : p))
+          : [...list, { date: benchDate, value: num }];
+        nextList.sort((a, b) => a.date.localeCompare(b.date));
+        return {
+          ...prev,
+          benchmarks: { ...prev.benchmarks, [benchKey]: nextList },
+        };
+      },
+      `已更新基准 ${benchKey.toUpperCase()} (${benchDate})`
+    );
+    setBenchVal('');
+  };
+
+  const totalProfit = data.profitRecords.reduce((s, r) => s + r.amount, 0);
+
+  return (
+    <div className="flex flex-col gap-6">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div className="flex flex-wrap items-center gap-3">
+          <h1 className="text-[1.35rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-tight">
+            {t('navAdminValuation')}
+          </h1>
+          <button
+            type="button"
+            onClick={() => excelSyncInputRef.current?.click()}
+            className="kh-btn kh-btn-ghost kh-btn-sm"
+          >
+            <FileSpreadsheet size={14} />
+            <span>{t('syncFuturesExcel')}</span>
+          </button>
+          <input
+            ref={excelSyncInputRef}
+            type="file"
+            accept=".xlsx,.xls"
+            multiple
+            className="hidden"
+            onChange={handleSyncFuturesExcel}
+          />
+        </div>
+
+        <div className="kh-segmented">
+          {(['batch', 'profit', 'benchmarks'] as const).map((k) => {
+            const labelKey: Record<typeof k, I18nKey> = {
+              batch: 'batchValuationTab',
+              profit: 'profitExtractionTab',
+              benchmarks: 'benchmarksTab',
+            };
+            return (
+              <button
+                key={k}
+                type="button"
+                onClick={() => setTab(k)}
+                className={`kh-segmented-btn ${tab === k ? 'is-active' : ''}`}
+              >
+                {t(labelKey[k])}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {tab === 'batch' && (
+        <>
+          {/* 批量估值录入矩阵 */}
+          <form onSubmit={handleSaveBatch} className="kh-card p-5">
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 className="text-base font-bold text-[var(--text-primary)]">
+                  {t('batchValuationTab')}
+                </h2>
+                <p className="text-xs text-[var(--text-secondary)] mt-0.5">
+                  选定日期后一次性录入多个产品市值，实时校验涨跌幅与预计单位净值，留空项不会覆盖
+                </p>
+              </div>
+              <div className="flex items-center gap-2">
+                <label className="text-xs font-semibold text-[var(--text-secondary)]">
+                  {t('batchDateLabel')}
+                </label>
+                <input
+                  type="date"
+                  className="kh-input h-9 w-36 text-xs num"
+                  value={batchDate}
+                  onChange={(e) => setBatchDate(e.target.value)}
+                  required
+                />
+              </div>
+            </div>
+
+            <div className="overflow-x-auto">
+              <table className="kh-table">
+                <thead>
+                  <tr>
+                    <th>{t('productName')}</th>
+                    <th className="text-right">{t('prevValuation')}</th>
+                    <th className="text-right">{t('newValuation')}</th>
+                    <th className="text-right">{t('dailyChange')}</th>
+                    <th className="text-right">{t('impliedUnitNav')}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {realProducts.map((p) => {
+                    const pa = analyticsMap.get(p.id)!;
+                    const inputVal = batchValues[p.id] || '';
+                    const parsed = parseFloat(inputVal);
+                    const hasNew = inputVal.trim() !== '' && Number.isFinite(parsed) && parsed >= 0;
+                    const pctChange =
+                      hasNew && pa.latestValue > 0
+                        ? (parsed - pa.latestValue) / pa.latestValue
+                        : null;
+                    const impliedNav =
+                      hasNew && pa.latestPoolShares > 0 ? parsed / pa.latestPoolShares : null;
+                    return (
+                      <tr key={p.id} style={{ opacity: pa.isClosed ? 0.65 : 1 }}>
+                        <td>
+                          <div className="flex items-center gap-1.5">
+                            <span className="font-semibold">{p.name}</span>
+                            {pa.isClosed && (
+                              <span
+                                className="kh-squircle rounded-[6px] px-1.5 py-0.5 text-[0.65rem] font-semibold"
+                                style={{ background: 'var(--down-bg)', color: 'var(--down)' }}
+                              >
+                                {t('statusClosed')}
+                              </span>
+                            )}
+                            {pa.isWindingDown && (
+                              <span
+                                className="kh-squircle rounded-[6px] px-1.5 py-0.5 text-[0.65rem] font-semibold"
+                                style={{ background: 'var(--warn-bg)', color: 'var(--warn)' }}
+                              >
+                                {t('statusWindingDown')}
+                              </span>
+                            )}
+                          </div>
+                          <div className="text-xs text-[var(--text-tertiary)]">{p.platform}</div>
+                        </td>
+                        <td className="num text-right">
+                          <div>{fmtCurrency(pa.latestValue)}</div>
+                          <div className="text-[0.7rem] text-[var(--text-tertiary)]">
+                            {pa.latestValueDate || '-'}
+                          </div>
+                        </td>
+                        <td className="text-right">
+                          {pa.isClosed ? (
+                            <span className="text-xs text-[var(--text-tertiary)]">
+                              已清盘归档（如需修订请在下方历史表中编辑）
+                            </span>
+                          ) : (
+                            <input
+                              type="number"
+                              step="0.01"
+                              min="0"
+                              className="kh-input h-9 w-40 text-right num ml-auto"
+                              placeholder={String(Math.round(pa.latestValue))}
+                              value={inputVal}
+                              onChange={(e) =>
+                                setBatchValues((prev) => ({ ...prev, [p.id]: e.target.value }))
+                              }
+                            />
+                          )}
+                        </td>
+                        <td
+                          className="num text-right font-semibold"
+                          style={{
+                            color:
+                              pctChange === null
+                                ? 'var(--text-tertiary)'
+                                : pctChange >= 0
+                                  ? 'var(--up)'
+                                  : 'var(--down)',
+                          }}
+                        >
+                          {pctChange === null ? '-' : fmtSignedPct(pctChange)}
+                        </td>
+                        <td className="num text-right font-semibold text-[var(--text-primary)]">
+                          {impliedNav === null ? fmtNav(pa.latestUnitNav) : fmtNav(impliedNav)}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+
+            <div className="mt-4 flex justify-end">
+              <button type="submit" className="kh-btn kh-btn-primary">
+                <Save size={15} />
+                <span>{t('saveBatchValuation')}</span>
+              </button>
+            </div>
+          </form>
+
+          {/* 单产品历史估值查询与行内编辑（彻底修复旧版坏掉的 edit-value-history） */}
+          <section className="kh-card p-5">
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+              <h2 className="text-base font-bold text-[var(--text-primary)]">
+                {t('valueHistoryTitle')}
+              </h2>
+              <select
+                className="kh-input h-9 w-auto min-w-[180px] text-xs"
+                value={inspectProductId}
+                onChange={(e) => {
+                  setInspectProductId(e.target.value);
+                  setEditingDate(null);
+                }}
+              >
+                {realProducts.map((p) => (
+                  <option key={p.id} value={p.id}>
+                    {p.name} ({p.platform}) · {p.valueHistory.length} 条
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="max-h-[340px] overflow-y-auto">
+              <table className="kh-table">
+                <thead>
+                  <tr>
+                    <th>{t('date')}</th>
+                    <th className="text-right">{t('marketValue')}</th>
+                    <th className="text-right">{t('dailyChange')}</th>
+                    <th className="text-right">{t('actions')}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {inspectedHistory.map((h, idx) => {
+                    const prev = inspectedHistory[idx + 1];
+                    const delta = prev ? h.value - prev.value : 0;
+                    const isEditing = editingDate === h.date;
+                    return (
+                      <tr key={h.date}>
+                        <td className="num">{h.date}</td>
+                        <td className="num text-right font-semibold">
+                          {isEditing ? (
+                            <input
+                              type="number"
+                              step="0.01"
+                              className="kh-input h-8 w-36 text-right num ml-auto"
+                              value={editingVal}
+                              onChange={(e) => setEditingVal(e.target.value)}
+                            />
+                          ) : (
+                            fmtCurrency(h.value)
+                          )}
+                        </td>
+                        <td
+                          className="num text-right"
+                          style={{ color: delta >= 0 ? 'var(--up)' : 'var(--down)' }}
+                        >
+                          {prev ? `${delta >= 0 ? '+' : ''}${fmtCurrency(delta)}` : '-'}
+                        </td>
+                        <td className="text-right">
+                          {isEditing ? (
+                            <div className="inline-flex gap-1">
+                              <button
+                                type="button"
+                                onClick={() => handleSaveHistoryEdit(h.date)}
+                                className="kh-btn kh-btn-primary kh-btn-sm"
+                              >
+                                <Check size={13} />
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => setEditingDate(null)}
+                                className="kh-btn kh-btn-ghost kh-btn-sm"
+                              >
+                                <X size={13} />
+                              </button>
+                            </div>
+                          ) : (
+                            <div className="inline-flex gap-1">
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setEditingDate(h.date);
+                                  setEditingVal(String(h.value));
+                                }}
+                                className="kh-btn kh-btn-ghost kh-btn-sm"
+                              >
+                                <Pencil size={12} />
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => handleDeleteHistoryPoint(h.date)}
+                                className="kh-btn kh-btn-danger kh-btn-sm"
+                              >
+                                <Trash2 size={12} />
+                              </button>
+                            </div>
+                          )}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </>
+      )}
+
+      {tab === 'profit' && (
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-[0.9fr_1.1fr] items-start">
+          <form onSubmit={handleAddProfit} className="kh-card p-5 flex flex-col gap-3.5">
+            <div>
+              <h2 className="text-base font-bold text-[var(--text-primary)]">
+                {t('profitExtractionTab')}
+              </h2>
+              <p className="text-xs text-[var(--text-secondary)] mt-0.5">
+                记录从策略账户提取的已实现利润，系统会自动计入产品累计净值与历史利润瀑布
+              </p>
+            </div>
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                {t('productName')}
+              </label>
+              <select
+                className="kh-input"
+                value={profitProdId}
+                onChange={(e) => setProfitProdId(e.target.value)}
+                required
+              >
+                {riskProducts.map((p) => (
+                  <option key={p.id} value={p.id}>
+                    {p.name} ({p.platform})
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div className="grid grid-cols-2 gap-3">
+              <div>
+                <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                  {t('date')}
+                </label>
+                <input
+                  type="date"
+                  className="kh-input num"
+                  value={profitDate}
+                  onChange={(e) => setProfitDate(e.target.value)}
+                  required
+                />
+              </div>
+              <div>
+                <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                  {t('amount')} (¥)
+                </label>
+                <input
+                  type="number"
+                  step="0.01"
+                  className="kh-input num"
+                  value={profitAmount}
+                  onChange={(e) => setProfitAmount(e.target.value)}
+                  required
+                />
+              </div>
+            </div>
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                {t('note')}
+              </label>
+              <input
+                type="text"
+                className="kh-input"
+                value={profitNote}
+                onChange={(e) => setProfitNote(e.target.value)}
+              />
+            </div>
+            <button type="submit" className="kh-btn kh-btn-primary">
+              <Plus size={15} />
+              <span>{t('save')}</span>
+            </button>
+          </form>
+
+          <section className="kh-card p-5">
+            <div className="mb-3 flex items-center justify-between">
+              <h3 className="text-sm font-bold text-[var(--text-primary)]">
+                {t('extractedProfit')}: <span className="num text-[var(--up)]">{fmtCurrency(totalProfit)}</span>
+              </h3>
+              <span className="num text-xs text-[var(--text-tertiary)]">
+                {data.profitRecords.length} 条
+              </span>
+            </div>
+            <table className="kh-table">
+              <thead>
+                <tr>
+                  <th>{t('date')}</th>
+                  <th>{t('productName')}</th>
+                  <th className="text-right">{t('amount')}</th>
+                  <th>{t('note')}</th>
+                  <th />
+                </tr>
+              </thead>
+              <tbody>
+                {[...data.profitRecords]
+                  .sort((a, b) => b.date.localeCompare(a.date))
+                  .map((r) => (
+                    <tr key={r.id}>
+                      <td className="num text-xs">{r.date}</td>
+                      <td className="text-xs font-semibold">
+                        {data.products.find((p) => p.id === r.productId)?.name || r.productId}
+                      </td>
+                      <td className="num text-right text-xs font-semibold text-[var(--up)]">
+                        +{fmtCurrency(r.amount)}
+                      </td>
+                      <td className="text-xs text-[var(--text-secondary)]">{r.note || '-'}</td>
+                      <td className="text-right">
+                        <button
+                          type="button"
+                          onClick={() => handleDeleteProfit(r.id)}
+                          className="text-xs text-[var(--down)] bg-transparent border-0 cursor-pointer"
+                        >
+                          {t('delete')}
+                        </button>
+                      </td>
+                    </tr>
+                  ))}
+              </tbody>
+            </table>
+          </section>
+        </div>
+      )}
+
+      {tab === 'benchmarks' && (
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-[0.85fr_1.15fr] items-start">
+          <form onSubmit={handleSaveBenchmark} className="kh-card p-5 flex flex-col gap-3.5">
+            <h2 className="text-base font-bold text-[var(--text-primary)]">
+              {t('benchmarksTab')}
+            </h2>
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                基准序列
+              </label>
+              <select
+                className="kh-input"
+                value={benchKey}
+                onChange={(e) =>
+                  setBenchKey(
+                    e.target.value as 'csi1000' | 'cta' | 'citicComposite' | 'zhongtaiComposite'
+                  )
+                }
+              >
+                <option value="csi1000">{t('benchmarkCsi1000')} ({data.benchmarks.csi1000.length} 点)</option>
+                <option value="cta">{t('benchmarkCta')} ({data.benchmarks.cta.length} 点)</option>
+                <option value="citicComposite">
+                  {t('benchmarkCiticComposite')} ({data.benchmarks.citicComposite.length} 点)
+                </option>
+                <option value="zhongtaiComposite">
+                  {t('benchmarkZhongtaiComposite')} ({data.benchmarks.zhongtaiComposite.length} 点)
+                </option>
+              </select>
+            </div>
+            <div className="grid grid-cols-2 gap-3">
+              <div>
+                <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                  {t('date')}
+                </label>
+                <input
+                  type="date"
+                  className="kh-input num"
+                  value={benchDate}
+                  onChange={(e) => setBenchDate(e.target.value)}
+                  required
+                />
+              </div>
+              <div>
+                <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                  收盘点位 / 净值
+                </label>
+                <input
+                  type="number"
+                  step="0.0001"
+                  className="kh-input num"
+                  value={benchVal}
+                  onChange={(e) => setBenchVal(e.target.value)}
+                  required
+                />
+              </div>
+            </div>
+            <button type="submit" className="kh-btn kh-btn-primary">
+              <Plus size={15} />
+              <span>录入 / 更新点位</span>
+            </button>
+          </form>
+
+          <section className="kh-card p-5">
+            <h3 className="mb-3 text-sm font-bold text-[var(--text-primary)]">
+              最近 20 条记录 ({benchKey === 'csi1000' ? t('benchmarkCsi1000') : t('benchmarkCta')})
+            </h3>
+            <div className="max-h-[300px] overflow-y-auto">
+              <table className="kh-table">
+                <thead>
+                  <tr>
+                    <th>{t('date')}</th>
+                    <th className="text-right">点位 / 净值</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[...data.benchmarks[benchKey]]
+                    .sort((a, b) => b.date.localeCompare(a.date))
+                    .slice(0, 20)
+                    .map((pt) => (
+                      <tr key={pt.date}>
+                        <td className="num">{pt.date}</td>
+                        <td className="num text-right font-semibold">{pt.value}</td>
+                      </tr>
+                    ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      )}
+    </div>
+  );
+}
