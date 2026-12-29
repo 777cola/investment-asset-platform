@@ -1358,10 +1358,10 @@ export function ProductDetailView({
               <table className="kh-table">
                 <thead>
                   <tr>
-                    <th>{t('date')}</th>
-                    <th>{t('type')}</th>
-                    <th className="text-right">{t('amount')}</th>
-                    <th>{t('note')}</th>
+                    <th className="px-2 sm:px-3">{t('date')}</th>
+                    <th className="px-1.5 sm:px-3">{t('type')}</th>
+                    <th className="px-1.5 sm:px-3 text-right">{t('amount')}</th>
+                    <th className="px-2 sm:px-3">{t('note')}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -1369,23 +1369,25 @@ export function ProductDetailView({
                     .sort((a, b) => b.date.localeCompare(a.date))
                     .map((tx, idx) => (
                       <tr key={tx.id || `${tx.date}-${idx}`}>
-                        <td className="num text-xs text-[var(--text-secondary)]">{tx.date}</td>
-                        <td>
+                        <td className="px-2 sm:px-3 num text-[0.72rem] sm:text-xs text-[var(--text-secondary)]">
+                          {tx.date}
+                        </td>
+                        <td className="px-1.5 sm:px-3">
                           <span
-                            className="kh-status-dot"
+                            className="kh-status-dot text-[0.72rem] sm:text-xs"
                             style={{ color: tx.type === 'deposit' ? 'var(--up)' : 'var(--down)' }}
                           >
                             {tx.type === 'deposit' ? t('deposit') : t('withdrawal')}
                           </span>
                         </td>
                         <td
-                          className="num text-right text-xs font-bold"
+                          className="px-1.5 sm:px-3 num text-right text-[0.72rem] sm:text-xs font-bold"
                           style={{ color: tx.type === 'deposit' ? 'var(--up)' : 'var(--down)' }}
                         >
                           {tx.type === 'deposit' ? '+' : '-'}
                           {fmtCurrency(tx.amount)}
                         </td>
-                        <td className="text-xs text-[var(--text-secondary)]">
+                        <td className="px-2 sm:px-3 text-[0.72rem] sm:text-xs text-[var(--text-secondary)] break-words">
                           {localizeCommonNote(tx.note, lang) || '-'}
                         </td>
                       </tr>
