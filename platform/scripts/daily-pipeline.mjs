@@ -201,7 +201,7 @@ async function main() {
     const demoNote = nineGridUpdated
       ? `九宫格演示组合已同步更新至 ${nineGridSummary.newLastDate}${demoPushedCommit ? ` 并推送上线（${demoPushedCommit}）` : ''}。`
       : '本次已跳过平台推送与日报生成。';
-    const notice = `恺皓资本日报提醒 (${todayIso})：截至 19:00 未在「中信/中泰期货 AI更新.xlsx」中检测到今日新数据（当前最新日期为 ${syncSummary.excelMaxDate || '未知'}），可能为休市日或台账尚未更新，已跳过实盘日报生成。${demoNote}`;
+    const notice = `恺皓资本日报提醒 (${todayIso})：截至 19:00 未在「期货监控报告（中信/中泰期货 日报）」中检测到今日新结算日报（当前最新日期为 ${syncSummary.excelMaxDate || '未知'}），可能为休市日或监控中心结算单尚未下载，已跳过实盘日报生成。${demoNote}`;
     console.log(`[daily:pipeline] Freshness gate triggered: ${notice}`);
     if (!skipWechat) {
       try {

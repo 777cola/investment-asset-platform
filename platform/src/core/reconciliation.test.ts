@@ -259,35 +259,50 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
       expect(ca.currentPhaseMaxDrawdown).toBeCloseTo(0.3073, 3);
       expect(ca.displayMaxDrawdown).toBeCloseTo(0.3073, 3);
 
-      expect(v2.benchmarks.citicComposite.length).toBe(189);
+      expect(v2.benchmarks.citicComposite.length).toBeGreaterThanOrEqual(189);
     }
 
-    // 校验中泰期货宽基第二阶段复权单位净值与 Excel 指数对比完全一致（0.3406）
+    // 校验中泰期货宽基：既保留 2026-12-25 历史节点精确一致（0.3406 / 0.9176 / +12.92%），又支持每日增量新交易日动态对账
     const zt = v2.products.find((p) => p.id === 'P-ZHONGTAI-INDEX');
     expect(zt).toBeDefined();
+    let ztLatestAlphaStr = '';
+    let ztLatestDdStr = '';
     if (zt) {
       const za = computeProductAnalytics(zt, v2.profitRecords);
       expect(za.netInvested).toBeCloseTo(843001, 2);
-      expect(za.latestValue).toBeCloseTo(520808.04, 2);
+      const vh1225 = zt.valueHistory.find((pt) => pt.date === '2026-12-25');
+      expect(vh1225?.value).toBeCloseTo(520808.04, 2);
+      expect(za.latestValue).toBeCloseTo(zt.valueHistory.at(-1)!.value, 2);
+
       const p2Start = za.navSeries.find((pt) => pt.date === '2026-09-18');
-      const p2End = za.navSeries.at(-1);
+      const p2At1225 = za.navSeries.find((pt) => pt.date === '2026-12-25');
       expect(p2Start).toBeDefined();
-      expect(p2End).toBeDefined();
-      if (p2Start && p2End) {
-        expect(p2End.unitNav / p2Start.unitNav).toBeCloseTo(0.3406, 3);
+      expect(p2At1225).toBeDefined();
+      if (p2Start && p2At1225) {
+        expect(p2At1225.unitNav / p2Start.unitNav).toBeCloseTo(0.3406, 3);
       }
-      expect(v2.benchmarks.zhongtaiComposite.length).toBe(65);
-      // 校验中泰期货去杠杆名义本金净值序列与名义超额 Alpha（0.9176 vs 基准 0.7883 -> +12.92%）
-      expect(zt.notionalNavHistory?.length).toBe(65);
-      const lastNotional = zt.notionalNavHistory!.at(-1)!.value;
-      const lastZtBench = v2.benchmarks.zhongtaiComposite.at(-1)!.value;
-      expect(lastNotional).toBeCloseTo(0.917553, 4);
-      expect(lastNotional - lastZtBench).toBeCloseTo(0.1292, 3);
-      // 校验中泰期货当前阶段（第二阶段）最大回撤按名义去杠杆口径为 -20.25%，而非保证金全周期 -79.88%
+
+      expect(v2.benchmarks.zhongtaiComposite.length).toBeGreaterThanOrEqual(65);
+      expect(zt.notionalNavHistory?.length).toBeGreaterThanOrEqual(65);
+      const notional1225 = zt.notionalNavHistory!.find((pt) => pt.date === '2026-12-25')!.value;
+      const bench1225 = v2.benchmarks.zhongtaiComposite.find((pt) => pt.date === '2026-12-25')!.value;
+      expect(notional1225).toBeCloseTo(0.917553, 4);
+      expect(notional1225 - bench1225).toBeCloseTo(0.1292, 3);
+
+      const lastNotionalPt = zt.notionalNavHistory!.at(-1)!;
+      const lastBenchPt =
+        v2.benchmarks.zhongtaiComposite.find((pt) => pt.date === lastNotionalPt.date) ||
+        v2.benchmarks.zhongtaiComposite.at(-1)!;
+      const latestAlphaPct = (lastNotionalPt.value - lastBenchPt.value) * 100;
+      ztLatestAlphaStr = `${latestAlphaPct >= 0 ? '+' : ''}${latestAlphaPct.toFixed(2)}%`;
+
+      // 校验中泰期货当前阶段（第二阶段）最大回撤按名义去杠杆口径而非保证金全周期 -79.88%
       expect(za.currentPhase?.id).toBe('phase2');
       expect(za.currentPhaseDrawdownIsNotional).toBe(true);
-      expect(za.currentPhaseMaxDrawdown).toBeCloseTo(0.2025, 3);
-      expect(za.displayMaxDrawdown).toBeCloseTo(0.2025, 3);
+      expect(za.currentPhaseMaxDrawdown).toBeGreaterThanOrEqual(0.202);
+      expect(za.currentPhaseMaxDrawdown).toBeLessThan(0.5);
+      expect(za.displayMaxDrawdown).toBeCloseTo(za.currentPhaseMaxDrawdown, 4);
+      ztLatestDdStr = `-${(za.currentPhaseMaxDrawdown * 100).toFixed(2)}%`;
     }
 
     // 校验招商银行基金已于 2026-11-27 清盘、已实现亏损 -79,000 (-15.80%)、全部 421,000 转投中泰期货
@@ -327,11 +342,13 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
       expect(emA.navSeries[0].displayNav).toBeCloseTo(1.0, 4);
     }
 
-    // 校验已移除旧版 100 万现金占位项，总管理资产等于在途实盘策略市值（含中信补款 3 万）
+    // 校验已移除旧版 100 万现金占位项，总管理资产严格等于在途实盘策略最新市值之和
+    const citicLatestVal = citic ? computeProductAnalytics(citic, v2.profitRecords).latestValue : 0;
+    const ztLatestVal = zt ? computeProductAnalytics(zt, v2.profitRecords).latestValue : 0;
     expect(v2.products.find((p) => p.id === 'NEW-1776708153737')).toBeUndefined();
     expect(summary.cashReserveValue).toBe(0);
     expect(summary.totalAum).toBeCloseTo(summary.totalRiskValue, 2);
-    expect(summary.totalAum).toBeCloseTo(520808.04 + 40000 + 428864.58, 2);
+    expect(summary.totalAum).toBeCloseTo(ztLatestVal + 40000 + citicLatestVal, 2);
     expect(summary.totalExtractedProfit).toBe(381664);
     expect(summary.totalCommissionPaid).toBe(115000);
 
@@ -346,7 +363,7 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     // 校验当前运行阶段与历史累计严格分层：中信阶段三 427,213.98 + 中泰第二阶段 843,001 = 1,270,214.98；股票当期投入 = 0
     expect(summary.currentStage.items).toHaveLength(2);
     expect(summary.currentStage.totalInvested).toBeCloseTo(427213.98 + 843001, 2);
-    expect(summary.currentStage.totalValuation).toBeCloseTo(428864.58 + 520808.04, 2);
+    expect(summary.currentStage.totalValuation).toBeCloseTo(citicLatestVal + ztLatestVal, 2);
     expect(summary.currentStage.totalRetainedProfit).toBe(60000);
     expect(summary.currentStage.legacyTailValue).toBe(40000);
     const emCheck = v2.products.find((p) => p.id === 'NEW-1776613390872')!;
@@ -448,7 +465,7 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     expect(adminHtml).toContain('资金来源与保本兑付结构');
     expect(adminHtml).toContain('已清盘');
     expect(adminHtml).toContain('近乎封盘 · 尾仓');
-    expect(adminHtml).toContain('-20.25%');
+    expect(adminHtml).toContain(ztLatestDdStr);
     expect(adminHtml).toContain('-30.73%');
     // 校验在策略归档区中，东方财富股票位于招商银行基金下方
     const archiveStart = adminHtml.indexOf('已清盘 / 近乎封盘历史策略归档');
@@ -491,7 +508,7 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     );
     expect(ztDetailHtml).toContain('名义去杠杆');
     expect(ztDetailHtml).toContain('超额收益(名义)');
-    expect(ztDetailHtml).toContain('+12.92%');
+    expect(ztDetailHtml).toContain(ztLatestAlphaStr);
     expect(ztDetailHtml).not.toContain('>保证金<');
 
     for (const inv of v2.investors.filter((i) => !i.demo)) {
@@ -697,6 +714,8 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     );
     expect(adminInvEn).toContain('Master Overview');
     expect(adminInvEn).toContain('Add Investor');
+    expect(adminInvEn).toContain('Daily Report Subscriptions');
+    expect(adminInvEn).toContain('Export Config JSON');
     expect(adminProdEn).toContain('Stage Capital');
     expect(adminValEn).toContain('Batch Valuation');
     expect(adminPayEn).toContain('Fixed-Rate Accrued vs. Paid Reconciliation');

@@ -3,19 +3,227 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import XLSX from 'xlsx';
-import { runNineGridSync } from './sync-nine-grid.mjs';
+import { resolveNineGridPython, runNineGridSync } from './sync-nine-grid.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..', '..');
 const localBackupPath = path.join(repoRoot, 'platform', '.local', 'latest.backup.json');
 const legacyLatestPath = path.join(repoRoot, 'data', 'latest.json');
 const latestPath = fs.existsSync(localBackupPath) ? localBackupPath : legacyLatestPath;
+const benchScriptPath = path.join(__dirname, 'sync-futures-benchmarks.py');
 const investDir = '/Users/qjh/Library/Mobile Documents/com~apple~CloudDocs/QI JUNHAO/投资';
 
 const FILES = {
   citic: path.join(investDir, '中信期货 大宗商品AI更新.xlsx'),
   zhongtai: path.join(investDir, '中泰期货 宽基AI更新.xlsx'),
 };
+
+const FUTURES_MULTIPLIERS = {
+  IM: 200,
+  IF: 300,
+  IC: 200,
+  IH: 300,
+  AU: 1000,
+  AG: 15,
+  MO: 100,
+};
+
+function resolveMonitorRoot() {
+  for (const name of ['期货监控报告', '期货监控日报', '期货监控中心报告']) {
+    const candidate = path.join(investDir, name);
+    if (fs.existsSync(candidate) && fs.statSync(candidate).isDirectory()) {
+      return candidate;
+    }
+  }
+  return null;
+}
+
+function resolveDailyReportDir(rootDir, candidates) {
+  if (!rootDir) return null;
+  for (const name of candidates) {
+    const p = path.join(rootDir, name);
+    if (fs.existsSync(p) && fs.statSync(p).isDirectory()) return p;
+  }
+  return null;
+}
+
+function parseNumericCell(val) {
+  if (typeof val === 'number' && Number.isFinite(val)) return val;
+  const s = String(val ?? '').replace(/[,\s¥￥%]/g, '').trim();
+  if (!s) return null;
+  const n = Number(s);
+  return Number.isFinite(n) ? n : null;
+}
+
+function listDailyReportFiles(dirPath) {
+  if (!dirPath || !fs.existsSync(dirPath)) return [];
+  const entries = fs.readdirSync(dirPath);
+  const out = [];
+  for (const file of entries) {
+    if (!file.endsWith('.xlsx') || file.startsWith('~$')) continue;
+    const m = file.match(/^(\d{4}-\d{2}-\d{2})/);
+    if (!m) continue;
+    out.push({ date: m[1], file, fullPath: path.join(dirPath, file) });
+  }
+  out.sort((a, b) => a.date.localeCompare(b.date));
+  return out;
+}
+
+/**
+ * 解析中国期货市场监控中心（CFMMC）单日结算日报 xlsx：
+ * - 提取 交易日期、客户权益、当日存取合计、出入金摘要
+ * - 可选解析「持仓明细」按期货合约乘数计算名义本金敞口（用于中泰去杠杆名义净值连乘）
+ */
+function parseCfmmcDailyReport(filePath, expectedDate, withPositions = false) {
+  ensureIcloudDownloaded(filePath);
+  const wb = XLSX.readFile(filePath, { cellDates: true });
+  const summarySheet = wb.Sheets['客户交易结算日报'] || wb.Sheets[wb.SheetNames[0]];
+  if (!summarySheet) {
+    throw new Error(`结算日报缺少主表: ${path.basename(filePath)}`);
+  }
+
+  const rows = XLSX.utils.sheet_to_json(summarySheet, { header: 1, raw: true, defval: null });
+  let tradeDate = null;
+  let equity = null;
+  let cashFlow = 0;
+  let hasCashFlow = false;
+  let marginUsed = 0;
+  const flowNotes = [];
+  let inFlowSection = false;
+
+  for (const row of rows) {
+    if (!Array.isArray(row)) continue;
+    const firstText = String(row[0] ?? '').trim();
+    if (firstText.includes('出入金明细')) {
+      inFlowSection = true;
+      continue;
+    }
+    if (inFlowSection) {
+      if (firstText === '合计' || !firstText) {
+        if (firstText === '合计') inFlowSection = false;
+      } else if (/^\d{4}-\d{2}-\d{2}/.test(firstText)) {
+        const nonEmpty = row.map((x) => String(x ?? '').trim()).filter(Boolean);
+        const note = nonEmpty.at(-1);
+        if (note && note !== '出入金') flowNotes.push(note);
+      }
+    }
+
+    for (let c = 0; c < row.length; c++) {
+      const label = String(row[c] ?? '').trim();
+      if (!label) continue;
+      if (
+        label === '交易日期' ||
+        label === '客户权益' ||
+        label === '当日存取合计' ||
+        label === '保证金占用'
+      ) {
+        let nextVal = null;
+        for (let j = c + 1; j < row.length; j++) {
+          if (row[j] !== null && String(row[j]).trim() !== '') {
+            nextVal = row[j];
+            break;
+          }
+        }
+        if (label === '交易日期' && !tradeDate) {
+          tradeDate = parseDate(nextVal);
+        } else if (label === '客户权益' && equity === null) {
+          equity = parseNumericCell(nextVal);
+        } else if (label === '当日存取合计' && !hasCashFlow) {
+          const parsed = parseNumericCell(nextVal);
+          if (parsed !== null) {
+            cashFlow = parsed;
+            hasCashFlow = true;
+          }
+        } else if (label === '保证金占用') {
+          const parsed = parseNumericCell(nextVal);
+          if (parsed !== null) marginUsed = parsed;
+        }
+      }
+    }
+  }
+
+  if (expectedDate && tradeDate && tradeDate !== expectedDate) {
+    throw new Error(
+      `结算日报内交易日期 (${tradeDate}) 与文件名日期 (${expectedDate}) 不一致: ${path.basename(filePath)}`
+    );
+  }
+  if (equity === null || !Number.isFinite(equity)) {
+    throw new Error(`结算日报缺少有效客户权益: ${path.basename(filePath)}`);
+  }
+
+  let notionalExposure = 0;
+  if (withPositions) {
+    const posSheet = wb.Sheets['持仓明细'];
+    if (posSheet) {
+      const posRows = XLSX.utils.sheet_to_json(posSheet, { header: 1, raw: true, defval: null });
+      let headerIdx = -1;
+      let colBuy = -1;
+      let colSell = -1;
+      let colSettle = -1;
+      for (let i = 0; i < posRows.length; i++) {
+        const r = posRows[i];
+        if (!Array.isArray(r)) continue;
+        const c0 = String(r[0] ?? '').trim();
+        if (c0 === '合约') {
+          headerIdx = i;
+          const headers = r.map((x) => String(x ?? '').trim());
+          colBuy = headers.indexOf('买持仓');
+          colSell = headers.indexOf('卖持仓');
+          colSettle = headers.indexOf('今结算价');
+          continue;
+        }
+        if (headerIdx >= 0 && i > headerIdx) {
+          if (!c0 || c0 === '合计') break;
+          const prefix = c0.replace(/[^A-Za-z]/g, '').toUpperCase();
+          const mult = FUTURES_MULTIPLIERS[prefix] || 0;
+          if (mult > 0 && colBuy >= 0 && colSell >= 0 && colSettle >= 0) {
+            const buy = parseNumericCell(r[colBuy]) ?? 0;
+            const sell = parseNumericCell(r[colSell]) ?? 0;
+            const settle = parseNumericCell(r[colSettle]) ?? 0;
+            notionalExposure += (buy - sell) * settle * mult;
+          }
+        }
+      }
+    }
+  }
+
+  return {
+    date: tradeDate || expectedDate,
+    equity: Number(equity.toFixed(2)),
+    cashFlow: Number(cashFlow.toFixed(2)),
+    marginUsed: Number(marginUsed.toFixed(2)),
+    notionalExposure: Number(notionalExposure.toFixed(2)),
+    flowNote: flowNotes.join('；'),
+  };
+}
+
+function runFuturesBenchmarksSync({ dryRun, source, ztMaxDate, citicMaxDate }) {
+  const pyBin = resolveNineGridPython();
+  const args = [benchScriptPath, '--source', source];
+  if (dryRun) args.push('--dry-run');
+  if (ztMaxDate) args.push('--zt-max-date', ztMaxDate);
+  if (citicMaxDate) args.push('--citic-max-date', citicMaxDate);
+
+  const cleanEnv = { ...process.env };
+  delete cleanEnv.PYTHONPATH;
+  cleanEnv.TQDM_DISABLE = '1';
+  cleanEnv.PYTHONUNBUFFERED = '1';
+  cleanEnv.PYTHONIOENCODING = 'utf-8';
+
+  const stdout = execFileSync(pyBin, args, {
+    cwd: repoRoot,
+    encoding: 'utf-8',
+    timeout: 90_000,
+    stdio: ['ignore', 'pipe', 'pipe'],
+    env: cleanEnv,
+  });
+  if (stdout) process.stdout.write(stdout);
+  const line = stdout
+    .split(/\r?\n/)
+    .reverse()
+    .find((l) => l.startsWith('FUTURES_BENCH_SUMMARY_JSON='));
+  return line ? JSON.parse(line.slice('FUTURES_BENCH_SUMMARY_JSON='.length)) : { ok: true };
+}
 
 function ensureIcloudDownloaded(filePath) {
   if (!fs.existsSync(filePath)) {
@@ -427,17 +635,23 @@ function main() {
   }
   const dryRun = process.argv.includes('--dry-run');
   const skipNineGrid = process.argv.includes('--skip-nine-grid');
+  const skipBenchmarks = process.argv.includes('--skip-benchmarks');
   const dateArg = getArgValue('--date');
   const data = JSON.parse(fs.readFileSync(latestPath, 'utf-8'));
   const prevSnapshotDate = data.snapshotDate || '';
-
-  const citicParsed = parseCiticMerged(FILES.citic);
-  const ztParsed = parseZhongtai(FILES.zhongtai);
+  const warnings = [];
 
   data.products = (data.products || []).filter((p) => p.id !== 'P-CITIC-COMMODITY');
 
   const results = {};
-  for (const parsed of [citicParsed, ztParsed]) {
+
+  // 1. 先尝试从旧汇总台账补齐基础结构（仅在产品缺失或汇总表有更新时增量合入）
+  for (const [key, parser] of [
+    ['citic', parseCiticMerged],
+    ['zhongtai', parseZhongtai],
+  ]) {
+    if (!fs.existsSync(FILES[key])) continue;
+    const parsed = parser(FILES[key]);
     const idx = data.products.findIndex((p) => p.id === parsed.productId);
     const existing = idx >= 0 ? data.products[idx] : null;
     const merged = mergeIncremental(existing, parsed);
@@ -459,7 +673,162 @@ function main() {
       latestDate: merged.latestDate,
       latestValue: merged.latestValue,
       excelLatestDate: parsed.valueHistory.at(-1)?.date || null,
+      reportLatestDate: null,
     };
+  }
+
+  // 2. 主数据源：直接从「期货监控报告 / 中信期货 日报 & 中泰期货 日报」读取 CFMMC 官方结算日报
+  const monitorRoot = resolveMonitorRoot();
+  const dailyDirs = {
+    'NEW-1776613360355': {
+      dir: resolveDailyReportDir(monitorRoot, ['中信期货 日报', '中信期货日报']),
+      withPositions: false,
+      txPrefix: 'TX-CITIC-CFMMC',
+      label: '中信期货',
+    },
+    'P-ZHONGTAI-INDEX': {
+      dir: resolveDailyReportDir(monitorRoot, ['中泰期货 日报', '中泰期货日报']),
+      withPositions: true,
+      txPrefix: 'TX-ZT-CFMMC',
+      label: '中泰期货',
+    },
+  };
+
+  for (const [productId, cfg] of Object.entries(dailyDirs)) {
+    const prod = data.products.find((p) => p.id === productId);
+    if (!prod || !cfg.dir) continue;
+    const files = listDailyReportFiles(cfg.dir);
+    if (files.length === 0) continue;
+
+    const reportLatestDate = files.at(-1).date;
+    if (!results[productId]) {
+      results[productId] = {
+        name: `${prod.platform} · ${prod.name}`,
+        addedValueDays: 0,
+        addedTxCount: 0,
+        latestDate: prod.valueHistory?.at(-1)?.date || null,
+        latestValue: prod.valueHistory?.at(-1)?.value ?? null,
+        excelLatestDate: reportLatestDate,
+        reportLatestDate,
+      };
+    } else {
+      results[productId].reportLatestDate = reportLatestDate;
+      if (!results[productId].excelLatestDate || reportLatestDate > results[productId].excelLatestDate) {
+        results[productId].excelLatestDate = reportLatestDate;
+      }
+    }
+
+    const vh = Array.isArray(prod.valueHistory) ? [...prod.valueHistory] : [];
+    vh.sort((a, b) => a.date.localeCompare(b.date));
+    const maxExistingDate = vh.at(-1)?.date || '';
+    const lastLedgerVal = vh.at(-1)?.value ?? 0;
+
+    const todoFiles = files.filter((f) => f.date > maxExistingDate);
+    if (todoFiles.length === 0) continue;
+
+    // 读取前一交易日结算日报，精确校准杠杆基数（中泰）与账外补款差额（中信）
+    const prevReportFile = [...files].reverse().find((f) => f.date <= maxExistingDate);
+    const prevReport = prevReportFile
+      ? parseCfmmcDailyReport(prevReportFile.fullPath, prevReportFile.date, cfg.withPositions)
+      : null;
+
+    let prevEq = prevReport?.equity ?? lastLedgerVal;
+    let prevLev =
+      cfg.withPositions && prevReport && prevReport.equity > 0
+        ? Math.abs(prevReport.notionalExposure) / prevReport.equity
+        : 0;
+
+    const notionalArr = Array.isArray(prod.notionalNavHistory) ? [...prod.notionalNavHistory] : [];
+    notionalArr.sort((a, b) => a.date.localeCompare(b.date));
+    let prevNotionalNav = notionalArr.at(-1)?.value ?? null;
+
+    const existingTx = Array.isArray(prod.transactions) ? [...prod.transactions] : [];
+    const txKeys = new Set(existingTx.map((t) => `${t.date}:${t.type}:${Number(t.amount).toFixed(2)}`));
+    const offAccountOffset =
+      productId === 'NEW-1776613360355' && prevReport
+        ? Number((lastLedgerVal - prevReport.equity).toFixed(2))
+        : 0;
+
+    let addedDays = 0;
+    let addedTx = 0;
+    let pendingOutflow = null;
+
+    for (const item of todoFiles) {
+      const rep = parseCfmmcDailyReport(item.fullPath, item.date, cfg.withPositions);
+
+      // 中信大额清户级银期转出保护：若账户含账外保本补款且发生清户转出（余款 < ¥1,000），
+      // 暂缓自动把估值打到 ¥10.58，避免凭空蒸发保本本金或造出假亏损，等待确认资金去向。
+      if (
+        productId === 'NEW-1776613360355' &&
+        ((rep.cashFlow < -100_000 && rep.equity < 1_000) ||
+          (Math.abs(offAccountOffset) > 1_000 && rep.equity < 1_000))
+      ) {
+        const msg = `中信期货 ${rep.date} 结算日报检测到银期大额转出 ${rep.cashFlow.toFixed(2)}（账户结余 ¥${rep.equity.toFixed(2)}），因账本含账外保本补款 ¥${offAccountOffset.toFixed(2)}，已保留原估值 ¥${lastLedgerVal.toFixed(2)} 待确认资金去向`;
+        warnings.push(msg);
+        console.warn(`[sync:futures] [WARN] ${msg}`);
+        pendingOutflow = {
+          date: rep.date,
+          cashFlow: rep.cashFlow,
+          rawAccountEquity: rep.equity,
+          offAccountOffset,
+          note: rep.flowNote,
+        };
+        break;
+      }
+
+      const recordedEquity =
+        productId === 'NEW-1776613360355' && Math.abs(offAccountOffset) > 0.01
+          ? Number((rep.equity + offAccountOffset).toFixed(2))
+          : rep.equity;
+
+      vh.push({ date: rep.date, value: recordedEquity });
+      addedDays++;
+
+      if (Math.abs(rep.cashFlow) >= 0.01) {
+        const type = rep.cashFlow > 0 ? 'deposit' : 'withdrawal';
+        const amount = Number(Math.abs(rep.cashFlow).toFixed(2));
+        const key = `${rep.date}:${type}:${amount.toFixed(2)}`;
+        if (!txKeys.has(key)) {
+          existingTx.push({
+            id: `${cfg.txPrefix}-${rep.date}-${existingTx.length + 1}`,
+            date: rep.date,
+            type,
+            amount,
+            note: rep.flowNote || (type === 'deposit' ? '银期转入' : '银期转出'),
+          });
+          txKeys.add(key);
+          addedTx++;
+        }
+      }
+
+      if (cfg.withPositions && prevNotionalNav !== null && prevEq > 0) {
+        const rr = (rep.equity - rep.cashFlow) / prevEq - 1;
+        const nextNotional = prevLev > 0 ? prevNotionalNav * (1 + rr / prevLev) : prevNotionalNav;
+        notionalArr.push({ date: rep.date, value: Number(nextNotional.toFixed(6)) });
+        prevNotionalNav = nextNotional;
+        prevLev = rep.equity > 0 ? Math.abs(rep.notionalExposure) / rep.equity : 0;
+      }
+
+      prevEq = rep.equity;
+    }
+
+    if (addedDays > 0 || addedTx > 0) {
+      vh.sort((a, b) => a.date.localeCompare(b.date));
+      existingTx.sort((a, b) => a.date.localeCompare(b.date));
+      prod.valueHistory = vh;
+      prod.transactions = existingTx;
+      if (notionalArr.length > 0) {
+        notionalArr.sort((a, b) => a.date.localeCompare(b.date));
+        prod.notionalNavHistory = notionalArr;
+      }
+      results[productId].addedValueDays += addedDays;
+      results[productId].addedTxCount += addedTx;
+      results[productId].latestDate = vh.at(-1)?.date || null;
+      results[productId].latestValue = vh.at(-1)?.value ?? null;
+    }
+    if (pendingOutflow) {
+      results[productId].pendingOutflow = pendingOutflow;
+    }
   }
 
   const candidateDates = [
@@ -487,7 +856,25 @@ function main() {
     fs.writeFileSync(latestPath, JSON.stringify(data, null, 2), 'utf-8');
   }
 
-  // 同步更新九宫格演示组合（NINE-01 ~ NINE-09），单源失败自动回滚不中断期货实盘同步
+  // 3. 同步更新期货综合基准指数（中泰 70/30、中信 10/10/80）
+  let futuresBenchmarks = { ok: true, skipped: true };
+  if (!skipBenchmarks) {
+    try {
+      futuresBenchmarks = runFuturesBenchmarksSync({
+        dryRun,
+        source: latestPath,
+        ztMaxDate: results['P-ZHONGTAI-INDEX']?.latestDate || '',
+        citicMaxDate: results['NEW-1776613360355']?.reportLatestDate || results['NEW-1776613360355']?.latestDate || '',
+      });
+    } catch (err) {
+      const stderr = err?.stderr ? String(err.stderr).trim() : '';
+      const errMsg = stderr || (err instanceof Error ? err.message : String(err));
+      console.warn(`[sync:futures] [WARN] 期货综合基准同步失败（保留原有基准，不影响账户净值）: ${errMsg}`);
+      futuresBenchmarks = { ok: false, skipped: false, error: errMsg };
+    }
+  }
+
+  // 4. 同步更新九宫格演示组合（NINE-01 ~ NINE-09），单源失败自动回滚不中断期货实盘同步
   let nineGrid = { ok: true, skipped: true };
   if (!skipNineGrid) {
     try {
@@ -513,6 +900,7 @@ function main() {
 
   const summary = {
     sourceFile: latestPath,
+    monitorRoot,
     dryRun,
     prevSnapshotDate,
     newSnapshotDate: finalSnapshotDate,
@@ -525,7 +913,9 @@ function main() {
       .sort()
       .at(-1) || null,
     products: results,
+    futuresBenchmarks,
     nineGrid,
+    warnings,
   };
 
   console.log('[sync:futures] Completed:', JSON.stringify(summary, null, 2));
