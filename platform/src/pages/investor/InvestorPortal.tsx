@@ -294,6 +294,8 @@ export function InvestorPortal({
   };
 
   const effectiveAsOf = isDemo ? investor.lastReview || snapshotDate : snapshotDate;
+  const displaySnapshotDate =
+    [snapshotDate, analytics.latestUpdateDate].filter(Boolean).sort().at(-1) || snapshotDate;
   const isProtected = analytics.isPrincipalProtected && investor.fixedRate != null;
 
   const runningPositions = useMemo(
@@ -1056,7 +1058,7 @@ export function InvestorPortal({
               <Calendar size={12} />
               {t('snapshotLabel')}{' '}
               <strong className="num font-semibold text-[var(--text-secondary)]">
-                {analytics.latestUpdateDate || snapshotDate}
+                {displaySnapshotDate}
               </strong>
             </span>
             <span>
@@ -2349,7 +2351,7 @@ export function InvestorPortal({
             </div>
             <div className="text-xs text-[#475569] mt-1">
               {investor.name} (#{investor.id}) · {t('snapshotLabel')}:{' '}
-              {analytics.latestUpdateDate || snapshotDate}
+              {displaySnapshotDate}
             </div>
           </div>
           <div className="num text-xs text-[#475569]">

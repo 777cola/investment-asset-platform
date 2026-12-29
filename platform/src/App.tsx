@@ -80,7 +80,7 @@ export function App() {
     vaultManifest: null,
     hasLegacyPlaintext: false,
     hasDemoData: true,
-    snapshotDate: '2026-12-25',
+    snapshotDate: '',
     platformName: '恺皓资本资产平台',
   });
   const [loading, setLoading] = useState(false);

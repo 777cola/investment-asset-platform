@@ -471,6 +471,14 @@ function main() {
     .sort();
   data.snapshotDate = candidateDates.at(-1) || prevSnapshotDate;
 
+  if (data.snapshotDate && data.snapshotDate !== prevSnapshotDate && Array.isArray(data.investors)) {
+    for (const inv of data.investors) {
+      if (inv && !inv.demo && (!inv.lastReview || data.snapshotDate > inv.lastReview)) {
+        inv.lastReview = data.snapshotDate;
+      }
+    }
+  }
+
   const totalAddedDays =
     (results['NEW-1776613360355']?.addedValueDays || 0) +
     (results['P-ZHONGTAI-INDEX']?.addedValueDays || 0);
@@ -499,11 +507,15 @@ function main() {
     }
   }
 
+  const finalSnapshotDate =
+    [data.snapshotDate, nineGrid?.globalSnapshotDate].filter(Boolean).sort().at(-1) ||
+    data.snapshotDate;
+
   const summary = {
     sourceFile: latestPath,
     dryRun,
     prevSnapshotDate,
-    newSnapshotDate: data.snapshotDate,
+    newSnapshotDate: finalSnapshotDate,
     totalAddedDays,
     excelMaxDate: [
       results['NEW-1776613360355']?.excelLatestDate,

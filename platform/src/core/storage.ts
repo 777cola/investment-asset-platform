@@ -87,12 +87,15 @@ export async function probeSiteStatus(): Promise<SiteBootStatus> {
     }
   }
 
+  const latestBootDate =
+    [vaultManifest?.snapshotDate, demoSnapshotDate].filter(Boolean).sort().at(-1) || '2026-12-29';
+
   return {
     hasVaultManifest,
     vaultManifest,
     hasLegacyPlaintext,
     hasDemoData,
-    snapshotDate: vaultManifest?.snapshotDate || demoSnapshotDate || '2026-12-25',
+    snapshotDate: latestBootDate,
     platformName: vaultManifest?.platformName || demoPlatformName,
   };
 }

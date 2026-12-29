@@ -17,7 +17,7 @@
   2. 归一化公式：value_t = round(100000 * close_t / close_2024-01-02)。
   3. 只追加严格晚于既有最新日期的新交易日，绝不改动任何历史数据点。
   4. 九个数据源采用全有或全无原子语义：任一源在重试后仍失败则直接报错退出，不写入半份数据。
-  5. 更新演示账户 006 的 lastReview 与各 allocation.lastUpdate，绝不修改全局 snapshotDate。
+  5. 更新演示账户 006 的 lastReview 与各 allocation.lastUpdate，并在出现新交易日（或既有九宫格末日晚于全局基准日）时同步推进全局 snapshotDate，休市日无新数据时保持不变。
 
 推荐运行方式（必须清空 PYTHONPATH，避免 py3.14 venv 干扰 anaconda 的 pandas/numpy）：
     PYTHONPATH= /opt/anaconda3/bin/python3 platform/scripts/sync-nine-grid.py [--dry-run]
@@ -143,7 +143,7 @@ def merge_nine_grid_data(
 ) -> tuple[bool, dict[str, Any]]:
     """原地增量合并九宫格净值到 data，返回 (changed, summary)。
 
-    不修改任何既有历史点，也不修改全局 data['snapshotDate']。
+    不修改任何既有历史点；有新交易日或九宫格末日晚于全局 snapshotDate 时同步推进全局 snapshotDate。
     """
     expected_pids = [f"NINE-0{i}" for i in range(1, 10)]
     demos = {
@@ -231,6 +231,28 @@ def merge_nine_grid_data(
         changed = True
 
     new_last_date = max(p["valueHistory"][-1]["date"] for p in demos.values())
+
+    # 同步推进全局数据基准日：仅当本次有新交易日（推进至 review_date / new_last_date 较大者）
+    # 或既有九宫格最新交易日已领先于全局 snapshotDate 时更新；休市日无新数据时不误推日期。
+    prev_global_snapshot = str(data.get("snapshotDate") or "")
+    target_snapshot = max(
+        d
+        for d in (
+            prev_global_snapshot,
+            new_last_date,
+            review_date if new_dates else "",
+        )
+        if d
+    )
+    if target_snapshot and target_snapshot > prev_global_snapshot:
+        data["snapshotDate"] = target_snapshot
+        for inv in data.get("investors", []):
+            if isinstance(inv, dict) and not inv.get("demo"):
+                prev_rev = str(inv.get("lastReview") or "")
+                if target_snapshot > prev_rev:
+                    inv["lastReview"] = target_snapshot
+        changed = True
+
     assets_summary: dict[str, Any] = {}
     portfolio_value = 0
     for pid in expected_pids:
@@ -275,7 +297,7 @@ def atomic_write_json(target_path: pathlib.Path, data: dict[str, Any]) -> None:
 
 
 def run_self_test() -> int:
-    """离线确定性自检：验证对齐、ffill、公式、只追加不改历史与全局 snapshotDate 隔离。"""
+    """离线确定性自检：验证对齐、ffill、公式、只追加不改历史与交易日基准日同步。"""
     import pandas as pd
 
     fixture_products = []
@@ -333,8 +355,8 @@ def run_self_test() -> int:
     assert changed is True
     assert summary["addedDays"] == 3
     assert summary["addedDates"] == ["2026-12-25", "2026-12-28", "2026-12-29"]
-    # 全局 snapshotDate 必须绝对不变
-    assert fixture["snapshotDate"] == "2026-12-25"
+    # 有新交易日时，全局 snapshotDate 应同步推进至当日
+    assert fixture["snapshotDate"] == "2026-12-29"
     # 演示投资者日期同步到 review_date
     assert fixture["investors"][0]["lastReview"] == "2026-12-29"
     assert all(a["lastUpdate"] == "2026-12-29" for a in fixture["investors"][0]["allocations"])
@@ -351,14 +373,15 @@ def run_self_test() -> int:
     assert summary["assets"]["NINE-03"]["ffilled"] is True
     assert len(summary["warnings"]) == 1
 
-    # 幂等复跑：无新交易日时不应发生任何变更
+    # 幂等复跑（如休市日）：无新交易日时不应发生任何变更，也不应误把 snapshotDate 推到 12-30
     snapshot_after_first = copy.deepcopy(fixture)
     changed2, summary2 = merge_nine_grid_data(fixture, series_map, review_date="2026-12-30")
     assert changed2 is False
     assert summary2["addedDays"] == 0
+    assert fixture["snapshotDate"] == "2026-12-29"
     assert fixture == snapshot_after_first
 
-    print("[sync:nine-grid] Self-test PASSED (alignment, ffill, append-only immutability, idempotency, snapshotDate isolation).")
+    print("[sync:nine-grid] Self-test PASSED (alignment, ffill, append-only immutability, idempotency, trading-day snapshotDate sync).")
     return 0
 
 

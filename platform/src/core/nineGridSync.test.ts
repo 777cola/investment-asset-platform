@@ -110,13 +110,17 @@ describe('Nine-grid demo sync & snapshotDate isolation', () => {
     expect(bundle.demoData?.snapshotDate).toBe('2026-12-29');
   });
 
-  it('validates live data/demo.json nine-grid alignment and baseline normalization', () => {
+  it('validates live data/demo.json nine-grid alignment and manifest snapshotDate parity', () => {
     const demoPath = path.resolve(__dirname, '../../../data/demo.json');
+    const manifestPath = path.resolve(__dirname, '../../../data/vault/manifest.json');
     expect(fs.existsSync(demoPath)).toBe(true);
+    expect(fs.existsSync(manifestPath)).toBe(true);
     const demo = InvestorSliceV2Schema.parse(JSON.parse(fs.readFileSync(demoPath, 'utf-8')));
+    const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) as { snapshotDate: string };
 
     expect(demo.investor.demo).toBe(true);
     expect(demo.snapshotDate).toBe(demo.investor.lastReview);
+    expect(manifest.snapshotDate >= demo.snapshotDate).toBe(true);
 
     const nineIds = Array.from({ length: 9 }, (_, idx) => `NINE-0${idx + 1}`);
     const byId = new Map(demo.products.map((p) => [p.id, p]));

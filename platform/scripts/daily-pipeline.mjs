@@ -161,7 +161,9 @@ async function main() {
   if (requireToday && syncSummary.excelMaxDate !== todayIso) {
     let demoPushedCommit = null;
     const nineGridUpdated = Boolean(
-      nineGridSummary?.ok && !nineGridSummary?.skipped && nineGridSummary?.addedDays > 0
+      nineGridSummary?.ok &&
+        !nineGridSummary?.skipped &&
+        (nineGridSummary?.addedDays > 0 || nineGridSummary?.changed)
     );
 
     if (nineGridUpdated) {
@@ -213,7 +215,11 @@ async function main() {
     return;
   }
 
-  const effectiveDate = syncSummary.newSnapshotDate || todayIso;
+  const effectiveDate =
+    [syncSummary.newSnapshotDate, nineGridSummary?.globalSnapshotDate]
+      .filter(Boolean)
+      .sort()
+      .at(-1) || todayIso;
 
   // 4. 重新加密生成零明文 data/vault/ 与 data/demo.json（复用固定 DEK/slotId）
   console.log('[daily:pipeline] Rebuilding zero-plaintext encrypted vault...');
