@@ -3,6 +3,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import XLSX from 'xlsx';
+import { runNineGridSync } from './sync-nine-grid.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..', '..');
@@ -412,11 +413,21 @@ function mergeBenchmarkSeries(existingSeries, parsedSeries) {
   };
 }
 
+function getArgValue(flag) {
+  const idx = process.argv.indexOf(flag);
+  if (idx >= 0 && idx + 1 < process.argv.length) return process.argv[idx + 1];
+  const prefix = `${flag}=`;
+  const eq = process.argv.find((a) => a.startsWith(prefix));
+  return eq ? eq.slice(prefix.length) : null;
+}
+
 function main() {
   if (!fs.existsSync(latestPath)) {
     throw new Error(`未找到本地主账本文件: ${latestPath}`);
   }
   const dryRun = process.argv.includes('--dry-run');
+  const skipNineGrid = process.argv.includes('--skip-nine-grid');
+  const dateArg = getArgValue('--date');
   const data = JSON.parse(fs.readFileSync(latestPath, 'utf-8'));
   const prevSnapshotDate = data.snapshotDate || '';
 
@@ -468,6 +479,26 @@ function main() {
     fs.writeFileSync(latestPath, JSON.stringify(data, null, 2), 'utf-8');
   }
 
+  // 同步更新九宫格演示组合（NINE-01 ~ NINE-09），单源失败自动回滚不中断期货实盘同步
+  let nineGrid = { ok: true, skipped: true };
+  if (!skipNineGrid) {
+    try {
+      nineGrid = runNineGridSync({
+        dryRun,
+        date: dateArg,
+        source: latestPath,
+        echoOutput: true,
+      });
+    } catch (err) {
+      const stderr = err?.stderr ? String(err.stderr).trim() : '';
+      const errMsg = stderr || (err instanceof Error ? err.message : String(err));
+      console.warn(
+        `[sync:futures] [WARN] 九宫格同步失败（原有九宫格历史数据保持不变，不影响期货实盘更新）: ${errMsg}`
+      );
+      nineGrid = { ok: false, skipped: false, error: errMsg };
+    }
+  }
+
   const summary = {
     sourceFile: latestPath,
     dryRun,
@@ -482,6 +513,7 @@ function main() {
       .sort()
       .at(-1) || null,
     products: results,
+    nineGrid,
   };
 
   console.log('[sync:futures] Completed:', JSON.stringify(summary, null, 2));

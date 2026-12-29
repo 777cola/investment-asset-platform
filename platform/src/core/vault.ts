@@ -59,7 +59,7 @@ export function buildInvestorSlice(data: PlatformDataV2, investor: InvestorV2): 
   return {
     schemaVersion: 2,
     platformName: data.platformName,
-    snapshotDate: data.snapshotDate,
+    snapshotDate: investor.demo ? investor.lastReview || data.snapshotDate : data.snapshotDate,
     investor: cleanInvestor,
     products,
     interestRecords,

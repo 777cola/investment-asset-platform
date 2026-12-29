@@ -4,11 +4,13 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..', '..');
-const srcPath = path.join(repoRoot, 'data', 'latest.json');
+const localBackupPath = path.join(repoRoot, 'platform', '.local', 'latest.backup.json');
+const legacyPath = path.join(repoRoot, 'data', 'latest.json');
+const srcPath = fs.existsSync(localBackupPath) ? localBackupPath : legacyPath;
 const outPath = path.join(repoRoot, 'data', 'demo.json');
 
 if (!fs.existsSync(srcPath)) {
-  console.error('data/latest.json not found.');
+  console.error('Neither platform/.local/latest.backup.json nor data/latest.json found.');
   process.exit(1);
 }
 

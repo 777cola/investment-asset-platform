@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { runNineGridSync } from './sync-nine-grid.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const platformDir = path.resolve(__dirname, '..');
@@ -113,6 +114,7 @@ async function main() {
   const requireToday = process.argv.includes('--require-today');
   const skipPush = process.argv.includes('--skip-push') || process.argv.includes('--dry-run');
   const skipWechat = process.argv.includes('--skip-wechat') || process.argv.includes('--dry-run');
+  const skipNineGrid = process.argv.includes('--skip-nine-grid');
   const forceWeekly = process.argv.includes('--weekly');
   const investorsArg = getArgValue('--investors');
 
@@ -120,18 +122,84 @@ async function main() {
     ? JSON.parse(fs.readFileSync(configPath, 'utf-8'))
     : { wechatTarget: 'weixin', wecomWebhookUrl: '' };
 
-  console.log(`[daily:pipeline] Starting run (targetDate=${todayIso}, requireToday=${requireToday}, skipPush=${skipPush}, skipWechat=${skipWechat})`);
+  console.log(
+    `[daily:pipeline] Starting run (targetDate=${todayIso}, requireToday=${requireToday}, skipPush=${skipPush}, skipWechat=${skipWechat}, skipNineGrid=${skipNineGrid})`
+  );
 
-  // 1. 同步中信 / 中泰 AI更新 Excel 到本地私有主账本
-  const syncOut = runCmd('node', ['scripts/sync-futures-excel.mjs'], platformDir);
+  // 1. 同步中信 / 中泰 AI更新 Excel 到本地私有主账本（先单独做 Excel 同步以快速通过交易日闸门）
+  const syncOut = runCmd('node', ['scripts/sync-futures-excel.mjs', '--skip-nine-grid'], platformDir);
   const syncSummary = parseMarkerJson(syncOut, 'SYNC_SUMMARY_JSON=');
   console.log(
     `[daily:pipeline] Excel synced: prev=${syncSummary.prevSnapshotDate} -> new=${syncSummary.newSnapshotDate}, excelMax=${syncSummary.excelMaxDate}, addedDays=${syncSummary.totalAddedDays}`
   );
 
-  // 2. 严格交易日检查：如果开启 --require-today 且 Excel 中尚无今日数据，跳过推送并仅发一条微信提醒
+  // 2. 同步更新九宫格演示组合数据（NINE-01 ~ NINE-09），akshare 异常时保留原值不阻断实盘推送
+  let nineGridSummary = { ok: true, skipped: true };
+  if (!skipNineGrid) {
+    console.log('[daily:pipeline] Syncing nine-grid demo portfolio (akshare)...');
+    try {
+      nineGridSummary = runNineGridSync({
+        dryRun: false,
+        date: todayIso,
+        echoOutput: true,
+      });
+      console.log(
+        `[daily:pipeline] Nine-grid synced: ${nineGridSummary.prevLastDate} -> ${nineGridSummary.newLastDate}, addedDays=${nineGridSummary.addedDays}, portfolio=¥${nineGridSummary.portfolioValue} (${nineGridSummary.portfolioReturnPct}%)`
+      );
+    } catch (err) {
+      const stderr = err?.stderr ? String(err.stderr).trim() : '';
+      const errMsg = stderr || (err instanceof Error ? err.message : String(err));
+      console.warn(
+        `[daily:pipeline] [WARN] Nine-grid sync failed (keeping existing demo history, continuing real vault & reports): ${errMsg}`
+      );
+      nineGridSummary = { ok: false, skipped: false, error: errMsg };
+    }
+  }
+
+  // 3. 严格交易日检查：如果开启 --require-today 且 Excel 中尚无今日数据，跳过实盘日报生成；
+  //    但若今日九宫格已有新交易日数据，仍自动重建并推送 demo.json / vault，确保九宫格每日准时上新。
   if (requireToday && syncSummary.excelMaxDate !== todayIso) {
-    const notice = `恺皓资本日报提醒 (${todayIso})：截至 19:00 未在「中信/中泰期货 AI更新.xlsx」中检测到今日新数据（当前最新日期为 ${syncSummary.excelMaxDate || '未知'}），可能为休市日或台账尚未更新，本次已跳过平台推送与日报生成。`;
+    let demoPushedCommit = null;
+    const nineGridUpdated = Boolean(
+      nineGridSummary?.ok && !nineGridSummary?.skipped && nineGridSummary?.addedDays > 0
+    );
+
+    if (nineGridUpdated) {
+      console.log('[daily:pipeline] Futures Excel unchanged, publishing nine-grid demo update only...');
+      runCmd('pnpm', ['run', 'vault:migrate'], platformDir);
+      runCmd('pnpm', ['run', 'test'], platformDir);
+      if (!skipPush) {
+        const dirty = runCmd('git', ['status', '--porcelain', 'data/vault', 'data/demo.json'], repoRoot).trim();
+        if (dirty) {
+          runCmd('git', ['add', 'data/vault', 'data/demo.json'], repoRoot);
+          const stagedCheck = runCmd('git', ['diff', '--cached', '--diff-filter=AM', '--name-only'], repoRoot);
+          if (/(^|\/)(latest\.json|latest\.backup\.json)$|platform\/\.local\//.test(stagedCheck)) {
+            runCmd('git', ['reset'], repoRoot);
+            throw new Error('安全熔断：检测到敏感明文文件被暂存，已中止提交');
+          }
+          runCmd('git', ['commit', '-m', `每日自动同步九宫格演示数据 (${nineGridSummary.newLastDate || todayIso})`], repoRoot);
+          runCmd('git', ['-c', 'http.version=HTTP/1.1', 'push', 'origin', 'main'], repoRoot);
+          demoPushedCommit = runCmd('git', ['rev-parse', '--short', 'HEAD'], repoRoot).trim();
+          console.log(`[daily:pipeline] Pushed nine-grid update ${demoPushedCommit} to GitHub origin/main.`);
+          try {
+            execFileSync('git', ['-c', 'http.version=HTTP/1.1', 'push', 'gitee', 'main'], {
+              cwd: repoRoot,
+              stdio: 'pipe',
+              timeout: 30_000,
+              env: { ...process.env, GIT_TERMINAL_PROMPT: '0' },
+            });
+            console.log(`[daily:pipeline] Also synced ${demoPushedCommit} directly to Gitee from local network.`);
+          } catch {
+            // 无本地 Gitee 凭据时静默交由 GitHub Actions sync-gitee.yml 处理
+          }
+        }
+      }
+    }
+
+    const demoNote = nineGridUpdated
+      ? `九宫格演示组合已同步更新至 ${nineGridSummary.newLastDate}${demoPushedCommit ? ` 并推送上线（${demoPushedCommit}）` : ''}。`
+      : '本次已跳过平台推送与日报生成。';
+    const notice = `恺皓资本日报提醒 (${todayIso})：截至 19:00 未在「中信/中泰期货 AI更新.xlsx」中检测到今日新数据（当前最新日期为 ${syncSummary.excelMaxDate || '未知'}），可能为休市日或台账尚未更新，已跳过实盘日报生成。${demoNote}`;
     console.log(`[daily:pipeline] Freshness gate triggered: ${notice}`);
     if (!skipWechat) {
       try {
@@ -147,7 +215,7 @@ async function main() {
 
   const effectiveDate = syncSummary.newSnapshotDate || todayIso;
 
-  // 3. 重新加密生成零明文 data/vault/ 与 data/demo.json（复用固定 DEK/slotId）
+  // 4. 重新加密生成零明文 data/vault/ 与 data/demo.json（复用固定 DEK/slotId）
   console.log('[daily:pipeline] Rebuilding zero-plaintext encrypted vault...');
   runCmd('pnpm', ['run', 'vault:migrate'], platformDir);
 
@@ -166,7 +234,11 @@ async function main() {
         runCmd('git', ['reset'], repoRoot);
         throw new Error('安全熔断：检测到敏感明文文件被暂存，已中止提交');
       }
-      runCmd('git', ['commit', '-m', `每日自动同步加密账目 (${effectiveDate})`], repoRoot);
+      const commitMsg =
+        nineGridSummary?.ok && !nineGridSummary?.skipped && nineGridSummary?.addedDays > 0
+          ? `每日自动同步加密账目与九宫格 (${effectiveDate})`
+          : `每日自动同步加密账目 (${effectiveDate})`;
+      runCmd('git', ['commit', '-m', commitMsg], repoRoot);
       runCmd('git', ['-c', 'http.version=HTTP/1.1', 'push', 'origin', 'main'], repoRoot);
       pushedCommit = runCmd('git', ['rev-parse', '--short', 'HEAD'], repoRoot).trim();
       console.log(`[daily:pipeline] Pushed ${pushedCommit} to GitHub origin/main (auto-deploys Pages & triggers Gitee mirror).`);
@@ -250,6 +322,7 @@ async function main() {
     pdfCount: reportSummary.outputs.length,
     files: reportSummary.outputs.map((o) => o.archivePath),
     wechatStatus,
+    nineGrid: nineGridSummary,
   };
   console.log(`PIPELINE_RESULT_JSON=${JSON.stringify(finalResult)}`);
 }
