@@ -169,7 +169,19 @@ async function main() {
       runCmd('git', ['commit', '-m', `每日自动同步加密账目 (${effectiveDate})`], repoRoot);
       runCmd('git', ['-c', 'http.version=HTTP/1.1', 'push', 'origin', 'main'], repoRoot);
       pushedCommit = runCmd('git', ['rev-parse', '--short', 'HEAD'], repoRoot).trim();
-      console.log(`[daily:pipeline] Pushed ${pushedCommit} to GitHub origin/main (auto-deploys Pages & syncs Gitee).`);
+      console.log(`[daily:pipeline] Pushed ${pushedCommit} to GitHub origin/main (auto-deploys Pages & triggers Gitee mirror).`);
+      // 若本机已保存 Gitee 推送凭据，顺手从国内网络直推 Gitee（秒级完成，不受海外限速影响）
+      try {
+        execFileSync('git', ['-c', 'http.version=HTTP/1.1', 'push', 'gitee', 'main'], {
+          cwd: repoRoot,
+          stdio: 'pipe',
+          timeout: 30_000,
+          env: { ...process.env, GIT_TERMINAL_PROMPT: '0' },
+        });
+        console.log(`[daily:pipeline] Also synced ${pushedCommit} directly to Gitee from local network.`);
+      } catch {
+        // 无本地 Gitee 凭据时静默交由 GitHub Actions sync-gitee.yml 处理
+      }
     } else {
       console.log('[daily:pipeline] No changes in data/vault or data/demo.json, skipping git push.');
     }
