@@ -1,10 +1,21 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import React from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import { createOrRewrapVaultEnrollment } from './crypto';
-import { InvestorSliceV2Schema, type PlatformDataV2 } from './schema';
+import { computeProductAnalytics } from './finance';
+import {
+  computeDemoQuantMetrics,
+  deriveDemoAnnualPhases,
+  resolveDemoBenchmark,
+} from './demoBenchmarks';
+import { InvestorSliceV2Schema, upgradeLegacyToV2, type PlatformDataV2 } from './schema';
 import { buildInvestorSlice, buildVaultReleaseBundle } from './vault';
+import { createTranslator } from '../i18n/dict';
+import { ProductDetailView } from '../components/ProductDetailView';
+import { InvestorPortal } from '../pages/investor/InvestorPortal';
 
 describe('Nine-grid demo sync & snapshotDate isolation', () => {
   it('isolates demo lastReview from real investor slices and manifest snapshotDate', async () => {
@@ -130,5 +141,130 @@ describe('Nine-grid demo sync & snapshotDate isolation', () => {
       timeout: 30_000,
     });
     expect(out).toContain('Self-test PASSED');
+  });
+
+  it('computes exact annual compounding, benchmark alpha, and quant metrics for all 9 demo assets', () => {
+    const demoPath = path.resolve(__dirname, '../../../data/demo.json');
+    const demo = InvestorSliceV2Schema.parse(JSON.parse(fs.readFileSync(demoPath, 'utf-8')));
+
+    // NINE-01 (CSI 300) must fall back to nineGridEqual instead of self-comparing to hs300
+    const nine01 = demo.products.find((p) => p.id === 'NINE-01')!;
+    const resolvedFallback = resolveDemoBenchmark(nine01, demo.products, 'hs300', 'zh');
+    expect(resolvedFallback.mode).toBe('nineGridEqual');
+
+    for (const prod of demo.products) {
+      const pa = computeProductAnalytics(prod, []);
+      const years = deriveDemoAnnualPhases(pa.navSeries);
+      expect(years.map((y) => y.year)).toEqual(['2024', '2025', '2026']);
+
+      const bench = resolveDemoBenchmark(prod, demo.products, 'nineGridEqual', 'zh');
+      const fullMetrics = computeDemoQuantMetrics(pa.navSeries, bench.data, bench.exactOnly);
+
+      expect(Number.isFinite(fullMetrics.periodReturn)).toBe(true);
+      expect(fullMetrics.benchReturn).not.toBeNull();
+      expect(fullMetrics.excessReturn).not.toBeNull();
+      expect(fullMetrics.annualizedReturn).not.toBeNull();
+      expect(fullMetrics.annualizedVolatility).not.toBeNull();
+      expect(fullMetrics.sharpeRatio).not.toBeNull();
+      expect(fullMetrics.winRate).not.toBeNull();
+      expect(fullMetrics.maxDrawdown).toBeGreaterThan(0);
+
+      // 校验各年度连乘精确等于全周期收益
+      let compounded = 1;
+      for (const y of years) {
+        const ym = computeDemoQuantMetrics(y.navPoints, bench.data, bench.exactOnly);
+        compounded *= 1 + ym.periodReturn;
+      }
+      expect(compounded - 1).toBeCloseTo(fullMetrics.periodReturn, 4);
+    }
+  });
+
+  it('renders demo ProductDetailView and InvestorPortal positions without NaN and isolates admin detail view', () => {
+    const demoPath = path.resolve(__dirname, '../../../data/demo.json');
+    const demo = InvestorSliceV2Schema.parse(JSON.parse(fs.readFileSync(demoPath, 'utf-8')));
+
+    for (const lang of ['zh', 'zh-hant', 'en'] as const) {
+      const t = createTranslator(lang);
+      const detailHtml = renderToStaticMarkup(
+        React.createElement(ProductDetailView, {
+          products: demo.products,
+          selectedProductId: 'NINE-07',
+          onSelectProduct: () => {},
+          profitRecords: [],
+          commissionRecords: [],
+          benchmarks: demo.benchmarks,
+          theme: 'light',
+          lang,
+          t,
+        })
+      );
+      expect(detailHtml).not.toContain('NaN');
+      expect(detailHtml).not.toContain('——');
+      expect(detailHtml).toContain('COMEX');
+      expect(detailHtml).toContain('2024');
+      expect(detailHtml).toContain('2026');
+      if (lang === 'zh') {
+        expect(detailHtml).toContain('九宫格资产深度详情');
+        expect(detailHtml).toContain('相对基准超额');
+        expect(detailHtml).toContain('分年度收益与超额表现对比');
+        expect(detailHtml).toContain('九宫格同期横向排位');
+        expect(detailHtml).toContain('725 条记录');
+      } else if (lang === 'en') {
+        expect(detailHtml).toContain('9-Box Asset Deep Dive');
+        expect(detailHtml).toContain('Annual Performance &amp; Alpha Breakdown');
+      }
+    }
+
+    const tZh = createTranslator('zh');
+    const demoOverviewHtml = renderToStaticMarkup(
+      React.createElement(InvestorPortal, {
+        slice: demo,
+        activeTab: 'overview',
+        theme: 'light',
+        lang: 'zh',
+        t: tZh,
+      })
+    );
+    expect(demoOverviewHtml).toContain('点击任意资产卡片可查看历史净值');
+    expect(demoOverviewHtml).toContain('超额');
+    expect(demoOverviewHtml).not.toContain('NaN');
+
+    const demoPositionsHtml = renderToStaticMarkup(
+      React.createElement(InvestorPortal, {
+        slice: demo,
+        activeTab: 'positions',
+        theme: 'dark',
+        lang: 'zh',
+        t: tZh,
+      })
+    );
+    expect(demoPositionsHtml).toContain('各产品单位净值与累计净值走势');
+    expect(demoPositionsHtml).toContain('对比组合');
+    expect(demoPositionsHtml).toContain('对比沪深300');
+    expect(demoPositionsHtml).toContain('对比同类');
+    expect(demoPositionsHtml).toContain('查看详情');
+    expect(demoPositionsHtml).not.toContain('NaN');
+
+    // 确保管理后台查看实盘产品详情时绝不混入演示资产按钮
+    const localBackupPath = path.resolve(__dirname, '../../.local/latest.backup.json');
+    if (fs.existsSync(localBackupPath)) {
+      const v2 = upgradeLegacyToV2(JSON.parse(fs.readFileSync(localBackupPath, 'utf-8')));
+      const adminDetailHtml = renderToStaticMarkup(
+        React.createElement(ProductDetailView, {
+          products: v2.products,
+          selectedProductId: 'NEW-1776613360355',
+          onSelectProduct: () => {},
+          profitRecords: v2.profitRecords,
+          commissionRecords: v2.commissionRecords,
+          benchmarks: v2.benchmarks,
+          theme: 'light',
+          lang: 'zh',
+          t: tZh,
+        })
+      );
+      expect(adminDetailHtml).not.toContain('COMEX 黄金');
+      expect(adminDetailHtml).not.toContain('九宫格资产深度详情');
+      expect(adminDetailHtml).toContain('策略产品深度详情');
+    }
   });
 });

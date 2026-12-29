@@ -19,6 +19,14 @@ import {
   fmtPct,
   fmtSignedPct,
 } from '../core/finance';
+import {
+  computeDemoQuantMetrics,
+  deriveDemoAnnualPhases,
+  getAvailableDemoBenchmarks,
+  getDemoAssetMeta,
+  resolveDemoBenchmark,
+  type DemoBenchmarkMode,
+} from '../core/demoBenchmarks';
 import type {
   BenchmarkSeries,
   CommissionRecord,
@@ -28,6 +36,7 @@ import type {
 } from '../core/schema';
 import type { I18nKey, Lang } from '../i18n/dict';
 import {
+  localizeCommonNote,
   localizeManagerName,
   localizePhaseField,
   localizePlatformName,
@@ -63,38 +72,80 @@ export function ProductDetailView({
   onBack,
   hideProductSwitcher = false,
 }: ProductDetailViewProps) {
-  const realProducts = useMemo(
-    () => products.filter((p) => !p.demo && p.category !== 'cash'),
-    [products]
-  );
+  const isDemoMode = useMemo(() => {
+    const matched = products.find((p) => p.id === selectedProductId);
+    if (matched) return Boolean(matched.demo);
+    return products.length > 0 && products.every((p) => p.demo);
+  }, [products, selectedProductId]);
+
+  const selectableProducts = useMemo(() => {
+    if (isDemoMode) {
+      return products
+        .filter((p) => p.demo)
+        .sort((a, b) => a.id.localeCompare(b.id));
+    }
+    return products.filter((p) => !p.demo && p.category !== 'cash');
+  }, [products, isDemoMode]);
 
   const product =
-    realProducts.find((p) => p.id === selectedProductId) || realProducts[0] || null;
+    selectableProducts.find((p) => p.id === selectedProductId) || selectableProducts[0] || null;
+
+  const isDemoProduct = Boolean(product?.demo);
+  const [demoBenchMode, setDemoBenchMode] = useState<DemoBenchmarkMode>('nineGridEqual');
+
+  useEffect(() => {
+    if (isDemoProduct && product?.id === 'NINE-01' && demoBenchMode === 'hs300') {
+      setDemoBenchMode('nineGridEqual');
+    }
+  }, [isDemoProduct, product?.id, demoBenchMode]);
 
   const orderedPhases = useMemo(() => {
-    if (!product) return [];
+    if (!product || product.demo) return [];
     return [...product.phases].sort((a, b) =>
       (a.startDate || '').localeCompare(b.startDate || '')
     );
   }, [product]);
-
-  const defaultPhaseId =
-    orderedPhases.length > 0 ? orderedPhases[orderedPhases.length - 1].id : 'all';
-  const [selectedPhaseId, setSelectedPhaseId] = useState<string>(defaultPhaseId);
-
-  useEffect(() => {
-    setSelectedPhaseId(
-      orderedPhases.length > 0 ? orderedPhases[orderedPhases.length - 1].id : 'all'
-    );
-  }, [product?.id, orderedPhases]);
 
   const analytics = useMemo(
     () => (product ? computeProductAnalytics(product, profitRecords) : null),
     [product, profitRecords]
   );
 
+  const demoAnnualPhases = useMemo(
+    () => (product?.demo && analytics ? deriveDemoAnnualPhases(analytics.navSeries) : []),
+    [product?.demo, analytics]
+  );
+
+  const defaultPhaseId = isDemoProduct
+    ? 'all'
+    : orderedPhases.length > 0
+      ? orderedPhases[orderedPhases.length - 1].id
+      : 'all';
+  const [selectedPhaseId, setSelectedPhaseId] = useState<string>(defaultPhaseId);
+
+  useEffect(() => {
+    setSelectedPhaseId(
+      isDemoProduct
+        ? 'all'
+        : orderedPhases.length > 0
+          ? orderedPhases[orderedPhases.length - 1].id
+          : 'all'
+    );
+  }, [product?.id, isDemoProduct, orderedPhases]);
+
+  const activeDemoAnnualPhase = useMemo(
+    () =>
+      isDemoProduct && selectedPhaseId !== 'all'
+        ? demoAnnualPhases.find((ph) => ph.id === selectedPhaseId) || null
+        : null,
+    [isDemoProduct, selectedPhaseId, demoAnnualPhases]
+  );
+
   const activePhase = useMemo(() => {
     if (!product || !analytics) return null;
+    if (product.demo) {
+      return computeProductPhaseAnalytics(product, analytics, profitRecords, commissionRecords, 'all');
+    }
     return computeProductPhaseAnalytics(
       product,
       analytics,
@@ -103,6 +154,67 @@ export function ProductDetailView({
       selectedPhaseId
     );
   }, [product, analytics, profitRecords, commissionRecords, selectedPhaseId]);
+
+  const demoNavPoints = useMemo(() => {
+    if (!isDemoProduct || !analytics) return [];
+    return activeDemoAnnualPhase ? activeDemoAnnualPhase.navPoints : analytics.navSeries;
+  }, [isDemoProduct, analytics, activeDemoAnnualPhase]);
+
+  const demoLedgerPoints = useMemo(() => {
+    if (!isDemoProduct || !analytics) return [];
+    return activeDemoAnnualPhase ? activeDemoAnnualPhase.ledgerPoints : analytics.navSeries;
+  }, [isDemoProduct, analytics, activeDemoAnnualPhase]);
+
+  const resolvedDemoBench = useMemo(() => {
+    if (!isDemoProduct || !product) return null;
+    return resolveDemoBenchmark(product, products, demoBenchMode, lang);
+  }, [isDemoProduct, product, products, demoBenchMode, lang]);
+
+  const demoMetrics = useMemo(() => {
+    if (!isDemoProduct || demoNavPoints.length === 0) return null;
+    return computeDemoQuantMetrics(
+      demoNavPoints,
+      resolvedDemoBench?.data || [],
+      resolvedDemoBench?.exactOnly ?? false
+    );
+  }, [isDemoProduct, demoNavPoints, resolvedDemoBench]);
+
+  const demoAnnualComparison = useMemo(() => {
+    if (!isDemoProduct || !analytics || demoAnnualPhases.length === 0) return [];
+    const benchData = resolvedDemoBench?.data || [];
+    const exactOnly = resolvedDemoBench?.exactOnly ?? false;
+    return [
+      ...demoAnnualPhases.map((ph) => ({
+        id: ph.id,
+        label: lang === 'en' ? ph.labelEn : lang === 'zh-hant' ? ph.labelHant : ph.label,
+        dateRange: `${ph.firstDisplayDate} ~ ${ph.endDate}`,
+        metrics: computeDemoQuantMetrics(ph.navPoints, benchData, exactOnly),
+      })),
+      {
+        id: 'all',
+        label: t('allPhases'),
+        dateRange: `${analytics.navSeries[0]?.date || '-'} ~ ${analytics.navSeries.at(-1)?.date || '-'}`,
+        metrics: computeDemoQuantMetrics(analytics.navSeries, benchData, exactOnly),
+      },
+    ];
+  }, [isDemoProduct, analytics, demoAnnualPhases, resolvedDemoBench, lang, t]);
+
+  const demoPeerRanking = useMemo(() => {
+    if (!isDemoProduct) return [];
+    const benchData = resolvedDemoBench?.data || [];
+    const exactOnly = resolvedDemoBench?.exactOnly ?? false;
+    return selectableProducts
+      .map((p) => {
+        const pa = computeProductAnalytics(p, profitRecords);
+        const ph = activeDemoAnnualPhase
+          ? deriveDemoAnnualPhases(pa.navSeries).find((x) => x.id === activeDemoAnnualPhase.id)
+          : null;
+        const pts = ph ? ph.navPoints : pa.navSeries;
+        const m = computeDemoQuantMetrics(pts, benchData, exactOnly);
+        return { product: p, metrics: m };
+      })
+      .sort((a, b) => b.metrics.periodReturn - a.metrics.periodReturn);
+  }, [isDemoProduct, selectableProducts, profitRecords, activeDemoAnnualPhase, resolvedDemoBench]);
 
   const allPhasesComparison = useMemo(() => {
     if (!product || !analytics || orderedPhases.length === 0) return [];
@@ -137,11 +249,15 @@ export function ProductDetailView({
         notionalAlpha: null as number | null,
       };
     }
-    const resolved = resolveProductBenchmark(product, products, benchmarks, t);
+    const sourceNavPoints = product.demo ? demoNavPoints : activePhase.navPoints;
+    const resolved =
+      product.demo && resolvedDemoBench
+        ? resolvedDemoBench
+        : resolveProductBenchmark(product, products, benchmarks, t);
     const sortedBench = [...resolved.data].sort((a, b) => a.date.localeCompare(b.date));
     const exactMap = new Map(sortedBench.map((b) => [b.date, b.value]));
     const notionalMap = new Map((product.notionalNavHistory || []).map((n) => [n.date, n.value]));
-    const pts: NavChartPoint[] = activePhase.navPoints.map((pt) => ({
+    const pts: NavChartPoint[] = sourceNavPoints.map((pt) => ({
       date: pt.date,
       primary: pt.displayNav,
       notional: notionalMap.get(pt.date) ?? null,
@@ -170,7 +286,7 @@ export function ProductDetailView({
       notionalRet,
       notionalAlpha,
     };
-  }, [product, analytics, activePhase, products, benchmarks, t]);
+  }, [product, analytics, activePhase, demoNavPoints, resolvedDemoBench, products, benchmarks, t]);
 
   if (!product || !analytics || !activePhase) {
     return (
@@ -198,6 +314,9 @@ export function ProductDetailView({
         activePhase.phase.statusNote)
   );
 
+  const demoMeta = isDemoProduct ? getDemoAssetMeta(product.id, lang) : null;
+  const demoBenchOptions = isDemoProduct ? getAvailableDemoBenchmarks(product.id, lang) : [];
+
   return (
     <div className="flex flex-col gap-6">
       {/* 顶部标题栏 + 产品快速切换条 */}
@@ -211,15 +330,26 @@ export function ProductDetailView({
           )}
           <div>
             <h1 className="text-[1.35rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-tight">
-              {t('productDetailTitle')}
+              {isDemoProduct
+                ? tr(lang, '九宫格资产深度详情', '九宮格資產深度詳情', '9-Box Asset Deep Dive')
+                : t('productDetailTitle')}
             </h1>
-            <p className="mt-1 text-xs text-[var(--text-tertiary)]">{t('productDetailSub')}</p>
+            <p className="mt-1 text-xs text-[var(--text-tertiary)]">
+              {isDemoProduct
+                ? tr(
+                    lang,
+                    '查看单类资产历史净值、相对基准超额收益、分年度表现、波动夏普与逐日行情明细',
+                    '檢視單類資產歷史淨值、相對基準超額收益、分年度表現、波動夏普與逐日行情明細',
+                    'Inspect historical NAV, benchmark alpha, annual breakdown, volatility, Sharpe ratio, and daily quotes'
+                  )
+                : t('productDetailSub')}
+            </p>
           </div>
         </div>
 
-        {!hideProductSwitcher && realProducts.length > 1 && onSelectProduct && (
+        {!hideProductSwitcher && selectableProducts.length > 1 && onSelectProduct && (
           <div className="kh-segmented flex-wrap max-w-full">
-            {realProducts.map((p) => {
+            {selectableProducts.map((p) => {
               const active = p.id === product.id;
               const pSt = statusMeta(p.status || 'active');
               return (
@@ -234,7 +364,9 @@ export function ProductDetailView({
                     style={{ background: pSt.color }}
                   />
                   <span>
-                    {localizePlatformName(p.platform, lang)} · {localizeProductName(p.name, lang)}
+                    {p.demo
+                      ? localizeProductName(p.name, lang)
+                      : `${localizePlatformName(p.platform, lang)} · ${localizeProductName(p.name, lang)}`}
                   </span>
                 </button>
               );
@@ -248,7 +380,7 @@ export function ProductDetailView({
         <div className="p-5 sm:p-6">
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div className="min-w-0 max-w-3xl">
-              <div className="flex flex-wrap items-center gap-3">
+              <div className="flex flex-wrap items-center gap-2.5">
                 <h2 className="text-lg font-extrabold tracking-tight text-[var(--text-primary)]">
                   {localizePlatformName(product.platform, lang)} ·{' '}
                   {localizeProductName(product.name, lang)}
@@ -256,6 +388,16 @@ export function ProductDetailView({
                 <span className="kh-status-dot" style={{ color: st.color }}>
                   {st.label}
                 </span>
+                {demoMeta?.sleeve && (
+                  <span className="rounded-[6px] bg-[var(--brand-soft)] px-2 py-0.5 text-xs font-semibold text-[var(--brand)]">
+                    {demoMeta.sleeve}
+                  </span>
+                )}
+                {demoMeta?.indexCode && (
+                  <span className="num rounded-[6px] border border-[var(--border)] bg-[var(--surface-2)] px-2 py-0.5 text-[0.72rem] font-medium text-[var(--text-secondary)]">
+                    {demoMeta.indexCode}
+                  </span>
+                )}
                 {targetProd && (
                   <span className="rounded-[6px] bg-[var(--brand-soft)] px-2 py-0.5 text-xs font-medium text-[var(--brand)]">
                     {t('rotationRedirectedTo')} → {localizePlatformName(targetProd.platform, lang)}{' '}
@@ -263,9 +405,11 @@ export function ProductDetailView({
                   </span>
                 )}
               </div>
-              {product.notes && (
+              {(product.notes || demoMeta?.description) && (
                 <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  {localizeProductNotes(product.id, product.notes, lang)}
+                  {product.notes
+                    ? localizeProductNotes(product.id, product.notes, lang)
+                    : demoMeta?.description}
                 </p>
               )}
             </div>
@@ -281,8 +425,8 @@ export function ProductDetailView({
             </div>
           </div>
 
-          {/* 阶段切换下划线导航栏 */}
-          {orderedPhases.length > 0 && (
+          {/* 阶段切换下划线导航栏（实盘按合作阶段 / 演示按自然年度） */}
+          {(orderedPhases.length > 0 || demoAnnualPhases.length > 1) && (
             <div className="mt-5 -mb-5 sm:-mb-6 flex flex-wrap items-center gap-5 border-t border-[var(--border-subtle)] pt-3">
               <button
                 type="button"
@@ -298,31 +442,157 @@ export function ProductDetailView({
                   <span className="absolute inset-x-0 bottom-0 h-[2px] rounded-full bg-[var(--brand)]" />
                 )}
               </button>
-              {orderedPhases.map((ph) => {
-                const isAct = selectedPhaseId === ph.id;
-                return (
-                  <button
-                    key={ph.id}
-                    type="button"
-                    onClick={() => setSelectedPhaseId(ph.id)}
-                    className="relative pb-3 text-xs font-semibold transition-colors cursor-pointer bg-transparent border-0"
-                    style={{
-                      color: isAct ? 'var(--brand)' : 'var(--text-secondary)',
-                    }}
-                  >
-                    {phaseLabel(ph)}
-                    {isAct && (
-                      <span className="absolute inset-x-0 bottom-0 h-[2px] rounded-full bg-[var(--brand)]" />
-                    )}
-                  </button>
-                );
-              })}
+              {isDemoProduct
+                ? demoAnnualPhases.map((ph) => {
+                    const isAct = selectedPhaseId === ph.id;
+                    return (
+                      <button
+                        key={ph.id}
+                        type="button"
+                        onClick={() => setSelectedPhaseId(ph.id)}
+                        className="relative pb-3 text-xs font-semibold transition-colors cursor-pointer bg-transparent border-0"
+                        style={{
+                          color: isAct ? 'var(--brand)' : 'var(--text-secondary)',
+                        }}
+                      >
+                        {phaseLabel(ph)}
+                        {isAct && (
+                          <span className="absolute inset-x-0 bottom-0 h-[2px] rounded-full bg-[var(--brand)]" />
+                        )}
+                      </button>
+                    );
+                  })
+                : orderedPhases.map((ph) => {
+                    const isAct = selectedPhaseId === ph.id;
+                    return (
+                      <button
+                        key={ph.id}
+                        type="button"
+                        onClick={() => setSelectedPhaseId(ph.id)}
+                        className="relative pb-3 text-xs font-semibold transition-colors cursor-pointer bg-transparent border-0"
+                        style={{
+                          color: isAct ? 'var(--brand)' : 'var(--text-secondary)',
+                        }}
+                      >
+                        {phaseLabel(ph)}
+                        {isAct && (
+                          <span className="absolute inset-x-0 bottom-0 h-[2px] rounded-full bg-[var(--brand)]" />
+                        )}
+                      </button>
+                    );
+                  })}
             </div>
           )}
         </div>
 
         {/* 6 指标细线分隔条 */}
-        <div className="grid grid-cols-2 divide-x divide-y divide-[var(--border-subtle)] border-t border-[var(--border)] bg-[var(--surface-2)] md:grid-cols-3 xl:grid-cols-6 xl:divide-y-0">
+        {isDemoProduct && demoMetrics ? (
+          <div className="grid grid-cols-2 divide-x divide-y divide-[var(--border-subtle)] border-t border-[var(--border)] bg-[var(--surface-2)] md:grid-cols-3 xl:grid-cols-6 xl:divide-y-0">
+            <div className="p-4">
+              <div className="kh-label">{t('phaseStartEndEquity')}</div>
+              <div className="num mt-1.5 text-[1.05rem] font-extrabold text-[var(--text-primary)]">
+                {fmtCurrencyCompact(demoMetrics.endValue, lang)}
+              </div>
+              <div className="num mt-1 text-[0.7rem] text-[var(--text-tertiary)]">
+                {tr(lang, '期初', '期初', 'Start')}{' '}
+                {fmtCurrencyCompact(demoMetrics.startValue, lang)} · {demoMetrics.spanDays}{' '}
+                {t('daysUnit')}
+              </div>
+            </div>
+
+            <div className="p-4">
+              <div className="kh-label">{t('phaseReturnDd')}</div>
+              <div
+                className="num mt-1.5 text-[1.05rem] font-extrabold"
+                style={{ color: demoMetrics.periodReturn >= 0 ? 'var(--up)' : 'var(--down)' }}
+              >
+                {fmtSignedPct(demoMetrics.periodReturn)}
+              </div>
+              <div className="num mt-1 text-[0.7rem] text-[var(--text-tertiary)]">
+                {t('maxDrawdown')} -{fmtPct(demoMetrics.maxDrawdown)}
+              </div>
+            </div>
+
+            <div className="p-4">
+              <div className="kh-label">
+                {tr(lang, '相对基准超额', '相對基準超額', 'Excess Alpha')}
+              </div>
+              <div
+                className="num mt-1.5 text-[1.05rem] font-extrabold"
+                style={{
+                  color:
+                    demoMetrics.excessReturn == null
+                      ? 'var(--text-primary)'
+                      : demoMetrics.excessReturn >= 0
+                        ? 'var(--up)'
+                        : 'var(--down)',
+                }}
+              >
+                {demoMetrics.excessReturn != null ? fmtSignedPct(demoMetrics.excessReturn) : '-'}
+              </div>
+              <div className="num mt-1 text-[0.7rem] text-[var(--text-tertiary)]">
+                {resolvedDemoBench?.label || '-'}{' '}
+                {demoMetrics.benchReturn != null ? fmtSignedPct(demoMetrics.benchReturn) : ''}
+              </div>
+            </div>
+
+            <div className="p-4">
+              <div className="kh-label">
+                {tr(lang, '年化收益率 (CAGR)', '年化收益率 (CAGR)', 'Annualized (CAGR)')}
+              </div>
+              <div
+                className="num mt-1.5 text-[1.05rem] font-extrabold"
+                style={{
+                  color:
+                    demoMetrics.annualizedReturn == null
+                      ? 'var(--text-primary)'
+                      : demoMetrics.annualizedReturn >= 0
+                        ? 'var(--up)'
+                        : 'var(--down)',
+                }}
+              >
+                {demoMetrics.annualizedReturn != null
+                  ? fmtSignedPct(demoMetrics.annualizedReturn)
+                  : '-'}
+              </div>
+              <div className="num mt-1 text-[0.7rem] text-[var(--text-tertiary)]">
+                {demoMetrics.calmarRatio != null
+                  ? `${tr(lang, '卡玛比率', '卡瑪比率', 'Calmar')} ${demoMetrics.calmarRatio.toFixed(2)}`
+                  : tr(lang, '复利年化口径', '複利年化口徑', 'Compound annualized')}
+              </div>
+            </div>
+
+            <div className="p-4">
+              <div className="kh-label">
+                {tr(lang, '年化波动与夏普', '年化波動與夏普', 'Volatility & Sharpe')}
+              </div>
+              <div className="num mt-1.5 text-[1.05rem] font-extrabold text-[var(--text-primary)]">
+                {demoMetrics.annualizedVolatility != null
+                  ? fmtPct(demoMetrics.annualizedVolatility)
+                  : '-'}
+              </div>
+              <div className="num mt-1 text-[0.7rem] text-[var(--text-tertiary)]">
+                {tr(lang, '夏普', '夏普', 'Sharpe')}{' '}
+                {demoMetrics.sharpeRatio != null ? demoMetrics.sharpeRatio.toFixed(2) : '-'} · Rf 2%
+              </div>
+            </div>
+
+            <div className="p-4">
+              <div className="kh-label">
+                {tr(lang, '日胜率与单日极值', '日勝率與單日極值', 'Win Rate & Extremes')}
+              </div>
+              <div className="num mt-1.5 text-[1.05rem] font-extrabold text-[var(--text-primary)]">
+                {demoMetrics.winRate != null ? fmtPct(demoMetrics.winRate) : '-'}
+              </div>
+              <div className="num mt-1 text-[0.7rem] text-[var(--text-tertiary)]">
+                {demoMetrics.bestDay && demoMetrics.worstDay
+                  ? `${fmtSignedPct(demoMetrics.bestDay.ret)} / ${fmtSignedPct(demoMetrics.worstDay.ret)}`
+                  : `${demoMetrics.upDays}↑ / ${demoMetrics.downDays}↓`}
+              </div>
+            </div>
+          </div>
+        ) : (
+          <div className="grid grid-cols-2 divide-x divide-y divide-[var(--border-subtle)] border-t border-[var(--border)] bg-[var(--surface-2)] md:grid-cols-3 xl:grid-cols-6 xl:divide-y-0">
           <div className="p-4">
             <div className="kh-label">{t('phaseStartEndEquity')}</div>
             <div className="num mt-1.5 text-[1.05rem] font-extrabold text-[var(--text-primary)]">
@@ -438,7 +708,8 @@ export function ProductDetailView({
                   )}
             </div>
           </div>
-        </div>
+          </div>
+        )}
       </section>
 
       {/* 阶段净值走势图 */}
@@ -448,21 +719,48 @@ export function ProductDetailView({
             <div className="flex items-center gap-2">
               <TrendingUp size={15} className="text-[var(--brand)]" />
               <h3 className="kh-section-title">
-                {activePhase.phase
-                  ? phaseLabel(activePhase.phase)
-                  : `${localizeProductName(product.name, lang)} · ${t('allPhases')}`}
+                {isDemoProduct
+                  ? activeDemoAnnualPhase
+                    ? `${localizeProductName(product.name, lang)} · ${phaseLabel(activeDemoAnnualPhase)}`
+                    : `${localizeProductName(product.name, lang)} · ${t('allPhases')}`
+                  : activePhase.phase
+                    ? phaseLabel(activePhase.phase)
+                    : `${localizeProductName(product.name, lang)} · ${t('allPhases')}`}
               </h3>
             </div>
-            <div className="inline-flex items-center gap-1.5 text-xs text-[var(--text-tertiary)]">
-              <Calendar size={12} />
-              <span className="num">
-                {activePhase.startDate || '-'} ~ {activePhase.endDate || '-'}
-              </span>
+            <div className="flex flex-wrap items-center gap-3">
+              {isDemoProduct && demoBenchOptions.length > 1 && (
+                <div className="flex items-center gap-1.5">
+                  <span className="text-[0.72rem] text-[var(--text-tertiary)]">
+                    {tr(lang, '对比基准', '對比基準', 'Benchmark')}
+                  </span>
+                  <div className="kh-segmented">
+                    {demoBenchOptions.map((opt) => (
+                      <button
+                        key={opt.mode}
+                        type="button"
+                        onClick={() => setDemoBenchMode(opt.mode)}
+                        className={`kh-segmented-btn ${demoBenchMode === opt.mode ? 'is-active' : ''}`}
+                      >
+                        {opt.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+              <div className="inline-flex items-center gap-1.5 text-xs text-[var(--text-tertiary)]">
+                <Calendar size={12} />
+                <span className="num">
+                  {isDemoProduct
+                    ? `${activeDemoAnnualPhase?.firstDisplayDate || demoNavPoints[0]?.date || '-'} ~ ${activeDemoAnnualPhase?.endDate || demoNavPoints.at(-1)?.date || '-'}`
+                    : `${activePhase.startDate || '-'} ~ ${activePhase.endDate || '-'}`}
+                </span>
+              </div>
             </div>
           </div>
 
           <PremiumNavChart
-            key={`${product.id}-${selectedPhaseId}`}
+            key={`${product.id}-${selectedPhaseId}-${isDemoProduct ? demoBenchMode : 'real'}`}
             points={chartInfo.points}
             primaryLabel={localizeProductName(product.name, lang)}
             benchmarkLabel={chartInfo.benchLabel}
@@ -670,9 +968,191 @@ export function ProductDetailView({
         </section>
       )}
 
-      {/* 两栏明细：利润结算分成 + 出入金明细 */}
-      <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
+      {/* 演示资产分年度核心指标对比表 */}
+      {isDemoProduct && demoAnnualComparison.length > 1 && (
         <section className="kh-card p-5 sm:p-6">
+          <div className="mb-4">
+            <h3 className="kh-section-title">
+              {tr(lang, '分年度收益与超额表现对比', '分年度收益與超額表現對比', 'Annual Performance & Alpha Breakdown')}
+            </h3>
+            <p className="kh-section-sub">
+              {tr(
+                lang,
+                `点击任意年度行可联动切换上方净值走势、超额曲线与逐日明细（当前基准：${resolvedDemoBench?.label || '-'}）`,
+                `點擊任意年度列可聯動切換上方淨值走勢、超額曲線與逐日明細（目前基準：${resolvedDemoBench?.label || '-'}）`,
+                `Click any year row to slice the chart and daily ledger above (Benchmark: ${resolvedDemoBench?.label || '-'})`
+              )}
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="kh-table">
+              <thead>
+                <tr>
+                  <th>{tr(lang, '统计区间', '統計區間', 'Period')}</th>
+                  <th>{tr(lang, '时间范围', '時間範圍', 'Date Range')}</th>
+                  <th className="text-right">{tr(lang, '期初市值', '期初市值', 'Start Value')}</th>
+                  <th className="text-right">{tr(lang, '期末市值', '期末市值', 'End Value')}</th>
+                  <th className="text-right">{tr(lang, '区间收益', '區間收益', 'Return')}</th>
+                  <th className="text-right">{tr(lang, '基准收益', '基準收益', 'Benchmark')}</th>
+                  <th className="text-right">{t('excessReturn')}</th>
+                  <th className="text-right">{t('maxDrawdown')}</th>
+                  <th className="text-right">{tr(lang, '年化波动', '年化波動', 'Ann. Vol')}</th>
+                  <th className="text-right">{tr(lang, '夏普比率', '夏普比率', 'Sharpe')}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {demoAnnualComparison.map((row) => {
+                  const isSel = row.id === selectedPhaseId;
+                  const isAll = row.id === 'all';
+                  const m = row.metrics;
+                  return (
+                    <tr
+                      key={row.id}
+                      onClick={() => setSelectedPhaseId(row.id)}
+                      className="cursor-pointer"
+                      style={{
+                        background: isSel ? 'var(--brand-soft)' : undefined,
+                        boxShadow: isSel ? 'inset 3px 0 0 var(--brand)' : undefined,
+                        fontWeight: isAll ? 700 : undefined,
+                      }}
+                    >
+                      <td className="font-semibold text-[var(--text-primary)]">{row.label}</td>
+                      <td className="num text-xs text-[var(--text-secondary)]">{row.dateRange}</td>
+                      <td className="num text-right text-[var(--text-secondary)]">
+                        {fmtCurrency(m.startValue)}
+                      </td>
+                      <td className="num text-right font-semibold">{fmtCurrency(m.endValue)}</td>
+                      <td
+                        className="num text-right font-bold"
+                        style={{ color: m.periodReturn >= 0 ? 'var(--up)' : 'var(--down)' }}
+                      >
+                        {fmtSignedPct(m.periodReturn)}
+                      </td>
+                      <td className="num text-right text-[var(--text-secondary)]">
+                        {m.benchReturn != null ? fmtSignedPct(m.benchReturn) : '-'}
+                      </td>
+                      <td
+                        className="num text-right font-bold"
+                        style={{
+                          color:
+                            m.excessReturn == null
+                              ? 'var(--text-tertiary)'
+                              : m.excessReturn >= 0
+                                ? 'var(--up)'
+                                : 'var(--down)',
+                        }}
+                      >
+                        {m.excessReturn != null ? fmtSignedPct(m.excessReturn) : '-'}
+                      </td>
+                      <td className="num text-right text-[var(--text-secondary)]">
+                        -{fmtPct(m.maxDrawdown)}
+                      </td>
+                      <td className="num text-right text-[var(--text-secondary)]">
+                        {m.annualizedVolatility != null ? fmtPct(m.annualizedVolatility) : '-'}
+                      </td>
+                      <td className="num text-right font-semibold text-[var(--text-primary)]">
+                        {m.sharpeRatio != null ? m.sharpeRatio.toFixed(2) : '-'}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {/* 两栏明细：实盘显示利润结算分成 + 出入金明细；演示资产显示九宫格同期横向排行 + 建仓流水 */}
+      <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
+        {isDemoProduct ? (
+          <section className="kh-card p-5 sm:p-6">
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 className="kh-section-title">
+                  {tr(lang, '九宫格同期横向排位', '九宮格同期橫向排位', '9-Box Peer Ranking')}
+                </h3>
+                <p className="mt-0.5 text-xs text-[var(--text-tertiary)]">
+                  {tr(
+                    lang,
+                    '点击任意资产行快速切换详情，对比同期收益、超额与回撤',
+                    '點擊任意資產列快速切換詳情，對比同期收益、超額與回撤',
+                    'Click any asset to switch views and compare return, alpha, and drawdown'
+                  )}
+                </p>
+              </div>
+              <span className="num text-xs text-[var(--text-tertiary)]">
+                {activeDemoAnnualPhase ? phaseLabel(activeDemoAnnualPhase) : t('allPhases')}
+              </span>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="kh-table">
+                <thead>
+                  <tr>
+                    <th>{t('productName')}</th>
+                    <th className="text-right">{tr(lang, '区间收益', '區間收益', 'Return')}</th>
+                    <th className="text-right">{t('excessReturn')}</th>
+                    <th className="text-right">{t('maxDrawdown')}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {demoPeerRanking.map(({ product: peer, metrics: pm }, rankIdx) => {
+                    const isCurrent = peer.id === product.id;
+                    return (
+                      <tr
+                        key={peer.id}
+                        onClick={() => onSelectProduct?.(peer.id)}
+                        className={onSelectProduct ? 'cursor-pointer' : undefined}
+                        style={{
+                          background: isCurrent ? 'var(--brand-soft)' : undefined,
+                          boxShadow: isCurrent ? 'inset 3px 0 0 var(--brand)' : undefined,
+                        }}
+                      >
+                        <td>
+                          <div className="flex items-center gap-2">
+                            <span className="num text-[0.7rem] text-[var(--text-tertiary)] w-4">
+                              #{rankIdx + 1}
+                            </span>
+                            <div>
+                              <div className="text-xs font-semibold text-[var(--text-primary)]">
+                                {localizeProductName(peer.name, lang)}
+                              </div>
+                              <div className="text-[0.68rem] text-[var(--text-tertiary)]">
+                                {localizePlatformName(peer.platform, lang)}
+                              </div>
+                            </div>
+                          </div>
+                        </td>
+                        <td
+                          className="num text-right text-xs font-bold"
+                          style={{ color: pm.periodReturn >= 0 ? 'var(--up)' : 'var(--down)' }}
+                        >
+                          {fmtSignedPct(pm.periodReturn)}
+                        </td>
+                        <td
+                          className="num text-right text-xs font-semibold"
+                          style={{
+                            color:
+                              pm.excessReturn == null
+                                ? 'var(--text-tertiary)'
+                                : pm.excessReturn >= 0
+                                  ? 'var(--up)'
+                                  : 'var(--down)',
+                          }}
+                        >
+                          {pm.excessReturn != null ? fmtSignedPct(pm.excessReturn) : '-'}
+                        </td>
+                        <td className="num text-right text-xs text-[var(--text-secondary)]">
+                          -{fmtPct(pm.maxDrawdown)}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        ) : (
+          <section className="kh-card p-5 sm:p-6">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
             <h3 className="kh-section-title">{t('profitSplitLedgerTitle')}</h3>
             {activePhase.extractedProfit > 0 && (
@@ -774,6 +1254,7 @@ export function ProductDetailView({
             </div>
           )}
         </section>
+        )}
 
         <section className="kh-card p-5 sm:p-6">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
@@ -819,7 +1300,9 @@ export function ProductDetailView({
                           {tx.type === 'deposit' ? '+' : '-'}
                           {fmtCurrency(tx.amount)}
                         </td>
-                        <td className="text-xs text-[var(--text-secondary)]">{tx.note || '-'}</td>
+                        <td className="text-xs text-[var(--text-secondary)]">
+                          {localizeCommonNote(tx.note, lang) || '-'}
+                        </td>
                       </tr>
                     ))}
                 </tbody>
@@ -836,7 +1319,8 @@ export function ProductDetailView({
             <span>
               {t('dailyNavLedgerTitle')}{' '}
               <span className="num ml-1.5 font-normal text-xs text-[var(--text-tertiary)]">
-                ({activePhase.navPoints.length} {tr(lang, '条记录', '條紀錄', 'records')})
+                ({(isDemoProduct ? demoLedgerPoints : activePhase.navPoints).length}{' '}
+                {tr(lang, '条记录', '條紀錄', 'records')})
               </span>
             </span>
             <ChevronDown
@@ -852,38 +1336,82 @@ export function ProductDetailView({
                   <th className="text-right">{t('marketValue')}</th>
                   <th className="text-right">{t('latestUnitNav')}</th>
                   <th className="text-right">{t('dailyChange')}</th>
+                  {isDemoProduct && chartInfo.benchLabel && (
+                    <>
+                      <th className="text-right">{chartInfo.benchLabel}</th>
+                      <th className="text-right">{t('excessReturn')}</th>
+                    </>
+                  )}
                 </tr>
               </thead>
               <tbody>
-                {[...activePhase.navPoints].reverse().map((pt, idx, arr) => {
-                  const prev = arr[idx + 1];
-                  const pct =
-                    prev && prev.displayNav > 0 ? pt.displayNav / prev.displayNav - 1 : null;
-                  return (
-                    <tr key={pt.date}>
-                      <td className="num text-xs text-[var(--text-secondary)]">{pt.date}</td>
-                      <td className="num text-right text-xs font-semibold">
-                        {fmtCurrency(pt.value)}
-                      </td>
-                      <td className="num text-right text-xs font-semibold">
-                        {fmtNav(pt.displayNav)}
-                      </td>
-                      <td
-                        className="num text-right text-xs"
-                        style={{
-                          color:
-                            pct == null
-                              ? 'var(--text-tertiary)'
-                              : pct >= 0
-                                ? 'var(--up)'
-                                : 'var(--down)',
-                        }}
-                      >
-                        {pct == null ? '-' : fmtSignedPct(pct)}
-                      </td>
-                    </tr>
+                {(() => {
+                  const fullSeries = isDemoProduct ? demoNavPoints : activePhase.navPoints;
+                  const displayRows = isDemoProduct ? demoLedgerPoints : activePhase.navPoints;
+                  const fullIndexByDate = new Map(fullSeries.map((pt, i) => [pt.date, i]));
+                  const pBase = fullSeries[0]?.displayNav || 1;
+                  const benchPointByDate = new Map(
+                    chartInfo.points.map((pt) => [pt.date, pt.benchmark ?? null])
                   );
-                })}
+                  const bBase =
+                    chartInfo.points.find((pt) => pt.benchmark != null && pt.benchmark > 0)
+                      ?.benchmark ?? null;
+
+                  return [...displayRows].reverse().map((pt) => {
+                    const fIdx = fullIndexByDate.get(pt.date) ?? -1;
+                    const prev = fIdx > 0 ? fullSeries[fIdx - 1] : undefined;
+                    const pct =
+                      prev && prev.displayNav > 0 ? pt.displayNav / prev.displayNav - 1 : null;
+                    const rawB = benchPointByDate.get(pt.date) ?? null;
+                    const relP = pBase > 0 ? pt.displayNav / pBase : null;
+                    const relB = rawB != null && bBase && bBase > 0 ? rawB / bBase : null;
+                    const cumAlpha = relP != null && relB != null ? relP - relB : null;
+                    return (
+                      <tr key={pt.date}>
+                        <td className="num text-xs text-[var(--text-secondary)]">{pt.date}</td>
+                        <td className="num text-right text-xs font-semibold">
+                          {fmtCurrency(pt.value)}
+                        </td>
+                        <td className="num text-right text-xs font-semibold">
+                          {fmtNav(pt.displayNav)}
+                        </td>
+                        <td
+                          className="num text-right text-xs"
+                          style={{
+                            color:
+                              pct == null
+                                ? 'var(--text-tertiary)'
+                                : pct >= 0
+                                  ? 'var(--up)'
+                                  : 'var(--down)',
+                          }}
+                        >
+                          {pct == null ? '-' : fmtSignedPct(pct)}
+                        </td>
+                        {isDemoProduct && chartInfo.benchLabel && (
+                          <>
+                            <td className="num text-right text-xs text-[var(--text-secondary)]">
+                              {relB != null ? fmtNav(relB) : '-'}
+                            </td>
+                            <td
+                              className="num text-right text-xs font-semibold"
+                              style={{
+                                color:
+                                  cumAlpha == null
+                                    ? 'var(--text-tertiary)'
+                                    : cumAlpha >= 0
+                                      ? 'var(--up)'
+                                      : 'var(--down)',
+                              }}
+                            >
+                              {cumAlpha == null ? '-' : fmtSignedPct(cumAlpha)}
+                            </td>
+                          </>
+                        )}
+                      </tr>
+                    );
+                  });
+                })()}
               </tbody>
             </table>
           </div>

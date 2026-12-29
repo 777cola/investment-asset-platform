@@ -1,6 +1,8 @@
+import { ArrowUpRight } from 'lucide-react';
 import type { I18nKey, Lang } from '../../i18n/dict';
 import type { InvestorAnalytics } from '../../core/finance';
 import { fmtCurrencyCompact, fmtNav, fmtSignedPct } from '../../core/finance';
+import { tr } from '../../i18n/localize';
 
 const NINE_LABELS: Record<string, { hant: string; en: string; bHant: string; bEn: string }> = {
   A股: { hant: 'A股', en: 'A-Shares', bHant: '滬深300', bEn: 'CSI 300' },
@@ -26,9 +28,15 @@ interface NineGridMatrixProps {
   analytics: InvestorAnalytics;
   lang: Lang;
   t: (key: I18nKey) => string;
+  onInspectProduct?: (productId: string) => void;
 }
 
-export function NineGridMatrix({ analytics, lang, t }: NineGridMatrixProps) {
+export function NineGridMatrix({
+  analytics,
+  lang,
+  t,
+  onInspectProduct,
+}: NineGridMatrixProps) {
   const byName = new Map(analytics.positions.map((p) => [p.productName, p]));
 
   const locName = (name: string) => {
@@ -86,16 +94,32 @@ export function NineGridMatrix({ analytics, lang, t }: NineGridMatrixProps) {
               {row.names.map((name, colIdx) => {
                 const pos = byName.get(name);
                 const ret = pos?.returnRate ?? 0;
+                const alphaVsPort = ret - analytics.returnRate;
+                const clickable = Boolean(onInspectProduct && pos?.productId);
                 return (
-                  <div
+                  <button
                     key={name}
-                    className="kh-squircle flex flex-col justify-between rounded-[11px] border border-[var(--border)] bg-[var(--surface-2)] p-3.5 transition-colors hover:bg-[var(--surface-hover)]"
+                    type="button"
+                    onClick={
+                      clickable && pos ? () => onInspectProduct?.(pos.productId) : undefined
+                    }
+                    className={`kh-squircle group flex flex-col justify-between rounded-[11px] border border-[var(--border)] bg-[var(--surface-2)] p-3.5 text-left transition-all ${
+                      clickable
+                        ? 'cursor-pointer hover:border-[var(--brand-border)] hover:bg-[var(--surface-hover)]'
+                        : 'cursor-default'
+                    }`}
                     style={{ borderTopWidth: '2px', borderTopColor: COL_STRIPE[colIdx] }}
                   >
                     <div className="flex items-start justify-between gap-2">
                       <div>
-                        <div className="text-[0.88rem] font-bold text-[var(--text-primary)] leading-tight">
-                          {locName(name)}
+                        <div className="flex items-center gap-1 text-[0.88rem] font-bold text-[var(--text-primary)] leading-tight group-hover:text-[var(--brand)] transition-colors">
+                          <span>{locName(name)}</span>
+                          {clickable && (
+                            <ArrowUpRight
+                              size={12}
+                              className="opacity-45 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"
+                            />
+                          )}
                         </div>
                         <div className="mt-0.5 text-[0.7rem] text-[var(--text-tertiary)]">
                           {locBench(name, pos?.platform || '')}
@@ -106,10 +130,20 @@ export function NineGridMatrix({ analytics, lang, t }: NineGridMatrixProps) {
                       </span>
                     </div>
 
-                    <div className="mt-3.5 flex items-baseline justify-between gap-2 border-t border-[var(--border-subtle)] pt-2.5">
-                      <span className="num text-[0.88rem] font-bold text-[var(--text-primary)]">
-                        {fmtCurrencyCompact(pos?.marketValue ?? 0, lang)}
-                      </span>
+                    <div className="mt-3.5 flex items-end justify-between gap-2 border-t border-[var(--border-subtle)] pt-2.5">
+                      <div>
+                        <div className="num text-[0.88rem] font-bold text-[var(--text-primary)]">
+                          {fmtCurrencyCompact(pos?.marketValue ?? 0, lang)}
+                        </div>
+                        <div
+                          className="num mt-0.5 text-[0.66rem] font-medium"
+                          style={{
+                            color: alphaVsPort >= 0 ? 'var(--up)' : 'var(--text-tertiary)',
+                          }}
+                        >
+                          {tr(lang, '超额', '超額', 'Alpha')} {fmtSignedPct(alphaVsPort)}
+                        </div>
+                      </div>
                       <span
                         className="num text-xs font-bold"
                         style={{ color: ret >= 0 ? 'var(--up)' : 'var(--down)' }}
@@ -117,7 +151,7 @@ export function NineGridMatrix({ analytics, lang, t }: NineGridMatrixProps) {
                         {fmtSignedPct(ret)}
                       </span>
                     </div>
-                  </div>
+                  </button>
                 );
               })}
             </div>
@@ -125,7 +159,17 @@ export function NineGridMatrix({ analytics, lang, t }: NineGridMatrixProps) {
         </div>
       </div>
 
-      <p className="mt-4 text-xs text-[var(--text-tertiary)]">{t('nineGridFoot')}</p>
+      <p className="mt-4 text-xs text-[var(--text-tertiary)]">
+        {t('nineGridFoot')}
+        {onInspectProduct
+          ? tr(
+              lang,
+              ' · 点击任意资产卡片可查看历史净值、超额收益与分年度详情',
+              ' · 點擊任意資產卡片可檢視歷史淨值、超額收益與分年度詳情',
+              ' · Click any asset card to inspect historical NAV, alpha, and annual breakdown'
+            )
+          : ''}
+      </p>
     </section>
   );
 }

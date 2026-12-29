@@ -460,6 +460,7 @@ export function App() {
           t={t}
           isAdminPreview={session.isAdminPreview}
           onReturnToAdmin={handleReturnToAdmin}
+          onSelectTab={navigateTab}
           onWipNotice={handleWipNotice}
         />
       )}

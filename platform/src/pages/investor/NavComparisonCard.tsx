@@ -5,6 +5,7 @@ import {
   computeProductAnalytics,
   type ProductAnalytics,
 } from '../../core/finance';
+import { resolveDemoBenchmark } from '../../core/demoBenchmarks';
 import type {
   BenchmarkSeries,
   InvestorV2,
@@ -112,7 +113,14 @@ export function NavComparisonCard({
 
   const selectableOptions = useMemo(() => {
     if (isDemo) {
-      return [{ id: '__portfolio__', label: t('nineGridPortfolio') }];
+      const sortedDemo = [...heldProducts].sort((a, b) => a.id.localeCompare(b.id));
+      return [
+        { id: '__portfolio__', label: t('nineGridPortfolio') },
+        ...sortedDemo.map((p) => ({
+          id: p.id,
+          label: `${localizeProductName(p.name, lang)}${p.platform ? ` · ${localizePlatformName(p.platform, lang)}` : ''}`,
+        })),
+      ];
     }
     return heldProducts.map((p) => {
       const suffix =
@@ -136,8 +144,12 @@ export function NavComparisonCard({
 
   useEffect(() => {
     if (isDemo) {
-      setSelectedId('__portfolio__');
-      setSelectedPhaseId('all');
+      const validDemo =
+        selectedId === '__portfolio__' || heldProducts.some((p) => p.id === selectedId);
+      if (!validDemo) {
+        setSelectedId('__portfolio__');
+        setSelectedPhaseId('all');
+      }
       return;
     }
     const stillValid = heldProducts.some((p) => p.id === selectedId);
@@ -148,9 +160,10 @@ export function NavComparisonCard({
     }
   }, [investor.id, isDemo, heldProducts, selectedId]);
 
-  const activeProduct = isDemo
-    ? null
-    : heldProducts.find((p) => p.id === selectedId) || heldProducts[0] || null;
+  const activeProduct =
+    selectedId === '__portfolio__'
+      ? null
+      : heldProducts.find((p) => p.id === selectedId) || (isDemo ? null : heldProducts[0] || null);
   const phases = activeProduct?.phases || [];
 
   const { points, accountLabel, benchLabel, benchDetail } = useMemo(() => {
@@ -201,7 +214,9 @@ export function NavComparisonCard({
         }
       }
       rawSeries = pts;
-      const resolved = resolveProductBenchmark(activeProduct, products, benchmarks, t);
+      const resolved = activeProduct.demo
+        ? resolveDemoBenchmark(activeProduct, products, 'nineGridEqual', lang)
+        : resolveProductBenchmark(activeProduct, products, benchmarks, t);
       benchData = resolved.data;
       benchName = resolved.label;
       benchDetailText = resolved.detail;

@@ -21,8 +21,8 @@ import {
   resolveProductBenchmark,
 } from './NavComparisonCard';
 import {
-  computeInvestorAnalytics,
   computeProductAnalytics,
+  computeInvestorAnalytics,
   computeProductStageBreakdown,
   fmtCurrency,
   fmtCurrencyCompact,
@@ -34,6 +34,11 @@ import {
   todayIso,
   type ProductStageBreakdown,
 } from '../../core/finance';
+import {
+  deriveDemoAnnualPhases,
+  resolveDemoBenchmark,
+  type DemoBenchmarkMode,
+} from '../../core/demoBenchmarks';
 import { resolveInvestorRole, type InvestorSliceV2 } from '../../core/schema';
 import type { I18nKey, Lang } from '../../i18n/dict';
 import {
@@ -57,6 +62,7 @@ interface InvestorPortalProps {
   t: (key: I18nKey, params?: Record<string, string | number>) => string;
   isAdminPreview?: boolean;
   onReturnToAdmin?: () => void;
+  onSelectTab?: (tab: string) => void;
   onWipNotice?: (featureLabel: string) => void;
 }
 
@@ -68,6 +74,7 @@ export function InvestorPortal({
   t,
   isAdminPreview,
   onReturnToAdmin,
+  onSelectTab,
   onWipNotice,
 }: InvestorPortalProps) {
   const {
@@ -84,7 +91,15 @@ export function InvestorPortal({
   const [posChartLayout, setPosChartLayout] = useState<'focus' | 'grid'>('focus');
   const [focusedPosId, setFocusedPosId] = useState<string>('');
   const [inspectProductId, setInspectProductId] = useState<string | null>(null);
+  const [demoBenchMode, setDemoBenchMode] = useState<DemoBenchmarkMode>('nineGridEqual');
   const [showDailyReport, setShowDailyReport] = useState(false);
+
+  const handleInspectProduct = (productId: string) => {
+    setInspectProductId(productId);
+    if (activeTab !== 'positions') {
+      onSelectTab?.('positions');
+    }
+  };
 
   const analytics = useMemo(
     () =>
@@ -1414,7 +1429,12 @@ export function InvestorPortal({
                 )}
 
                 {isDemo ? (
-                  <NineGridMatrix analytics={analytics} lang={lang} t={t} />
+                  <NineGridMatrix
+                    analytics={analytics}
+                    lang={lang}
+                    t={t}
+                    onInspectProduct={handleInspectProduct}
+                  />
                 ) : (
                   renderAllocationAndPositions()
                 )}
@@ -1443,7 +1463,7 @@ export function InvestorPortal({
           </>
         )}
 
-        {activeTab === 'positions' && inspectProductId && !isDemo && (
+        {activeTab === 'positions' && inspectProductId && (
           <ProductDetailView
             products={products}
             selectedProductId={inspectProductId}
@@ -1458,13 +1478,23 @@ export function InvestorPortal({
           />
         )}
 
-        {activeTab === 'positions' && !(inspectProductId && !isDemo) && (
+        {activeTab === 'positions' && !inspectProductId && (
           <>
             {/* 持仓份额完整表格 */}
             <section className="kh-card p-5 sm:p-6">
               <div className="mb-4">
                 <h2 className="kh-section-title">{t('positionsTableTitle')}</h2>
-                <p className="kh-section-sub">{t('positionsTableSub')}</p>
+                <p className="kh-section-sub">
+                  {t('positionsTableSub')}
+                  {isDemo
+                    ? tr(
+                        lang,
+                        ' · 点击任意资产行查看历史净值、超额收益与分年度详情',
+                        ' · 點擊任意資產列檢視歷史淨值、超額收益與分年度詳情',
+                        ' · Click any asset row to view historical NAV, alpha, and annual breakdown'
+                      )
+                    : ''}
+                </p>
               </div>
               <div className="overflow-x-auto">
                 <table className="kh-table">
@@ -1488,15 +1518,20 @@ export function InvestorPortal({
                       const bd = investorBreakdownFor(pos);
                       const st = statusMeta(pos.status);
                       const retained = bd?.currentRetained ?? 0;
+                      const demoAlphaVsPort = isDemo ? pos.returnRate - analytics.returnRate : null;
                       return (
                         <tr
                           key={pos.productId}
-                          onClick={!isDemo ? () => setInspectProductId(pos.productId) : undefined}
-                          className={!isDemo ? 'cursor-pointer group' : undefined}
+                          onClick={() => setInspectProductId(pos.productId)}
+                          className="cursor-pointer group"
                         >
                           <td>
-                            <div className="font-semibold text-[var(--text-primary)] group-hover:text-[var(--brand)] transition-colors">
-                              {localizeProductName(pos.productName, lang)}
+                            <div className="flex items-center gap-1 font-semibold text-[var(--text-primary)] group-hover:text-[var(--brand)] transition-colors">
+                              <span>{localizeProductName(pos.productName, lang)}</span>
+                              <ArrowUpRight
+                                size={12}
+                                className="opacity-35 group-hover:opacity-100 transition-opacity"
+                              />
                             </div>
                             <div className="text-xs text-[var(--text-tertiary)]">
                               {localizePlatformName(pos.platform, lang)}
@@ -1552,6 +1587,17 @@ export function InvestorPortal({
                             {retained > 0 && (
                               <div className="text-[0.66rem] font-normal text-[var(--text-tertiary)]">
                                 {tr(lang, '含当期落袋', '含當期落袋', 'Incl. Realized')}
+                              </div>
+                            )}
+                            {demoAlphaVsPort != null && (
+                              <div
+                                className="text-[0.66rem] font-medium"
+                                style={{
+                                  color:
+                                    demoAlphaVsPort >= 0 ? 'var(--up)' : 'var(--text-tertiary)',
+                                }}
+                              >
+                                {tr(lang, '超额', '超額', 'Alpha')} {fmtSignedPct(demoAlphaVsPort)}
                               </div>
                             )}
                           </td>
@@ -1611,8 +1657,8 @@ export function InvestorPortal({
                           return (
                             <tr
                               key={pos.productId}
-                              onClick={!isDemo ? () => setInspectProductId(pos.productId) : undefined}
-                              className={!isDemo ? 'cursor-pointer group' : undefined}
+                              onClick={() => setInspectProductId(pos.productId)}
+                              className="cursor-pointer group"
                             >
                               <td>
                                 <div className="font-semibold text-[var(--text-secondary)] group-hover:text-[var(--brand)]">
@@ -1668,40 +1714,76 @@ export function InvestorPortal({
             </section>
 
             {/* 各产品净值与基准对比（默认聚焦大视图，可切全部展开） */}
-            {!isDemo && chartablePositions.length > 0 && (
+            {chartablePositions.length > 0 && (
               <section className="kh-card p-5 sm:p-6">
                 <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
                   <div>
                     <h2 className="kh-section-title">{t('productNavTrendTitle')}</h2>
                     <p className="kh-section-sub">{t('navCompareSub')}</p>
                   </div>
-                  {chartablePositions.length > 1 && (
-                    <div className="kh-segmented">
-                      <button
-                        type="button"
-                        onClick={() => setPosChartLayout('focus')}
-                        className={`kh-segmented-btn ${posChartLayout === 'focus' ? 'is-active' : ''}`}
-                      >
-                        {lang === 'en' ? 'Focus' : lang === 'zh-hant' ? '聚焦視圖' : '聚焦视图'}
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => setPosChartLayout('grid')}
-                        className={`kh-segmented-btn ${posChartLayout === 'grid' ? 'is-active' : ''}`}
-                      >
-                        {lang === 'en' ? 'Compare All' : lang === 'zh-hant' ? '全部展開' : '全部展开'}
-                      </button>
-                    </div>
-                  )}
+                  <div className="flex flex-wrap items-center gap-2">
+                    {isDemo && (
+                      <div className="kh-segmented">
+                        {(
+                          [
+                            {
+                              mode: 'nineGridEqual' as const,
+                              label: tr(lang, '对比组合', '對比組合', 'vs 9-Box'),
+                            },
+                            {
+                              mode: 'hs300' as const,
+                              label: tr(lang, '对比沪深300', '對比滬深300', 'vs CSI 300'),
+                            },
+                            {
+                              mode: 'categoryPeer' as const,
+                              label: tr(lang, '对比同类', '對比同類', 'vs Peers'),
+                            },
+                          ] as const
+                        ).map((opt) => (
+                          <button
+                            key={opt.mode}
+                            type="button"
+                            onClick={() => setDemoBenchMode(opt.mode)}
+                            className={`kh-segmented-btn ${demoBenchMode === opt.mode ? 'is-active' : ''}`}
+                          >
+                            {opt.label}
+                          </button>
+                        ))}
+                      </div>
+                    )}
+                    {chartablePositions.length > 1 && (
+                      <div className="kh-segmented">
+                        <button
+                          type="button"
+                          onClick={() => setPosChartLayout('focus')}
+                          className={`kh-segmented-btn ${posChartLayout === 'focus' ? 'is-active' : ''}`}
+                        >
+                          {lang === 'en' ? 'Focus' : lang === 'zh-hant' ? '聚焦視圖' : '聚焦视图'}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setPosChartLayout('grid')}
+                          className={`kh-segmented-btn ${posChartLayout === 'grid' ? 'is-active' : ''}`}
+                        >
+                          {lang === 'en' ? 'Compare All' : lang === 'zh-hant' ? '全部展開' : '全部展开'}
+                        </button>
+                      </div>
+                    )}
+                  </div>
                 </div>
 
                 {posChartLayout === 'focus' && activeFocusedPos ? (
                   <div className="flex flex-col gap-5">
-                    <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 xl:grid-cols-4">
+                    <div
+                      className={`grid grid-cols-1 gap-2.5 sm:grid-cols-2 ${
+                        isDemo ? 'md:grid-cols-3' : 'xl:grid-cols-4'
+                      }`}
+                    >
                       {chartablePositions.map((pos) => {
                         const pa = productAnalyticsMap.get(pos.productId)!;
                         const active = pos.productId === activeFocusedPos.productId;
                         const st = statusMeta(pos.status);
+                        const demoAlpha = isDemo ? pos.returnRate - analytics.returnRate : null;
                         return (
                           <button
                             key={pos.productId}
@@ -1729,6 +1811,17 @@ export function InvestorPortal({
                             <div className="flex items-baseline justify-between gap-2">
                               <span className="num text-xs font-semibold text-[var(--text-secondary)]">
                                 {fmtNav(pa.displayUnitNav)}
+                                {demoAlpha != null && (
+                                  <span
+                                    className="ml-1.5 text-[0.68rem] font-normal"
+                                    style={{
+                                      color:
+                                        demoAlpha >= 0 ? 'var(--up)' : 'var(--text-tertiary)',
+                                    }}
+                                  >
+                                    {tr(lang, '超额', '超額', 'α')} {fmtSignedPct(demoAlpha)}
+                                  </span>
+                                )}
                               </span>
                               <span
                                 className="num text-xs font-bold"
@@ -1751,10 +1844,14 @@ export function InvestorPortal({
                       const idx = chartablePositions.findIndex(
                         (p) => p.productId === pos.productId
                       );
+                      const demoYears = prod.demo ? deriveDemoAnnualPhases(pa.navSeries) : [];
                       const activePhaseId =
-                        posPhaseFilters[prod.id] ?? (prod.phases[0]?.id || 'all');
+                        posPhaseFilters[prod.id] ?? (prod.demo ? 'all' : prod.phases[0]?.id || 'all');
                       let seriesPts = pa.navSeries;
-                      if (activePhaseId !== 'all') {
+                      if (prod.demo && activePhaseId !== 'all') {
+                        const yPh = demoYears.find((y) => y.id === activePhaseId);
+                        if (yPh) seriesPts = yPh.navPoints;
+                      } else if (activePhaseId !== 'all') {
                         const ph = prod.phases.find((p) => p.id === activePhaseId);
                         if (ph) {
                           seriesPts = seriesPts.filter((pt) => {
@@ -1764,7 +1861,9 @@ export function InvestorPortal({
                           });
                         }
                       }
-                      const resolved = resolveProductBenchmark(prod, products, benchmarks, t);
+                      const resolved = prod.demo
+                        ? resolveDemoBenchmark(prod, products, demoBenchMode, lang)
+                        : resolveProductBenchmark(prod, products, benchmarks, t);
                       const sortedBench = [...resolved.data].sort((a, b) =>
                         a.date.localeCompare(b.date)
                       );
@@ -1792,6 +1891,7 @@ export function InvestorPortal({
                           : lang === 'zh-hant'
                             ? ph.labelHant || ph.label
                             : ph.label;
+                      const selectablePhases = prod.demo ? demoYears : prod.phases;
 
                       return (
                         <div className="flex flex-col gap-4">
@@ -1801,7 +1901,7 @@ export function InvestorPortal({
                               {localizeProductName(pos.productName, lang)}
                             </span>
                             <div className="flex items-center gap-2">
-                              {prod.phases.length > 0 && (
+                              {selectablePhases.length > 0 && (
                                 <select
                                   className="kh-input h-8 text-xs w-auto max-w-[220px]"
                                   value={activePhaseId}
@@ -1813,7 +1913,7 @@ export function InvestorPortal({
                                   }
                                 >
                                   <option value="all">{t('allPhases')}</option>
-                                  {prod.phases.map((ph) => (
+                                  {selectablePhases.map((ph) => (
                                     <option key={ph.id} value={ph.id}>
                                       {phLabel(ph)}
                                     </option>
@@ -1832,7 +1932,7 @@ export function InvestorPortal({
                           </div>
 
                           <PremiumNavChart
-                            key={`${pos.productId}-${activePhaseId}`}
+                            key={`${pos.productId}-${activePhaseId}-${prod.demo ? demoBenchMode : 'real'}`}
                             points={chartPts}
                             primaryLabel={localizeProductName(pos.productName, lang)}
                             benchmarkLabel={resolved.label || undefined}
@@ -1856,10 +1956,14 @@ export function InvestorPortal({
                     {chartablePositions.map((pos, idx) => {
                       const prod = products.find((p) => p.id === pos.productId)!;
                       const pa = productAnalyticsMap.get(pos.productId)!;
+                      const demoYears = prod.demo ? deriveDemoAnnualPhases(pa.navSeries) : [];
                       const activePhaseId =
-                        posPhaseFilters[prod.id] ?? (prod.phases[0]?.id || 'all');
+                        posPhaseFilters[prod.id] ?? (prod.demo ? 'all' : prod.phases[0]?.id || 'all');
                       let seriesPts = pa.navSeries;
-                      if (activePhaseId !== 'all') {
+                      if (prod.demo && activePhaseId !== 'all') {
+                        const yPh = demoYears.find((y) => y.id === activePhaseId);
+                        if (yPh) seriesPts = yPh.navPoints;
+                      } else if (activePhaseId !== 'all') {
                         const ph = prod.phases.find((p) => p.id === activePhaseId);
                         if (ph) {
                           seriesPts = seriesPts.filter((pt) => {
@@ -1869,7 +1973,9 @@ export function InvestorPortal({
                           });
                         }
                       }
-                      const resolved = resolveProductBenchmark(prod, products, benchmarks, t);
+                      const resolved = prod.demo
+                        ? resolveDemoBenchmark(prod, products, demoBenchMode, lang)
+                        : resolveProductBenchmark(prod, products, benchmarks, t);
                       const sortedBench = [...resolved.data].sort((a, b) =>
                         a.date.localeCompare(b.date)
                       );
@@ -1897,6 +2003,7 @@ export function InvestorPortal({
                           : lang === 'zh-hant'
                             ? ph.labelHant || ph.label
                             : ph.label;
+                      const selectablePhases = prod.demo ? demoYears : prod.phases;
 
                       return (
                         <div
@@ -1909,7 +2016,7 @@ export function InvestorPortal({
                               {localizeProductName(pos.productName, lang)}
                             </span>
                             <div className="flex items-center gap-2">
-                              {prod.phases.length > 0 && (
+                              {selectablePhases.length > 0 && (
                                 <select
                                   className="kh-input h-8 text-xs w-auto max-w-[180px]"
                                   value={activePhaseId}
@@ -1921,7 +2028,7 @@ export function InvestorPortal({
                                   }
                                 >
                                   <option value="all">{t('allPhases')}</option>
-                                  {prod.phases.map((ph) => (
+                                  {selectablePhases.map((ph) => (
                                     <option key={ph.id} value={ph.id}>
                                       {phLabel(ph)}
                                     </option>
@@ -1938,7 +2045,7 @@ export function InvestorPortal({
                             </div>
                           </div>
                           <PremiumNavChart
-                            key={`${pos.productId}-${activePhaseId}`}
+                            key={`${pos.productId}-${activePhaseId}-${prod.demo ? demoBenchMode : 'real'}`}
                             points={chartPts}
                             primaryLabel={localizeProductName(pos.productName, lang)}
                             benchmarkLabel={resolved.label || undefined}
