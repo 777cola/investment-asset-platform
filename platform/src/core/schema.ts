@@ -121,12 +121,16 @@ export const NoticeItemSchema = z.object({
 });
 export type NoticeItem = z.infer<typeof NoticeItemSchema>;
 
+export const VaultKdfInputSchema = z.enum(['password', 'sha256-hex']);
+export type VaultKdfInput = z.infer<typeof VaultKdfInputSchema>;
+
 export const VaultEnrollmentSchema = z.object({
   slotId: z.string().min(1),
   dekB64: z.string().min(1),
   saltB64: z.string().min(1),
   wrappedDekIvB64: z.string().min(1),
   wrappedDekB64: z.string().min(1),
+  kdfInput: VaultKdfInputSchema.default('password'),
   updatedAt: z.string().default(''),
 });
 export type VaultEnrollment = z.infer<typeof VaultEnrollmentSchema>;
@@ -280,6 +284,7 @@ export const EncryptedVaultFileV2Schema = z.object({
     algorithm: z.literal('PBKDF2'),
     hash: z.literal('SHA-256'),
     iterations: z.number().int().positive(),
+    input: VaultKdfInputSchema.optional(),
   }),
   saltB64: z.string().min(1),
   wrappedDekIvB64: z.string().min(1),

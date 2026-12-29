@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { createOrRewrapVaultEnrollment, sha256FallbackHex, sha256Hex } from './crypto';
+import {
+  createOrRewrapVaultEnrollment,
+  createVaultEnrollmentFromSha256Hash,
+  sha256FallbackHex,
+  sha256Hex,
+} from './crypto';
 import { buildVaultReleaseBundle, unlockVaultFromManifest } from './vault';
 import type { PlatformDataV2 } from './schema';
 
@@ -176,5 +181,106 @@ describe('PBKDF2 + AES-GCM Hybrid Envelope Vault', () => {
         expect(unlockedA2.slice.products[0].valueHistory.at(-1)?.value).toBe(130_000);
       }
     }
+  });
+
+  it('supports transitional sha256-hex vault migration and upgrades cleanly to independent password vault', async () => {
+    const testIter = 5_000;
+    const legacyHash = await sha256Hex('LegacyPass#88');
+    const legacyEnroll = await createVaultEnrollmentFromSha256Hash(
+      'inv-legacy01',
+      legacyHash,
+      undefined,
+      testIter
+    );
+    expect(legacyEnroll.kdfInput).toBe('sha256-hex');
+
+    const data: PlatformDataV2 = {
+      schemaVersion: 2,
+      platformName: '恺皓资本',
+      snapshotDate: '2026-12-25',
+      settings: { defaultManagerName: '黄斐斐', managers: ['黄斐斐'], interestBasisDays: 365, manifestSalt: '' },
+      adminUsers: [],
+      investors: [
+        {
+          id: '002',
+          name: '妈妈',
+          usernames: ['kitty'],
+          legacyPasswordHash: legacyHash,
+          vault: legacyEnroll,
+          joinedAt: '2026-01-01',
+          lastReview: '2026-12-25',
+          fixedRate: 0.12,
+          rateUpdatedAt: null,
+          demo: false,
+          fundFlow: [],
+          positionLots: [],
+          notices: [],
+        },
+      ],
+      products: [],
+      interestRecords: [],
+      commissionRecords: [],
+      profitRecords: [],
+      benchmarks: { csi1000: [], cta: [], citicComposite: [], zhongtaiComposite: [] },
+    };
+
+    const bundle = await buildVaultReleaseBundle(data, testIter);
+    expect(bundle.files['inv_inv-legacy01.enc.json'].kdf.input).toBe('sha256-hex');
+
+    // 用户使用原明文密码即可正常解密兼容分片
+    const unlocked = await unlockVaultFromManifest({
+      manifest: bundle.manifest,
+      role: 'investor',
+      identifier: 'kitty',
+      password: 'LegacyPass#88',
+      fetchVaultFile: async (f) => bundle.files[f],
+    });
+    expect(unlocked?.role).toBe('investor');
+    if (unlocked?.role === 'investor') {
+      expect(unlocked.slice.investor.id).toBe('002');
+    }
+
+    // 错密码必须被拒绝
+    await expect(
+      unlockVaultFromManifest({
+        manifest: bundle.manifest,
+        role: 'investor',
+        identifier: 'kitty',
+        password: 'WrongPassword',
+        fetchVaultFile: async (f) => bundle.files[f],
+      })
+    ).rejects.toThrow();
+
+    // 管理员重设新口令后，升级为标准 password KDF，旧密码失效、新密码解密成功
+    const upgradedEnroll = await createOrRewrapVaultEnrollment(
+      'inv-legacy01',
+      'FreshStrong#2026',
+      legacyEnroll.dekB64,
+      testIter
+    );
+    expect(upgradedEnroll.kdfInput).toBe('password');
+    data.investors[0].vault = upgradedEnroll;
+    data.investors[0].legacyPasswordHash = '';
+    const bundle2 = await buildVaultReleaseBundle(data, testIter);
+    expect(bundle2.files['inv_inv-legacy01.enc.json'].kdf.input).toBeUndefined();
+
+    await expect(
+      unlockVaultFromManifest({
+        manifest: bundle2.manifest,
+        role: 'investor',
+        identifier: '妈妈',
+        password: 'LegacyPass#88',
+        fetchVaultFile: async (f) => bundle2.files[f],
+      })
+    ).rejects.toThrow();
+
+    const unlockedUpgraded = await unlockVaultFromManifest({
+      manifest: bundle2.manifest,
+      role: 'investor',
+      identifier: '妈妈',
+      password: 'FreshStrong#2026',
+      fetchVaultFile: async (f) => bundle2.files[f],
+    });
+    expect(unlockedUpgraded?.role).toBe('investor');
   });
 });

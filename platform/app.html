@@ -33,8 +33,17 @@
           }
           var savedTheme = localStorage.getItem('cj-theme') || 'light';
           document.documentElement.setAttribute('data-theme', savedTheme === 'dark' ? 'dark' : 'light');
-          localStorage.setItem('cj-lang', 'zh');
-          document.documentElement.lang = 'zh-CN';
+          var urlLang = new URLSearchParams(window.location.search).get('lang');
+          var rawLang = urlLang || localStorage.getItem('cj-lang') || 'zh';
+          var lang =
+            rawLang === 'en'
+              ? 'en'
+              : rawLang === 'zh-hant' || rawLang === 'hant'
+                ? 'zh-hant'
+                : 'zh';
+          localStorage.setItem('cj-lang', lang);
+          document.documentElement.lang =
+            lang === 'zh-hant' ? 'zh-TW' : lang === 'en' ? 'en' : 'zh-CN';
         } catch (_) {}
       })();
     </script>

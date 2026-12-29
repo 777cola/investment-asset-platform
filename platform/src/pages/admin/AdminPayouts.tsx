@@ -6,10 +6,20 @@ import {
   fmtCurrencyCompact,
   fmtCurrencyExact,
   todayIso,
+  visibleRealProducts,
 } from '../../core/finance';
 import { generateUniqueId } from '../../core/storage';
 import type { PlatformDataV2 } from '../../core/schema';
 import type { I18nKey, Lang } from '../../i18n/dict';
+import {
+  localizeInvestorName,
+  localizeManagerName,
+  localizePhaseLabel,
+  localizePhaseShortLabel,
+  localizePlatformName,
+  localizeProductName,
+  tr,
+} from '../../i18n/localize';
 
 interface AdminPayoutsProps {
   data: PlatformDataV2;
@@ -28,6 +38,14 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
   const [intAmount, setIntAmount] = useState('');
   const [intNote, setIntNote] = useState('');
 
+  const realProducts = useMemo(
+    () =>
+      visibleRealProducts(data.products).filter(
+        (p) => !p.excludeFromRiskTotal && p.category !== 'cash'
+      ),
+    [data.products]
+  );
+
   const managers = data.settings.managers.length ? data.settings.managers : ['黄斐斐'];
   const [comManager, setComManager] = useState<string>(managers[0]);
   const [newManagerName, setNewManagerName] = useState('');
@@ -35,6 +53,13 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
   const [comPlatform, setComPlatform] = useState('银行转账');
   const [comAmount, setComAmount] = useState('');
   const [comNote, setComNote] = useState('');
+  const [comProductId, setComProductId] = useState<string>('');
+  const [comPhaseId, setComPhaseId] = useState<string>('');
+
+  const selectedComProduct = useMemo(
+    () => realProducts.find((p) => p.id === comProductId) || null,
+    [realProducts, comProductId]
+  );
 
   const totalInterest = data.interestRecords.reduce((s, r) => s + r.amount, 0);
   const totalCommission = data.commissionRecords.reduce((s, r) => s + r.amount, 0);
@@ -77,7 +102,7 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
           },
         ],
       }),
-      '已添加利息发放记录'
+      tr(lang, '已添加利息发放记录', '已新增利息發放紀錄', 'Interest payout recorded')
     );
     setIntAmount('');
     setIntNote('');
@@ -105,10 +130,12 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
             platform: comPlatform.trim(),
             amount: amt,
             note: comNote.trim(),
+            ...(comProductId ? { productId: comProductId } : {}),
+            ...(comPhaseId ? { phaseId: comPhaseId } : {}),
           },
         ],
       }),
-      '已添加佣金发放记录'
+      tr(lang, '已添加佣金发放记录', '已新增佣金發放紀錄', 'Commission payout recorded')
     );
     if (newManagerName.trim()) {
       setComManager(newManagerName.trim());
@@ -149,7 +176,12 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
             <section className="kh-card p-5">
               <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-sm font-bold text-[var(--text-primary)]">
-                  固定利率投资人应计与已发核对（截至 {data.snapshotDate}）
+                  {tr(
+                    lang,
+                    `固定利率投资人应计与已发核对（截至 ${data.snapshotDate}）`,
+                    `固定利率投資人應計與已發核對（截至 ${data.snapshotDate}）`,
+                    `Fixed-Rate Accrued vs. Paid Reconciliation (as of ${data.snapshotDate})`
+                  )}
                 </h2>
                 <span className="num text-xs font-semibold text-[var(--up)]">
                   {t('paidInterest')}: {fmtCurrencyCompact(totalInterest, lang)}
@@ -159,7 +191,7 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                 <table className="kh-table">
                   <thead>
                     <tr>
-                      <th>投资人</th>
+                      <th>{tr(lang, '投资人', '投資人', 'Investor')}</th>
                       <th className="text-right">{t('fixedRate')}</th>
                       <th className="text-right">{t('accruedInterest')}</th>
                       <th className="text-right">{t('paidInterest')}</th>
@@ -170,7 +202,8 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                     {interestSummaryRows.map(({ inv, seg }) => (
                       <tr key={inv.id}>
                         <td className="font-semibold">
-                          {inv.name} <span className="num text-xs text-[var(--text-tertiary)]">#{inv.id}</span>
+                          {localizeInvestorName(inv.name, lang)}{' '}
+                          <span className="num text-xs text-[var(--text-tertiary)]">#{inv.id}</span>
                         </td>
                         <td className="num text-right">{((inv.fixedRate || 0) * 100).toFixed(2)}%</td>
                         <td className="num text-right">{fmtCurrencyExact(seg.totalAccrued)}</td>
@@ -194,10 +227,12 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
           {/* 录入表单 + 历史表 */}
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-[0.85fr_1.15fr] items-start">
             <form onSubmit={handleAddInterest} className="kh-card p-5 flex flex-col gap-3.5">
-              <h3 className="text-sm font-bold text-[var(--text-primary)]">录入利息发放</h3>
+              <h3 className="text-sm font-bold text-[var(--text-primary)]">
+                {tr(lang, '录入利息发放', '錄入利息發放', 'Record Interest Payout')}
+              </h3>
               <div>
                 <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                  投资人
+                  {tr(lang, '投资人', '投資人', 'Investor')}
                 </label>
                 <select
                   className="kh-input"
@@ -207,7 +242,7 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                 >
                   {realInvestors.map((inv) => (
                     <option key={inv.id} value={inv.id}>
-                      {inv.name} (#{inv.id})
+                      {localizeInvestorName(inv.name, lang)} (#{inv.id})
                     </option>
                   ))}
                 </select>
@@ -277,7 +312,7 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                   <thead>
                     <tr>
                       <th>{t('date')}</th>
-                      <th>投资人</th>
+                      <th>{tr(lang, '投资人', '投資人', 'Investor')}</th>
                       <th>{t('platform')}</th>
                       <th className="text-right">{t('amount')}</th>
                       <th />
@@ -290,9 +325,14 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                         <tr key={r.id}>
                           <td className="num text-xs">{r.date}</td>
                           <td className="text-xs font-semibold">
-                            {data.investors.find((i) => i.id === r.investorId)?.name || r.investorId}
+                            {(() => {
+                              const inv = data.investors.find((i) => i.id === r.investorId);
+                              return inv ? localizeInvestorName(inv.name, lang) : r.investorId;
+                            })()}
                           </td>
-                          <td className="text-xs text-[var(--text-secondary)]">{r.platform}</td>
+                          <td className="text-xs text-[var(--text-secondary)]">
+                            {localizePlatformName(r.platform, lang)}
+                          </td>
                           <td className="num text-right text-xs font-semibold text-[var(--up)]">
                             +{fmtCurrency(r.amount)}
                           </td>
@@ -300,7 +340,17 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                             <button
                               type="button"
                               onClick={() => {
-                                if (!confirm('确认删除该利息记录？')) return;
+                                if (
+                                  !confirm(
+                                    tr(
+                                      lang,
+                                      '确认删除该利息记录？',
+                                      '確認刪除該利息紀錄？',
+                                      'Delete this interest record?'
+                                    )
+                                  )
+                                )
+                                  return;
                                 onUpdateData(
                                   (prev) => ({
                                     ...prev,
@@ -308,7 +358,7 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                                       (item) => item.id !== r.id
                                     ),
                                   }),
-                                  '已删除利息记录'
+                                  tr(lang, '已删除利息记录', '已刪除利息紀錄', 'Interest record deleted')
                                 );
                               }}
                               className="text-[var(--down)] bg-transparent border-0 cursor-pointer"
@@ -327,10 +377,12 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
       ) : (
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-[0.85fr_1.15fr] items-start">
           <form onSubmit={handleAddCommission} className="kh-card p-5 flex flex-col gap-3.5">
-            <h3 className="text-sm font-bold text-[var(--text-primary)]">录入管理人佣金</h3>
+            <h3 className="text-sm font-bold text-[var(--text-primary)]">
+              {tr(lang, '录入管理人佣金', '錄入管理人佣金', 'Record Manager Commission')}
+            </h3>
             <div>
               <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                选择已有管理人
+                {tr(lang, '选择已有管理人', '選擇已有管理人', 'Select Existing Manager')}
               </label>
               <select
                 className="kh-input"
@@ -339,23 +391,72 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
               >
                 {managers.map((m) => (
                   <option key={m} value={m}>
-                    {m}
+                    {localizeManagerName(m, lang)}
                   </option>
                 ))}
               </select>
             </div>
             <div>
               <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                或输入新管理人姓名（可选，自动保存至列表）
+                {tr(
+                  lang,
+                  '或输入新管理人姓名（可选，自动保存至列表）',
+                  '或輸入新管理人姓名（可選，自動儲存至列表）',
+                  'Or enter new manager name (optional, saved automatically)'
+                )}
               </label>
               <input
                 type="text"
                 className="kh-input"
-                placeholder="留空则使用上方选中项"
+                placeholder={tr(
+                  lang,
+                  '留空则使用上方选中项',
+                  '留空則使用上方選中項',
+                  'Leave blank to use selection above'
+                )}
                 value={newManagerName}
                 onChange={(e) => setNewManagerName(e.target.value)}
               />
             </div>
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                {t('boundProductLabel')}
+              </label>
+              <select
+                className="kh-input"
+                value={comProductId}
+                onChange={(e) => {
+                  setComProductId(e.target.value);
+                  setComPhaseId('');
+                }}
+              >
+                <option value="">{t('autoMatchProduct')}</option>
+                {realProducts.map((p) => (
+                  <option key={p.id} value={p.id}>
+                    {localizePlatformName(p.platform, lang)} · {localizeProductName(p.name, lang)}
+                  </option>
+                ))}
+              </select>
+            </div>
+            {selectedComProduct && selectedComProduct.phases.length > 0 && (
+              <div>
+                <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                  {t('boundPhaseLabel')}
+                </label>
+                <select
+                  className="kh-input"
+                  value={comPhaseId}
+                  onChange={(e) => setComPhaseId(e.target.value)}
+                >
+                  <option value="">{t('autoMatchPhase')}</option>
+                  {selectedComProduct.phases.map((ph) => (
+                    <option key={ph.id} value={ph.id}>
+                      {localizePhaseLabel(ph, lang)}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
             <div className="grid grid-cols-2 gap-3">
               <div>
                 <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
@@ -421,54 +522,95 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                 </span>
               </h3>
               <span className="num text-xs text-[var(--text-tertiary)]">
-                {data.commissionRecords.length} 条
+                {data.commissionRecords.length} {tr(lang, '条', '條', 'entries')}
               </span>
             </div>
-            <table className="kh-table">
-              <thead>
-                <tr>
-                  <th>{t('date')}</th>
-                  <th>{t('managerLabel')}</th>
-                  <th>{t('platform')}</th>
-                  <th className="text-right">{t('amount')}</th>
-                  <th />
-                </tr>
-              </thead>
-              <tbody>
-                {[...data.commissionRecords]
-                  .sort((a, b) => b.date.localeCompare(a.date))
-                  .map((r) => (
-                    <tr key={r.id}>
-                      <td className="num text-xs">{r.date}</td>
-                      <td className="text-xs font-semibold">{r.managerName}</td>
-                      <td className="text-xs text-[var(--text-secondary)]">{r.platform}</td>
-                      <td className="num text-right text-xs font-semibold text-[var(--orange-500)]">
-                        {fmtCurrency(r.amount)}
-                      </td>
-                      <td className="text-right">
-                        <button
-                          type="button"
-                          onClick={() => {
-                            if (!confirm('确认删除该佣金记录？')) return;
-                            onUpdateData(
-                              (prev) => ({
-                                ...prev,
-                                commissionRecords: prev.commissionRecords.filter(
-                                  (item) => item.id !== r.id
-                                ),
-                              }),
-                              '已删除佣金记录'
-                            );
-                          }}
-                          className="text-[var(--down)] bg-transparent border-0 cursor-pointer"
-                        >
-                          <Trash2 size={13} />
-                        </button>
-                      </td>
-                    </tr>
-                  ))}
-              </tbody>
-            </table>
+            <div className="overflow-x-auto">
+              <table className="kh-table">
+                <thead>
+                  <tr>
+                    <th>{t('date')}</th>
+                    <th>{t('managerLabel')}</th>
+                    <th>{t('productPhaseColumnLabel')}</th>
+                    <th>{t('platform')}</th>
+                    <th className="text-right">{t('amount')}</th>
+                    <th />
+                  </tr>
+                </thead>
+                <tbody>
+                  {[...data.commissionRecords]
+                    .sort((a, b) => b.date.localeCompare(a.date))
+                    .map((r) => {
+                      const prod = r.productId
+                        ? data.products.find((p) => p.id === r.productId)
+                        : null;
+                      const ph = prod?.phases.find((item) => item.id === r.phaseId);
+                      return (
+                        <tr key={r.id}>
+                          <td className="num text-xs">{r.date}</td>
+                          <td className="text-xs font-semibold">
+                            {localizeManagerName(r.managerName, lang)}
+                          </td>
+                          <td className="text-xs text-[var(--text-secondary)]">
+                            {prod ? (
+                              <div className="flex flex-wrap items-center gap-1">
+                                <span>{localizeProductName(prod.name, lang)}</span>
+                                {ph && (
+                                  <span className="rounded-[5px] bg-[var(--brand-soft)] px-1.5 py-0.5 text-[0.66rem] font-medium text-[var(--brand)]">
+                                    {localizePhaseShortLabel(ph, lang)}
+                                  </span>
+                                )}
+                              </div>
+                            ) : r.phaseId ? (
+                              <span className="num text-[0.7rem]">{r.phaseId}</span>
+                            ) : (
+                              <span className="text-[var(--text-tertiary)]">
+                                {tr(lang, '自动', '自動', 'Auto')}
+                              </span>
+                            )}
+                          </td>
+                          <td className="text-xs text-[var(--text-secondary)]">
+                            {localizePlatformName(r.platform, lang)}
+                          </td>
+                          <td className="num text-right text-xs font-semibold text-[var(--orange-500)]">
+                            {fmtCurrency(r.amount)}
+                          </td>
+                          <td className="text-right">
+                            <button
+                              type="button"
+                              onClick={() => {
+                                if (
+                                  !confirm(
+                                    tr(
+                                      lang,
+                                      '确认删除该佣金记录？',
+                                      '確認刪除該佣金紀錄？',
+                                      'Delete this commission record?'
+                                    )
+                                  )
+                                )
+                                  return;
+                                onUpdateData(
+                                  (prev) => ({
+                                    ...prev,
+                                    commissionRecords: prev.commissionRecords.filter(
+                                      (item) => item.id !== r.id
+                                    ),
+                                  }),
+                                  tr(lang, '已删除佣金记录', '已刪除佣金紀錄', 'Commission record deleted')
+                                );
+                              }}
+                              className="text-[var(--down)] bg-transparent border-0 cursor-pointer"
+                            >
+                              <Trash2 size={13} />
+                            </button>
+                          </td>
+                        </tr>
+                      );
+                    })}
+                </tbody>
+              </table>
+            </div>
           </section>
         </div>
       )}

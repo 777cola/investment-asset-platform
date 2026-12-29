@@ -75,17 +75,20 @@ export async function probeSiteStatus(): Promise<SiteBootStatus> {
     }
   }
 
-  // 用 HEAD 轻探测旧版明文 latest.json 是否仍存在，不下载内容
+  // 仅在尚未启用分人加密清单时轻探测旧版明文 latest.json，避免纯 Vault 模式下每次首屏产生多余 404
+  const hasVaultManifest = Boolean(vaultManifest && vaultManifest.slots.length > 0);
   let hasLegacyPlaintext = false;
-  try {
-    const headRes = await fetch(cacheBust('./data/latest.json'), { method: 'HEAD', cache: 'no-store' });
-    hasLegacyPlaintext = headRes.ok;
-  } catch {
-    hasLegacyPlaintext = false;
+  if (!hasVaultManifest) {
+    try {
+      const headRes = await fetch(cacheBust('./data/latest.json'), { method: 'HEAD', cache: 'no-store' });
+      hasLegacyPlaintext = headRes.ok;
+    } catch {
+      hasLegacyPlaintext = false;
+    }
   }
 
   return {
-    hasVaultManifest: Boolean(vaultManifest && vaultManifest.slots.length > 0),
+    hasVaultManifest,
     vaultManifest,
     hasLegacyPlaintext,
     hasDemoData,
@@ -235,11 +238,23 @@ export async function authenticateUser(params: {
     return { ok: false, reason: 'locked', minutesLeft: lock.minutesLeft };
   }
 
-  // 1) 优先尝试分人加密库 (data/vault/manifest.json)
-  if (bootStatus.vaultManifest && bootStatus.vaultManifest.slots.length > 0) {
+  // 1) 优先尝试分人加密库 (data/vault/manifest.json)；若首屏尚未探测完成则即时拉取一次，避免首屏竞态
+  let activeManifest = bootStatus.vaultManifest;
+  if (!activeManifest) {
+    const rawManifest = await fetchJsonSafe('./data/vault/manifest.json');
+    if (rawManifest) {
+      const parsed = VaultManifestV2Schema.safeParse(rawManifest);
+      if (parsed.success && parsed.data.slots.length > 0) {
+        activeManifest = parsed.data;
+      }
+    }
+  }
+  const hasActiveVault = Boolean(activeManifest && activeManifest.slots.length > 0);
+
+  if (activeManifest && activeManifest.slots.length > 0) {
     try {
       const unlocked = await unlockVaultFromManifest({
-        manifest: bootStatus.vaultManifest,
+        manifest: activeManifest,
         role,
         identifier: trimmedId,
         password: trimmedPw,
@@ -301,9 +316,9 @@ export async function authenticateUser(params: {
     }
   }
 
-  // 2) 过渡兼容：直接拉取远端最新 data/latest.json 校验凭据（不依赖前置 HEAD 探测结果，避免首屏竞态或 HEAD 被中止导致无法登录）
+  // 2) 过渡兼容：直接拉取远端最新 data/latest.json 校验凭据（仅在未启用分人加密库或明确检测到旧明文时执行）
   let remoteData: PlatformDataV2 | null = null;
-  if (!bootStatus.hasVaultManifest || bootStatus.hasLegacyPlaintext) {
+  if (!hasActiveVault || bootStatus.hasLegacyPlaintext) {
     const raw = await fetchJsonSafe('./data/latest.json');
     if (raw && typeof raw === 'object') {
       remoteData = upgradeLegacyToV2(raw as Record<string, unknown>);
@@ -314,7 +329,7 @@ export async function authenticateUser(params: {
 
   if (!legacyData) {
     const remaining = recordLoginFail(role, trimmedId);
-    return { ok: false, reason: bootStatus.hasVaultManifest ? 'invalid' : 'no-data', remaining };
+    return { ok: false, reason: hasActiveVault ? 'invalid' : 'no-data', remaining };
   }
 
   const inputHash = await sha256Hex(trimmedPw);
@@ -653,7 +668,29 @@ export function hasAdminDraft(): boolean {
 function mergeAdminDraftIfNewer(remoteData: PlatformDataV2): PlatformDataV2 {
   const draft = loadAdminDraft();
   if (!draft) return remoteData;
-  return draft;
+  const remoteAdminVaults = new Map(
+    remoteData.adminUsers.filter((a) => a.vault).map((a) => [a.id, a.vault])
+  );
+  const remoteInvVaults = new Map(
+    remoteData.investors.filter((i) => i.vault).map((i) => [i.id, i.vault])
+  );
+  const hasMissingVault =
+    draft.adminUsers.some((a) => !a.vault && remoteAdminVaults.has(a.id)) ||
+    draft.investors.some((i) => !i.vault && remoteInvVaults.has(i.id));
+  if (!hasMissingVault) return draft;
+  return {
+    ...draft,
+    settings: {
+      ...draft.settings,
+      manifestSalt: draft.settings.manifestSalt || remoteData.settings.manifestSalt,
+    },
+    adminUsers: draft.adminUsers.map((a) =>
+      !a.vault && remoteAdminVaults.has(a.id) ? { ...a, vault: remoteAdminVaults.get(a.id)! } : a
+    ),
+    investors: draft.investors.map((i) =>
+      !i.vault && remoteInvVaults.has(i.id) ? { ...i, vault: remoteInvVaults.get(i.id)! } : i
+    ),
+  };
 }
 
 /* ── 文件下载与导入辅助 ── */

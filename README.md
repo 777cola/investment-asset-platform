@@ -1,75 +1,41 @@
-<div align="center">
+# 恺皓资本 · 资产管理平台
 
-# 🏛️ 恺皓资本 · 资产管理平台
+KaiHao Capital Asset Management Platform
 
-**KaiHao Capital · Asset Management Platform**
+在线访问：[https://investment.qijunhao.xyz/](https://investment.qijunhao.xyz/)
 
----
+## 目录结构
 
-### 🔗 [立即访问平台](https://777cola.github.io/investment-asset-platform/)
+- [index.html](index.html)：官网主入口（分流至研究报告与资产管理平台）
+- [app.html](app.html) 与 `app-assets/`：资产管理平台 v2 生产构建产物
+- `platform/`：资产管理平台 v2 源码（React 19 + TypeScript + Tailwind CSS v4 + ECharts + Zod + Vitest）
+- `data/vault/`：纯静态分人加密库（`manifest.json` + 各账号独立 `AES-256-GCM` 密文分片，不含任何明文姓名与账目）
+- `data/demo.json`：公开演示账户数据包（九宫格大类资产配置模拟组合）
+- `research/`：多语言公司研究报告静态页面
 
----
+## 核心特性
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://777cola.github.io/investment-asset-platform/)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+- **双层财务核算**：管理后台与投资者端均按「当前新阶段运行」与「历史与全周期累计」严格分层，支持多阶段策略拆解、在途现值与已落袋利润双分支展示、以及实际资金运作去向溯源。
+- **份额净值法与分段按日计息**：采用时间加权份额净值（TWR / Unit NAV）与 ACT/365 分段积数按日计息口径，支持期货去杠杆名义本金净值与无杠杆综合基准同轴对比。
+- **客户端分人加密（PBKDF2 + AES-256-GCM）**：每位投资人拥有独立 256-bit DEK，登录后仅下载并解密本人分片，支持管理员在后台更新数据后直接重新加密发布。
+- **三语支持与深浅色主题**：完整覆盖简体中文、繁體中文与 English 切换，以及浅色 / 深色模式。
+- **管理后台细粒度维护**：支持投资者账户角色与保本协议配置、策略产品多阶段配置、利润提取与管理人分成显式绑定产品及阶段、批量估值录入与期货 AI Excel 导入。
 
-<br/>
+## 本地开发与构建
 
-> 为投资者提供专业、透明、高效的资产管理服务  
-> Professional, transparent, and efficient asset management
-
-</div>
-
----
-
-## ✨ 平台功能
-
-| 功能 | 说明 |
-|:---|:---|
-| 📊 **资产全览** | 实时查看所有投资者的资产配置与净值变化 |
-| 👥 **投资者管理** | 完整的投资者档案，支持利率、资金流水、产品配置等多维度管理 |
-| 📈 **CTA 净值追踪** | 基金净值走势图，直观展示历史表现 |
-| 💰 **利息发放记录** | 逐笔记录利息发放，支持时间线回顾 |
-| 📦 **产品管理** | 灵活的产品体系，支持多币种、多策略 |
-| 📄 **PDF 报表导出** | 一键生成专业 PDF 报表，可打印 / 分享 |
-| 🌐 **双语支持** | 中文 / English 完整国际化 |
-| 🔒 **本地存储** | 数据存储于浏览器 localStorage，无需后端，隐私安全 |
-| 📱 **响应式设计** | 完美适配桌面端与移动端 |
-
----
-
-## 🖥️ 技术栈
-
-```
-前端：原生 HTML + CSS + JavaScript（零框架依赖）
-图表：Chart.js 4.x
-报表：jsPDF + AutoTable + html2canvas
-数据：XLSX.js（Excel 导入导出）
-部署：GitHub Pages（自动 CI/CD）
+```bash
+cd platform
+pnpm install
+pnpm run dev        # 启动开发服务器
+pnpm run test       # 运行单元测试与对账回归校验
+pnpm run build      # 类型检查、构建并同步至仓库根目录 app.html 与 app-assets/
 ```
 
----
+## 自动部署与 Gitee 镜像同步
 
-## 📸 界面预览
+- `.github/workflows/deploy-pages.yml`：推送至 GitHub `main` 分支后自动部署至 GitHub Pages。
+- `.github/workflows/sync-gitee.yml`：推送至 GitHub `main` 分支后自动镜像同步至 Gitee 仓库（在 GitHub 仓库 Secrets 中配置 `GITEE_TOKEN` 后生效）。
 
-> 暗色金融主题 · DM Sans 字体 · 渐变背景网格
+## License
 
-| 资产全览 | 投资者详情 |
-|:---:|:---:|
-| 总资产、产品分布、净值走势 | 个人资产配置、资金流水、利息记录 |
-
----
-
-## 📄 License
-
-[MIT License](LICENSE) © 2026 AutumnPants
-
----
-
-<div align="center">
-
-**恺皓资本 · 您值得信赖的资产管理伙伴**
-
-*KaiHao Capital · Your Trusted Asset Management Partner*
-
-</div>
+MIT License © 2026 AutumnPants

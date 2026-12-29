@@ -27,6 +27,14 @@ import type {
   ProfitRecord,
 } from '../core/schema';
 import type { I18nKey, Lang } from '../i18n/dict';
+import {
+  localizeManagerName,
+  localizePhaseField,
+  localizePlatformName,
+  localizeProductName,
+  localizeProductNotes,
+  tr,
+} from '../i18n/localize';
 
 interface ProductDetailViewProps {
   products: ProductV2[];
@@ -124,6 +132,7 @@ export function ProductDetailView({
       return {
         points: [] as NavChartPoint[],
         benchLabel: undefined as string | undefined,
+        benchDetail: undefined as string | undefined,
         notionalRet: null as number | null,
         notionalAlpha: null as number | null,
       };
@@ -154,7 +163,13 @@ export function ProductDetailView({
         notionalAlpha = notionalRet - (b1 / b0 - 1);
       }
     }
-    return { points: pts, benchLabel: resolved.label || undefined, notionalRet, notionalAlpha };
+    return {
+      points: pts,
+      benchLabel: resolved.label || undefined,
+      benchDetail: resolved.detail,
+      notionalRet,
+      notionalAlpha,
+    };
   }, [product, analytics, activePhase, products, benchmarks, t]);
 
   if (!product || !analytics || !activePhase) {
@@ -219,7 +234,7 @@ export function ProductDetailView({
                     style={{ background: pSt.color }}
                   />
                   <span>
-                    {p.platform} · {p.name}
+                    {localizePlatformName(p.platform, lang)} · {localizeProductName(p.name, lang)}
                   </span>
                 </button>
               );
@@ -235,20 +250,22 @@ export function ProductDetailView({
             <div className="min-w-0 max-w-3xl">
               <div className="flex flex-wrap items-center gap-3">
                 <h2 className="text-lg font-extrabold tracking-tight text-[var(--text-primary)]">
-                  {product.platform} · {product.name}
+                  {localizePlatformName(product.platform, lang)} ·{' '}
+                  {localizeProductName(product.name, lang)}
                 </h2>
                 <span className="kh-status-dot" style={{ color: st.color }}>
                   {st.label}
                 </span>
                 {targetProd && (
                   <span className="rounded-[6px] bg-[var(--brand-soft)] px-2 py-0.5 text-xs font-medium text-[var(--brand)]">
-                    {t('rotationRedirectedTo')} → {targetProd.platform} · {targetProd.name}
+                    {t('rotationRedirectedTo')} → {localizePlatformName(targetProd.platform, lang)}{' '}
+                    · {localizeProductName(targetProd.name, lang)}
                   </span>
                 )}
               </div>
               {product.notes && (
                 <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  {product.notes}
+                  {localizeProductNotes(product.id, product.notes, lang)}
                 </p>
               )}
             </div>
@@ -312,8 +329,8 @@ export function ProductDetailView({
               {fmtCurrencyCompact(activePhase.endValue, lang)}
             </div>
             <div className="num mt-1 text-[0.7rem] text-[var(--text-tertiary)]">
-              期初 {fmtCurrencyCompact(activePhase.startValue, lang)} · {activePhase.spanDays}
-              {t('daysUnit')}
+              {tr(lang, '期初', '期初', 'Start')} {fmtCurrencyCompact(activePhase.startValue, lang)}{' '}
+              · {activePhase.spanDays} {t('daysUnit')}
             </div>
           </div>
 
@@ -333,7 +350,7 @@ export function ProductDetailView({
               </span>
               {chartInfo.notionalRet != null && (
                 <span className="text-[0.68rem] font-medium text-[var(--text-tertiary)]">
-                  名义
+                  {t('nominalTag')}
                 </span>
               )}
             </div>
@@ -344,7 +361,7 @@ export function ProductDetailView({
                     className="font-semibold"
                     style={{ color: chartInfo.notionalAlpha >= 0 ? 'var(--up)' : 'var(--down)' }}
                   >
-                    超额 {fmtSignedPct(chartInfo.notionalAlpha)}
+                    {tr(lang, '超额', '超額', 'Alpha')} {fmtSignedPct(chartInfo.notionalAlpha)}
                   </span>{' '}
                   · {t('maxDrawdown')} -
                   {fmtPct(activePhase.phaseNotionalMaxDrawdown ?? activePhase.phaseMaxDrawdown)}
@@ -364,7 +381,8 @@ export function ProductDetailView({
               {fmtCurrencyCompact(activePhase.netCashFlow, lang)}
             </div>
             <div className="num mt-1 text-[0.7rem] text-[var(--text-tertiary)]">
-              入 {fmtCurrencyCompact(activePhase.totalDeposits, lang)} / 出{' '}
+              {tr(lang, '入', '入', 'In')} {fmtCurrencyCompact(activePhase.totalDeposits, lang)} /{' '}
+              {tr(lang, '出', '出', 'Out')}{' '}
               {fmtCurrencyCompact(activePhase.totalWithdrawals, lang)}
             </div>
           </div>
@@ -375,7 +393,12 @@ export function ProductDetailView({
               +{fmtCurrencyCompact(activePhase.extractedProfit, lang)}
             </div>
             <div className="num mt-1 text-[0.7rem] text-[var(--text-tertiary)]">
-              {activePhase.profitEntries.length} 笔结算提取
+              {tr(
+                lang,
+                `${activePhase.profitEntries.length} 笔结算提取`,
+                `${activePhase.profitEntries.length} 筆結算提取`,
+                `${activePhase.profitEntries.length} extractions`
+              )}
             </div>
           </div>
 
@@ -385,7 +408,12 @@ export function ProductDetailView({
               -{fmtCurrencyCompact(activePhase.managerCommission, lang)}
             </div>
             <div className="num mt-1 text-[0.7rem] text-[var(--text-tertiary)]">
-              {activePhase.commissionEntries.length} 笔 · 占 {managerSharePct.toFixed(1)}%
+              {tr(
+                lang,
+                `${activePhase.commissionEntries.length} 笔 · 占 ${managerSharePct.toFixed(1)}%`,
+                `${activePhase.commissionEntries.length} 筆 · 占 ${managerSharePct.toFixed(1)}%`,
+                `${activePhase.commissionEntries.length} splits · ${managerSharePct.toFixed(1)}%`
+              )}
             </div>
           </div>
 
@@ -396,8 +424,18 @@ export function ProductDetailView({
             </div>
             <div className="num mt-1 text-[0.7rem] font-semibold text-[var(--up)]">
               {activePhase.ownerRetained > 0 && activePhase.startValue > 0
-                ? `已落袋 · 含留存回报 ${fmtSignedPct((activePhase.endValue + activePhase.ownerRetained - activePhase.startValue) / activePhase.startValue)}`
-                : `留存率 ${ownerRetainedPct.toFixed(1)}%`}
+                ? tr(
+                    lang,
+                    `已落袋 · 含留存回报 ${fmtSignedPct((activePhase.endValue + activePhase.ownerRetained - activePhase.startValue) / activePhase.startValue)}`,
+                    `已落袋 · 含留存回報 ${fmtSignedPct((activePhase.endValue + activePhase.ownerRetained - activePhase.startValue) / activePhase.startValue)}`,
+                    `Realized · Incl. retained ${fmtSignedPct((activePhase.endValue + activePhase.ownerRetained - activePhase.startValue) / activePhase.startValue)}`
+                  )
+                : tr(
+                    lang,
+                    `留存率 ${ownerRetainedPct.toFixed(1)}%`,
+                    `留存率 ${ownerRetainedPct.toFixed(1)}%`,
+                    `Retained ${ownerRetainedPct.toFixed(1)}%`
+                  )}
             </div>
           </div>
         </div>
@@ -412,7 +450,7 @@ export function ProductDetailView({
               <h3 className="kh-section-title">
                 {activePhase.phase
                   ? phaseLabel(activePhase.phase)
-                  : `${product.name} · ${t('allPhases')}`}
+                  : `${localizeProductName(product.name, lang)} · ${t('allPhases')}`}
               </h3>
             </div>
             <div className="inline-flex items-center gap-1.5 text-xs text-[var(--text-tertiary)]">
@@ -426,12 +464,14 @@ export function ProductDetailView({
           <PremiumNavChart
             key={`${product.id}-${selectedPhaseId}`}
             points={chartInfo.points}
-            primaryLabel={product.name}
+            primaryLabel={localizeProductName(product.name, lang)}
             benchmarkLabel={chartInfo.benchLabel}
+            benchmarkDetail={chartInfo.benchDetail}
             excessLabel={t('excessReturn')}
             navModeLabel={t('navViewMode')}
             maxDrawdownLabel={t('maxDrawdown')}
             theme={theme}
+            lang={lang}
             height={320}
             showRangePills
             showZoom={chartInfo.points.length > 60}
@@ -449,7 +489,7 @@ export function ProductDetailView({
             <div className="flex flex-wrap items-center gap-2">
               {activePhase.phase.profitSplitRatio && (
                 <span className="num rounded-[6px] bg-[var(--up-bg)] px-2 py-0.5 text-xs font-semibold text-[var(--up)]">
-                  分成 {activePhase.phase.profitSplitRatio}
+                  {tr(lang, '分成', '分成', 'Split')} {activePhase.phase.profitSplitRatio}
                 </span>
               )}
               {activePhase.phase.compensationReceived ? (
@@ -469,7 +509,13 @@ export function ProductDetailView({
                   <span>{t('capitalStructureLabel')}</span>
                 </div>
                 <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  {activePhase.phase.capitalStructure}
+                  {localizePhaseField(
+                    product.id,
+                    activePhase.phase.id,
+                    'capitalStructure',
+                    activePhase.phase.capitalStructure,
+                    lang
+                  )}
                 </p>
               </div>
             )}
@@ -480,7 +526,13 @@ export function ProductDetailView({
                   <span>{t('cooperationTermsLabel')}</span>
                 </div>
                 <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  {activePhase.phase.cooperationTerms}
+                  {localizePhaseField(
+                    product.id,
+                    activePhase.phase.id,
+                    'cooperationTerms',
+                    activePhase.phase.cooperationTerms,
+                    lang
+                  )}
                 </p>
               </div>
             )}
@@ -491,7 +543,13 @@ export function ProductDetailView({
                   <span>{t('status')}</span>
                 </div>
                 <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  {activePhase.phase.statusNote}
+                  {localizePhaseField(
+                    product.id,
+                    activePhase.phase.id,
+                    'statusNote',
+                    activePhase.phase.statusNote,
+                    lang
+                  )}
                 </p>
               </div>
             )}
@@ -504,17 +562,24 @@ export function ProductDetailView({
         <section className="kh-card p-5 sm:p-6">
           <div className="mb-4">
             <h3 className="kh-section-title">{t('phaseComparisonTitle')}</h3>
-            <p className="kh-section-sub">点击任意阶段行可快速切换上方走势与结算明细</p>
+            <p className="kh-section-sub">
+              {tr(
+                lang,
+                '点击任意阶段行可快速切换上方走势与结算明细',
+                '點擊任意階段列可快速切換上方走勢與結算明細',
+                'Click any phase row to switch the chart and ledgers above'
+              )}
+            </p>
           </div>
           <div className="overflow-x-auto">
             <table className="kh-table">
               <thead>
                 <tr>
-                  <th>运行阶段</th>
-                  <th>时间区间</th>
-                  <th className="text-right">期初权益</th>
-                  <th className="text-right">期末权益</th>
-                  <th className="text-right">阶段收益</th>
+                  <th>{tr(lang, '运行阶段', '運行階段', 'Operating Phase')}</th>
+                  <th>{tr(lang, '时间区间', '時間區間', 'Date Range')}</th>
+                  <th className="text-right">{tr(lang, '期初权益', '期初權益', 'Start Equity')}</th>
+                  <th className="text-right">{tr(lang, '期末权益', '期末權益', 'End Equity')}</th>
+                  <th className="text-right">{tr(lang, '阶段收益', '階段收益', 'Phase Return')}</th>
                   <th className="text-right">{t('maxDrawdown')}</th>
                   <th className="text-right">{t('phaseProfitExtracted')}</th>
                   <th className="text-right">{t('phaseManagerShare')}</th>
@@ -542,9 +607,9 @@ export function ProductDetailView({
                         </div>
                         {row.phase?.profitSplitRatio && (
                           <div className="mt-0.5 text-[0.7rem] text-[var(--text-tertiary)]">
-                            分成 {row.phase.profitSplitRatio}
+                            {tr(lang, '分成', '分成', 'Split')} {row.phase.profitSplitRatio}
                             {row.phase.compensationReceived
-                              ? ` · 保本补款 +${fmtCurrencyCompact(row.phase.compensationReceived, lang)}`
+                              ? ` · ${t('compensationLabel')} +${fmtCurrencyCompact(row.phase.compensationReceived, lang)}`
                               : ''}
                           </div>
                         )}
@@ -568,7 +633,12 @@ export function ProductDetailView({
                         <div>{fmtSignedPct(row.phaseNotionalReturn ?? row.phaseReturn)}</div>
                         {row.phaseNotionalReturn != null && (
                           <div className="text-[0.68rem] font-normal text-[var(--text-tertiary)]">
-                            名义 · 保证金 {fmtSignedPct(row.phaseReturn)}
+                            {tr(
+                              lang,
+                              `名义 · 保证金 ${fmtSignedPct(row.phaseReturn)}`,
+                              `名義 · 保證金 ${fmtSignedPct(row.phaseReturn)}`,
+                              `Notional · Margin ${fmtSignedPct(row.phaseReturn)}`
+                            )}
                           </div>
                         )}
                       </td>
@@ -577,7 +647,9 @@ export function ProductDetailView({
                           -{fmtPct(row.phaseNotionalMaxDrawdown ?? row.phaseMaxDrawdown)}
                         </div>
                         {row.phaseNotionalMaxDrawdown != null && (
-                          <div className="text-[0.68rem] text-[var(--text-tertiary)]">名义口径</div>
+                          <div className="text-[0.68rem] text-[var(--text-tertiary)]">
+                            {t('notionalBasis')}
+                          </div>
                         )}
                       </td>
                       <td className="num text-right font-semibold text-[var(--brand)]">
@@ -605,7 +677,8 @@ export function ProductDetailView({
             <h3 className="kh-section-title">{t('profitSplitLedgerTitle')}</h3>
             {activePhase.extractedProfit > 0 && (
               <span className="num text-xs font-semibold text-[var(--up)]">
-                留存 +{fmtCurrency(activePhase.ownerRetained)} / {fmtCurrency(activePhase.extractedProfit)}
+                {tr(lang, '留存', '留存', 'Retained')} +{fmtCurrency(activePhase.ownerRetained)} /{' '}
+                {fmtCurrency(activePhase.extractedProfit)}
               </span>
             )}
           </div>
@@ -614,10 +687,12 @@ export function ProductDetailView({
             <div className="mb-4 pb-4 border-b border-[var(--border-subtle)]">
               <div className="flex items-center justify-between text-xs mb-2">
                 <span className="font-semibold text-[var(--up)]">
-                  我方净留存 {ownerRetainedPct.toFixed(1)}% ({fmtCurrency(activePhase.ownerRetained)})
+                  {tr(lang, '我方净留存', '我方淨留存', 'Owner Retained')}{' '}
+                  {ownerRetainedPct.toFixed(1)}% ({fmtCurrency(activePhase.ownerRetained)})
                 </span>
                 <span className="font-semibold text-[var(--orange-500)]">
-                  管理人分成 {managerSharePct.toFixed(1)}% ({fmtCurrency(activePhase.managerCommission)})
+                  {tr(lang, '管理人分成', '管理人分成', 'Manager Split')}{' '}
+                  {managerSharePct.toFixed(1)}% ({fmtCurrency(activePhase.managerCommission)})
                 </span>
               </div>
               <div className="flex h-1.5 w-full overflow-hidden rounded-full bg-[var(--surface-3)]">
@@ -662,7 +737,7 @@ export function ProductDetailView({
                       date: r.date,
                       kind: 'commission' as const,
                       amount: r.amount,
-                      note: `${r.managerName}${r.note ? ` · ${r.note}` : ''}`,
+                      note: `${localizeManagerName(r.managerName, lang)}${r.note ? ` · ${r.note}` : ''}`,
                     })),
                   ]
                     .sort((a, b) => b.date.localeCompare(a.date))
@@ -704,7 +779,7 @@ export function ProductDetailView({
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
             <h3 className="kh-section-title">{t('cashFlowLedgerTitle')}</h3>
             <span className="num text-xs text-[var(--text-tertiary)]">
-              {activePhase.transactions.length} 笔
+              {activePhase.transactions.length} {tr(lang, '笔', '筆', 'entries')}
             </span>
           </div>
 
@@ -761,7 +836,7 @@ export function ProductDetailView({
             <span>
               {t('dailyNavLedgerTitle')}{' '}
               <span className="num ml-1.5 font-normal text-xs text-[var(--text-tertiary)]">
-                ({activePhase.navPoints.length} 条记录)
+                ({activePhase.navPoints.length} {tr(lang, '条记录', '條紀錄', 'records')})
               </span>
             </span>
             <ChevronDown

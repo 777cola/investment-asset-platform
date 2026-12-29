@@ -5,7 +5,9 @@ import XLSX from 'xlsx';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..', '..');
-const latestPath = path.join(repoRoot, 'data', 'latest.json');
+const localBackupPath = path.join(repoRoot, 'platform', '.local', 'latest.backup.json');
+const legacyLatestPath = path.join(repoRoot, 'data', 'latest.json');
+const latestPath = fs.existsSync(legacyLatestPath) ? legacyLatestPath : localBackupPath;
 const investDir = '/Users/qjh/Library/Mobile Documents/com~apple~CloudDocs/QI JUNHAO/投资';
 
 const FILES = [

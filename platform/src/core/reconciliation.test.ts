@@ -11,15 +11,169 @@ import {
   computeProductPhaseAnalytics,
   computeReconciliationReport,
 } from './finance';
-import { upgradeLegacyToV2 } from './schema';
+import {
+  aesGcmDecrypt,
+  base64ToBytes,
+  bytesToBase64,
+  computeLookupHash,
+  decryptJsonWithDek,
+  deriveKekFromPassword,
+} from './crypto';
+import {
+  EncryptedVaultFileV2Schema,
+  InvestorSliceV2Schema,
+  PlatformDataV2Schema,
+  VaultManifestV2Schema,
+  upgradeLegacyToV2,
+} from './schema';
 import { buildInvestorSlice } from './vault';
 import { createTranslator } from '../i18n/dict';
 import { AdminOverview } from '../pages/admin/AdminOverview';
+import { AdminInvestors } from '../pages/admin/AdminInvestors';
+import { AdminProducts } from '../pages/admin/AdminProducts';
+import { AdminValuation } from '../pages/admin/AdminValuation';
+import { AdminPayouts } from '../pages/admin/AdminPayouts';
+import { AdminVaultPublisher } from '../pages/admin/AdminVaultPublisher';
 import { InvestorPortal } from '../pages/investor/InvestorPortal';
+import { LoginPage } from '../pages/LoginPage';
+import { Shell } from '../components/Shell';
 import { ProductDetailView } from '../components/ProductDetailView';
 
-describe('Real latest.json v1 -> v2 migration & futures Excel sync audit', () => {
-  const legacyPath = path.resolve(__dirname, '../../../data/latest.json');
+describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR', () => {
+  const localBackupPath = path.resolve(__dirname, '../../.local/latest.backup.json');
+  const legacyPath = fs.existsSync(localBackupPath)
+    ? localBackupPath
+    : path.resolve(__dirname, '../../../data/latest.json');
+  const liveDataDir = path.resolve(__dirname, '../../../data');
+
+  it('deploys zero-plaintext per-user encrypted vault without data/latest.json', () => {
+    expect(fs.existsSync(path.join(liveDataDir, 'latest.json'))).toBe(false);
+
+    const manifestPath = path.join(liveDataDir, 'vault', 'manifest.json');
+    expect(fs.existsSync(manifestPath)).toBe(true);
+    const manifestRaw = fs.readFileSync(manifestPath, 'utf-8');
+    const manifest = VaultManifestV2Schema.parse(JSON.parse(manifestRaw));
+
+    expect(manifest.kdf.iterations).toBe(210_000);
+    // 禁止清单中泄露任何明文姓名、别名或投资者编号
+    for (const forbidden of ['妈妈', '爸爸', '奶奶', '戚俊皓', '布偶7', '总览', 'kitty', 'Wilson', 'inv-002']) {
+      expect(manifestRaw).not.toContain(forbidden);
+    }
+
+    const uniqueFiles = Array.from(new Set(manifest.slots.map((s) => s.file)));
+    expect(uniqueFiles).toHaveLength(6);
+    const adminFiles = uniqueFiles.filter((f) => f.startsWith('admin_'));
+    const invFiles = uniqueFiles.filter((f) => f.startsWith('inv_'));
+    expect(adminFiles).toHaveLength(1);
+    expect(invFiles).toHaveLength(5);
+
+    for (const f of uniqueFiles) {
+      const fullPath = path.join(liveDataDir, 'vault', f);
+      expect(fs.existsSync(fullPath)).toBe(true);
+      const parsed = EncryptedVaultFileV2Schema.parse(JSON.parse(fs.readFileSync(fullPath, 'utf-8')));
+      expect(parsed.kdf.iterations).toBe(210_000);
+    }
+
+    const demoPath = path.join(liveDataDir, 'demo.json');
+    expect(fs.existsSync(demoPath)).toBe(true);
+    const demoSlice = InvestorSliceV2Schema.parse(JSON.parse(fs.readFileSync(demoPath, 'utf-8')));
+    expect(demoSlice.investor.demo).toBe(true);
+
+    // 确认发布入口 app.html 不会覆盖用户保存的繁/英语言偏好
+    const rootAppHtml = fs.readFileSync(path.resolve(__dirname, '../../../app.html'), 'utf-8');
+    expect(rootAppHtml).not.toContain("localStorage.setItem('cj-lang', 'zh')");
+  });
+
+  it('decrypts all 6 live encrypted vault files with strict per-user isolation', async () => {
+    if (!fs.existsSync(localBackupPath)) return;
+    const raw = JSON.parse(fs.readFileSync(localBackupPath, 'utf-8')) as Record<string, unknown>;
+    const v2 = upgradeLegacyToV2(raw);
+
+    const manifestPath = path.join(liveDataDir, 'vault', 'manifest.json');
+    const manifest = VaultManifestV2Schema.parse(
+      JSON.parse(fs.readFileSync(manifestPath, 'utf-8'))
+    );
+
+    // 1) 验证管理员所有登录别名命中且能解出全量数据
+    const admin = v2.adminUsers[0];
+    expect(admin?.legacyPasswordHash).toBeTruthy();
+    const adminAliases = Array.from(
+      new Set([admin.username, admin.id, ...(admin.usernames || [])].filter(Boolean))
+    );
+    let adminFile = '';
+    for (const alias of adminAliases) {
+      const lookup = await computeLookupHash('admin', alias, manifest.manifestSalt);
+      const slot = manifest.slots.find((s) => s.role === 'admin' && s.lookupHash === lookup);
+      expect(slot, `missing admin alias slot: ${alias}`).toBeDefined();
+      adminFile = slot!.file;
+    }
+    const adminEnc = EncryptedVaultFileV2Schema.parse(
+      JSON.parse(fs.readFileSync(path.join(liveDataDir, 'vault', adminFile), 'utf-8'))
+    );
+    expect(adminEnc.kdf.input).toBe('sha256-hex');
+    const adminKek = await deriveKekFromPassword(
+      admin.legacyPasswordHash!,
+      base64ToBytes(adminEnc.saltB64),
+      adminEnc.kdf.iterations
+    );
+    const adminDekBytes = await aesGcmDecrypt(
+      adminKek,
+      base64ToBytes(adminEnc.wrappedDekIvB64),
+      base64ToBytes(adminEnc.wrappedDekB64)
+    );
+    const decryptedAdmin = PlatformDataV2Schema.parse(
+      await decryptJsonWithDek(
+        bytesToBase64(adminDekBytes),
+        adminEnc.payloadIvB64,
+        adminEnc.payloadB64
+      )
+    );
+    expect(decryptedAdmin.investors.length).toBe(v2.investors.length);
+    expect(decryptedAdmin.products.length).toBe(v2.products.length);
+
+    // 2) 验证全部 5 位真实投资人的每个登录别名均能定位并独立解密，且只含本人切片
+    const realInvestors = v2.investors.filter((i) => !i.demo);
+    expect(realInvestors).toHaveLength(5);
+    for (const inv of realInvestors) {
+      expect(inv.legacyPasswordHash).toBeTruthy();
+      const aliases = Array.from(
+        new Set([inv.id, inv.name, ...(inv.usernames || [])].filter(Boolean))
+      );
+      let invFile = '';
+      for (const alias of aliases) {
+        const lookup = await computeLookupHash('investor', alias, manifest.manifestSalt);
+        const slot = manifest.slots.find((s) => s.role === 'investor' && s.lookupHash === lookup);
+        expect(slot, `missing investor alias slot: ${inv.id}/${alias}`).toBeDefined();
+        invFile = slot!.file;
+      }
+      const invEnc = EncryptedVaultFileV2Schema.parse(
+        JSON.parse(fs.readFileSync(path.join(liveDataDir, 'vault', invFile), 'utf-8'))
+      );
+      const kek = await deriveKekFromPassword(
+        inv.legacyPasswordHash!,
+        base64ToBytes(invEnc.saltB64),
+        invEnc.kdf.iterations
+      );
+      const dekBytes = await aesGcmDecrypt(
+        kek,
+        base64ToBytes(invEnc.wrappedDekIvB64),
+        base64ToBytes(invEnc.wrappedDekB64)
+      );
+      const slice = InvestorSliceV2Schema.parse(
+        await decryptJsonWithDek(bytesToBase64(dekBytes), invEnc.payloadIvB64, invEnc.payloadB64)
+      );
+      expect(slice.investor.id).toBe(inv.id);
+      expect(slice.investor.legacyPasswordHash).toBe('');
+      expect(slice.investor.vault).toBeNull();
+      // 严禁任何投资人切片混入其他投资人数据
+      const sliceText = JSON.stringify(slice);
+      for (const other of realInvestors) {
+        if (other.id !== inv.id) {
+          expect(sliceText).not.toContain(`"id":"${other.id}"`);
+        }
+      }
+    }
+  });
 
   it('upgrades existing latest.json without NaNs and matches futures Excel adjusted NAV', () => {
     if (!fs.existsSync(legacyPath)) return;
@@ -398,5 +552,146 @@ describe('Real latest.json v1 -> v2 migration & futures Excel sync audit', () =>
         }
       }
     }
+
+    // 校验商品综合基准去除 (10/10/80) 且带悬停成分浮层，并校验三语（简/繁/英）完整渲染与语言切换解除置灰
+    expect(detailHtml).toContain('商品综合基准');
+    expect(detailHtml).not.toContain('10/10/80');
+    expect(detailHtml).toContain('kh-hover-tip');
+    expect(detailHtml).toContain('10% 中证 1000 + 10% 沪金 + 80% 中证商品期货指数');
+
+    const tHant = createTranslator('zh-hant');
+    const tEn = createTranslator('en');
+    const momSlice = buildInvestorSlice(v2, momInv);
+
+    const hantDetail = renderToStaticMarkup(
+      React.createElement(ProductDetailView, {
+        products: v2.products,
+        selectedProductId: 'NEW-1776613360355',
+        profitRecords: v2.profitRecords,
+        commissionRecords: v2.commissionRecords,
+        benchmarks: v2.benchmarks,
+        theme: 'light',
+        lang: 'zh-hant',
+        t: tHant,
+      })
+    );
+    expect(hantDetail).toContain('商品綜合基準');
+    expect(hantDetail).not.toContain('10/10/80');
+    expect(hantDetail).toContain('10% 中證 1000 + 10% 滬金 + 80% 中證商品期貨指數');
+
+    const enDetail = renderToStaticMarkup(
+      React.createElement(ProductDetailView, {
+        products: v2.products,
+        selectedProductId: 'NEW-1776613360355',
+        profitRecords: v2.profitRecords,
+        commissionRecords: v2.commissionRecords,
+        benchmarks: v2.benchmarks,
+        theme: 'light',
+        lang: 'en',
+        t: tEn,
+      })
+    );
+    expect(enDetail).toContain('Commodity Blend');
+    expect(enDetail).not.toContain('10/10/80');
+    expect(enDetail).toContain('10% CSI 1000 + 10% SHFE Gold + 80% CSI Commodity Futures Index');
+
+    const enMomOverview = renderToStaticMarkup(
+      React.createElement(InvestorPortal, {
+        slice: momSlice,
+        activeTab: 'overview',
+        theme: 'light',
+        lang: 'en',
+        t: tEn,
+      })
+    );
+    expect(enMomOverview).toContain('Capital Journey &amp; Current Retention Overview');
+    expect(enMomOverview).toContain('In Dev');
+    expect(enMomOverview).not.toContain('账户在途');
+    expect(enMomOverview).not.toContain('当期已落袋');
+    expect(enMomOverview).not.toContain('中途分红');
+    expect(enMomOverview).not.toContain('实际资金运作去向与当前留存全览');
+
+    const hantMomOverview = renderToStaticMarkup(
+      React.createElement(InvestorPortal, {
+        slice: momSlice,
+        activeTab: 'overview',
+        theme: 'light',
+        lang: 'zh-hant',
+        t: tHant,
+      })
+    );
+    expect(hantMomOverview).toContain('實際資金運作去向與當前留存全覽');
+    expect(hantMomOverview).toContain('帳戶在途');
+    expect(hantMomOverview).toContain('當期已落袋');
+    expect(hantMomOverview).toContain('開發中');
+
+    const enLoginHtml = renderToStaticMarkup(
+      React.createElement(LoginPage, {
+        t: tEn,
+        bootStatus: {
+          hasVaultManifest: true,
+          vaultManifest: null,
+          hasLegacyPlaintext: false,
+          hasDemoData: true,
+          snapshotDate: '2026-12-25',
+          platformName: 'KaiHao Capital',
+        },
+        loading: false,
+        onLogin: async () => {},
+        onEnterDemo: async () => {},
+      })
+    );
+    expect(enLoginHtml).toContain('Try Sample Account (No Password)');
+    expect(enLoginHtml).not.toContain('免密体验演示账户');
+
+    const shellHtml = renderToStaticMarkup(
+      React.createElement(
+        Shell,
+        {
+          lang: 'en',
+          onChangeLang: () => {},
+          theme: 'light',
+          onToggleTheme: () => {},
+          t: tEn,
+          session: null,
+          onLogout: () => {},
+          navItems: [],
+          activeTab: 'overview',
+          onSelectTab: () => {},
+          snapshotDate: '2026-12-25',
+        },
+        React.createElement('div', null, 'ok')
+      )
+    );
+    expect(shellHtml).not.toContain('is-wip');
+
+    // 校验管理后台 5 个页面在英文模式下均无异常渲染且包含新增字段
+    const noop = () => {};
+    const adminInvEn = renderToStaticMarkup(
+      React.createElement(AdminInvestors, { data: v2, onUpdateData: noop, onPreviewInvestor: noop, lang: 'en', t: tEn })
+    );
+    const adminProdEn = renderToStaticMarkup(
+      React.createElement(AdminProducts, { data: v2, onUpdateData: noop, lang: 'en', t: tEn })
+    );
+    const adminValEn = renderToStaticMarkup(
+      React.createElement(AdminValuation, { data: v2, onUpdateData: noop, lang: 'en', t: tEn })
+    );
+    const adminPayEn = renderToStaticMarkup(
+      React.createElement(AdminPayouts, { data: v2, onUpdateData: noop, lang: 'en', t: tEn })
+    );
+    const adminVaultEn = renderToStaticMarkup(
+      React.createElement(AdminVaultPublisher, { data: v2, onUpdateData: noop, hasUnsavedDraft: false, onDiscardDraft: noop, lang: 'en', t: tEn })
+    );
+    const adminOvEn = renderToStaticMarkup(
+      React.createElement(AdminOverview, { data: v2, theme: 'light', lang: 'en', t: tEn })
+    );
+    expect(adminInvEn).toContain('Master Overview');
+    expect(adminInvEn).toContain('Add Investor');
+    expect(adminProdEn).toContain('Stage Capital');
+    expect(adminValEn).toContain('Batch Valuation');
+    expect(adminPayEn).toContain('Fixed-Rate Accrued vs. Paid Reconciliation');
+    expect(adminVaultEn).toContain('Static per-user encrypted publisher');
+    expect(adminOvEn).toContain('Current Operating Stage');
+    expect(adminOvEn).not.toContain('当期主力投入');
   });
 });

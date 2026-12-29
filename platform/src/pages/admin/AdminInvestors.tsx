@@ -24,8 +24,19 @@ import {
 } from '../../core/finance';
 import { createOrRewrapVaultEnrollment, sha256Hex } from '../../core/crypto';
 import { generateNextInvestorId, generateUniqueId } from '../../core/storage';
-import type { InvestorV2, PlatformDataV2 } from '../../core/schema';
+import {
+  resolveInvestorRole,
+  type InvestorRole,
+  type InvestorV2,
+  type PlatformDataV2,
+} from '../../core/schema';
 import type { I18nKey, Lang } from '../../i18n/dict';
+import {
+  localizeInvestorName,
+  localizePlatformName,
+  localizeProductName,
+  tr,
+} from '../../i18n/localize';
 
 interface AdminInvestorsProps {
   data: PlatformDataV2;
@@ -51,6 +62,8 @@ export function AdminInvestors({
   const [formPassword, setFormPassword] = useState('');
   const [formAliases, setFormAliases] = useState('');
   const [formJoinedAt, setFormJoinedAt] = useState(todayIso());
+  const [formRole, setFormRole] = useState<InvestorRole>('self');
+  const [formPrincipalProtected, setFormPrincipalProtected] = useState(false);
   const [savingProfile, setSavingProfile] = useState(false);
 
   // 出入金内联表单
@@ -130,15 +143,34 @@ export function AdminInvestors({
     setFormPassword('');
     setFormAliases('');
     setFormJoinedAt(todayIso());
+    setFormRole('fixed_protected');
+    setFormPrincipalProtected(true);
     setModalMode('add');
   };
 
   const openEditModal = (inv: InvestorV2) => {
+    const resolvedRole = resolveInvestorRole(inv);
     setFormName(inv.name);
     setFormPassword('');
     setFormAliases(inv.usernames.join(', '));
     setFormJoinedAt(inv.joinedAt || todayIso());
+    setFormRole(resolvedRole);
+    setFormPrincipalProtected(
+      inv.principalProtected ?? (resolvedRole === 'fixed_protected' && !inv.demo)
+    );
     setModalMode('edit');
+  };
+
+  const roleBadgeMeta = (inv: InvestorV2) => {
+    const role = resolveInvestorRole(inv);
+    if (role === 'demo') return { label: t('demoBadge'), color: 'var(--text-tertiary)' };
+    if (role === 'fixed_protected') {
+      return { label: t('investorRoleProtected'), color: 'var(--up)' };
+    }
+    if (role === 'aggregate') {
+      return { label: t('investorRoleAggregate'), color: 'var(--orange-500)' };
+    }
+    return { label: t('investorRoleSelf'), color: 'var(--brand)' };
   };
 
   const handleSaveProfile = async (e: React.FormEvent) => {
@@ -146,7 +178,7 @@ export function AdminInvestors({
     const name = formName.trim();
     if (!name) return;
     if (modalMode === 'add' && formPassword.trim().length < 6) {
-      alert('新增投资者请至少设置 6 位密码');
+      alert(tr(lang, '新增投资者请至少设置 6 位密码', '新增投資者請至少設定 6 位密碼', 'Password must be at least 6 characters for new investors.'));
       return;
     }
 
@@ -174,6 +206,8 @@ export function AdminInvestors({
           lastReview: todayIso(),
           fixedRate: null,
           rateUpdatedAt: null,
+          investorRole: formRole,
+          principalProtected: formPrincipalProtected,
           demo: false,
           fundFlow: [],
           positionLots: [],
@@ -181,14 +215,19 @@ export function AdminInvestors({
             {
               id: generateUniqueId('NTC'),
               date: todayIso(),
-              title: '账户建立',
-              detail: '账户已录入平台并启用独立加密分片。',
+              title: tr(lang, '账户建立', '帳戶建立', 'Account Created'),
+              detail: tr(
+                lang,
+                '账户已录入平台并启用独立加密分片。',
+                '帳戶已錄入平台並啟用獨立加密分片。',
+                'Account created with an isolated encrypted vault slice.'
+              ),
             },
           ],
         };
         onUpdateData(
           (prev) => ({ ...prev, investors: [newInv, ...prev.investors] }),
-          `已新增投资者 ${name} (#${newId})`
+          tr(lang, `已新增投资者 ${name} (#${newId})`, `已新增投資者 ${name} (#${newId})`, `Added investor ${name} (#${newId})`)
         );
         setSelectedId(newId);
       } else if (modalMode === 'edit' && selectedInvestor) {
@@ -203,8 +242,10 @@ export function AdminInvestors({
             pwd,
             selectedInvestor.vault?.dekB64
           );
-          nextLegacyHash = await sha256Hex(pwd);
+          nextLegacyHash = '';
         }
+        const nextRole: InvestorRole = selectedInvestor.demo ? 'demo' : formRole;
+        const nextProtected = selectedInvestor.demo ? false : formPrincipalProtected;
         onUpdateData(
           (prev) => ({
             ...prev,
@@ -216,13 +257,15 @@ export function AdminInvestors({
                     usernames: aliases,
                     joinedAt: formJoinedAt,
                     lastReview: todayIso(),
+                    investorRole: nextRole,
+                    principalProtected: nextProtected,
                     vault: nextVault,
                     legacyPasswordHash: nextLegacyHash,
                   }
                 : inv
             ),
           }),
-          `已更新投资者 ${name}`
+          tr(lang, `已更新投资者 ${name}`, `已更新投資者 ${name}`, `Updated investor ${name}`)
         );
       }
       setModalMode(null);
@@ -232,13 +275,23 @@ export function AdminInvestors({
   };
 
   const handleDeleteInvestor = (inv: InvestorV2) => {
-    if (!confirm(`确定删除投资者 ${inv.name} (#${inv.id}) 吗？`)) return;
+    if (
+      !confirm(
+        tr(
+          lang,
+          `确定删除投资者 ${inv.name} (#${inv.id}) 吗？`,
+          `確定刪除投資者 ${inv.name} (#${inv.id}) 嗎？`,
+          `Delete investor ${inv.name} (#${inv.id})?`
+        )
+      )
+    )
+      return;
     onUpdateData(
       (prev) => ({
         ...prev,
         investors: prev.investors.filter((i) => i.id !== inv.id),
       }),
-      `已删除投资者 ${inv.name}`
+      tr(lang, `已删除投资者 ${inv.name}`, `已刪除投資者 ${inv.name}`, `Deleted investor ${inv.name}`)
     );
   };
 
@@ -268,14 +321,18 @@ export function AdminInvestors({
             : inv
         ),
       }),
-      '已添加出入金记录'
+      tr(lang, '已添加出入金记录', '已新增出入金紀錄', 'Cash flow recorded')
     );
     setFfAmount('');
     setFfNote('');
   };
 
   const handleDeleteFundFlow = (flowId: string) => {
-    if (!selectedInvestor || !confirm('确认删除该笔出入金记录？')) return;
+    if (
+      !selectedInvestor ||
+      !confirm(tr(lang, '确认删除该笔出入金记录？', '確認刪除該筆出入金紀錄？', 'Delete this cash flow entry?'))
+    )
+      return;
     onUpdateData(
       (prev) => ({
         ...prev,
@@ -285,7 +342,7 @@ export function AdminInvestors({
             : inv
         ),
       }),
-      '已删除出入金记录'
+      tr(lang, '已删除出入金记录', '已刪除出入金紀錄', 'Cash flow deleted')
     );
   };
 
@@ -319,7 +376,12 @@ export function AdminInvestors({
             : inv
         ),
       }),
-      `已录入份额${lotType === 'subscribe' ? '申购' : '赎回'} (${fmtShares(shares)} 份)`
+      tr(
+        lang,
+        `已录入份额${lotType === 'subscribe' ? '申购' : '赎回'} (${fmtShares(shares)} 份)`,
+        `已錄入份額${lotType === 'subscribe' ? '申購' : '贖回'} (${fmtShares(shares)} 份)`,
+        `Recorded ${lotType === 'subscribe' ? 'subscription' : 'redemption'} (${fmtShares(shares)} shares)`
+      )
     );
     setLotAmount('');
     setLotNavOverride('');
@@ -327,7 +389,11 @@ export function AdminInvestors({
   };
 
   const handleDeleteLot = (lotId: string) => {
-    if (!selectedInvestor || !confirm('确认删除该笔份额流水？')) return;
+    if (
+      !selectedInvestor ||
+      !confirm(tr(lang, '确认删除该笔份额流水？', '確認刪除該筆份額流水？', 'Delete this share lot?'))
+    )
+      return;
     onUpdateData(
       (prev) => ({
         ...prev,
@@ -337,7 +403,7 @@ export function AdminInvestors({
             : inv
         ),
       }),
-      '已删除份额记录'
+      tr(lang, '已删除份额记录', '已刪除份額紀錄', 'Share lot deleted')
     );
   };
 
@@ -355,7 +421,7 @@ export function AdminInvestors({
             : inv
         ),
       }),
-      '已更新固定年利率'
+      tr(lang, '已更新固定年利率', '已更新固定年利率', 'Fixed annual rate updated')
     );
   };
 
@@ -382,7 +448,7 @@ export function AdminInvestors({
             : inv
         ),
       }),
-      '已添加沟通纪要'
+      tr(lang, '已添加沟通纪要', '已新增溝通紀要', 'Notice added')
     );
     setNoticeTitle('');
     setNoticeDetail('');
@@ -399,7 +465,7 @@ export function AdminInvestors({
             : inv
         ),
       }),
-      '已删除沟通纪要'
+      tr(lang, '已删除沟通纪要', '已刪除溝通紀要', 'Notice deleted')
     );
   };
 
@@ -463,7 +529,7 @@ export function AdminInvestors({
                         className="truncate text-[0.84rem] font-bold"
                         style={{ color: active ? 'var(--brand)' : 'var(--text-primary)' }}
                       >
-                        {inv.name}
+                        {localizeInvestorName(inv.name, lang)}
                       </span>
                       {inv.demo && (
                         <span className="rounded-[5px] bg-[var(--surface-3)] px-1.5 py-0.5 text-[0.64rem] font-semibold text-[var(--text-tertiary)]">
@@ -480,10 +546,25 @@ export function AdminInvestors({
                   </div>
                   {!inv.demo && (
                     <span
-                      title={inv.vault ? t('enrolled') : t('notEnrolled')}
-                      style={{ color: inv.vault ? 'var(--up)' : 'var(--warn)' }}
+                      title={
+                        !inv.vault
+                          ? t('notEnrolled')
+                          : inv.vault.kdfInput === 'sha256-hex'
+                            ? t('enrolledLegacyHash')
+                            : t('enrolled')
+                      }
+                      style={{
+                        color:
+                          inv.vault && inv.vault.kdfInput !== 'sha256-hex'
+                            ? 'var(--up)'
+                            : 'var(--warn)',
+                      }}
                     >
-                      {inv.vault ? <ShieldCheck size={14} /> : <ShieldAlert size={14} />}
+                      {inv.vault && inv.vault.kdfInput !== 'sha256-hex' ? (
+                        <ShieldCheck size={14} />
+                      ) : (
+                        <ShieldAlert size={14} />
+                      )}
                     </span>
                   )}
                 </button>
@@ -499,17 +580,25 @@ export function AdminInvestors({
             <section className="kh-card overflow-hidden">
               <div className="flex flex-wrap items-center justify-between gap-3 p-5">
                 <div>
-                  <div className="flex items-center gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
                     <h2 className="text-lg font-extrabold tracking-tight text-[var(--text-primary)]">
-                      {selectedInvestor.name}
+                      {localizeInvestorName(selectedInvestor.name, lang)}
                     </h2>
                     <span className="num text-xs text-[var(--text-tertiary)]">
                       #{selectedInvestor.id}
                     </span>
+                    {(() => {
+                      const rb = roleBadgeMeta(selectedInvestor);
+                      return (
+                        <span className="kh-status-dot" style={{ color: rb.color }}>
+                          {rb.label}
+                        </span>
+                      );
+                    })()}
                   </div>
                   {selectedInvestor.usernames.length > 0 && (
                     <div className="mt-1 text-xs text-[var(--text-tertiary)]">
-                      别名: {selectedInvestor.usernames.join(' / ')}
+                      {tr(lang, '别名', '別名', 'Aliases')}: {selectedInvestor.usernames.join(' / ')}
                     </div>
                   )}
                 </div>
@@ -600,7 +689,7 @@ export function AdminInvestors({
                   >
                     {realProducts.map((p) => (
                       <option key={p.id} value={p.id}>
-                        {p.name} ({p.platform})
+                        {localizeProductName(p.name, lang)} ({localizePlatformName(p.platform, lang)})
                       </option>
                     ))}
                   </select>
@@ -646,7 +735,7 @@ export function AdminInvestors({
                 </div>
                 <div>
                   <label className="mb-1 block text-[0.7rem] text-[var(--text-tertiary)]">
-                    {t('tradeNav')} (自动 {fmtNav(autoNavForLot)})
+                    {t('tradeNav')} ({tr(lang, '自动', '自動', 'Auto')} {fmtNav(autoNavForLot)})
                   </label>
                   <input
                     type="number"
@@ -660,7 +749,9 @@ export function AdminInvestors({
                 <button type="submit" className="kh-btn kh-btn-primary h-9 text-xs">
                   <Plus size={14} />
                   <span>
-                    {impliedLotShares > 0 ? `${fmtShares(impliedLotShares)} 份` : t('add')}
+                    {impliedLotShares > 0
+                      ? `${fmtShares(impliedLotShares)} ${tr(lang, '份', '份', 'sh')}`
+                      : t('add')}
                   </span>
                 </button>
               </form>
@@ -683,7 +774,7 @@ export function AdminInvestors({
                       <tr key={pos.productId} style={{ opacity: pos.isClosed ? 0.72 : 1 }}>
                         <td className="font-semibold">
                           <div className="flex items-center gap-2">
-                            <span>{pos.productName}</span>
+                            <span>{localizeProductName(pos.productName, lang)}</span>
                             {pos.status === 'closed' && (
                               <span className="kh-status-dot text-[var(--down)]">
                                 {t('statusClosed')}
@@ -740,8 +831,10 @@ export function AdminInvestors({
                             <tr key={lot.id}>
                               <td className="num text-xs">{lot.date}</td>
                               <td className="text-xs">
-                                {data.products.find((p) => p.id === lot.productId)?.name ||
-                                  lot.productId}
+                                {(() => {
+                                  const pr = data.products.find((p) => p.id === lot.productId);
+                                  return pr ? localizeProductName(pr.name, lang) : lot.productId;
+                                })()}
                               </td>
                               <td className="text-xs">
                                 {lot.type === 'subscribe' ? t('subscribe') : t('redeem')}
@@ -878,7 +971,7 @@ export function AdminInvestors({
                     min="0"
                     max="100"
                     className="kh-input h-9 w-28 text-xs num"
-                    placeholder="例如 12.00"
+                    placeholder={tr(lang, '例如 12.00', '例如 12.00', 'e.g. 12.00')}
                     value={
                       rateInput !== ''
                         ? rateInput
@@ -934,7 +1027,7 @@ export function AdminInvestors({
                     <input
                       type="text"
                       className="kh-input h-9 text-xs"
-                      placeholder="纪要标题"
+                      placeholder={tr(lang, '纪要标题', '紀要標題', 'Notice title')}
                       value={noticeTitle}
                       onChange={(e) => setNoticeTitle(e.target.value)}
                       required
@@ -944,7 +1037,7 @@ export function AdminInvestors({
                     <input
                       type="text"
                       className="kh-input h-9 text-xs flex-1"
-                      placeholder="纪要详情"
+                      placeholder={tr(lang, '纪要详情', '紀要詳情', 'Notice details')}
                       value={noticeDetail}
                       onChange={(e) => setNoticeDetail(e.target.value)}
                     />
@@ -1010,7 +1103,7 @@ export function AdminInvestors({
             <form onSubmit={handleSaveProfile} className="flex flex-col gap-3.5">
               <div>
                 <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                  姓名
+                  {t('nameOrAlias')}
                 </label>
                 <input
                   type="text"
@@ -1022,7 +1115,19 @@ export function AdminInvestors({
               </div>
               <div>
                 <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                  {modalMode === 'add' ? '登录与加密口令（至少 6 位）' : '重设登录与加密口令（留空保持原密码）'}
+                  {modalMode === 'add'
+                    ? tr(
+                        lang,
+                        '登录与加密口令（至少 6 位）',
+                        '登入與加密口令（至少 6 位）',
+                        'Login & Vault Password (min 6 chars)'
+                      )
+                    : tr(
+                        lang,
+                        '重设登录与加密口令（留空保持原密码）',
+                        '重設登入與加密口令（留空保持原密碼）',
+                        'Reset Login & Vault Password (blank to keep current)'
+                      )}
                 </label>
                 <input
                   type="password"
@@ -1035,16 +1140,59 @@ export function AdminInvestors({
               </div>
               <div>
                 <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                  登录别名（逗号分隔，可选）
+                  {tr(
+                    lang,
+                    '登录别名（逗号分隔，可选）',
+                    '登入別名（逗號分隔，可選）',
+                    'Login Aliases (comma-separated, optional)'
+                  )}
                 </label>
                 <input
                   type="text"
                   className="kh-input"
-                  placeholder="例如 zhangsan, zs"
+                  placeholder={tr(lang, '例如 zhangsan, zs', '例如 zhangsan, zs', 'e.g. alice, a01')}
                   value={formAliases}
                   onChange={(e) => setFormAliases(e.target.value)}
                 />
               </div>
+              {!(modalMode === 'edit' && selectedInvestor?.demo) && (
+                <div className="kh-subcard p-3 flex flex-col gap-2.5">
+                  <div>
+                    <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                      {t('investorRoleLabel')}
+                    </label>
+                    <select
+                      className="kh-input h-9 text-xs"
+                      value={formRole}
+                      onChange={(e) => {
+                        const next = e.target.value as InvestorRole;
+                        setFormRole(next);
+                        setFormPrincipalProtected(next === 'fixed_protected');
+                      }}
+                    >
+                      <option value="fixed_protected">{t('roleOptionProtected')}</option>
+                      <option value="self">{t('roleOptionSelf')}</option>
+                      <option value="aggregate">{t('roleOptionAggregate')}</option>
+                    </select>
+                  </div>
+                  <label className="flex items-start gap-2 cursor-pointer text-xs text-[var(--text-secondary)]">
+                    <input
+                      type="checkbox"
+                      className="mt-0.5 accent-[var(--brand)]"
+                      checked={formPrincipalProtected}
+                      onChange={(e) => setFormPrincipalProtected(e.target.checked)}
+                    />
+                    <span>
+                      <span className="font-semibold text-[var(--text-primary)]">
+                        {t('principalProtectedLabel')}
+                      </span>
+                      <span className="block text-[0.7rem] text-[var(--text-tertiary)] mt-0.5">
+                        {t('principalProtectedHint')}
+                      </span>
+                    </span>
+                  </label>
+                </div>
+              )}
               <div>
                 <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
                   {t('joinedAt')}

@@ -8,6 +8,7 @@ import {
 } from '../core/finance';
 import type { ProductV2, ProfitRecord } from '../core/schema';
 import type { I18nKey, Lang } from '../i18n/dict';
+import { localizePlatformName, localizeProductName, tr } from '../i18n/localize';
 
 interface StrategyTransitionFlowProps {
   products: ProductV2[];
@@ -107,7 +108,8 @@ export function StrategyTransitionFlow({
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <div className="flex items-center gap-2.5 min-w-0">
                           <span className="text-[0.88rem] font-bold text-[var(--text-primary)]">
-                            {item.product.platform} · {item.product.name}
+                            {localizePlatformName(item.product.platform, lang)} ·{' '}
+                            {localizeProductName(item.product.name, lang)}
                           </span>
                           <span
                             className="kh-status-dot"
@@ -119,7 +121,12 @@ export function StrategyTransitionFlow({
                         <span className="num text-[0.72rem] text-[var(--text-tertiary)]">
                           {isClosed
                             ? `${t('closedDateLabel')} ${item.product.closedAt || item.tr.date}`
-                            : `${item.tr.tranches.length} 笔转出`}
+                            : tr(
+                                lang,
+                                `${item.tr.tranches.length} 笔转出`,
+                                `${item.tr.tranches.length} 筆轉出`,
+                                `${item.tr.tranches.length} tranches`
+                              )}
                         </span>
                       </div>
 
@@ -201,7 +208,8 @@ export function StrategyTransitionFlow({
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="text-[0.92rem] font-bold text-[var(--text-primary)]">
-                      {targetProd.platform} · {targetProd.name}
+                      {localizePlatformName(targetProd.platform, lang)} ·{' '}
+                      {localizeProductName(targetProd.name, lang)}
                     </span>
                     <span className="kh-status-dot text-[var(--up)]">
                       {t('rotationTargetBadge')}
@@ -210,8 +218,18 @@ export function StrategyTransitionFlow({
 
                   <p className="mt-2.5 text-xs leading-relaxed text-[var(--text-secondary)]">
                     {posMap
-                      ? `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}，开启宽基期货新策略配置。`
-                      : `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}（占净投入 ${shareOfTarget.toFixed(1)}%），承接原基金与股票仓位资金。`}
+                      ? tr(
+                          lang,
+                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}，开启宽基期货新策略配置。`,
+                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}，開啟寬基期貨新策略配置。`,
+                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}, deploying capital into the index futures mandate.`
+                        )
+                      : tr(
+                          lang,
+                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}（占净投入 ${shareOfTarget.toFixed(1)}%），承接原基金与股票仓位资金。`,
+                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}（占淨投入 ${shareOfTarget.toFixed(1)}%），承接原基金與股票倉位資金。`,
+                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)} (${shareOfTarget.toFixed(1)}% of net capital), consolidating capital from prior fund and equity sleeves.`
+                        )}
                   </p>
                 </div>
 

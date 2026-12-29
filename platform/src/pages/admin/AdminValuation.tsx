@@ -11,15 +11,23 @@ import {
 import { parseFuturesAiExcel, type ParsedFuturesWorkbook } from '../../core/excelFutures';
 import { generateUniqueId } from '../../core/storage';
 import type { PlatformDataV2 } from '../../core/schema';
-import type { I18nKey } from '../../i18n/dict';
+import type { I18nKey, Lang } from '../../i18n/dict';
+import {
+  localizePhaseLabel,
+  localizePhaseShortLabel,
+  localizePlatformName,
+  localizeProductName,
+  tr,
+} from '../../i18n/localize';
 
 interface AdminValuationProps {
   data: PlatformDataV2;
   onUpdateData: (updater: (prev: PlatformDataV2) => PlatformDataV2, message?: string) => void;
+  lang?: Lang;
   t: (key: I18nKey) => string;
 }
 
-export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
+export function AdminValuation({ data, onUpdateData, lang = 'zh', t }: AdminValuationProps) {
   const [tab, setTab] = useState<'batch' | 'profit' | 'benchmarks'>('batch');
   const realProducts = useMemo(() => visibleRealProducts(data.products), [data.products]);
 
@@ -38,9 +46,15 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
     [realProducts]
   );
   const [profitProdId, setProfitProdId] = useState<string>(riskProducts[0]?.id || '');
+  const [profitPhaseId, setProfitPhaseId] = useState<string>('');
   const [profitDate, setProfitDate] = useState(todayIso());
   const [profitAmount, setProfitAmount] = useState('');
   const [profitNote, setProfitNote] = useState('');
+
+  const selectedProfitProduct = useMemo(
+    () => riskProducts.find((p) => p.id === profitProdId) || null,
+    [riskProducts, profitProdId]
+  );
 
   // 基准指数表单
   const [benchKey, setBenchKey] = useState<'csi1000' | 'cta' | 'citicComposite' | 'zhongtaiComposite'>('csi1000');
@@ -83,9 +97,16 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
           products: nextProducts,
           benchmarks: nextBenchmarks,
         };
-      }, `已同步 ${results.map((r) => `${r.product.platform}·${r.product.name}(${r.product.valueHistory.length}日)`).join('、')}`);
+      }, tr(
+        lang,
+        `已同步 ${results.map((r) => `${r.product.platform}·${r.product.name}(${r.product.valueHistory.length}日)`).join('、')}`,
+        `已同步 ${results.map((r) => `${r.product.platform}·${r.product.name}(${r.product.valueHistory.length}日)`).join('、')}`,
+        `Synced ${results.map((r) => `${localizePlatformName(r.product.platform, lang)} (${r.product.valueHistory.length}d)`).join(', ')}`
+      ));
     } catch (err) {
-      alert(`同步期货 Excel 失败：${err instanceof Error ? err.message : String(err)}`);
+      alert(
+        `${tr(lang, '同步期货 Excel 失败：', '同步期貨 Excel 失敗：', 'Failed to sync Futures Excel: ')}${err instanceof Error ? err.message : String(err)}`
+      );
     } finally {
       e.target.value = '';
     }
@@ -126,7 +147,12 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
       });
       const nextSnapshot = batchDate > prev.snapshotDate ? batchDate : prev.snapshotDate;
       return { ...prev, snapshotDate: nextSnapshot, products: nextProducts };
-    }, `已批量更新 ${updates.length} 个产品 ${batchDate} 的估值`);
+    }, tr(
+      lang,
+      `已批量更新 ${updates.length} 个产品 ${batchDate} 的估值`,
+      `已批次更新 ${updates.length} 個產品 ${batchDate} 的估值`,
+      `Updated ${updates.length} product valuations for ${batchDate}`
+    ));
     setBatchValues({});
   };
 
@@ -154,13 +180,28 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
             : p
         ),
       }),
-      `已修改 ${inspectedProduct.name} ${date} 估值`
+      tr(
+        lang,
+        `已修改 ${inspectedProduct.name} ${date} 估值`,
+        `已修改 ${inspectedProduct.name} ${date} 估值`,
+        `Updated ${localizeProductName(inspectedProduct.name, lang)} valuation on ${date}`
+      )
     );
     setEditingDate(null);
   };
 
   const handleDeleteHistoryPoint = (date: string) => {
-    if (!inspectedProduct || !confirm(`确定删除 ${inspectedProduct.name} 在 ${date} 的估值记录吗？`)) {
+    if (
+      !inspectedProduct ||
+      !confirm(
+        tr(
+          lang,
+          `确定删除 ${inspectedProduct.name} 在 ${date} 的估值记录吗？`,
+          `確定刪除 ${inspectedProduct.name} 在 ${date} 的估值紀錄嗎？`,
+          `Delete valuation for ${localizeProductName(inspectedProduct.name, lang)} on ${date}?`
+        )
+      )
+    ) {
       return;
     }
     onUpdateData(
@@ -172,7 +213,7 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
             : p
         ),
       }),
-      `已删除 ${date} 估值记录`
+      tr(lang, `已删除 ${date} 估值记录`, `已刪除 ${date} 估值紀錄`, `Deleted valuation on ${date}`)
     );
   };
 
@@ -191,23 +232,29 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
             date: profitDate,
             amount: amt,
             note: profitNote.trim(),
+            ...(profitPhaseId ? { phaseId: profitPhaseId } : {}),
           },
         ],
       }),
-      '已保存利润提取记录'
+      tr(lang, '已保存利润提取记录', '已儲存利潤提取紀錄', 'Profit extraction recorded')
     );
     setProfitAmount('');
     setProfitNote('');
   };
 
   const handleDeleteProfit = (id: string) => {
-    if (!confirm('确认删除该笔利润提取记录？')) return;
+    if (
+      !confirm(
+        tr(lang, '确认删除该笔利润提取记录？', '確認刪除該筆利潤提取紀錄？', 'Delete this profit extraction record?')
+      )
+    )
+      return;
     onUpdateData(
       (prev) => ({
         ...prev,
         profitRecords: prev.profitRecords.filter((r) => r.id !== id),
       }),
-      '已删除利润提取记录'
+      tr(lang, '已删除利润提取记录', '已刪除利潤提取紀錄', 'Profit extraction deleted')
     );
   };
 
@@ -228,9 +275,27 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
           benchmarks: { ...prev.benchmarks, [benchKey]: nextList },
         };
       },
-      `已更新基准 ${benchKey.toUpperCase()} (${benchDate})`
+      tr(
+        lang,
+        `已更新基准 ${benchKey.toUpperCase()} (${benchDate})`,
+        `已更新基準 ${benchKey.toUpperCase()} (${benchDate})`,
+        `Updated benchmark ${benchKey.toUpperCase()} (${benchDate})`
+      )
     );
     setBenchVal('');
+  };
+
+  const benchMetaMap: Record<typeof benchKey, { label: string; detail?: string }> = {
+    csi1000: { label: t('benchmarkCsi1000') },
+    cta: { label: t('benchmarkCta') },
+    citicComposite: {
+      label: t('benchmarkCiticComposite'),
+      detail: t('benchmarkCiticCompositeDetail'),
+    },
+    zhongtaiComposite: {
+      label: t('benchmarkZhongtaiComposite'),
+      detail: t('benchmarkZhongtaiCompositeDetail'),
+    },
   };
 
   const totalProfit = data.profitRecords.reduce((s, r) => s + r.amount, 0);
@@ -291,7 +356,12 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
                   {t('batchValuationTab')}
                 </h2>
                 <p className="text-xs text-[var(--text-secondary)] mt-0.5">
-                  选定日期后一次性录入多个产品市值，实时校验涨跌幅与预计单位净值，留空项不会覆盖
+                  {tr(
+                    lang,
+                    '选定日期后一次性录入多个产品市值，实时校验涨跌幅与预计单位净值，留空项不会覆盖',
+                    '選定日期後一次性錄入多個產品市值，即時校驗漲跌幅與預計單位淨值，留空項不會覆蓋',
+                    'Enter market values for multiple products on a target date; blank fields are left untouched.'
+                  )}
                 </p>
               </div>
               <div className="flex items-center gap-2">
@@ -335,7 +405,7 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
                       <tr key={p.id} style={{ opacity: pa.isClosed ? 0.65 : 1 }}>
                         <td>
                           <div className="flex items-center gap-1.5">
-                            <span className="font-semibold">{p.name}</span>
+                            <span className="font-semibold">{localizeProductName(p.name, lang)}</span>
                             {pa.isClosed && (
                               <span
                                 className="kh-squircle rounded-[6px] px-1.5 py-0.5 text-[0.65rem] font-semibold"
@@ -353,7 +423,9 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
                               </span>
                             )}
                           </div>
-                          <div className="text-xs text-[var(--text-tertiary)]">{p.platform}</div>
+                          <div className="text-xs text-[var(--text-tertiary)]">
+                            {localizePlatformName(p.platform, lang)}
+                          </div>
                         </td>
                         <td className="num text-right">
                           <div>{fmtCurrency(pa.latestValue)}</div>
@@ -364,7 +436,12 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
                         <td className="text-right">
                           {pa.isClosed ? (
                             <span className="text-xs text-[var(--text-tertiary)]">
-                              已清盘归档（如需修订请在下方历史表中编辑）
+                              {tr(
+                                lang,
+                                '已清盘归档（如需修订请在下方历史表中编辑）',
+                                '已清盤歸檔（如需修訂請在下方歷史表中編輯）',
+                                'Liquidated (edit historical rows below if needed)'
+                              )}
                             </span>
                           ) : (
                             <input
@@ -427,7 +504,8 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
               >
                 {realProducts.map((p) => (
                   <option key={p.id} value={p.id}>
-                    {p.name} ({p.platform}) · {p.valueHistory.length} 条
+                    {localizeProductName(p.name, lang)} ({localizePlatformName(p.platform, lang)}) ·{' '}
+                    {p.valueHistory.length} {tr(lang, '条', '條', 'pts')}
                   </option>
                 ))}
               </select>
@@ -528,7 +606,12 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
                 {t('profitExtractionTab')}
               </h2>
               <p className="text-xs text-[var(--text-secondary)] mt-0.5">
-                记录从策略账户提取的已实现利润，系统会自动计入产品累计净值与历史利润瀑布
+                {tr(
+                  lang,
+                  '记录从策略账户提取的已实现利润，系统会自动计入产品累计净值与历史利润瀑布',
+                  '紀錄從策略帳戶提取的已實現利潤，系統會自動計入產品累計淨值與歷史利潤瀑布',
+                  'Log realized profit extractions; automatically reflected in cumulative NAV and the profit waterfall.'
+                )}
               </p>
             </div>
             <div>
@@ -538,16 +621,38 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
               <select
                 className="kh-input"
                 value={profitProdId}
-                onChange={(e) => setProfitProdId(e.target.value)}
+                onChange={(e) => {
+                  setProfitProdId(e.target.value);
+                  setProfitPhaseId('');
+                }}
                 required
               >
                 {riskProducts.map((p) => (
                   <option key={p.id} value={p.id}>
-                    {p.name} ({p.platform})
+                    {localizeProductName(p.name, lang)} ({localizePlatformName(p.platform, lang)})
                   </option>
                 ))}
               </select>
             </div>
+            {selectedProfitProduct && selectedProfitProduct.phases.length > 0 && (
+              <div>
+                <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
+                  {t('boundPhaseLabel')}
+                </label>
+                <select
+                  className="kh-input"
+                  value={profitPhaseId}
+                  onChange={(e) => setProfitPhaseId(e.target.value)}
+                >
+                  <option value="">{t('autoMatchPhase')}</option>
+                  {selectedProfitProduct.phases.map((ph) => (
+                    <option key={ph.id} value={ph.id}>
+                      {localizePhaseLabel(ph, lang)}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
             <div className="grid grid-cols-2 gap-3">
               <div>
                 <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
@@ -598,45 +703,65 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
                 {t('extractedProfit')}: <span className="num text-[var(--up)]">{fmtCurrency(totalProfit)}</span>
               </h3>
               <span className="num text-xs text-[var(--text-tertiary)]">
-                {data.profitRecords.length} 条
+                {data.profitRecords.length} {tr(lang, '条', '條', 'entries')}
               </span>
             </div>
-            <table className="kh-table">
-              <thead>
-                <tr>
-                  <th>{t('date')}</th>
-                  <th>{t('productName')}</th>
-                  <th className="text-right">{t('amount')}</th>
-                  <th>{t('note')}</th>
-                  <th />
-                </tr>
-              </thead>
-              <tbody>
-                {[...data.profitRecords]
-                  .sort((a, b) => b.date.localeCompare(a.date))
-                  .map((r) => (
-                    <tr key={r.id}>
-                      <td className="num text-xs">{r.date}</td>
-                      <td className="text-xs font-semibold">
-                        {data.products.find((p) => p.id === r.productId)?.name || r.productId}
-                      </td>
-                      <td className="num text-right text-xs font-semibold text-[var(--up)]">
-                        +{fmtCurrency(r.amount)}
-                      </td>
-                      <td className="text-xs text-[var(--text-secondary)]">{r.note || '-'}</td>
-                      <td className="text-right">
-                        <button
-                          type="button"
-                          onClick={() => handleDeleteProfit(r.id)}
-                          className="text-xs text-[var(--down)] bg-transparent border-0 cursor-pointer"
-                        >
-                          {t('delete')}
-                        </button>
-                      </td>
-                    </tr>
-                  ))}
-              </tbody>
-            </table>
+            <div className="overflow-x-auto">
+              <table className="kh-table">
+                <thead>
+                  <tr>
+                    <th>{t('date')}</th>
+                    <th>{t('productName')}</th>
+                    <th>{t('phaseColumnLabel')}</th>
+                    <th className="text-right">{t('amount')}</th>
+                    <th>{t('note')}</th>
+                    <th />
+                  </tr>
+                </thead>
+                <tbody>
+                  {[...data.profitRecords]
+                    .sort((a, b) => b.date.localeCompare(a.date))
+                    .map((r) => {
+                      const prod = data.products.find((p) => p.id === r.productId);
+                      const ph = prod?.phases.find((item) => item.id === r.phaseId);
+                      return (
+                        <tr key={r.id}>
+                          <td className="num text-xs">{r.date}</td>
+                          <td className="text-xs font-semibold">
+                            {prod ? localizeProductName(prod.name, lang) : r.productId}
+                          </td>
+                          <td className="text-xs text-[var(--text-secondary)]">
+                            {ph ? (
+                              <span className="rounded-[5px] bg-[var(--brand-soft)] px-1.5 py-0.5 text-[0.68rem] font-medium text-[var(--brand)]">
+                                {localizePhaseShortLabel(ph, lang)}
+                              </span>
+                            ) : r.phaseId ? (
+                              <span className="num text-[0.7rem]">{r.phaseId}</span>
+                            ) : (
+                              <span className="text-[var(--text-tertiary)]">
+                                {tr(lang, '自动', '自動', 'Auto')}
+                              </span>
+                            )}
+                          </td>
+                          <td className="num text-right text-xs font-semibold text-[var(--up)]">
+                            +{fmtCurrency(r.amount)}
+                          </td>
+                          <td className="text-xs text-[var(--text-secondary)]">{r.note || '-'}</td>
+                          <td className="text-right">
+                            <button
+                              type="button"
+                              onClick={() => handleDeleteProfit(r.id)}
+                              className="text-xs text-[var(--down)] bg-transparent border-0 cursor-pointer"
+                            >
+                              {t('delete')}
+                            </button>
+                          </td>
+                        </tr>
+                      );
+                    })}
+                </tbody>
+              </table>
+            </div>
           </section>
         </div>
       )}
@@ -649,7 +774,7 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
             </h2>
             <div>
               <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                基准序列
+                {tr(lang, '基准序列', '基準序列', 'Benchmark Series')}
               </label>
               <select
                 className="kh-input"
@@ -660,13 +785,20 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
                   )
                 }
               >
-                <option value="csi1000">{t('benchmarkCsi1000')} ({data.benchmarks.csi1000.length} 点)</option>
-                <option value="cta">{t('benchmarkCta')} ({data.benchmarks.cta.length} 点)</option>
-                <option value="citicComposite">
-                  {t('benchmarkCiticComposite')} ({data.benchmarks.citicComposite.length} 点)
+                <option value="csi1000">
+                  {t('benchmarkCsi1000')} ({data.benchmarks.csi1000.length}{' '}
+                  {tr(lang, '点', '點', 'pts')})
                 </option>
-                <option value="zhongtaiComposite">
-                  {t('benchmarkZhongtaiComposite')} ({data.benchmarks.zhongtaiComposite.length} 点)
+                <option value="cta">
+                  {t('benchmarkCta')} ({data.benchmarks.cta.length} {tr(lang, '点', '點', 'pts')})
+                </option>
+                <option value="citicComposite" title={t('benchmarkCiticCompositeDetail')}>
+                  {t('benchmarkCiticComposite')} ({data.benchmarks.citicComposite.length}{' '}
+                  {tr(lang, '点', '點', 'pts')})
+                </option>
+                <option value="zhongtaiComposite" title={t('benchmarkZhongtaiCompositeDetail')}>
+                  {t('benchmarkZhongtaiComposite')} ({data.benchmarks.zhongtaiComposite.length}{' '}
+                  {tr(lang, '点', '點', 'pts')})
                 </option>
               </select>
             </div>
@@ -685,7 +817,7 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
               </div>
               <div>
                 <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                  收盘点位 / 净值
+                  {tr(lang, '收盘点位 / 净值', '收盤點位 / 淨值', 'Close / NAV')}
                 </label>
                 <input
                   type="number"
@@ -699,20 +831,36 @@ export function AdminValuation({ data, onUpdateData, t }: AdminValuationProps) {
             </div>
             <button type="submit" className="kh-btn kh-btn-primary">
               <Plus size={15} />
-              <span>录入 / 更新点位</span>
+              <span>{tr(lang, '录入 / 更新点位', '錄入 / 更新點位', 'Record / Update Point')}</span>
             </button>
           </form>
 
           <section className="kh-card p-5">
-            <h3 className="mb-3 text-sm font-bold text-[var(--text-primary)]">
-              最近 20 条记录 ({benchKey === 'csi1000' ? t('benchmarkCsi1000') : t('benchmarkCta')})
+            <h3 className="mb-3 text-sm font-bold text-[var(--text-primary)] flex flex-wrap items-center gap-1.5">
+              <span>{tr(lang, '最近 20 条记录', '最近 20 條紀錄', 'Latest 20 Points')}</span>
+              <span>(</span>
+              {benchMetaMap[benchKey].detail ? (
+                <span
+                  className="kh-hover-tip"
+                  tabIndex={0}
+                  title={benchMetaMap[benchKey].detail}
+                >
+                  {benchMetaMap[benchKey].label}
+                  <span className="kh-hover-tip-card">{benchMetaMap[benchKey].detail}</span>
+                </span>
+              ) : (
+                <span>{benchMetaMap[benchKey].label}</span>
+              )}
+              <span>)</span>
             </h3>
             <div className="max-h-[300px] overflow-y-auto">
               <table className="kh-table">
                 <thead>
                   <tr>
                     <th>{t('date')}</th>
-                    <th className="text-right">点位 / 净值</th>
+                    <th className="text-right">
+                      {tr(lang, '点位 / 净值', '點位 / 淨值', 'Level / NAV')}
+                    </th>
                   </tr>
                 </thead>
                 <tbody>

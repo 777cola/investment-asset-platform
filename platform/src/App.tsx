@@ -49,8 +49,15 @@ type AdminTab =
   | 'vault';
 
 function readInitialLang(): Lang {
-  // 繁体中文与英文版本目前处于开发中，默认统一展示简体中文
-  localStorage.setItem('cj-lang', 'zh');
+  const urlLang = new URLSearchParams(window.location.search).get('lang');
+  if (urlLang === 'zh' || urlLang === 'zh-hant' || urlLang === 'en' || urlLang === 'hant') {
+    const normalized: Lang = urlLang === 'hant' ? 'zh-hant' : urlLang;
+    localStorage.setItem('cj-lang', normalized);
+    return normalized;
+  }
+  const saved = localStorage.getItem('cj-lang');
+  if (saved === 'hant') return 'zh-hant';
+  if (saved === 'zh' || saved === 'zh-hant' || saved === 'en') return saved;
   return 'zh';
 }
 
@@ -109,12 +116,21 @@ export function App() {
     return () => window.clearTimeout(timer);
   }, [flash]);
 
-  // 同步文档标题与 lang 属性
+  // 同步文档标题、lang 属性与 URL 查询参数（防止带 ?lang=zh 刷新时覆盖用户刚切换的语言）
   useEffect(() => {
     document.title = t('platformTitle');
     document.documentElement.lang =
       lang === 'zh-hant' ? 'zh-TW' : lang === 'en' ? 'en' : 'zh-CN';
     localStorage.setItem('cj-lang', lang);
+    try {
+      const url = new URL(window.location.href);
+      if (url.searchParams.has('lang') && url.searchParams.get('lang') !== lang) {
+        url.searchParams.set('lang', lang);
+        window.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+      }
+    } catch {
+      // ignore non-standard URLs
+    }
   }, [lang, t]);
 
   // 同步深浅色主题
@@ -202,8 +218,8 @@ export function App() {
       } catch (err) {
         const msg =
           err instanceof Error && err.message
-            ? `登录校验失败：${err.message}`
-            : '登录校验异常，请刷新页面或使用 HTTPS 访问后重试';
+            ? `${t('loginVerifyError')} (${err.message})`
+            : t('loginVerifyError');
         setLoginError(msg);
         showFlash(msg, 'error');
       } finally {
@@ -240,8 +256,8 @@ export function App() {
     } catch (err) {
       const msg =
         err instanceof Error && err.message
-          ? `进入演示账户失败：${err.message}`
-          : '进入演示账户失败，请稍后重试';
+          ? `${t('demoEnterError')} (${err.message})`
+          : t('demoEnterError');
       setLoginError(msg);
       showFlash(msg, 'error');
     } finally {
@@ -334,8 +350,8 @@ export function App() {
     clearAdminDraft();
     setUnsavedDraft(false);
     handleLogout();
-    showFlash('本地草稿已清除，请重新登录加载远端数据', 'info');
-  }, [handleLogout, showFlash]);
+    showFlash(t('draftClearedNotice'), 'info');
+  }, [handleLogout, showFlash, t]);
 
   const [securityBannerDismissed, setSecurityBannerDismissed] = useState(false);
 
@@ -394,9 +410,9 @@ export function App() {
 
   const handleWipNotice = useCallback(
     (featureLabel: string) => {
-      showFlash(`${featureLabel}正在开发中，敬请期待`, 'info');
+      showFlash(t('wipFeatureToast', { feature: featureLabel }), 'info');
     },
-    [showFlash]
+    [showFlash, t]
   );
 
   return (
@@ -419,7 +435,7 @@ export function App() {
     >
       {!session && restoringSession && (
         <div className="flex min-h-[240px] items-center justify-center text-xs text-[var(--text-tertiary)]">
-          正在同步最新账户数据...
+          {t('syncingSession')}
         </div>
       )}
 
@@ -525,6 +541,7 @@ export function App() {
             <AdminValuation
               data={adminData}
               onUpdateData={handleUpdateAdminData}
+              lang={lang}
               t={t}
             />
           )}
@@ -542,6 +559,7 @@ export function App() {
               onUpdateData={handleUpdateAdminData}
               hasUnsavedDraft={unsavedDraft}
               onDiscardDraft={handleDiscardDraft}
+              lang={lang}
               t={t}
             />
           )}

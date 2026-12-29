@@ -188,7 +188,8 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 176px;
+  min-width: 184px;
+  width: auto;
   height: 38px;
   padding: 3px;
   gap: 2px;
@@ -277,7 +278,8 @@ body {
 
 @media (max-width: 640px) {
   .lang-switch {
-    width: 148px;
+    min-width: 156px;
+    width: auto;
     height: 34px;
     padding: 2px;
     border-radius: 11px;
@@ -586,6 +588,55 @@ body {
     width: 10px;
     height: 1px;
     background: var(--border-strong);
+  }
+
+  /* 基准等指标名称的轻量悬停说明浮层（同心连续曲率圆角） */
+  .kh-hover-tip {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    cursor: help;
+    border-bottom: 1px dotted var(--border-strong);
+    outline: none;
+  }
+
+  .kh-hover-tip:hover,
+  .kh-hover-tip:focus-visible {
+    color: var(--text-primary);
+    border-bottom-color: var(--brand);
+  }
+
+  .kh-hover-tip-card {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 8px);
+    transform: translate(-50%, 4px);
+    z-index: 40;
+    min-width: max-content;
+    max-width: 300px;
+    padding: 7px 11px;
+    border-radius: 10px;
+    corner-shape: superellipse(1.25);
+    border: 1px solid var(--border-strong);
+    background: var(--surface-solid);
+    color: var(--text-primary);
+    font-size: 0.72rem;
+    font-weight: 500;
+    line-height: 1.45;
+    white-space: normal;
+    box-shadow: var(--shadow-md);
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity var(--t-fast), transform var(--t-fast), visibility var(--t-fast);
+  }
+
+  .kh-hover-tip:hover .kh-hover-tip-card,
+  .kh-hover-tip:focus-visible .kh-hover-tip-card {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
   }
 }
 

@@ -12,6 +12,7 @@ import {
   X,
 } from 'lucide-react';
 import { VERSION_CHANGELOG, type I18nKey, type Lang } from '../i18n/dict';
+import { localizeInvestorName } from '../i18n/localize';
 import type { ActiveSession } from '../core/storage';
 
 export interface NavItemDef {
@@ -82,10 +83,8 @@ export function Shell({
       </button>
       <button
         type="button"
-        className="lang is-wip"
-        aria-disabled="true"
-        title="繁体中文 · 开发中"
-        onClick={() => onWipNotice?.('繁体中文')}
+        className={`lang ${lang === 'zh-hant' ? 'active' : ''}`}
+        onClick={() => onChangeLang('zh-hant')}
       >
         <span>繁</span>
         <span className="full">
@@ -94,10 +93,8 @@ export function Shell({
       </button>
       <button
         type="button"
-        className="lang is-wip"
-        aria-disabled="true"
-        title="English · 开发中"
-        onClick={() => onWipNotice?.('英文版本')}
+        className={`lang ${lang === 'en' ? 'active' : ''}`}
+        onClick={() => onChangeLang('en')}
       >
         <span>EN</span>
         <span className="full">
@@ -305,7 +302,7 @@ export function Shell({
         <div className="kh-subcard p-3">
           <div className="flex items-center justify-between gap-2">
             <span className="truncate text-[0.82rem] font-bold text-[var(--text-primary)]">
-              {session?.displayName}
+              {session?.displayName ? localizeInvestorName(session.displayName, lang) : ''}
             </span>
             <span
               className="inline-flex items-center gap-1 rounded-[6px] px-1.5 py-0.5 text-[0.65rem] font-semibold shrink-0"

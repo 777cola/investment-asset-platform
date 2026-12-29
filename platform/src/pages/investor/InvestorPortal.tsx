@@ -35,6 +35,16 @@ import {
 } from '../../core/finance';
 import { resolveInvestorRole, type InvestorSliceV2 } from '../../core/schema';
 import type { I18nKey, Lang } from '../../i18n/dict';
+import {
+  localizeCommonNote,
+  localizeInvestorName,
+  localizePhaseLabel,
+  localizePhaseShortLabel,
+  localizePlatformName,
+  localizeProductName,
+  localizeShortPlatform,
+  tr,
+} from '../../i18n/localize';
 
 export type InvestorTab = 'overview' | 'positions' | 'interest' | 'notices';
 
@@ -133,12 +143,14 @@ export function InvestorPortal({
     const total = activeNonZero.reduce((sum, p) => sum + p.marketValue, 0);
     return activeNonZero.map((pos, idx) => ({
       id: pos.productId,
-      name: pos.platform ? `${pos.platform} · ${pos.productName}` : pos.productName,
+      name: pos.platform
+        ? `${localizePlatformName(pos.platform, lang)} · ${localizeProductName(pos.productName, lang)}`
+        : localizeProductName(pos.productName, lang),
       value: Math.round(pos.marketValue),
       pct: total > 0 ? (pos.marketValue / total) * 100 : 0,
       color: pal.series[idx % pal.series.length],
     }));
-  }, [analytics.activePositions, theme]);
+  }, [analytics.activePositions, lang, theme]);
 
   const allocationOption: EChartsCoreOption = useMemo(() => {
     const pal = getChartPalette(theme);
@@ -380,22 +392,29 @@ export function InvestorPortal({
                 <div className="flex items-center gap-2">
                   <span className="h-2 w-2 rounded-full bg-[var(--brand)]" />
                   <h2 className="kh-section-title">
-                    {t('positionsTableTitle')} · 当前新阶段主力
+                    {t('positionsTableTitle')} ·{' '}
+                    {tr(lang, '当前新阶段主力', '當前新階段主力', 'Active Core Stage')}
                   </h2>
                 </div>
                 <p className="kh-section-sub">
-                  在途账户与当期已落袋利润分列呈现，淡色小字标注当期及全周期加总（历史退出与前序阶段单列下方）
+                  {tr(
+                    lang,
+                    '在途账户与当期已落袋利润分列呈现，淡色小字标注当期及全周期加总（历史退出与前序阶段单列下方）',
+                    '在途帳戶與當期已落袋利潤分列呈現，淡色小字標註當期及全週期加總（歷史退出與前序階段單列下方）',
+                    'Active equity and realized stage profit displayed on separate branches with muted subtotals (archived strategies listed below).'
+                  )}
                 </p>
               </div>
               {runningPositions.length > 0 && (
                 <span className="num text-xs text-[var(--text-tertiary)]">
-                  在途估值{' '}
+                  {tr(lang, '在途估值', '在途估值', 'Active Val.')}{' '}
                   <strong className="text-[var(--text-primary)]">
                     {fmtCurrencyCompact(runningValTotal, lang)}
                   </strong>
                   {stageRetainedTotal > 0 && (
                     <span className="ml-2 text-[var(--up)]">
-                      · 当期落袋 +{fmtCurrencyCompact(stageRetainedTotal, lang)}
+                      · {tr(lang, '当期落袋', '當期落袋', 'Realized')} +
+                      {fmtCurrencyCompact(stageRetainedTotal, lang)}
                     </span>
                   )}
                 </span>
@@ -407,15 +426,20 @@ export function InvestorPortal({
                 {/* 桌面端列头 */}
                 <div className="hidden md:grid md:grid-cols-[minmax(175px,0.92fr)_2.4fr] border-b border-[var(--border)] bg-[var(--surface-2)] text-[0.7rem] font-semibold text-[var(--text-tertiary)]">
                   <div className="px-4 py-2.5 border-r border-[var(--border-subtle)]">
-                    策略 / 当前阶段
+                    {tr(lang, '策略 / 当前阶段', '策略 / 當前階段', 'Strategy / Current Phase')}
                   </div>
                   <div className="grid grid-cols-[88px_1fr_1fr_1.15fr] items-center gap-3 pl-6 pr-4 py-2.5">
-                    <span>分支口径</span>
+                    <span>{tr(lang, '分支口径', '分支口徑', 'Branch')}</span>
                     <span className="text-right">
-                      {isAggregate ? '当期投入' : t('costBasis')} / 明细
+                      {isAggregate ? tr(lang, '当期投入', '當期投入', 'Stage Cap') : t('costBasis')} /{' '}
+                      {tr(lang, '明细', '明細', 'Details')}
                     </span>
-                    <span className="text-right">当前估值 / 已落袋</span>
-                    <span className="text-right">变动 · 净值与回撤</span>
+                    <span className="text-right">
+                      {tr(lang, '当前估值 / 已落袋', '當前估值 / 已落袋', 'Valuation / Realized')}
+                    </span>
+                    <span className="text-right">
+                      {tr(lang, '变动 · 净值与回撤', '變動 · 淨值與回撤', 'Change · NAV & DD')}
+                    </span>
                   </div>
                 </div>
 
@@ -427,7 +451,9 @@ export function InvestorPortal({
                     const curNav = pa?.currentPhaseUnitNav ?? pos.latestUnitNav;
                     const curRet = pa?.currentPhaseReturn ?? pos.returnRate;
                     const curMdd = pa?.currentPhaseMaxDrawdown ?? 0;
-                    const phaseText = pa?.currentPhase?.label || pos.platform;
+                    const phaseText = pa?.currentPhase
+                      ? localizePhaseLabel(pa.currentPhase, lang)
+                      : localizePlatformName(pos.platform, lang);
                     const retained = bd?.currentRetained ?? 0;
                     const directDiff = pos.marketValue - costShown;
                     const directRet = costShown > 0 ? directDiff / costShown : curRet;
@@ -445,7 +471,8 @@ export function InvestorPortal({
                         <div className="flex flex-col justify-center gap-1 px-4 py-3.5 md:border-r md:border-[var(--border-subtle)] bg-[var(--surface-2)]/35">
                           <div className="flex flex-wrap items-center gap-2">
                             <span className="font-semibold text-[0.84rem] text-[var(--text-primary)] leading-snug">
-                              {pos.platform} · {pos.productName}
+                              {localizePlatformName(pos.platform, lang)} ·{' '}
+                              {localizeProductName(pos.productName, lang)}
                             </span>
                             <span className="kh-status-dot text-[var(--up)]">
                               {t('statusActive')}
@@ -467,29 +494,31 @@ export function InvestorPortal({
                                     <div className="flex items-center gap-1.5">
                                       <span className="h-1.5 w-1.5 rounded-full bg-[var(--brand)] shrink-0" />
                                       <span className="text-xs font-semibold text-[var(--text-primary)]">
-                                        账户在途
+                                        {tr(lang, '账户在途', '帳戶在途', 'Active')}
                                       </span>
                                     </div>
                                     <div className="num text-right">
                                       <div className="text-[0.65rem] text-[var(--text-tertiary)] md:hidden">
-                                        {isAggregate ? '当期投入' : t('costBasis')}
+                                        {isAggregate
+                                          ? tr(lang, '当期投入', '當期投入', 'Stage Cap')
+                                          : t('costBasis')}
                                       </div>
                                       <div className="text-[0.82rem] font-medium text-[var(--text-secondary)]">
                                         {fmtCurrency(costShown)}
                                       </div>
                                       <div className="text-[0.66rem] text-[var(--text-tertiary)]">
-                                        期初成本
+                                        {tr(lang, '期初成本', '期初成本', 'Cost Basis')}
                                       </div>
                                     </div>
                                     <div className="num text-right">
                                       <div className="text-[0.65rem] text-[var(--text-tertiary)] md:hidden">
-                                        当前估值
+                                        {tr(lang, '当前估值', '當前估值', 'Valuation')}
                                       </div>
                                       <div className="text-[0.86rem] font-bold text-[var(--text-primary)]">
                                         {fmtCurrency(pos.marketValue)}
                                       </div>
                                       <div className="text-[0.66rem] text-[var(--text-tertiary)]">
-                                        账户现值
+                                        {tr(lang, '账户现值', '帳戶現值', 'Live Equity')}
                                       </div>
                                     </div>
                                     <div className="num text-right">
@@ -503,7 +532,8 @@ export function InvestorPortal({
                                         {fmtCurrency(directDiff)} ({fmtSignedPct(directRet)})
                                       </div>
                                       <div className="text-[0.68rem] text-[var(--text-tertiary)]">
-                                        净值 {fmtNav(curNav)} · 回撤 -{fmtPct(curMdd)}
+                                        {tr(lang, '净值', '淨值', 'NAV')} {fmtNav(curNav)} ·{' '}
+                                        {tr(lang, '回撤', '回撤', 'DD')} -{fmtPct(curMdd)}
                                       </div>
                                     </div>
                                   </div>
@@ -515,11 +545,13 @@ export function InvestorPortal({
                                     <div className="flex items-center gap-1.5">
                                       <span className="h-1.5 w-1.5 rounded-full bg-[var(--up)] shrink-0" />
                                       <span className="text-xs font-semibold text-[var(--up)]">
-                                        当期已落袋
+                                        {tr(lang, '当期已落袋', '當期已落袋', 'Realized')}
                                       </span>
                                     </div>
                                     <div className="num text-right text-[0.72rem] text-[var(--text-tertiary)]">
-                                      提取 {fmtCurrencyCompact(bd.currentExtracted, lang)} · 分成 -
+                                      {tr(lang, '提取', '提取', 'Extracted')}{' '}
+                                      {fmtCurrencyCompact(bd.currentExtracted, lang)} ·{' '}
+                                      {tr(lang, '分成', '分成', 'Split')} -
                                       {fmtCurrencyCompact(bd.currentCommission, lang)}
                                     </div>
                                     <div className="num text-right">
@@ -527,11 +559,16 @@ export function InvestorPortal({
                                         +{fmtCurrency(retained)}
                                       </div>
                                       <div className="text-[0.66rem] text-[var(--text-tertiary)]">
-                                        已实现净留存
+                                        {tr(lang, '已实现净留存', '已實現淨留存', 'Net Realized')}
                                       </div>
                                     </div>
                                     <div className="text-[0.68rem] text-[var(--text-tertiary)] text-right">
-                                      归属本阶段 · 不计入在途现值
+                                      {tr(
+                                        lang,
+                                        '归属本阶段 · 不计入在途现值',
+                                        '歸屬本階段 · 不計入在途現值',
+                                        'Current stage · Excl. from live equity'
+                                      )}
                                     </div>
                                   </div>
                                 </div>
@@ -541,14 +578,15 @@ export function InvestorPortal({
                               <div className="border-t border-[var(--border-subtle)] bg-[var(--surface-2)]/55 px-4 py-2 text-[0.7rem] leading-relaxed text-[var(--text-tertiary)] flex flex-col gap-0.5">
                                 <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
                                   <span>
-                                    当期加总：账户 {fmtCurrency(pos.marketValue)} + 已落袋{' '}
-                                    {fmtCurrency(retained)} ={' '}
+                                    {tr(lang, '当期加总：账户', '當期加總：帳戶', 'Stage Total: Account')}{' '}
+                                    {fmtCurrency(pos.marketValue)} +{' '}
+                                    {tr(lang, '已落袋', '已落袋', 'Realized')} {fmtCurrency(retained)} ={' '}
                                     <span className="num font-medium text-[var(--text-secondary)]">
                                       {fmtCurrency(combinedVal)}
                                     </span>
                                   </span>
                                   <span className="num">
-                                    当期净盈亏{' '}
+                                    {tr(lang, '当期净盈亏', '當期淨盈虧', 'Stage Net P&L')}{' '}
                                     <span
                                       className="font-medium"
                                       style={{
@@ -564,15 +602,18 @@ export function InvestorPortal({
                                 {bd.hasPriorPhaseHistory && (
                                   <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 opacity-80">
                                     <span>
-                                      全周期加总（含前序 {fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}
-                                      阶段及中途分红）：账户 {fmtCurrency(pos.marketValue)} + 累计净分红{' '}
-                                      {fmtCurrency(bd.allCycleRetained)} ={' '}
+                                      {tr(
+                                        lang,
+                                        `全周期加总（含前序 ${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)} 阶段及中途分红）：账户 ${fmtCurrency(pos.marketValue)} + 累计净分红 ${fmtCurrency(bd.allCycleRetained)} = `,
+                                        `全週期加總（含前序 ${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)} 階段及中途分紅）：帳戶 ${fmtCurrency(pos.marketValue)} + 累計淨分紅 ${fmtCurrency(bd.allCycleRetained)} = `,
+                                        `Full Cycle (incl. prior ${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)} & distributions): Account ${fmtCurrency(pos.marketValue)} + Realized ${fmtCurrency(bd.allCycleRetained)} = `
+                                      )}
                                       <span className="num font-medium text-[var(--text-secondary)]">
                                         {fmtCurrency(bd.allCycleTotalValue)}
                                       </span>
                                     </span>
                                     <span className="num">
-                                      全周期净盈亏{' '}
+                                      {tr(lang, '全周期净盈亏', '全週期淨盈虧', 'Full-Cycle P&L')}{' '}
                                       <span
                                         style={{
                                           color:
@@ -594,12 +635,14 @@ export function InvestorPortal({
                               <div className="flex items-center gap-1.5">
                                 <span className="h-1.5 w-1.5 rounded-full bg-[var(--brand)] shrink-0" />
                                 <span className="text-xs font-semibold text-[var(--text-primary)]">
-                                  账户在途
+                                  {tr(lang, '账户在途', '帳戶在途', 'Active')}
                                 </span>
                               </div>
                               <div className="num text-right">
                                 <div className="text-[0.65rem] text-[var(--text-tertiary)] md:hidden">
-                                  {isAggregate ? '当期投入' : t('costBasis')}
+                                  {isAggregate
+                                    ? tr(lang, '当期投入', '當期投入', 'Stage Cap')
+                                    : t('costBasis')}
                                 </div>
                                 <div className="text-[0.82rem] font-medium text-[var(--text-secondary)]">
                                   {fmtCurrency(costShown)}
@@ -607,7 +650,7 @@ export function InvestorPortal({
                               </div>
                               <div className="num text-right">
                                 <div className="text-[0.65rem] text-[var(--text-tertiary)] md:hidden">
-                                  当前估值
+                                  {tr(lang, '当前估值', '當前估值', 'Valuation')}
                                 </div>
                                 <div className="text-[0.86rem] font-bold text-[var(--text-primary)]">
                                   {fmtCurrency(pos.marketValue)}
@@ -624,11 +667,11 @@ export function InvestorPortal({
                                   {fmtCurrency(directDiff)} ({fmtSignedPct(directRet)})
                                 </div>
                                 <div className="text-[0.68rem] text-[var(--text-tertiary)]">
-                                  净值 {fmtNav(curNav)}
+                                  {tr(lang, '净值', '淨值', 'NAV')} {fmtNav(curNav)}
                                   {pa?.currentPhaseDrawdownIsNotional
-                                    ? ` (${fmtSignedPct(curRet)} 名义)`
+                                    ? ` (${fmtSignedPct(curRet)} ${t('nominalTag')})`
                                     : ''}{' '}
-                                  · 回撤 -{fmtPct(curMdd)}
+                                  · {tr(lang, '回撤', '回撤', 'DD')} -{fmtPct(curMdd)}
                                 </div>
                               </div>
                             </div>
@@ -642,36 +685,43 @@ export function InvestorPortal({
                 {/* 当前阶段主力合计底栏 */}
                 <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 border-t border-[var(--border)] bg-[var(--surface-2)] px-4 py-2.5 text-xs">
                   <span className="font-semibold text-[var(--text-secondary)]">
-                    当前阶段主力合计（股票与基金当期投入 ¥0）
+                    {tr(
+                      lang,
+                      '当前阶段主力合计（股票与基金当期投入 ¥0）',
+                      '當前階段主力合計（股票與基金當期投入 ¥0）',
+                      'Active Core Stage Total (Equities & Funds ¥0)'
+                    )}
                   </span>
                   <div className="num flex flex-wrap items-center gap-x-4 gap-y-1">
                     <span className="text-[var(--text-tertiary)]">
-                      当期投入{' '}
+                      {tr(lang, '当期投入', '當期投入', 'Capital')}{' '}
                       <strong className="text-[var(--text-primary)]">
                         {fmtCurrency(stageCostBase)}
                       </strong>
                     </span>
                     <span className="text-[var(--text-tertiary)]">
-                      在途估值{' '}
+                      {tr(lang, '在途估值', '在途估值', 'Active Val.')}{' '}
                       <strong className="text-[var(--text-primary)]">
                         {fmtCurrency(runningValTotal)}
                       </strong>
                     </span>
                     {stageRetainedTotal > 0 && (
                       <span className="text-[var(--up)] font-semibold">
-                        已落袋 +{fmtCurrency(stageRetainedTotal)}
+                        {tr(lang, '已落袋', '已落袋', 'Realized')} +{fmtCurrency(stageRetainedTotal)}
                       </span>
                     )}
                     <span
                       className="font-bold"
                       style={{ color: stageTotalPnl >= 0 ? 'var(--up)' : 'var(--down)' }}
                     >
-                      当期盈亏 {stageTotalPnl >= 0 ? '+' : ''}
+                      {tr(lang, '当期盈亏', '當期盈虧', 'Stage P&L')}{' '}
+                      {stageTotalPnl >= 0 ? '+' : ''}
                       {fmtCurrency(stageTotalPnl)} ({fmtSignedPct(stageTotalRet)})
                     </span>
                     {archivedTailTotal > 0 && (
                       <span className="text-[0.7rem] text-[var(--text-tertiary)]">
-                        另含尾仓 {fmtCurrency(archivedTailTotal)}
+                        {tr(lang, '另含尾仓', '另含尾倉', '+ Residual Tail')}{' '}
+                        {fmtCurrency(archivedTailTotal)}
                       </span>
                     )}
                   </div>
@@ -691,11 +741,22 @@ export function InvestorPortal({
                 <div className="flex items-center gap-2">
                   <span className="h-1.5 w-1.5 rounded-full bg-[var(--text-tertiary)]" />
                   <span className="text-xs font-bold text-[var(--text-secondary)]">
-                    {t('closedArchiveTitle')}（历史策略与前序阶段 · 当期投入 ¥0）
+                    {t('closedArchiveTitle')}
+                    {tr(
+                      lang,
+                      '（历史策略与前序阶段 · 当期投入 ¥0）',
+                      '（歷史策略與前序階段 · 當期投入 ¥0）',
+                      ' (Historical & Prior Phases · Current Stage ¥0)'
+                    )}
                   </span>
                 </div>
                 <span className="num text-[0.7rem] text-[var(--text-tertiary)]">
-                  {archivedPositions.length + priorPhaseBreakdowns.length} 项历史归档
+                  {tr(
+                    lang,
+                    `${archivedPositions.length + priorPhaseBreakdowns.length} 项历史归档`,
+                    `${archivedPositions.length + priorPhaseBreakdowns.length} 項歷史歸檔`,
+                    `${archivedPositions.length + priorPhaseBreakdowns.length} archived items`
+                  )}
                 </span>
               </div>
 
@@ -704,12 +765,16 @@ export function InvestorPortal({
                   <table className="kh-table">
                     <thead>
                       <tr>
-                        <th>策略 / 流向</th>
+                        <th>{tr(lang, '策略 / 流向', '策略 / 流向', 'Strategy / Flow')}</th>
                         <th>{t('status')}</th>
-                        <th className="text-right">历史原投入</th>
+                        <th className="text-right">
+                          {tr(lang, '历史原投入', '歷史原投入', 'Orig. Capital')}
+                        </th>
                         <th className="text-right">{t('transferredOutLabel')}</th>
                         <th className="text-right">{t('tailPositionLabel')}</th>
-                        <th className="text-right">历史累计盈亏</th>
+                        <th className="text-right">
+                          {tr(lang, '历史累计盈亏', '歷史累計盈虧', 'Historical P&L')}
+                        </th>
                       </tr>
                     </thead>
                     <tbody>
@@ -726,13 +791,15 @@ export function InvestorPortal({
                           <tr key={pos.productId}>
                             <td>
                               <div className="font-semibold text-[var(--text-secondary)]">
-                                {pos.platform} · {pos.productName}
+                                {localizePlatformName(pos.platform, lang)} ·{' '}
+                                {localizeProductName(pos.productName, lang)}
                               </div>
                               <div className="mt-0.5 text-xs text-[var(--text-tertiary)]">
-                                当期投入 ¥0
+                                {tr(lang, '当期投入 ¥0', '當期投入 ¥0', 'Stage Cap ¥0')}
                                 {targetProd && (
                                   <span className="ml-1.5 text-[var(--brand)]">
-                                    · 转投 → {targetProd.name}
+                                    · {tr(lang, '转投', '轉投', 'Rotated')} →{' '}
+                                    {localizeProductName(targetProd.name, lang)}
                                   </span>
                                 )}
                               </div>
@@ -784,15 +851,20 @@ export function InvestorPortal({
                     <div className="flex flex-col justify-center gap-1 px-4 py-3 md:border-r md:border-[var(--border-subtle)] bg-[var(--surface-2)]/45">
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="font-semibold text-[0.82rem] text-[var(--text-secondary)]">
-                          {pos.platform} · {pos.productName}
+                          {localizePlatformName(pos.platform, lang)} ·{' '}
+                          {localizeProductName(pos.productName, lang)}
                         </span>
                         <span className="kh-status-dot text-[var(--text-tertiary)]">
-                          前序已结转
+                          {tr(lang, '前序已结转', '前序已結轉', 'Rolled Over')}
                         </span>
                       </div>
                       <div className="text-[0.7rem] leading-snug text-[var(--text-tertiary)]">
-                        前序阶段（{fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}周期
-                        {bd.priorSpanLabel ? ` · ${bd.priorSpanLabel}` : ''}）
+                        {tr(
+                          lang,
+                          `前序阶段（${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}周期${bd.priorSpanLabel ? ` · ${bd.priorSpanLabel}` : ''}）`,
+                          `前序階段（${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}週期${bd.priorSpanLabel ? ` · ${bd.priorSpanLabel}` : ''}）`,
+                          `Prior Phases (${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}${bd.priorSpanLabel ? ` · ${bd.priorSpanLabel}` : ''})`
+                        )}
                       </div>
                     </div>
 
@@ -804,7 +876,7 @@ export function InvestorPortal({
                             <div className="flex items-center gap-1.5">
                               <span className="h-1.5 w-1.5 rounded-full bg-[var(--text-tertiary)] shrink-0" />
                               <span className="text-xs font-semibold text-[var(--text-secondary)]">
-                                本金结转
+                                {tr(lang, '本金结转', '本金結轉', 'Rollover')}
                               </span>
                             </div>
                             <div className="num text-right">
@@ -812,7 +884,7 @@ export function InvestorPortal({
                                 {fmtCurrency(bd.priorPeakPrincipal)}
                               </div>
                               <div className="text-[0.65rem] text-[var(--text-tertiary)]">
-                                历史原投入
+                                {tr(lang, '历史原投入', '歷史原投入', 'Orig. Capital')}
                               </div>
                             </div>
                             <div className="num text-right">
@@ -820,7 +892,7 @@ export function InvestorPortal({
                                 {fmtCurrency(bd.priorAccountEndValue)}
                               </div>
                               <div className="text-[0.65rem] text-[var(--text-tertiary)]">
-                                结转至当前阶段
+                                {tr(lang, '结转至当前阶段', '結轉至當前階段', 'Rolled Forward')}
                               </div>
                             </div>
                             <div className="num text-right">
@@ -829,7 +901,7 @@ export function InvestorPortal({
                                 {fmtSignedPct(bd.priorAccountLossRate)})
                               </div>
                               <div className="text-[0.66rem] text-[var(--text-tertiary)]">
-                                账面本金回撤
+                                {tr(lang, '账面本金回撤', '帳面本金回撤', 'Account Drawdown')}
                               </div>
                             </div>
                           </div>
@@ -841,7 +913,7 @@ export function InvestorPortal({
                             <div className="flex items-center gap-1.5">
                               <span className="h-1.5 w-1.5 rounded-full bg-[var(--up)] shrink-0" />
                               <span className="text-xs font-semibold text-[var(--up)]">
-                                中途分红
+                                {tr(lang, '中途分红', '中途分紅', 'Interim Dist.')}
                               </span>
                             </div>
                             <div className="num text-right text-[0.7rem] text-[var(--text-tertiary)]">
@@ -849,7 +921,7 @@ export function InvestorPortal({
                                 .filter((d) => d.ownerRetained > 0)
                                 .map(
                                   (d) =>
-                                    `${d.label.split('（')[0]} +${fmtCurrency(d.ownerRetained)}`
+                                    `${localizePhaseShortLabel(d, lang)} +${fmtCurrency(d.ownerRetained)}`
                                 )
                                 .join(' · ')}
                             </div>
@@ -858,11 +930,12 @@ export function InvestorPortal({
                                 +{fmtCurrency(bd.priorRetained)}
                               </div>
                               <div className="text-[0.65rem] text-[var(--text-tertiary)]">
-                                中途已落袋净留存
+                                {tr(lang, '中途已落袋净留存', '中途已落袋淨留存', 'Interim Net Realized')}
                               </div>
                             </div>
                             <div className="num text-right text-[0.68rem] text-[var(--text-tertiary)]">
-                              提取 {fmtCurrency(bd.priorExtracted)} · 分成 -
+                              {tr(lang, '提取', '提取', 'Extracted')}{' '}
+                              {fmtCurrency(bd.priorExtracted)} · {tr(lang, '分成', '分成', 'Fee')} -
                               {fmtCurrency(bd.priorCommission)}
                             </div>
                           </div>
@@ -872,15 +945,24 @@ export function InvestorPortal({
                       {/* 淡色小字总和：计入中途分红后的前序实际净损益 */}
                       <div className="border-t border-[var(--border-subtle)] bg-[var(--surface-2)]/55 px-4 py-2 text-[0.7rem] text-[var(--text-tertiary)] flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
                         <span>
-                          计入中途分红后前序加总：结转 {fmtCurrency(bd.priorAccountEndValue)} +
-                          中途分红 {fmtCurrency(bd.priorRetained)} ={' '}
+                          {tr(
+                            lang,
+                            `计入中途分红后前序加总：结转 ${fmtCurrency(bd.priorAccountEndValue)} + 中途分红 ${fmtCurrency(bd.priorRetained)} = `,
+                            `計入中途分紅後前序加總：結轉 ${fmtCurrency(bd.priorAccountEndValue)} + 中途分紅 ${fmtCurrency(bd.priorRetained)} = `,
+                            `Prior Subtotal (w/ Dist.): Rolled ${fmtCurrency(bd.priorAccountEndValue)} + Interim ${fmtCurrency(bd.priorRetained)} = `
+                          )}
                           <span className="num font-medium text-[var(--text-secondary)]">
                             {fmtCurrency(bd.priorAccountEndValue + bd.priorRetained)}
                           </span>
-                          （较账面回撤减亏 {fmtCurrency(bd.priorRetained)}）
+                          {tr(
+                            lang,
+                            `（较账面回撤减亏 ${fmtCurrency(bd.priorRetained)}）`,
+                            `（較帳面回撤減虧 ${fmtCurrency(bd.priorRetained)}）`,
+                            ` (offsets ${fmtCurrency(bd.priorRetained)} of drawdown)`
+                          )}
                         </span>
                         <span className="num">
-                          前序净盈亏{' '}
+                          {tr(lang, '前序净盈亏', '前序淨盈虧', 'Prior Net P&L')}{' '}
                           <span
                             className="font-medium"
                             style={{
@@ -918,7 +1000,7 @@ export function InvestorPortal({
           }}
         >
           <span className="font-semibold">
-            {t('adminPreviewBanner')}: {investor.name} (#{investor.id})
+            {t('adminPreviewBanner')}: {localizeInvestorName(investor.name, lang)} (#{investor.id})
           </span>
           <button
             type="button"
@@ -936,7 +1018,7 @@ export function InvestorPortal({
         <div>
           <div className="flex flex-wrap items-center gap-2.5">
             <h1 className="text-[1.4rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-tight">
-              {investor.name}
+              {localizeInvestorName(investor.name, lang)}
             </h1>
             {isProtected ? (
               <span className="inline-flex items-center gap-1 rounded-[7px] bg-[var(--up-bg)] px-2.5 py-0.5 text-xs font-semibold text-[var(--up)]">
@@ -972,14 +1054,14 @@ export function InvestorPortal({
         <button
           type="button"
           aria-disabled="true"
-          title="打印 / PDF 报表功能正在开发中"
-          onClick={() => onWipNotice?.('打印 / PDF 报表')}
+          title={t('printWipTitle')}
+          onClick={() => onWipNotice?.(t('printWipLabel'))}
           className="kh-btn cursor-not-allowed border border-[var(--border)] bg-[var(--surface-2)] text-[var(--text-tertiary)] opacity-70 hover:opacity-85"
         >
           <Printer size={14} />
           <span>{t('printReport')}</span>
           <span className="rounded-[5px] bg-[var(--surface-3)] px-1.5 py-0.5 text-[0.66rem] font-semibold text-[var(--text-tertiary)]">
-            开发中
+            {t('wipBadge')}
           </span>
         </button>
       </div>
@@ -1131,7 +1213,7 @@ export function InvestorPortal({
                     .map((pos) => {
                       const pa = productAnalyticsMap.get(pos.productId);
                       const c = isAgg && pa ? pa.currentPhaseInvested : pos.costBasis;
-                      return `${pos.platform.replace('期货', '')} ${fmtCurrencyCompact(c, lang)}`;
+                      return `${localizeShortPlatform(pos.platform, lang)} ${fmtCurrencyCompact(c, lang)}`;
                     })
                     .join(' + ');
 
@@ -1141,11 +1223,21 @@ export function InvestorPortal({
                         <div className="flex items-center gap-2">
                           <span className="h-2 w-2 rounded-full bg-[var(--brand)]" />
                           <span className="text-sm font-bold text-[var(--text-primary)]">
-                            当前新阶段运行概览
+                            {tr(
+                              lang,
+                              '当前新阶段运行概览',
+                              '當前新階段運行概覽',
+                              'Current Operating Stage'
+                            )}
                           </span>
                         </div>
                         <span className="text-xs text-[var(--text-tertiary)]">
-                          仅统计当前在途主力策略（股票与已清盘基金当期投入为 ¥0）
+                          {tr(
+                            lang,
+                            '仅统计当前在途主力策略（股票与已清盘基金当期投入为 ¥0）',
+                            '僅統計當前在途主力策略（股票與已清盤基金當期投入為 ¥0）',
+                            'Strictly active core strategies (equities & liquidated funds ¥0)'
+                          )}
                         </span>
                       </div>
                       <section
@@ -1153,25 +1245,36 @@ export function InvestorPortal({
                         style={{ borderColor: 'var(--brand-border)' }}
                       >
                         <div className="p-5 sm:border-b sm:border-r xl:border-b-0 xl:border-r-0 border-[var(--border-subtle)]">
-                          <div className="kh-label">当期主力投入</div>
+                          <div className="kh-label">
+                            {tr(lang, '当期主力投入', '當期主力投入', 'Current Stage Capital')}
+                          </div>
                           <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
                             {fmtCurrencyCompact(stageCost, lang)}
                           </div>
                           <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
-                            {breakdown} · 股票 ¥0
+                            {breakdown} · {tr(lang, '股票', '股票', 'Equities')} ¥0
                           </div>
                         </div>
                         <div className="p-5 sm:border-b xl:border-b-0 border-[var(--border-subtle)]">
-                          <div className="kh-label">当期最新估值</div>
+                          <div className="kh-label">
+                            {tr(lang, '当期最新估值', '當期最新估值', 'Current Stage Valuation')}
+                          </div>
                           <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
                             {fmtCurrencyCompact(stageVal, lang)}
                           </div>
                           <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
-                            {runningPositions.length} 只主力策略在途运行
+                            {tr(
+                              lang,
+                              `${runningPositions.length} 只主力策略在途运行`,
+                              `${runningPositions.length} 隻主力策略在途運行`,
+                              `${runningPositions.length} active core strategies`
+                            )}
                           </div>
                         </div>
                         <div className="p-5 sm:border-r xl:border-r-0 border-[var(--border-subtle)]">
-                          <div className="kh-label">当期阶段收益</div>
+                          <div className="kh-label">
+                            {tr(lang, '当期阶段收益', '當期階段收益', 'Current Stage P&L')}
+                          </div>
                           <div className="mt-2 flex items-baseline gap-2">
                             <span
                               className="num text-[1.6rem] font-extrabold tracking-[-0.02em] leading-none"
@@ -1189,17 +1292,25 @@ export function InvestorPortal({
                           </div>
                           <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
                             {stageRetained > 0
-                              ? `市值差 ${stageDirectPnl >= 0 ? '+' : ''}${fmtCurrencyCompact(stageDirectPnl, lang)} · 已落袋 +${fmtCurrencyCompact(stageRetained, lang)}`
-                              : '不含历史已清盘及过往阶段损益'}
+                              ? `${tr(lang, '市值差', '市值差', 'MTM')} ${stageDirectPnl >= 0 ? '+' : ''}${fmtCurrencyCompact(stageDirectPnl, lang)} · ${tr(lang, '已落袋', '已落袋', 'Realized')} +${fmtCurrencyCompact(stageRetained, lang)}`
+                              : tr(
+                                  lang,
+                                  '不含历史已清盘及过往阶段损益',
+                                  '不含歷史已清盤及過往階段損益',
+                                  'Excl. liquidated & prior stage P&L'
+                                )}
                           </div>
                         </div>
                         <div className="p-5">
-                          <div className="kh-label">历史遗留尾仓</div>
+                          <div className="kh-label">
+                            {tr(lang, '历史遗留尾仓', '歷史遺留尾倉', 'Residual Legacy Tail')}
+                          </div>
                           <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
                             {fmtCurrencyCompact(tailVal, lang)}
                           </div>
                           <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
-                            含尾仓总估值 {fmtCurrencyCompact(stageVal + tailVal, lang)}
+                            {tr(lang, '含尾仓总估值', '含尾倉總估值', 'Total incl. tail')}{' '}
+                            {fmtCurrencyCompact(stageVal + tailVal, lang)}
                           </div>
                         </div>
                       </section>
@@ -1214,11 +1325,16 @@ export function InvestorPortal({
                       <div className="flex items-center gap-2">
                         <span className="h-1.5 w-1.5 rounded-full bg-[var(--text-tertiary)]" />
                         <span className="text-xs font-bold text-[var(--text-secondary)]">
-                          历史与全周期累计
+                          {tr(lang, '历史与全周期累计', '歷史與全週期累計', 'Historical & Full-Cycle Totals')}
                         </span>
                       </div>
                       <span className="text-xs text-[var(--text-tertiary)]">
-                        汇总全部历史出资、已实现损益与在途总估值
+                        {tr(
+                          lang,
+                          '汇总全部历史出资、已实现损益与在途总估值',
+                          '彙總全部歷史出資、已實現損益與在途總估值',
+                          'Aggregates all historical capital, realized P&L, and live equity'
+                        )}
                       </span>
                     </div>
                   )}
@@ -1260,7 +1376,10 @@ export function InvestorPortal({
                         {fmtSignedPct(analytics.returnRate)}
                       </div>
                       <div className="mt-2 text-xs text-[var(--text-tertiary)] truncate">
-                        {t('bestPosition')} {analytics.bestPosition?.productName || '-'}
+                        {t('bestPosition')}{' '}
+                        {analytics.bestPosition
+                          ? localizeProductName(analytics.bestPosition.productName, lang)
+                          : '-'}
                       </div>
                     </div>
 
@@ -1380,10 +1499,10 @@ export function InvestorPortal({
                         >
                           <td>
                             <div className="font-semibold text-[var(--text-primary)] group-hover:text-[var(--brand)] transition-colors">
-                              {pos.productName}
+                              {localizeProductName(pos.productName, lang)}
                             </div>
                             <div className="text-xs text-[var(--text-tertiary)]">
-                              {pos.platform}
+                              {localizePlatformName(pos.platform, lang)}
                             </div>
                           </td>
                           <td>
@@ -1414,7 +1533,7 @@ export function InvestorPortal({
                             <div>{fmtCurrency(pos.marketValue)}</div>
                             {retained > 0 && (
                               <div className="text-[0.66rem] font-semibold text-[var(--up)]">
-                                另落袋 +{fmtCurrency(retained)}
+                                {tr(lang, '另落袋', '另落袋', '+ Realized')} +{fmtCurrency(retained)}
                               </div>
                             )}
                           </td>
@@ -1435,7 +1554,7 @@ export function InvestorPortal({
                             </div>
                             {retained > 0 && (
                               <div className="text-[0.66rem] font-normal text-[var(--text-tertiary)]">
-                                含当期落袋
+                                {tr(lang, '含当期落袋', '含當期落袋', 'Incl. Realized')}
                               </div>
                             )}
                           </td>
@@ -1443,7 +1562,9 @@ export function InvestorPortal({
                             <div>-{fmtPct(pa?.currentPhaseMaxDrawdown ?? 0)}</div>
                             {pa?.currentPhase && (
                               <div className="text-[0.66rem] text-[var(--text-tertiary)]">
-                                {pa.currentPhaseDrawdownIsNotional ? '当前阶段 · 名义' : '当前阶段'}
+                                {pa.currentPhaseDrawdownIsNotional
+                                  ? t('currentPhaseNotionalTag')
+                                  : t('currentPhaseTag')}
                               </div>
                             )}
                           </td>
@@ -1498,10 +1619,10 @@ export function InvestorPortal({
                             >
                               <td>
                                 <div className="font-semibold text-[var(--text-secondary)] group-hover:text-[var(--brand)]">
-                                  {pos.productName}
+                                  {localizeProductName(pos.productName, lang)}
                                 </div>
                                 <div className="text-xs text-[var(--text-tertiary)]">
-                                  {pos.platform}
+                                  {localizePlatformName(pos.platform, lang)}
                                 </div>
                               </td>
                               <td>
@@ -1535,7 +1656,9 @@ export function InvestorPortal({
                                 {fmtSignedPct(ret)}
                               </td>
                               <td className="text-xs font-medium text-[var(--brand)]">
-                                {targetProd ? `→ ${targetProd.platform} · ${targetProd.name}` : '-'}
+                                {targetProd
+                                  ? `→ ${localizePlatformName(targetProd.platform, lang)} · ${localizeProductName(targetProd.name, lang)}`
+                                  : '-'}
                               </td>
                             </tr>
                           );
@@ -1598,7 +1721,8 @@ export function InvestorPortal({
                                 className="truncate text-[0.82rem] font-bold"
                                 style={{ color: active ? 'var(--brand)' : 'var(--text-primary)' }}
                               >
-                                {pos.platform} · {pos.productName}
+                                {localizePlatformName(pos.platform, lang)} ·{' '}
+                                {localizeProductName(pos.productName, lang)}
                               </span>
                               <span
                                 className="h-2 w-2 rounded-full shrink-0"
@@ -1676,7 +1800,8 @@ export function InvestorPortal({
                         <div className="flex flex-col gap-4">
                           <div className="flex flex-wrap items-center justify-between gap-2">
                             <span className="text-sm font-bold text-[var(--text-primary)]">
-                              {pos.platform} · {pos.productName}
+                              {localizePlatformName(pos.platform, lang)} ·{' '}
+                              {localizeProductName(pos.productName, lang)}
                             </span>
                             <div className="flex items-center gap-2">
                               {prod.phases.length > 0 && (
@@ -1712,12 +1837,14 @@ export function InvestorPortal({
                           <PremiumNavChart
                             key={`${pos.productId}-${activePhaseId}`}
                             points={chartPts}
-                            primaryLabel={pos.productName}
+                            primaryLabel={localizeProductName(pos.productName, lang)}
                             benchmarkLabel={resolved.label || undefined}
+                            benchmarkDetail={resolved.detail}
                             excessLabel={t('excessReturn')}
                             navModeLabel={t('navViewMode')}
                             maxDrawdownLabel={t('maxDrawdown')}
                             theme={theme}
+                            lang={lang}
                             primaryColor={primaryColor}
                             height={300}
                             showRangePills
@@ -1781,7 +1908,8 @@ export function InvestorPortal({
                         >
                           <div className="flex flex-wrap items-center justify-between gap-2">
                             <span className="text-sm font-bold text-[var(--text-primary)]">
-                              {pos.platform} · {pos.productName}
+                              {localizePlatformName(pos.platform, lang)} ·{' '}
+                              {localizeProductName(pos.productName, lang)}
                             </span>
                             <div className="flex items-center gap-2">
                               {prod.phases.length > 0 && (
@@ -1815,12 +1943,14 @@ export function InvestorPortal({
                           <PremiumNavChart
                             key={`${pos.productId}-${activePhaseId}`}
                             points={chartPts}
-                            primaryLabel={pos.productName}
+                            primaryLabel={localizeProductName(pos.productName, lang)}
                             benchmarkLabel={resolved.label || undefined}
+                            benchmarkDetail={resolved.detail}
                             excessLabel={t('excessReturn')}
                             navModeLabel={t('navViewMode')}
                             maxDrawdownLabel={t('maxDrawdown')}
                             theme={theme}
+                            lang={lang}
                             primaryColor={primaryColor}
                             height={230}
                             showRangePills
@@ -1858,7 +1988,9 @@ export function InvestorPortal({
                         return (
                           <tr key={lot.id}>
                             <td className="num text-xs text-[var(--text-secondary)]">{lot.date}</td>
-                            <td className="font-semibold">{prod?.name || lot.productId}</td>
+                            <td className="font-semibold">
+                              {prod ? localizeProductName(prod.name, lang) : lot.productId}
+                            </td>
                             <td>
                               <span
                                 className="kh-status-dot"
@@ -1878,7 +2010,7 @@ export function InvestorPortal({
                               {fmtShares(lot.shares)}
                             </td>
                             <td className="text-xs text-[var(--text-secondary)]">
-                              {lot.note || '-'}
+                              {localizeCommonNote(lot.note, lang) || '-'}
                             </td>
                           </tr>
                         );
@@ -2002,12 +2134,12 @@ export function InvestorPortal({
                           .map((r) => (
                             <tr key={r.id}>
                               <td className="num text-xs text-[var(--text-secondary)]">{r.date}</td>
-                              <td className="text-xs">{r.platform}</td>
+                              <td className="text-xs">{localizePlatformName(r.platform, lang)}</td>
                               <td className="num text-right text-xs font-semibold text-[var(--up)]">
                                 +{fmtCurrency(r.amount)}
                               </td>
                               <td className="text-xs text-[var(--text-secondary)]">
-                                {r.note || '-'}
+                                {localizeCommonNote(r.note, lang) || '-'}
                               </td>
                             </tr>
                           ))}
@@ -2061,7 +2193,9 @@ export function InvestorPortal({
                             {f.type === 'deposit' ? '+' : '-'}
                             {fmtCurrency(f.amount)}
                           </td>
-                          <td className="text-xs text-[var(--text-secondary)]">{f.note || '-'}</td>
+                          <td className="text-xs text-[var(--text-secondary)]">
+                            {localizeCommonNote(f.note, lang) || '-'}
+                          </td>
                         </tr>
                       ))}
                   </tbody>
@@ -2082,11 +2216,13 @@ export function InvestorPortal({
                   .map((n, idx) => (
                     <article key={n.id || idx} className="py-4 first:pt-1 last:pb-1">
                       <div className="flex flex-wrap items-baseline justify-between gap-3">
-                        <h3 className="text-sm font-bold text-[var(--text-primary)]">{n.title}</h3>
+                        <h3 className="text-sm font-bold text-[var(--text-primary)]">
+                          {localizeCommonNote(n.title, lang)}
+                        </h3>
                         <span className="num text-xs text-[var(--text-tertiary)]">{n.date}</span>
                       </div>
                       <p className="mt-1.5 text-sm leading-relaxed text-[var(--text-secondary)] whitespace-pre-wrap">
-                        {n.detail}
+                        {localizeCommonNote(n.detail, lang)}
                       </p>
                     </article>
                   ))

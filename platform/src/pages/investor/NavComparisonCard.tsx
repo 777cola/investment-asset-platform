@@ -13,6 +13,7 @@ import type {
   ProfitRecord,
 } from '../../core/schema';
 import type { I18nKey, Lang } from '../../i18n/dict';
+import { localizePlatformName, localizeProductName } from '../../i18n/localize';
 
 interface NavComparisonCardProps {
   investor: InvestorV2;
@@ -29,7 +30,7 @@ export function resolveProductBenchmark(
   allProducts: ProductV2[],
   benchmarks: BenchmarkSeries,
   t: (key: I18nKey) => string
-): { data: NavPoint[]; label: string; exactOnly: boolean } {
+): { data: NavPoint[]; label: string; detail?: string; exactOnly: boolean } {
   if (product.benchmarkId === 'cta') {
     return { data: benchmarks.cta, label: t('benchmarkCta'), exactOnly: true };
   }
@@ -37,6 +38,7 @@ export function resolveProductBenchmark(
     return {
       data: benchmarks.citicComposite,
       label: t('benchmarkCiticComposite'),
+      detail: t('benchmarkCiticCompositeDetail'),
       exactOnly: false,
     };
   }
@@ -44,6 +46,7 @@ export function resolveProductBenchmark(
     return {
       data: benchmarks.zhongtaiComposite,
       label: t('benchmarkZhongtaiComposite'),
+      detail: t('benchmarkZhongtaiCompositeDetail'),
       exactOnly: false,
     };
   }
@@ -120,10 +123,10 @@ export function NavComparisonCard({
             : '';
       return {
         id: p.id,
-        label: `${p.platform ? `${p.platform} · ` : ''}${p.name}${suffix}`,
+        label: `${p.platform ? `${localizePlatformName(p.platform, lang)} · ` : ''}${localizeProductName(p.name, lang)}${suffix}`,
       };
     });
-  }, [heldProducts, isDemo, t]);
+  }, [heldProducts, isDemo, lang, t]);
 
   const defaultSelectedId = isDemo ? '__portfolio__' : heldProducts[0]?.id || '';
   const [selectedId, setSelectedId] = useState<string>(defaultSelectedId);
@@ -150,7 +153,7 @@ export function NavComparisonCard({
     : heldProducts.find((p) => p.id === selectedId) || heldProducts[0] || null;
   const phases = activeProduct?.phases || [];
 
-  const { points, accountLabel, benchLabel } = useMemo(() => {
+  const { points, accountLabel, benchLabel, benchDetail } = useMemo(() => {
     let rawSeries: Array<{
       date: string;
       primary: number;
@@ -158,6 +161,7 @@ export function NavComparisonCard({
     }> = [];
     let benchData: NavPoint[] = [];
     let benchName = t('benchmarkCsi1000');
+    let benchDetailText: string | undefined;
     let exactOnly = false;
     let label = isDemo ? t('nineGridPortfolio') : t('portfolioCurve');
 
@@ -176,7 +180,7 @@ export function NavComparisonCard({
       }
     } else {
       const pa: ProductAnalytics = computeProductAnalytics(activeProduct, profitRecords);
-      label = activeProduct.name;
+      label = localizeProductName(activeProduct.name, lang);
       const notionalMap = new Map(
         (activeProduct.notionalNavHistory || []).map((n) => [n.date, n.value])
       );
@@ -200,6 +204,7 @@ export function NavComparisonCard({
       const resolved = resolveProductBenchmark(activeProduct, products, benchmarks, t);
       benchData = resolved.data;
       benchName = resolved.label;
+      benchDetailText = resolved.detail;
       exactOnly = resolved.exactOnly;
     }
 
@@ -223,8 +228,9 @@ export function NavComparisonCard({
       points: finalPts,
       accountLabel: label,
       benchLabel: benchName,
+      benchDetail: benchDetailText,
     };
-  }, [activeProduct, benchmarks, investor, isDemo, products, profitRecords, selectedId, selectedPhaseId, t]);
+  }, [activeProduct, benchmarks, investor, isDemo, lang, products, profitRecords, selectedId, selectedPhaseId, t]);
 
   const phaseLabel = (ph: { label: string; labelHant?: string; labelEn?: string }) =>
     lang === 'en' ? ph.labelEn || ph.label : lang === 'zh-hant' ? ph.labelHant || ph.label : ph.label;
@@ -279,10 +285,12 @@ export function NavComparisonCard({
         points={points}
         primaryLabel={accountLabel}
         benchmarkLabel={benchLabel}
+        benchmarkDetail={benchDetail}
         excessLabel={t('excessReturn')}
         navModeLabel={t('navViewMode')}
         maxDrawdownLabel={t('maxDrawdown')}
         theme={theme}
+        lang={lang}
         height={320}
         showRangePills
         showZoom

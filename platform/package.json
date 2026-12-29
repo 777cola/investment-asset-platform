@@ -9,7 +9,8 @@
     "test": "vitest run",
     "build": "tsc --noEmit && vite build && node scripts/publish-dist.mjs",
     "migrate:demo": "node scripts/generate-demo.mjs",
-    "sync:futures": "node scripts/sync-futures-excel.mjs"
+    "sync:futures": "node scripts/sync-futures-excel.mjs",
+    "vault:migrate": "node -e \"import('./node_modules/.pnpm/node_modules/esbuild/lib/main.js').then(e => e.build({entryPoints:['scripts/migrate-to-vault.ts'],bundle:true,platform:'node',format:'esm',outfile:'.local/migrate-to-vault.mjs'}))\" && node .local/migrate-to-vault.mjs"
   },
   "dependencies": {
     "echarts": "^5.6.0",

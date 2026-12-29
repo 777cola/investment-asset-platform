@@ -33,15 +33,24 @@
           }
           var savedTheme = localStorage.getItem('cj-theme') || 'light';
           document.documentElement.setAttribute('data-theme', savedTheme === 'dark' ? 'dark' : 'light');
-          localStorage.setItem('cj-lang', 'zh');
-          document.documentElement.lang = 'zh-CN';
+          var urlLang = new URLSearchParams(window.location.search).get('lang');
+          var rawLang = urlLang || localStorage.getItem('cj-lang') || 'zh';
+          var lang =
+            rawLang === 'en'
+              ? 'en'
+              : rawLang === 'zh-hant' || rawLang === 'hant'
+                ? 'zh-hant'
+                : 'zh';
+          localStorage.setItem('cj-lang', lang);
+          document.documentElement.lang =
+            lang === 'zh-hant' ? 'zh-TW' : lang === 'en' ? 'en' : 'zh-CN';
         } catch (_) {}
       })();
     </script>
-    <script type="module" crossorigin src="./app-assets/app-CnSkJlfV.js"></script>
-    <link rel="modulepreload" crossorigin href="./app-assets/vendor-Cwkd3nj4.js">
+    <script type="module" crossorigin src="./app-assets/app-COOtwOBd.js"></script>
+    <link rel="modulepreload" crossorigin href="./app-assets/vendor-C0K4RvQG.js">
     <link rel="modulepreload" crossorigin href="./app-assets/echarts-DYW6zi3y.js">
-    <link rel="stylesheet" crossorigin href="./app-assets/app-C-NDFZAo.css">
+    <link rel="stylesheet" crossorigin href="./app-assets/app-ByGzsySq.css">
   </head>
   <body>
     <div id="root"></div>

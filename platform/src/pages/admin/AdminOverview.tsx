@@ -20,6 +20,15 @@ import {
 } from '../../core/finance';
 import type { PlatformDataV2, ProductStatus } from '../../core/schema';
 import type { I18nKey, Lang } from '../../i18n/dict';
+import {
+  localizeInvestorName,
+  localizeManagerName,
+  localizePhaseShortLabel,
+  localizePlatformName,
+  localizeProductName,
+  localizeShortPlatform,
+  tr,
+} from '../../i18n/localize';
 
 interface AdminOverviewProps {
   data: PlatformDataV2;
@@ -151,12 +160,14 @@ export function AdminOverview({
     const total = nonZeroMarketStats.reduce((sum, s) => sum + s.analytics.latestValue, 0);
     return nonZeroMarketStats.map((s, idx) => ({
       id: s.product.id,
-      name: s.product.platform ? `${s.product.platform} · ${s.product.name}` : s.product.name,
+      name: s.product.platform
+        ? `${localizePlatformName(s.product.platform, lang)} · ${localizeProductName(s.product.name, lang)}`
+        : localizeProductName(s.product.name, lang),
       value: Math.round(s.analytics.latestValue),
       pct: total > 0 ? (s.analytics.latestValue / total) * 100 : 0,
       color: pal.series[idx % pal.series.length],
     }));
-  }, [nonZeroMarketStats, theme]);
+  }, [lang, nonZeroMarketStats, theme]);
 
   const pieOption: EChartsCoreOption = useMemo(() => {
     const pal = getChartPalette(theme);
@@ -233,7 +244,7 @@ export function AdminOverview({
 
   const { currentStage } = summary;
   const stageBreakdownText = currentStage.items
-    .map((it) => `${it.platform.replace('期货', '')} ${fmtCurrencyCompact(it.invested, lang)}`)
+    .map((it) => `${localizeShortPlatform(it.platform, lang)} ${fmtCurrencyCompact(it.invested, lang)}`)
     .join(' + ');
 
   return (
@@ -302,17 +313,17 @@ export function AdminOverview({
               style={{ borderColor: 'var(--brand-border)' }}
             >
               <div className="p-5 sm:border-b sm:border-r xl:border-b-0 xl:border-r-0 border-[var(--border-subtle)]">
-                <div className="kh-label">当期主力投入</div>
+                <div className="kh-label">{tr(lang, '当期主力投入', '當期主力投入', 'Current Stage Capital')}</div>
                 <div className="num mt-2 text-[1.65rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
                   {fmtCurrencyCompact(currentStage.totalInvested, lang)}
                 </div>
                 <div className="num mt-2 text-[0.72rem] text-[var(--text-tertiary)]">
-                  {stageBreakdownText} · 股票 ¥0
+                  {stageBreakdownText} · {tr(lang, '股票', '股票', 'Equities')} ¥0
                 </div>
               </div>
 
               <div className="p-5 sm:border-b xl:border-b-0 border-[var(--border-subtle)]">
-                <div className="kh-label">当期最新估值</div>
+                <div className="kh-label">{tr(lang, '当期最新估值', '當期最新估值', 'Current Stage Valuation')}</div>
                 <div className="num mt-2 text-[1.65rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
                   {fmtCurrencyCompact(currentStage.totalValuation, lang)}
                 </div>
@@ -320,14 +331,14 @@ export function AdminOverview({
                   {currentStage.items
                     .map(
                       (it) =>
-                        `${it.platform.replace('期货', '')} ${fmtCurrencyCompact(it.latestValue, lang)}`
+                        `${localizeShortPlatform(it.platform, lang)} ${fmtCurrencyCompact(it.latestValue, lang)}`
                     )
                     .join(' + ')}
                 </div>
               </div>
 
               <div className="p-5 sm:border-r xl:border-r-0 border-[var(--border-subtle)]">
-                <div className="kh-label">当期阶段盈亏</div>
+                <div className="kh-label">{tr(lang, '当期阶段盈亏', '當期階段盈虧', 'Current Stage P&L')}</div>
                 <div className="mt-2 flex items-baseline gap-2">
                   <span
                     className="num text-[1.65rem] font-extrabold tracking-[-0.02em] leading-none"
@@ -348,23 +359,27 @@ export function AdminOverview({
                   </span>
                 </div>
                 <div className="num mt-2 text-[0.72rem] text-[var(--text-tertiary)]">
-                  市值差 {currentStage.directMarketPnl >= 0 ? '+' : ''}
+                  {tr(lang, '市值差', '市值差', 'MTM')} {currentStage.directMarketPnl >= 0 ? '+' : ''}
                   {fmtCurrencyCompact(currentStage.directMarketPnl, lang)}
                   {currentStage.totalRetainedProfit > 0
-                    ? ` · 含落袋留存 +${fmtCurrencyCompact(currentStage.totalRetainedProfit, lang)}`
+                    ? ` · ${tr(lang, '含落袋留存', '含落袋留存', 'Incl. Realized')} +${fmtCurrencyCompact(currentStage.totalRetainedProfit, lang)}`
                     : ''}
                 </div>
               </div>
 
               <div className="p-5">
-                <div className="kh-label">{t('totalAum')}（含历史尾仓）</div>
+                <div className="kh-label">
+                  {t('totalAum')}
+                  {tr(lang, '（含历史尾仓）', '（含歷史尾倉）', ' (Incl. Residual Tail)')}
+                </div>
                 <div className="num mt-2 text-[1.65rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
                   {fmtCurrencyCompact(summary.totalAum, lang)}
                 </div>
                 <div className="num mt-2 text-[0.72rem] text-[var(--text-tertiary)]">
-                  当期主力 {fmtCurrencyCompact(currentStage.totalValuation, lang)}
+                  {tr(lang, '当期主力', '當期主力', 'Core Stage')}{' '}
+                  {fmtCurrencyCompact(currentStage.totalValuation, lang)}
                   {currentStage.legacyTailValue > 0
-                    ? ` + 股票尾仓 ${fmtCurrencyCompact(currentStage.legacyTailValue, lang)}`
+                    ? ` + ${tr(lang, '股票尾仓', '股票尾倉', 'Equity Tail')} ${fmtCurrencyCompact(currentStage.legacyTailValue, lang)}`
                     : ''}
                 </div>
               </div>
@@ -374,13 +389,26 @@ export function AdminOverview({
             <section className="kh-card p-5 sm:p-6">
               <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
                 <div>
-                  <h3 className="kh-section-title">{t('productListTitle')}（当前运行阶段）</h3>
+                  <h3 className="kh-section-title">
+                    {t('productListTitle')}
+                    {tr(lang, '（当前运行阶段）', '（當前運行階段）', ' (Current Operating Stage)')}
+                  </h3>
                   <p className="kh-section-sub">
-                    在途本金估值与当期已落袋利润分列呈现，底部淡色标注当期及全周期加总，点击任意策略进入深度详情
+                    {tr(
+                      lang,
+                      '在途本金估值与当期已落袋利润分列呈现，底部淡色标注当期及全周期加总，点击任意策略进入深度详情',
+                      '在途本金估值與當期已落袋利潤分列呈現，底部淡色標註當期及全週期加總，點擊任意策略進入深度詳情',
+                      'Active account equity and realized stage profits are shown separately with muted stage & full-cycle subtotals; click any row for details.'
+                    )}
                   </p>
                 </div>
                 <span className="num text-xs text-[var(--text-tertiary)]">
-                  {runningProductStats.length} 只主力策略运行中
+                  {tr(
+                    lang,
+                    `${runningProductStats.length} 只主力策略运行中`,
+                    `${runningProductStats.length} 隻主力策略運行中`,
+                    `${runningProductStats.length} active core strategies`
+                  )}
                 </span>
               </div>
 
@@ -388,14 +416,22 @@ export function AdminOverview({
                 {/* 桌面端列头 */}
                 <div className="hidden md:grid md:grid-cols-[240px_1fr] border-b border-[var(--border)] bg-[var(--surface-2)] text-[0.7rem] font-semibold text-[var(--text-tertiary)]">
                   <div className="px-4 py-2.5 border-r border-[var(--border-subtle)]">
-                    策略 / 当前阶段
+                    {tr(lang, '策略 / 当前阶段', '策略 / 當前階段', 'Strategy / Current Phase')}
                   </div>
                   <div className="grid grid-cols-[96px_1fr_1fr_1.1fr_1.05fr] items-center gap-3 pl-6 pr-4 py-2.5">
-                    <span>分支口径</span>
-                    <span className="text-right">当期投入本金 / 明细</span>
-                    <span className="text-right">当前最新估值 / 已落袋</span>
-                    <span className="text-right">变动 / 净值收益</span>
-                    <span className="text-right">当期{t('maxDrawdown')}</span>
+                    <span>{tr(lang, '分支口径', '分支口徑', 'Branch')}</span>
+                    <span className="text-right">
+                      {tr(lang, '当期投入本金 / 明细', '當期投入本金 / 明細', 'Stage Capital / Details')}
+                    </span>
+                    <span className="text-right">
+                      {tr(lang, '当前最新估值 / 已落袋', '當前最新估值 / 已落袋', 'Latest Value / Realized')}
+                    </span>
+                    <span className="text-right">
+                      {tr(lang, '变动 / 净值收益', '變動 / 淨值收益', 'Change / NAV Return')}
+                    </span>
+                    <span className="text-right">
+                      {tr(lang, `当期${t('maxDrawdown')}`, `當期${t('maxDrawdown')}`, `Stage ${t('maxDrawdown')}`)}
+                    </span>
                   </div>
                 </div>
 
@@ -425,7 +461,8 @@ export function AdminOverview({
                         <div className="flex flex-col justify-center gap-1 px-4 py-3.5 md:border-r md:border-[var(--border-subtle)] bg-[var(--surface-2)]/35">
                           <div className="flex items-center justify-between gap-2">
                             <span className="font-semibold text-[0.86rem] text-[var(--text-primary)] group-hover:text-[var(--brand)] transition-colors">
-                              {product.platform} · {product.name}
+                              {localizePlatformName(product.platform, lang)} ·{' '}
+                              {localizeProductName(product.name, lang)}
                             </span>
                             {onInspectProduct && (
                               <ArrowUpRight
@@ -442,7 +479,7 @@ export function AdminOverview({
                           <div className="text-[0.72rem] leading-snug text-[var(--text-tertiary)]">
                             {analytics.currentPhase
                               ? phaseLabel(analytics.currentPhase)
-                              : product.platform}
+                              : localizePlatformName(product.platform, lang)}
                           </div>
                         </div>
 
@@ -457,7 +494,7 @@ export function AdminOverview({
                                     <div className="flex items-center gap-1.5">
                                       <span className="h-1.5 w-1.5 rounded-full bg-[var(--brand)] shrink-0" />
                                       <span className="text-xs font-semibold text-[var(--text-primary)]">
-                                        账户在途
+                                        {tr(lang, '账户在途', '帳戶在途', 'Active')}
                                       </span>
                                     </div>
                                     <div className="num text-right">
@@ -466,7 +503,7 @@ export function AdminOverview({
                                       </div>
                                       {analytics.currentPhase?.managerMargin ? (
                                         <div className="text-[0.66rem] text-[var(--text-tertiary)]">
-                                          另含操盘手保证金{' '}
+                                          {tr(lang, '另含操盘手保证金', '另含操盤手保證金', '+ Trader Margin')}{' '}
                                           {fmtCurrencyCompact(
                                             analytics.currentPhase.managerMargin,
                                             lang
@@ -479,7 +516,7 @@ export function AdminOverview({
                                         {fmtCurrency(analytics.latestValue)}
                                       </div>
                                       <div className="text-[0.66rem] text-[var(--text-tertiary)]">
-                                        账户现值
+                                        {tr(lang, '账户现值', '帳戶現值', 'Live Equity')}
                                       </div>
                                     </div>
                                     <div className="num text-right">
@@ -493,7 +530,8 @@ export function AdminOverview({
                                         {fmtCurrency(directDiff)} ({fmtSignedPct(directRet)})
                                       </div>
                                       <div className="text-[0.68rem] text-[var(--text-tertiary)]">
-                                        净值 {fmtNav(analytics.currentPhaseUnitNav)} (
+                                        {tr(lang, '净值', '淨值', 'NAV')}{' '}
+                                        {fmtNav(analytics.currentPhaseUnitNav)} (
                                         {fmtSignedPct(analytics.currentPhaseReturn)})
                                       </div>
                                     </div>
@@ -502,7 +540,7 @@ export function AdminOverview({
                                         -{fmtPct(analytics.currentPhaseMaxDrawdown)}
                                       </div>
                                       <div className="text-[0.66rem] text-[var(--text-tertiary)]">
-                                        当前阶段
+                                        {t('currentPhaseTag')}
                                       </div>
                                     </div>
                                   </div>
@@ -514,11 +552,13 @@ export function AdminOverview({
                                     <div className="flex items-center gap-1.5">
                                       <span className="h-1.5 w-1.5 rounded-full bg-[var(--up)] shrink-0" />
                                       <span className="text-xs font-semibold text-[var(--up)]">
-                                        当期已落袋
+                                        {tr(lang, '当期已落袋', '當期已落袋', 'Realized')}
                                       </span>
                                     </div>
                                     <div className="num text-right text-[0.72rem] text-[var(--text-tertiary)]">
-                                      总提取 {fmtCurrencyCompact(bd.currentExtracted, lang)} · 分成 -
+                                      {tr(lang, '总提取', '總提取', 'Extracted')}{' '}
+                                      {fmtCurrencyCompact(bd.currentExtracted, lang)} ·{' '}
+                                      {tr(lang, '分成', '分成', 'Split')} -
                                       {fmtCurrencyCompact(bd.currentCommission, lang)}
                                     </div>
                                     <div className="num text-right">
@@ -526,11 +566,16 @@ export function AdminOverview({
                                         +{fmtCurrency(retained)}
                                       </div>
                                       <div className="text-[0.66rem] text-[var(--text-tertiary)]">
-                                        我方净留存
+                                        {tr(lang, '我方净留存', '我方淨留存', 'Owner Retained')}
                                       </div>
                                     </div>
                                     <div className="sm:col-span-2 text-right text-[0.68rem] text-[var(--text-tertiary)]">
-                                      阶段三已实现利润（不计入在途账户现值）
+                                      {tr(
+                                        lang,
+                                        '阶段三已实现利润（不计入在途账户现值）',
+                                        '階段三已實現利潤（不計入在途帳戶現值）',
+                                        'Realized stage profit (excl. from live equity)'
+                                      )}
                                     </div>
                                   </div>
                                 </div>
@@ -540,14 +585,15 @@ export function AdminOverview({
                               <div className="border-t border-[var(--border-subtle)] bg-[var(--surface-2)]/55 px-4 py-2 text-[0.7rem] leading-relaxed text-[var(--text-tertiary)] flex flex-col gap-0.5">
                                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
                                   <span>
-                                    当期加总：账户 {fmtCurrency(analytics.latestValue)} + 已落袋{' '}
-                                    {fmtCurrency(retained)} ={' '}
+                                    {tr(lang, '当期加总：账户', '當期加總：帳戶', 'Stage Total: Account')}{' '}
+                                    {fmtCurrency(analytics.latestValue)} +{' '}
+                                    {tr(lang, '已落袋', '已落袋', 'Realized')} {fmtCurrency(retained)} ={' '}
                                     <span className="num font-medium text-[var(--text-secondary)]">
                                       {fmtCurrency(combinedVal)}
                                     </span>
                                   </span>
                                   <span className="num">
-                                    当期净盈亏{' '}
+                                    {tr(lang, '当期净盈亏', '當期淨盈虧', 'Stage Net P&L')}{' '}
                                     <span
                                       className="font-medium"
                                       style={{
@@ -563,16 +609,18 @@ export function AdminOverview({
                                 {bd.hasPriorPhaseHistory && (
                                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 opacity-80">
                                     <span>
-                                      全周期加总（含前序{' '}
-                                      {fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}
-                                      阶段与中途分红）：账户 {fmtCurrency(analytics.latestValue)} +
-                                      累计净分红 {fmtCurrency(bd.allCycleRetained)} ={' '}
+                                      {tr(
+                                        lang,
+                                        `全周期加总（含前序 ${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)} 阶段与中途分红）：账户 ${fmtCurrency(analytics.latestValue)} + 累计净分红 ${fmtCurrency(bd.allCycleRetained)} = `,
+                                        `全週期加總（含前序 ${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)} 階段與中途分紅）：帳戶 ${fmtCurrency(analytics.latestValue)} + 累計淨分紅 ${fmtCurrency(bd.allCycleRetained)} = `,
+                                        `Full Cycle (incl. prior ${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)} & distributions): Account ${fmtCurrency(analytics.latestValue)} + Realized ${fmtCurrency(bd.allCycleRetained)} = `
+                                      )}
                                       <span className="num font-medium text-[var(--text-secondary)]">
                                         {fmtCurrency(bd.allCycleTotalValue)}
                                       </span>
                                     </span>
                                     <span className="num">
-                                      全周期净盈亏{' '}
+                                      {tr(lang, '全周期净盈亏', '全週期淨盈虧', 'Full-Cycle P&L')}{' '}
                                       <span
                                         style={{
                                           color:
@@ -594,7 +642,7 @@ export function AdminOverview({
                               <div className="flex items-center gap-1.5">
                                 <span className="h-1.5 w-1.5 rounded-full bg-[var(--brand)] shrink-0" />
                                 <span className="text-xs font-semibold text-[var(--text-primary)]">
-                                  账户在途
+                                  {tr(lang, '账户在途', '帳戶在途', 'Active')}
                                 </span>
                               </div>
                               <div className="num text-right text-[0.84rem] font-semibold text-[var(--text-primary)]">
@@ -614,9 +662,10 @@ export function AdminOverview({
                                   {fmtCurrency(directDiff)} ({fmtSignedPct(directRet)})
                                 </div>
                                 <div className="text-[0.68rem] text-[var(--text-tertiary)]">
-                                  净值 {fmtNav(analytics.currentPhaseUnitNav)} (
+                                  {tr(lang, '净值', '淨值', 'NAV')}{' '}
+                                  {fmtNav(analytics.currentPhaseUnitNav)} (
                                   {fmtSignedPct(analytics.currentPhaseReturn)}
-                                  {analytics.currentPhaseDrawdownIsNotional ? ' 名义' : ''})
+                                  {analytics.currentPhaseDrawdownIsNotional ? ` ${t('nominalTag')}` : ''})
                                 </div>
                               </div>
                               <div className="num text-right">
@@ -626,8 +675,8 @@ export function AdminOverview({
                                 {analytics.currentPhase && (
                                   <div className="text-[0.66rem] text-[var(--text-tertiary)]">
                                     {analytics.currentPhaseDrawdownIsNotional
-                                      ? '当前阶段 · 名义'
-                                      : '当前阶段'}
+                                      ? t('currentPhaseNotionalTag')
+                                      : t('currentPhaseTag')}
                                   </div>
                                 )}
                               </div>
@@ -642,24 +691,30 @@ export function AdminOverview({
                 {/* 当期主力合计底栏 */}
                 <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 border-t border-[var(--border)] bg-[var(--surface-2)] px-4 py-2.5 text-xs">
                   <span className="font-semibold text-[var(--text-secondary)]">
-                    当期主力策略合计（股票与历史基金当期投入 ¥0）
+                    {tr(
+                      lang,
+                      '当期主力策略合计（股票与历史基金当期投入 ¥0）',
+                      '當期主力策略合計（股票與歷史基金當期投入 ¥0）',
+                      'Active Core Strategies Total (Equities & Liquidated Funds ¥0)'
+                    )}
                   </span>
                   <div className="num flex flex-wrap items-center gap-x-4 gap-y-1">
                     <span className="text-[var(--text-tertiary)]">
-                      当期投入{' '}
+                      {tr(lang, '当期投入', '當期投入', 'Capital')}{' '}
                       <strong className="text-[var(--text-primary)]">
                         {fmtCurrency(currentStage.totalInvested)}
                       </strong>
                     </span>
                     <span className="text-[var(--text-tertiary)]">
-                      在途估值{' '}
+                      {tr(lang, '在途估值', '在途估值', 'Active Val.')}{' '}
                       <strong className="text-[var(--text-primary)]">
                         {fmtCurrency(currentStage.totalValuation)}
                       </strong>
                     </span>
                     {currentStage.totalRetainedProfit > 0 && (
                       <span className="font-semibold text-[var(--up)]">
-                        当期落袋 +{fmtCurrency(currentStage.totalRetainedProfit)}
+                        {tr(lang, '当期落袋', '當期落袋', 'Realized')} +
+                        {fmtCurrency(currentStage.totalRetainedProfit)}
                       </span>
                     )}
                     <span
@@ -668,7 +723,8 @@ export function AdminOverview({
                         color: currentStage.totalStagePnl >= 0 ? 'var(--up)' : 'var(--down)',
                       }}
                     >
-                      当期净盈亏 {currentStage.totalStagePnl >= 0 ? '+' : ''}
+                      {tr(lang, '当期净盈亏', '當期淨盈虧', 'Stage Net P&L')}{' '}
+                      {currentStage.totalStagePnl >= 0 ? '+' : ''}
                       {fmtCurrency(currentStage.totalStagePnl)} (
                       {fmtSignedPct(currentStage.totalStageReturn)})
                     </span>
@@ -730,7 +786,8 @@ export function AdminOverview({
                                   color: active ? 'var(--brand)' : 'var(--text-primary)',
                                 }}
                               >
-                                {product.platform} · {product.name}
+                                {localizePlatformName(product.platform, lang)} ·{' '}
+                                {localizeProductName(product.name, lang)}
                               </span>
                               <span
                                 className="h-2 w-2 rounded-full shrink-0"
@@ -774,7 +831,8 @@ export function AdminOverview({
                           <div className="flex flex-wrap items-center justify-between gap-3">
                             <div className="flex flex-wrap items-center gap-3 text-xs text-[var(--text-tertiary)]">
                               <span className="text-sm font-bold text-[var(--text-primary)]">
-                                {product.platform} · {product.name}
+                                {localizePlatformName(product.platform, lang)} ·{' '}
+                                {localizeProductName(product.name, lang)}
                               </span>
                               <span className="kh-status-dot" style={{ color: st.color }}>
                                 {st.label}
@@ -824,12 +882,14 @@ export function AdminOverview({
                           <PremiumNavChart
                             key={`${product.id}-${activePhaseId}`}
                             points={chartPts}
-                            primaryLabel={product.name}
+                            primaryLabel={localizeProductName(product.name, lang)}
                             benchmarkLabel={resolved.label || undefined}
+                            benchmarkDetail={resolved.detail}
                             excessLabel={t('excessReturn')}
                             navModeLabel={t('navViewMode')}
                             maxDrawdownLabel={t('maxDrawdown')}
                             theme={theme}
+                            lang={lang}
                             primaryColor={primaryColor}
                             height={310}
                             showRangePills
@@ -857,7 +917,8 @@ export function AdminOverview({
                             <div className="min-w-0">
                               <div className="flex items-center gap-2">
                                 <span className="font-bold text-sm text-[var(--text-primary)]">
-                                  {product.platform} · {product.name}
+                                  {localizePlatformName(product.platform, lang)} ·{' '}
+                                  {localizeProductName(product.name, lang)}
                                 </span>
                                 <span className="kh-status-dot" style={{ color: st.color }}>
                                   {st.label}
@@ -904,12 +965,14 @@ export function AdminOverview({
                           <PremiumNavChart
                             key={`${product.id}-${activePhaseId}`}
                             points={chartPts}
-                            primaryLabel={product.name}
+                            primaryLabel={localizeProductName(product.name, lang)}
                             benchmarkLabel={resolved.label || undefined}
+                            benchmarkDetail={resolved.detail}
                             excessLabel={t('excessReturn')}
                             navModeLabel={t('navViewMode')}
                             maxDrawdownLabel={t('maxDrawdown')}
                             theme={theme}
+                            lang={lang}
                             primaryColor={primaryColor}
                             height={230}
                             showRangePills
@@ -940,25 +1003,36 @@ export function AdminOverview({
                 </h2>
               </div>
               <span className="text-xs text-[var(--text-tertiary)]">
-                完整保留历史初始投入、已清盘基金、近乎封盘股票以及跨阶段累计分润与保本兑付结构，与当期运行分开核算
+                {tr(
+                  lang,
+                  '完整保留历史初始投入、已清盘基金、近乎封盘股票以及跨阶段累计分润与保本兑付结构，与当期运行分开核算',
+                  '完整保留歷史初始投入、已清盤基金、近乎封盤股票以及跨階段累計分潤與保本兌付結構，與當期運行分開核算',
+                  'Preserves original capital, liquidated funds, residual equities, cumulative profit splits, and principal-protected obligations separately from current operations.'
+                )}
               </span>
             </div>
 
             {/* 全周期累计 4 栏总账条（次级浅底与当期明确区隔） */}
             <section className="kh-kpi-strip grid grid-cols-1 divide-y divide-[var(--border-subtle)] bg-[var(--surface-2)] sm:grid-cols-2 sm:divide-y-0 xl:grid-cols-4 xl:divide-x">
               <div className="p-5 sm:border-b sm:border-r xl:border-b-0 xl:border-r-0 border-[var(--border-subtle)]">
-                <div className="kh-label">初始出资总盘（全周期）</div>
+                <div className="kh-label">
+                  {tr(lang, '初始出资总盘（全周期）', '初始出資總盤（全週期）', 'Initial Total Pool (Full Cycle)')}
+                </div>
                 <div className="num mt-2 text-2xl font-extrabold text-[var(--text-primary)] leading-none">
                   {fmtCurrencyCompact(summary.totalContributorPrincipal, lang)}
                 </div>
                 <div className="num mt-2 text-[0.72rem] text-[var(--text-tertiary)]">
-                  保本 {fmtCurrencyCompact(summary.protectedPrincipalTotal, lang)} + 自有{' '}
+                  {tr(lang, '保本', '保本', 'Protected')}{' '}
+                  {fmtCurrencyCompact(summary.protectedPrincipalTotal, lang)} +{' '}
+                  {tr(lang, '自有', '自有', 'Own')}{' '}
                   {fmtCurrencyCompact(summary.managerOwnPrincipal, lang)}
                 </div>
               </div>
 
               <div className="p-5 sm:border-b xl:border-b-0 border-[var(--border-subtle)]">
-                <div className="kh-label">全周期跨阶段累计盈亏</div>
+                <div className="kh-label">
+                  {tr(lang, '全周期跨阶段累计盈亏', '全週期跨階段累計盈虧', 'Full-Cycle Cumulative P&L')}
+                </div>
                 <div
                   className="num mt-2 text-2xl font-extrabold leading-none"
                   style={{
@@ -969,18 +1043,24 @@ export function AdminOverview({
                   {fmtCurrencyCompact(summary.totalCombinedPnl, lang)}
                 </div>
                 <div className="num mt-2 text-[0.72rem] text-[var(--text-tertiary)]">
-                  跨阶段净投入 {fmtCurrencyCompact(summary.totalRiskInvested, lang)} · 招行清盘{' '}
+                  {tr(lang, '跨阶段净投入', '跨階段淨投入', 'All-Stage Net')}{' '}
+                  {fmtCurrencyCompact(summary.totalRiskInvested, lang)} ·{' '}
+                  {tr(lang, '招行清盘', '招行清盤', 'CMB Liq.')}{' '}
                   {fmtCurrencyCompact(summary.closedRealizedPnl, lang)}
                 </div>
               </div>
 
               <div className="p-5 sm:border-r xl:border-r-0 border-[var(--border-subtle)]">
-                <div className="kh-label">全周期累计提取净留存</div>
+                <div className="kh-label">
+                  {tr(lang, '全周期累计提取净留存', '全週期累計提取淨留存', 'Cumulative Retained Profit')}
+                </div>
                 <div className="num mt-2 text-2xl font-extrabold text-[var(--up)] leading-none">
                   +{fmtCurrencyCompact(summary.totalExtractedProfit - summary.totalCommissionPaid, lang)}
                 </div>
                 <div className="num mt-2 text-[0.72rem] text-[var(--text-tertiary)]">
-                  总提取 {fmtCurrencyCompact(summary.totalExtractedProfit, lang)} · 分成 -
+                  {tr(lang, '总提取', '總提取', 'Extracted')}{' '}
+                  {fmtCurrencyCompact(summary.totalExtractedProfit, lang)} ·{' '}
+                  {tr(lang, '分成', '分成', 'Fees')} -
                   {fmtCurrencyCompact(summary.totalCommissionPaid, lang)}
                 </div>
               </div>
@@ -991,7 +1071,9 @@ export function AdminOverview({
                   {fmtCurrencyCompact(summary.totalProtectedLiability, lang)}
                 </div>
                 <div className="num mt-2 text-[0.72rem] text-[var(--text-tertiary)]">
-                  已付利息 {fmtCurrencyCompact(summary.totalInterestPaid, lang)} · 待结{' '}
+                  {tr(lang, '已付利息', '已付利息', 'Paid Int.')}{' '}
+                  {fmtCurrencyCompact(summary.totalInterestPaid, lang)} ·{' '}
+                  {tr(lang, '待结', '待結', 'Unpaid')}{' '}
                   {fmtCurrencyExact(summary.totalUnpaidFixedInterest)}
                 </div>
               </div>
@@ -1006,7 +1088,7 @@ export function AdminOverview({
                     <p className="kh-section-sub">{t('closedArchiveSub')}</p>
                   </div>
                   <span className="num text-xs text-[var(--text-tertiary)]">
-                    当期新增投入均为 ¥0
+                    {tr(lang, '当期新增投入均为 ¥0', '當期新增投入均為 ¥0', 'Current Stage New Capital ¥0')}
                   </span>
                 </div>
                 <div className="overflow-x-auto">
@@ -1016,10 +1098,10 @@ export function AdminOverview({
                         <th>{t('productName')}</th>
                         <th>{t('status')}</th>
                         <th>{t('closedDateLabel')}</th>
-                        <th className="text-right">历史原投入</th>
+                        <th className="text-right">{tr(lang, '历史原投入', '歷史原投入', 'Orig. Capital')}</th>
                         <th className="text-right">{t('transferredOutLabel')}</th>
                         <th className="text-right">{t('tailPositionLabel')}</th>
-                        <th className="text-right">历史累计盈亏</th>
+                        <th className="text-right">{tr(lang, '历史累计盈亏', '歷史累計盈虧', 'Historical P&L')}</th>
                         <th>{t('rotationRedirectedTo')}</th>
                       </tr>
                     </thead>
@@ -1041,10 +1123,11 @@ export function AdminOverview({
                           >
                             <td>
                               <div className="font-semibold text-[var(--text-secondary)] group-hover:text-[var(--brand)] transition-colors">
-                                {product.name}
+                                {localizeProductName(product.name, lang)}
                               </div>
                               <div className="text-xs text-[var(--text-tertiary)]">
-                                {product.platform} · 当期投入 ¥0
+                                {localizePlatformName(product.platform, lang)} ·{' '}
+                                {tr(lang, '当期投入 ¥0', '當期投入 ¥0', 'Stage Cap ¥0')}
                               </div>
                             </td>
                             <td>
@@ -1080,7 +1163,9 @@ export function AdminOverview({
                               {fmtCurrency(analytics.totalPnl)} ({fmtSignedPct(analytics.simpleReturn)})
                             </td>
                             <td className="text-xs font-medium text-[var(--brand)]">
-                              {targetProd ? `→ ${targetProd.platform} · ${targetProd.name}` : '-'}
+                              {targetProd
+                                ? `→ ${localizePlatformName(targetProd.platform, lang)} · ${localizeProductName(targetProd.name, lang)}`
+                                : '-'}
                             </td>
                           </tr>
                         );
@@ -1094,10 +1179,20 @@ export function AdminOverview({
                   <div className="mt-4 flex flex-col gap-3 border-t border-[var(--border-subtle)] pt-4">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <span className="text-xs font-bold text-[var(--text-secondary)]">
-                        前序阶段结转与中途已落袋分红
+                        {tr(
+                          lang,
+                          '前序阶段结转与中途已落袋分红',
+                          '前序階段結轉與中途已落袋分紅',
+                          'Prior Phase Rollover & Interim Distributions'
+                        )}
                       </span>
                       <span className="text-[0.7rem] text-[var(--text-tertiary)]">
-                        完整记录前序阶段的本金回撤与中途净分红，避免仅看账面跌幅遗漏已实现收益
+                        {tr(
+                          lang,
+                          '完整记录前序阶段的本金回撤与中途净分红，避免仅看账面跌幅遗漏已实现收益',
+                          '完整紀錄前序階段的本金回撤與中途淨分紅，避免僅看帳面跌幅遺漏已實現收益',
+                          'Captures both prior principal drawdown and interim realized distributions so realized profits are never overlooked.'
+                        )}
                       </span>
                     </div>
                     {priorPhaseItems.map(({ product, bd }) => (
@@ -1112,7 +1207,8 @@ export function AdminOverview({
                           <div className="flex flex-col justify-center gap-1 px-4 py-3 md:border-r md:border-[var(--border-subtle)] bg-[var(--surface-2)]/45">
                             <div className="flex items-center justify-between gap-2">
                               <span className="font-semibold text-[0.84rem] text-[var(--text-secondary)] group-hover:text-[var(--brand)] transition-colors">
-                                {product.platform} · {product.name}
+                                {localizePlatformName(product.platform, lang)} ·{' '}
+                                {localizeProductName(product.name, lang)}
                               </span>
                               {onInspectProduct && (
                                 <ArrowUpRight
@@ -1122,11 +1218,15 @@ export function AdminOverview({
                               )}
                             </div>
                             <span className="kh-status-dot text-[var(--text-tertiary)]">
-                              前序已结转至当前阶段
+                              {tr(lang, '前序已结转至当前阶段', '前序已結轉至當前階段', 'Rolled into Current Stage')}
                             </span>
                             <div className="text-[0.7rem] text-[var(--text-tertiary)]">
-                              前序阶段（{fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}周期
-                              {bd.priorSpanLabel ? ` · ${bd.priorSpanLabel}` : ''}）
+                              {tr(
+                                lang,
+                                `前序阶段（${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}周期${bd.priorSpanLabel ? ` · ${bd.priorSpanLabel}` : ''}）`,
+                                `前序階段（${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}週期${bd.priorSpanLabel ? ` · ${bd.priorSpanLabel}` : ''}）`,
+                                `Prior Phases (${fmtCurrencyCompact(bd.priorPeakPrincipal, lang)}${bd.priorSpanLabel ? ` · ${bd.priorSpanLabel}` : ''})`
+                              )}
                             </div>
                           </div>
 
@@ -1137,7 +1237,7 @@ export function AdminOverview({
                                   <div className="flex items-center gap-1.5">
                                     <span className="h-1.5 w-1.5 rounded-full bg-[var(--text-tertiary)] shrink-0" />
                                     <span className="text-xs font-semibold text-[var(--text-secondary)]">
-                                      本金结转
+                                      {tr(lang, '本金结转', '本金結轉', 'Rollover')}
                                     </span>
                                   </div>
                                   <div className="num text-right">
@@ -1145,7 +1245,7 @@ export function AdminOverview({
                                       {fmtCurrency(bd.priorPeakPrincipal)}
                                     </div>
                                     <div className="text-[0.65rem] text-[var(--text-tertiary)]">
-                                      历史原投入
+                                      {tr(lang, '历史原投入', '歷史原投入', 'Orig. Capital')}
                                     </div>
                                   </div>
                                   <div className="num text-right">
@@ -1153,7 +1253,7 @@ export function AdminOverview({
                                       {fmtCurrency(bd.priorAccountEndValue)}
                                     </div>
                                     <div className="text-[0.65rem] text-[var(--text-tertiary)]">
-                                      结转至阶段三
+                                      {tr(lang, '结转至阶段三', '結轉至階段三', 'Rolled to Phase 3')}
                                     </div>
                                   </div>
                                   <div className="num text-right sm:col-span-2">
@@ -1162,7 +1262,7 @@ export function AdminOverview({
                                       {fmtSignedPct(bd.priorAccountLossRate)})
                                     </div>
                                     <div className="text-[0.66rem] text-[var(--text-tertiary)]">
-                                      账面本金回撤
+                                      {tr(lang, '账面本金回撤', '帳面本金回撤', 'Account Drawdown')}
                                     </div>
                                   </div>
                                 </div>
@@ -1173,7 +1273,7 @@ export function AdminOverview({
                                   <div className="flex items-center gap-1.5">
                                     <span className="h-1.5 w-1.5 rounded-full bg-[var(--up)] shrink-0" />
                                     <span className="text-xs font-semibold text-[var(--up)]">
-                                      中途分红
+                                      {tr(lang, '中途分红', '中途分紅', 'Interim Dist.')}
                                     </span>
                                   </div>
                                   <div className="num text-right text-[0.72rem] text-[var(--text-tertiary)]">
@@ -1181,7 +1281,7 @@ export function AdminOverview({
                                       .filter((d) => d.ownerRetained > 0)
                                       .map(
                                         (d) =>
-                                          `${d.label.split('（')[0]} +${fmtCurrency(d.ownerRetained)}`
+                                          `${localizePhaseShortLabel(d, lang)} +${fmtCurrency(d.ownerRetained)}`
                                       )
                                       .join(' · ')}
                                   </div>
@@ -1190,11 +1290,13 @@ export function AdminOverview({
                                       +{fmtCurrency(bd.priorRetained)}
                                     </div>
                                     <div className="text-[0.65rem] text-[var(--text-tertiary)]">
-                                      中途已落袋净留存
+                                      {tr(lang, '中途已落袋净留存', '中途已落袋淨留存', 'Interim Net Realized')}
                                     </div>
                                   </div>
                                   <div className="num text-right sm:col-span-2 text-[0.68rem] text-[var(--text-tertiary)]">
-                                    总提取 {fmtCurrency(bd.priorExtracted)} · 管理人分成 -
+                                    {tr(lang, '总提取', '總提取', 'Extracted')}{' '}
+                                    {fmtCurrency(bd.priorExtracted)} ·{' '}
+                                    {tr(lang, '管理人分成', '管理人分成', 'Manager Fees')} -
                                     {fmtCurrency(bd.priorCommission)}
                                   </div>
                                 </div>
@@ -1203,15 +1305,24 @@ export function AdminOverview({
 
                             <div className="border-t border-[var(--border-subtle)] bg-[var(--surface-2)]/55 px-4 py-2 text-[0.7rem] text-[var(--text-tertiary)] flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
                               <span>
-                                计入中途分红后前序加总：结转 {fmtCurrency(bd.priorAccountEndValue)}{' '}
-                                + 中途分红 {fmtCurrency(bd.priorRetained)} ={' '}
+                                {tr(
+                                  lang,
+                                  `计入中途分红后前序加总：结转 ${fmtCurrency(bd.priorAccountEndValue)} + 中途分红 ${fmtCurrency(bd.priorRetained)} = `,
+                                  `計入中途分紅後前序加總：結轉 ${fmtCurrency(bd.priorAccountEndValue)} + 中途分紅 ${fmtCurrency(bd.priorRetained)} = `,
+                                  `Prior Subtotal (w/ Dist.): Rolled ${fmtCurrency(bd.priorAccountEndValue)} + Interim ${fmtCurrency(bd.priorRetained)} = `
+                                )}
                                 <span className="num font-medium text-[var(--text-secondary)]">
                                   {fmtCurrency(bd.priorAccountEndValue + bd.priorRetained)}
                                 </span>
-                                （较账面回撤减亏 {fmtCurrency(bd.priorRetained)}）
+                                {tr(
+                                  lang,
+                                  `（较账面回撤减亏 ${fmtCurrency(bd.priorRetained)}）`,
+                                  `（較帳面回撤減虧 ${fmtCurrency(bd.priorRetained)}）`,
+                                  ` (offsets ${fmtCurrency(bd.priorRetained)} of drawdown)`
+                                )}
                               </span>
                               <span className="num">
-                                前序净盈亏{' '}
+                                {tr(lang, '前序净盈亏', '前序淨盈虧', 'Prior Net P&L')}{' '}
                                 <span
                                   className="font-medium"
                                   style={{
@@ -1336,7 +1447,7 @@ export function AdminOverview({
                         {summary.investorLiabilities.map((row) => (
                           <tr key={row.investorId}>
                             <td className="font-semibold">
-                              {row.name}{' '}
+                              {localizeInvestorName(row.name, lang)}{' '}
                               <span className="num text-xs font-normal text-[var(--text-tertiary)]">
                                 #{row.investorId}
                               </span>
@@ -1427,7 +1538,7 @@ export function AdminOverview({
                     +{fmtCurrencyCompact(summary.totalExtractedProfit, lang)}
                   </div>
                   <div className="num mt-1 text-xs text-[var(--text-tertiary)]">
-                    {data.profitRecords.length} 笔
+                    {data.profitRecords.length} {tr(lang, '笔', '筆', 'entries')}
                   </div>
                 </div>
               </div>
@@ -1438,7 +1549,7 @@ export function AdminOverview({
                     -{fmtCurrencyCompact(summary.totalCommissionPaid, lang)}
                   </div>
                   <div className="num mt-1 text-xs text-[var(--text-tertiary)]">
-                    {data.commissionRecords.length} 笔
+                    {data.commissionRecords.length} {tr(lang, '笔', '筆', 'entries')}
                   </div>
                 </div>
               </div>
@@ -1449,7 +1560,7 @@ export function AdminOverview({
                     -{fmtCurrencyCompact(summary.totalInterestPaid, lang)}
                   </div>
                   <div className="num mt-1 text-xs text-[var(--text-tertiary)]">
-                    {data.interestRecords.length} 笔
+                    {data.interestRecords.length} {tr(lang, '笔', '筆', 'entries')}
                   </div>
                 </div>
               </div>
@@ -1464,7 +1575,12 @@ export function AdminOverview({
                     {fmtCurrencyCompact(summary.closedRealizedPnl, lang)}
                   </div>
                   <div className="num mt-1 text-xs text-[var(--text-tertiary)]">
-                    {summary.closedProductCount} 只已清盘策略
+                    {tr(
+                      lang,
+                      `${summary.closedProductCount} 只已清盘策略`,
+                      `${summary.closedProductCount} 隻已清盤策略`,
+                      `${summary.closedProductCount} liquidated`
+                    )}
                   </div>
                 </div>
               </div>
@@ -1479,7 +1595,7 @@ export function AdminOverview({
                   {t('extractedProfit')}
                 </h3>
                 <span className="num text-xs text-[var(--text-tertiary)]">
-                  {data.profitRecords.length} 笔
+                  {data.profitRecords.length} {tr(lang, '笔', '筆', 'entries')}
                 </span>
               </div>
               <div className="max-h-[320px] overflow-y-auto">
@@ -1498,7 +1614,10 @@ export function AdminOverview({
                         <tr key={r.id}>
                           <td className="num text-xs text-[var(--text-secondary)]">{r.date}</td>
                           <td className="text-xs font-medium">
-                            {data.products.find((p) => p.id === r.productId)?.name || r.productId}
+                            {(() => {
+                              const pr = data.products.find((p) => p.id === r.productId);
+                              return pr ? localizeProductName(pr.name, lang) : r.productId;
+                            })()}
                           </td>
                           <td className="num text-right text-xs font-semibold text-[var(--up)]">
                             +{fmtCurrency(r.amount)}
@@ -1516,7 +1635,7 @@ export function AdminOverview({
                   {t('commissionPaid')}
                 </h3>
                 <span className="num text-xs text-[var(--text-tertiary)]">
-                  {data.commissionRecords.length} 笔
+                  {data.commissionRecords.length} {tr(lang, '笔', '筆', 'entries')}
                 </span>
               </div>
               <div className="max-h-[320px] overflow-y-auto">
@@ -1534,7 +1653,9 @@ export function AdminOverview({
                       .map((r) => (
                         <tr key={r.id}>
                           <td className="num text-xs text-[var(--text-secondary)]">{r.date}</td>
-                          <td className="text-xs font-medium">{r.managerName}</td>
+                          <td className="text-xs font-medium">
+                            {localizeManagerName(r.managerName, lang)}
+                          </td>
                           <td className="num text-right text-xs font-semibold text-[var(--orange-500)]">
                             -{fmtCurrency(r.amount)}
                           </td>
@@ -1551,7 +1672,7 @@ export function AdminOverview({
                   {t('interestPaid')}
                 </h3>
                 <span className="num text-xs text-[var(--text-tertiary)]">
-                  {data.interestRecords.length} 笔
+                  {data.interestRecords.length} {tr(lang, '笔', '筆', 'entries')}
                 </span>
               </div>
               <div className="max-h-[320px] overflow-y-auto">
@@ -1570,8 +1691,10 @@ export function AdminOverview({
                         <tr key={r.id}>
                           <td className="num text-xs text-[var(--text-secondary)]">{r.date}</td>
                           <td className="text-xs font-medium">
-                            {data.investors.find((i) => i.id === r.investorId)?.name ||
-                              r.investorId}
+                            {(() => {
+                              const inv = data.investors.find((i) => i.id === r.investorId);
+                              return inv ? localizeInvestorName(inv.name, lang) : r.investorId;
+                            })()}
                           </td>
                           <td className="num text-right text-xs font-semibold text-[var(--brand)]">
                             -{fmtCurrency(r.amount)}

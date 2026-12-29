@@ -227,11 +227,13 @@ export async function createOrRewrapVaultEnrollment(
   slotId: string,
   password: string,
   existingDekB64?: string,
-  iterations = DEFAULT_KDF_ITERATIONS
+  iterations = DEFAULT_KDF_ITERATIONS,
+  kdfInput: 'password' | 'sha256-hex' = 'password'
 ) {
   const dekBytes = existingDekB64 ? base64ToBytes(existingDekB64) : randomBytes(32);
   const salt = randomBytes(16);
-  const kek = await deriveKekFromPassword(password, salt, iterations);
+  const kdfSecret = kdfInput === 'sha256-hex' ? await sha256Hex(password) : password;
+  const kek = await deriveKekFromPassword(kdfSecret, salt, iterations);
   const wrapped = await aesGcmEncrypt(kek, dekBytes);
   return {
     slotId,
@@ -239,6 +241,29 @@ export async function createOrRewrapVaultEnrollment(
     saltB64: bytesToBase64(salt),
     wrappedDekIvB64: bytesToBase64(wrapped.iv),
     wrappedDekB64: bytesToBase64(wrapped.ciphertext),
+    kdfInput,
+    updatedAt: new Date().toISOString(),
+  };
+}
+
+/** 过渡迁移辅助：仅用于从旧版明文 latest.json 的 SHA-256 哈希一次性封装为兼容分片，管理员后续重设口令后自动升级为独立口令模式 */
+export async function createVaultEnrollmentFromSha256Hash(
+  slotId: string,
+  sha256HashHex: string,
+  existingDekB64?: string,
+  iterations = DEFAULT_KDF_ITERATIONS
+) {
+  const dekBytes = existingDekB64 ? base64ToBytes(existingDekB64) : randomBytes(32);
+  const salt = randomBytes(16);
+  const kek = await deriveKekFromPassword(sha256HashHex, salt, iterations);
+  const wrapped = await aesGcmEncrypt(kek, dekBytes);
+  return {
+    slotId,
+    dekB64: bytesToBase64(dekBytes),
+    saltB64: bytesToBase64(salt),
+    wrappedDekIvB64: bytesToBase64(wrapped.iv),
+    wrappedDekB64: bytesToBase64(wrapped.ciphertext),
+    kdfInput: 'sha256-hex' as const,
     updatedAt: new Date().toISOString(),
   };
 }
@@ -282,10 +307,13 @@ export async function decryptEnvelopeWithPassword<T = unknown>(params: {
   payloadIvB64: string;
   payloadB64: string;
   iterations?: number;
+  kdfInput?: 'password' | 'sha256-hex';
 }): Promise<{ dekB64: string; payload: T }> {
   const salt = base64ToBytes(params.saltB64);
+  const kdfSecret =
+    params.kdfInput === 'sha256-hex' ? await sha256Hex(params.password) : params.password;
   const kek = await deriveKekFromPassword(
-    params.password,
+    kdfSecret,
     salt,
     params.iterations ?? DEFAULT_KDF_ITERATIONS
   );

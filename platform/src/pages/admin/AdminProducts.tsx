@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Eye, Pencil, Plus, Trash2, X } from 'lucide-react';
+import { ChevronDown, ChevronUp, Eye, Pencil, Plus, Trash2, X } from 'lucide-react';
 import {
   computeProductAnalytics,
   fmtCurrency,
@@ -16,10 +16,17 @@ import type {
   BenchmarkId,
   CashFlowItem,
   PlatformDataV2,
+  ProductPhase,
   ProductStatus,
   ProductV2,
 } from '../../core/schema';
 import type { I18nKey, Lang } from '../../i18n/dict';
+import {
+  localizePhaseLabel,
+  localizePlatformName,
+  localizeProductName,
+  tr,
+} from '../../i18n/localize';
 
 interface AdminProductsProps {
   data: PlatformDataV2;
@@ -56,9 +63,11 @@ export function AdminProducts({
   }, [data.products]);
   const [editing, setEditing] = useState<ProductV2 | null>(null);
   const [isNew, setIsNew] = useState(false);
+  const [expandedPhaseIdx, setExpandedPhaseIdx] = useState<number | null>(null);
 
   const openNew = () => {
     setIsNew(true);
+    setExpandedPhaseIdx(null);
     setEditing({
       id: generateUniqueId('P'),
       name: '',
@@ -81,6 +90,7 @@ export function AdminProducts({
 
   const openEdit = (p: ProductV2) => {
     setIsNew(false);
+    setExpandedPhaseIdx(null);
     setEditing({
       ...p,
       status: p.status || 'active',
@@ -104,11 +114,35 @@ export function AdminProducts({
   const handleSave = (e: React.FormEvent) => {
     e.preventDefault();
     if (!editing || !editing.name.trim()) return;
+    const cleanPhases: ProductPhase[] = editing.phases
+      .filter((ph) => ph.id.trim() && ph.label.trim())
+      .map((ph) => ({
+        id: ph.id.trim(),
+        label: ph.label.trim(),
+        ...(ph.labelHant?.trim() ? { labelHant: ph.labelHant.trim() } : {}),
+        ...(ph.labelEn?.trim() ? { labelEn: ph.labelEn.trim() } : {}),
+        ...(ph.startDate?.trim() ? { startDate: ph.startDate.trim() } : {}),
+        ...(ph.endDate?.trim() ? { endDate: ph.endDate.trim() } : {}),
+        ...(ph.capitalStructure?.trim() ? { capitalStructure: ph.capitalStructure.trim() } : {}),
+        ...(ph.cooperationTerms?.trim() ? { cooperationTerms: ph.cooperationTerms.trim() } : {}),
+        ...(ph.statusNote?.trim() ? { statusNote: ph.statusNote.trim() } : {}),
+        ...(ph.ownerPrincipal != null && Number.isFinite(ph.ownerPrincipal)
+          ? { ownerPrincipal: ph.ownerPrincipal }
+          : {}),
+        ...(ph.managerMargin != null && Number.isFinite(ph.managerMargin)
+          ? { managerMargin: ph.managerMargin }
+          : {}),
+        ...(ph.compensationReceived != null && Number.isFinite(ph.compensationReceived)
+          ? { compensationReceived: ph.compensationReceived }
+          : {}),
+        ...(ph.profitSplitRatio?.trim() ? { profitSplitRatio: ph.profitSplitRatio.trim() } : {}),
+      }));
     const clean: ProductV2 = {
       ...editing,
       name: editing.name.trim(),
       platform: editing.platform.trim(),
       excludeFromRiskTotal: editing.category === 'cash' || editing.excludeFromRiskTotal,
+      phases: cleanPhases,
       transactions: editing.transactions.filter((tx) => tx.date && tx.amount > 0),
     };
     onUpdateData((prev) => {
@@ -119,16 +153,61 @@ export function AdminProducts({
         ...prev,
         products: prev.products.map((p) => (p.id === clean.id ? clean : p)),
       };
-    }, `已保存产品 ${clean.name}`);
+    }, tr(lang, `已保存产品 ${clean.name}`, `已儲存產品 ${clean.name}`, `Saved product ${clean.name}`));
     setEditing(null);
   };
 
   const handleDelete = (p: ProductV2) => {
-    if (!confirm(`确认删除产品「${p.name}」吗？`)) return;
+    if (
+      !confirm(
+        tr(
+          lang,
+          `确认删除产品「${p.name}」吗？`,
+          `確認刪除產品「${p.name}」嗎？`,
+          `Delete product "${p.name}"?`
+        )
+      )
+    )
+      return;
     onUpdateData(
       (prev) => ({ ...prev, products: prev.products.filter((item) => item.id !== p.id) }),
-      `已删除产品 ${p.name}`
+      tr(lang, `已删除产品 ${p.name}`, `已刪除產品 ${p.name}`, `Deleted product ${p.name}`)
     );
+  };
+
+  const addPhaseRow = () => {
+    if (!editing) return;
+    const nextNum = editing.phases.length + 1;
+    const nextPhase: ProductPhase = {
+      id: `phase${nextNum}`,
+      label: tr(lang, `阶段 ${nextNum}`, `階段 ${nextNum}`, `Phase ${nextNum}`),
+      startDate: todayIso(),
+    };
+    const nextPhases = [...editing.phases, nextPhase];
+    setEditing({ ...editing, phases: nextPhases });
+    setExpandedPhaseIdx(nextPhases.length - 1);
+  };
+
+  const updatePhase = (idx: number, patch: Partial<ProductPhase>) => {
+    if (!editing) return;
+    const nextPhases = editing.phases.map((ph, i) => (i === idx ? { ...ph, ...patch } : ph));
+    setEditing({ ...editing, phases: nextPhases });
+  };
+
+  const removePhase = (idx: number) => {
+    if (!editing) return;
+    setEditing({ ...editing, phases: editing.phases.filter((_, i) => i !== idx) });
+    if (expandedPhaseIdx === idx) setExpandedPhaseIdx(null);
+    else if (expandedPhaseIdx !== null && expandedPhaseIdx > idx) {
+      setExpandedPhaseIdx(expandedPhaseIdx - 1);
+    }
+  };
+
+  const parseOptNumber = (raw: string): number | undefined => {
+    const trimmed = raw.trim();
+    if (!trimmed) return undefined;
+    const n = parseFloat(trimmed);
+    return Number.isFinite(n) ? n : undefined;
   };
 
   const addTxRow = () => {
@@ -165,7 +244,12 @@ export function AdminProducts({
             {t('productListTitle')}
           </h1>
           <p className="mt-1 text-xs text-[var(--text-tertiary)]">
-            {products.length} 个实盘产品（支持自定义类别、基准指数、现金标识与阶段切分）
+            {tr(
+              lang,
+              `${products.length} 个实盘产品（支持自定义类别、基准指数、现金标识与阶段切分）`,
+              `${products.length} 個實盤產品（支援自訂類別、基準指數、現金標識與階段切分）`,
+              `${products.length} live products (custom categories, benchmarks, cash flags, and operating phases)`
+            )}
           </p>
         </div>
         <button type="button" onClick={openNew} className="kh-btn kh-btn-primary">
@@ -182,12 +266,14 @@ export function AdminProducts({
                 <th>{t('productName')}</th>
                 <th>{t('status')}</th>
                 <th>{t('category')}</th>
-                <th className="text-right">当期投入</th>
+                <th className="text-right">{tr(lang, '当期投入', '當期投入', 'Stage Capital')}</th>
                 <th className="text-right">{t('marketValue')}</th>
-                <th className="text-right">当期净值</th>
+                <th className="text-right">{tr(lang, '当期净值', '當期淨值', 'Stage NAV')}</th>
                 <th className="text-right">{t('cumulativeNav')}</th>
-                <th className="text-right">当期收益</th>
-                <th className="text-right">当期{t('maxDrawdown')}</th>
+                <th className="text-right">{tr(lang, '当期收益', '當期收益', 'Stage Return')}</th>
+                <th className="text-right">
+                  {tr(lang, `当期${t('maxDrawdown')}`, `當期${t('maxDrawdown')}`, `Stage ${t('maxDrawdown')}`)}
+                </th>
                 <th className="text-right">{t('actions')}</th>
               </tr>
             </thead>
@@ -202,12 +288,16 @@ export function AdminProducts({
                 return (
                   <tr key={p.id} style={{ opacity: pa.isClosed ? 0.82 : 1 }}>
                     <td>
-                      <div className="font-semibold text-[var(--text-primary)]">{p.name}</div>
+                      <div className="font-semibold text-[var(--text-primary)]">
+                        {localizeProductName(p.name, lang)}
+                      </div>
                       <div className="mt-0.5 text-xs text-[var(--text-tertiary)]">
-                        {p.platform}
+                        {localizePlatformName(p.platform, lang)}
                         {targetProd && (
                           <span className="ml-1.5 font-medium text-[var(--brand)]">
-                            · {t('rotationRedirectedTo')} → {targetProd.platform} · {targetProd.name}
+                            · {t('rotationRedirectedTo')} →{' '}
+                            {localizePlatformName(targetProd.platform, lang)} ·{' '}
+                            {localizeProductName(targetProd.name, lang)}
                           </span>
                         )}
                       </div>
@@ -224,7 +314,8 @@ export function AdminProducts({
                       <div>{fmtCurrencyCompact(pa.currentPhaseInvested, lang)}</div>
                       {(pa.isClosed || pa.isWindingDown) && (
                         <div className="text-[0.68rem] text-[var(--text-tertiary)]">
-                          历史原投入 {fmtCurrencyCompact(pa.basePrincipal, lang)}
+                          {tr(lang, '历史原投入', '歷史原投入', 'Orig. Capital')}{' '}
+                          {fmtCurrencyCompact(pa.basePrincipal, lang)}
                         </div>
                       )}
                     </td>
@@ -252,7 +343,7 @@ export function AdminProducts({
                       {fmtSignedPct(pa.currentPhaseReturn)}
                       {pa.currentPhaseDrawdownIsNotional && (
                         <div className="text-[0.66rem] font-normal text-[var(--text-tertiary)]">
-                          名义口径
+                          {t('notionalBasis')}
                         </div>
                       )}
                     </td>
@@ -262,7 +353,9 @@ export function AdminProducts({
                       </div>
                       {pa.currentPhase && (
                         <div className="text-[0.68rem] text-[var(--text-tertiary)]">
-                          {pa.currentPhaseDrawdownIsNotional ? '当前阶段 · 名义' : '当前阶段'}
+                          {pa.currentPhaseDrawdownIsNotional
+                            ? t('currentPhaseNotionalTag')
+                            : t('currentPhaseTag')}
                         </div>
                       )}
                     </td>
@@ -375,7 +468,7 @@ export function AdminProducts({
                 </div>
                 <div>
                   <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                    对标基准指数
+                    {tr(lang, '对标基准指数', '對標基準指數', 'Benchmark Index')}
                   </label>
                   <select
                     className="kh-input"
@@ -387,17 +480,21 @@ export function AdminProducts({
                       })
                     }
                   >
-                    <option value="">无</option>
+                    <option value="">{tr(lang, '无', '無', 'None')}</option>
                     <option value="csi1000">{t('benchmarkCsi1000')}</option>
                     <option value="cta">{t('benchmarkCta')}</option>
                     <option value="hs300">{t('benchmarkHs300')}</option>
-                    <option value="citicComposite">{t('benchmarkCiticComposite')}</option>
-                    <option value="zhongtaiComposite">{t('benchmarkZhongtaiComposite')}</option>
+                    <option value="citicComposite" title={t('benchmarkCiticCompositeDetail')}>
+                      {t('benchmarkCiticComposite')}
+                    </option>
+                    <option value="zhongtaiComposite" title={t('benchmarkZhongtaiCompositeDetail')}>
+                      {t('benchmarkZhongtaiComposite')}
+                    </option>
                   </select>
                 </div>
                 <div>
                   <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                    产品状态
+                    {tr(lang, '产品状态', '產品狀態', 'Product Status')}
                   </label>
                   <select
                     className="kh-input"
@@ -436,7 +533,7 @@ export function AdminProducts({
                   <div className="sm:col-span-2 grid grid-cols-1 gap-3 sm:grid-cols-2 kh-subcard p-3">
                     <div>
                       <label className="mb-1 block text-xs font-semibold text-[var(--text-secondary)]">
-                        {t('rotationRedirectedTo')}（目标产品）
+                        {t('rotationRedirectedTo')}（{tr(lang, '目标产品', '目標產品', 'Target')}）
                       </label>
                       <select
                         className="kh-input h-9 text-xs"
@@ -461,12 +558,13 @@ export function AdminProducts({
                           }
                         }}
                       >
-                        <option value="">无转投关联</option>
+                        <option value="">{tr(lang, '无转投关联', '無轉投關聯', 'No rotation link')}</option>
                         {products
                           .filter((item) => item.id !== editing.id && item.status !== 'closed')
                           .map((item) => (
                             <option key={item.id} value={item.id}>
-                              {item.platform} · {item.name}
+                              {localizePlatformName(item.platform, lang)} ·{' '}
+                              {localizeProductName(item.name, lang)}
                             </option>
                           ))}
                       </select>
@@ -509,11 +607,275 @@ export function AdminProducts({
                 />
               </div>
 
+              {/* 运行阶段配置 (phases) */}
+              <div className="kh-subcard p-3.5">
+                <div className="mb-2.5 flex items-center justify-between">
+                  <span className="text-xs font-bold text-[var(--text-primary)]">
+                    {t('phasesSectionTitle')} ({editing.phases.length})
+                  </span>
+                  <button
+                    type="button"
+                    onClick={addPhaseRow}
+                    className="kh-btn kh-btn-ghost kh-btn-sm"
+                  >
+                    <Plus size={13} />
+                    <span>{t('addPhaseBtn')}</span>
+                  </button>
+                </div>
+
+                {editing.phases.length === 0 ? (
+                  <p className="text-xs text-[var(--text-tertiary)]">{t('noPhasesHint')}</p>
+                ) : (
+                  <div className="flex flex-col gap-2 max-h-[280px] overflow-y-auto">
+                    {editing.phases.map((ph, idx) => {
+                      const isExpanded = expandedPhaseIdx === idx;
+                      return (
+                        <div
+                          key={`${ph.id}-${idx}`}
+                          className="kh-squircle rounded-[10px] border border-[var(--border)] bg-[var(--surface)] overflow-hidden"
+                        >
+                          <div className="flex items-center justify-between gap-2 px-3 py-2">
+                            <button
+                              type="button"
+                              onClick={() => setExpandedPhaseIdx(isExpanded ? null : idx)}
+                              className="flex flex-1 items-center gap-2 min-w-0 bg-transparent border-0 p-0 text-left cursor-pointer"
+                            >
+                              {isExpanded ? (
+                                <ChevronUp size={14} className="shrink-0 text-[var(--text-tertiary)]" />
+                              ) : (
+                                <ChevronDown size={14} className="shrink-0 text-[var(--text-tertiary)]" />
+                              )}
+                              <span className="num rounded-[5px] bg-[var(--brand-soft)] px-1.5 py-0.5 text-[0.68rem] font-semibold text-[var(--brand)] shrink-0">
+                                {ph.id || `#${idx + 1}`}
+                              </span>
+                              <span className="truncate text-xs font-semibold text-[var(--text-primary)]">
+                                {localizePhaseLabel(ph, lang) || '-'}
+                              </span>
+                              <span className="num text-[0.68rem] text-[var(--text-tertiary)] shrink-0 ml-auto">
+                                {ph.startDate || '-'} ~ {ph.endDate || tr(lang, '至今', '至今', 'Now')}
+                              </span>
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => removePhase(idx)}
+                              className="kh-btn kh-btn-danger kh-btn-sm shrink-0"
+                            >
+                              <Trash2 size={12} />
+                            </button>
+                          </div>
+
+                          {isExpanded && (
+                            <div className="border-t border-[var(--border-subtle)] bg-[var(--surface-2)]/50 p-3 flex flex-col gap-2.5">
+                              <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseIdLabel')}
+                                  </label>
+                                  <input
+                                    type="text"
+                                    className="kh-input h-8 text-xs num"
+                                    value={ph.id}
+                                    onChange={(e) => updatePhase(idx, { id: e.target.value })}
+                                    required
+                                  />
+                                </div>
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseStartLabel')}
+                                  </label>
+                                  <input
+                                    type="date"
+                                    className="kh-input h-8 text-xs num"
+                                    value={ph.startDate || ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, { startDate: e.target.value || undefined })
+                                    }
+                                  />
+                                </div>
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseEndLabel')}
+                                  </label>
+                                  <input
+                                    type="date"
+                                    className="kh-input h-8 text-xs num"
+                                    value={ph.endDate || ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, { endDate: e.target.value || undefined })
+                                    }
+                                  />
+                                </div>
+                              </div>
+
+                              <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseNameZhLabel')}
+                                  </label>
+                                  <input
+                                    type="text"
+                                    className="kh-input h-8 text-xs"
+                                    value={ph.label}
+                                    onChange={(e) => updatePhase(idx, { label: e.target.value })}
+                                    required
+                                  />
+                                </div>
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseNameHantLabel')}
+                                  </label>
+                                  <input
+                                    type="text"
+                                    className="kh-input h-8 text-xs"
+                                    value={ph.labelHant || ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, { labelHant: e.target.value || undefined })
+                                    }
+                                  />
+                                </div>
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseNameEnLabel')}
+                                  </label>
+                                  <input
+                                    type="text"
+                                    className="kh-input h-8 text-xs"
+                                    value={ph.labelEn || ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, { labelEn: e.target.value || undefined })
+                                    }
+                                  />
+                                </div>
+                              </div>
+
+                              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseOwnerPrincipalLabel')}
+                                  </label>
+                                  <input
+                                    type="number"
+                                    step="0.01"
+                                    className="kh-input h-8 text-xs num"
+                                    value={ph.ownerPrincipal ?? ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, {
+                                        ownerPrincipal: parseOptNumber(e.target.value),
+                                      })
+                                    }
+                                  />
+                                </div>
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseManagerMarginLabel')}
+                                  </label>
+                                  <input
+                                    type="number"
+                                    step="0.01"
+                                    className="kh-input h-8 text-xs num"
+                                    value={ph.managerMargin ?? ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, {
+                                        managerMargin: parseOptNumber(e.target.value),
+                                      })
+                                    }
+                                  />
+                                </div>
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseCompensationLabel')}
+                                  </label>
+                                  <input
+                                    type="number"
+                                    step="0.01"
+                                    className="kh-input h-8 text-xs num"
+                                    value={ph.compensationReceived ?? ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, {
+                                        compensationReceived: parseOptNumber(e.target.value),
+                                      })
+                                    }
+                                  />
+                                </div>
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseSplitRatioLabel')}
+                                  </label>
+                                  <input
+                                    type="text"
+                                    className="kh-input h-8 text-xs"
+                                    placeholder="50% / 50%"
+                                    value={ph.profitSplitRatio || ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, {
+                                        profitSplitRatio: e.target.value || undefined,
+                                      })
+                                    }
+                                  />
+                                </div>
+                              </div>
+
+                              <div className="grid grid-cols-1 gap-2">
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('capitalStructureLabel')}
+                                  </label>
+                                  <input
+                                    type="text"
+                                    className="kh-input h-8 text-xs"
+                                    value={ph.capitalStructure || ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, {
+                                        capitalStructure: e.target.value || undefined,
+                                      })
+                                    }
+                                  />
+                                </div>
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('cooperationTermsLabel')}
+                                  </label>
+                                  <input
+                                    type="text"
+                                    className="kh-input h-8 text-xs"
+                                    value={ph.cooperationTerms || ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, {
+                                        cooperationTerms: e.target.value || undefined,
+                                      })
+                                    }
+                                  />
+                                </div>
+                                <div>
+                                  <label className="mb-1 block text-[0.68rem] font-semibold text-[var(--text-tertiary)]">
+                                    {t('phaseStatusNoteLabel')}
+                                  </label>
+                                  <input
+                                    type="text"
+                                    className="kh-input h-8 text-xs"
+                                    value={ph.statusNote || ''}
+                                    onChange={(e) =>
+                                      updatePhase(idx, {
+                                        statusNote: e.target.value || undefined,
+                                      })
+                                    }
+                                  />
+                                </div>
+                              </div>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+
               {/* 出入金明细 */}
               <div className="kh-subcard p-3.5">
                 <div className="mb-2.5 flex items-center justify-between">
                   <span className="text-xs font-bold text-[var(--text-primary)]">
-                    产品资金池出入金记录 ({editing.transactions.length})
+                    {tr(lang, '产品资金池出入金记录', '產品資金池出入金紀錄', 'Product Pool Cash Flows')} ({editing.transactions.length})
                   </span>
                   <button
                     type="button"

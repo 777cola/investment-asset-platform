@@ -85,28 +85,28 @@ export function LoginPage({
               <div className="py-4">
                 <div className="flex items-center gap-2 text-[0.85rem] font-semibold text-[#f3f1ec]">
                   <span className="h-1 w-1 rounded-full bg-[#d4b483]" />
-                  <span>本金与收益，一目了然</span>
+                  <span>{t('loginBenefit1Title')}</span>
                 </div>
                 <div className="mt-1 pl-3 text-xs leading-relaxed text-[#8d93a0]">
-                  当前投入、最新估值与历史账目清晰分列，无需金融背景也能轻松读懂。
+                  {t('loginBenefit1Desc')}
                 </div>
               </div>
               <div className="py-4">
                 <div className="flex items-center gap-2 text-[0.85rem] font-semibold text-[#f3f1ec]">
                   <span className="h-1 w-1 rounded-full bg-[#d4b483]" />
-                  <span>利息与流水，逐笔可查</span>
+                  <span>{t('loginBenefit2Title')}</span>
                 </div>
                 <div className="mt-1 pl-3 text-xs leading-relaxed text-[#8d93a0]">
-                  每笔资金进出与利息发放完整留档，随时支持导出清晰对账单。
+                  {t('loginBenefit2Desc')}
                 </div>
               </div>
               <div className="pt-4">
                 <div className="flex items-center gap-2 text-[0.85rem] font-semibold text-[#f3f1ec]">
                   <span className="h-1 w-1 rounded-full bg-[#d4b483]" />
-                  <span>专属账户，独立加密</span>
+                  <span>{t('loginBenefit3Title')}</span>
                 </div>
                 <div className="mt-1 pl-3 text-xs leading-relaxed text-[#8d93a0]">
-                  每位客户独立凭证访问，您的个人资产明细仅自己可见。
+                  {t('loginBenefit3Desc')}
                 </div>
               </div>
             </div>
@@ -132,9 +132,7 @@ export function LoginPage({
                   {role === 'investor' ? t('investorLogin') : t('adminLogin')}
                 </h2>
                 <p className="mt-1 text-xs text-[var(--text-tertiary)]">
-                  {role === 'investor'
-                    ? '请输入您的姓名与密码，进入个人资产视图'
-                    : '管理员身份登录，维护估值与发布数据'}
+                  {role === 'investor' ? t('loginInvestorSub') : t('loginAdminSub')}
                 </p>
               </div>
               {role === 'admin' && (
@@ -144,7 +142,7 @@ export function LoginPage({
                   className="inline-flex items-center gap-1 bg-transparent border-0 text-xs text-[var(--text-tertiary)] hover:text-[var(--text-primary)] cursor-pointer shrink-0 pt-1 transition-colors"
                 >
                   <ArrowLeft size={12} />
-                  <span>返回</span>
+                  <span>{t('loginBack')}</span>
                 </button>
               )}
             </div>
@@ -243,7 +241,7 @@ export function LoginPage({
                 <div className="relative mb-4 flex items-center justify-center">
                   <span className="w-full border-t border-[var(--border-subtle)]" />
                   <span className="bg-[var(--surface)] px-3 text-[0.7rem] text-[var(--text-muted)] shrink-0">
-                    或先体验界面
+                    {t('loginOrPreview')}
                   </span>
                   <span className="w-full border-t border-[var(--border-subtle)]" />
                 </div>
@@ -270,10 +268,10 @@ export function LoginPage({
                     </span>
                     <div className="min-w-0">
                       <div className="text-[0.84rem] font-bold text-[var(--text-primary)] leading-tight">
-                        免密体验演示账户
+                        {t('loginDemoCardTitle')}
                       </div>
                       <div className="mt-0.5 truncate text-[0.72rem] text-[var(--text-tertiary)]">
-                        直接浏览模拟资产视图与对账单，无需密码
+                        {t('loginDemoCardDesc')}
                       </div>
                     </div>
                   </div>
@@ -289,7 +287,7 @@ export function LoginPage({
           <div className="flex items-center justify-between border-t border-[var(--border-subtle)] pt-4 text-xs text-[var(--text-tertiary)]">
             <span className="inline-flex items-center gap-1.5">
               <ShieldCheck size={13} className="text-[var(--up)] shrink-0" />
-              <span>专属加密访问</span>
+              <span>{t('loginPrivateEncrypted')}</span>
             </span>
             <button
               type="button"

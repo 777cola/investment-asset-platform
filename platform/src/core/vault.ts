@@ -108,7 +108,12 @@ export async function buildVaultReleaseBundle(
       schemaVersion: 2,
       slotId: admin.vault.slotId,
       role: 'admin',
-      kdf: { algorithm: 'PBKDF2', hash: 'SHA-256', iterations },
+      kdf: {
+        algorithm: 'PBKDF2',
+        hash: 'SHA-256',
+        iterations,
+        ...(admin.vault.kdfInput === 'sha256-hex' ? { input: 'sha256-hex' as const } : {}),
+      },
       saltB64: admin.vault.saltB64,
       wrappedDekIvB64: admin.vault.wrappedDekIvB64,
       wrappedDekB64: admin.vault.wrappedDekB64,
@@ -144,7 +149,12 @@ export async function buildVaultReleaseBundle(
       schemaVersion: 2,
       slotId: inv.vault.slotId,
       role: 'investor',
-      kdf: { algorithm: 'PBKDF2', hash: 'SHA-256', iterations },
+      kdf: {
+        algorithm: 'PBKDF2',
+        hash: 'SHA-256',
+        iterations,
+        ...(inv.vault.kdfInput === 'sha256-hex' ? { input: 'sha256-hex' as const } : {}),
+      },
       saltB64: inv.vault.saltB64,
       wrappedDekIvB64: inv.vault.wrappedDekIvB64,
       wrappedDekB64: inv.vault.wrappedDekB64,
@@ -232,6 +242,7 @@ export async function unlockVaultFromManifest(params: {
     payloadIvB64: encFile.payloadIvB64,
     payloadB64: encFile.payloadB64,
     iterations: encFile.kdf.iterations,
+    kdfInput: encFile.kdf.input,
   });
 
   if (encFile.role === 'admin') {

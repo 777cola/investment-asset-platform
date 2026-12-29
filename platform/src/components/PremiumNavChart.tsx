@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react';
 import type { EChartsCoreOption } from 'echarts/core';
 import { EChartBox, echarts, getChartPalette } from './EChartBox';
 import { fmtNav, fmtPct, fmtSignedPct } from '../core/finance';
+import type { Lang } from '../i18n/dict';
+import { tr } from '../i18n/localize';
 
 export interface NavChartPoint {
   date: string;
@@ -16,11 +18,14 @@ export interface PremiumNavChartProps {
   points: NavChartPoint[];
   primaryLabel: string;
   benchmarkLabel?: string;
+  /** 基准详细成分说明（鼠标悬停于基准名称或图表提示框时展示） */
+  benchmarkDetail?: string;
   cumulativeLabel?: string;
   excessLabel?: string;
   navModeLabel?: string;
   maxDrawdownLabel?: string;
   theme: 'light' | 'dark';
+  lang?: Lang;
   primaryColor?: string;
   height?: number;
   compact?: boolean;
@@ -78,11 +83,13 @@ export function PremiumNavChart({
   points,
   primaryLabel,
   benchmarkLabel,
+  benchmarkDetail,
   cumulativeLabel,
   excessLabel = '超额收益',
   navModeLabel = '净值曲线',
   maxDrawdownLabel = '最大回撤',
   theme,
+  lang = 'zh',
   primaryColor,
   height = 300,
   compact = false,
@@ -317,19 +324,23 @@ export function PremiumNavChart({
             const color = ex >= 0 ? pal.up : pal.down;
             const sign = ex >= 0 ? '+' : '';
             const displaySeriesName = prepared.hasNotional
-              ? `${primaryLabel}(名义去杠杆)`
+              ? `${primaryLabel}(${tr(lang, '名义去杠杆', '名義去槓桿', 'Notional')})`
               : primaryLabel;
+            const benchDetailHtml = benchmarkDetail
+              ? `<div style="margin-top:4px;font-size:10.5px;color:${pal.text};line-height:1.4">${benchmarkLabel}: ${benchmarkDetail}</div>`
+              : '';
             return `
               <div style="min-width:196px;font-family:var(--font-sans)">
                 <div style="font-family:DM Mono,monospace;font-size:11px;color:${pal.text};margin-bottom:6px">${d}</div>
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:16px">
-                  <span style="font-size:12px;color:${pal.textStrong};font-weight:600">${excessLabel}${prepared.hasNotional ? '(名义)' : ''}</span>
+                  <span style="font-size:12px;color:${pal.textStrong};font-weight:600">${excessLabel}${prepared.hasNotional ? `(${tr(lang, '名义', '名義', 'Notional')})` : ''}</span>
                   <span style="font-family:DM Mono,monospace;font-size:13px;font-weight:700;color:${color}">${sign}${ex.toFixed(2)}%</span>
                 </div>
                 <div style="margin-top:6px;padding-top:6px;border-top:1px solid ${pal.gridLine};display:flex;justify-content:space-between;gap:12px;font-family:DM Mono,monospace;font-size:11px;color:${pal.text}">
                   <span>${displaySeriesName}: ${pv.toFixed(4)}</span>
                   ${bv != null ? `<span>${benchmarkLabel}: ${bv.toFixed(4)}</span>` : ''}
                 </div>
+                ${benchDetailHtml}
               </div>`;
           },
         },
@@ -614,7 +625,11 @@ export function PremiumNavChart({
               <strong style="font-family:DM Mono,monospace;color:${aColor}">${sign}${diff.toFixed(2)}%</strong>
             </div>`;
           }
-          return `<div style="min-width:196px;font-family:var(--font-sans)">${header}${rows}${alphaHtml}</div>`;
+          const detailNoteHtml =
+            hasBench && benchmarkDetail
+              ? `<div style="margin-top:5px;font-size:10.5px;color:${pal.text};line-height:1.4">${benchmarkLabel}: ${benchmarkDetail}</div>`
+              : '';
+          return `<div style="min-width:196px;font-family:var(--font-sans)">${header}${rows}${alphaHtml}${detailNoteHtml}</div>`;
         },
       },
       grid: { left: 48, right: 16, top: 22, bottom: bottomPad },
@@ -651,11 +666,13 @@ export function PremiumNavChart({
       series,
     };
   }, [
+    benchmarkDetail,
     benchmarkLabel,
     compact,
     cumulativeLabel,
     effectiveMode,
     excessLabel,
+    lang,
     prepared,
     resolvedPrimary,
     primaryLabel,
@@ -664,7 +681,11 @@ export function PremiumNavChart({
   ]);
 
   if (!prepared.stats) {
-    return <div className="py-10 text-center text-sm text-[var(--text-tertiary)]">暂无净值数据</div>;
+    return (
+      <div className="py-10 text-center text-sm text-[var(--text-tertiary)]">
+        {tr(lang, '暂无净值数据', '暫無淨值資料', 'No NAV data available')}
+      </div>
+    );
   }
 
   const { stats, hasBench, hasCum, hasNotional } = prepared;
@@ -681,7 +702,7 @@ export function PremiumNavChart({
             />
             <span className="text-xs font-semibold text-[var(--text-secondary)]">
               {primaryLabel}
-              {hasNotional ? ' (名义去杠杆)' : ''}
+              {hasNotional ? ` (${tr(lang, '名义去杠杆', '名義去槓桿', 'Notional')})` : ''}
             </span>
             <span className="num text-xs font-bold text-[var(--text-primary)]">
               {fmtNav(stats.lastNav)}
@@ -703,7 +724,18 @@ export function PremiumNavChart({
                 className="inline-block h-0.5 w-3 shrink-0"
                 style={{ borderTop: `2px dashed ${benchStroke}` }}
               />
-              <span className="text-xs text-[var(--text-tertiary)]">{benchmarkLabel}</span>
+              {benchmarkDetail ? (
+                <span
+                  className="kh-hover-tip text-xs text-[var(--text-tertiary)]"
+                  tabIndex={0}
+                  title={benchmarkDetail}
+                >
+                  <span>{benchmarkLabel}</span>
+                  <span className="kh-hover-tip-card">{benchmarkDetail}</span>
+                </span>
+              ) : (
+                <span className="text-xs text-[var(--text-tertiary)]">{benchmarkLabel}</span>
+              )}
               <span
                 className="num text-xs font-semibold"
                 style={{ color: stats.benchRet >= 0 ? 'var(--up)' : 'var(--down)' }}
@@ -717,7 +749,7 @@ export function PremiumNavChart({
             <div className="flex items-center gap-1.5">
               <span className="text-xs text-[var(--text-tertiary)]">
                 {excessLabel}
-                {stats.alphaByNotional ? '(名义)' : ''}
+                {stats.alphaByNotional ? `(${tr(lang, '名义', '名義', 'Notional')})` : ''}
               </span>
               <span
                 className="num rounded-[6px] px-1.5 py-0.5 text-[0.7rem] font-semibold"

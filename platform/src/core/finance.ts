@@ -594,6 +594,8 @@ export function computeProductPhaseAnalytics(
 export interface PriorPhaseDividendDetail {
   phaseId: string;
   label: string;
+  labelHant?: string;
+  labelEn?: string;
   extractedProfit: number;
   managerCommission: number;
   ownerRetained: number;
@@ -680,6 +682,8 @@ export function computeProductStageBreakdown(
     return {
       phaseId: ph.id,
       label: ph.label,
+      labelHant: ph.labelHant,
+      labelEn: ph.labelEn,
       extractedProfit: st.extractedProfit * ratio,
       managerCommission: st.managerCommission * ratio,
       ownerRetained: st.ownerRetained * ratio,
@@ -706,7 +710,7 @@ export function computeProductStageBreakdown(
   const firstPriorStart = priorPhases[0]?.startDate || '';
   const lastPriorEnd = priorPhases[priorPhases.length - 1]?.endDate || '';
   const priorSpanLabel =
-    firstPriorStart && lastPriorEnd ? `${firstPriorStart} 至 ${lastPriorEnd}` : '';
+    firstPriorStart && lastPriorEnd ? `${firstPriorStart} ~ ${lastPriorEnd}` : '';
 
   const allCycleExtracted = priorExtracted + currentExtracted;
   const allCycleCommission = priorCommission + currentCommission;
