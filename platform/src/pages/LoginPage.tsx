@@ -51,15 +51,15 @@ export function LoginPage({
   };
 
   return (
-    <div className="flex flex-col items-center justify-center w-full py-2 sm:py-4">
-      {/* 方向 B：左右严格等高的私行对开画布（哑光黑曜石 + 浅香槟金点缀） */}
+    <div className="flex flex-col items-center justify-center w-full py-1 sm:py-4">
+      {/* 方向 B：左右严格等高的私行对开画布（手机端表单置顶确保首屏即可直接登录） */}
       <div
         className="kh-squircle w-full max-w-[960px] grid grid-cols-1 lg:grid-cols-[1.06fr_0.94fr] items-stretch overflow-hidden border border-[var(--border)] bg-[var(--surface)]"
-        style={{ borderRadius: '22px', boxShadow: 'var(--shadow-md)' }}
+        style={{ borderRadius: '20px', boxShadow: 'var(--shadow-md)' }}
       >
-        {/* 左侧：哑光炭黑私行品牌画布（克制沉稳，浅深主题均高级耐看） */}
+        {/* 左侧（桌面）/ 下方（手机）：哑光炭黑私行品牌画布 */}
         <section
-          className="relative flex flex-col justify-between gap-8 p-8 sm:p-11 text-[#f5f3ef]"
+          className="order-2 lg:order-1 relative flex flex-col justify-between gap-5 sm:gap-8 p-6 sm:p-11 text-[#f5f3ef]"
           style={{
             background:
               'radial-gradient(ellipse 85% 55% at 12% 0%, rgba(212, 180, 131, 0.11), transparent 62%), linear-gradient(160deg, #1b1e24 0%, #13151a 56%, #0e1014 100%)',
@@ -73,17 +73,17 @@ export function LoginPage({
               </span>
             </div>
 
-            <h1 className="mt-5 text-[1.75rem] sm:text-[2.05rem] font-extrabold tracking-[-0.025em] leading-[1.24] text-[#f8f7f4]">
+            <h1 className="mt-3.5 sm:mt-5 text-[1.45rem] sm:text-[2.05rem] font-extrabold tracking-[-0.025em] leading-[1.24] text-[#f8f7f4]">
               {t('portalHeading')}
             </h1>
-            <p className="mt-3 max-w-[34ch] text-[0.88rem] leading-relaxed text-[#a8adb8]">
+            <p className="mt-2.5 sm:mt-3 max-w-[34ch] text-[0.84rem] sm:text-[0.88rem] leading-relaxed text-[#a8adb8]">
               {t('portalDesc')}
             </p>
 
             {/* 三条朴素直观的客户服务说明 */}
-            <div className="mt-9 flex flex-col divide-y divide-white/[0.08] border-t border-white/[0.08]">
-              <div className="py-4">
-                <div className="flex items-center gap-2 text-[0.85rem] font-semibold text-[#f3f1ec]">
+            <div className="mt-5 sm:mt-9 flex flex-col divide-y divide-white/[0.08] border-t border-white/[0.08]">
+              <div className="py-3 sm:py-4">
+                <div className="flex items-center gap-2 text-[0.84rem] sm:text-[0.85rem] font-semibold text-[#f3f1ec]">
                   <span className="h-1 w-1 rounded-full bg-[#d4b483]" />
                   <span>{t('loginBenefit1Title')}</span>
                 </div>
@@ -91,8 +91,8 @@ export function LoginPage({
                   {t('loginBenefit1Desc')}
                 </div>
               </div>
-              <div className="py-4">
-                <div className="flex items-center gap-2 text-[0.85rem] font-semibold text-[#f3f1ec]">
+              <div className="py-3 sm:py-4">
+                <div className="flex items-center gap-2 text-[0.84rem] sm:text-[0.85rem] font-semibold text-[#f3f1ec]">
                   <span className="h-1 w-1 rounded-full bg-[#d4b483]" />
                   <span>{t('loginBenefit2Title')}</span>
                 </div>
@@ -100,8 +100,8 @@ export function LoginPage({
                   {t('loginBenefit2Desc')}
                 </div>
               </div>
-              <div className="pt-4">
-                <div className="flex items-center gap-2 text-[0.85rem] font-semibold text-[#f3f1ec]">
+              <div className="pt-3 sm:pt-4">
+                <div className="flex items-center gap-2 text-[0.84rem] sm:text-[0.85rem] font-semibold text-[#f3f1ec]">
                   <span className="h-1 w-1 rounded-full bg-[#d4b483]" />
                   <span>{t('loginBenefit3Title')}</span>
                 </div>
@@ -112,7 +112,7 @@ export function LoginPage({
             </div>
           </div>
 
-          <div className="flex items-center justify-between border-t border-white/[0.08] pt-4 text-xs text-[#7e8594]">
+          <div className="flex items-center justify-between border-t border-white/[0.08] pt-3.5 sm:pt-4 text-xs text-[#7e8594]">
             <span className="inline-flex items-center gap-2 text-[#c8ccd4]">
               <span className="h-1.5 w-1.5 rounded-full bg-[#34d399]" />
               <span>{t('brandName')}</span>
@@ -123,12 +123,12 @@ export function LoginPage({
           </div>
         </section>
 
-        {/* 右侧：纯净对称登录区 + 显眼克制的体验账户入口 */}
-        <section className="flex flex-col justify-between gap-7 p-8 sm:p-11 bg-[var(--surface)]">
+        {/* 右侧（桌面）/ 顶部（手机）：纯净对称登录区 + 显眼克制的体验账户入口 */}
+        <section className="order-1 lg:order-2 flex flex-col justify-between gap-5 sm:gap-7 p-5 sm:p-11 bg-[var(--surface)]">
           <div>
-            <div className="mb-7 flex items-start justify-between gap-3">
+            <div className="mb-5 sm:mb-7 flex items-start justify-between gap-3">
               <div>
-                <h2 className="text-[1.3rem] font-extrabold tracking-tight text-[var(--text-primary)]">
+                <h2 className="text-[1.25rem] sm:text-[1.3rem] font-extrabold tracking-tight text-[var(--text-primary)]">
                   {role === 'investor' ? t('investorLogin') : t('adminLogin')}
                 </h2>
                 <p className="mt-1 text-xs text-[var(--text-tertiary)]">
@@ -139,9 +139,9 @@ export function LoginPage({
                 <button
                   type="button"
                   onClick={() => toggleRole('investor')}
-                  className="inline-flex items-center gap-1 bg-transparent border-0 text-xs text-[var(--text-tertiary)] hover:text-[var(--text-primary)] cursor-pointer shrink-0 pt-1 transition-colors"
+                  className="kh-squircle inline-flex min-h-[36px] items-center gap-1 rounded-[8px] px-2.5 -mr-2 bg-transparent border-0 text-xs font-medium text-[var(--text-tertiary)] hover:bg-[var(--surface-hover)] hover:text-[var(--text-primary)] cursor-pointer shrink-0 transition-colors"
                 >
-                  <ArrowLeft size={12} />
+                  <ArrowLeft size={13} />
                   <span>{t('loginBack')}</span>
                 </button>
               )}
@@ -198,7 +198,7 @@ export function LoginPage({
                   <button
                     type="button"
                     onClick={() => setShowPwd((v) => !v)}
-                    className="absolute right-2.5 top-1/2 -translate-y-1/2 inline-flex h-8 w-8 items-center justify-center rounded-[7px] text-[var(--text-tertiary)] hover:text-[var(--text-primary)] bg-transparent border-0 cursor-pointer"
+                    className="absolute right-1.5 top-1/2 -translate-y-1/2 inline-flex h-9 w-9 items-center justify-center rounded-[7px] text-[var(--text-tertiary)] hover:text-[var(--text-primary)] bg-transparent border-0 cursor-pointer"
                     aria-label="Toggle password visibility"
                   >
                     {showPwd ? <EyeOff size={15} /> : <Eye size={15} />}
@@ -270,7 +270,7 @@ export function LoginPage({
                       <div className="text-[0.84rem] font-bold text-[var(--text-primary)] leading-tight">
                         {t('loginDemoCardTitle')}
                       </div>
-                      <div className="mt-0.5 truncate text-[0.72rem] text-[var(--text-tertiary)]">
+                      <div className="mt-0.5 text-[0.72rem] leading-snug text-[var(--text-tertiary)]">
                         {t('loginDemoCardDesc')}
                       </div>
                     </div>
@@ -284,15 +284,15 @@ export function LoginPage({
             )}
           </div>
 
-          <div className="flex items-center justify-between border-t border-[var(--border-subtle)] pt-4 text-xs text-[var(--text-tertiary)]">
-            <span className="inline-flex items-center gap-1.5">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-3 text-xs text-[var(--text-tertiary)]">
+            <span className="inline-flex items-center gap-1.5 py-2">
               <ShieldCheck size={13} className="text-[var(--up)] shrink-0" />
               <span>{t('loginPrivateEncrypted')}</span>
             </span>
             <button
               type="button"
               onClick={() => toggleRole(role === 'investor' ? 'admin' : 'investor')}
-              className="bg-transparent border-0 text-[var(--text-tertiary)] hover:text-[var(--text-primary)] cursor-pointer transition-colors"
+              className="kh-squircle inline-flex min-h-[38px] items-center justify-center rounded-[8px] px-3 -mr-2.5 bg-transparent border-0 font-medium text-[var(--text-secondary)] hover:bg-[var(--surface-hover)] hover:text-[var(--text-primary)] cursor-pointer transition-colors"
             >
               {role === 'investor' ? t('adminLogin') : t('investorLogin')}
             </button>

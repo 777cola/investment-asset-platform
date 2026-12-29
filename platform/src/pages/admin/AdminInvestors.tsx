@@ -1,6 +1,9 @@
 import React, { useMemo, useState } from 'react';
 import {
+  Bell,
+  BellOff,
   Eye,
+  FileText,
   Pencil,
   Plus,
   Search,
@@ -9,6 +12,9 @@ import {
   ShieldCheck,
   ShieldAlert,
 } from 'lucide-react';
+import { DailyReportPushCard } from '../../components/DailyReportPushCard';
+import { ReportPreviewModal } from '../../components/ReportPreviewModal';
+import { buildInvestorSlice } from '../../core/vault';
 import {
   computeInvestorAnalytics,
   computeProductAnalytics,
@@ -56,6 +62,39 @@ export function AdminInvestors({
   const [search, setSearch] = useState('');
   const [selectedId, setSelectedId] = useState<string>(data.investors[0]?.id || '');
   const [modalMode, setModalMode] = useState<'add' | 'edit' | null>(null);
+  const [previewDailyOpen, setPreviewDailyOpen] = useState(false);
+
+  const reportSubs = data.settings.reportSubscriptions ?? {
+    dailyInvestorIds: ['007', '001', '002'],
+    includeFridayWeekly: true,
+    sendTime: '19:00',
+    language: 'zh' as const,
+  };
+
+  const toggleInvestorDailyPush = (inv: InvestorV2) => {
+    const realIds = data.investors.filter((i) => !i.demo).map((i) => i.id);
+    const set = new Set(reportSubs.dailyInvestorIds);
+    const willEnable = !set.has(inv.id);
+    if (willEnable) set.add(inv.id);
+    else set.delete(inv.id);
+    const nextIds = realIds.filter((id) => set.has(id));
+    const label = localizeInvestorName(inv.name, lang);
+    onUpdateData(
+      (prev) => ({
+        ...prev,
+        settings: {
+          ...prev.settings,
+          reportSubscriptions: {
+            ...reportSubs,
+            dailyInvestorIds: nextIds,
+          },
+        },
+      }),
+      willEnable
+        ? tr(lang, `已为 ${label} 开启每日微信日报推送`, `已為 ${label} 開啟每日微信日報推送`, `Enabled daily WeChat report for ${label}`)
+        : tr(lang, `已为 ${label} 关闭每日微信日报推送`, `已為 ${label} 關閉每日微信日報推送`, `Disabled daily WeChat report for ${label}`)
+    );
+  };
 
   // 编辑弹窗表单状态
   const [formName, setFormName] = useState('');
@@ -486,6 +525,14 @@ export function AdminInvestors({
         </button>
       </div>
 
+      {/* 每日投资日报微信推送名单设置模块 */}
+      <DailyReportPushCard
+        data={data}
+        onUpdateData={onUpdateData}
+        lang={lang}
+        t={t}
+      />
+
       <div className="grid grid-cols-1 gap-6 xl:grid-cols-[268px_minmax(0,1fr)] items-start">
         {/* 左侧投资者列表 */}
         <section className="kh-card p-3.5">
@@ -539,6 +586,14 @@ export function AdminInvestors({
                       {!inv.demo && inv.fixedRate != null && (
                         <span className="num text-[0.68rem] font-semibold text-[var(--up)]">
                           {(inv.fixedRate * 100).toFixed(0)}%
+                        </span>
+                      )}
+                      {!inv.demo && reportSubs.dailyInvestorIds.includes(inv.id) && (
+                        <span
+                          className="rounded-[5px] bg-[var(--brand-soft)] px-1.5 py-0.5 text-[0.62rem] font-semibold text-[var(--brand)] shrink-0"
+                          title={tr(lang, '已开启每日微信日报推送', '已開啟每日微信日報推送', 'Daily WeChat report enabled')}
+                        >
+                          {tr(lang, '日报', '日報', 'Daily')}
                         </span>
                       )}
                     </div>
@@ -603,6 +658,40 @@ export function AdminInvestors({
                   )}
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
+                  {!selectedInvestor.demo && (() => {
+                    const pushed = reportSubs.dailyInvestorIds.includes(selectedInvestor.id);
+                    return (
+                      <button
+                        type="button"
+                        onClick={() => toggleInvestorDailyPush(selectedInvestor)}
+                        className={`kh-btn kh-btn-sm ${pushed ? 'kh-btn-subtle' : 'kh-btn-ghost'}`}
+                        style={
+                          pushed
+                            ? {
+                                background: 'var(--up-bg)',
+                                borderColor: 'var(--up-border)',
+                                color: 'var(--up)',
+                              }
+                            : undefined
+                        }
+                      >
+                        {pushed ? <Bell size={13} /> : <BellOff size={13} />}
+                        <span>
+                          {pushed
+                            ? tr(lang, '微信日报：已开启', '微信日報：已開啟', 'WeChat Daily: ON')
+                            : tr(lang, '微信日报：未开启', '微信日報：未開啟', 'WeChat Daily: OFF')}
+                        </span>
+                      </button>
+                    );
+                  })()}
+                  <button
+                    type="button"
+                    onClick={() => setPreviewDailyOpen(true)}
+                    className="kh-btn kh-btn-ghost kh-btn-sm"
+                  >
+                    <FileText size={13} />
+                    <span>{tr(lang, '预览日报', '預覽日報', 'Daily PDF')}</span>
+                  </button>
                   <button
                     type="button"
                     onClick={() => onPreviewInvestor(selectedInvestor.id)}
@@ -673,7 +762,7 @@ export function AdminInvestors({
 
               <form
                 onSubmit={handleAddShareLot}
-                className="kh-subcard mt-3 grid grid-cols-1 gap-2.5 p-3.5 sm:grid-cols-2 lg:grid-cols-6 items-end"
+                className="kh-subcard mt-3 grid grid-cols-1 gap-2.5 p-3.5 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6 items-end"
               >
                 <div>
                   <label className="mb-1 block text-[0.7rem] text-[var(--text-tertiary)]">
@@ -811,7 +900,7 @@ export function AdminInvestors({
                   <summary className="cursor-pointer text-xs font-semibold text-[var(--text-secondary)]">
                     {t('lotHistoryTitle')} ({selectedInvestor.positionLots.length})
                   </summary>
-                  <div className="mt-2 max-h-[200px] overflow-y-auto">
+                  <div className="mt-2 max-h-[200px] overflow-auto">
                     <table className="kh-table">
                       <thead>
                         <tr>
@@ -878,7 +967,7 @@ export function AdminInvestors({
 
               <form
                 onSubmit={handleAddFundFlow}
-                className="kh-subcard mb-3 grid grid-cols-1 gap-2 p-3 sm:grid-cols-5"
+                className="kh-subcard mb-3 grid grid-cols-1 gap-2 p-3 sm:grid-cols-2 lg:grid-cols-5"
               >
                 <select
                   className="kh-input h-9 text-xs"
@@ -916,7 +1005,7 @@ export function AdminInvestors({
                 </button>
               </form>
 
-              <div className="max-h-[220px] overflow-y-auto">
+              <div className="max-h-[220px] overflow-auto">
                 <table className="kh-table">
                   <thead>
                     <tr>
@@ -990,21 +1079,21 @@ export function AdminInvestors({
                     {t('saveFixedRate')}
                   </button>
                 </div>
-                <div className="mt-3 grid grid-cols-3 gap-2 text-xs">
-                  <div className="kh-subcard p-2.5">
-                    <div className="text-[var(--text-tertiary)]">{t('accruedInterest')}</div>
+                <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3 text-xs">
+                  <div className="kh-subcard p-2.5 min-w-0">
+                    <div className="text-[var(--text-tertiary)] leading-snug">{t('accruedInterest')}</div>
                     <div className="num mt-1 font-bold text-[var(--text-primary)]">
                       {fmtCurrencyExact(selectedAnalytics.interest.totalAccrued)}
                     </div>
                   </div>
-                  <div className="kh-subcard p-2.5">
-                    <div className="text-[var(--text-tertiary)]">{t('paidInterest')}</div>
+                  <div className="kh-subcard p-2.5 min-w-0">
+                    <div className="text-[var(--text-tertiary)] leading-snug">{t('paidInterest')}</div>
                     <div className="num mt-1 font-bold text-[var(--up)]">
                       {fmtCurrencyExact(selectedAnalytics.interest.totalPaid)}
                     </div>
                   </div>
-                  <div className="kh-subcard p-2.5">
-                    <div className="text-[var(--text-tertiary)]">{t('unpaidInterest')}</div>
+                  <div className="kh-subcard p-2.5 min-w-0">
+                    <div className="text-[var(--text-tertiary)] leading-snug">{t('unpaidInterest')}</div>
                     <div className="num mt-1 font-bold text-[var(--orange-500)]">
                       {fmtCurrencyExact(selectedAnalytics.interest.unpaidBalance)}
                     </div>
@@ -1017,7 +1106,7 @@ export function AdminInvestors({
                   {t('noticesTitle')}
                 </h3>
                 <form onSubmit={handleAddNotice} className="mt-3 flex flex-col gap-2">
-                  <div className="grid grid-cols-[130px_1fr] gap-2">
+                  <div className="grid grid-cols-1 gap-2 sm:grid-cols-[138px_1fr]">
                     <input
                       type="date"
                       className="kh-input h-9 text-xs num"
@@ -1081,10 +1170,20 @@ export function AdminInvestors({
         )}
       </div>
 
+      {/* 选中投资人的日报预览弹窗 */}
+      {previewDailyOpen && selectedInvestor && (
+        <ReportPreviewModal
+          mode="daily"
+          slice={buildInvestorSlice(data, selectedInvestor)}
+          lang={lang}
+          onClose={() => setPreviewDailyOpen(false)}
+        />
+      )}
+
       {/* 新增 / 编辑投资者弹窗（密码编辑时不再强制必填） */}
       {modalMode && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-xs"
+          className="fixed inset-0 z-[90] flex items-center justify-center bg-black/50 p-4 backdrop-blur-xs"
           onClick={() => setModalMode(null)}
         >
           <div className="kh-card w-full max-w-md p-6" onClick={(e) => e.stopPropagation()}>

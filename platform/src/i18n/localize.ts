@@ -237,6 +237,7 @@ export function localizePhaseField(
 }
 
 const COMMON_NOTE_MAP: Record<string, { hant: string; en: string }> = {
+  九宫格建仓: { hant: '九宮格建倉', en: '9-Box initial allocation' },
   九宫格等权建仓: { hant: '九宮格等權建倉', en: '9-Box equal-weight allocation' },
   初始投入: { hant: '初始投入', en: 'Initial deposit' },
   九宫格演示账户模拟入资: { hant: '九宮格演示帳戶模擬入資', en: 'Sample 9-Box simulated funding' },
@@ -245,6 +246,14 @@ const COMMON_NOTE_MAP: Record<string, { hant: string; en: string }> = {
   '账户已录入平台并启用独立加密分片。': {
     hant: '帳戶已錄入平台並啟用獨立加密分片。',
     en: 'Account onboarded with an isolated encrypted vault slice.',
+  },
+  演示组合说明: {
+    hant: '演示組合說明',
+    en: 'Sample Portfolio Overview',
+  },
+  '九宫格等权配置 9 类资产，每类 ¥100,000，合计 ¥900,000；指数日频数据，不含税费，仅作产品演示，不构成投资建议。': {
+    hant: '九宮格等權配置 9 類資產，每類 ¥100,000，合計 ¥900,000；指數日頻資料，不含稅費，僅作產品演示，不構成投資建議。',
+    en: 'Equal-weighted 9-box allocation across 9 asset sleeves (¥100,000 each, ¥900,000 total). Valued daily by benchmark indices, excluding fees and taxes. For demonstration only, not investment advice.',
   },
 };
 

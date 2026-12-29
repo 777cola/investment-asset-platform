@@ -104,13 +104,13 @@ body {
 .header-actions { display: flex; align-items: center; gap: 8px; }
 .header .back {
   display: inline-flex; align-items: center; gap: 6px;
-  color: var(--back-color); text-decoration: none; font-size: 0.82rem;
+  color: var(--back-color); text-decoration: none; font-size: 0.82rem; min-height: 36px; white-space: nowrap;
   transition: color 0.2s ease;
 }
 .header .back:hover { color: var(--back-hover); }
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;
-  width: 36px; height: 36px; border-radius: 8px;
+  width: 36px; height: 36px; border-radius: 10px; corner-shape: superellipse(1.25);
   border: 1px solid var(--border);
   background: var(--surface); color: var(--text-tertiary);
   cursor: pointer; transition: all var(--t-fast);
@@ -139,7 +139,7 @@ body {
 /* === Company grid === */
 .company-grid { display: grid; gap: 1.2rem; }
 .company-card.hide { display: none; }
-.search-bar { display: flex; align-items: center; gap: 0.6rem; margin: 0 0 1.3rem; padding: 0.62rem 0.9rem; background: var(--surface); border: 1px solid var(--card-border); border-radius: 12px; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+.search-bar { display: flex; align-items: center; gap: 0.6rem; min-height: 44px; margin: 0 0 1.3rem; padding: 0.62rem 0.9rem; background: var(--surface); border: 1px solid var(--card-border); border-radius: 12px; corner-shape: superellipse(1.25); transition: border-color 0.2s ease, box-shadow 0.2s ease; }
 .search-bar:focus-within { border-color: var(--blue-600); box-shadow: 0 0 0 3px rgba(0,65,199,0.12); }
 .search-bar > svg { flex: none; color: var(--text-tertiary); }
 .search-bar input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--text-primary); font-family: inherit; font-size: 0.95rem; line-height: 1.5; }
@@ -147,11 +147,11 @@ body {
 .search-bar kbd { flex: none; font: 0.72rem/1 ui-monospace, SFMono-Regular, monospace; color: var(--text-dim); border: 1px solid var(--card-border); border-radius: 5px; padding: 0.15rem 0.35rem; }
 .search-empty { display: none; padding: 2.4rem 0; text-align: center; color: var(--text-tertiary); font-size: 0.9rem; font-weight: 300; }
 .search-empty.show { display: block; }
-@media (hover: none) { .search-bar kbd { display: none; } }
+@media (hover: none), (max-width: 640px) { .search-bar kbd { display: none; } }
 
 .company-card {
   display: flex; text-decoration: none; color: inherit;
-  border-radius: 16px; overflow: hidden;
+  border-radius: 16px; corner-shape: superellipse(1.25); overflow: hidden;
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   transition: all 0.3s var(--ease);
@@ -184,6 +184,11 @@ body {
   pointer-events: none; z-index: 2;
 }
 
+[data-theme="light"] .card-logo img.logo-white-mark { filter: brightness(0) opacity(0.84); }
+[data-theme="dark"] .card-logo img.logo-black-mark { filter: invert(1) brightness(1.05); }
+[data-theme="light"] .card-logo img.logo-amzn { background: #131b2b; border-radius: 10px; padding: 8px 12px; width: auto; height: auto; max-height: 54px; max-width: 136px; }
+@media (max-width: 640px) { [data-theme="light"] .card-logo img.logo-amzn { max-height: 44px; padding: 6px 10px; } }
+
 /* Content area */
 .card-body {
   flex: 1; padding: 1.3rem 1.8rem;
@@ -197,7 +202,7 @@ body {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
-.card-company { font-size: 1.2rem; font-weight: 700; white-space: nowrap; }
+.card-company { font-size: 1.2rem; font-weight: 700; white-space: normal; overflow-wrap: anywhere; }
 .card-date { font-size: 0.75rem; color: var(--text-dim); margin-left: auto; white-space: nowrap; }
 .card-tags { display: flex; gap: 0.4rem; margin-bottom: 0.5rem; flex-wrap: wrap; }
 .tag {
@@ -247,89 +252,35 @@ body {
   .stats { gap: 1.5rem; margin-bottom: 2rem; }
   .stat-num { font-size: 1.2rem; }
   .company-card { flex-direction: column; min-height: auto; }
-  .card-logo { width: 100%; min-height: 100px; }
-  .card-logo img { padding: 1rem; max-height: 60px; }
-  .card-logo::after { background: linear-gradient(0deg, transparent 60%, var(--card-bg) 100%); }
+  .card-logo { width: 100%; min-height: 84px; height: 84px; padding: 14px 20px; }
+  .card-logo img { width: auto; max-width: 160px; height: 50px; max-height: 50px; padding: 0; }
+  .card-logo::after { background: linear-gradient(180deg, transparent 74%, var(--card-bg) 100%); }
   .card-top { gap: 0.5rem; }
   .card-ticker { font-size: 0.95rem; }
   .card-company { font-size: 1rem; }
   .card-date { margin-left: 0; }
   .card-summary { font-size: 0.78rem; }
 }
-
-
-
-
-
-
-
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
+.lang-switch { display:inline-flex;align-items:center;justify-content:center;min-width:184px;width:auto;height:38px;padding:3px;gap:2px;flex:none;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;corner-shape:superellipse(1.25);box-shadow:0 2px 10px rgba(15,23,42,.08) }
+[data-theme="dark"] .lang-switch { background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);box-shadow:none }
+.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;corner-shape:superellipse(1.25);color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
+[data-theme="dark"] .lang-switch a { color:rgba(255,255,255,.65) }
 .lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
+[data-theme="dark"] .lang-switch a.active { background:rgba(91,147,245,.26);color:#fff }
 .lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
+[data-theme="dark"] .lang-switch a:not(.active):hover { color:#fff;background:rgba(255,255,255,.09) }
 .lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
 .lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
 .lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
 .lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
-.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
-.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
-.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
-.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
-.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
-.lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
-.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
-.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
-.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
-.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
-.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
-.lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
-.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
-.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
-.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
-.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
-.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
-.lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
-.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
-.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
-.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
-.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
-.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
-.lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
-.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
-.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
-.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
-.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
-.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
-.lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
+@media(max-width:640px){ .lang-switch { min-width:auto;width:auto;height:36px;padding:3px;gap:2px;border-radius:11px } .lang-switch a { min-width:34px;height:28px;padding:0 8px;font-size:.74rem;font-weight:500;border-radius:8px } .lang-switch a.active { padding:0 9px;font-weight:600 } .lang-switch a .full { display:none } }
 </style>
 </head>
 <body>
 
 <div class="header">
   <div class="header-top">
-    <a href="../index.html" class="back">
+    <a href="../index.html?lang=zh" class="back">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
       <span id="back-text">返回首页</span>
     </a>
@@ -378,7 +329,7 @@ body {
 
   <div class="search-bar">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
-    <input id="report-search" type="search" placeholder="搜索公司名称或代码，如「美团」「03690」" autocomplete="off" spellcheck="false" aria-label="搜索研报">
+    <input id="report-search" type="search" placeholder="搜索公司或代码，如 美团 / NVDA" autocomplete="off" spellcheck="false" aria-label="搜索研报">
     <kbd>/</kbd>
   </div>
   <div class="search-empty" id="search-empty">没有匹配的研报，换个关键词试试</div>
@@ -387,7 +338,7 @@ body {
 <!-- NEW-CARDS-START -->
     <a href="nvidia-20261225/00-英伟达研究报告总目录.html" class="company-card" data-alias="NVIDIA">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/NVDA.png" alt="英伟达 logo" loading="lazy">
+        <img src="logos/nvidia.png" alt="英伟达 logo">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -406,7 +357,7 @@ body {
 
     <a href="micron-20261225/00-美光科技研究报告总目录.html" class="company-card" data-alias="Micron">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/MU.png" alt="美光科技 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/MU.png" alt="美光科技 logo">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -425,7 +376,7 @@ body {
 
     <a href="oracle-20261225/00-甲骨文研究报告总目录.html" class="company-card" data-alias="Oracle">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/ORCL.png" alt="甲骨文 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/ORCL.png" alt="甲骨文 logo">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -444,7 +395,7 @@ body {
 
     <a href="coreweave-20261225/00-CoreWeave研究报告总目录.html" class="company-card" data-alias="CoreWeave">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/CRWV.png" alt="CoreWeave logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/CRWV.png" alt="CoreWeave logo">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -464,7 +415,7 @@ body {
     <!-- 英伟达 2026-12-13 -->
     <a href="nvidia-20261213/00-英伟达研究报告总目录.html" class="company-card" data-alias="NVIDIA">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/NVDA.png" alt="英伟达 logo" loading="lazy">
+        <img src="logos/nvidia.png" alt="英伟达 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -684,7 +635,7 @@ body {
     <!-- 亚马逊 2026-11-06 -->
     <a href="amazon/00-亚马逊研究报告总目录.html" class="company-card" data-alias="Amazon">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/AMZN.png" alt="亚马逊 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/AMZN.png" alt="亚马逊 logo" class="logo-amzn" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -864,7 +815,7 @@ body {
     <!-- Palantir 2026-10-05 -->
     <a href="palantir/00-Palantir研究报告总目录.html" class="company-card" data-alias="Palantir">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/PLTR.png" alt="Palantir logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/PLTR.png" alt="Palantir logo" class="logo-black-mark" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1064,7 +1015,7 @@ body {
     <!-- 英伟达 2026-08-31 -->
     <a href="nvidia/00-英伟达研究报告总目录.html" class="company-card" data-alias="NVIDIA">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/NVDA.png" alt="英伟达 logo" loading="lazy">
+        <img src="logos/nvidia.png" alt="英伟达 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1334,7 +1285,7 @@ body {
     <!-- 德明利 -->
     <a href="demingli/00-德明利研究报告总目录.html" class="company-card" data-alias="Demingli">
       <div class="card-logo">
-        <img src="https://www.twsc.com.cn/vancheercmsresource/image/20240807/1005873114589954048.png" alt="德明利 logo" loading="lazy">
+        <img src="https://www.twsc.com.cn/vancheercmsresource/image/20240807/1005873114589954048.png" alt="德明利 logo" class="logo-white-mark" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1563,7 +1514,7 @@ body {
   var _sw = document.querySelectorAll(".lang-switch a[data-lang]");
   for (var _i = 0; _i < _sw.length; _i++) {
     _sw[_i].addEventListener("click", function () {
-      localStorage.setItem(LANG_KEY, this.getAttribute("data-lang"));
+      var dl = this.getAttribute("data-lang"); localStorage.setItem(LANG_KEY, dl === "hant" ? "zh-hant" : dl);
     });
   }
 /*LANG-GUARD-START*/

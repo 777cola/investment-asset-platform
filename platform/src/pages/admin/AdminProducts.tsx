@@ -398,7 +398,7 @@ export function AdminProducts({
 
       {editing && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-xs"
+          className="fixed inset-0 z-[90] flex items-center justify-center bg-black/50 p-4 backdrop-blur-xs"
           onClick={() => setEditing(null)}
         >
           <div
@@ -888,7 +888,10 @@ export function AdminProducts({
                 </div>
                 <div className="flex flex-col gap-2 max-h-[220px] overflow-y-auto">
                   {editing.transactions.map((tx, idx) => (
-                    <div key={tx.id || idx} className="grid grid-cols-[90px_130px_1fr_1fr_auto] gap-2">
+                    <div
+                      key={tx.id || idx}
+                      className="grid grid-cols-2 sm:grid-cols-[90px_130px_1fr_1fr_auto] gap-2 items-center"
+                    >
                       <select
                         className="kh-input h-8 text-xs"
                         value={tx.type}
@@ -912,20 +915,22 @@ export function AdminProducts({
                         value={tx.amount}
                         onChange={(e) => updateTx(idx, { amount: parseFloat(e.target.value) || 0 })}
                       />
-                      <input
-                        type="text"
-                        className="kh-input h-8 text-xs"
-                        placeholder={t('note')}
-                        value={tx.note}
-                        onChange={(e) => updateTx(idx, { note: e.target.value })}
-                      />
-                      <button
-                        type="button"
-                        onClick={() => removeTx(idx)}
-                        className="kh-btn kh-btn-danger kh-btn-sm"
-                      >
-                        <Trash2 size={12} />
-                      </button>
+                      <div className="flex items-center gap-2 sm:contents">
+                        <input
+                          type="text"
+                          className="kh-input h-8 text-xs flex-1"
+                          placeholder={t('note')}
+                          value={tx.note}
+                          onChange={(e) => updateTx(idx, { note: e.target.value })}
+                        />
+                        <button
+                          type="button"
+                          onClick={() => removeTx(idx)}
+                          className="kh-btn kh-btn-danger kh-btn-sm shrink-0"
+                        >
+                          <Trash2 size={12} />
+                        </button>
+                      </div>
                     </div>
                   ))}
                 </div>

@@ -130,33 +130,33 @@ export function StrategyTransitionFlow({
                         </span>
                       </div>
 
-                      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 text-xs">
-                        <div>
-                          <div className="text-[0.7rem] text-[var(--text-tertiary)]">
+                      <div className="grid grid-cols-2 gap-3 xl:grid-cols-4 text-xs">
+                        <div className="min-w-0">
+                          <div className="text-[0.7rem] text-[var(--text-tertiary)] leading-snug">
                             {t('costBasis')}
                           </div>
                           <div className="num mt-0.5 font-semibold text-[var(--text-primary)]">
                             {fmtCurrencyCompact(item.originalPrincipal, lang)}
                           </div>
                         </div>
-                        <div>
-                          <div className="text-[0.7rem] text-[var(--text-tertiary)]">
+                        <div className="min-w-0">
+                          <div className="text-[0.7rem] text-[var(--text-tertiary)] leading-snug">
                             {t('transferredOutLabel')}
                           </div>
                           <div className="num mt-0.5 font-bold text-[var(--brand)]">
                             {fmtCurrencyCompact(item.transferred, lang)}
                           </div>
                         </div>
-                        <div>
-                          <div className="text-[0.7rem] text-[var(--text-tertiary)]">
+                        <div className="min-w-0">
+                          <div className="text-[0.7rem] text-[var(--text-tertiary)] leading-snug">
                             {isClosed ? t('marketValue') : t('tailPositionLabel')}
                           </div>
                           <div className="num mt-0.5 font-semibold text-[var(--text-primary)]">
                             {fmtCurrency(item.remainingValue)}
                           </div>
                         </div>
-                        <div>
-                          <div className="text-[0.7rem] text-[var(--text-tertiary)]">
+                        <div className="min-w-0">
+                          <div className="text-[0.7rem] text-[var(--text-tertiary)] leading-snug">
                             {isClosed ? t('realizedPnlLabel') : t('totalPnl')}
                           </div>
                           <div
@@ -165,7 +165,7 @@ export function StrategyTransitionFlow({
                           >
                             {item.totalPnl >= 0 ? '+' : ''}
                             {fmtCurrencyCompact(item.totalPnl, lang)}
-                            <span className="ml-1 text-[0.7rem] opacity-85">
+                            <span className="ml-1 inline-block text-[0.7rem] opacity-85">
                               ({fmtSignedPct(item.simpleRet)})
                             </span>
                           </div>

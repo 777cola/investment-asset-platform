@@ -495,7 +495,7 @@ export function AdminValuation({ data, onUpdateData, lang = 'zh', t }: AdminValu
                 {t('valueHistoryTitle')}
               </h2>
               <select
-                className="kh-input h-9 w-auto min-w-[180px] text-xs"
+                className="kh-input h-9 w-full sm:w-auto sm:min-w-[180px] max-w-full text-xs"
                 value={inspectProductId}
                 onChange={(e) => {
                   setInspectProductId(e.target.value);
@@ -511,7 +511,7 @@ export function AdminValuation({ data, onUpdateData, lang = 'zh', t }: AdminValu
               </select>
             </div>
 
-            <div className="max-h-[340px] overflow-y-auto">
+            <div className="max-h-[340px] overflow-auto">
               <table className="kh-table">
                 <thead>
                   <tr>

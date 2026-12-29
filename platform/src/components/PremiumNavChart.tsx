@@ -308,7 +308,7 @@ export function PremiumNavChart({
           borderWidth: 1,
           padding: [10, 14],
           extraCssText:
-            'border-radius: 12px; box-shadow: 0 10px 30px rgba(15,23,42,0.14); backdrop-filter: blur(12px);',
+            'border-radius: 12px; box-shadow: 0 10px 30px rgba(15,23,42,0.14); backdrop-filter: blur(12px); max-width: min(300px, calc(100vw - 24px)); white-space: normal;',
           axisPointer: {
             type: 'line',
             lineStyle: { color: pal.axisLine, width: 1, type: 'dashed' },
@@ -344,7 +344,7 @@ export function PremiumNavChart({
               </div>`;
           },
         },
-        grid: { left: 54, right: 16, top: 20, bottom: bottomPad },
+        grid: { left: 10, right: 16, top: 20, bottom: bottomPad, containLabel: true },
         xAxis: {
           type: 'category',
           boundaryGap: false,
@@ -632,7 +632,7 @@ export function PremiumNavChart({
           return `<div style="min-width:196px;font-family:var(--font-sans)">${header}${rows}${alphaHtml}${detailNoteHtml}</div>`;
         },
       },
-      grid: { left: 48, right: 16, top: 22, bottom: bottomPad },
+      grid: { left: 10, right: 16, top: 22, bottom: bottomPad, containLabel: true },
       xAxis: {
         type: 'category',
         boundaryGap: false,

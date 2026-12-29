@@ -104,13 +104,13 @@ body {
 .header-actions { display: flex; align-items: center; gap: 8px; }
 .header .back {
   display: inline-flex; align-items: center; gap: 6px;
-  color: var(--back-color); text-decoration: none; font-size: 0.82rem;
+  color: var(--back-color); text-decoration: none; font-size: 0.82rem; min-height: 36px; white-space: nowrap;
   transition: color 0.2s ease;
 }
 .header .back:hover { color: var(--back-hover); }
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;
-  width: 36px; height: 36px; border-radius: 8px;
+  width: 36px; height: 36px; border-radius: 10px; corner-shape: superellipse(1.25);
   border: 1px solid var(--border);
   background: var(--surface); color: var(--text-tertiary);
   cursor: pointer; transition: all var(--t-fast);
@@ -139,7 +139,7 @@ body {
 /* === Company grid === */
 .company-grid { display: grid; gap: 1.2rem; }
 .company-card.hide { display: none; }
-.search-bar { display: flex; align-items: center; gap: 0.6rem; margin: 0 0 1.3rem; padding: 0.62rem 0.9rem; background: var(--surface); border: 1px solid var(--card-border); border-radius: 12px; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+.search-bar { display: flex; align-items: center; gap: 0.6rem; min-height: 44px; margin: 0 0 1.3rem; padding: 0.62rem 0.9rem; background: var(--surface); border: 1px solid var(--card-border); border-radius: 12px; corner-shape: superellipse(1.25); transition: border-color 0.2s ease, box-shadow 0.2s ease; }
 .search-bar:focus-within { border-color: var(--blue-600); box-shadow: 0 0 0 3px rgba(0,65,199,0.12); }
 .search-bar > svg { flex: none; color: var(--text-tertiary); }
 .search-bar input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--text-primary); font-family: inherit; font-size: 0.95rem; line-height: 1.5; }
@@ -147,11 +147,11 @@ body {
 .search-bar kbd { flex: none; font: 0.72rem/1 ui-monospace, SFMono-Regular, monospace; color: var(--text-dim); border: 1px solid var(--card-border); border-radius: 5px; padding: 0.15rem 0.35rem; }
 .search-empty { display: none; padding: 2.4rem 0; text-align: center; color: var(--text-tertiary); font-size: 0.9rem; font-weight: 300; }
 .search-empty.show { display: block; }
-@media (hover: none) { .search-bar kbd { display: none; } }
+@media (hover: none), (max-width: 640px) { .search-bar kbd { display: none; } }
 
 .company-card {
   display: flex; text-decoration: none; color: inherit;
-  border-radius: 16px; overflow: hidden;
+  border-radius: 16px; corner-shape: superellipse(1.25); overflow: hidden;
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   transition: all 0.3s var(--ease);
@@ -184,6 +184,11 @@ body {
   pointer-events: none; z-index: 2;
 }
 
+[data-theme="light"] .card-logo img.logo-white-mark { filter: brightness(0) opacity(0.84); }
+[data-theme="dark"] .card-logo img.logo-black-mark { filter: invert(1) brightness(1.05); }
+[data-theme="light"] .card-logo img.logo-amzn { background: #131b2b; border-radius: 10px; padding: 8px 12px; width: auto; height: auto; max-height: 54px; max-width: 136px; }
+@media (max-width: 640px) { [data-theme="light"] .card-logo img.logo-amzn { max-height: 44px; padding: 6px 10px; } }
+
 /* Content area */
 .card-body {
   flex: 1; padding: 1.3rem 1.8rem;
@@ -197,7 +202,7 @@ body {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
-.card-company { font-size: 1.2rem; font-weight: 700; white-space: nowrap; }
+.card-company { font-size: 1.2rem; font-weight: 700; white-space: normal; overflow-wrap: anywhere; }
 .card-date { font-size: 0.75rem; color: var(--text-dim); margin-left: auto; white-space: nowrap; }
 .card-tags { display: flex; gap: 0.4rem; margin-bottom: 0.5rem; flex-wrap: wrap; }
 .tag {
@@ -247,95 +252,41 @@ body {
   .stats { gap: 1.5rem; margin-bottom: 2rem; }
   .stat-num { font-size: 1.2rem; }
   .company-card { flex-direction: column; min-height: auto; }
-  .card-logo { width: 100%; min-height: 100px; }
-  .card-logo img { padding: 1rem; max-height: 60px; }
-  .card-logo::after { background: linear-gradient(0deg, transparent 60%, var(--card-bg) 100%); }
+  .card-logo { width: 100%; min-height: 84px; height: 84px; padding: 14px 20px; }
+  .card-logo img { width: auto; max-width: 160px; height: 50px; max-height: 50px; padding: 0; }
+  .card-logo::after { background: linear-gradient(180deg, transparent 74%, var(--card-bg) 100%); }
   .card-top { gap: 0.5rem; }
   .card-ticker { font-size: 0.95rem; }
   .card-company { font-size: 1rem; }
   .card-date { margin-left: 0; }
   .card-summary { font-size: 0.78rem; }
 }
-
-
-
-
-
-
-
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
+.lang-switch { display:inline-flex;align-items:center;justify-content:center;min-width:184px;width:auto;height:38px;padding:3px;gap:2px;flex:none;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;corner-shape:superellipse(1.25);box-shadow:0 2px 10px rgba(15,23,42,.08) }
+[data-theme="dark"] .lang-switch { background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);box-shadow:none }
+.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;corner-shape:superellipse(1.25);color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
+[data-theme="dark"] .lang-switch a { color:rgba(255,255,255,.65) }
 .lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
+[data-theme="dark"] .lang-switch a.active { background:rgba(91,147,245,.26);color:#fff }
 .lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
+[data-theme="dark"] .lang-switch a:not(.active):hover { color:#fff;background:rgba(255,255,255,.09) }
 .lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
 .lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
 .lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
 .lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
-.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
-.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
-.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
-.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
-.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
-.lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
-.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
-.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
-.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
-.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
-.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
-.lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
-.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
-.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
-.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
-.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
-.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
-.lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
-.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
-.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
-.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
-.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
-.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
-.lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
-
-.lang-switch { display:inline-flex;align-items:center;justify-content:center;width:176px;height:38px;padding:3px;gap:2px;background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.08) }
-.lang-switch a { display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 9px;border-radius:10px;color:#5b6b85;text-decoration:none;font-size:.8rem;font-weight:400;letter-spacing:.04em;line-height:1;white-space:nowrap;transition:color .35s,background .35s }
-.lang-switch a.active { background:#e8f0fe;color:#1A4B8C;padding:0 11px }
-.lang-switch a:not(.active):hover { color:#1A4B8C;background:#f4f7fc }
-.lang-switch .full { display:grid;grid-template-columns:0fr;padding-left:0;transition:grid-template-columns .45s cubic-bezier(.22,1,.36,1),padding-left .45s cubic-bezier(.22,1,.36,1) }
-.lang-switch .full>span { overflow:hidden;white-space:nowrap;opacity:0;transition:opacity .25s .12s }
-.lang-switch a.active .full { grid-template-columns:1fr;padding-left:5px }
-.lang-switch a.active .full>span { opacity:1 }
-@media(max-width:768px){ .lang-switch { width:146px;height:34px;padding:2px;border-radius:10px } .lang-switch a { height:28px;padding:0 6px;font-size:.7rem;border-radius:8px } .lang-switch a.active { padding:0 8px } .lang-switch a.active .full { padding-left:4px } }
+@media(max-width:640px){ .lang-switch { min-width:auto;width:auto;height:36px;padding:3px;gap:2px;border-radius:11px } .lang-switch a { min-width:34px;height:28px;padding:0 8px;font-size:.74rem;font-weight:500;border-radius:8px } .lang-switch a.active { padding:0 9px;font-weight:600 } .lang-switch a .full { display:none } }
 </style>
 </head>
 <body>
 
 <div class="header">
   <div class="header-top">
-    <a href="../index.html" class="back">
+    <a href="../../index.html?lang=zh-hant" class="back">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
       <span id="back-text">返回首頁</span>
     </a>
     <div class="header-actions">
 <div class="lang-switch" data-lang-switch>
-<a class="lang zh active" data-lang="zh" href="/research/index.html"><span>简</span><span class="full"><span>简体中文</span></span></a>
+<a class="lang zh" data-lang="zh" href="/research/index.html"><span>简</span><span class="full"><span>简体中文</span></span></a>
 <a class="lang hant active" data-lang="hant" href="/research/hant/index.html"><span>繁</span><span class="full"><span>繁體中文</span></span></a>
 <a class="lang en" data-lang="en" href="/research/en/index.html"><span>EN</span><span class="full"><span>English</span></span></a>
 </div>
@@ -378,7 +329,7 @@ body {
 
   <div class="search-bar">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
-    <input id="report-search" type="search" placeholder="搜尋公司名稱或代碼，如「美團」「03690」" autocomplete="off" spellcheck="false" aria-label="搜尋研報">
+    <input id="report-search" type="search" placeholder="搜尋公司或代碼，如 美團 / NVDA" autocomplete="off" spellcheck="false" aria-label="搜尋研報">
     <kbd>/</kbd>
   </div>
   <div class="search-empty" id="search-empty">沒有匹配的研報，換個關鍵詞試試</div>
@@ -387,7 +338,7 @@ body {
 <!-- NEW-CARDS-START -->
     <a href="/research/hant/nvidia-20261225/00-輝達研究報告總目錄.html" class="company-card" data-alias="NVIDIA">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/NVDA.png" alt="輝達 logo" loading="lazy">
+        <img src="../logos/nvidia.png" alt="輝達 logo">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -406,7 +357,7 @@ body {
 
     <a href="/research/hant/micron-20261225/00-美光科技研究報告總目錄.html" class="company-card" data-alias="Micron">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/MU.png" alt="美光科技 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/MU.png" alt="美光科技 logo">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -425,7 +376,7 @@ body {
 
     <a href="/research/hant/oracle-20261225/00-甲骨文研究報告總目錄.html" class="company-card" data-alias="Oracle">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/ORCL.png" alt="甲骨文 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/ORCL.png" alt="甲骨文 logo">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -444,7 +395,7 @@ body {
 
     <a href="/research/hant/coreweave-20261225/00-CoreWeave研究報告總目錄.html" class="company-card" data-alias="CoreWeave">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/CRWV.png" alt="CoreWeave logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/CRWV.png" alt="CoreWeave logo">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -464,7 +415,7 @@ body {
     <!-- 輝達 2026-12-13 -->
     <a href="/research/hant/nvidia-20261213/00-輝達研究報告總目錄.html" class="company-card" data-alias="NVIDIA">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/NVDA.png" alt="輝達 logo" loading="lazy">
+        <img src="../logos/nvidia.png" alt="輝達 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -544,7 +495,7 @@ body {
     <!-- 美團 2026-11-28 -->
     <a href="/research/hant/meituan-20261128/00-美團研究報告總目錄.html" class="company-card" data-alias="Meituan">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="美團 logo" loading="lazy">
+        <img src="../logos/meituan.png" alt="美團 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -563,7 +514,7 @@ body {
     <!-- 小米集團 2026-11-26 -->
     <a href="/research/hant/xiaomi-20261126/00-小米集團研究報告總目錄.html" class="company-card" data-alias="Xiaomi Corporation">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="小米集團 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/1810.HK.png" alt="小米集團 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -582,7 +533,7 @@ body {
     <!-- 百度 2026-11-23 -->
     <a href="/research/hant/baidu/00-百度研究報告總目錄.html" class="company-card" data-alias="Baidu">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="百度 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/9888.HK.png" alt="百度 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -601,7 +552,7 @@ body {
     <!-- CoreWeave 2026-11-20 -->
     <a href="/research/hant/coreweave/00-CoreWeave研究報告總目錄.html" class="company-card" data-alias="CoreWeave">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="CoreWeave logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/CRWV.png" alt="CoreWeave logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -620,7 +571,7 @@ body {
     <!-- 波克夏 2026-11-16 -->
     <a href="/research/hant/berkshire/00-波克夏研究報告總目錄.html" class="company-card" data-alias="Berkshire">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="波克夏 logo" loading="lazy">
+        <img src="../logos/berkshire.png" alt="波克夏 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -639,7 +590,7 @@ body {
     <!-- 拼多多 2026-11-13 -->
     <a href="/research/hant/pdd-20261113/00-拼多多研究報告總目錄.html" class="company-card" data-alias="Pinduoduo">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="拼多多 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/PDD.png" alt="拼多多 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -658,7 +609,7 @@ body {
     <!-- 禮來 2026-11-09 -->
     <a href="/research/hant/lilly/00-禮來研究報告總目錄.html" class="company-card" data-alias="Eli Lilly">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="禮來 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/LLY.png" alt="禮來 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -677,7 +628,7 @@ body {
     <!-- 亞馬遜 2026-11-06 -->
     <a href="/research/hant/amazon/00-亞馬遜研究報告總目錄.html" class="company-card" data-alias="Amazon">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="亞馬遜 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/AMZN.png" alt="亞馬遜 logo" class="logo-amzn" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -696,7 +647,7 @@ body {
     <!-- Meta 2026-11-02 -->
     <a href="/research/hant/meta/00-Meta研究報告總目錄.html" class="company-card" data-alias="Meta">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Meta logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/META.png" alt="Meta logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -715,7 +666,7 @@ body {
     <!-- Alphabet 2026-10-30 -->
     <a href="/research/hant/alphabet/00-Alphabet研究報告總目錄.html" class="company-card" data-alias="Alphabet">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Alphabet logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/GOOGL.png" alt="Alphabet logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -734,7 +685,7 @@ body {
     <!-- 京東集團 2026-10-26 -->
     <a href="/research/hant/jd/00-京東集團研究報告總目錄.html" class="company-card" data-alias="JD.com">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="京東集團 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/9618.HK.png" alt="京東集團 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -753,7 +704,7 @@ body {
     <!-- 網飛 2026-10-23 -->
     <a href="/research/hant/netflix/00-網飛研究報告總目錄.html" class="company-card" data-alias="Netflix">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="網飛 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/NFLX.png" alt="網飛 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -772,7 +723,7 @@ body {
     <!-- 鴻海精密 2026-10-19 -->
     <a href="/research/hant/foxconn/00-鴻海精密研究報告總目錄.html" class="company-card" data-alias="Hon Hai Precision">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="鴻海精密 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/2317.TW.png" alt="鴻海精密 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -791,7 +742,7 @@ body {
     <!-- 阿斯麥 2026-10-16 -->
     <a href="/research/hant/asml/00-阿斯麥研究報告總目錄.html" class="company-card" data-alias="ASML">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="阿斯麥 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/ASML.png" alt="阿斯麥 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -810,7 +761,7 @@ body {
     <!-- 快手 2026-10-12 -->
     <a href="/research/hant/kuaishou/00-快手研究報告總目錄.html" class="company-card" data-alias="Kuaishou">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="快手 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/1024.HK.png" alt="快手 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -829,7 +780,7 @@ body {
     <!-- 老鋪黃金 2026-10-09 -->
     <a href="/research/hant/laopu/00-老鋪黃金研究報告總目錄.html" class="company-card" data-alias="Laopu Gold">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="老鋪黃金 logo" loading="lazy">
+        <img src="../logos/laopu.png" alt="老鋪黃金 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -848,7 +799,7 @@ body {
     <!-- Palantir 2026-10-05 -->
     <a href="/research/hant/palantir/00-Palantir研究報告總目錄.html" class="company-card" data-alias="Palantir">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="Palantir logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/PLTR.png" alt="Palantir logo" class="logo-black-mark" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -867,7 +818,7 @@ body {
     <!-- 博通 2026-10-02 -->
     <a href="/research/hant/broadcom/00-博通研究報告總目錄.html" class="company-card" data-alias="Broadcom">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="博通 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/AVGO.png" alt="博通 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -886,7 +837,7 @@ body {
     <!-- 寧德時代 2026-09-28 -->
     <a href="/research/hant/catl/00-寧德時代研究報告總目錄.html" class="company-card" data-alias="CATL">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="寧德時代 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/300750.SZ.png" alt="寧德時代 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -905,7 +856,7 @@ body {
     <!-- 美光科技 2026-09-25 -->
     <a href="/research/hant/micron/00-美光科技研究報告總目錄.html" class="company-card" data-alias="Micron Technology">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="美光科技 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/MU.png" alt="美光科技 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -924,7 +875,7 @@ body {
     <!-- 三星電子 2026-09-21 -->
     <a href="/research/hant/samsung/00-三星電子研究報告總目錄.html" class="company-card" data-alias="Samsung Electronics">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="三星電子 logo" loading="lazy">
+        <img src="../logos/samsung.png" alt="三星電子 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -943,7 +894,7 @@ body {
     <!-- 中際旭創 2026-09-18 -->
     <a href="/research/hant/innolight/00-中際旭創研究報告總目錄.html" class="company-card" data-alias="Zhongji Innolight">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="中際旭創 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/300308.SZ.png" alt="中際旭創 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -962,7 +913,7 @@ body {
     <!-- 甲骨文 2026-09-14 -->
     <a href="/research/hant/oracle/00-甲骨文研究報告總目錄.html" class="company-card" data-alias="Oracle">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="甲骨文 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/ORCL.png" alt="甲骨文 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -981,7 +932,7 @@ body {
     <!-- 台積電 2026-09-11 -->
     <a href="/research/hant/tsmc/00-台積電研究報告總目錄.html" class="company-card" data-alias="TSMC">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="台積電 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/2330.TW.png" alt="台積電 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1000,7 +951,7 @@ body {
     <!-- 泡泡瑪特 2026-09-07 -->
     <a href="/research/hant/popmart/00-泡泡瑪特研究報告總目錄.html" class="company-card" data-alias="Pop Mart">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="泡泡瑪特 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/9992.HK.png" alt="泡泡瑪特 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1019,7 +970,7 @@ body {
     <!-- 比亞迪 2026-09-04 -->
     <a href="/research/hant/byd/00-比亞迪研究報告總目錄.html" class="company-card" data-alias="BYD">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="比亞迪 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/002594.SZ.png" alt="比亞迪 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1038,7 +989,7 @@ body {
     <!-- 輝達 2026-08-31 -->
     <a href="/research/hant/nvidia/00-輝達研究報告總目錄.html" class="company-card" data-alias="NVIDIA">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="輝達 logo" loading="lazy">
+        <img src="../logos/nvidia.png" alt="輝達 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1057,7 +1008,7 @@ body {
     <!-- 美團 2026-08-28 -->
     <a href="/research/hant/meituan-20260828/00-美團研究報告總目錄.html" class="company-card" data-alias="Meituan">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="美團 logo" loading="lazy">
+        <img src="../logos/meituan.png" alt="美團 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1076,7 +1027,7 @@ body {
     <!-- 阿里巴巴 2026-08-24 -->
     <a href="/research/hant/alibaba-20260824/00-阿里巴巴研究報告總目錄.html" class="company-card" data-alias="Alibaba">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="阿里巴巴 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/9988.HK.png" alt="阿里巴巴 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1095,7 +1046,7 @@ body {
     <!-- 小米集團 2026-08-21 -->
     <a href="/research/hant/xiaomi/00-小米集團研究報告總目錄.html" class="company-card" data-alias="Xiaomi Corporation">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="小米集團 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/1810.HK.png" alt="小米集團 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1114,7 +1065,7 @@ body {
     <!-- 寒武紀 2026-08-17 -->
     <a href="/research/hant/cambricon/00-寒武紀研究報告總目錄.html" class="company-card" data-alias="Cambricon">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="寒武紀 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/688256.SS.png" alt="寒武紀 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1133,7 +1084,7 @@ body {
     <!-- 騰訊控股 2026-08-14 -->
     <a href="/research/hant/tencent-20260814/00-騰訊控股研究報告總目錄.html" class="company-card" data-alias="Tencent Holdings">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="騰訊控股 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/0700.HK.png" alt="騰訊控股 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1152,7 +1103,7 @@ body {
     <!-- 中芯國際 2026-08-10 -->
     <a href="/research/hant/smic/00-中芯國際研究報告總目錄.html" class="company-card" data-alias="SMIC">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="中芯國際 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/688981.SS.png" alt="中芯國際 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1171,7 +1122,7 @@ body {
     <!-- AMD 2026-08-07 -->
     <a href="/research/hant/amd/00-AMD研究報告總目錄.html" class="company-card" data-alias="AMD">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="AMD logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/AMD.png" alt="AMD logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1190,7 +1141,7 @@ body {
     <!-- 蘋果 2026-08-03 -->
     <a href="/research/hant/apple/00-蘋果研究報告總目錄.html" class="company-card" data-alias="Apple">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="蘋果 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/AAPL.png" alt="蘋果 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1209,7 +1160,7 @@ body {
     <!-- 微軟 2026-07-31 -->
     <a href="/research/hant/microsoft/00-微軟研究報告總目錄.html" class="company-card" data-alias="Microsoft">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="微軟 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/MSFT.png" alt="微軟 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1228,7 +1179,7 @@ body {
     <!-- SK 海力士 2026-07-27 -->
     <a href="/research/hant/skhynix/00-SK 海力士研究報告總目錄.html" class="company-card" data-alias="SK hynix">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="SK 海力士 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/000660.KS.png" alt="SK 海力士 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1247,7 +1198,7 @@ body {
     <!-- 特斯拉 2026-07-22 -->
     <a href="/research/hant/tesla/00-特斯拉研究報告總目錄.html" class="company-card" data-alias="Tesla">
       <div class="card-logo">
-        <img src="https://financialmodelingprep.com/image-stock/X.png" alt="特斯拉 logo" loading="lazy">
+        <img src="https://financialmodelingprep.com/image-stock/TSLA.png" alt="特斯拉 logo" loading="lazy">
       </div>
       <div class="card-body">
         <div class="card-top">
@@ -1277,7 +1228,7 @@ body {
     </a>
     <!-- demingli legacy -->
     <a href="/research/hant/demingli/00-德明利研究报告总目录.html" class="company-card">
-      <div class="card-logo"><img src="https://www.twsc.com.cn/vancheercmsresource/image/20240807/1005873114589954048.png" alt="德明利 logo" loading="lazy"></div>
+      <div class="card-logo"><img src="https://www.twsc.com.cn/vancheercmsresource/image/20240807/1005873114589954048.png" alt="德明利 logo" class="logo-white-mark" loading="lazy"></div>
       <div class="card-body">
         <div class="card-top"><span class="card-ticker">001309</span><span class="card-company">德明利</span><span class="card-date">2026/07/19</span></div>
         <div class="card-tags"><span class="tag tag-green">Q1 淨利 +4,943%</span><span class="tag tag-yellow">存貨占資產 66%</span><span class="tag tag-red">現金流為負</span></div>
@@ -1430,7 +1381,7 @@ body {
   var _sw = document.querySelectorAll(".lang-switch a[data-lang]");
   for (var _i = 0; _i < _sw.length; _i++) {
     _sw[_i].addEventListener("click", function () {
-      localStorage.setItem(LANG_KEY, this.getAttribute("data-lang"));
+      var dl = this.getAttribute("data-lang"); localStorage.setItem(LANG_KEY, dl === "hant" ? "zh-hant" : dl);
     });
   }
 

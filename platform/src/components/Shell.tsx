@@ -68,6 +68,9 @@ export function Shell({
 
   const primaryNav = navItems.filter((item) => item.group !== 'manage');
   const manageNav = navItems.filter((item) => item.group === 'manage');
+  const showInvestorBottomNav = Boolean(
+    showSidebar && session?.role === 'investor' && primaryNav.length > 0 && primaryNav.length <= 5
+  );
 
   const renderLangSwitch = () => (
     <div className="lang-switch" role="group" aria-label="Language">
@@ -153,20 +156,20 @@ export function Shell({
         <div className="bg-backdrop" aria-hidden="true" />
 
         <header className="no-print relative z-20 border-b border-[var(--border)] bg-[var(--topbar-bg)] backdrop-blur-md">
-          <div className="mx-auto flex h-16 max-w-[1120px] items-center justify-between gap-3 px-4 sm:px-6">
+          <div className="mx-auto flex h-16 max-w-[1120px] items-center justify-between gap-2 px-3.5 sm:gap-3 sm:px-6">
             <a
               href={`./index.html?lang=${lang}`}
-              className="flex items-center gap-2.5 no-underline min-w-0"
+              className="flex items-center gap-2 sm:gap-2.5 no-underline min-w-0"
               title={t('backHome')}
             >
               <div
-                className="kh-squircle flex h-9 w-9 shrink-0 items-center justify-center text-xs font-extrabold tracking-wide text-white"
+                className="kh-squircle flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center text-xs font-extrabold tracking-wide text-white"
                 style={{ borderRadius: '10px', background: 'var(--brand)' }}
               >
                 KH
               </div>
               <div className="min-w-0">
-                <div className="truncate text-[0.94rem] font-bold tracking-tight text-[var(--text-primary)] leading-tight">
+                <div className="truncate text-[0.86rem] sm:text-[0.94rem] font-bold tracking-tight text-[var(--text-primary)] leading-tight">
                   {t('brandName')}
                 </div>
                 <div className="hidden sm:block truncate text-[0.66rem] font-medium tracking-[0.09em] uppercase text-[var(--text-tertiary)]">
@@ -175,13 +178,13 @@ export function Shell({
               </div>
             </a>
 
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
               {renderLangSwitch()}
               <button
                 type="button"
                 onClick={onToggleTheme}
                 title={t('switchTheme')}
-                className="kh-squircle inline-flex h-[38px] w-[38px] items-center justify-center rounded-[10px] border border-[var(--border)] bg-[var(--surface)] hover:border-[var(--border-strong)] transition-colors cursor-pointer"
+                className="kh-squircle inline-flex h-[36px] w-[36px] sm:h-[38px] sm:w-[38px] items-center justify-center rounded-[10px] border border-[var(--border)] bg-[var(--surface)] hover:border-[var(--border-strong)] transition-colors cursor-pointer"
                 style={{ color: theme === 'dark' ? '#f5b942' : 'var(--text-secondary)' }}
               >
                 {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
@@ -190,7 +193,7 @@ export function Shell({
           </div>
         </header>
 
-        <div className="relative z-10 flex-1 flex flex-col justify-center mx-auto w-full max-w-[1120px] px-4 py-8 sm:px-6">
+        <div className="relative z-10 flex-1 flex flex-col justify-center mx-auto w-full max-w-[1120px] px-3.5 py-4 sm:px-6 sm:py-8">
           {flash && (
             <div
               role="status"
@@ -270,7 +273,7 @@ export function Shell({
           </a>
           <button
             type="button"
-            className="lg:hidden inline-flex h-8 w-8 items-center justify-center rounded-[8px] border border-[var(--border)] bg-transparent text-[var(--text-secondary)] cursor-pointer"
+            className="lg:hidden inline-flex h-9 w-9 items-center justify-center rounded-[9px] border border-[var(--border)] bg-transparent text-[var(--text-secondary)] cursor-pointer"
             onClick={() => setMobileMenuOpen(false)}
             aria-label="Close Menu"
           >
@@ -300,8 +303,8 @@ export function Shell({
       {/* 底部身份与快捷工具 */}
       <div className="border-t border-[var(--border-subtle)] p-3.5">
         <div className="kh-subcard p-3">
-          <div className="flex items-center justify-between gap-2">
-            <span className="truncate text-[0.82rem] font-bold text-[var(--text-primary)]">
+          <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+            <span className="text-[0.82rem] font-bold text-[var(--text-primary)] leading-snug break-words">
               {session?.displayName ? localizeInvestorName(session.displayName, lang) : ''}
             </span>
             <span
@@ -335,13 +338,13 @@ export function Shell({
                   : t('transitionBadge')}
             </span>
           </div>
-          <div className="mt-1.5 flex items-center justify-between text-[0.7rem] text-[var(--text-tertiary)]">
+          <div className="mt-1.5 flex items-center justify-between gap-2 text-[0.7rem] text-[var(--text-tertiary)]">
             <span>{t('snapshotLabel')}</span>
             <span className="num font-medium text-[var(--text-secondary)]">{snapshotDate}</span>
           </div>
         </div>
 
-        <div className="mt-3 flex items-center justify-between px-1 text-[0.74rem] text-[var(--text-tertiary)]">
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-x-2 gap-y-1.5 px-1 text-[0.74rem] text-[var(--text-tertiary)]">
           <a
             href={`./index.html?lang=${lang}`}
             className="inline-flex items-center gap-1 hover:text-[var(--text-primary)] no-underline transition-colors"
@@ -375,7 +378,7 @@ export function Shell({
       <div className="bg-backdrop" aria-hidden="true" />
 
       {/* 桌面端固定左侧栏 */}
-      <aside className="no-print hidden lg:flex lg:w-[244px] lg:shrink-0 lg:flex-col lg:sticky lg:top-0 lg:h-screen border-r border-[var(--border)] bg-[var(--sidebar-bg)] z-30">
+      <aside className="no-print hidden lg:flex lg:w-[256px] lg:shrink-0 lg:flex-col lg:sticky lg:top-0 lg:h-screen border-r border-[var(--border)] bg-[var(--sidebar-bg)] z-30">
         {sidebarContent}
       </aside>
 
@@ -386,7 +389,7 @@ export function Shell({
           onClick={() => setMobileMenuOpen(false)}
         >
           <aside
-            className="w-[264px] max-w-[82vw] h-full bg-[var(--sidebar-bg)] border-r border-[var(--border)] shadow-xl"
+            className="w-[268px] max-w-[84vw] h-full bg-[var(--sidebar-bg)] border-r border-[var(--border)] shadow-xl"
             onClick={(e) => e.stopPropagation()}
           >
             {sidebarContent}
@@ -394,11 +397,11 @@ export function Shell({
         </div>
       )}
 
-      {/* 右侧主区 */}
-      <div className="relative z-10 flex min-w-0 flex-1 flex-col">
+      {/* 右侧主区（不建低层级 z-index 堆叠上下文，确保子页面弹窗始终浮于侧栏之上） */}
+      <div className="relative flex min-w-0 flex-1 flex-col">
         {/* 顶部轻量工具条 */}
-        <header className="no-print sticky top-0 z-20 flex h-16 items-center justify-between gap-3 border-b border-[var(--border)] bg-[var(--topbar-bg)] px-4 backdrop-blur-md sm:px-7">
-          <div className="flex items-center gap-3 min-w-0">
+        <header className="no-print sticky top-0 z-20 flex h-16 items-center justify-between gap-2 border-b border-[var(--border)] bg-[var(--topbar-bg)] px-3.5 backdrop-blur-md sm:gap-3 sm:px-7">
+          <div className="flex items-center gap-2 sm:gap-3 min-w-0">
             <button
               type="button"
               className="lg:hidden inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[9px] border border-[var(--border)] bg-[var(--surface)] text-[var(--text-secondary)] cursor-pointer"
@@ -408,11 +411,11 @@ export function Shell({
               <Menu size={17} />
             </button>
             <div className="flex items-center gap-2 min-w-0">
-              <span className="truncate text-[0.9rem] font-semibold text-[var(--text-primary)]">
+              <span className="truncate text-[0.84rem] sm:text-[0.9rem] font-semibold text-[var(--text-primary)]">
                 {activeNav?.label || t('brandName')}
               </span>
               {hasUnsavedDraft && session?.role === 'admin' && (
-                <span className="hidden sm:inline-flex items-center gap-1.5 rounded-[6px] px-2 py-0.5 text-[0.7rem] font-semibold bg-[var(--warn-bg)] text-[var(--warn)]">
+                <span className="hidden sm:inline-flex items-center gap-1.5 rounded-[6px] px-2 py-0.5 text-[0.7rem] font-semibold bg-[var(--warn-bg)] text-[var(--warn)] shrink-0">
                   <span className="h-1.5 w-1.5 rounded-full bg-current" />
                   {t('unsavedDraft')}
                 </span>
@@ -420,13 +423,13 @@ export function Shell({
             </div>
           </div>
 
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             {renderLangSwitch()}
             <button
               type="button"
               onClick={onToggleTheme}
               title={t('switchTheme')}
-              className="kh-squircle inline-flex h-[38px] w-[38px] items-center justify-center rounded-[10px] border border-[var(--border)] bg-[var(--surface)] hover:border-[var(--border-strong)] transition-colors cursor-pointer"
+              className="kh-squircle inline-flex h-[36px] w-[36px] sm:h-[38px] sm:w-[38px] items-center justify-center rounded-[10px] border border-[var(--border)] bg-[var(--surface)] hover:border-[var(--border-strong)] transition-colors cursor-pointer"
               style={{ color: theme === 'dark' ? '#f5b942' : 'var(--text-secondary)' }}
             >
               {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
@@ -434,8 +437,12 @@ export function Shell({
           </div>
         </header>
 
-        {/* 主内容画布：宽松留白与清晰最大宽度 */}
-        <div className="mx-auto w-full max-w-[1280px] flex-1 px-4 py-6 sm:px-7 sm:py-7">
+        {/* 主内容画布：宽松留白与清晰最大宽度（投资者端手机底部预留快捷导航空间） */}
+        <div
+          className={`mx-auto w-full max-w-[1280px] flex-1 px-4 pt-5 sm:px-7 sm:pt-7 ${
+            showInvestorBottomNav ? 'pb-24 lg:pb-7' : 'pb-6 sm:pb-7'
+          }`}
+        >
           {flash && (
             <div
               role="status"
@@ -475,6 +482,59 @@ export function Shell({
 
           <main className="min-w-0">{children}</main>
         </div>
+
+        {/* 移动端吸底快捷导航（仅投资者端显示，支持安全区适配） */}
+        {showInvestorBottomNav && (
+          <nav
+            aria-label="Mobile Navigation"
+            className="no-print kh-bottom-nav fixed inset-x-0 bottom-0 z-30 border-t border-[var(--border)] bg-[var(--topbar-bg)] backdrop-blur-md lg:hidden"
+          >
+            <div
+              className="mx-auto grid max-w-lg items-stretch"
+              style={{ gridTemplateColumns: `repeat(${primaryNav.length}, minmax(0, 1fr))` }}
+            >
+              {primaryNav.map((item) => {
+                const active = item.id === activeTab;
+                const shortLabel =
+                  lang === 'en'
+                    ? item.id === 'overview'
+                      ? 'Overview'
+                      : item.id === 'positions'
+                        ? 'Positions'
+                        : item.id === 'interest'
+                          ? 'Flows'
+                          : 'Notices'
+                    : item.label;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => onSelectTab(item.id)}
+                    aria-current={active ? 'page' : undefined}
+                    className="relative flex min-h-[56px] flex-col items-center justify-center gap-1 border-0 bg-transparent px-1 py-2 transition-colors cursor-pointer"
+                    style={{
+                      color: active ? 'var(--brand)' : 'var(--text-tertiary)',
+                    }}
+                  >
+                    {active && (
+                      <span
+                        className="absolute top-0 left-1/2 h-[2.5px] w-7 -translate-x-1/2 rounded-b-full"
+                        style={{ background: 'var(--brand)' }}
+                      />
+                    )}
+                    <span className="shrink-0">{item.icon}</span>
+                    <span
+                      className="max-w-full truncate text-[0.68rem] leading-tight"
+                      style={{ fontWeight: active ? 700 : 500 }}
+                    >
+                      {shortLabel}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </nav>
+        )}
       </div>
 
       {changelogOpen && (

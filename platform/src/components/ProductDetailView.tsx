@@ -487,8 +487,8 @@ export function ProductDetailView({
 
         {/* 6 指标细线分隔条 */}
         {isDemoProduct && demoMetrics ? (
-          <div className="grid grid-cols-2 divide-x divide-y divide-[var(--border-subtle)] border-t border-[var(--border)] bg-[var(--surface-2)] md:grid-cols-3 xl:grid-cols-6 xl:divide-y-0">
-            <div className="p-4">
+          <div className="grid grid-cols-2 divide-x divide-y divide-[var(--border-subtle)] border-t border-[var(--border)] bg-[var(--surface-2)] md:grid-cols-3 2xl:grid-cols-6 2xl:divide-y-0">
+            <div className="p-4 min-w-0">
               <div className="kh-label">{t('phaseStartEndEquity')}</div>
               <div className="num mt-1.5 text-[1.05rem] font-extrabold text-[var(--text-primary)]">
                 {fmtCurrencyCompact(demoMetrics.endValue, lang)}
@@ -592,8 +592,8 @@ export function ProductDetailView({
             </div>
           </div>
         ) : (
-          <div className="grid grid-cols-2 divide-x divide-y divide-[var(--border-subtle)] border-t border-[var(--border)] bg-[var(--surface-2)] md:grid-cols-3 xl:grid-cols-6 xl:divide-y-0">
-          <div className="p-4">
+          <div className="grid grid-cols-2 divide-x divide-y divide-[var(--border-subtle)] border-t border-[var(--border)] bg-[var(--surface-2)] md:grid-cols-3 2xl:grid-cols-6 2xl:divide-y-0">
+          <div className="p-4 min-w-0">
             <div className="kh-label">{t('phaseStartEndEquity')}</div>
             <div className="num mt-1.5 text-[1.05rem] font-extrabold text-[var(--text-primary)]">
               {fmtCurrencyCompact(activePhase.endValue, lang)}
@@ -730,8 +730,8 @@ export function ProductDetailView({
             </div>
             <div className="flex flex-wrap items-center gap-3">
               {isDemoProduct && demoBenchOptions.length > 1 && (
-                <div className="flex items-center gap-1.5">
-                  <span className="text-[0.72rem] text-[var(--text-tertiary)]">
+                <div className="flex flex-wrap items-center gap-1.5 max-w-full">
+                  <span className="text-[0.72rem] text-[var(--text-tertiary)] shrink-0">
                     {tr(lang, '对比基准', '對比基準', 'Benchmark')}
                   </span>
                   <div className="kh-segmented">
@@ -984,19 +984,18 @@ export function ProductDetailView({
               )}
             </p>
           </div>
-          <div className="overflow-x-auto">
+          <div className="hidden md:block overflow-x-auto">
             <table className="kh-table">
               <thead>
                 <tr>
                   <th>{tr(lang, '统计区间', '統計區間', 'Period')}</th>
-                  <th>{tr(lang, '时间范围', '時間範圍', 'Date Range')}</th>
-                  <th className="text-right">{tr(lang, '期初市值', '期初市值', 'Start Value')}</th>
+                  <th className="hidden xl:table-cell text-right">{tr(lang, '期初市值', '期初市值', 'Start')}</th>
                   <th className="text-right">{tr(lang, '期末市值', '期末市值', 'End Value')}</th>
                   <th className="text-right">{tr(lang, '区间收益', '區間收益', 'Return')}</th>
-                  <th className="text-right">{tr(lang, '基准收益', '基準收益', 'Benchmark')}</th>
-                  <th className="text-right">{t('excessReturn')}</th>
-                  <th className="text-right">{t('maxDrawdown')}</th>
-                  <th className="text-right">{tr(lang, '年化波动', '年化波動', 'Ann. Vol')}</th>
+                  <th className="text-right">{tr(lang, '基准收益', '基準收益', 'Bench.')}</th>
+                  <th className="text-right">{tr(lang, '超额收益', '超額收益', 'Alpha')}</th>
+                  <th className="text-right">{tr(lang, '最大回撤', '最大回撤', 'Max DD')}</th>
+                  <th className="hidden xl:table-cell text-right">{tr(lang, '年化波动', '年化波動', 'Vol')}</th>
                   <th className="text-right">{tr(lang, '夏普比率', '夏普比率', 'Sharpe')}</th>
                 </tr>
               </thead>
@@ -1016,9 +1015,13 @@ export function ProductDetailView({
                         fontWeight: isAll ? 700 : undefined,
                       }}
                     >
-                      <td className="font-semibold text-[var(--text-primary)]">{row.label}</td>
-                      <td className="num text-xs text-[var(--text-secondary)]">{row.dateRange}</td>
-                      <td className="num text-right text-[var(--text-secondary)]">
+                      <td>
+                        <div className="font-semibold text-[var(--text-primary)]">{row.label}</div>
+                        <div className="num text-[0.68rem] font-normal text-[var(--text-tertiary)]">
+                          {row.dateRange}
+                        </div>
+                      </td>
+                      <td className="hidden xl:table-cell num text-right text-[var(--text-secondary)]">
                         {fmtCurrency(m.startValue)}
                       </td>
                       <td className="num text-right font-semibold">{fmtCurrency(m.endValue)}</td>
@@ -1047,7 +1050,7 @@ export function ProductDetailView({
                       <td className="num text-right text-[var(--text-secondary)]">
                         -{fmtPct(m.maxDrawdown)}
                       </td>
-                      <td className="num text-right text-[var(--text-secondary)]">
+                      <td className="hidden xl:table-cell num text-right text-[var(--text-secondary)]">
                         {m.annualizedVolatility != null ? fmtPct(m.annualizedVolatility) : '-'}
                       </td>
                       <td className="num text-right font-semibold text-[var(--text-primary)]">
@@ -1058,6 +1061,88 @@ export function ProductDetailView({
                 })}
               </tbody>
             </table>
+          </div>
+
+          {/* 移动端分年度对比卡片（零横向溢出） */}
+          <div className="flex flex-col gap-2.5 md:hidden">
+            {demoAnnualComparison.map((row) => {
+              const isSel = row.id === selectedPhaseId;
+              const m = row.metrics;
+              return (
+                <button
+                  key={`mob-yr-${row.id}`}
+                  type="button"
+                  onClick={() => setSelectedPhaseId(row.id)}
+                  className="kh-subcard flex w-full flex-col gap-2 p-3.5 text-left transition-colors cursor-pointer"
+                  style={
+                    isSel
+                      ? {
+                          background: 'var(--brand-soft)',
+                          borderColor: 'var(--brand-border)',
+                        }
+                      : undefined
+                  }
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="min-w-0">
+                      <div className="text-xs font-bold text-[var(--text-primary)]">
+                        {row.label}
+                      </div>
+                      <div className="num mt-0.5 text-[0.68rem] text-[var(--text-tertiary)]">
+                        {row.dateRange}
+                      </div>
+                    </div>
+                    <div className="num shrink-0 text-right">
+                      <div
+                        className="text-xs font-bold"
+                        style={{ color: m.periodReturn >= 0 ? 'var(--up)' : 'var(--down)' }}
+                      >
+                        {fmtSignedPct(m.periodReturn)}
+                      </div>
+                      <div className="text-[0.68rem] text-[var(--text-secondary)]">
+                        {fmtCurrency(m.endValue)}
+                      </div>
+                    </div>
+                  </div>
+                  <div className="grid grid-cols-3 gap-2 border-t border-[var(--border-subtle)] pt-2 text-[0.68rem]">
+                    <div className="min-w-0">
+                      <div className="text-[var(--text-tertiary)]">
+                        {tr(lang, '超额收益', '超額收益', 'Alpha')}
+                      </div>
+                      <div
+                        className="num mt-0.5 font-semibold"
+                        style={{
+                          color:
+                            m.excessReturn == null
+                              ? 'var(--text-tertiary)'
+                              : m.excessReturn >= 0
+                                ? 'var(--up)'
+                                : 'var(--down)',
+                        }}
+                      >
+                        {m.excessReturn != null ? fmtSignedPct(m.excessReturn) : '-'}
+                      </div>
+                    </div>
+                    <div className="min-w-0 text-center">
+                      <div className="text-[var(--text-tertiary)]">
+                        {tr(lang, '最大回撤', '最大回撤', 'Max DD')}
+                      </div>
+                      <div className="num mt-0.5 font-semibold text-[var(--text-secondary)]">
+                        -{fmtPct(m.maxDrawdown)}
+                      </div>
+                    </div>
+                    <div className="min-w-0 text-right">
+                      <div className="text-[var(--text-tertiary)]">
+                        {tr(lang, '夏普', '夏普', 'Sharpe')}
+                      </div>
+                      <div className="num mt-0.5 font-semibold text-[var(--text-primary)]">
+                        {m.sharpeRatio != null ? m.sharpeRatio.toFixed(2) : '-'}
+                      </div>
+                    </div>
+                  </div>
+                </button>
+              );
+            })}
           </div>
         </section>
       )}
@@ -1088,10 +1173,10 @@ export function ProductDetailView({
               <table className="kh-table">
                 <thead>
                   <tr>
-                    <th>{t('productName')}</th>
-                    <th className="text-right">{tr(lang, '区间收益', '區間收益', 'Return')}</th>
-                    <th className="text-right">{t('excessReturn')}</th>
-                    <th className="text-right">{t('maxDrawdown')}</th>
+                    <th className="px-2 sm:px-3">{t('productName')}</th>
+                    <th className="px-1.5 sm:px-3 text-right">{tr(lang, '区间收益', '區間收益', 'Return')}</th>
+                    <th className="px-1.5 sm:px-3 text-right">{tr(lang, '超额收益', '超額收益', 'Alpha')}</th>
+                    <th className="px-1.5 sm:px-3 text-right">{tr(lang, '最大回撤', '最大回撤', 'Max DD')}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -1107,29 +1192,29 @@ export function ProductDetailView({
                           boxShadow: isCurrent ? 'inset 3px 0 0 var(--brand)' : undefined,
                         }}
                       >
-                        <td>
-                          <div className="flex items-center gap-2">
-                            <span className="num text-[0.7rem] text-[var(--text-tertiary)] w-4">
+                        <td className="px-2 sm:px-3">
+                          <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
+                            <span className="num text-[0.68rem] text-[var(--text-tertiary)] shrink-0">
                               #{rankIdx + 1}
                             </span>
-                            <div>
-                              <div className="text-xs font-semibold text-[var(--text-primary)]">
+                            <div className="min-w-0">
+                              <div className="text-xs font-semibold text-[var(--text-primary)] leading-tight">
                                 {localizeProductName(peer.name, lang)}
                               </div>
-                              <div className="text-[0.68rem] text-[var(--text-tertiary)]">
+                              <div className="text-[0.66rem] text-[var(--text-tertiary)] leading-tight">
                                 {localizePlatformName(peer.platform, lang)}
                               </div>
                             </div>
                           </div>
                         </td>
                         <td
-                          className="num text-right text-xs font-bold"
+                          className="px-1.5 sm:px-3 num text-right text-[0.74rem] sm:text-xs font-bold"
                           style={{ color: pm.periodReturn >= 0 ? 'var(--up)' : 'var(--down)' }}
                         >
                           {fmtSignedPct(pm.periodReturn)}
                         </td>
                         <td
-                          className="num text-right text-xs font-semibold"
+                          className="px-1.5 sm:px-3 num text-right text-[0.74rem] sm:text-xs font-semibold"
                           style={{
                             color:
                               pm.excessReturn == null
@@ -1141,7 +1226,7 @@ export function ProductDetailView({
                         >
                           {pm.excessReturn != null ? fmtSignedPct(pm.excessReturn) : '-'}
                         </td>
-                        <td className="num text-right text-xs text-[var(--text-secondary)]">
+                        <td className="px-1.5 sm:px-3 num text-right text-[0.74rem] sm:text-xs text-[var(--text-secondary)]">
                           -{fmtPct(pm.maxDrawdown)}
                         </td>
                       </tr>
@@ -1269,7 +1354,7 @@ export function ProductDetailView({
               {t('noTxInPhase')}
             </div>
           ) : (
-            <div className="max-h-[340px] overflow-y-auto">
+            <div className="max-h-[340px] overflow-auto">
               <table className="kh-table">
                 <thead>
                   <tr>
@@ -1328,7 +1413,7 @@ export function ProductDetailView({
               className="text-[var(--text-tertiary)] transition-transform group-open:rotate-180"
             />
           </summary>
-          <div className="mt-4 max-h-[360px] overflow-y-auto border-t border-[var(--border-subtle)] pt-3">
+          <div className="mt-4 max-h-[360px] overflow-auto border-t border-[var(--border-subtle)] pt-3">
             <table className="kh-table">
               <thead>
                 <tr>

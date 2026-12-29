@@ -1354,7 +1354,7 @@ const REPORT_BASE_CSS = `
   }
   .kpi-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 9px;
   }
   .kpi-card {
@@ -1363,6 +1363,7 @@ const REPORT_BASE_CSS = `
     border-radius: 12px;
     corner-shape: superellipse(1.25);
     padding: 10px 11px;
+    min-width: 0;
   }
   .kpi-card.emphasis {
     background: #F3F7FD;
@@ -1372,22 +1373,27 @@ const REPORT_BASE_CSS = `
     font-size: 9.8px;
     color: #64748B;
     font-weight: 500;
+    line-height: 1.3;
+    overflow-wrap: break-word;
   }
   .kpi-val {
     margin-top: 4px;
-    font-size: 16px;
+    font-size: 15.5px;
     font-weight: 700;
     letter-spacing: -0.02em;
     font-family: 'DM Mono', ui-monospace, monospace;
     font-variant-numeric: tabular-nums;
     color: #0F172A;
     line-height: 1.2;
+    overflow-wrap: anywhere;
   }
   .kpi-sub {
     margin-top: 3px;
-    font-size: 9.5px;
+    font-size: 9.4px;
     color: #64748B;
     font-variant-numeric: tabular-nums;
+    line-height: 1.35;
+    overflow-wrap: break-word;
   }
   .up { color: #15803D !important; }
   .down { color: #DC2626 !important; }
@@ -1405,8 +1411,10 @@ const REPORT_BASE_CSS = `
   }
   .section-head {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
+    gap: 4px 12px;
     margin-bottom: 8px;
   }
   .section-title {
@@ -1419,27 +1427,34 @@ const REPORT_BASE_CSS = `
     font-size: 9.8px;
     color: #64748B;
   }
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
   table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 10.6px;
+    font-size: 10.4px;
   }
   th {
     text-align: left;
-    font-size: 9.5px;
+    font-size: 9.3px;
     font-weight: 600;
+    line-height: 1.3;
     color: #64748B;
-    padding: 5px 8px 6px;
+    padding: 5px 7px 6px;
     border-bottom: 1px solid #E2E8F0;
+    white-space: normal;
   }
   td {
-    padding: 6.5px 8px;
+    padding: 6.5px 7px;
     border-bottom: 1px solid #F1F5F9;
     vertical-align: middle;
   }
   th.num + th:not(.num),
   td.num + td:not(.num) {
-    padding-left: 16px;
+    padding-left: 12px;
   }
   tr:last-child td { border-bottom: none; }
   .num { text-align: right; font-family: 'DM Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -1505,7 +1520,75 @@ const REPORT_BASE_CSS = `
     font-size: 9.2px;
     color: #64748B;
   }
-  .footer a { color: #1A4B8C; text-decoration: none; font-family: 'DM Mono', ui-monospace, monospace; }
+  .footer a { color: #1A4B8C; text-decoration: none; font-family: 'DM Mono', ui-monospace, monospace; word-break: break-all; }
+  @media screen {
+    body { padding: 10px 12px 16px; }
+  }
+  @media screen and (max-width: 640px) {
+    body { padding: 8px 8px 14px; font-size: 11px; }
+    .header { flex-direction: column; gap: 8px; }
+    .header-right { text-align: left; }
+    h1 { font-size: 15.5px; }
+    .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+    .kpi-card { padding: 9px 10px; }
+    .kpi-val { font-size: 13.5px; }
+    .two-col { grid-template-columns: 1fr; }
+    .section { padding: 10px 10px; }
+    .svg-legend { flex-wrap: wrap; gap: 6px 12px; }
+    .footer { flex-direction: column; align-items: flex-start; gap: 4px; }
+  }
+  @media screen and (max-width: 520px) {
+    .table-wrap { overflow-x: visible; }
+    table.resp-table, table.resp-table tbody { display: block; width: 100%; }
+    table.resp-table thead { display: none; }
+    table.resp-table tbody tr {
+      display: block;
+      border: 1px solid #E2E8F0;
+      border-radius: 10px;
+      corner-shape: superellipse(1.25);
+      background: #F8FAFC;
+      padding: 8px 10px;
+      margin-bottom: 7px;
+    }
+    table.resp-table tbody tr:last-child { margin-bottom: 0; }
+    table.resp-table tbody td {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      padding: 3px 0;
+      border-bottom: none;
+      text-align: right;
+      font-size: 10.6px;
+      white-space: normal;
+    }
+    table.resp-table tbody td.num { white-space: nowrap; }
+    table.resp-table tbody td::before {
+      content: attr(data-label);
+      font-family: 'PingFang SC', 'DM Sans', -apple-system, sans-serif;
+      font-size: 9.5px;
+      font-weight: 500;
+      color: #64748B;
+      text-align: left;
+      flex-shrink: 0;
+    }
+    table.resp-table tbody td.cell-primary {
+      display: block;
+      text-align: left;
+      padding: 0 0 5px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid #E2E8F0;
+      font-size: 11px;
+    }
+    table.resp-table tbody td.cell-primary::before { display: none; }
+    table.resp-table tbody td[colspan] {
+      display: block;
+      text-align: left;
+      padding: 2px 0;
+    }
+    table.resp-table tbody td[colspan]::before { display: none; }
+    table.resp-table td.num + td:not(.num) { padding-left: 0; }
+  }
 `;
 
 /* ── 5. 渲染单页投资日报 HTML ── */
@@ -1561,11 +1644,11 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
             .map(
               (s) => `
               <tr>
-                <td><strong>${escHtml(s.platform)}</strong> · ${escHtml(s.name)}</td>
-                <td class="num">${escHtml(s.latestDate)}</td>
-                <td class="num">${fmtCurrency(s.latestValue)}</td>
-                <td class="num ${s.dailyReturn >= 0 ? 'up' : 'down'}">${fmtSignedPct(s.dailyReturn)}</td>
-                <td><span class="tag ${s.status === 'active' ? 'tag-ok' : 'tag-warn'}">${escHtml(s.eventTag)}</span></td>
+                <td class="cell-primary"><strong>${escHtml(s.platform)}</strong> · ${escHtml(s.name)}</td>
+                <td class="num" data-label="${tr(lang, '更新日期', '更新日期', 'Date')}">${escHtml(s.latestDate)}</td>
+                <td class="num" data-label="${tr(lang, '策略最新规模', '策略最新規模', 'Latest Size')}">${fmtCurrency(s.latestValue)}</td>
+                <td class="num ${s.dailyReturn >= 0 ? 'up' : 'down'}" data-label="${tr(lang, '当日涨跌', '當日漲跌', '1D Change')}">${fmtSignedPct(s.dailyReturn)}</td>
+                <td data-label="${tr(lang, '状态', '狀態', 'Status')}"><span class="tag ${s.status === 'active' ? 'tag-ok' : 'tag-warn'}">${escHtml(s.eventTag)}</span></td>
               </tr>
             `
             )
@@ -1578,10 +1661,10 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
             .map(
               (r) => `
               <tr>
-                <td class="mono">${escHtml(r.date)}</td>
-                <td>${escHtml(r.platform)}</td>
-                <td class="num up">+${fmtCurrencyExact(r.amount)}</td>
-                <td class="muted">${escHtml(r.note || '—')}</td>
+                <td class="mono cell-primary">${escHtml(r.date)}</td>
+                <td data-label="${tr(lang, '渠道', '渠道', 'Channel')}">${escHtml(r.platform)}</td>
+                <td class="num up" data-label="${tr(lang, '实发金额', '實發金額', 'Amount')}">+${fmtCurrencyExact(r.amount)}</td>
+                <td class="muted" data-label="${tr(lang, '备注', '備註', 'Note')}">${escHtml(r.note || '—')}</td>
               </tr>
             `
             )
@@ -1594,7 +1677,7 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
           <div class="section-title">${tr(lang, '底层运作策略状态', '底層運作策略狀態', 'Underlying Strategy Status')}</div>
           <div class="section-sub">${tr(lang, '仅展示关联策略运行概况', '僅展示關聯策略運行概況', 'Overview of linked strategies')}</div>
         </div>
-        <table>
+        <div class="table-wrap"><table class="resp-table">
           <thead>
             <tr>
               <th>${tr(lang, '策略与渠道', '策略與渠道', 'Strategy')}</th>
@@ -1605,7 +1688,7 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
             </tr>
           </thead>
           <tbody>${stratRowsHtml}</tbody>
-        </table>
+        </table></div>
       </div>
 
       <div class="section">
@@ -1613,7 +1696,7 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
           <div class="section-title">${tr(lang, '最近派息记录', '最近派息記錄', 'Recent Interest Distributions')}</div>
           <div class="section-sub">${tr(lang, '完整明细请登录网站查看', '完整明細請登錄網站查看', 'Full ledger available online')}</div>
         </div>
-        <table>
+        <div class="table-wrap"><table class="resp-table">
           <thead>
             <tr>
               <th>${tr(lang, '日期', '日期', 'Date')}</th>
@@ -1623,7 +1706,7 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
             </tr>
           </thead>
           <tbody>${payoutRowsHtml}</tbody>
-        </table>
+        </table></div>
       </div>
     `;
   } else {
@@ -1665,12 +1748,12 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
       .map(
         (s) => `
         <tr>
-          <td><strong>${escHtml(s.platform)}</strong> · ${escHtml(s.name)}</td>
-          <td class="num">${escHtml(s.latestDate)}</td>
-          <td class="num">${fmtCurrency(s.latestValue)}</td>
-          <td class="num ${s.dailyPnl >= 0 ? 'up' : 'down'}">${s.dailyPnl >= 0 ? '+' : ''}${fmtCurrency(s.dailyPnl)} (${fmtSignedPct(s.dailyReturn)})</td>
-          <td class="num">${fmtNav(s.unitNav)}</td>
-          <td><span class="tag ${s.dailyCashFlow !== 0 || s.status === 'winding_down' ? 'tag-warn' : 'tag-ok'}">${escHtml(s.eventTag)}</span></td>
+          <td class="cell-primary"><strong>${escHtml(s.platform)}</strong> · ${escHtml(s.name)}</td>
+          <td class="num" data-label="${tr(lang, '最新日期', '最新日期', 'Date')}">${escHtml(s.latestDate)}</td>
+          <td class="num" data-label="${tr(lang, '最新权益', '最新權益', 'Equity')}">${fmtCurrency(s.latestValue)}</td>
+          <td class="num ${s.dailyPnl >= 0 ? 'up' : 'down'}" data-label="${tr(lang, '当日真实变动', '當日真實變動', '1D Change')}">${s.dailyPnl >= 0 ? '+' : ''}${fmtCurrency(s.dailyPnl)} (${fmtSignedPct(s.dailyReturn)})</td>
+          <td class="num" data-label="${tr(lang, '单位净值', '單位淨值', 'Unit NAV')}">${fmtNav(s.unitNav)}</td>
+          <td data-label="${tr(lang, '状态', '狀態', 'Status')}"><span class="tag ${s.dailyCashFlow !== 0 || s.status === 'winding_down' ? 'tag-warn' : 'tag-ok'}">${escHtml(s.eventTag)}</span></td>
         </tr>
       `
       )
@@ -1695,7 +1778,7 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
           <div class="section-title">${tr(lang, '各策略当日变动', '各策略當日變動', 'Strategy Daily Breakdown')}</div>
           <div class="section-sub">${tr(lang, '详细历史走势与分阶段拆解请登录平台查看', '詳細歷史走勢與分階段拆解請登錄平台查看', 'Detailed history available in portal')}</div>
         </div>
-        <table>
+        <div class="table-wrap"><table class="resp-table">
           <thead>
             <tr>
               <th>${tr(lang, '策略 / 渠道', '策略 / 渠道', 'Strategy')}</th>
@@ -1707,7 +1790,7 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
             </tr>
           </thead>
           <tbody>${rowsHtml}</tbody>
-        </table>
+        </table></div>
       </div>
       ${chartBlock}
     `;
@@ -1723,6 +1806,7 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
 <html lang="${lang === 'zh-hant' ? 'zh-TW' : lang === 'en' ? 'en' : 'zh-CN'}">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escHtml(docTitle)}</title>
   <style>${REPORT_BASE_CSS}</style>
 </head>
@@ -1773,13 +1857,13 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
       const alphaCls = s.weeklyAlpha === null ? 'muted' : s.weeklyAlpha >= 0 ? 'up' : 'down';
       return `
         <tr>
-          <td><strong>${escHtml(s.platform)}</strong> · ${escHtml(s.name)}</td>
-          <td class="num">${fmtCurrency(s.latestValue)}</td>
-          <td class="num ${s.weeklyPnl >= 0 ? 'up' : 'down'}">${s.weeklyPnl >= 0 ? '+' : ''}${fmtCurrency(s.weeklyPnl)} (${fmtSignedPct(s.weeklyReturn)})</td>
-          <td class="num ${alphaCls}">${alphaStr}</td>
-          <td class="num ${s.currentPhaseReturn >= 0 ? 'up' : 'down'}">${fmtSignedPct(s.currentPhaseReturn)}</td>
-          <td class="num down">-${fmtPct(s.currentPhaseMaxDrawdown)}</td>
-          <td class="num">${s.notionalNavLatest !== null ? fmtNav(s.notionalNavLatest) : '—'}</td>
+          <td class="cell-primary"><strong>${escHtml(s.platform)}</strong> · ${escHtml(s.name)}</td>
+          <td class="num" data-label="${tr(lang, '最新权益', '最新權益', 'Equity')}">${fmtCurrency(s.latestValue)}</td>
+          <td class="num ${s.weeklyPnl >= 0 ? 'up' : 'down'}" data-label="${tr(lang, '本周真实变动', '本週真實變動', 'Weekly Change')}">${s.weeklyPnl >= 0 ? '+' : ''}${fmtCurrency(s.weeklyPnl)} (${fmtSignedPct(s.weeklyReturn)})</td>
+          <td class="num ${alphaCls}" data-label="${tr(lang, '周超额', '週超額', 'Alpha')}">${alphaStr}</td>
+          <td class="num ${s.currentPhaseReturn >= 0 ? 'up' : 'down'}" data-label="${tr(lang, '当期收益', '當期收益', 'Stage Ret.')}">${fmtSignedPct(s.currentPhaseReturn)}</td>
+          <td class="num down" data-label="${tr(lang, '阶段回撤', '階段回撤', 'Max DD')}">-${fmtPct(s.currentPhaseMaxDrawdown)}</td>
+          <td class="num" data-label="${tr(lang, '去杠杆净值', '去槓桿淨值', 'Notional')}">${s.notionalNavLatest !== null ? fmtNav(s.notionalNavLatest) : '—'}</td>
         </tr>
       `;
     })
@@ -1789,11 +1873,11 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
     .map(
       (r) => `
       <tr>
-        <td><strong>${escHtml(r.name)}</strong></td>
-        <td class="num">${r.fixedRate ? fmtPct(r.fixedRate) : '—'}</td>
-        <td class="num">${fmtCurrency(r.principal)}</td>
-        <td class="num">${fmtCurrency(r.weeklyInterestCost)}</td>
-        <td class="num">${fmtCurrency(r.unpaidInterest)}</td>
+        <td class="cell-primary"><strong>${escHtml(r.name)}</strong></td>
+        <td class="num" data-label="${tr(lang, '年化', '年化', 'Rate')}">${r.fixedRate ? fmtPct(r.fixedRate) : '—'}</td>
+        <td class="num" data-label="${tr(lang, '本金', '本金', 'Principal')}">${fmtCurrency(r.principal)}</td>
+        <td class="num" data-label="${tr(lang, '周息成本', '週息成本', 'Wk Cost')}">${fmtCurrency(r.weeklyInterestCost)}</td>
+        <td class="num" data-label="${tr(lang, '未付应计', '未付應計', 'Unpaid')}">${fmtCurrency(r.unpaidInterest)}</td>
       </tr>
     `
     )
@@ -1839,11 +1923,11 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
           .map(
             (ev) => `
             <tr>
-              <td class="mono">${escHtml(ev.date)}</td>
-              <td><span class="tag">${escHtml(ev.category)}</span></td>
-              <td>${escHtml(ev.subject)}</td>
-              <td class="num ${ev.amount >= 0 ? 'up' : 'down'}">${ev.amount >= 0 ? '+' : ''}${fmtCurrency(ev.amount)}</td>
-              <td class="muted">${escHtml(ev.note || '—')}</td>
+              <td class="mono cell-primary">${escHtml(ev.date)}</td>
+              <td data-label="${tr(lang, '类型', '類型', 'Type')}"><span class="tag">${escHtml(ev.category)}</span></td>
+              <td data-label="${tr(lang, '对象', '對象', 'Subject')}">${escHtml(ev.subject)}</td>
+              <td class="num ${ev.amount >= 0 ? 'up' : 'down'}" data-label="${tr(lang, '金额', '金額', 'Amount')}">${ev.amount >= 0 ? '+' : ''}${fmtCurrency(ev.amount)}</td>
+              <td class="muted" data-label="${tr(lang, '备注', '備註', 'Note')}">${escHtml(ev.note || '—')}</td>
             </tr>
           `
           )
@@ -1871,6 +1955,7 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
 <html lang="${lang === 'zh-hant' ? 'zh-TW' : lang === 'en' ? 'en' : 'zh-CN'}">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escHtml(docTitle)}</title>
   <style>${REPORT_BASE_CSS}</style>
 </head>
@@ -1919,7 +2004,7 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
         <div class="section-title">${tr(lang, '策略周度表现与基准超额', '策略週度表現與基準超額', 'Strategy Weekly Performance & Alpha')}</div>
         <div class="section-sub">${tr(lang, '超额按同区间对应综合基准计算', '超額按同區間對應綜合基準計算', 'Alpha measured against matched composite benchmark')}</div>
       </div>
-      <table>
+      <div class="table-wrap"><table class="resp-table">
         <thead>
           <tr>
             <th>${tr(lang, '策略 / 渠道', '策略 / 渠道', 'Strategy')}</th>
@@ -1932,7 +2017,7 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
           </tr>
         </thead>
         <tbody>${stratRows}</tbody>
-      </table>
+      </table></div>
     </div>
 
     <div class="two-col">
@@ -1940,7 +2025,7 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
         <div class="section-head">
           <div class="section-title">${tr(lang, '保本投资人负债明细', '保本投資人負債明細', 'Fixed-Protected Liabilities')}</div>
         </div>
-        <table>
+        <div class="table-wrap"><table class="resp-table">
           <thead>
             <tr>
               <th>${tr(lang, '投资人', '投資人', 'Investor')}</th>
@@ -1951,7 +2036,7 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
             </tr>
           </thead>
           <tbody>${liabRows}</tbody>
-        </table>
+        </table></div>
       </div>
       <div class="section">
         <div class="section-head">
@@ -2007,7 +2092,7 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
         <div class="section-title">${tr(lang, '本周资金流动与分配记录', '本週資金流動與分配記錄', 'Weekly Cash Flows & Distributions')}</div>
         <div class="section-sub">${escHtml(model.weekStart)} ~ ${escHtml(model.weekEnd)}</div>
       </div>
-      <table>
+      <div class="table-wrap"><table class="resp-table">
         <thead>
           <tr>
             <th>${tr(lang, '日期', '日期', 'Date')}</th>
@@ -2018,7 +2103,7 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
           </tr>
         </thead>
         <tbody>${eventRows}</tbody>
-      </table>
+      </table></div>
     </div>
 
     ${adminNoteBlock}

@@ -307,7 +307,7 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
               <h3 className="mb-3 text-sm font-bold text-[var(--text-primary)]">
                 {t('interestRecordsTitle')} ({data.interestRecords.length})
               </h3>
-              <div className="max-h-[380px] overflow-y-auto">
+              <div className="max-h-[380px] overflow-auto">
                 <table className="kh-table">
                   <thead>
                     <tr>

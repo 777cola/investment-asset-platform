@@ -99,7 +99,7 @@ export function FixedIncomeVisualCard({
         itemWidth: 14,
         itemHeight: 8,
       },
-      grid: { left: 58, right: 16, top: 18, bottom: 40 },
+      grid: { left: 10, right: 16, top: 18, bottom: 40, containLabel: true },
       xAxis: {
         type: 'category',
         data: dates,
@@ -212,7 +212,7 @@ export function FixedIncomeVisualCard({
         formatter: (params: Array<{ name: string; value: number }>) =>
           `${params[0]?.name}: <strong>${Number(params[0]?.value ?? 0).toFixed(2)}%</strong>`,
       },
-      grid: { left: 92, right: 48, top: 8, bottom: 8 },
+      grid: { left: 8, right: 54, top: 8, bottom: 8, containLabel: true },
       xAxis: {
         type: 'value',
         max: Math.ceil(Math.max(ratePct * 1.18, 6)),
@@ -317,26 +317,26 @@ export function FixedIncomeVisualCard({
           </div>
 
           {/* 日 / 月 / 年固定收益节奏 */}
-          <div className="grid grid-cols-3 divide-x divide-[var(--border-subtle)] rounded-[10px] border border-[var(--border)] bg-[var(--surface-2)] py-3 kh-squircle">
-            <div className="px-3">
-              <div className="text-[0.68rem] text-[var(--text-tertiary)]">{t('dailyEarning')}</div>
-              <div className="num mt-0.5 text-[0.86rem] font-bold text-[var(--text-primary)]">
+          <div className="grid grid-cols-1 divide-y divide-[var(--border-subtle)] rounded-[10px] border border-[var(--border)] bg-[var(--surface-2)] sm:grid-cols-3 sm:divide-y-0 sm:divide-x kh-squircle">
+            <div className="px-3 py-2.5 sm:py-3 min-w-0">
+              <div className="text-[0.68rem] text-[var(--text-tertiary)] leading-snug">{t('dailyEarning')}</div>
+              <div className="num mt-0.5 text-[0.84rem] font-bold text-[var(--text-primary)]">
                 {fmtCurrencyExact(dailyInterest)}
               </div>
             </div>
-            <div className="px-3">
-              <div className="text-[0.68rem] text-[var(--text-tertiary)]">
+            <div className="px-3 py-2.5 sm:py-3 min-w-0">
+              <div className="text-[0.68rem] text-[var(--text-tertiary)] leading-snug">
                 {t('monthlyEarning')}
               </div>
-              <div className="num mt-0.5 text-[0.86rem] font-bold text-[var(--brand)]">
+              <div className="num mt-0.5 text-[0.84rem] font-bold text-[var(--brand)]">
                 {fmtCurrency(monthlyInterest)}
               </div>
             </div>
-            <div className="px-3">
-              <div className="text-[0.68rem] text-[var(--text-tertiary)]">
+            <div className="px-3 py-2.5 sm:py-3 min-w-0">
+              <div className="text-[0.68rem] text-[var(--text-tertiary)] leading-snug">
                 {t('annualEarning')}
               </div>
-              <div className="num mt-0.5 text-[0.86rem] font-bold text-[var(--up)]">
+              <div className="num mt-0.5 text-[0.84rem] font-bold text-[var(--up)]">
                 {fmtCurrencyCompact(annualInterest, lang)}
               </div>
             </div>

@@ -121,15 +121,17 @@
       background:var(--navbar-bg);
       border:1px solid var(--border);
       border-radius:var(--r-xl);
+      corner-shape:superellipse(1.25);
       backdrop-filter:blur(24px);
       box-shadow:var(--shadow-md);
       transition:background var(--t-mid),border var(--t-mid)
     }
-    .navbar-brand{display:flex;align-items:center;gap:14px;flex-shrink:0}
+    .navbar-brand{display:flex;align-items:center;gap:14px;flex-shrink:1;min-width:0}
     .brand-logo{
       display:flex;align-items:center;justify-content:center;
       width:44px;height:44px;
       border-radius:var(--r-lg);
+      corner-shape:superellipse(1.25);
       background:linear-gradient(135deg,var(--blue-500),var(--orange-500));
       position:relative;overflow:hidden;
       color:#fff;font-weight:800;font-size:1rem;letter-spacing:0.04em;z-index:1;
@@ -142,15 +144,17 @@
       animation:shimmer 3.5s infinite
     }
     @keyframes shimmer{0%{transform:translateX(-100%) rotate(25deg)}20%,100%{transform:translateX(100%) rotate(25deg)}}
-    .logo-title{font-size:1.05rem;font-weight:800;letter-spacing:-0.02em}
-    .logo-subtitle{font-size:0.68rem;color:var(--text-tertiary);letter-spacing:0.08em;text-transform:uppercase}
-    .navbar-links{display:flex;align-items:center;gap:12px;margin-left:auto}
+    .brand-text{min-width:0}
+    .logo-title{font-size:1.05rem;font-weight:800;letter-spacing:-0.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .logo-subtitle{font-size:0.68rem;color:var(--text-tertiary);letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .navbar-links{display:flex;align-items:center;gap:12px;margin-left:auto;flex-shrink:0}
     .navbar-links a{font-size:0.85rem;color:var(--text-secondary);transition:color var(--t-fast);font-weight:600;white-space:nowrap;flex-shrink:0}
     .navbar-links a:hover{color:var(--text-primary)}
     .icon-btn{
       display:inline-flex;align-items:center;justify-content:center;
       width:38px;height:38px;
       border-radius:var(--r-md);
+      corner-shape:superellipse(1.25);
       border:1px solid var(--border);
       background:var(--surface-2);
       color:var(--text-secondary);
@@ -159,13 +163,13 @@
     .icon-btn:hover{background:rgba(255,125,0,0.08);color:var(--orange-500);border-color:var(--border-orange)}
     .icon-btn svg{width:16px;height:16px}
 
-    /* ── 语言切换（全站统一：最小宽度 184×38，自适应展开全称不裁切） ── */
+    /* ── 语言切换（桌面展开全称，<=640px 切换紧凑短标简/繁/EN 不裁切） ── */
     .lang-switch{
       --ls-bg:#fff;--ls-border:rgba(0,0,0,.08);--ls-text:#4a4a5a;
       --ls-active-bg:#e8f0fe;--ls-active-text:#1A4B8C;--ls-hover-bg:#f4f7fc;
       display:inline-flex;align-items:center;justify-content:center;
       min-width:184px;width:auto;height:38px;padding:3px;gap:2px;flex:none;
-      border:1px solid var(--ls-border);border-radius:14px;background:var(--ls-bg);
+      border:1px solid var(--ls-border);border-radius:13px;corner-shape:superellipse(1.25);background:var(--ls-bg);
       box-shadow:0 1px 2px rgba(26,75,140,.06)
     }
     [data-theme="dark"] .lang-switch{
@@ -177,7 +181,7 @@
       display:inline-flex;align-items:center;justify-content:center;
       height:30px;padding:0 9px;border:0;background:transparent;
       font-family:inherit;font-size:.8rem;font-weight:400;letter-spacing:.04em;
-      color:var(--ls-text);border-radius:10px;cursor:pointer;white-space:nowrap;
+      color:var(--ls-text);border-radius:10px;corner-shape:superellipse(1.25);cursor:pointer;white-space:nowrap;
       transition:color .35s,background .35s
     }
     .lang-switch .full{
@@ -216,7 +220,7 @@
     /* ===== Split Hero ===== */
     .split-hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:20px 0 40px}
     .split-panel{
-      position:relative;border-radius:var(--r-xl);overflow:hidden;
+      position:relative;border-radius:var(--r-xl);corner-shape:superellipse(1.25);overflow:hidden;
       padding:2.8rem 2.2rem;
       display:flex;flex-direction:column;
       transition:all var(--t-mid);
@@ -396,20 +400,20 @@
     /* ===== Core Features Grid ===== */
     .sec-header{margin-bottom:32px}
     .sf-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:2rem}
-    .sf-card{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:1.5rem 1.6rem;transition:all var(--t-fast);position:relative;overflow:hidden}
+    .sf-card{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--r-lg);corner-shape:superellipse(1.25);padding:1.5rem 1.6rem;transition:all var(--t-fast);position:relative;overflow:hidden}
     .sf-card:hover{border-color:var(--border-orange);transform:translateY(-3px);box-shadow:var(--shadow-md)}
     .sf-card-wide{grid-column:span 1}
     .sf-tag{display:inline-block;padding:0.15rem 0.5rem;border-radius:4px;font-size:0.68rem;font-weight:600;letter-spacing:0.04em;margin-bottom:0.8rem}
     .sf-tag-blue{background:rgba(0,82,255,0.1);color:var(--blue-400)}
     .sf-tag-orange{background:rgba(255,125,0,0.1);color:var(--orange-400)}
-    .sf-icon{width:38px;height:38px;border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;margin-bottom:0.8rem}
+    .sf-icon{width:38px;height:38px;border-radius:var(--r-md);corner-shape:superellipse(1.25);display:flex;align-items:center;justify-content:center;margin-bottom:0.8rem}
     .sf-icon-research{background:rgba(0,82,255,0.08);color:var(--blue-400)}
     .sf-icon-platform{background:rgba(255,125,0,0.08);color:var(--orange-400)}
     .sf-card h3{font-size:0.95rem;font-weight:700;margin-bottom:0.5rem}
     .sf-card p{font-size:0.82rem;color:var(--text-secondary);line-height:1.65}
     .sf-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
     .about-wrap{max-width:680px;margin:0 auto}
-    .about-card{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--r-xl);padding:2.5rem 2.8rem}
+    .about-card{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--r-xl);corner-shape:superellipse(1.25);padding:2.5rem 2.8rem}
     .about-brand{display:flex;align-items:center;gap:14px;margin-bottom:1.5rem}
     .about-logo{width:52px;height:52px;border-radius:var(--r-lg);background:linear-gradient(135deg,var(--blue-500),var(--orange-500));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:1.1rem;flex-shrink:0}
     .about-name{font-size:1.2rem;font-weight:800}
@@ -442,10 +446,10 @@
       .auth-hero{padding:32px 28px}
     }
     @media(max-width:640px){
-      .lang-switch{min-width:156px;width:auto;height:34px;padding:2px;border-radius:10px}
-      .lang-switch .lang{height:28px;padding:0 6px;font-size:.7rem;border-radius:8px}
-      .lang-switch .lang.active{padding:0 8px}
-      .lang-switch .lang.active .full{padding-left:4px}
+      .lang-switch{min-width:auto;width:auto;height:36px;padding:3px;border-radius:11px;gap:2px}
+      .lang-switch .lang{min-width:34px;height:28px;padding:0 8px;font-size:.74rem;font-weight:500;border-radius:8px}
+      .lang-switch .lang.active{padding:0 9px;font-weight:600}
+      .lang-switch .lang .full{display:none}
     }
     @media(max-width:720px){
       .app-shell{width:min(calc(100% - 28px),var(--max-w))}
@@ -487,8 +491,8 @@
       .navbar-links{gap:6px}
       .navbar-links a{font-size:0.72rem;white-space:nowrap}
       .navbar-links a[href="#features"],.navbar-links a[href="#about"]{display:none}
-      .icon-btn{width:34px;height:34px}
-      .icon-btn svg{width:14px;height:14px}
+      .icon-btn{width:36px;height:36px;border-radius:10px}
+      .icon-btn svg{width:15px;height:15px}
       .btn-primary{height:38px;padding:0 16px;font-size:0.82rem}
       .btn-lg{height:42px;padding:0 18px;font-size:0.84rem}
       .hero{padding:0 0 24px}
@@ -569,9 +573,9 @@
       <div class="split-label" id="split-research-title">研究报告</div>
       <div class="split-desc" id="split-research-desc">基于巴菲特·芒格·段永平·李录框架，对关注公司进行17个维度的全景深度分析。</div>
       <div class="split-stats" id="split-research-stats">
-        <div class="split-stat"><div class="split-stat-val blue">38</div><div class="split-stat-lbl">公司</div></div>
-        <div class="split-stat"><div class="split-stat-val blue">17</div><div class="split-stat-lbl">分析维度</div></div>
-        <div class="split-stat"><div class="split-stat-val blue">持续更新</div><div class="split-stat-lbl">研究进度</div></div>
+        <div class="split-stat"><div class="split-stat-val blue">38</div><div class="split-stat-lbl" id="sr-stat1-lbl">公司</div></div>
+        <div class="split-stat"><div class="split-stat-val blue">17</div><div class="split-stat-lbl" id="sr-stat2-lbl">分析维度</div></div>
+        <div class="split-stat"><div class="split-stat-val blue" id="sr-stat3-val">持续更新</div><div class="split-stat-lbl" id="sr-stat3-lbl">研究进度</div></div>
       </div>
       <div class="split-cta split-cta-research">
         <span id="split-research-cta">浏览研究报告</span>
@@ -586,9 +590,9 @@
       <div class="split-label" id="split-platform-title">资产管理平台</div>
       <div class="split-desc" id="split-platform-desc">为投资者提供清晰透明的资产查询入口。实时查看投资概况、收益动态、产品明细与历史记录。</div>
       <div class="split-stats" id="split-platform-stats">
-        <div class="split-stat"><div class="split-stat-val orange">超500万</div><div class="split-stat-lbl">累积管理金额</div></div>
-        <div class="split-stat"><div class="split-stat-val orange">6</div><div class="split-stat-lbl">投资者</div></div>
-        <div class="split-stat"><div class="split-stat-val orange">实时</div><div class="split-stat-lbl">数据更新</div></div>
+        <div class="split-stat"><div class="split-stat-val orange" id="sp-stat1-val">超500万</div><div class="split-stat-lbl" id="sp-stat1-lbl">累积管理金额</div></div>
+        <div class="split-stat"><div class="split-stat-val orange">6</div><div class="split-stat-lbl" id="sp-stat2-lbl">投资者</div></div>
+        <div class="split-stat"><div class="split-stat-val orange" id="sp-stat3-val">实时</div><div class="split-stat-lbl" id="sp-stat3-lbl">数据更新</div></div>
       </div>
       <div class="split-cta split-cta-platform">
         <span id="split-platform-cta">进入管理平台</span>
@@ -606,7 +610,7 @@
 
     <div class="sf-grid">
       <div class="sf-card sf-card-wide">
-        <div class="sf-tag sf-tag-blue">研究</div>
+        <div class="sf-tag sf-tag-blue" data-tag-kind="research">研究</div>
         <div class="sf-icon sf-icon-research">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         </div>
@@ -614,7 +618,7 @@
         <p id="nf1-desc">以巴菲特·芒格·段永平·李录体系为框架，对关注公司进行深度基本面分析，每份报告覆盖17个维度。</p>
       </div>
       <div class="sf-card">
-        <div class="sf-tag sf-tag-blue">研究</div>
+        <div class="sf-tag sf-tag-blue" data-tag-kind="research">研究</div>
         <div class="sf-icon sf-icon-research">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
         </div>
@@ -622,7 +626,7 @@
         <p id="nf2-desc">已完成 38 家公司的深度研究，覆盖美股、港股、A股、台股与韩股，持续跟踪并扩充覆盖范围。</p>
       </div>
       <div class="sf-card sf-card-wide">
-        <div class="sf-tag sf-tag-orange">资管</div>
+        <div class="sf-tag sf-tag-orange" data-tag-kind="platform">资管</div>
         <div class="sf-icon sf-icon-platform">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
         </div>
@@ -630,7 +634,7 @@
         <p id="nf3-desc">投资者登录后清晰查看总资产、产品配置比例、累计收益与净值变化，数据实时更新。</p>
       </div>
       <div class="sf-card">
-        <div class="sf-tag sf-tag-orange">资管</div>
+        <div class="sf-tag sf-tag-orange" data-tag-kind="platform">资管</div>
         <div class="sf-icon sf-icon-platform">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
         </div>
@@ -638,7 +642,7 @@
         <p id="nf4-desc">各产品净值走势一览无余，历史利息发放逐笔可查，收益心中有数。</p>
       </div>
       <div class="sf-card">
-        <div class="sf-tag sf-tag-blue">研究</div>
+        <div class="sf-tag sf-tag-blue" data-tag-kind="research">研究</div>
         <div class="sf-icon sf-icon-research">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
         </div>
@@ -646,7 +650,7 @@
         <p id="nf5-desc">六关筛选→财务验证→四大师分析→管理层纵深→产业链全景→投资论文追踪，层层递进。</p>
       </div>
       <div class="sf-card">
-        <div class="sf-tag sf-tag-orange">资管</div>
+        <div class="sf-tag sf-tag-orange" data-tag-kind="platform">资管</div>
         <div class="sf-icon sf-icon-platform">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         </div>
@@ -663,8 +667,8 @@
         <div class="about-brand">
           <div class="about-logo">KH</div>
           <div>
-            <div class="about-name">恺皓资本</div>
-            <div class="about-sub">KaiHao Capital</div>
+            <div class="about-name" id="about-name">恺皓资本</div>
+            <div class="about-sub" id="about-sub">KaiHao Capital</div>
           </div>
         </div>
         <p class="about-text" id="about-p1">
@@ -702,7 +706,7 @@
   </section>
 
   <footer class="ft">
-    <span>© 2026 恺皓资本 KaiHao Capital</span>
+    <span id="footer-copy">© 2026 恺皓资本 KaiHao Capital</span>
     <span id="footer-tag">研究驱动 资产管理</span>
   </footer>
 
@@ -752,6 +756,22 @@ const i18n = {
     v2Lbl: "资产数据实时可查，每一笔收益清晰可追溯",
     v3Num: "持续进化",
     v3Lbl: "研究覆盖持续扩展，平台功能不断迭代",
+    srStat1Lbl: "公司",
+    srStat2Lbl: "分析维度",
+    srStat3Val: "持续更新",
+    srStat3Lbl: "研究进度",
+    spStat1Val: "超500万",
+    spStat1Lbl: "累积管理金额",
+    spStat2Lbl: "投资者",
+    spStat3Val: "实时",
+    spStat3Lbl: "数据更新",
+    tagResearch: "研究",
+    tagPlatform: "资管",
+    aboutName: "恺皓资本",
+    aboutSub: "KaiHao Capital",
+    footerCopy: "© 2026 恺皓资本 KaiHao Capital",
+    footerTag: "研究驱动 资产管理",
+    themeToggleTitle: "切换深浅主题",
   },
   "zh-hant": {
     langLabel: "繁體",
@@ -792,6 +812,22 @@ const i18n = {
     v2Lbl: "資產數據即時可查，每一筆收益清晰可追溯",
     v3Num: "持續進化",
     v3Lbl: "研究覆蓋持續擴展，平台功能不斷迭代",
+    srStat1Lbl: "公司",
+    srStat2Lbl: "分析維度",
+    srStat3Val: "持續更新",
+    srStat3Lbl: "研究進度",
+    spStat1Val: "超500萬",
+    spStat1Lbl: "累積管理金額",
+    spStat2Lbl: "投資者",
+    spStat3Val: "即時",
+    spStat3Lbl: "數據更新",
+    tagResearch: "研究",
+    tagPlatform: "資管",
+    aboutName: "愷皓資本",
+    aboutSub: "KaiHao Capital",
+    footerCopy: "© 2026 愷皓資本 KaiHao Capital",
+    footerTag: "研究驅動 資產管理",
+    themeToggleTitle: "切換深淺主題",
   },
   en: {
     langLabel: "EN",
@@ -815,7 +851,7 @@ const i18n = {
     nf1Title: "Value Investing Research",
     nf1Desc: "Powered by the Buffett-Munger-Duan-Lu framework — deep fundamental analysis across 17 dimensions per company.",
     nf2Title: "Company Coverage",
-    nf2Desc: "Completed in-depth research on 42 companies across the US, Hong Kong, mainland China, Taiwan and Korea — from NVIDIA and TSMC to Tencent and CATL. Continuously expanding coverage.",
+    nf2Desc: "Completed in-depth research on 38 companies across the US, Hong Kong, mainland China, Taiwan and Korea, from NVIDIA and TSMC to Tencent and CATL, with coverage continuously expanding.",
     nf3Title: "Portfolio Overview",
     nf3Desc: "Investors log in to view total assets, product allocation, cumulative returns, and NAV changes — all real-time.",
     nf4Title: "Performance Tracking",
@@ -832,6 +868,22 @@ const i18n = {
     v2Lbl: "Real-time asset data, every return fully traceable",
     v3Num: "Always Evolving",
     v3Lbl: "Expanding research coverage, continuously improving platform",
+    srStat1Lbl: "Companies",
+    srStat2Lbl: "Dimensions",
+    srStat3Val: "Ongoing",
+    srStat3Lbl: "Progress",
+    spStat1Val: "¥5M+",
+    spStat1Lbl: "Cumulative AUM",
+    spStat2Lbl: "Investors",
+    spStat3Val: "Live",
+    spStat3Lbl: "Updates",
+    tagResearch: "Research",
+    tagPlatform: "Asset Mgmt",
+    aboutName: "KaiHao Capital",
+    aboutSub: "Research-Driven Asset Management",
+    footerCopy: "© 2026 KaiHao Capital",
+    footerTag: "Research-Driven Asset Management",
+    themeToggleTitle: "Toggle theme",
   }
 };
 
@@ -849,14 +901,31 @@ const keyToId = {
   nf5Title: "nf5-title", nf5Desc: "nf5-desc", nf6Title: "nf6-title", nf6Desc: "nf6-desc",
   aboutP1: "about-p1", aboutP2: "about-p2",
   v1Num: "v1-num", v1Lbl: "v1-lbl", v2Num: "v2-num", v2Lbl: "v2-lbl", v3Num: "v3-num", v3Lbl: "v3-lbl",
+  srStat1Lbl: "sr-stat1-lbl", srStat2Lbl: "sr-stat2-lbl", srStat3Val: "sr-stat3-val", srStat3Lbl: "sr-stat3-lbl",
+  spStat1Val: "sp-stat1-val", spStat1Lbl: "sp-stat1-lbl", spStat2Lbl: "sp-stat2-lbl", spStat3Val: "sp-stat3-val", spStat3Lbl: "sp-stat3-lbl",
+  aboutName: "about-name", aboutSub: "about-sub", footerCopy: "footer-copy", footerTag: "footer-tag",
 };
 
+function normalizeLang(raw) {
+  if (raw === "en") return "en";
+  if (raw === "zh-hant" || raw === "hant") return "zh-hant";
+  return "zh";
+}
+
 function applyLang(lang) {
+  lang = normalizeLang(lang);
   const t = i18n[lang] || i18n.zh;
   for (const [key, val] of Object.entries(t)) {
     const id = keyToId[key] || key;
     const el = document.getElementById(id);
     if (el) el.innerHTML = val;
+  }
+  document.querySelectorAll('[data-tag-kind="research"]').forEach(function(el){ el.textContent = t.tagResearch; });
+  document.querySelectorAll('[data-tag-kind="platform"]').forEach(function(el){ el.textContent = t.tagPlatform; });
+  var themeBtn = document.getElementById("theme-toggle");
+  if (themeBtn && t.themeToggleTitle) {
+    themeBtn.title = t.themeToggleTitle;
+    themeBtn.setAttribute("aria-label", t.themeToggleTitle);
   }
   document.getElementById("lang-label").textContent = t.langLabel;
   document.querySelectorAll("#lang-switch .lang").forEach(function(b){
@@ -875,6 +944,11 @@ function updateAppLinks(lang) {
   for (var i = 0; i < links.length; i++) {
     links[i].href = './app.html?lang=' + lang;
   }
+  var resTarget = lang === 'en' ? './research/en/index.html' : lang === 'zh-hant' ? './research/hant/index.html' : './research/index.html';
+  var resLinks = document.querySelectorAll('a[href^="./research/"]');
+  for (var j = 0; j < resLinks.length; j++) {
+    resLinks[j].href = resTarget;
+  }
 }
 
 function switchTheme() {
@@ -885,10 +959,11 @@ function switchTheme() {
 
 document.addEventListener("DOMContentLoaded", function() {
   var urlLang = new URLSearchParams(window.location.search).get('lang');
-  if (urlLang && ['zh', 'zh-hant', 'en'].indexOf(urlLang) >= 0) {
-    localStorage.setItem(LANG_KEY, urlLang);
+  if (urlLang && ['zh', 'zh-hant', 'hant', 'en'].indexOf(urlLang) >= 0) {
+    localStorage.setItem(LANG_KEY, normalizeLang(urlLang));
   }
-  var savedLang = localStorage.getItem(LANG_KEY) || "zh";
+  var savedLang = normalizeLang(localStorage.getItem(LANG_KEY) || "zh");
+  localStorage.setItem(LANG_KEY, savedLang);
   applyLang(savedLang);
   updateAppLinks(savedLang);
   var savedTheme = localStorage.getItem(THEME_KEY) || "light";

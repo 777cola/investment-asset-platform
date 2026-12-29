@@ -1,9 +1,7 @@
 import React, { useMemo, useRef, useState } from 'react';
 import {
-  Clock,
   Download,
   FileSpreadsheet,
-  FileText,
   KeyRound,
   RotateCcw,
   ShieldAlert,
@@ -18,8 +16,8 @@ import {
   todayIso,
 } from '../../core/finance';
 import { createOrRewrapVaultEnrollment, sha256Hex } from '../../core/crypto';
-import { buildInvestorSlice, exportVaultReleaseZip } from '../../core/vault';
-import { ReportPreviewModal } from '../../components/ReportPreviewModal';
+import { exportVaultReleaseZip } from '../../core/vault';
+import { DailyReportPushCard } from '../../components/DailyReportPushCard';
 import {
   clearAdminDraft,
   exportV2JsonBackup,
@@ -60,75 +58,11 @@ export function AdminVaultPublisher({
   const [enrolling, setEnrolling] = useState(false);
 
   const [snapshotInput, setSnapshotInput] = useState(data.snapshotDate);
-  const [previewDailyInvestorId, setPreviewDailyInvestorId] = useState<string | null>(null);
-  const [previewWeekly, setPreviewWeekly] = useState(false);
   const jsonInputRef = useRef<HTMLInputElement | null>(null);
   const excelInputRef = useRef<HTMLInputElement | null>(null);
 
   const realInvestors = useMemo(() => data.investors.filter((i) => !i.demo), [data.investors]);
   const reconciliation = useMemo(() => computeReconciliationReport(data), [data]);
-
-  const subs = data.settings.reportSubscriptions ?? {
-    dailyInvestorIds: ['007', '001'],
-    includeFridayWeekly: true,
-    sendTime: '19:00',
-    language: 'zh' as const,
-  };
-
-  const toggleDailyInvestor = (investorId: string) => {
-    const set = new Set(subs.dailyInvestorIds);
-    if (set.has(investorId)) set.delete(investorId);
-    else set.add(investorId);
-    const nextIds = realInvestors.map((i) => i.id).filter((id) => set.has(id));
-    onUpdateData(
-      (prev) => ({
-        ...prev,
-        settings: {
-          ...prev.settings,
-          reportSubscriptions: {
-            ...subs,
-            dailyInvestorIds: nextIds,
-          },
-        },
-      }),
-      tr(lang, '已更新每日日报推送名单', '已更新每日日報推送名單', 'Updated daily report recipients')
-    );
-  };
-
-  const toggleFridayWeekly = () => {
-    onUpdateData(
-      (prev) => ({
-        ...prev,
-        settings: {
-          ...prev.settings,
-          reportSubscriptions: {
-            ...subs,
-            includeFridayWeekly: !subs.includeFridayWeekly,
-          },
-        },
-      }),
-      tr(lang, '已更新周五周报推送开关', '已更新週五週報推送開關', 'Updated Friday weekly report setting')
-    );
-  };
-
-  const handleExportReportConfig = () => {
-    const payload = {
-      dailyInvestorIds: subs.dailyInvestorIds,
-      includeFridayWeekly: subs.includeFridayWeekly,
-      sendTime: subs.sendTime,
-      language: subs.language,
-      wechatTarget: 'weixin',
-      updatedAt: new Date().toISOString(),
-    };
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-    triggerDownloadBlob(blob, 'daily-report-config.json');
-  };
-
-  const previewSlice = useMemo(() => {
-    if (!previewDailyInvestorId) return null;
-    const inv = data.investors.find((i) => i.id === previewDailyInvestorId);
-    return inv ? buildInvestorSlice(data, inv) : null;
-  }, [data, previewDailyInvestorId]);
 
   const totalAccounts = data.adminUsers.length + realInvestors.length;
   const enrolledAccounts =
@@ -461,112 +395,13 @@ export function AdminVaultPublisher({
         </div>
       </section>
 
-      {/* 投资日报 / 周报订阅名单与快速预览 */}
-      <section className="kh-card p-5">
-        <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
-          <div>
-            <h2 className="flex items-center gap-2 text-base font-bold text-[var(--text-primary)]">
-              <Clock size={16} className="text-[var(--brand)]" />
-              <span>
-                {tr(
-                  lang,
-                  '每日投资日报推送名单与报告预览',
-                  '每日投資日報推送名單與報告預覽',
-                  'Daily Report Subscriptions & Report Preview'
-                )}
-              </span>
-            </h2>
-            <p className="mt-1 text-xs leading-relaxed text-[var(--text-secondary)]">
-              {tr(
-                lang,
-                '自主勾选每个交易日 19:00 自动生成并推送至微信的投资人日报名单，也可以随时点击预览任意投资人日报或管理人周报。',
-                '自主勾選每個交易日 19:00 自動產生並推送至微信的投資人日報名單，也可以隨時點擊預覽任意投資人日報或管理人週報。',
-                'Choose which investors receive automated 19:00 trading-day PDF reports via WeChat, or preview any daily/weekly PDF on demand.'
-              )}
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={() => setPreviewWeekly(true)}
-              className="kh-btn kh-btn-ghost kh-btn-sm"
-            >
-              <FileText size={13} />
-              <span>{t('weeklyReportBtn')}</span>
-            </button>
-            <button
-              type="button"
-              onClick={handleExportReportConfig}
-              className="kh-btn kh-btn-primary kh-btn-sm"
-            >
-              <Download size={13} />
-              <span>
-                {tr(lang, '导出推送配置 JSON', '匯出推送設定 JSON', 'Export Config JSON')}
-              </span>
-            </button>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-          {realInvestors.map((inv) => {
-            const checked = subs.dailyInvestorIds.includes(inv.id);
-            return (
-              <div
-                key={inv.id}
-                className="kh-subcard flex items-center justify-between gap-2 px-3.5 py-2.5"
-              >
-                <label className="flex cursor-pointer items-center gap-2.5 text-sm font-medium text-[var(--text-primary)]">
-                  <input
-                    type="checkbox"
-                    checked={checked}
-                    onChange={() => toggleDailyInvestor(inv.id)}
-                    className="h-4 w-4 accent-[var(--brand)]"
-                  />
-                  <span>
-                    {localizeInvestorName(inv.name, lang)}{' '}
-                    <span className="num text-xs text-[var(--text-tertiary)]">#{inv.id}</span>
-                  </span>
-                </label>
-                <button
-                  type="button"
-                  onClick={() => setPreviewDailyInvestorId(inv.id)}
-                  className="kh-btn kh-btn-ghost kh-btn-sm px-2 text-xs"
-                >
-                  <FileText size={12} />
-                  <span>{tr(lang, '预览', '預覽', 'Preview')}</span>
-                </button>
-              </div>
-            );
-          })}
-        </div>
-
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] pt-3 text-xs text-[var(--text-secondary)]">
-          <label className="flex cursor-pointer items-center gap-2 font-medium text-[var(--text-primary)]">
-            <input
-              type="checkbox"
-              checked={subs.includeFridayWeekly}
-              onChange={toggleFridayWeekly}
-              className="h-4 w-4 accent-[var(--brand)]"
-            />
-            <span>
-              {tr(
-                lang,
-                '每周五 19:00 自动附带生成管理人投资周报（双页 PDF）',
-                '每週五 19:00 自動附帶產生管理人投資週報（雙頁 PDF）',
-                'Include 2-page Admin Weekly Report every Friday at 19:00'
-              )}
-            </span>
-          </label>
-          <span className="num text-[var(--text-tertiary)]">
-            {tr(
-              lang,
-              `已选 ${subs.dailyInvestorIds.length} 位投资人 · 本地配置路径 platform/.local/daily-report-config.json`,
-              `已選 ${subs.dailyInvestorIds.length} 位投資人 · 本機設定路徑 platform/.local/daily-report-config.json`,
-              `${subs.dailyInvestorIds.length} selected · Local file: platform/.local/daily-report-config.json`
-            )}
-          </span>
-        </div>
-      </section>
+      {/* 投资日报 / 周报订阅名单与快速预览（与投资者管理页同步） */}
+      <DailyReportPushCard
+        data={data}
+        onUpdateData={onUpdateData}
+        lang={lang}
+        t={t}
+      />
 
       {/* 新旧账务口径对账审计表 */}
       <section className="kh-card p-5">
@@ -739,7 +574,7 @@ export function AdminVaultPublisher({
       {/* 口令设置弹窗 */}
       {enrollTarget && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-xs"
+          className="fixed inset-0 z-[90] flex items-center justify-center bg-black/50 p-4 backdrop-blur-xs"
           onClick={() => setEnrollTarget(null)}
         >
           <div className="kh-card w-full max-w-sm p-6" onClick={(e) => e.stopPropagation()}>
@@ -794,24 +629,6 @@ export function AdminVaultPublisher({
             </form>
           </div>
         </div>
-      )}
-
-      {previewSlice && (
-        <ReportPreviewModal
-          mode="daily"
-          slice={previewSlice}
-          lang={lang}
-          onClose={() => setPreviewDailyInvestorId(null)}
-        />
-      )}
-
-      {previewWeekly && (
-        <ReportPreviewModal
-          mode="weekly"
-          data={data}
-          lang={lang}
-          onClose={() => setPreviewWeekly(false)}
-        />
       )}
     </div>
   );

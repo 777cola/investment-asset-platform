@@ -70,8 +70,15 @@ export function NineGridMatrix({
         </div>
       </div>
 
-      <div className="overflow-x-auto">
-        <div className="grid min-w-[540px] grid-cols-[56px_repeat(3,minmax(0,1fr))] gap-3">
+      {/* 桌面端与平板：标准 3×3 九宫格矩阵（英文行标签自适应加宽至 88px 防溢出） */}
+      <div className="hidden sm:block overflow-x-auto">
+        <div
+          className={`grid gap-3 ${
+            lang === 'en'
+              ? 'min-w-[600px] grid-cols-[88px_repeat(3,minmax(0,1fr))]'
+              : 'min-w-[540px] grid-cols-[56px_repeat(3,minmax(0,1fr))]'
+          }`}
+        >
           <div />
           {colKeys.map((ck, colIdx) => (
             <div
@@ -79,7 +86,7 @@ export function NineGridMatrix({
               className="flex items-center justify-center gap-1.5 pb-1 text-xs font-semibold text-[var(--text-secondary)]"
             >
               <span
-                className="h-2 w-2 rounded-full"
+                className="h-2 w-2 rounded-full shrink-0"
                 style={{ background: COL_STRIPE[colIdx] }}
               />
               <span>{t(ck)}</span>
@@ -88,7 +95,7 @@ export function NineGridMatrix({
 
           {ROWS.map((row) => (
             <div key={row.rowKey} className="contents">
-              <div className="flex items-center justify-center text-xs font-semibold text-[var(--text-tertiary)]">
+              <div className="flex items-center justify-center px-1 text-center text-xs font-semibold leading-tight text-[var(--text-tertiary)]">
                 {t(row.rowKey)}
               </div>
               {row.names.map((name, colIdx) => {
@@ -103,36 +110,36 @@ export function NineGridMatrix({
                     onClick={
                       clickable && pos ? () => onInspectProduct?.(pos.productId) : undefined
                     }
-                    className={`kh-squircle group flex flex-col justify-between rounded-[11px] border border-[var(--border)] bg-[var(--surface-2)] p-3.5 text-left transition-all ${
+                    className={`kh-squircle group flex min-w-0 flex-col justify-between rounded-[11px] border border-[var(--border)] bg-[var(--surface-2)] p-3.5 text-left transition-all ${
                       clickable
                         ? 'cursor-pointer hover:border-[var(--brand-border)] hover:bg-[var(--surface-hover)]'
                         : 'cursor-default'
                     }`}
                     style={{ borderTopWidth: '2px', borderTopColor: COL_STRIPE[colIdx] }}
                   >
-                    <div className="flex items-start justify-between gap-2">
-                      <div>
-                        <div className="flex items-center gap-1 text-[0.88rem] font-bold text-[var(--text-primary)] leading-tight group-hover:text-[var(--brand)] transition-colors">
-                          <span>{locName(name)}</span>
+                    <div className="flex items-start justify-between gap-2 min-w-0">
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-1 text-[0.86rem] font-bold text-[var(--text-primary)] leading-tight group-hover:text-[var(--brand)] transition-colors">
+                          <span className="break-words">{locName(name)}</span>
                           {clickable && (
                             <ArrowUpRight
                               size={12}
-                              className="opacity-45 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"
+                              className="shrink-0 opacity-45 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"
                             />
                           )}
                         </div>
-                        <div className="mt-0.5 text-[0.7rem] text-[var(--text-tertiary)]">
+                        <div className="mt-0.5 text-[0.7rem] leading-snug text-[var(--text-tertiary)] break-words">
                           {locBench(name, pos?.platform || '')}
                         </div>
                       </div>
-                      <span className="num text-[0.72rem] font-medium text-[var(--text-tertiary)]">
+                      <span className="num shrink-0 text-[0.72rem] font-medium text-[var(--text-tertiary)]">
                         {fmtNav(pos?.latestUnitNav ?? 1)}
                       </span>
                     </div>
 
-                    <div className="mt-3.5 flex items-end justify-between gap-2 border-t border-[var(--border-subtle)] pt-2.5">
-                      <div>
-                        <div className="num text-[0.88rem] font-bold text-[var(--text-primary)]">
+                    <div className="mt-3.5 flex flex-wrap items-end justify-between gap-x-2 gap-y-1 border-t border-[var(--border-subtle)] pt-2.5">
+                      <div className="min-w-0">
+                        <div className="num text-[0.86rem] font-bold text-[var(--text-primary)]">
                           {fmtCurrencyCompact(pos?.marketValue ?? 0, lang)}
                         </div>
                         <div
@@ -145,7 +152,7 @@ export function NineGridMatrix({
                         </div>
                       </div>
                       <span
-                        className="num text-xs font-bold"
+                        className="num text-xs font-bold shrink-0"
                         style={{ color: ret >= 0 ? 'var(--up)' : 'var(--down)' }}
                       >
                         {fmtSignedPct(ret)}
@@ -157,6 +164,82 @@ export function NineGridMatrix({
             </div>
           ))}
         </div>
+      </div>
+
+      {/* 移动端（<640px）：按地域分组纵向展示，零横向溢出且全部资产完整可见 */}
+      <div className="flex flex-col gap-4 sm:hidden">
+        {ROWS.map((row) => (
+          <div key={row.rowKey} className="flex flex-col gap-2">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-[var(--text-tertiary)]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[var(--brand)]" />
+              <span>{t(row.rowKey)}</span>
+            </div>
+            <div className="grid grid-cols-1 gap-2">
+              {row.names.map((name, colIdx) => {
+                const pos = byName.get(name);
+                const ret = pos?.returnRate ?? 0;
+                const alphaVsPort = ret - analytics.returnRate;
+                const clickable = Boolean(onInspectProduct && pos?.productId);
+                return (
+                  <button
+                    key={name}
+                    type="button"
+                    onClick={
+                      clickable && pos ? () => onInspectProduct?.(pos.productId) : undefined
+                    }
+                    className={`kh-squircle group flex w-full items-center justify-between gap-3 rounded-[11px] border border-[var(--border)] bg-[var(--surface-2)] px-3.5 py-3 text-left transition-all ${
+                      clickable
+                        ? 'cursor-pointer hover:border-[var(--brand-border)] hover:bg-[var(--surface-hover)]'
+                        : 'cursor-default'
+                    }`}
+                    style={{ borderLeftWidth: '3px', borderLeftColor: COL_STRIPE[colIdx] }}
+                  >
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="text-[0.86rem] font-bold text-[var(--text-primary)] leading-tight group-hover:text-[var(--brand)]">
+                          {locName(name)}
+                        </span>
+                        <span className="rounded-[5px] bg-[var(--surface-3)] px-1.5 py-0.5 text-[0.64rem] font-semibold text-[var(--text-secondary)]">
+                          {t(colKeys[colIdx])}
+                        </span>
+                        {clickable && (
+                          <ArrowUpRight size={12} className="shrink-0 text-[var(--text-tertiary)]" />
+                        )}
+                      </div>
+                      <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[0.7rem] text-[var(--text-tertiary)]">
+                        <span>{locBench(name, pos?.platform || '')}</span>
+                        <span>·</span>
+                        <span className="num">NAV {fmtNav(pos?.latestUnitNav ?? 1)}</span>
+                      </div>
+                    </div>
+
+                    <div className="shrink-0 text-right">
+                      <div className="num text-[0.88rem] font-bold text-[var(--text-primary)]">
+                        {fmtCurrencyCompact(pos?.marketValue ?? 0, lang)}
+                      </div>
+                      <div className="mt-0.5 flex items-center justify-end gap-1.5 text-[0.7rem]">
+                        <span
+                          className="num font-bold"
+                          style={{ color: ret >= 0 ? 'var(--up)' : 'var(--down)' }}
+                        >
+                          {fmtSignedPct(ret)}
+                        </span>
+                        <span
+                          className="num font-medium"
+                          style={{
+                            color: alphaVsPort >= 0 ? 'var(--up)' : 'var(--text-tertiary)',
+                          }}
+                        >
+                          ({tr(lang, '超额', '超額', 'α')} {fmtSignedPct(alphaVsPort)})
+                        </span>
+                      </div>
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        ))}
       </div>
 
       <p className="mt-4 text-xs text-[var(--text-tertiary)]">

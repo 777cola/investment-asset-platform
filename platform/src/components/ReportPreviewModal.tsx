@@ -1,4 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { Download, FileText, Printer, X } from 'lucide-react';
 import {
   buildDailyReportModel,
@@ -110,31 +111,45 @@ export function ReportPreviewModal(props: ReportPreviewModalProps) {
     URL.revokeObjectURL(url);
   };
 
-  return (
+  const modalNode = (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 p-3 sm:p-6 backdrop-blur-xs"
+      className="fixed inset-0 z-[100] flex items-center justify-center bg-black/55 p-2.5 sm:p-6 backdrop-blur-xs"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
       <div className="kh-card flex h-[92vh] w-full max-w-4xl flex-col overflow-hidden p-0">
         {/* 顶部工具栏 */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--border)] bg-[var(--surface)] px-5 py-3.5">
-          <div className="flex items-center gap-2.5">
-            <span className="flex h-8 w-8 items-center justify-center rounded-[10px] bg-[var(--brand-soft)] text-[var(--brand)]">
-              <FileText size={16} />
-            </span>
-            <div>
-              <h3 className="text-sm font-bold text-[var(--text-primary)]">{modalTitle}</h3>
-              <p className="text-xs text-[var(--text-tertiary)]">{subtitle}</p>
+        <div className="flex flex-col gap-2.5 border-b border-[var(--border)] bg-[var(--surface)] px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-5 sm:py-3.5">
+          <div className="flex items-start justify-between gap-2.5 min-w-0 sm:items-center">
+            <div className="flex items-center gap-2.5 min-w-0">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[10px] bg-[var(--brand-soft)] text-[var(--brand)]">
+                <FileText size={16} />
+              </span>
+              <div className="min-w-0">
+                <h3 className="text-sm font-bold leading-snug text-[var(--text-primary)] break-words">
+                  {modalTitle}
+                </h3>
+                <p className="text-xs leading-snug text-[var(--text-tertiary)] break-words">
+                  {subtitle}
+                </p>
+              </div>
             </div>
+            <button
+              type="button"
+              onClick={onClose}
+              aria-label="Close"
+              className="kh-btn kh-btn-ghost sm:hidden min-h-[38px] w-[38px] shrink-0 px-0"
+            >
+              <X size={16} />
+            </button>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2 shrink-0">
             <button
               type="button"
               onClick={handleDownloadHtml}
-              className="kh-btn kh-btn-ghost kh-btn-sm"
+              className="kh-btn kh-btn-ghost min-h-[38px] flex-1 sm:flex-none px-3 text-xs"
             >
               <Download size={14} />
               <span>{tr(lang, '保存 HTML', '儲存 HTML', 'Save HTML')}</span>
@@ -142,7 +157,7 @@ export function ReportPreviewModal(props: ReportPreviewModalProps) {
             <button
               type="button"
               onClick={handlePrintPdf}
-              className="kh-btn kh-btn-primary kh-btn-sm"
+              className="kh-btn kh-btn-primary min-h-[38px] flex-1 sm:flex-none px-3 text-xs"
             >
               <Printer size={14} />
               <span>{tr(lang, '导出 / 打印 PDF', '匯出 / 列印 PDF', 'Print / Save PDF')}</span>
@@ -151,7 +166,7 @@ export function ReportPreviewModal(props: ReportPreviewModalProps) {
               type="button"
               onClick={onClose}
               aria-label="Close"
-              className="kh-btn kh-btn-ghost kh-btn-sm px-2"
+              className="kh-btn kh-btn-ghost hidden sm:inline-flex min-h-[38px] w-[38px] px-0"
             >
               <X size={16} />
             </button>
@@ -160,14 +175,14 @@ export function ReportPreviewModal(props: ReportPreviewModalProps) {
 
         {/* 周报专属参数条：截止日期 + 管理人周记 */}
         {props.mode === 'weekly' && (
-          <div className="grid grid-cols-1 gap-3 border-b border-[var(--border)] bg-[var(--surface-2)] px-5 py-3 sm:grid-cols-[170px_1fr]">
+          <div className="grid grid-cols-1 gap-3 border-b border-[var(--border)] bg-[var(--surface-2)] px-4 py-3 sm:grid-cols-[170px_1fr] sm:px-5">
             <div>
               <label className="mb-1 block text-[0.7rem] font-semibold text-[var(--text-tertiary)]">
                 {tr(lang, '周报截止日期', '週報截止日期', 'Week Ending Date')}
               </label>
               <input
                 type="date"
-                className="kh-input h-8.5 w-full num text-xs"
+                className="kh-input h-9 w-full num text-xs"
                 value={asOfDate}
                 onChange={(e) => setAsOfDate(e.target.value)}
               />
@@ -183,7 +198,7 @@ export function ReportPreviewModal(props: ReportPreviewModalProps) {
               </label>
               <input
                 type="text"
-                className="kh-input h-8.5 w-full text-xs"
+                className="kh-input h-9 w-full text-xs"
                 value={adminNote}
                 onChange={(e) => setAdminNote(e.target.value)}
                 placeholder={tr(
@@ -198,8 +213,8 @@ export function ReportPreviewModal(props: ReportPreviewModalProps) {
         )}
 
         {/* A4 实时预览区 */}
-        <div className="flex-1 overflow-auto bg-[#E2E8F0]/70 p-4 sm:p-6">
-          <div className="mx-auto w-full max-w-[794px] overflow-hidden rounded-[12px] border border-black/10 bg-white shadow-lg">
+        <div className="flex-1 overflow-auto bg-[var(--bg-subtle)] p-2.5 sm:p-6">
+          <div className="kh-squircle mx-auto w-full max-w-[794px] overflow-hidden rounded-[10px] sm:rounded-[12px] border border-[var(--border-strong)] bg-white shadow-lg">
             <iframe
               ref={iframeRef}
               title={modalTitle}
@@ -211,4 +226,6 @@ export function ReportPreviewModal(props: ReportPreviewModalProps) {
       </div>
     </div>
   );
+
+  return typeof document !== 'undefined' ? createPortal(modalNode, document.body) : modalNode;
 }

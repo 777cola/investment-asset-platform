@@ -258,10 +258,10 @@ export function NavComparisonCard({
           <p className="kh-section-sub">{t('navCompareSub')}</p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto">
           {selectableOptions.length > 1 && (
             <select
-              className="kh-input h-8 text-xs w-auto min-w-[160px]"
+              className="kh-input h-8 text-xs w-full sm:w-auto sm:min-w-[160px] max-w-full"
               value={activeProduct?.id || selectedId}
               onChange={(e) => {
                 const nextId = e.target.value;
@@ -280,7 +280,7 @@ export function NavComparisonCard({
 
           {phases.length > 0 && (
             <select
-              className="kh-input h-8 text-xs w-auto min-w-[160px]"
+              className="kh-input h-8 text-xs w-full sm:w-auto sm:min-w-[160px] max-w-full"
               value={selectedPhaseId}
               onChange={(e) => setSelectedPhaseId(e.target.value)}
             >
