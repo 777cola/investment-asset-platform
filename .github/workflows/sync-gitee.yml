@@ -13,7 +13,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 15
     steps:
       - name: Check Gitee token configuration
         id: check
@@ -42,7 +42,7 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Mirror latest main snapshot to Gitee
+      - name: Incremental batched sync to Gitee
         if: steps.check.outputs.configured == 'true'
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
@@ -50,19 +50,156 @@ jobs:
           GITEE_REPO: kaihao-capital
           GIT_TERMINAL_PROMPT: "0"
         run: |
+          set -euo pipefail
           TOKEN_CLEAN=$(printf '%s' "$GITEE_TOKEN" | tr -d '\r\n ')
           SOURCE_SHA=$(git rev-parse --short HEAD)
           SOURCE_MSG=$(git log -1 --pretty=%s)
+          export GITEE_URL="https://${GITEE_USER}:${TOKEN_CLEAN}@gitee.com/${GITEE_USER}/${GITEE_REPO}.git"
+
+          rm -rf /tmp/gh-tree /tmp/gitee-work
+          mkdir -p /tmp/gh-tree /tmp/gitee-work
+          rsync -a --exclude='.git' ./ /tmp/gh-tree/
+
+          cd /tmp/gitee-work
+          git init -q -b main
           git config user.name "AutumnPants"
           git config user.email "AutumnPants@users.noreply.github.com"
-          git config core.compression 9
+          git config core.quotepath false
           git config http.version HTTP/1.1
-          git config http.postBuffer 524288000
-          git config http.lowSpeedLimit 1000
+          git config http.lowSpeedLimit 500
           git config http.lowSpeedTime 45
+          git config http.extraHeader "Expect:"
 
-          # 构造无历史包袱的单提交镜像快照，并显式输出进度与超时保护
-          git checkout --orphan gitee-mirror
-          git add -A
-          git commit -q -m "${SOURCE_MSG} (mirror ${SOURCE_SHA})"
-          timeout 240 git push --force --progress "https://${GITEE_USER}:${TOKEN_CLEAN}@gitee.com/${GITEE_USER}/${GITEE_REPO}.git" gitee-mirror:refs/heads/main
+          FIRST_INIT=true
+          if git fetch --depth=1 "$GITEE_URL" main 2>/dev/null; then
+            LAST_MSG=$(git log -1 --pretty=%s FETCH_HEAD 2>/dev/null || true)
+            if echo "$LAST_MSG" | grep -q "(mirror "; then
+              git reset --hard -q FETCH_HEAD
+              FIRST_INIT=false
+              echo "Continuing incremental mirror from Gitee tip: $LAST_MSG"
+            else
+              echo "Resetting obsolete non-mirror Gitee history cleanly..."
+            fi
+          fi
+
+          push_with_retry() {
+            local force_flag="$1"
+            local attempt
+            for attempt in 1 2 3; do
+              echo "Pushing to Gitee (attempt ${attempt})..."
+              if timeout 120 git push ${force_flag} --progress "$GITEE_URL" HEAD:refs/heads/main; then
+                return 0
+              fi
+              echo "Push attempt ${attempt} failed, retrying in 5s..."
+              sleep 5
+            done
+            return 1
+          }
+
+          if [ "$FIRST_INIT" = "true" ]; then
+            # 1) 先推核心平台与加密库（约 1.5 MB），强推建立干净无明文历史的镜像基线
+            rsync -a --exclude='research/' /tmp/gh-tree/ /tmp/gitee-work/
+            git add -A
+            git commit -q -m "${SOURCE_MSG} [core] (mirror ${SOURCE_SHA})"
+            push_with_retry "--force"
+
+            # 2) 再将 research/ 拆成小批次（每批约 12 MB 原文 / 2-3 MB 压缩包）逐批推送，彻底避开单次大包超时
+            if [ -d /tmp/gh-tree/research ]; then
+              mkdir -p /tmp/gitee-work/research
+              find /tmp/gh-tree/research -maxdepth 1 -type f -exec cp -a {} /tmp/gitee-work/research/ \;
+              if [ -n "$(git status --porcelain)" ]; then
+                git add -A
+                git commit -q -m "同步研报索引页 (mirror ${SOURCE_SHA})"
+                push_with_retry ""
+              fi
+
+              python3 - "$SOURCE_SHA" <<'PY'
+          import os, shutil, subprocess, sys, time
+
+          sha = sys.argv[1]
+          gitee_url = os.environ["GITEE_URL"]
+          src_root = "/tmp/gh-tree/research"
+          dst_root = "/tmp/gitee-work/research"
+
+          units = []
+          for name in sorted(os.listdir(src_root)):
+            p = os.path.join(src_root, name)
+            if not os.path.isdir(p):
+              continue
+            if name in ("en", "hant"):
+              for sub in sorted(os.listdir(p)):
+                units.append(os.path.join(name, sub))
+            else:
+              units.append(name)
+
+          def item_size(path):
+            if os.path.isfile(path):
+              return os.path.getsize(path)
+            total = 0
+            for r, _, fs in os.walk(path):
+              for f in fs:
+                total += os.path.getsize(os.path.join(r, f))
+            return total
+
+          MAX_BYTES = 12 * 1024 * 1024
+          batch = []
+          batch_bytes = 0
+          batch_idx = 0
+
+          def flush():
+            nonlocal batch, batch_bytes, batch_idx
+            if not batch:
+              return
+            batch_idx += 1
+            for rel in batch:
+              s = os.path.join(src_root, rel)
+              d = os.path.join(dst_root, rel)
+              os.makedirs(os.path.dirname(d), exist_ok=True)
+              if os.path.isdir(s):
+                shutil.copytree(s, d, dirs_exist_ok=True)
+              else:
+                shutil.copy2(s, d)
+            subprocess.run(["git", "add", "-A"], check=True)
+            status = subprocess.check_output(["git", "status", "--porcelain"], text=True).strip()
+            if status:
+              subprocess.run(
+                ["git", "commit", "-q", "-m", f"同步研报批次 #{batch_idx} ({len(batch)} 项) (mirror {sha})"],
+                check=True,
+              )
+              for attempt in range(1, 4):
+                print(
+                  f"Pushing research batch #{batch_idx} ({len(batch)} items, {batch_bytes / 1048576:.1f} MB raw, attempt {attempt})...",
+                  flush=True,
+                )
+                res = subprocess.run(
+                  ["timeout", "120", "git", "push", "--progress", gitee_url, "HEAD:refs/heads/main"]
+                )
+                if res.returncode == 0:
+                  break
+                if attempt == 3:
+                  sys.exit(res.returncode)
+                time.sleep(5)
+            batch = []
+            batch_bytes = 0
+
+          for rel in units:
+            sz = item_size(os.path.join(src_root, rel))
+            if batch and batch_bytes + sz > MAX_BYTES:
+              flush()
+            batch.append(rel)
+            batch_bytes += sz
+          flush()
+          print(f"Completed all {batch_idx} research batches.", flush=True)
+          PY
+            fi
+          else
+            # 常规增量同步（后续每次发布只传变更差异，通常几秒完成）
+            rsync -a --delete --exclude='.git' /tmp/gh-tree/ /tmp/gitee-work/
+            if [ -z "$(git status --porcelain)" ]; then
+              echo "Gitee is already up to date with ${SOURCE_SHA}."
+              exit 0
+            fi
+            git add -A
+            git commit -q -m "${SOURCE_MSG} (mirror ${SOURCE_SHA})"
+            push_with_retry ""
+          fi
