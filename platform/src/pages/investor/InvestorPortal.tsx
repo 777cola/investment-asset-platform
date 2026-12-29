@@ -13,6 +13,7 @@ import { StrategyTransitionFlow } from '../../components/StrategyTransitionFlow'
 import { FixedIncomeVisualCard } from '../../components/FixedIncomeVisualCard';
 import { CapitalJourneyCard } from '../../components/CapitalJourneyCard';
 import { ProductDetailView } from '../../components/ProductDetailView';
+import { ReportPreviewModal } from '../../components/ReportPreviewModal';
 import { NineGridMatrix } from './NineGridMatrix';
 import {
   NavComparisonCard,
@@ -83,6 +84,7 @@ export function InvestorPortal({
   const [posChartLayout, setPosChartLayout] = useState<'focus' | 'grid'>('focus');
   const [focusedPosId, setFocusedPosId] = useState<string>('');
   const [inspectProductId, setInspectProductId] = useState<string | null>(null);
+  const [showDailyReport, setShowDailyReport] = useState(false);
 
   const analytics = useMemo(
     () =>
@@ -1053,16 +1055,11 @@ export function InvestorPortal({
 
         <button
           type="button"
-          aria-disabled="true"
-          title={t('printWipTitle')}
-          onClick={() => onWipNotice?.(t('printWipLabel'))}
-          className="kh-btn cursor-not-allowed border border-[var(--border)] bg-[var(--surface-2)] text-[var(--text-tertiary)] opacity-70 hover:opacity-85"
+          onClick={() => setShowDailyReport(true)}
+          className="kh-btn kh-btn-ghost border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:border-[var(--brand-border)] hover:text-[var(--brand)]"
         >
           <Printer size={14} />
           <span>{t('printReport')}</span>
-          <span className="rounded-[5px] bg-[var(--surface-3)] px-1.5 py-0.5 text-[0.66rem] font-semibold text-[var(--text-tertiary)]">
-            {t('wipBadge')}
-          </span>
         </button>
       </div>
 
@@ -2361,6 +2358,15 @@ export function InvestorPortal({
           {t('reportDisclaimer')}
         </p>
       </article>
+
+      {showDailyReport && (
+        <ReportPreviewModal
+          mode="daily"
+          slice={slice}
+          lang={lang}
+          onClose={() => setShowDailyReport(false)}
+        />
+      )}
     </div>
   );
 }

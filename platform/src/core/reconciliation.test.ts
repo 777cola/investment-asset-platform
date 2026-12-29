@@ -27,6 +27,13 @@ import {
   upgradeLegacyToV2,
 } from './schema';
 import { buildInvestorSlice } from './vault';
+import {
+  buildDailyReportModel,
+  buildWechatDailyDigestText,
+  buildWeeklyReportModel,
+  renderDailyReportHtml,
+  renderWeeklyReportHtml,
+} from './reports';
 import { createTranslator } from '../i18n/dict';
 import { AdminOverview } from '../pages/admin/AdminOverview';
 import { AdminInvestors } from '../pages/admin/AdminInvestors';
@@ -501,11 +508,12 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
         );
         expect(html.length).toBeGreaterThan(200);
         if (tab === 'overview') {
-          // 校验每位真实投资者总览页均包含「实际资金运作去向与当前留存全览」模块，且打印按钮标注为开发中
+          // 校验每位真实投资者总览页均包含「实际资金运作去向与当前留存全览」模块，且导出投资日报 PDF 按钮已正式启用
           expect(html).toContain('实际资金运作去向与当前留存全览');
           expect(html).toContain('实际总留存资产');
           expect(html).toContain('总账收口：');
-          expect(html).toContain('开发中');
+          expect(html).toContain('导出投资日报 PDF');
+          expect(html).not.toContain('开发中');
         }
         if (tab === 'overview' && inv.fixedRate != null) {
           expect(html).toContain('保本固息协议');
@@ -605,7 +613,8 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
       })
     );
     expect(enMomOverview).toContain('Capital Journey &amp; Current Retention Overview');
-    expect(enMomOverview).toContain('In Dev');
+    expect(enMomOverview).toContain('Export Daily Report PDF');
+    expect(enMomOverview).not.toContain('In Dev');
     expect(enMomOverview).not.toContain('账户在途');
     expect(enMomOverview).not.toContain('当期已落袋');
     expect(enMomOverview).not.toContain('中途分红');
@@ -623,7 +632,8 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     expect(hantMomOverview).toContain('實際資金運作去向與當前留存全覽');
     expect(hantMomOverview).toContain('帳戶在途');
     expect(hantMomOverview).toContain('當期已落袋');
-    expect(hantMomOverview).toContain('開發中');
+    expect(hantMomOverview).toContain('匯出投資日報 PDF');
+    expect(hantMomOverview).not.toContain('開發中');
 
     const enLoginHtml = renderToStaticMarkup(
       React.createElement(LoginPage, {
@@ -691,7 +701,51 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     expect(adminValEn).toContain('Batch Valuation');
     expect(adminPayEn).toContain('Fixed-Rate Accrued vs. Paid Reconciliation');
     expect(adminVaultEn).toContain('Static per-user encrypted publisher');
+    expect(adminVaultEn).toContain('Daily Report Subscriptions');
     expect(adminOvEn).toContain('Current Operating Stage');
+    expect(adminOvEn).toContain('Export Weekly Report PDF');
     expect(adminOvEn).not.toContain('当期主力投入');
+
+    // 校验投资日报（固定保本 / 自营 / 总览 / 演示）与双页管理人投资周报渲染内核（含三语与无 NaN / 无破折号审计）
+    const dailyModels = [];
+    for (const inv of v2.investors) {
+      const sl = buildInvestorSlice(v2, inv);
+      for (const l of ['zh', 'zh-hant', 'en'] as const) {
+        const model = buildDailyReportModel(sl, { lang: l });
+        const html = renderDailyReportHtml(model);
+        expect(html).toContain('<!DOCTYPE html>');
+        expect(html).not.toContain('NaN');
+        expect(html).not.toContain('10/10/80');
+        expect(html).not.toContain('——');
+        if (l === 'zh') {
+          expect(html).toContain('投资日报');
+          if (!inv.demo) dailyModels.push(model);
+        } else if (l === 'zh-hant') {
+          expect(html).toContain('投資日報');
+        } else {
+          expect(html).toContain('DAILY BRIEFING');
+        }
+      }
+    }
+
+    const weeklyZh = buildWeeklyReportModel(v2, {
+      lang: 'zh',
+      adminNote: '下周重点跟踪中泰宽基持仓波动。',
+    });
+    const weeklyHtml = renderWeeklyReportHtml(weeklyZh);
+    expect(weeklyHtml).toContain('管理人投资周报');
+    expect(weeklyHtml).toContain('page-break');
+    expect(weeklyHtml).toContain('下周重点跟踪中泰宽基持仓波动。');
+    expect(weeklyHtml).not.toContain('NaN');
+    expect(weeklyHtml).not.toContain('——');
+
+    const weeklyNoNoteHtml = renderWeeklyReportHtml(buildWeeklyReportModel(v2, { lang: 'en' }));
+    expect(weeklyNoNoteHtml).toContain('WEEKLY MANAGER REPORT');
+    expect(weeklyNoNoteHtml).not.toContain('Manager Notes &amp; Outlook');
+
+    const digest = buildWechatDailyDigestText(dailyModels, weeklyZh);
+    expect(digest).toContain('恺皓资本投资日报');
+    expect(digest).toContain('管理人投资周报');
+    expect(digest).not.toContain('——');
   });
 });

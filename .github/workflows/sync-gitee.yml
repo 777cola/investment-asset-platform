@@ -13,6 +13,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Check Gitee token configuration
         id: check
@@ -26,17 +27,30 @@ jobs:
             echo "configured=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Checkout repository
+      - name: Checkout latest main snapshot
         if: steps.check.outputs.configured == 'true'
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
-      - name: Push main branch to Gitee
+      - name: Mirror latest main snapshot to Gitee
         if: steps.check.outputs.configured == 'true'
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
           GITEE_USER: AutumnPants
           GITEE_REPO: kaihao-capital
         run: |
-          git push --force "https://${GITEE_USER}:${GITEE_TOKEN}@gitee.com/${GITEE_USER}/${GITEE_REPO}.git" HEAD:refs/heads/main
+          SOURCE_SHA=$(git rev-parse --short HEAD)
+          SOURCE_MSG=$(git log -1 --pretty=%s)
+          git config user.name "AutumnPants"
+          git config user.email "AutumnPants@users.noreply.github.com"
+          git config http.version HTTP/1.1
+          git config http.postBuffer 524288000
+          git config http.lowSpeedLimit 1000
+          git config http.lowSpeedTime 60
+
+          # 构造无历史包袱的单提交镜像快照：体积远低于 Gitee 100MB 单次推送上限，且不含历史遗留明文文件
+          git checkout --orphan gitee-mirror
+          git add -A
+          git commit -m "${SOURCE_MSG} (mirror ${SOURCE_SHA})"
+          git push --force "https://${GITEE_USER}:${GITEE_TOKEN}@gitee.com/${GITEE_USER}/${GITEE_REPO}.git" gitee-mirror:refs/heads/main

@@ -72,7 +72,8 @@ const zh = {
   // 投资者视图
   verifiedAccess: '已验证访问',
   investorIdLabel: '投资者编号',
-  printReport: '打印 / 导出 PDF',
+  printReport: '导出投资日报 PDF',
+  weeklyReportBtn: '导出投资周报 PDF',
   returnToAdmin: '返回管理后台',
   adminPreviewBanner: '当前为管理员预览投资者视角',
   totalInvested: '累计净投入',
@@ -428,7 +429,8 @@ const zhHant: Record<I18nKey, string> = {
 
   verifiedAccess: '已驗證存取',
   investorIdLabel: '投資者編號',
-  printReport: '列印 / 匯出 PDF',
+  printReport: '匯出投資日報 PDF',
+  weeklyReportBtn: '匯出投資週報 PDF',
   returnToAdmin: '返回管理後台',
   adminPreviewBanner: '目前為管理員預覽投資者視角',
   totalInvested: '累計淨投入',
@@ -771,7 +773,8 @@ const en: Record<I18nKey, string> = {
 
   verifiedAccess: 'Verified',
   investorIdLabel: 'Investor ID',
-  printReport: 'Print / Save PDF',
+  printReport: 'Export Daily Report PDF',
+  weeklyReportBtn: 'Export Weekly Report PDF',
   returnToAdmin: 'Back to Admin',
   adminPreviewBanner: 'Previewing Investor Portal as Administrator',
   totalInvested: 'Net Invested',

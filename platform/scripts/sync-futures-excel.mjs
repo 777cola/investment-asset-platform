@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import XLSX from 'xlsx';
 
@@ -7,13 +8,34 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..', '..');
 const localBackupPath = path.join(repoRoot, 'platform', '.local', 'latest.backup.json');
 const legacyLatestPath = path.join(repoRoot, 'data', 'latest.json');
-const latestPath = fs.existsSync(legacyLatestPath) ? legacyLatestPath : localBackupPath;
+const latestPath = fs.existsSync(localBackupPath) ? localBackupPath : legacyLatestPath;
 const investDir = '/Users/qjh/Library/Mobile Documents/com~apple~CloudDocs/QI JUNHAO/投资';
 
-const FILES = [
-  path.join(investDir, '中信期货 大宗商品AI更新.xlsx'),
-  path.join(investDir, '中泰期货 宽基AI更新.xlsx'),
-];
+const FILES = {
+  citic: path.join(investDir, '中信期货 大宗商品AI更新.xlsx'),
+  zhongtai: path.join(investDir, '中泰期货 宽基AI更新.xlsx'),
+};
+
+function ensureIcloudDownloaded(filePath) {
+  if (!fs.existsSync(filePath)) {
+    throw new Error(`Excel 文件不存在: ${filePath}`);
+  }
+  const st = fs.statSync(filePath);
+  if (st.blocks > 0) return;
+  console.log(`[sync:futures] iCloud placeholder detected, triggering brctl download: ${path.basename(filePath)}`);
+  try {
+    execFileSync('brctl', ['download', filePath], { stdio: 'ignore' });
+  } catch {
+    // ignore if brctl unavailable
+  }
+  const deadline = Date.now() + 25_000;
+  while (Date.now() < deadline) {
+    const cur = fs.statSync(filePath);
+    if (cur.blocks > 0) return;
+    Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 500);
+  }
+  throw new Error(`iCloud 文件未能落地，请先在访达中下载: ${filePath}`);
+}
 
 function parseDate(val) {
   if (val instanceof Date && !Number.isNaN(val.getTime())) {
@@ -43,14 +65,8 @@ function parseNoteCashFlow(noteStr) {
   };
 }
 
-/**
- * 合并解析中信期货大宗商品全部 3 个阶段：
- * - 阶段一（50万）：2026-03-10 – 2026-03-27
- * - 阶段二（150万）：2026-03-30 – 2026-10-28
- * - 阶段三（50万）：2026-11-09 – 2026-12-25（含 Sheet1 11/09–11/10 与 阶段三 11/11–12/25）
- * 复用原有产品 ID `NEW-1776613360355`，保证既有投资者持仓与利润提取记录无缝衔接。
- */
 function parseCiticMerged(filePath) {
+  ensureIcloudDownloaded(filePath);
   const wb = XLSX.readFile(filePath, { cellDates: true });
   const vhMap = new Map();
   const txByDateNote = new Map();
@@ -63,7 +79,6 @@ function parseCiticMerged(filePath) {
     { sheetName: '阶段三（50万）', isFirst: false },
   ];
 
-  // 先读 Sheet1 的每日估值（覆盖 2026-11-09、2026-11-10 等衔接日）及阶段三出入金详细备注
   const p3NoteByDate = new Map();
   if (wb.Sheets['Sheet1']) {
     const s1 = XLSX.utils.sheet_to_json(wb.Sheets['Sheet1'], { header: 1, raw: true, defval: null });
@@ -109,7 +124,6 @@ function parseCiticMerged(filePath) {
       }
 
       if (isFirst && i === 2) {
-        // 阶段一首日建仓本金按当日起始权益入账，确保阶段一首日单位净值 = 1.0000
         txByDateNote.set(`${dt}:init`, {
           id: `TX-CITIC-${dt}-INIT`,
           date: dt,
@@ -146,7 +160,8 @@ function parseCiticMerged(filePath) {
     .map(([date, value]) => ({ date, value }));
 
   return {
-    product: {
+    productId: 'NEW-1776613360355',
+    defaultProduct: {
       id: 'NEW-1776613360355',
       name: '大宗商品期货',
       code: 'CITIC-COMM',
@@ -187,14 +202,18 @@ function parseCiticMerged(filePath) {
       ],
       transactions,
       valueHistory,
-      ...(notionalNavHistory.length > 0 ? { notionalNavHistory } : {}),
     },
-    benchKey: 'citicCompositeData',
+    transactions,
+    valueHistory,
+    notionalNavHistory: [],
+    benchLegacyKey: 'citicCompositeData',
+    benchV2Key: 'citicComposite',
     bench,
   };
 }
 
 function parseZhongtai(filePath) {
+  ensureIcloudDownloaded(filePath);
   const wb = XLSX.readFile(filePath, { cellDates: true });
   const rows = XLSX.utils.sheet_to_json(wb.Sheets['Sheet1'], { header: 1, raw: true, defval: null });
   const transactions = [];
@@ -252,9 +271,12 @@ function parseZhongtai(filePath) {
       }
     }
   }
-  const valueHistory = [...vhMap.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([date, value]) => ({ date, value }));
+  const valueHistory = [...vhMap.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .map(([date, value]) => ({ date, value }));
   return {
-    product: {
+    productId: 'P-ZHONGTAI-INDEX',
+    defaultProduct: {
       id: 'P-ZHONGTAI-INDEX',
       name: '宽基期货',
       code: 'ZT-INDEX',
@@ -289,38 +311,181 @@ function parseZhongtai(filePath) {
       valueHistory,
       ...(notionalNavHistory.length > 0 ? { notionalNavHistory } : {}),
     },
-    benchKey: 'zhongtaiCompositeData',
+    transactions,
+    valueHistory,
+    notionalNavHistory,
+    benchLegacyKey: 'zhongtaiCompositeData',
+    benchV2Key: 'zhongtaiComposite',
     bench,
   };
 }
 
-const data = JSON.parse(fs.readFileSync(latestPath, 'utf-8'));
-const citic = parseCiticMerged(FILES[0]);
-const zt = parseZhongtai(FILES[1]);
+/**
+ * 增量无损合并：保留已有产品的阶段条款、手工补款估值（如中信 12/25 +30,000 保本补款）、备注与状态，
+ * 仅追加晚于既有最新日期的新交易日估值、新出入金流水、名义去杠杆序列及基准指数点位。
+ */
+function mergeIncremental(existing, parsed) {
+  if (!existing) {
+    return {
+      product: parsed.defaultProduct,
+      addedValueDays: parsed.valueHistory.length,
+      addedTxCount: parsed.transactions.length,
+      latestDate: parsed.valueHistory.at(-1)?.date || null,
+      latestValue: parsed.valueHistory.at(-1)?.value ?? null,
+    };
+  }
 
-// 移除此前拆分的重复中信商品产品 P-CITIC-COMMODITY，统一合并至原 NEW-1776613360355
-data.products = data.products.filter((p) => p.id !== 'P-CITIC-COMMODITY');
+  const existingVh = Array.isArray(existing.valueHistory) ? [...existing.valueHistory] : [];
+  const existingVhDates = new Set(existingVh.map((pt) => pt.date));
+  const maxExistingDate = existingVh.reduce((max, pt) => (pt.date > max ? pt.date : max), '');
 
-for (const item of [citic, zt]) {
-  const idx = data.products.findIndex((p) => p.id === item.product.id);
-  if (idx >= 0) data.products[idx] = item.product;
-  else data.products.unshift(item.product);
-  data[item.benchKey] = item.bench;
+  let addedValueDays = 0;
+  for (const pt of parsed.valueHistory) {
+    if (pt.date > maxExistingDate && !existingVhDates.has(pt.date)) {
+      existingVh.push(pt);
+      existingVhDates.add(pt.date);
+      addedValueDays++;
+    }
+  }
+  existingVh.sort((a, b) => a.date.localeCompare(b.date));
+
+  const existingTx = Array.isArray(existing.transactions) ? [...existing.transactions] : [];
+  const txKeys = new Set(existingTx.map((t) => `${t.date}:${t.type}:${Number(t.amount).toFixed(2)}`));
+  let addedTxCount = 0;
+  for (const tx of parsed.transactions) {
+    const key = `${tx.date}:${tx.type}:${Number(tx.amount).toFixed(2)}`;
+    if (tx.date > maxExistingDate && !txKeys.has(key)) {
+      existingTx.push(tx);
+      txKeys.add(key);
+      addedTxCount++;
+    }
+  }
+  existingTx.sort((a, b) => a.date.localeCompare(b.date));
+
+  let mergedNotional = Array.isArray(existing.notionalNavHistory)
+    ? [...existing.notionalNavHistory]
+    : [];
+  if (parsed.notionalNavHistory.length > 0) {
+    const existingNotionalDates = new Set(mergedNotional.map((pt) => pt.date));
+    for (const pt of parsed.notionalNavHistory) {
+      if (!existingNotionalDates.has(pt.date)) {
+        mergedNotional.push(pt);
+        existingNotionalDates.add(pt.date);
+      }
+    }
+    mergedNotional.sort((a, b) => a.date.localeCompare(b.date));
+  }
+
+  const mergedProduct = {
+    ...existing,
+    transactions: existingTx,
+    valueHistory: existingVh,
+    ...(mergedNotional.length > 0 ? { notionalNavHistory: mergedNotional } : {}),
+  };
+
+  return {
+    product: mergedProduct,
+    addedValueDays,
+    addedTxCount,
+    latestDate: existingVh.at(-1)?.date || null,
+    latestValue: existingVh.at(-1)?.value ?? null,
+  };
 }
 
-const allLatest = [
-  data.snapshotDate,
-  citic.product.valueHistory.at(-1)?.date,
-  zt.product.valueHistory.at(-1)?.date,
-].filter(Boolean).sort();
-data.snapshotDate = allLatest.at(-1);
+function mergeBenchmarkSeries(existingSeries, parsedSeries) {
+  const map = new Map();
+  for (const pt of Array.isArray(existingSeries) ? existingSeries : []) {
+    if (pt?.date) map.set(pt.date, pt.value);
+  }
+  let added = 0;
+  for (const pt of parsedSeries) {
+    if (!map.has(pt.date)) {
+      map.set(pt.date, pt.value);
+      added++;
+    }
+  }
+  return {
+    series: [...map.entries()]
+      .sort((a, b) => a[0].localeCompare(b[0]))
+      .map(([date, value]) => ({ date, value })),
+    added,
+  };
+}
 
-fs.writeFileSync(latestPath, JSON.stringify(data, null, 2));
-console.log('Merged & synced futures products into data/latest.json:');
-console.log(
-  ` - ${citic.product.platform} · ${citic.product.name} (${citic.product.id}): ${citic.product.phases.length} phases, ${citic.product.transactions.length} tx, ${citic.product.valueHistory.length} daily pts (${citic.product.valueHistory[0].date}..${citic.product.valueHistory.at(-1).date}), bench=${citic.bench.length}, latest ¥${citic.product.valueHistory.at(-1).value}`
-);
-console.log(
-  ` - ${zt.product.platform} · ${zt.product.name} (${zt.product.id}): ${zt.product.phases.length} phases, ${zt.product.transactions.length} tx, ${zt.product.valueHistory.length} daily pts (${zt.product.valueHistory[0].date}..${zt.product.valueHistory.at(-1).date}), bench=${zt.bench.length}, latest ¥${zt.product.valueHistory.at(-1).value}`
-);
-console.log(` - snapshotDate -> ${data.snapshotDate}`);
+function main() {
+  if (!fs.existsSync(latestPath)) {
+    throw new Error(`未找到本地主账本文件: ${latestPath}`);
+  }
+  const dryRun = process.argv.includes('--dry-run');
+  const data = JSON.parse(fs.readFileSync(latestPath, 'utf-8'));
+  const prevSnapshotDate = data.snapshotDate || '';
+
+  const citicParsed = parseCiticMerged(FILES.citic);
+  const ztParsed = parseZhongtai(FILES.zhongtai);
+
+  data.products = (data.products || []).filter((p) => p.id !== 'P-CITIC-COMMODITY');
+
+  const results = {};
+  for (const parsed of [citicParsed, ztParsed]) {
+    const idx = data.products.findIndex((p) => p.id === parsed.productId);
+    const existing = idx >= 0 ? data.products[idx] : null;
+    const merged = mergeIncremental(existing, parsed);
+    if (idx >= 0) data.products[idx] = merged.product;
+    else data.products.unshift(merged.product);
+
+    if (data.benchmarks && typeof data.benchmarks === 'object') {
+      const bm = mergeBenchmarkSeries(data.benchmarks[parsed.benchV2Key], parsed.bench);
+      data.benchmarks[parsed.benchV2Key] = bm.series;
+    } else {
+      const bm = mergeBenchmarkSeries(data[parsed.benchLegacyKey], parsed.bench);
+      data[parsed.benchLegacyKey] = bm.series;
+    }
+
+    results[parsed.productId] = {
+      name: `${merged.product.platform} · ${merged.product.name}`,
+      addedValueDays: merged.addedValueDays,
+      addedTxCount: merged.addedTxCount,
+      latestDate: merged.latestDate,
+      latestValue: merged.latestValue,
+      excelLatestDate: parsed.valueHistory.at(-1)?.date || null,
+    };
+  }
+
+  const candidateDates = [
+    prevSnapshotDate,
+    results['NEW-1776613360355']?.latestDate,
+    results['P-ZHONGTAI-INDEX']?.latestDate,
+  ]
+    .filter(Boolean)
+    .sort();
+  data.snapshotDate = candidateDates.at(-1) || prevSnapshotDate;
+
+  const totalAddedDays =
+    (results['NEW-1776613360355']?.addedValueDays || 0) +
+    (results['P-ZHONGTAI-INDEX']?.addedValueDays || 0);
+
+  if (!dryRun && (totalAddedDays > 0 || data.snapshotDate !== prevSnapshotDate)) {
+    fs.writeFileSync(latestPath, JSON.stringify(data, null, 2), 'utf-8');
+  }
+
+  const summary = {
+    sourceFile: latestPath,
+    dryRun,
+    prevSnapshotDate,
+    newSnapshotDate: data.snapshotDate,
+    totalAddedDays,
+    excelMaxDate: [
+      results['NEW-1776613360355']?.excelLatestDate,
+      results['P-ZHONGTAI-INDEX']?.excelLatestDate,
+    ]
+      .filter(Boolean)
+      .sort()
+      .at(-1) || null,
+    products: results,
+  };
+
+  console.log('[sync:futures] Completed:', JSON.stringify(summary, null, 2));
+  console.log(`SYNC_SUMMARY_JSON=${JSON.stringify(summary)}`);
+}
+
+main();

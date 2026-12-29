@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react';
-import { ArrowUpRight, ShieldCheck } from 'lucide-react';
+import { ArrowUpRight, FileText, ShieldCheck } from 'lucide-react';
 import type { EChartsCoreOption } from 'echarts/core';
 import { EChartBox, getChartPalette } from '../../components/EChartBox';
 import { PremiumNavChart, type NavChartPoint } from '../../components/PremiumNavChart';
 import { StrategyTransitionFlow } from '../../components/StrategyTransitionFlow';
+import { ReportPreviewModal } from '../../components/ReportPreviewModal';
 import { alignBenchmarkValue, resolveProductBenchmark } from '../investor/NavComparisonCard';
 import {
   computePlatformSummary,
@@ -48,6 +49,7 @@ export function AdminOverview({
   const [subTab, setSubTab] = useState<'assets' | 'profit'>('assets');
   const [chartLayout, setChartLayout] = useState<'focus' | 'grid'>('focus');
   const [phaseFilters, setPhaseFilters] = useState<Record<string, string>>({});
+  const [showWeeklyReport, setShowWeeklyReport] = useState(false);
 
   const summary = useMemo(() => computePlatformSummary(data), [data]);
   const riskProducts = useMemo(
@@ -263,21 +265,32 @@ export function AdminOverview({
           </p>
         </div>
 
-        <div className="kh-segmented">
+        <div className="flex flex-wrap items-center gap-2.5">
           <button
             type="button"
-            onClick={() => setSubTab('assets')}
-            className={`kh-segmented-btn ${subTab === 'assets' ? 'is-active' : ''}`}
+            onClick={() => setShowWeeklyReport(true)}
+            className="kh-btn kh-btn-ghost kh-btn-sm border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:border-[var(--brand-border)] hover:text-[var(--brand)]"
           >
-            {t('currentAssetsTab')}
+            <FileText size={14} />
+            <span>{t('weeklyReportBtn')}</span>
           </button>
-          <button
-            type="button"
-            onClick={() => setSubTab('profit')}
-            className={`kh-segmented-btn ${subTab === 'profit' ? 'is-active' : ''}`}
-          >
-            {t('historyProfitTab')}
-          </button>
+
+          <div className="kh-segmented">
+            <button
+              type="button"
+              onClick={() => setSubTab('assets')}
+              className={`kh-segmented-btn ${subTab === 'assets' ? 'is-active' : ''}`}
+            >
+              {t('currentAssetsTab')}
+            </button>
+            <button
+              type="button"
+              onClick={() => setSubTab('profit')}
+              className={`kh-segmented-btn ${subTab === 'profit' ? 'is-active' : ''}`}
+            >
+              {t('historyProfitTab')}
+            </button>
+          </div>
         </div>
       </div>
 
@@ -1707,6 +1720,15 @@ export function AdminOverview({
             </section>
           </div>
         </>
+      )}
+
+      {showWeeklyReport && (
+        <ReportPreviewModal
+          mode="weekly"
+          data={data}
+          lang={lang}
+          onClose={() => setShowWeeklyReport(false)}
+        />
       )}
     </div>
   );

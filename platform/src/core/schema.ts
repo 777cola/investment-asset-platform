@@ -205,11 +205,20 @@ export const BenchmarkSeriesSchema = z.object({
 });
 export type BenchmarkSeries = z.infer<typeof BenchmarkSeriesSchema>;
 
+export const ReportSubscriptionsSchema = z.object({
+  dailyInvestorIds: z.array(z.string()).default(['007', '001']),
+  includeFridayWeekly: z.boolean().default(true),
+  sendTime: z.string().default('19:00'),
+  language: z.enum(['zh', 'zh-hant', 'en']).default('zh'),
+});
+export type ReportSubscriptions = z.infer<typeof ReportSubscriptionsSchema>;
+
 export const PlatformSettingsSchema = z.object({
   defaultManagerName: z.string().default('黄斐斐'),
   managers: z.array(z.string()).default(['黄斐斐']),
   interestBasisDays: z.number().default(365),
   manifestSalt: z.string().default(''),
+  reportSubscriptions: ReportSubscriptionsSchema.optional(),
 });
 export type PlatformSettings = z.infer<typeof PlatformSettingsSchema>;
 

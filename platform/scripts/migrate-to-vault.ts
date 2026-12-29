@@ -11,8 +11,10 @@ import {
   EncryptedVaultFileV2Schema,
   InvestorSliceV2Schema,
   PlatformDataV2Schema,
+  VaultEnrollmentSchema,
   VaultManifestV2Schema,
   upgradeLegacyToV2,
+  type VaultEnrollment,
 } from '../src/core/schema';
 import { buildVaultReleaseBundle } from '../src/core/vault';
 
@@ -23,6 +25,32 @@ const vaultDir = path.join(dataDir, 'vault');
 const legacyPath = path.join(dataDir, 'latest.json');
 const localDir = path.join(repoRoot, 'platform', '.local');
 const localBackupPath = path.join(localDir, 'latest.backup.json');
+const vaultKeysCachePath = path.join(localDir, 'vault-keys.json');
+
+interface VaultKeysCache {
+  manifestSalt: string;
+  admins: Record<string, { legacyHash: string; vault: VaultEnrollment }>;
+  investors: Record<string, { legacyHash: string; vault: VaultEnrollment }>;
+}
+
+function loadVaultKeysCache(): VaultKeysCache | null {
+  try {
+    if (!fs.existsSync(vaultKeysCachePath)) return null;
+    const parsed = JSON.parse(fs.readFileSync(vaultKeysCachePath, 'utf-8')) as VaultKeysCache;
+    if (!parsed || typeof parsed.manifestSalt !== 'string') return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+function saveVaultKeysCache(cache: VaultKeysCache): void {
+  fs.mkdirSync(localDir, { recursive: true });
+  fs.writeFileSync(vaultKeysCachePath, JSON.stringify(cache, null, 2), {
+    encoding: 'utf-8',
+    mode: 0o600,
+  });
+}
 
 async function main() {
   const sourcePath = fs.existsSync(legacyPath)
@@ -48,27 +76,68 @@ async function main() {
   // 2. 使用与前端完全一致的升级内核转换为 v2 数据结构
   const v2 = upgradeLegacyToV2(rawJson);
 
-  // 3. 为所有尚未封装 Vault 的真实账号按既有 SHA-256 哈希一次性封装 PBKDF2(210k) + AES-256-GCM 信封
+  // 3. 优先复用本地缓存的 manifestSalt 与各账号 DEK 信封（保持文件名稳定，避免日常更新踢掉已登录标签页）
+  const cached = loadVaultKeysCache();
+  if (!v2.settings.manifestSalt) {
+    v2.settings.manifestSalt = cached?.manifestSalt || bytesToHex(randomBytes(16));
+  }
+
+  const nextCache: VaultKeysCache = {
+    manifestSalt: v2.settings.manifestSalt,
+    admins: {},
+    investors: {},
+  };
+
   for (const admin of v2.adminUsers) {
     if (!admin.vault) {
-      if (!admin.legacyPasswordHash) {
-        throw new Error(`Admin ${admin.id} 缺少密码哈希，无法封装加密分片`);
+      const prevEntry = cached?.admins?.[admin.id];
+      const validCached = prevEntry ? VaultEnrollmentSchema.safeParse(prevEntry.vault) : null;
+      if (
+        validCached?.success &&
+        (validCached.data.kdfInput === 'password' ||
+          prevEntry.legacyHash === admin.legacyPasswordHash)
+      ) {
+        admin.vault = validCached.data;
+      } else {
+        if (!admin.legacyPasswordHash) {
+          throw new Error(`Admin ${admin.id} 缺少密码哈希，无法封装加密分片`);
+        }
+        const slotId = `adm-${bytesToHex(randomBytes(6))}`;
+        admin.vault = await createVaultEnrollmentFromSha256Hash(slotId, admin.legacyPasswordHash);
       }
-      const slotId = `adm-${bytesToHex(randomBytes(6))}`;
-      admin.vault = await createVaultEnrollmentFromSha256Hash(slotId, admin.legacyPasswordHash);
     }
+    nextCache.admins[admin.id] = {
+      legacyHash: admin.legacyPasswordHash,
+      vault: admin.vault,
+    };
   }
 
   for (const inv of v2.investors) {
     if (inv.demo) continue;
     if (!inv.vault) {
-      if (!inv.legacyPasswordHash) {
-        throw new Error(`Investor ${inv.id} (${inv.name}) 缺少密码哈希，无法封装加密分片`);
+      const prevEntry = cached?.investors?.[inv.id];
+      const validCached = prevEntry ? VaultEnrollmentSchema.safeParse(prevEntry.vault) : null;
+      if (
+        validCached?.success &&
+        (validCached.data.kdfInput === 'password' ||
+          prevEntry.legacyHash === inv.legacyPasswordHash)
+      ) {
+        inv.vault = validCached.data;
+      } else {
+        if (!inv.legacyPasswordHash) {
+          throw new Error(`Investor ${inv.id} (${inv.name}) 缺少密码哈希，无法封装加密分片`);
+        }
+        const slotId = `inv-${bytesToHex(randomBytes(6))}`;
+        inv.vault = await createVaultEnrollmentFromSha256Hash(slotId, inv.legacyPasswordHash);
       }
-      const slotId = `inv-${bytesToHex(randomBytes(6))}`;
-      inv.vault = await createVaultEnrollmentFromSha256Hash(slotId, inv.legacyPasswordHash);
     }
+    nextCache.investors[inv.id] = {
+      legacyHash: inv.legacyPasswordHash,
+      vault: inv.vault,
+    };
   }
+
+  saveVaultKeysCache(nextCache);
 
   // 4. 构建完整分人加密发布包
   const bundle = await buildVaultReleaseBundle(v2);
