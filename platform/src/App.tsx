@@ -152,6 +152,7 @@ export function App() {
         setTabAuth(restored.auth);
         setAdminData(restored.adminData ?? null);
         setInvestorSlice(restored.investorSlice ?? null);
+        setUnsavedDraft(hasAdminDraft());
       }
       setRestoringSession(false);
     });
@@ -207,6 +208,7 @@ export function App() {
         if (res.adminData) {
           setAdminData(res.adminData);
           setInvestorSlice(null);
+          setUnsavedDraft(hasAdminDraft());
           setActiveTab('overview');
           window.location.hash = '#/admin/overview';
         } else if (res.investorSlice) {
@@ -280,13 +282,13 @@ export function App() {
       setAdminData((prev) => {
         if (!prev) return prev;
         const next = updater(prev);
-        saveAdminDraft(next);
+        saveAdminDraft(next, bootStatus.vaultManifest?.updatedAt);
         setUnsavedDraft(true);
         return next;
       });
       if (message) showFlash(message, 'success');
     },
-    [showFlash]
+    [bootStatus.vaultManifest?.updatedAt, showFlash]
   );
 
   const handlePreviewInvestor = useCallback(

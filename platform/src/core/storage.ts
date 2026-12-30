@@ -292,7 +292,7 @@ export async function authenticateUser(params: {
               vaultFile: unlocked.file,
               dekB64: unlocked.dekB64,
             },
-            adminData: mergeAdminDraftIfNewer(unlocked.data),
+            adminData: mergeAdminDraftIfNewer(unlocked.data, activeManifest.updatedAt),
           };
         }
         return {
@@ -499,7 +499,10 @@ export async function restoreTabSession(bootStatus: SiteBootStatus): Promise<{
         },
       });
       if (unlocked.role === 'admin') {
-        const latestAdmin = mergeAdminDraftIfNewer(unlocked.data);
+        const latestAdmin = mergeAdminDraftIfNewer(
+          unlocked.data,
+          bootStatus.vaultManifest?.updatedAt
+        );
         if (auth.previewInvestorId) {
           const targetInv = latestAdmin.investors.find((i) => i.id === auth.previewInvestorId);
           if (targetInv) {
@@ -631,29 +634,58 @@ export async function restoreTabSession(bootStatus: SiteBootStatus): Promise<{
   return null;
 }
 
-/* ── 管理员本地草稿持久化（防止刷新丢失未发布的编辑） ── */
+/* ── 管理员本地草稿持久化（防止刷新丢失未发布的编辑，且远端密文库更新时自动失效旧草稿） ── */
 
-export function saveAdminDraft(data: PlatformDataV2): void {
+interface StoredAdminDraft {
+  savedAt: number;
+  baseRemoteUpdatedAt?: string | null;
+  data: PlatformDataV2;
+}
+
+export function saveAdminDraft(
+  data: PlatformDataV2,
+  baseRemoteUpdatedAt?: string | null
+): void {
   try {
     localStorage.setItem(
       ADMIN_DRAFT_KEY,
-      JSON.stringify({ savedAt: Date.now(), data })
+      JSON.stringify({
+        savedAt: Date.now(),
+        baseRemoteUpdatedAt: baseRemoteUpdatedAt || null,
+        data,
+      })
     );
   } catch (err) {
     console.error('Failed to save admin draft:', err);
   }
 }
 
-export function loadAdminDraft(): PlatformDataV2 | null {
+function loadAdminDraftEntry(): StoredAdminDraft | null {
   try {
     const raw = localStorage.getItem(ADMIN_DRAFT_KEY);
     if (!raw) return null;
-    const parsed = JSON.parse(raw) as { savedAt?: number; data?: unknown };
+    const parsed = JSON.parse(raw) as {
+      savedAt?: unknown;
+      baseRemoteUpdatedAt?: unknown;
+      data?: unknown;
+    };
     const validated = PlatformDataV2Schema.safeParse(parsed.data);
-    return validated.success ? validated.data : null;
+    if (!validated.success) return null;
+    return {
+      savedAt: typeof parsed.savedAt === 'number' && Number.isFinite(parsed.savedAt) ? parsed.savedAt : 0,
+      baseRemoteUpdatedAt:
+        typeof parsed.baseRemoteUpdatedAt === 'string' && parsed.baseRemoteUpdatedAt.trim()
+          ? parsed.baseRemoteUpdatedAt.trim()
+          : null,
+      data: validated.data,
+    };
   } catch {
     return null;
   }
+}
+
+export function loadAdminDraft(): PlatformDataV2 | null {
+  return loadAdminDraftEntry()?.data ?? null;
 }
 
 export function clearAdminDraft(): void {
@@ -668,9 +700,27 @@ export function hasAdminDraft(): boolean {
   return loadAdminDraft() !== null;
 }
 
-function mergeAdminDraftIfNewer(remoteData: PlatformDataV2): PlatformDataV2 {
-  const draft = loadAdminDraft();
-  if (!draft) return remoteData;
+export function mergeAdminDraftIfNewer(
+  remoteData: PlatformDataV2,
+  remoteUpdatedAt?: string | null
+): PlatformDataV2 {
+  const entry = loadAdminDraftEntry();
+  if (!entry) return remoteData;
+
+  // 若远端加密库已有更新发布（时间戳晚于本地草稿，或本地草稿基于旧版远端基线生成），自动丢弃过期草稿以免覆盖最新数据
+  const remoteTs = remoteUpdatedAt ? Date.parse(remoteUpdatedAt) : NaN;
+  const hasRemoteStamp = Boolean(remoteUpdatedAt && Number.isFinite(remoteTs));
+  const draftMatchesRemoteBase =
+    !hasRemoteStamp ||
+    (entry.baseRemoteUpdatedAt != null && entry.baseRemoteUpdatedAt === remoteUpdatedAt);
+  const draftOlderThanRemote = hasRemoteStamp && entry.savedAt <= remoteTs;
+
+  if (!draftMatchesRemoteBase || draftOlderThanRemote) {
+    clearAdminDraft();
+    return remoteData;
+  }
+
+  const draft = entry.data;
   const remoteAdminVaults = new Map(
     remoteData.adminUsers.filter((a) => a.vault).map((a) => [a.id, a.vault])
   );

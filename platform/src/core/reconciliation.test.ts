@@ -27,6 +27,7 @@ import {
   upgradeLegacyToV2,
 } from './schema';
 import { buildInvestorSlice } from './vault';
+import { ADMIN_DRAFT_KEY, mergeAdminDraftIfNewer, saveAdminDraft } from './storage';
 import {
   buildDailyReportModel,
   buildWechatDailyDigestText,
@@ -796,5 +797,58 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     expect(digest).toContain('恺皓资本投资日报');
     expect(digest).toContain('管理人投资周报');
     expect(digest).not.toContain('——');
+  });
+
+  it('discards stale localStorage admin drafts when remote vault manifest has updated', () => {
+    if (!fs.existsSync(localBackupPath)) return;
+    const raw = JSON.parse(fs.readFileSync(localBackupPath, 'utf-8')) as Record<string, unknown>;
+    const v2 = upgradeLegacyToV2(raw);
+
+    const store = new Map<string, string>();
+    const prevLS = (globalThis as { localStorage?: Storage }).localStorage;
+    Object.defineProperty(globalThis, 'localStorage', {
+      configurable: true,
+      value: {
+        getItem: (k: string) => store.get(k) ?? null,
+        setItem: (k: string, v: string) => store.set(k, v),
+        removeItem: (k: string) => store.delete(k),
+        clear: () => store.clear(),
+        key: (i: number) => Array.from(store.keys())[i] ?? null,
+        get length() {
+          return store.size;
+        },
+      },
+    });
+
+    try {
+      const staleDraft = {
+        ...v2,
+        products: v2.products.filter((p) => p.id !== 'P-CASH-RESERVE'),
+      };
+      // 1) 旧版无 baseRemoteUpdatedAt 的草稿应被自动清理，不覆盖远端新密文库
+      store.set(ADMIN_DRAFT_KEY, JSON.stringify({ savedAt: Date.now() + 60_000, data: staleDraft }));
+      const resolved1 = mergeAdminDraftIfNewer(v2, '2026-12-30T06:34:16.253Z');
+      expect(resolved1.products.some((p) => p.id === 'P-CASH-RESERVE')).toBe(true);
+      expect(store.has(ADMIN_DRAFT_KEY)).toBe(false);
+
+      // 2) 基于旧版 manifest updatedAt 生成的草稿，在远端更新后也应自动失效
+      saveAdminDraft(staleDraft, '2026-12-30T05:00:00.000Z');
+      const resolved2 = mergeAdminDraftIfNewer(v2, '2026-12-30T06:34:16.253Z');
+      expect(resolved2.products.some((p) => p.id === 'P-CASH-RESERVE')).toBe(true);
+      expect(store.has(ADMIN_DRAFT_KEY)).toBe(false);
+
+      // 3) 基于当前远端同一基线且修改晚于远端时间的草稿应保留
+      const activeEdit = { ...v2, platformName: '恺皓资本草稿编辑' };
+      saveAdminDraft(activeEdit, '2026-12-30T06:34:16.253Z');
+      const resolved3 = mergeAdminDraftIfNewer(v2, '2026-12-30T06:34:16.253Z');
+      expect(resolved3.platformName).toBe('恺皓资本草稿编辑');
+      expect(store.has(ADMIN_DRAFT_KEY)).toBe(true);
+    } finally {
+      if (prevLS === undefined) {
+        delete (globalThis as { localStorage?: Storage }).localStorage;
+      } else {
+        Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: prevLS });
+      }
+    }
   });
 });
