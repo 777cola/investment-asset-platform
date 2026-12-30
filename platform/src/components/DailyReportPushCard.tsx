@@ -160,7 +160,7 @@ export function DailyReportPushCard({
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2 shrink-0">
+          <div className="flex flex-wrap items-center gap-2 min-w-0 max-w-full">
             <button
               type="button"
               onClick={handleSelectAll}
@@ -311,13 +311,14 @@ export function DailyReportPushCard({
             </div>
           </div>
 
-          <span className="num text-[0.7rem] text-[var(--text-tertiary)] break-all">
+          <span className="text-[0.7rem] text-[var(--text-tertiary)] break-words">
             {tr(
               lang,
-              '同步到定时脚本：导出后替换 platform/.local/daily-report-config.json',
-              '同步至排程腳本：匯出後替換 platform/.local/daily-report-config.json',
-              'For 19:00 automation: replace platform/.local/daily-report-config.json'
+              '同步到定时脚本：导出后替换 ',
+              '同步至排程腳本：匯出後替換 ',
+              'For 19:00 automation: replace '
             )}
+            <code className="num break-all">platform/.local/daily-report-config.json</code>
           </span>
         </div>
       </section>

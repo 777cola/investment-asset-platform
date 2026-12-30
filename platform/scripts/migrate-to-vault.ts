@@ -26,6 +26,7 @@ const legacyPath = path.join(dataDir, 'latest.json');
 const localDir = path.join(repoRoot, 'platform', '.local');
 const localBackupPath = path.join(localDir, 'latest.backup.json');
 const vaultKeysCachePath = path.join(localDir, 'vault-keys.json');
+const dailyReportConfigPath = path.join(localDir, 'daily-report-config.json');
 
 interface VaultKeysCache {
   manifestSalt: string;
@@ -75,6 +76,40 @@ async function main() {
 
   // 2. 使用与前端完全一致的升级内核转换为 v2 数据结构
   const v2 = upgradeLegacyToV2(rawJson);
+
+  // 2.5 同步本地每日日报推送配置（daily-report-config.json -> v2.settings.reportSubscriptions），确保网页管理后台与 19:00 定时推送一致
+  if (fs.existsSync(dailyReportConfigPath)) {
+    try {
+      const cfg = JSON.parse(fs.readFileSync(dailyReportConfigPath, 'utf-8')) as {
+        dailyInvestorIds?: unknown;
+        includeFridayWeekly?: unknown;
+        sendTime?: unknown;
+        language?: unknown;
+      };
+      const realInvestorIds = new Set(v2.investors.filter((i) => !i.demo).map((i) => i.id));
+      const dailyInvestorIds = Array.isArray(cfg.dailyInvestorIds)
+        ? cfg.dailyInvestorIds.map(String).filter((id) => realInvestorIds.has(id))
+        : v2.settings.reportSubscriptions?.dailyInvestorIds ?? ['007', '001', '002'];
+      const langVal =
+        cfg.language === 'zh' || cfg.language === 'zh-hant' || cfg.language === 'en'
+          ? cfg.language
+          : v2.settings.reportSubscriptions?.language ?? 'zh';
+      v2.settings.reportSubscriptions = {
+        dailyInvestorIds,
+        includeFridayWeekly:
+          typeof cfg.includeFridayWeekly === 'boolean'
+            ? cfg.includeFridayWeekly
+            : v2.settings.reportSubscriptions?.includeFridayWeekly ?? true,
+        sendTime:
+          typeof cfg.sendTime === 'string' && cfg.sendTime.trim()
+            ? cfg.sendTime.trim()
+            : v2.settings.reportSubscriptions?.sendTime ?? '19:00',
+        language: langVal,
+      };
+    } catch (err) {
+      console.warn('[vault:migrate] Failed to parse daily-report-config.json, skipping sync:', err);
+    }
+  }
 
   // 3. 优先复用本地缓存的 manifestSalt 与各账号 DEK 信封（保持文件名稳定，避免日常更新踢掉已登录标签页）
   const cached = loadVaultKeysCache();

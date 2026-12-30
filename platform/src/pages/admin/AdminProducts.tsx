@@ -634,11 +634,11 @@ export function AdminProducts({
                           key={`${ph.id}-${idx}`}
                           className="kh-squircle rounded-[10px] border border-[var(--border)] bg-[var(--surface)] overflow-hidden"
                         >
-                          <div className="flex items-center justify-between gap-2 px-3 py-2">
+                          <div className="flex items-start sm:items-center justify-between gap-2 px-3 py-2">
                             <button
                               type="button"
                               onClick={() => setExpandedPhaseIdx(isExpanded ? null : idx)}
-                              className="flex flex-1 items-center gap-2 min-w-0 bg-transparent border-0 p-0 text-left cursor-pointer"
+                              className="flex flex-1 flex-wrap items-center gap-x-2 gap-y-1 min-w-0 bg-transparent border-0 p-0 text-left cursor-pointer"
                             >
                               {isExpanded ? (
                                 <ChevronUp size={14} className="shrink-0 text-[var(--text-tertiary)]" />
@@ -648,10 +648,10 @@ export function AdminProducts({
                               <span className="num rounded-[5px] bg-[var(--brand-soft)] px-1.5 py-0.5 text-[0.68rem] font-semibold text-[var(--brand)] shrink-0">
                                 {ph.id || `#${idx + 1}`}
                               </span>
-                              <span className="truncate text-xs font-semibold text-[var(--text-primary)]">
+                              <span className="text-xs font-semibold text-[var(--text-primary)] break-words min-w-0">
                                 {localizePhaseLabel(ph, lang) || '-'}
                               </span>
-                              <span className="num text-[0.68rem] text-[var(--text-tertiary)] shrink-0 ml-auto">
+                              <span className="num text-[0.68rem] text-[var(--text-tertiary)] w-full sm:w-auto sm:ml-auto pl-5 sm:pl-0">
                                 {ph.startDate || '-'} ~ {ph.endDate || tr(lang, '至今', '至今', 'Now')}
                               </span>
                             </button>

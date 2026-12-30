@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ArrowUpRight, FileText, ShieldCheck } from 'lucide-react';
+import { ArrowUpRight, Bell, FileText, ShieldCheck } from 'lucide-react';
 import type { EChartsCoreOption } from 'echarts/core';
 import { EChartBox, getChartPalette } from '../../components/EChartBox';
 import { PremiumNavChart, type NavChartPoint } from '../../components/PremiumNavChart';
@@ -37,6 +37,7 @@ interface AdminOverviewProps {
   lang: Lang;
   t: (key: I18nKey, params?: Record<string, string | number>) => string;
   onInspectProduct?: (productId: string) => void;
+  onOpenDailyReportSettings?: () => void;
 }
 
 export function AdminOverview({
@@ -45,6 +46,7 @@ export function AdminOverview({
   lang,
   t,
   onInspectProduct,
+  onOpenDailyReportSettings,
 }: AdminOverviewProps) {
   const [subTab, setSubTab] = useState<'assets' | 'profit'>('assets');
   const [chartLayout, setChartLayout] = useState<'focus' | 'grid'>('focus');
@@ -266,6 +268,24 @@ export function AdminOverview({
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5">
+          {onOpenDailyReportSettings && (
+            <button
+              type="button"
+              onClick={onOpenDailyReportSettings}
+              className="kh-btn kh-btn-ghost kh-btn-sm border border-[var(--border)] bg-[var(--surface)] text-[var(--text-primary)] hover:border-[var(--brand-border)] hover:text-[var(--brand)]"
+            >
+              <Bell size={14} />
+              <span>
+                {tr(
+                  lang,
+                  `日报微信推送 (${(data.settings.reportSubscriptions?.dailyInvestorIds ?? ['007', '001', '002']).filter((id) => data.investors.some((inv) => !inv.demo && inv.id === id)).length})`,
+                  `日報微信推送 (${(data.settings.reportSubscriptions?.dailyInvestorIds ?? ['007', '001', '002']).filter((id) => data.investors.some((inv) => !inv.demo && inv.id === id)).length})`,
+                  `Daily Push (${(data.settings.reportSubscriptions?.dailyInvestorIds ?? ['007', '001', '002']).filter((id) => data.investors.some((inv) => !inv.demo && inv.id === id)).length})`
+                )}
+              </span>
+            </button>
+          )}
+
           <button
             type="button"
             onClick={() => setShowWeeklyReport(true)}

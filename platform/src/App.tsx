@@ -505,6 +505,7 @@ export function App() {
               lang={lang}
               t={t}
               onInspectProduct={handleInspectProduct}
+              onOpenDailyReportSettings={() => navigateTab('investors')}
             />
           )}
           {validAdminTab === 'investors' && (

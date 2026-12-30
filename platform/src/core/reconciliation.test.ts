@@ -710,7 +710,13 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
       React.createElement(AdminVaultPublisher, { data: v2, onUpdateData: noop, hasUnsavedDraft: false, onDiscardDraft: noop, lang: 'en', t: tEn })
     );
     const adminOvEn = renderToStaticMarkup(
-      React.createElement(AdminOverview, { data: v2, theme: 'light', lang: 'en', t: tEn })
+      React.createElement(AdminOverview, {
+        data: v2,
+        theme: 'light',
+        lang: 'en',
+        t: tEn,
+        onOpenDailyReportSettings: noop,
+      })
     );
     expect(adminInvEn).toContain('Master Overview');
     expect(adminInvEn).toContain('Add Investor');
@@ -722,6 +728,7 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     expect(adminVaultEn).toContain('Static per-user encrypted publisher');
     expect(adminVaultEn).toContain('Daily Report Subscriptions');
     expect(adminOvEn).toContain('Current Operating Stage');
+    expect(adminOvEn).toContain('Daily Push');
     expect(adminOvEn).toContain('Export Weekly Report PDF');
     expect(adminOvEn).not.toContain('当期主力投入');
 

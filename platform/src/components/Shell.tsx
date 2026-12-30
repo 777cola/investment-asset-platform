@@ -358,7 +358,7 @@ export function Shell({
             className="inline-flex items-center gap-1 bg-transparent border-0 text-current hover:text-[var(--text-primary)] cursor-pointer transition-colors"
           >
             <Clock size={11} />
-            <span className="num">v2.0</span>
+            <span className="num">v2.1</span>
           </button>
           <button
             type="button"
