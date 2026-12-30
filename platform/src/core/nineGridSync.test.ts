@@ -186,6 +186,8 @@ describe('Nine-grid demo sync & snapshotDate isolation', () => {
   it('renders demo ProductDetailView and InvestorPortal positions without NaN and isolates admin detail view', () => {
     const demoPath = path.resolve(__dirname, '../../../data/demo.json');
     const demo = InvestorSliceV2Schema.parse(JSON.parse(fs.readFileSync(demoPath, 'utf-8')));
+    const nine07Points = demo.products.find((p) => p.id === 'NINE-07')?.valueHistory.length ?? 0;
+    expect(nine07Points).toBeGreaterThanOrEqual(725);
 
     for (const lang of ['zh', 'zh-hant', 'en'] as const) {
       const t = createTranslator(lang);
@@ -212,7 +214,7 @@ describe('Nine-grid demo sync & snapshotDate isolation', () => {
         expect(detailHtml).toContain('相对基准超额');
         expect(detailHtml).toContain('分年度收益与超额表现对比');
         expect(detailHtml).toContain('九宫格同期横向排位');
-        expect(detailHtml).toContain('725 条记录');
+        expect(detailHtml).toContain(`${nine07Points} 条记录`);
       } else if (lang === 'en') {
         expect(detailHtml).toContain('9-Box Asset Deep Dive');
         expect(detailHtml).toContain('Annual Performance &amp; Alpha Breakdown');
