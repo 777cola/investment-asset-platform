@@ -1078,9 +1078,9 @@ export const VERSION_CHANGELOG: Array<{
   {
     version: 'v2.1',
     date: '2026-12-30',
-    zh: '投资者管理页新增每日投资日报微信推送名单设置，修复英文版全站溢出与移动端吸底导航、窄屏卡片适配，恢复 Gitee 镜像全量同步',
-    'zh-hant': '投資者管理頁新增每日投資日報微信推送名單設定，修復英文版全站溢位與行動端吸底導覽、窄螢幕卡片適配，恢復 Gitee 鏡像全量同步',
-    en: 'Added Daily Report WeChat Push settings to Investors Management, fixed English & mobile layout overflows, and restored full Gitee mirror sync',
+    zh: '投资者管理页新增每日投资日报微信推送名单设置与一键加密直推 GitHub（含实时提交与部署进度追踪），修复英文版与手机端全站布局溢出，恢复 Gitee 镜像全量同步',
+    'zh-hant': '投資者管理頁新增每日投資日報微信推送名單設定與一鍵加密直推 GitHub（含即時提交與部署進度追蹤），修復英文版與行動端全站版面溢位，恢復 Gitee 鏡像全量同步',
+    en: 'Added Daily Report WeChat Push settings with direct encrypted GitHub push & live progress tracking, fixed English & mobile layout overflows, and restored full Gitee mirror sync',
   },
   {
     version: 'v2.0',

@@ -210,6 +210,7 @@ export const ReportSubscriptionsSchema = z.object({
   includeFridayWeekly: z.boolean().default(true),
   sendTime: z.string().default('19:00'),
   language: z.enum(['zh', 'zh-hant', 'en']).default('zh'),
+  updatedAt: z.string().optional(),
 });
 export type ReportSubscriptions = z.infer<typeof ReportSubscriptionsSchema>;
 

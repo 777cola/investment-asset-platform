@@ -126,6 +126,22 @@ async function main() {
     `[daily:pipeline] Starting run (targetDate=${todayIso}, requireToday=${requireToday}, skipPush=${skipPush}, skipWechat=${skipWechat}, skipNineGrid=${skipNineGrid})`
   );
 
+  // 0. 从 GitHub 远端加密管理库拉取最新的每日日报推送名单（若网页端刚修改并直推至 GitHub，自动同步到本地配置）
+  try {
+    const cfgSyncOut = runCmd('pnpm', ['run', 'report-config:sync'], platformDir);
+    const cfgSync = parseMarkerJson(cfgSyncOut, 'REPORT_CONFIG_SYNC_JSON=');
+    if (cfgSync.updated) {
+      console.log(
+        `[daily:pipeline] Synced updated report config from GitHub vault: investors=${JSON.stringify(cfgSync.dailyInvestorIds)}, updatedAt=${cfgSync.updatedAt}`
+      );
+    }
+  } catch (err) {
+    console.warn(
+      '[daily:pipeline] [WARN] Report config sync from vault skipped:',
+      err instanceof Error ? err.message : String(err)
+    );
+  }
+
   // 1. 同步中信 / 中泰 AI更新 Excel 到本地私有主账本（先单独做 Excel 同步以快速通过交易日闸门）
   const syncOut = runCmd('node', ['scripts/sync-futures-excel.mjs', '--skip-nine-grid'], platformDir);
   const syncSummary = parseMarkerJson(syncOut, 'SYNC_SUMMARY_JSON=');
@@ -180,6 +196,11 @@ async function main() {
             throw new Error('安全熔断：检测到敏感明文文件被暂存，已中止提交');
           }
           runCmd('git', ['commit', '-m', `每日自动同步九宫格演示数据 (${nineGridSummary.newLastDate || todayIso})`], repoRoot);
+          try {
+            runCmd('git', ['-c', 'http.version=HTTP/1.1', 'pull', '--rebase', '--autostash', 'origin', 'main'], repoRoot);
+          } catch {
+            // ignore if offline; push below will surface real error
+          }
           runCmd('git', ['-c', 'http.version=HTTP/1.1', 'push', 'origin', 'main'], repoRoot);
           demoPushedCommit = runCmd('git', ['rev-parse', '--short', 'HEAD'], repoRoot).trim();
           console.log(`[daily:pipeline] Pushed nine-grid update ${demoPushedCommit} to GitHub origin/main.`);
@@ -245,6 +266,11 @@ async function main() {
           ? `每日自动同步加密账目与九宫格 (${effectiveDate})`
           : `每日自动同步加密账目 (${effectiveDate})`;
       runCmd('git', ['commit', '-m', commitMsg], repoRoot);
+      try {
+        runCmd('git', ['-c', 'http.version=HTTP/1.1', 'pull', '--rebase', '--autostash', 'origin', 'main'], repoRoot);
+      } catch {
+        // ignore if offline; push below will surface real error
+      }
       runCmd('git', ['-c', 'http.version=HTTP/1.1', 'push', 'origin', 'main'], repoRoot);
       pushedCommit = runCmd('git', ['rev-parse', '--short', 'HEAD'], repoRoot).trim();
       console.log(`[daily:pipeline] Pushed ${pushedCommit} to GitHub origin/main (auto-deploys Pages & triggers Gitee mirror).`);

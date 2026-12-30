@@ -85,6 +85,7 @@ async function main() {
         includeFridayWeekly?: unknown;
         sendTime?: unknown;
         language?: unknown;
+        updatedAt?: unknown;
       };
       const realInvestorIds = new Set(v2.investors.filter((i) => !i.demo).map((i) => i.id));
       const dailyInvestorIds = Array.isArray(cfg.dailyInvestorIds)
@@ -105,6 +106,9 @@ async function main() {
             ? cfg.sendTime.trim()
             : v2.settings.reportSubscriptions?.sendTime ?? '19:00',
         language: langVal,
+        ...(typeof cfg.updatedAt === 'string' && cfg.updatedAt.trim()
+          ? { updatedAt: cfg.updatedAt.trim() }
+          : {}),
       };
     } catch (err) {
       console.warn('[vault:migrate] Failed to parse daily-report-config.json, skipping sync:', err);

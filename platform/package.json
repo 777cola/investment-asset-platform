@@ -12,6 +12,7 @@
     "sync:futures": "node scripts/sync-futures-excel.mjs",
     "sync:nine-grid": "node scripts/sync-nine-grid.mjs",
     "vault:migrate": "node -e \"import('./node_modules/.pnpm/node_modules/esbuild/lib/main.js').then(e => e.build({entryPoints:['scripts/migrate-to-vault.ts'],bundle:true,platform:'node',format:'esm',outfile:'.local/migrate-to-vault.mjs'}))\" && node .local/migrate-to-vault.mjs",
+    "report-config:sync": "node -e \"import('./node_modules/.pnpm/node_modules/esbuild/lib/main.js').then(e => e.build({entryPoints:['scripts/sync-report-config-from-vault.ts'],bundle:true,platform:'node',format:'esm',outfile:'.local/sync-report-config-from-vault.mjs'}))\" && node .local/sync-report-config-from-vault.mjs",
     "reports:render": "node -e \"import('./node_modules/.pnpm/node_modules/esbuild/lib/main.js').then(e => e.build({entryPoints:['scripts/render-reports.ts'],bundle:true,platform:'node',format:'esm',outfile:'.local/render-reports.mjs'}))\" && node .local/render-reports.mjs",
     "daily:run": "node scripts/daily-pipeline.mjs",
     "daily:auto": "node scripts/daily-pipeline.mjs --require-today"
