@@ -593,10 +593,11 @@ export function upgradeLegacyToV2(raw: Record<string, unknown>): PlatformDataV2 
           const resetPrincipal = Number((latestPh.ownerPrincipal * scale).toFixed(2));
           const prevStartNav = lookupNavSeriesAtDate(series, prevPh.startDate || lotDate);
           const initShares = Number((amount / prevStartNav).toFixed(6));
-          const latestPoolShares = series.at(-1)?.poolShares ?? 0;
+          const activePoolShares =
+            [...series].reverse().find((pt) => pt.poolShares > 0)?.poolShares ?? 0;
           const resetShares =
-            latestPoolShares > 0
-              ? Number((latestPoolShares * scale).toFixed(6))
+            activePoolShares > 0
+              ? Number((activePoolShares * scale).toFixed(6))
               : Number(
                   (
                     resetPrincipal / lookupNavSeriesAtDate(series, latestPh.startDate)
@@ -636,6 +637,55 @@ export function upgradeLegacyToV2(raw: Record<string, unknown>): PlatformDataV2 
               note: `${latestPh.label} 保本新合作建仓`,
             }
           );
+
+          // 若该分阶段产品后续清盘或转出至现金备用金 / 新策略，继续基于当前阶段份额生成原子转出与转入流水
+          const phaseTr = prod.transition;
+          if (phaseTr && phaseTr.tranches.length > 0) {
+            const targetProd = productById.get(phaseTr.targetProductId);
+            if (targetProd && scale > 0) {
+              const tgtNavSeries = navSeriesById.get(targetProd.id) || [];
+              let remainingShares = resetShares;
+
+              phaseTr.tranches.forEach((tranche, tIdx) => {
+                const trAmount = Number((tranche.amount * scale).toFixed(2));
+                if (trAmount <= 0) return;
+                const srcNav = lookupNavSeriesAtDate(series, tranche.date);
+                const isFinalFull = phaseTr.mode === 'full' && tIdx === phaseTr.tranches.length - 1;
+                const redeemShares = isFinalFull
+                  ? remainingShares
+                  : Math.min(remainingShares, trAmount / srcNav);
+                remainingShares = Math.max(0, remainingShares - redeemShares);
+
+                positionLots.push({
+                  id: `LOT-${id}-TR-OUT-${prod.id}-${tIdx + 1}`,
+                  productId: prod.id,
+                  date: tranche.date,
+                  type: 'redeem',
+                  amount: trAmount,
+                  unitNav: Number(srcNav.toFixed(6)),
+                  shares: Number(redeemShares.toFixed(6)),
+                  note:
+                    tranche.note ||
+                    `${phaseTr.mode === 'full' ? '清盘转出' : '减仓转出'} → ${targetProd.platform}·${targetProd.name}`,
+                });
+
+                const tgtNav = lookupNavSeriesAtDate(tgtNavSeries, tranche.date);
+                positionLots.push({
+                  id: `LOT-${id}-TR-IN-${targetProd.id}-${prod.id}-${tIdx + 1}`,
+                  productId: targetProd.id,
+                  date: tranche.date,
+                  type: 'subscribe',
+                  amount: trAmount,
+                  unitNav: Number(tgtNav.toFixed(6)),
+                  shares: Number((trAmount / tgtNav).toFixed(6)),
+                  note:
+                    targetProd.category === 'cash'
+                      ? `由${prod.platform}·${prod.name}结清转入现金备用金`
+                      : `由${prod.platform}·${prod.name}${phaseTr.mode === 'full' ? '清盘资金转投' : '减仓资金转投'}`,
+                });
+              });
+            }
+          }
           return;
         }
 

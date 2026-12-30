@@ -64,21 +64,48 @@ export function StrategyTransitionFlow({
           const relevantSources = posMap ? sources.filter((sp) => posMap.has(sp.id)) : sources;
           if (relevantSources.length === 0) return null;
 
+          const isCashTarget = targetProd.category === 'cash' || targetProd.excludeFromRiskTotal;
+
           const sourceItems = relevantSources.map((sp) => {
             const pa = computeProductAnalytics(sp, profitRecords);
             const tr = sp.transition!;
             const invPos = posMap?.get(sp.id);
 
-            const transferred = invPos ? invPos.totalRedeemedAmount : tr.amount;
-            const originalPrincipal = invPos ? invPos.totalSubscribedCost : pa.basePrincipal;
+            const isMultiPhase = sp.phases.length >= 2;
+            const lastPhase = isMultiPhase
+              ? [...sp.phases]
+                  .sort((a, b) => (a.startDate || '').localeCompare(b.startDate || ''))
+                  .at(-1)
+              : null;
+            const multiPhaseScale =
+              isMultiPhase && invPos && targetInvPos && tr.amount > 0
+                ? Math.min(1, targetInvPos.costBasis / tr.amount)
+                : 1;
+
+            const transferred = isMultiPhase
+              ? tr.amount * multiPhaseScale
+              : invPos
+                ? invPos.totalRedeemedAmount
+                : tr.amount;
+            const originalPrincipal =
+              isMultiPhase && lastPhase?.ownerPrincipal
+                ? lastPhase.ownerPrincipal * multiPhaseScale
+                : invPos
+                  ? invPos.totalSubscribedCost
+                  : pa.basePrincipal;
             const remainingValue = invPos ? invPos.marketValue : pa.latestValue;
-            const totalPnl = invPos ? invPos.totalPnl : pa.totalPnl;
+            const totalPnl = isMultiPhase
+              ? transferred + remainingValue - originalPrincipal
+              : invPos
+                ? invPos.totalPnl
+                : pa.totalPnl;
             const simpleRet = originalPrincipal > 0 ? totalPnl / originalPrincipal : pa.simpleReturn;
 
             return {
               product: sp,
               analytics: pa,
               tr,
+              isMultiPhase,
               transferred,
               originalPrincipal,
               remainingValue,
@@ -133,7 +160,9 @@ export function StrategyTransitionFlow({
                       <div className="grid grid-cols-2 gap-3 xl:grid-cols-4 text-xs">
                         <div className="min-w-0">
                           <div className="text-[0.7rem] text-[var(--text-tertiary)] leading-snug">
-                            {t('costBasis')}
+                            {item.isMultiPhase
+                              ? tr(lang, '阶段三本金', '階段三本金', 'Phase 3 Capital')
+                              : t('costBasis')}
                           </div>
                           <div className="num mt-0.5 font-semibold text-[var(--text-primary)]">
                             {fmtCurrencyCompact(item.originalPrincipal, lang)}
@@ -211,32 +240,48 @@ export function StrategyTransitionFlow({
                       {localizePlatformName(targetProd.platform, lang)} ·{' '}
                       {localizeProductName(targetProd.name, lang)}
                     </span>
-                    <span className="kh-status-dot text-[var(--up)]">
-                      {t('rotationTargetBadge')}
+                    <span
+                      className="kh-status-dot"
+                      style={{ color: isCashTarget ? 'var(--brand)' : 'var(--up)' }}
+                    >
+                      {isCashTarget
+                        ? tr(lang, '现金备用留存', '現金備用留存', 'Cash Reserve')
+                        : t('rotationTargetBadge')}
                     </span>
                   </div>
 
                   <p className="mt-2.5 text-xs leading-relaxed text-[var(--text-secondary)]">
-                    {posMap
+                    {isCashTarget
                       ? tr(
                           lang,
-                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}，开启宽基期货新策略配置。`,
-                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}，開啟寬基期貨新策略配置。`,
-                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}, deploying capital into the index futures mandate.`
+                          `由期货账户结清转入 ${fmtCurrencyCompact(totalRotated, lang)}（含银期转出至银行与保本补款），当前作为银行现金备用金留存待机，不计入风险波动。`,
+                          `由期貨帳戶結清轉入 ${fmtCurrencyCompact(totalRotated, lang)}（含銀期轉出至銀行與保本補款），目前作為銀行現金備用金留存待機，不計入風險波動。`,
+                          `Received ${fmtCurrencyCompact(totalRotated, lang)} from futures settlement (bank withdrawal plus principal guarantee top-up), held in bank cash reserve outside risk volatility.`
                         )
-                      : tr(
-                          lang,
-                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}（占净投入 ${shareOfTarget.toFixed(1)}%），承接原基金与股票仓位资金。`,
-                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}（占淨投入 ${shareOfTarget.toFixed(1)}%），承接原基金與股票倉位資金。`,
-                          `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)} (${shareOfTarget.toFixed(1)}% of net capital), consolidating capital from prior fund and equity sleeves.`
-                        )}
+                      : posMap
+                        ? tr(
+                            lang,
+                            `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}，开启宽基期货新策略配置。`,
+                            `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}，開啟寬基期貨新策略配置。`,
+                            `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}, deploying capital into the index futures mandate.`
+                          )
+                        : tr(
+                            lang,
+                            `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}（占净投入 ${shareOfTarget.toFixed(1)}%），承接原基金与股票仓位资金。`,
+                            `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)}（占淨投入 ${shareOfTarget.toFixed(1)}%），承接原基金與股票倉位資金。`,
+                            `${t('rotationFundedBy')} ${fmtCurrencyCompact(totalRotated, lang)} (${shareOfTarget.toFixed(1)}% of net capital), consolidating capital from prior fund and equity sleeves.`
+                          )}
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 border-t border-[var(--border-subtle)] pt-3.5 text-xs">
                   <div>
                     <div className="text-[0.7rem] text-[var(--text-tertiary)]">
-                      {posMap ? t('costBasis') : t('investedCapital')}
+                      {isCashTarget
+                        ? tr(lang, '转入金额', '轉入金額', 'Transferred In')
+                        : posMap
+                          ? t('costBasis')
+                          : t('investedCapital')}
                     </div>
                     <div className="num mt-0.5 text-[0.9rem] font-bold text-[var(--text-primary)]">
                       {fmtCurrencyCompact(targetNetCapital, lang)}
@@ -244,7 +289,9 @@ export function StrategyTransitionFlow({
                   </div>
                   <div>
                     <div className="text-[0.7rem] text-[var(--text-tertiary)]">
-                      {t('marketValue')}
+                      {isCashTarget
+                        ? tr(lang, '备用金余额', '備用金餘額', 'Cash Balance')
+                        : t('marketValue')}
                     </div>
                     <div className="num mt-0.5 text-[0.9rem] font-bold text-[var(--text-primary)]">
                       {fmtCurrencyCompact(targetMarketVal, lang)}

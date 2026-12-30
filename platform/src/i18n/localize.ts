@@ -3,6 +3,7 @@ import type { Lang } from './dict';
 const PRODUCT_NAME_MAP: Record<string, { hant: string; en: string }> = {
   大宗商品期货: { hant: '大宗商品期貨', en: 'Commodity Futures' },
   宽基期货: { hant: '寬基期貨', en: 'Index Futures' },
+  现金备用金: { hant: '現金備用金', en: 'Cash Reserve' },
   基金: { hant: '基金', en: 'Mutual Funds' },
   股票: { hant: '股票', en: 'Equities' },
   A股: { hant: 'A股', en: 'A-Shares' },
@@ -21,6 +22,7 @@ const PLATFORM_MAP: Record<string, { hant: string; en: string }> = {
   中泰期货: { hant: '中泰期貨', en: 'Zhongtai Futures' },
   招商银行: { hant: '招商銀行', en: 'CMB' },
   东方财富: { hant: '東方財富', en: 'East Money' },
+  银行账户: { hant: '銀行帳戶', en: 'Bank Account' },
   银行转账: { hant: '銀行轉帳', en: 'Bank Transfer' },
   银行转帐: { hant: '銀行轉帳', en: 'Bank Transfer' },
   平安银行: { hant: '平安銀行', en: 'Ping An Bank' },
@@ -41,6 +43,7 @@ const SHORT_PLATFORM_MAP: Record<string, { zh: string; hant: string; en: string 
   中泰期货: { zh: '中泰', hant: '中泰', en: 'Zhongtai' },
   招商银行: { zh: '招行', hant: '招行', en: 'CMB' },
   东方财富: { zh: '东财', hant: '東財', en: 'East Money' },
+  银行账户: { zh: '现金备用', hant: '現金備用', en: 'Cash Reserve' },
 };
 
 const INVESTOR_NAME_MAP: Record<string, { hant: string; en: string }> = {
@@ -72,8 +75,12 @@ const PRODUCT_NOTE_BY_ID: Record<string, { hant: string; en: string }> = {
     en: 'Winding down with residual tail only. Original principal ¥500,000; ¥360,000 transferred across 4 tranches (Sep 29–Nov 20) to Zhongtai Index Futures. At -¥100,000 (-20.00%) cumulative P&L, residual tail stands at ¥40,000 as of 2026-12-25.',
   },
   'NEW-1776613360355': {
-    hant: '中信期貨大宗商品（三階段完整序列：階段一 50 萬 / 階段二 150 萬 / 階段三 43 萬保本五五分成；11/27 結算取出 10 萬含 5 萬分成、12/4 結算取出 2 萬含 1 萬分成；12/14 權益回落至 ¥398,864.58 後按保本協議補款 3 萬至 ¥428,864.58）。',
-    en: 'CITIC Commodity Futures (full 3-phase ledger: Phase 1 ¥500K / Phase 2 ¥1.5M / Phase 3 ¥430K principal-protected 50/50 split; ¥120K extracted in Phase 3 with ¥60K split and ¥60K retained; ¥30K trader top-up applied after Dec 14 pause to ¥428,864.58).',
+    hant: '中信期貨大宗商品（三階段完整序列：階段一 50 萬 / 階段二 150 萬 / 階段三 43 萬保本五五分成；11/27 結算取出 10 萬含 5 萬分成、12/4 結算取出 2 萬含 1 萬分成；12/14 停止營運後操盤手按保本協議補款 3 萬至 ¥428,864.58；12/28 已結清並全額轉出至銀行現金備用金留存待機）。',
+    en: 'CITIC Commodity Futures (full 3-phase ledger: Phase 1 ¥500K / Phase 2 ¥1.5M / Phase 3 ¥430K principal-protected 50/50 split; ¥120K extracted in Phase 3 with ¥60K split and ¥60K retained; ¥30K trader top-up applied after Dec 14 pause to ¥428,864.58; full ¥428,864.58 transferred out to Bank Cash Reserve on Dec 28).',
+  },
+  'P-CASH-RESERVE': {
+    hant: '2026年12月28日由中信期貨 · 大宗商品期貨階段三結清轉入，合計 ¥428,864.58（含銀期轉出至銀行 ¥398,854.00、操盤手保本補款 ¥30,000.00 及帳戶結餘 ¥10.58），目前作為銀行現金備用金留存待機，不計入風險策略盈虧與回撤。',
+    en: 'Transferred from CITIC Commodity Futures Phase 3 settlement on Dec 28, 2026, totaling ¥428,864.58 (¥398,854.00 bank-futures withdrawal, ¥30,000.00 trader principal guarantee top-up, and ¥10.58 residual). Held as standby bank cash reserve outside risk-strategy P&L and drawdown.',
   },
 };
 
@@ -123,8 +130,8 @@ const PHASE_TERMS_BY_KEY: Record<
       en: 'Principal-protected on ¥430K with 50/50 profit split (Nov 27: ¥100K extracted, ¥50K split / ¥50K retained; Dec 4: ¥20K extracted, ¥10K split / ¥10K retained).',
     },
     statusNote: {
-      hant: '12/14 權益回落至 ¥398,864.58 時停止營運，操盤手按保本協議補款 ¥30,000 回補至 ¥428,864.58（我方 43 萬本金無虧損，且淨賺 ¥60,000 留存分紅）。後續重啟合作須操盤手先行打入 ¥70,000 保證金。',
-      en: 'Paused on Dec 14 when equity dipped to ¥398,864.58. Trader topped up ¥30,000 under the guarantee to restore ¥428,864.58 (zero principal loss + ¥60,000 retained profit). Restarting requires ¥70,000 upfront trader margin.',
+      hant: '12/14 權益回落至 ¥398,864.58 時停止營運，操盤手按保本協議補款 ¥30,000 回補至 ¥428,864.58（我方 43 萬本金無虧損，且淨賺 ¥60,000 留存分紅）。12/28 已全額轉出 ¥428,864.58 至銀行現金備用金留存待機，後續重啟合作須操盤手先行打入 ¥70,000 保證金。',
+      en: 'Paused on Dec 14 when equity dipped to ¥398,864.58. Trader topped up ¥30,000 under the guarantee to restore ¥428,864.58 (zero principal loss + ¥60,000 retained profit). Full ¥428,864.58 was transferred out to Bank Cash Reserve on Dec 28; restarting requires ¥70,000 upfront trader margin.',
     },
   },
   'NEW-1776613360355:phase2': {

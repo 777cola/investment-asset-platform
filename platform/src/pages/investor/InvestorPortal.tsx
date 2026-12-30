@@ -121,12 +121,14 @@ export function InvestorPortal({
     return m;
   }, [products, profitRecords]);
 
-  // 拆解各运行策略的「当期在途 + 当期已落袋」与「前序阶段本金回撤 + 中途分红 + 全周期加总」
+  // 拆解各实盘策略（含已结清多阶段策略）的「当期在途 + 当期已落袋」与「前序阶段本金回撤 + 中途分红 + 全周期加总」
   const productBreakdownMap = useMemo(() => {
     const m = new Map<string, ProductStageBreakdown>();
     for (const p of products) {
       const pa = productAnalyticsMap.get(p.id);
-      if (!pa || pa.isClosed || pa.isWindingDown) continue;
+      if (!pa || p.category === 'cash' || p.excludeFromRiskTotal) continue;
+      if (pa.isWindingDown) continue;
+      if (pa.isClosed && p.phases.length < 2) continue;
       m.set(p.id, computeProductStageBreakdown(p, pa, profitRecords, commissionRecords, 1));
     }
     return m;
@@ -136,15 +138,25 @@ export function InvestorPortal({
   const investorBreakdownFor = (pos: {
     productId: string;
     costBasis: number;
+    totalSubscribedCost?: number;
   }): ProductStageBreakdown | null => {
     const prod = products.find((p) => p.id === pos.productId);
     const pa = productAnalyticsMap.get(pos.productId);
-    if (!prod || !pa || pa.isClosed || pa.isWindingDown) return null;
+    if (!prod || !pa || prod.category === 'cash' || prod.excludeFromRiskTotal) return null;
+    if (pa.isWindingDown) return null;
+    if (pa.isClosed && prod.phases.length < 2) return null;
     const isAgg = resolveInvestorRole(investor) === 'aggregate';
-    const ratio =
-      isAgg || pa.currentPhaseInvested <= 0
-        ? 1
-        : Math.min(1, pos.costBasis / pa.currentPhaseInvested);
+    let ratio = 1;
+    if (!isAgg) {
+      if (pa.currentPhaseInvested > 0) {
+        ratio = Math.min(1, pos.costBasis / pa.currentPhaseInvested);
+      } else if (pa.isClosed && prod.transition?.targetProductId && prod.transition.amount > 0) {
+        const tgtPos = analytics.positions.find(
+          (p) => p.productId === prod.transition?.targetProductId
+        );
+        ratio = tgtPos ? Math.min(1, tgtPos.costBasis / prod.transition.amount) : 1;
+      }
+    }
     if (Math.abs(ratio - 1) < 1e-4) {
       return productBreakdownMap.get(pos.productId) || null;
     }
@@ -298,11 +310,18 @@ export function InvestorPortal({
     [snapshotDate, analytics.latestUpdateDate].filter(Boolean).sort().at(-1) || snapshotDate;
   const isProtected = analytics.isPrincipalProtected && investor.fixedRate != null;
 
+  const cashPositions = useMemo(
+    () => (isDemo ? [] : analytics.activePositions.filter((pos) => pos.category === 'cash')),
+    [analytics.activePositions, isDemo]
+  );
+
   const runningPositions = useMemo(
     () =>
       isDemo
         ? analytics.activePositions
-        : analytics.activePositions.filter((pos) => pos.status !== 'winding_down'),
+        : analytics.activePositions.filter(
+            (pos) => pos.status !== 'winding_down' && pos.category !== 'cash'
+          ),
     [analytics.activePositions, isDemo]
   );
 
@@ -317,9 +336,37 @@ export function InvestorPortal({
     [analytics.activePositions, analytics.closedPositions, isDemo]
   );
 
+  const archivedRowMetrics = (pos: (typeof archivedPositions)[number]) => {
+    const prod = products.find((p) => p.id === pos.productId);
+    const isWinding = pos.status === 'winding_down';
+    const isMultiPhase = Boolean(prod && prod.phases.length >= 2);
+    const bd = isMultiPhase ? investorBreakdownFor(pos) : null;
+    const targetProd = prod?.transition?.targetProductId
+      ? products.find((p) => p.id === prod.transition?.targetProductId)
+      : null;
+    const targetPos = targetProd
+      ? analytics.positions.find((p) => p.productId === targetProd.id)
+      : null;
+    const origCost =
+      isMultiPhase && bd && bd.priorPeakPrincipal > 0
+        ? bd.priorPeakPrincipal
+        : pos.totalSubscribedCost;
+    const transferredOut =
+      isMultiPhase && prod?.transition
+        ? targetPos
+          ? targetPos.costBasis
+          : prod.transition.amount
+        : pos.totalRedeemedAmount;
+    const pnl = isWinding ? pos.totalPnl : pos.realizedPnl;
+    const ret = origCost > 0 ? pnl / origCost : isWinding ? pos.totalReturnRate : pos.returnRate;
+    const retainedProfit = bd?.allCycleRetained ?? 0;
+    return { prod, targetProd, isWinding, isMultiPhase, origCost, transferredOut, pnl, ret, retainedProfit };
+  };
+
   const chartablePositions = useMemo(
     () =>
       [...runningPositions, ...archivedPositions].filter((pos) => {
+        if (pos.category === 'cash') return false;
         const pa = productAnalyticsMap.get(pos.productId);
         return Boolean(pa && pa.navSeries.length > 0);
       }),
@@ -353,8 +400,8 @@ export function InvestorPortal({
     const stageCostBase = isAggregate ? stageCostTotal : runningCostTotal;
     const stageTotalRet = stageCostBase > 0 ? stageTotalPnl / stageCostBase : 0;
 
-    // 整理前序历史阶段结转记录（如中信期货阶段一/二：150万回落至43万，同时体现中途已落袋净分红 ¥206,664）
-    const priorPhaseBreakdowns = runningPositions
+    // 整理前序历史阶段结转记录（含已结清转现金备用的中信期货阶段一/二：150万回落至43万，同时体现中途已落袋净分红 ¥206,664）
+    const priorPhaseBreakdowns = [...runningPositions, ...archivedPositions]
       .map((pos) => ({ pos, bd: investorBreakdownFor(pos) }))
       .filter(
         (item): item is { pos: (typeof runningPositions)[number]; bd: ProductStageBreakdown } =>
@@ -751,6 +798,42 @@ export function InvestorPortal({
                 {t('noData')}
               </div>
             )}
+
+            {/* 银行现金备用金留存条（与风险策略明确分开，不计入风险波动） */}
+            {cashPositions.length > 0 && (
+              <div className="mt-3.5 flex flex-col gap-2">
+                {cashPositions.map((cpos) => (
+                  <div
+                    key={`ov-cash-${cpos.productId}`}
+                    className="kh-squircle flex flex-wrap items-center justify-between gap-2.5 rounded-[11px] border border-[var(--brand-border)] bg-[var(--brand-soft)]/50 px-4 py-3 text-xs"
+                  >
+                    <div className="flex flex-wrap items-center gap-2 min-w-0">
+                      <span className="h-2 w-2 rounded-full bg-[var(--brand)] shrink-0" />
+                      <span className="font-bold text-[var(--text-primary)]">
+                        {localizePlatformName(cpos.platform, lang)} ·{' '}
+                        {localizeProductName(cpos.productName, lang)}
+                      </span>
+                      <span className="kh-squircle rounded-[6px] bg-[var(--surface)] px-2 py-0.5 text-[0.68rem] font-semibold text-[var(--brand)]">
+                        {tr(lang, '现金备用 · 非风险仓位', '現金備用 · 非風險倉位', 'Cash Reserve · Non-Risk')}
+                      </span>
+                      <span className="text-[0.7rem] text-[var(--text-tertiary)]">
+                        {tr(
+                          lang,
+                          '12/28 由中信期货阶段三结清转入',
+                          '12/28 由中信期貨階段三結清轉入',
+                          'Transferred Dec 28 from CITIC Phase 3 settlement'
+                        )}
+                      </span>
+                    </div>
+                    <div className="num flex items-center gap-2 shrink-0">
+                      <strong className="text-sm font-extrabold text-[var(--text-primary)]">
+                        {fmtCurrency(cpos.marketValue)}
+                      </strong>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
 
           {/* 历史退出 / 封盘与前序阶段归档（与当期明确分开：招商银行基金 + 东方财富股票 + 中信前序阶段分红结转） */}
@@ -799,14 +882,9 @@ export function InvestorPortal({
                       </thead>
                       <tbody>
                         {archivedPositions.map((pos) => {
-                          const prod = products.find((p) => p.id === pos.productId);
                           const st = statusMeta(pos.status);
-                          const isWinding = pos.status === 'winding_down';
-                          const pnl = isWinding ? pos.totalPnl : pos.realizedPnl;
-                          const ret = isWinding ? pos.totalReturnRate : pos.returnRate;
-                          const targetProd = prod?.transition?.targetProductId
-                            ? products.find((p) => p.id === prod.transition?.targetProductId)
-                            : null;
+                          const { targetProd, origCost, transferredOut, pnl, ret, retainedProfit } =
+                            archivedRowMetrics(pos);
                           return (
                             <tr key={pos.productId}>
                               <td>
@@ -818,8 +896,11 @@ export function InvestorPortal({
                                   {tr(lang, '当期投入 ¥0', '當期投入 ¥0', 'Stage Cap ¥0')}
                                   {targetProd && (
                                     <span className="ml-1.5 text-[var(--brand)]">
-                                      · {tr(lang, '转投', '轉投', 'Rotated')} →{' '}
-                                      {localizeProductName(targetProd.name, lang)}
+                                      ·{' '}
+                                      {targetProd.category === 'cash'
+                                        ? tr(lang, '转入', '轉入', 'Moved to')
+                                        : tr(lang, '转投', '轉投', 'Rotated')}{' '}
+                                      → {localizeProductName(targetProd.name, lang)}
                                     </span>
                                   )}
                                 </div>
@@ -830,10 +911,10 @@ export function InvestorPortal({
                                 </span>
                               </td>
                               <td className="num text-right text-[var(--text-secondary)]">
-                                {fmtCurrency(pos.totalSubscribedCost)}
+                                {fmtCurrency(origCost)}
                               </td>
                               <td className="num text-right font-semibold text-[var(--brand)]">
-                                {fmtCurrency(pos.totalRedeemedAmount)}
+                                {fmtCurrency(transferredOut)}
                               </td>
                               <td className="num text-right text-[var(--text-primary)]">
                                 {fmtCurrency(pos.marketValue)}
@@ -852,6 +933,12 @@ export function InvestorPortal({
                                 >
                                   {fmtSignedPct(ret)}
                                 </div>
+                                {retainedProfit > 0 && (
+                                  <div className="text-[0.68rem] font-medium text-[var(--up)]">
+                                    {tr(lang, '另已落袋', '另已落袋', '+ Realized')} +
+                                    {fmtCurrencyCompact(retainedProfit, lang)}
+                                  </div>
+                                )}
                               </td>
                             </tr>
                           );
@@ -863,14 +950,9 @@ export function InvestorPortal({
                   {/* 移动端历史退出 / 尾仓归档卡片 */}
                   <div className="flex flex-col gap-2.5 md:hidden">
                     {archivedPositions.map((pos) => {
-                      const prod = products.find((p) => p.id === pos.productId);
                       const st = statusMeta(pos.status);
-                      const isWinding = pos.status === 'winding_down';
-                      const pnl = isWinding ? pos.totalPnl : pos.realizedPnl;
-                      const ret = isWinding ? pos.totalReturnRate : pos.returnRate;
-                      const targetProd = prod?.transition?.targetProductId
-                        ? products.find((p) => p.id === prod.transition?.targetProductId)
-                        : null;
+                      const { targetProd, origCost, transferredOut, pnl, ret, retainedProfit } =
+                        archivedRowMetrics(pos);
                       return (
                         <div key={`ov-mob-arch-${pos.productId}`} className="kh-subcard p-3.5 flex flex-col gap-2">
                           <div className="flex items-start justify-between gap-2">
@@ -886,8 +968,10 @@ export function InvestorPortal({
                               </div>
                               {targetProd && (
                                 <div className="mt-0.5 text-[0.68rem] text-[var(--brand)]">
-                                  {tr(lang, '转投', '轉投', 'Rotated')} →{' '}
-                                  {localizeProductName(targetProd.name, lang)}
+                                  {targetProd.category === 'cash'
+                                    ? tr(lang, '转入', '轉入', 'Moved to')
+                                    : tr(lang, '转投', '轉投', 'Rotated')}{' '}
+                                  → {localizeProductName(targetProd.name, lang)}
                                 </div>
                               )}
                             </div>
@@ -905,6 +989,12 @@ export function InvestorPortal({
                               >
                                 {fmtSignedPct(ret)}
                               </div>
+                              {retainedProfit > 0 && (
+                                <div className="text-[0.64rem] font-medium text-[var(--up)]">
+                                  {tr(lang, '另落袋', '另落袋', '+ Realized')} +
+                                  {fmtCurrencyCompact(retainedProfit, lang)}
+                                </div>
+                              )}
                             </div>
                           </div>
                           <div className="grid grid-cols-3 gap-2 border-t border-[var(--border-subtle)] pt-2 text-[0.68rem]">
@@ -913,13 +1003,13 @@ export function InvestorPortal({
                                 {tr(lang, '原投入', '原投入', 'Orig.')}
                               </div>
                               <div className="num mt-0.5 font-medium text-[var(--text-secondary)]">
-                                {fmtCurrencyCompact(pos.totalSubscribedCost, lang)}
+                                {fmtCurrencyCompact(origCost, lang)}
                               </div>
                             </div>
                             <div className="text-center">
                               <div className="text-[var(--text-tertiary)]">{t('transferredOutLabel')}</div>
                               <div className="num mt-0.5 font-semibold text-[var(--brand)]">
-                                {fmtCurrencyCompact(pos.totalRedeemedAmount, lang)}
+                                {fmtCurrencyCompact(transferredOut, lang)}
                               </div>
                             </div>
                             <div className="text-right">
@@ -1299,6 +1389,7 @@ export function InvestorPortal({
                   const stagePnl = stageDirectPnl + stageRetained;
                   const stageRet = stageCost > 0 ? stagePnl / stageCost : 0;
                   const tailVal = archivedPositions.reduce((sum, pos) => sum + pos.marketValue, 0);
+                  const cashVal = cashPositions.reduce((sum, pos) => sum + pos.marketValue, 0);
                   const breakdown = runningPositions
                     .map((pos) => {
                       const pa = productAnalyticsMap.get(pos.productId);
@@ -1393,14 +1484,17 @@ export function InvestorPortal({
                         </div>
                         <div className="p-5">
                           <div className="kh-label">
-                            {tr(lang, '历史遗留尾仓', '歷史遺留尾倉', 'Residual Legacy Tail')}
+                            {cashVal > 0
+                              ? tr(lang, '现金备用与尾仓', '現金備用與尾倉', 'Cash Reserve & Tail')
+                              : tr(lang, '历史遗留尾仓', '歷史遺留尾倉', 'Residual Legacy Tail')}
                           </div>
                           <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
-                            {fmtCurrencyCompact(tailVal, lang)}
+                            {fmtCurrencyCompact(cashVal + tailVal, lang)}
                           </div>
                           <div className="num mt-2 text-xs text-[var(--text-tertiary)]">
-                            {tr(lang, '含尾仓总估值', '含尾倉總估值', 'Total incl. tail')}{' '}
-                            {fmtCurrencyCompact(stageVal + tailVal, lang)}
+                            {cashVal > 0
+                              ? `${tr(lang, '现金备用', '現金備用', 'Cash')} ${fmtCurrencyCompact(cashVal, lang)}${tailVal > 0 ? ` + ${tr(lang, '尾仓', '尾倉', 'Tail')} ${fmtCurrencyCompact(tailVal, lang)}` : ''} · ${tr(lang, '总估值', '總估值', 'Total')} ${fmtCurrencyCompact(stageVal + cashVal + tailVal, lang)}`
+                              : `${tr(lang, '含尾仓总估值', '含尾倉總估值', 'Total incl. tail')} ${fmtCurrencyCompact(stageVal + tailVal, lang)}`}
                           </div>
                         </div>
                       </section>
@@ -1787,7 +1881,48 @@ export function InvestorPortal({
                 })}
               </div>
 
-              {/* 已清盘 / 近乎封盘历史策略归档表（招商银行基金 + 东方财富股票） */}
+              {/* 银行现金备用金留存（持仓明细页） */}
+              {cashPositions.length > 0 && (
+                <div className="mt-4 flex flex-col gap-2">
+                  {cashPositions.map((cpos) => (
+                    <button
+                      key={`pos-cash-${cpos.productId}`}
+                      type="button"
+                      onClick={() => setInspectProductId(cpos.productId)}
+                      className="kh-squircle flex w-full flex-wrap items-center justify-between gap-2.5 rounded-[11px] border border-[var(--brand-border)] bg-[var(--brand-soft)]/50 px-4 py-3 text-left text-xs transition-colors hover:bg-[var(--brand-soft)] cursor-pointer"
+                    >
+                      <div className="flex flex-wrap items-center gap-2 min-w-0">
+                        <span className="h-2 w-2 rounded-full bg-[var(--brand)] shrink-0" />
+                        <span className="font-bold text-[var(--text-primary)]">
+                          {localizePlatformName(cpos.platform, lang)} ·{' '}
+                          {localizeProductName(cpos.productName, lang)}
+                        </span>
+                        <span className="kh-squircle rounded-[6px] bg-[var(--surface)] px-2 py-0.5 text-[0.68rem] font-semibold text-[var(--brand)]">
+                          {tr(lang, '现金备用 · 非风险仓位', '現金備用 · 非風險倉位', 'Cash Reserve · Non-Risk')}
+                        </span>
+                        <span className="text-[0.7rem] text-[var(--text-tertiary)]">
+                          {tr(
+                            lang,
+                            '12/28 由中信期货阶段三结清转入，不计入风险策略波动',
+                            '12/28 由中信期貨階段三結清轉入，不計入風險策略波動',
+                            'Transferred Dec 28 from CITIC Phase 3 settlement'
+                          )}
+                        </span>
+                      </div>
+                      <div className="num flex items-center gap-2 shrink-0">
+                        <span className="text-[0.7rem] text-[var(--text-tertiary)]">
+                          {cpos.latestValueDate || '-'}
+                        </span>
+                        <strong className="text-sm font-extrabold text-[var(--text-primary)]">
+                          {fmtCurrency(cpos.marketValue)}
+                        </strong>
+                      </div>
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              {/* 已清盘 / 近乎封盘历史策略归档表（中信期货 + 招商银行基金 + 东方财富股票） */}
               {archivedPositions.length > 0 && (
                 <div className="mt-5 border-t border-[var(--border-subtle)] pt-4">
                   <div className="mb-2.5 flex flex-wrap items-baseline justify-between gap-2">
@@ -1815,14 +1950,9 @@ export function InvestorPortal({
                       </thead>
                       <tbody>
                         {archivedPositions.map((pos) => {
-                          const prod = products.find((p) => p.id === pos.productId);
                           const st = statusMeta(pos.status);
-                          const isWinding = pos.status === 'winding_down';
-                          const pnl = isWinding ? pos.totalPnl : pos.realizedPnl;
-                          const ret = isWinding ? pos.totalReturnRate : pos.returnRate;
-                          const targetProd = prod?.transition?.targetProductId
-                            ? products.find((p) => p.id === prod.transition?.targetProductId)
-                            : null;
+                          const { prod, targetProd, origCost, transferredOut, pnl, ret, retainedProfit } =
+                            archivedRowMetrics(pos);
                           return (
                             <tr
                               key={pos.productId}
@@ -1846,10 +1976,10 @@ export function InvestorPortal({
                                 {prod?.closedAt || pos.latestValueDate || '-'}
                               </td>
                               <td className="num text-right text-[var(--text-secondary)]">
-                                {fmtCurrency(pos.totalSubscribedCost)}
+                                {fmtCurrency(origCost)}
                               </td>
                               <td className="num text-right font-semibold text-[var(--brand)]">
-                                {fmtCurrency(pos.totalRedeemedAmount)}
+                                {fmtCurrency(transferredOut)}
                               </td>
                               <td className="num text-right text-[var(--text-primary)]">
                                 {fmtCurrency(pos.marketValue)}
@@ -1858,8 +1988,16 @@ export function InvestorPortal({
                                 className="num text-right font-bold"
                                 style={{ color: pnl >= 0 ? 'var(--up)' : 'var(--down)' }}
                               >
-                                {pnl >= 0 ? '+' : ''}
-                                {fmtCurrency(pnl)}
+                                <div>
+                                  {pnl >= 0 ? '+' : ''}
+                                  {fmtCurrency(pnl)}
+                                </div>
+                                {retainedProfit > 0 && (
+                                  <div className="text-[0.66rem] font-medium text-[var(--up)]">
+                                    {tr(lang, '另落袋', '另落袋', '+ Realized')} +
+                                    {fmtCurrencyCompact(retainedProfit, lang)}
+                                  </div>
+                                )}
                               </td>
                               <td
                                 className="num text-right font-bold"
@@ -1882,14 +2020,9 @@ export function InvestorPortal({
                   {/* 移动端已清盘 / 尾仓归档卡片 */}
                   <div className="flex flex-col gap-2.5 md:hidden">
                     {archivedPositions.map((pos) => {
-                      const prod = products.find((p) => p.id === pos.productId);
                       const st = statusMeta(pos.status);
-                      const isWinding = pos.status === 'winding_down';
-                      const pnl = isWinding ? pos.totalPnl : pos.realizedPnl;
-                      const ret = isWinding ? pos.totalReturnRate : pos.returnRate;
-                      const targetProd = prod?.transition?.targetProductId
-                        ? products.find((p) => p.id === prod.transition?.targetProductId)
-                        : null;
+                      const { prod, targetProd, origCost, transferredOut, pnl, ret, retainedProfit } =
+                        archivedRowMetrics(pos);
                       return (
                         <button
                           key={`pos-mob-arch-${pos.productId}`}
@@ -1926,19 +2059,25 @@ export function InvestorPortal({
                               >
                                 {fmtSignedPct(ret)}
                               </div>
+                              {retainedProfit > 0 && (
+                                <div className="text-[0.64rem] font-medium text-[var(--up)]">
+                                  {tr(lang, '另落袋', '另落袋', '+ Realized')} +
+                                  {fmtCurrencyCompact(retainedProfit, lang)}
+                                </div>
+                              )}
                             </div>
                           </div>
                           <div className="grid grid-cols-3 gap-2 border-t border-[var(--border-subtle)] pt-2 text-[0.68rem]">
                             <div>
                               <div className="text-[var(--text-tertiary)]">{t('costBasis')}</div>
                               <div className="num mt-0.5 font-medium text-[var(--text-secondary)]">
-                                {fmtCurrencyCompact(pos.totalSubscribedCost, lang)}
+                                {fmtCurrencyCompact(origCost, lang)}
                               </div>
                             </div>
                             <div className="text-center">
                               <div className="text-[var(--text-tertiary)]">{t('transferredOutLabel')}</div>
                               <div className="num mt-0.5 font-semibold text-[var(--brand)]">
-                                {fmtCurrencyCompact(pos.totalRedeemedAmount, lang)}
+                                {fmtCurrencyCompact(transferredOut, lang)}
                               </div>
                             </div>
                             <div className="text-right">
@@ -2803,22 +2942,27 @@ export function InvestorPortal({
             </tr>
           </thead>
           <tbody>
-            {analytics.positions.map((p) => (
-              <tr key={p.productId}>
-                <td>
-                  {p.platform ? `${p.platform} · ` : ''}
-                  {p.productName}
-                </td>
-                <td>{statusMeta(p.status).label}</td>
-                <td className="num text-right">{fmtShares(p.shares)}</td>
-                <td className="num text-right">{fmtNav(p.latestUnitNav)}</td>
-                <td className="num text-right">
-                  {fmtCurrency(p.isClosed ? p.totalSubscribedCost : p.costBasis)}
-                </td>
-                <td className="num text-right">{fmtCurrency(p.marketValue)}</td>
-                <td className="num text-right">{fmtSignedPct(p.returnRate)}</td>
-              </tr>
-            ))}
+            {analytics.positions.map((p) => {
+              const arch = p.isClosed ? archivedRowMetrics(p) : null;
+              return (
+                <tr key={p.productId}>
+                  <td>
+                    {p.platform ? `${localizePlatformName(p.platform, lang)} · ` : ''}
+                    {localizeProductName(p.productName, lang)}
+                  </td>
+                  <td>{statusMeta(p.status).label}</td>
+                  <td className="num text-right">{fmtShares(p.shares)}</td>
+                  <td className="num text-right">{fmtNav(p.latestUnitNav)}</td>
+                  <td className="num text-right">
+                    {fmtCurrency(arch ? arch.origCost : p.costBasis)}
+                  </td>
+                  <td className="num text-right">{fmtCurrency(p.marketValue)}</td>
+                  <td className="num text-right">
+                    {fmtSignedPct(arch ? arch.ret : p.returnRate)}
+                  </td>
+                </tr>
+              );
+            })}
           </tbody>
         </table>
 

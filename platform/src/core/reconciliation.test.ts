@@ -203,15 +203,21 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
       expect(Number.isFinite(r.v2SegmentedInterest)).toBe(true);
     }
 
-    // 校验中信期货大宗商品已合并至原 NEW-1776613360355 且无重复产品，三阶段复权净值均与 Excel 精确一致
+    // 校验中信期货大宗商品已合并至原 NEW-1776613360355，12/28 结清转出 ¥428,864.58 至银行现金备用金，三阶段复权净值仍精确不变
     expect(v2.products.find((p) => p.id === 'P-CITIC-COMMODITY')).toBeUndefined();
     const citic = v2.products.find((p) => p.id === 'NEW-1776613360355');
     expect(citic).toBeDefined();
     if (citic) {
+      expect(citic.status).toBe('closed');
+      expect(citic.closedAt).toBe('2026-12-28');
+      expect(citic.transition?.targetProductId).toBe('P-CASH-RESERVE');
+      expect(citic.transition?.amount).toBeCloseTo(428864.58, 2);
       expect(citic.phases).toHaveLength(3);
       const ca = computeProductAnalytics(citic, v2.profitRecords);
-      // 含操盘手保本补款 +30,000（398,864.58 -> 428,864.58）
-      expect(ca.latestValue).toBeCloseTo(428864.58, 2);
+      // 12/28 结清转出至银行现金备用金后账户现值归零，12/25 结清前含操盘手保本补款 +30,000 为 428,864.58
+      expect(ca.isClosed).toBe(true);
+      expect(ca.latestValue).toBeCloseTo(0, 2);
+      expect(citic.valueHistory.find((pt) => pt.date === '2026-12-25')?.value).toBeCloseTo(428864.58, 2);
 
       // 阶段一：2026-03-10 -> 2026-03-27 = 1.3779
       const p1Start = ca.navSeries.find((pt) => pt.date === '2026-03-10')!;
@@ -223,7 +229,7 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
       const p2End = ca.navSeries.find((pt) => pt.date === '2026-10-28')!;
       expect(p2End.unitNav / p2Start.unitNav).toBeCloseTo(0.297, 3);
 
-      // 阶段三：12/14 停运点 1.0010，12/25 计入保本补款 +30,000 后净值 1.0763
+      // 阶段三：12/14 停运点 1.0010，12/25 计入保本补款 +30,000 及 12/28 结清转出后复权净值保持 1.0763（零假亏损）
       const p3Start = ca.navSeries.find((pt) => pt.date === '2026-11-11')!;
       const p3Pause = ca.navSeries.find((pt) => pt.date === '2026-12-14')!;
       const p3End = ca.navSeries.at(-1)!;
@@ -254,12 +260,25 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
       expect(phAll.managerCommission).toBe(115000);
       expect(phAll.ownerRetained).toBe(266664);
 
-      // 校验中信期货当前阶段（阶段三）最大回撤为 -30.73%，而非全周期 -76.48%
+      // 校验中信期货阶段三最大回撤仍为 -30.73%，而非全周期 -76.48%
       expect(ca.currentPhase?.id).toBe('phase3');
       expect(ca.currentPhaseMaxDrawdown).toBeCloseTo(0.3073, 3);
       expect(ca.displayMaxDrawdown).toBeCloseTo(0.3073, 3);
 
       expect(v2.benchmarks.citicComposite.length).toBeGreaterThanOrEqual(189);
+    }
+
+    // 校验银行账户 · 现金备用金（P-CASH-RESERVE）完整承接中信阶段三转出的 ¥428,864.58 且不计入风险策略总盘
+    const cashReserve = v2.products.find((p) => p.id === 'P-CASH-RESERVE');
+    expect(cashReserve).toBeDefined();
+    if (cashReserve) {
+      expect(cashReserve.category).toBe('cash');
+      expect(cashReserve.excludeFromRiskTotal).toBe(true);
+      expect(cashReserve.status).toBe('active');
+      const cashA = computeProductAnalytics(cashReserve, v2.profitRecords);
+      expect(cashA.latestValue).toBeCloseTo(428864.58, 2);
+      expect(cashA.latestUnitNav).toBeCloseTo(1.0, 6);
+      expect(cashA.totalPnl).toBeCloseTo(0, 2);
     }
 
     // 校验中泰期货宽基：既保留 2026-12-25 历史节点精确一致（0.3406 / 0.9176 / +12.92%），又支持每日增量新交易日动态对账
@@ -342,34 +361,35 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
       expect(emA.navSeries[0].displayNav).toBeCloseTo(1.0, 4);
     }
 
-    // 校验已移除旧版 100 万现金占位项，总管理资产严格等于在途实盘策略最新市值之和
-    const citicLatestVal = citic ? computeProductAnalytics(citic, v2.profitRecords).latestValue : 0;
+    // 校验已移除旧版 100 万现金占位项，总管理资产 = 风险盘（中泰 + 东财尾仓）+ 银行现金备用金（428,864.58）严格守恒
     const ztLatestVal = zt ? computeProductAnalytics(zt, v2.profitRecords).latestValue : 0;
     expect(v2.products.find((p) => p.id === 'NEW-1776708153737')).toBeUndefined();
-    expect(summary.cashReserveValue).toBe(0);
-    expect(summary.totalAum).toBeCloseTo(summary.totalRiskValue, 2);
-    expect(summary.totalAum).toBeCloseTo(ztLatestVal + 40000 + citicLatestVal, 2);
+    expect(summary.cashReserveValue).toBeCloseTo(428864.58, 2);
+    expect(summary.totalRiskValue).toBeCloseTo(ztLatestVal + 40000, 2);
+    expect(summary.totalAum).toBeCloseTo(summary.totalRiskValue + summary.cashReserveValue, 2);
+    expect(summary.totalAum).toBeCloseTo(ztLatestVal + 40000 + 428864.58, 2);
     expect(summary.totalExtractedProfit).toBe(381664);
     expect(summary.totalCommissionPaid).toBe(115000);
 
-    // 校验平台总览不重复计算已清盘基金、正确汇总 4 位资金出资人与保本负债
-    expect(summary.closedProductCount).toBe(1);
-    expect(summary.closedRealizedPnl).toBe(-79000);
+    // 校验平台总览不重复计算已清盘产品（招商银行基金 + 中信期货）、正确汇总 4 位资金出资人与保本负债
+    expect(summary.closedProductCount).toBe(2);
+    expect(summary.closedRealizedPnl).toBeCloseTo(-79000 - 745228.48, 2);
     expect(summary.protectedPrincipalTotal).toBe(2_150_000);
     expect(summary.managerOwnPrincipal).toBe(350_000);
     expect(summary.totalContributorPrincipal).toBe(2_500_000);
     expect(summary.investorLiabilities).toHaveLength(4);
 
-    // 校验当前运行阶段与历史累计严格分层：中信阶段三 427,213.98 + 中泰第二阶段 843,001 = 1,270,214.98；股票当期投入 = 0
-    expect(summary.currentStage.items).toHaveLength(2);
-    expect(summary.currentStage.totalInvested).toBeCloseTo(427213.98 + 843001, 2);
-    expect(summary.currentStage.totalValuation).toBeCloseTo(citicLatestVal + ztLatestVal, 2);
-    expect(summary.currentStage.totalRetainedProfit).toBe(60000);
+    // 校验当前运行阶段与历史累计严格分层：中泰第二阶段 843,001 为唯一在途主力风险策略，中信已转现金备用金，股票当期投入 = 0
+    expect(summary.currentStage.items).toHaveLength(1);
+    expect(summary.currentStage.items[0].productId).toBe('P-ZHONGTAI-INDEX');
+    expect(summary.currentStage.totalInvested).toBeCloseTo(843001, 2);
+    expect(summary.currentStage.totalValuation).toBeCloseTo(ztLatestVal, 2);
+    expect(summary.currentStage.totalRetainedProfit).toBe(0);
     expect(summary.currentStage.legacyTailValue).toBe(40000);
     const emCheck = v2.products.find((p) => p.id === 'NEW-1776613390872')!;
     expect(computeProductAnalytics(emCheck, v2.profitRecords).currentPhaseInvested).toBe(0);
 
-    // 校验 007 总览与 003 爸爸（保本 5%）的换仓份额守恒、零虚增未分配资金、以及固息时间轴
+    // 校验 007 总览与 002 妈妈的换仓与转现金备用金份额守恒、零虚增未分配资金
     const masterInv = v2.investors.find((i) => i.id === '007')!;
     const masterA = computeInvestorAnalytics(
       masterInv,
@@ -380,12 +400,13 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     );
     expect(masterA.unallocatedCash).toBeCloseTo(0, 1);
     expect(masterA.closedPositions.find((p) => p.productId === 'NEW-1776613419305')?.realizedPnl).toBeCloseTo(-79000, 1);
+    expect(masterA.closedPositions.find((p) => p.productId === 'NEW-1776613360355')?.marketValue).toBeCloseTo(0, 1);
+    expect(masterA.activePositions.find((p) => p.productId === 'P-CASH-RESERVE')?.costBasis).toBeCloseTo(428864.58, 1);
+    expect(masterA.activePositions.find((p) => p.productId === 'P-CASH-RESERVE')?.marketValue).toBeCloseTo(428864.58, 1);
     expect(masterA.activePositions.find((p) => p.productId === 'NEW-1776613390872')?.marketValue).toBeCloseTo(40000, 1);
     expect(masterA.activePositions.find((p) => p.productId === 'P-ZHONGTAI-INDEX')?.costBasis).toBeCloseTo(781000, 1);
-    expect(masterA.activePositions.find((p) => p.productId === 'NEW-1776613360355')?.costBasis).toBeCloseTo(427213.98, 1);
-    expect(masterA.activePositions.find((p) => p.productId === 'NEW-1776613360355')?.marketValue).toBeCloseTo(428864.58, 1);
 
-    // 校验 002 妈妈：175 万 = 150 万中信期货（全额阶段三 427,213.98 成本 / 428,864.58 估值）+ 12.5 万基金 + 12.5 万股票（转投 195,250 至中泰期货，东财留尾仓 10,000）
+    // 校验 002 妈妈：175 万 = 150 万中信期货（阶段三结清转入银行现金备用金 428,864.58）+ 12.5 万基金 + 12.5 万股票（转投 195,250 至中泰期货，东财留尾仓 10,000）
     const momInv = v2.investors.find((i) => i.id === '002')!;
     const momA = computeInvestorAnalytics(
       momInv,
@@ -395,8 +416,9 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
       v2.snapshotDate
     );
     expect(momA.unallocatedCash).toBeCloseTo(0, 1);
-    expect(momA.activePositions.find((p) => p.productId === 'NEW-1776613360355')?.costBasis).toBeCloseTo(427213.98, 1);
-    expect(momA.activePositions.find((p) => p.productId === 'NEW-1776613360355')?.marketValue).toBeCloseTo(428864.58, 1);
+    expect(momA.closedPositions.find((p) => p.productId === 'NEW-1776613360355')?.marketValue).toBeCloseTo(0, 1);
+    expect(momA.activePositions.find((p) => p.productId === 'P-CASH-RESERVE')?.costBasis).toBeCloseTo(428864.58, 1);
+    expect(momA.activePositions.find((p) => p.productId === 'P-CASH-RESERVE')?.marketValue).toBeCloseTo(428864.58, 1);
     expect(momA.activePositions.find((p) => p.productId === 'P-ZHONGTAI-INDEX')?.costBasis).toBeCloseTo(195250, 1);
     expect(momA.activePositions.find((p) => p.productId === 'NEW-1776613390872')?.marketValue).toBeCloseTo(10000, 1);
     expect(momA.closedPositions.find((p) => p.productId === 'NEW-1776613419305')?.totalSubscribedCost).toBeCloseTo(125000, 1);
@@ -463,10 +485,11 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     );
     expect(adminHtml).toContain('策略换仓与资金流转脉络');
     expect(adminHtml).toContain('资金来源与保本兑付结构');
+    expect(adminHtml).toContain('银行账户 · 现金备用金');
+    expect(adminHtml).toContain('现金备用 · 非风险仓位');
     expect(adminHtml).toContain('已清盘');
     expect(adminHtml).toContain('近乎封盘 · 尾仓');
     expect(adminHtml).toContain(ztLatestDdStr);
-    expect(adminHtml).toContain('-30.73%');
     // 校验在策略归档区中，东方财富股票位于招商银行基金下方
     const archiveStart = adminHtml.indexOf('已清盘 / 近乎封盘历史策略归档');
     expect(archiveStart).toBeGreaterThan(-1);
@@ -545,14 +568,14 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
           expect(journeyIdx).toBeGreaterThan(fiIdx);
           expect(discIdx).toBeGreaterThan(journeyIdx);
           if (inv.id === '002') {
-            // 校验 002 妈妈中信阶段三双分支展示（上分支：成本 427,214 -> 估值 428,865；下分支：当期落袋 +60,000；淡色加总 488,865 / +61,651 / +14.43%）
+            // 校验 002 妈妈中信阶段三结清转入银行现金备用金（427,214 -> 428,865 + 阶段三落袋 +60,000 = +61,651 / +14.43%）
             // 以及前序阶段 150 万 -> 42.72 万的中途净分红 +206,664 与全周期总回流 695,529
             expect(html).toContain('账户在途');
-            expect(html).toContain('当期已落袋');
+            expect(html).toContain('银行账户 · 现金备用金');
+            expect(html).toContain('阶段三 · 43 万保本结清 → 转现金备用');
             expect(html).toContain('¥427,214');
             expect(html).toContain('¥428,865');
             expect(html).toContain('+¥60,000');
-            expect(html).toContain('¥488,865');
             expect(html).toContain('+¥61,651');
             expect(html).toContain('+14.43%');
             expect(html).toContain('中途分红');
@@ -562,7 +585,7 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
             expect(html).toContain('-¥804,471');
             expect(html).toContain('¥1,750,000');
             expect(html).toContain('¥266,664');
-            // 校验单位净值对比已移除「组合整体净值」，保留全部 4 条独立产品曲线
+            // 校验单位净值对比已移除「组合整体净值」，保留全部 4 条独立风险策略曲线
             expect(html).not.toContain('组合整体净值');
             expect(html).toContain('中泰期货 · 宽基期货');
             expect(html).toContain('中信期货 · 大宗商品期货');
@@ -648,7 +671,7 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     );
     expect(hantMomOverview).toContain('實際資金運作去向與當前留存全覽');
     expect(hantMomOverview).toContain('帳戶在途');
-    expect(hantMomOverview).toContain('當期已落袋');
+    expect(hantMomOverview).toContain('銀行帳戶 · 現金備用金');
     expect(hantMomOverview).toContain('匯出投資日報 PDF');
     expect(hantMomOverview).not.toContain('開發中');
 

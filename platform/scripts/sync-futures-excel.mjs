@@ -726,6 +726,30 @@ function main() {
     const todoFiles = files.filter((f) => f.date > maxExistingDate);
     if (todoFiles.length === 0) continue;
 
+    // 已清盘转入现金备用金的期货账户（如中信期货 12/28 结清转出至银行现金备用金）：
+    // 若后续日报仍为空户尘埃余额（权益 < ¥1,000 且无新入金），静默跳过不追加 0/10.58 噪音；
+    // 一旦检测到新阶段重新入金（入金 >= ¥1,000 或权益 >= ¥1,000），立即发出告警提示开启新阶段。
+    if (prod.status === 'closed') {
+      let reactivatedReport = null;
+      for (const item of todoFiles) {
+        const rep = parseCfmmcDailyReport(item.fullPath, item.date, false);
+        if (rep.equity >= 1_000 || rep.cashFlow >= 1_000) {
+          reactivatedReport = rep;
+          break;
+        }
+      }
+      if (reactivatedReport) {
+        const msg = `${cfg.label}（当前已清盘归档）于 ${reactivatedReport.date} 检测到新资金入场（权益 ¥${reactivatedReport.equity.toFixed(2)}，存取 ${reactivatedReport.cashFlow.toFixed(2)}），请确认是否启用新阶段并恢复为 active 状态`;
+        warnings.push(msg);
+        console.warn(`[sync:futures] [WARN] ${msg}`);
+      } else {
+        console.log(
+          `[sync:futures] ${cfg.label} 已清盘转出，跳过 ${todoFiles.length} 份空户日报（最新 ${todoFiles.at(-1).date}）`
+        );
+      }
+      continue;
+    }
+
     // 读取前一交易日结算日报，精确校准杠杆基数（中泰）与账外补款差额（中信）
     const prevReportFile = [...files].reverse().find((f) => f.date <= maxExistingDate);
     const prevReport = prevReportFile
@@ -840,6 +864,23 @@ function main() {
     .sort();
   data.snapshotDate = candidateDates.at(-1) || prevSnapshotDate;
 
+  // 银行现金备用金日期同步：若全盘基准日推进且备用金处于活跃留存态，平值延展最新日期点位，保持展示口径一致
+  let cashExtended = false;
+  if (data.snapshotDate) {
+    for (const p of data.products || []) {
+      if ((p.category === 'cash' || p.excludeFromRiskTotal) && p.status === 'active' && !p.demo) {
+        const vh = Array.isArray(p.valueHistory) ? [...p.valueHistory] : [];
+        vh.sort((a, b) => a.date.localeCompare(b.date));
+        const lastPt = vh.at(-1);
+        if (lastPt && data.snapshotDate > lastPt.date) {
+          vh.push({ date: data.snapshotDate, value: lastPt.value });
+          p.valueHistory = vh;
+          cashExtended = true;
+        }
+      }
+    }
+  }
+
   if (data.snapshotDate && data.snapshotDate !== prevSnapshotDate && Array.isArray(data.investors)) {
     for (const inv of data.investors) {
       if (inv && !inv.demo && (!inv.lastReview || data.snapshotDate > inv.lastReview)) {
@@ -852,7 +893,7 @@ function main() {
     (results['NEW-1776613360355']?.addedValueDays || 0) +
     (results['P-ZHONGTAI-INDEX']?.addedValueDays || 0);
 
-  if (!dryRun && (totalAddedDays > 0 || data.snapshotDate !== prevSnapshotDate)) {
+  if (!dryRun && (totalAddedDays > 0 || cashExtended || data.snapshotDate !== prevSnapshotDate)) {
     fs.writeFileSync(latestPath, JSON.stringify(data, null, 2), 'utf-8');
   }
 

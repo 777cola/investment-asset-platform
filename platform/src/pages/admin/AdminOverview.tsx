@@ -62,6 +62,14 @@ export function AdminOverview({
     [data.products]
   );
 
+  const cashProducts = useMemo(
+    () =>
+      visibleRealProducts(data.products).filter(
+        (p) => (p.excludeFromRiskTotal || p.category === 'cash') && p.status !== 'closed'
+      ),
+    [data.products]
+  );
+
   const productStats = useMemo(
     () =>
       riskProducts.map((p) => ({
@@ -71,13 +79,22 @@ export function AdminOverview({
     [riskProducts, data.profitRecords]
   );
 
+  const cashProductStats = useMemo(
+    () =>
+      cashProducts.map((p) => ({
+        product: p,
+        analytics: computeProductAnalytics(p, data.profitRecords),
+      })),
+    [cashProducts, data.profitRecords]
+  );
+
   // 当前新阶段在途主力策略（不含已清盘基金与近乎封盘的东方财富股票）
   const runningProductStats = useMemo(
     () => productStats.filter((s) => !s.analytics.isClosed && !s.analytics.isWindingDown),
     [productStats]
   );
 
-  // 历史退出与封盘归档（招商银行基金在前，东方财富股票在后）
+  // 历史退出与封盘归档（已清盘策略在前，东方财富股票在后）
   const archivedProductStats = useMemo(
     () => [
       ...productStats.filter((s) => s.analytics.isClosed),
@@ -86,10 +103,14 @@ export function AdminOverview({
     [productStats]
   );
 
-  // 资产配置分布保留全部有市值的账户（含东方财富遗留尾仓 ¥4万），确保与总资产一致
+  // 资产配置分布保留全部有市值的账户（含银行现金备用金与东方财富遗留尾仓），确保与总管理资产一致
   const nonZeroMarketStats = useMemo(
-    () => productStats.filter((s) => !s.analytics.isClosed && s.analytics.latestValue > 0),
-    [productStats]
+    () =>
+      [
+        ...productStats.filter((s) => !s.analytics.isClosed && s.analytics.latestValue > 0),
+        ...cashProductStats.filter((s) => s.analytics.latestValue > 0),
+      ].sort((a, b) => b.analytics.latestValue - a.analytics.latestValue),
+    [productStats, cashProductStats]
   );
 
   const stageItemMap = useMemo(
@@ -99,7 +120,7 @@ export function AdminOverview({
 
   const stageBreakdownMap = useMemo(() => {
     const m = new Map<string, ProductStageBreakdown>();
-    for (const { product, analytics } of runningProductStats) {
+    for (const { product, analytics } of productStats) {
       m.set(
         product.id,
         computeProductStageBreakdown(
@@ -112,11 +133,11 @@ export function AdminOverview({
       );
     }
     return m;
-  }, [runningProductStats, data.profitRecords, data.commissionRecords]);
+  }, [productStats, data.profitRecords, data.commissionRecords]);
 
   const priorPhaseItems = useMemo(
     () =>
-      runningProductStats
+      productStats
         .map(({ product, analytics }) => ({
           product,
           analytics,
@@ -126,12 +147,12 @@ export function AdminOverview({
           (
             item
           ): item is {
-            product: (typeof runningProductStats)[number]['product'];
-            analytics: (typeof runningProductStats)[number]['analytics'];
+            product: (typeof productStats)[number]['product'];
+            analytics: (typeof productStats)[number]['analytics'];
             bd: ProductStageBreakdown;
           } => Boolean(item.bd && item.bd.hasPriorPhaseHistory)
         ),
-    [runningProductStats, stageBreakdownMap]
+    [productStats, stageBreakdownMap]
   );
 
   const orderedChartStats = useMemo(
@@ -403,7 +424,9 @@ export function AdminOverview({
               <div className="p-5">
                 <div className="kh-label">
                   {t('totalAum')}
-                  {tr(lang, '（含历史尾仓）', '（含歷史尾倉）', ' (Incl. Residual Tail)')}
+                  {summary.cashReserveValue > 0
+                    ? tr(lang, '（含现金备用与尾仓）', '（含現金備用與尾倉）', ' (Incl. Cash & Tail)')
+                    : tr(lang, '（含历史尾仓）', '（含歷史尾倉）', ' (Incl. Residual Tail)')}
                 </div>
                 <div className="num mt-2 text-[1.65rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
                   {fmtCurrencyCompact(summary.totalAum, lang)}
@@ -411,6 +434,9 @@ export function AdminOverview({
                 <div className="num mt-2 text-[0.72rem] text-[var(--text-tertiary)]">
                   {tr(lang, '当期主力', '當期主力', 'Core Stage')}{' '}
                   {fmtCurrencyCompact(currentStage.totalValuation, lang)}
+                  {summary.cashReserveValue > 0
+                    ? ` + ${tr(lang, '现金备用', '現金備用', 'Cash')} ${fmtCurrencyCompact(summary.cashReserveValue, lang)}`
+                    : ''}
                   {currentStage.legacyTailValue > 0
                     ? ` + ${tr(lang, '股票尾仓', '股票尾倉', 'Equity Tail')} ${fmtCurrencyCompact(currentStage.legacyTailValue, lang)}`
                     : ''}
@@ -792,6 +818,48 @@ export function AdminOverview({
                   </div>
                 </div>
               </div>
+
+              {/* 银行现金备用金留存条（与风险策略明确分列，不计入风险盈亏与回撤） */}
+              {cashProductStats.length > 0 && (
+                <div className="mt-4 flex flex-col gap-2">
+                  {cashProductStats.map(({ product, analytics }) => (
+                    <div
+                      key={`admin-cash-${product.id}`}
+                      onClick={() => onInspectProduct?.(product.id)}
+                      className={`kh-squircle flex flex-wrap items-center justify-between gap-3 rounded-[11px] border border-[var(--brand-border)] bg-[var(--brand-soft)]/50 px-4 py-3 text-xs transition-colors ${
+                        onInspectProduct ? 'cursor-pointer hover:bg-[var(--brand-soft)]' : ''
+                      }`}
+                    >
+                      <div className="flex flex-wrap items-center gap-2.5 min-w-0">
+                        <span className="h-2 w-2 rounded-full bg-[var(--brand)] shrink-0" />
+                        <span className="font-bold text-[var(--text-primary)]">
+                          {localizePlatformName(product.platform, lang)} ·{' '}
+                          {localizeProductName(product.name, lang)}
+                        </span>
+                        <span className="kh-squircle rounded-[6px] bg-[var(--surface)] px-2 py-0.5 text-[0.68rem] font-semibold text-[var(--brand)]">
+                          {tr(lang, '现金备用 · 非风险仓位', '現金備用 · 非風險倉位', 'Cash Reserve · Non-Risk')}
+                        </span>
+                        <span className="text-[0.72rem] text-[var(--text-tertiary)]">
+                          {tr(
+                            lang,
+                            '12/28 由中信期货阶段三结清转入（含银期转出 ¥39.89万与 3万保本补款）',
+                            '12/28 由中信期貨階段三結清轉入（含銀期轉出 ¥39.89萬與 3萬保本補款）',
+                            'Transferred Dec 28 from CITIC Futures Phase 3 settlement (incl. ¥30K guarantee top-up)'
+                          )}
+                        </span>
+                      </div>
+                      <div className="num flex items-center gap-3 shrink-0">
+                        <span className="text-[0.7rem] text-[var(--text-tertiary)]">
+                          {analytics.latestValueDate || '-'}
+                        </span>
+                        <strong className="text-sm font-extrabold text-[var(--text-primary)]">
+                          {fmtCurrency(analytics.latestValue)}
+                        </strong>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )}
             </section>
 
             {/* 各产品净值走势（默认聚焦在当前运行阶段） */}
@@ -1106,7 +1174,7 @@ export function AdminOverview({
                 <div className="num mt-2 text-[0.72rem] text-[var(--text-tertiary)]">
                   {tr(lang, '跨阶段净投入', '跨階段淨投入', 'All-Stage Net')}{' '}
                   {fmtCurrencyCompact(summary.totalRiskInvested, lang)} ·{' '}
-                  {tr(lang, '招行清盘', '招行清盤', 'CMB Liq.')}{' '}
+                  {tr(lang, '已清盘实现', '已清盤實現', 'Closed Realized')}{' '}
                   {fmtCurrencyCompact(summary.closedRealizedPnl, lang)}
                 </div>
               </div>
@@ -1220,8 +1288,19 @@ export function AdminOverview({
                                 color: analytics.totalPnl >= 0 ? 'var(--up)' : 'var(--down)',
                               }}
                             >
-                              {analytics.totalPnl >= 0 ? '+' : ''}
-                              {fmtCurrency(analytics.totalPnl)} ({fmtSignedPct(analytics.simpleReturn)})
+                              <div>
+                                {analytics.totalPnl >= 0 ? '+' : ''}
+                                {fmtCurrency(analytics.totalPnl)} ({fmtSignedPct(analytics.simpleReturn)})
+                              </div>
+                              {(stageBreakdownMap.get(product.id)?.allCycleRetained ?? 0) > 0 && (
+                                <div className="text-[0.68rem] font-medium text-[var(--up)]">
+                                  {tr(lang, '另已落袋净分红', '另已落袋淨分紅', '+ Net Realized')} +
+                                  {fmtCurrencyCompact(
+                                    stageBreakdownMap.get(product.id)!.allCycleRetained,
+                                    lang
+                                  )}
+                                </div>
+                              )}
                             </td>
                             <td className="text-xs font-medium text-[var(--brand)]">
                               {targetProd

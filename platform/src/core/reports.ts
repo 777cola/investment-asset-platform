@@ -506,7 +506,9 @@ export function buildDailyReportModel(
       const platform = localizePlatformName(p.platform, lang);
 
       let eventTag = tr(lang, '运行中', '運行中', 'Active');
-      if (p.status === 'winding_down') {
+      if (p.category === 'cash' || p.excludeFromRiskTotal) {
+        eventTag = tr(lang, '现金备用', '現金備用', 'Cash Reserve');
+      } else if (p.status === 'winding_down') {
         eventTag = tr(lang, '尾仓待清', '尾倉待清', 'Winding Down');
       } else if (delta.dailyCashFlow < -1) {
         eventTag = tr(
@@ -626,8 +628,11 @@ export function buildDailyReportModel(
       (s, p) => s + (paMap.get(p.id)?.latestValue ?? 0),
       0
     );
-    if (role === 'aggregate' && totalRiskNow > 0) {
-      totalMarketValue = totalRiskNow;
+    const cashReserveNow = products
+      .filter((p) => !p.demo && (p.excludeFromRiskTotal || p.category === 'cash') && p.status !== 'closed')
+      .reduce((s, p) => s + (paMap.get(p.id)?.latestValue ?? 0), 0);
+    if (role === 'aggregate' && totalRiskNow + cashReserveNow > 0) {
+      totalMarketValue = totalRiskNow + cashReserveNow;
     }
 
     if (aggSeries.length >= 2) {
@@ -970,9 +975,9 @@ export function buildWeeklyReportModel(
         }
       : null;
 
-  // 本周资金与收益事件
+  // 本周资金与收益事件（涵盖已清盘与现金备用金账户的转出转入流水）
   const weeklyEvents: WeeklyEventRow[] = [];
-  for (const p of realProducts) {
+  for (const p of data.products.filter((item) => !item.demo)) {
     for (const tx of p.transactions) {
       if (tx.date >= weekStart && tx.date <= effectiveEnd) {
         weeklyEvents.push({
@@ -1025,8 +1030,12 @@ export function buildWeeklyReportModel(
   }
   weeklyEvents.sort((a, b) => b.date.localeCompare(a.date));
 
-  const bestStrat = [...strategies].sort((a, b) => b.weeklyPnl - a.weeklyPnl)[0];
-  const worstStrat = [...strategies].sort((a, b) => a.weeklyPnl - b.weeklyPnl)[0];
+  const riskStrategies = strategies.filter((s) => {
+    const prod = data.products.find((p) => p.id === s.productId);
+    return prod && !prod.excludeFromRiskTotal && prod.category !== 'cash';
+  });
+  const bestStrat = [...riskStrategies].sort((a, b) => b.weeklyPnl - a.weeklyPnl)[0];
+  const worstStrat = [...riskStrategies].sort((a, b) => a.weeklyPnl - b.weeklyPnl)[0];
   const summaryLines: string[] = [];
   if (lang === 'en') {
     summaryLines.push(
@@ -1980,7 +1989,7 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
       <div class="kpi-card emphasis">
         <div class="kpi-label">${tr(lang, '平台总管理规模', '平台總管理規模', 'Total AUM')}</div>
         <div class="kpi-val">${fmtCurrency(model.totalAum)}</div>
-        <div class="kpi-sub">${tr(lang, `风险盘 ${fmtCurrencyCompact(model.totalRiskValue, 'zh')}`, `風險盤 ${fmtCurrencyCompact(model.totalRiskValue, 'zh-hant')}`, `Risk ${fmtCurrencyCompact(model.totalRiskValue, 'en')}`)}</div>
+        <div class="kpi-sub">${tr(lang, `风险盘 ${fmtCurrencyCompact(model.totalRiskValue, 'zh')}${model.cashReserveValue > 0 ? ` · 现金备用 ${fmtCurrencyCompact(model.cashReserveValue, 'zh')}` : ''}`, `風險盤 ${fmtCurrencyCompact(model.totalRiskValue, 'zh-hant')}${model.cashReserveValue > 0 ? ` · 現金備用 ${fmtCurrencyCompact(model.cashReserveValue, 'zh-hant')}` : ''}`, `Risk ${fmtCurrencyCompact(model.totalRiskValue, 'en')}${model.cashReserveValue > 0 ? ` · Cash ${fmtCurrencyCompact(model.cashReserveValue, 'en')}` : ''}`)}</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">${tr(lang, '本周真实盈亏', '本週真實盈虧', 'Weekly Real P&L')}</div>

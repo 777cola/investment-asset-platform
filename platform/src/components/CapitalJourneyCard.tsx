@@ -31,6 +31,7 @@ interface CapitalJourneyCardProps {
 }
 
 const CITIC_ID = 'NEW-1776613360355';
+const CASH_RESERVE_ID = 'P-CASH-RESERVE';
 const ZHONGTAI_ID = 'P-ZHONGTAI-INDEX';
 const CMB_ID = 'NEW-1776613419305';
 const EASTMONEY_ID = 'NEW-1776613390872';
@@ -59,6 +60,13 @@ export function CapitalJourneyCard({
   const citicPos = posById.get(CITIC_ID);
   const citicProd = productMap.get(CITIC_ID);
   const citicPa = paMap.get(CITIC_ID);
+  const cashPos = posById.get(CASH_RESERVE_ID);
+  const citicTransferredToCash = Boolean(
+    citicProd?.status === 'closed' &&
+      citicProd.transition?.targetProductId === CASH_RESERVE_ID &&
+      cashPos &&
+      cashPos.marketValue > 0
+  );
 
   const cmbPos = posById.get(CMB_ID);
   const emPos = posById.get(EASTMONEY_ID);
@@ -70,15 +78,24 @@ export function CapitalJourneyCard({
     citicPos &&
       citicProd &&
       citicPa &&
-      (citicPos.totalSubscribedCost > 0 || citicPos.marketValue > 0)
+      (citicPos.totalSubscribedCost > 0 || citicPos.marketValue > 0 || citicTransferredToCash)
   );
 
   const citicTrack = (() => {
     if (!hasCiticTrack || !citicPos || !citicProd || !citicPa) return null;
-    const scale =
-      isAggregate || citicPa.currentPhaseInvested <= 0
-        ? 1
-        : Math.min(1, citicPos.costBasis / citicPa.currentPhaseInvested);
+    const ph2Principal =
+      citicProd.phases.find((ph) => ph.id === 'phase2')?.ownerPrincipal ?? 1500000;
+    const ph3Principal =
+      citicProd.phases.find((ph) => ph.id === 'phase3')?.ownerPrincipal ?? 427213.98;
+    const scale = isAggregate
+      ? 1
+      : citicPa.currentPhaseInvested > 0
+        ? Math.min(1, citicPos.costBasis / citicPa.currentPhaseInvested)
+        : citicTransferredToCash && cashPos && (citicProd.transition?.amount ?? 0) > 0
+          ? Math.min(1, cashPos.marketValue / citicProd.transition!.amount)
+          : ph2Principal > 0
+            ? Math.min(1, citicPos.totalSubscribedCost / ph2Principal)
+            : 1;
     const bd = computeProductStageBreakdown(
       citicProd,
       citicPa,
@@ -111,18 +128,24 @@ export function CapitalJourneyCard({
 
     const initialPrincipal =
       bd.priorPeakPrincipal > 0 ? bd.priorPeakPrincipal : citicPos.totalSubscribedCost;
-    const currentValue = citicPos.marketValue;
+    const currentValue = citicTransferredToCash ? (cashPos?.marketValue ?? 0) : citicPos.marketValue;
+    const ph3Cost = ph3Principal * scale;
+    const ph3Retained = ph3.ownerRetained * scale;
+    const ph3CombinedPnl = currentValue + ph3Retained - ph3Cost;
+    const ph3CombinedReturn = ph3Cost > 0 ? ph3CombinedPnl / ph3Cost : 0;
     const totalRetained = bd.allCycleRetained;
     const totalRemaining = currentValue + totalRetained;
     const netPnl = totalRemaining - initialPrincipal;
     const netReturn = initialPrincipal > 0 ? netPnl / initialPrincipal : 0;
 
     return {
+      transferredToCash: citicTransferredToCash,
+      transferDate: citicProd.transition?.date || citicProd.closedAt || '2026-12-28',
       initialPrincipal,
       shareOfTotal: analytics.netInvested > 0 ? initialPrincipal / analytics.netInvested : 0,
       currentValue,
-      currentCost: citicPos.costBasis,
-      currentRetained: bd.currentRetained,
+      currentCost: citicTransferredToCash ? ph3Cost : citicPos.costBasis,
+      currentRetained: ph3Retained,
       priorRetained: bd.priorRetained,
       totalRetained,
       totalRemaining,
@@ -138,7 +161,7 @@ export function CapitalJourneyCard({
         retained: ph1.ownerRetained * scale,
       },
       ph2: {
-        principal: (ph2.phase?.ownerPrincipal ?? 1500000) * scale,
+        principal: ph2Principal * scale,
         endValue: bd.priorAccountEndValue,
         accountLoss: bd.priorAccountLoss,
         extracted: ph2.extractedProfit * scale,
@@ -146,15 +169,15 @@ export function CapitalJourneyCard({
         retained: ph2.ownerRetained * scale,
       },
       ph3: {
-        cost: bd.currentInvested,
+        cost: ph3Cost,
         managerMargin: (ph3.phase?.managerMargin ?? 0) * scale,
         compensation: (ph3.phase?.compensationReceived ?? 0) * scale,
         currentValue,
         extracted: ph3.extractedProfit * scale,
         commission: ph3.managerCommission * scale,
-        retained: ph3.ownerRetained * scale,
-        combinedPnl: bd.currentCombinedPnl,
-        combinedReturn: bd.currentCombinedReturn,
+        retained: ph3Retained,
+        combinedPnl: ph3CombinedPnl,
+        combinedReturn: ph3CombinedReturn,
       },
     };
   })();
@@ -249,7 +272,9 @@ export function CapitalJourneyCard({
   const inTransitParts: string[] = [];
   if (citicTrack && citicTrack.currentValue > 0) {
     inTransitParts.push(
-      `${tr(lang, '中信', '中信', 'CITIC')} ${fmtCurrencyCompact(citicTrack.currentValue, lang)}`
+      citicTrack.transferredToCash
+        ? `${tr(lang, '现金备用', '現金備用', 'Cash Reserve')} ${fmtCurrencyCompact(citicTrack.currentValue, lang)}`
+        : `${tr(lang, '中信', '中信', 'CITIC')} ${fmtCurrencyCompact(citicTrack.currentValue, lang)}`
     );
   }
   if (rotationTrack && rotationTrack.zt.val > 0) {
@@ -325,7 +350,11 @@ export function CapitalJourneyCard({
         </div>
 
         <div className="p-4 sm:border-b xl:border-b-0 border-[var(--border-subtle)]">
-          <div className="kh-label">{tr(lang, '当前在途账户现值', '當前在途帳戶現值', 'Active Account Value')}</div>
+          <div className="kh-label">
+            {citicTrack?.transferredToCash
+              ? tr(lang, '当前持有资产现值', '當前持有資產現值', 'Current Holdings Value')
+              : tr(lang, '当前在途账户现值', '當前在途帳戶現值', 'Active Account Value')}
+          </div>
           <div className="num mt-1.5 text-[1.35rem] font-extrabold tracking-[-0.02em] text-[var(--text-primary)] leading-none">
             {fmtCurrency(totalInTransit)}
           </div>
@@ -403,12 +432,19 @@ export function CapitalJourneyCard({
                   {trackNumberA}
                 </span>
                 <span className="text-sm font-bold text-[var(--text-primary)]">
-                  {tr(
-                    lang,
-                    '中信期货 · 大宗商品期货',
-                    '中信期貨 · 大宗商品期貨',
-                    'CITIC Futures · Commodity Futures'
-                  )}
+                  {citicTrack.transferredToCash
+                    ? tr(
+                        lang,
+                        '中信期货 · 大宗商品期货 → 银行现金备用金',
+                        '中信期貨 · 大宗商品期貨 → 銀行現金備用金',
+                        'CITIC Commodity Futures → Bank Cash Reserve'
+                      )
+                    : tr(
+                        lang,
+                        '中信期货 · 大宗商品期货',
+                        '中信期貨 · 大宗商品期貨',
+                        'CITIC Futures · Commodity Futures'
+                      )}
                 </span>
                 <span className="num text-xs text-[var(--text-tertiary)]">
                   {tr(
@@ -421,7 +457,9 @@ export function CapitalJourneyCard({
               </div>
               <div className="num flex flex-wrap items-center gap-2 text-xs">
                 <span className="text-[var(--text-tertiary)]">
-                  {tr(lang, '在途', '在途', 'Active')}{' '}
+                  {citicTrack.transferredToCash
+                    ? tr(lang, '现金备用', '現金備用', 'Cash Reserve')
+                    : tr(lang, '在途', '在途', 'Active')}{' '}
                   <strong className="text-[var(--text-primary)]">
                     {fmtCurrency(citicTrack.currentValue)}
                   </strong>
@@ -439,7 +477,8 @@ export function CapitalJourneyCard({
                   className="text-[0.72rem] font-semibold"
                   style={{ color: citicTrack.netPnl >= 0 ? 'var(--up)' : 'var(--down)' }}
                 >
-                  ({fmtSignedPct(citicTrack.netReturn)})
+                  ({citicTrack.netPnl >= 0 ? '+' : ''}
+                  {fmtCurrency(citicTrack.netPnl)} / {fmtSignedPct(citicTrack.netReturn)})
                 </span>
               </div>
             </div>
@@ -614,7 +653,7 @@ export function CapitalJourneyCard({
                 </div>
               </div>
 
-              {/* 阶段三（当前） */}
+              {/* 阶段三（当前或已结清转现金备用） */}
               <div
                 className="kh-squircle flex flex-col justify-between gap-2.5 rounded-[10px] border p-3.5"
                 style={{
@@ -626,15 +665,24 @@ export function CapitalJourneyCard({
                   <div className="flex items-center justify-between gap-2">
                     <span className="flex items-center gap-1.5 text-xs font-bold text-[var(--brand)]">
                       <span className="h-1.5 w-1.5 rounded-full bg-[var(--brand)]" />
-                      {tr(
-                        lang,
-                        '阶段三 · 43 万保本五五分（当前）',
-                        '階段三 · 43 萬保本五五分（當前）',
-                        'Phase 3 · ¥430K Protected 50/50 (Active)'
-                      )}
+                      {citicTrack.transferredToCash
+                        ? tr(
+                            lang,
+                            '阶段三 · 43 万保本结清 → 转现金备用',
+                            '階段三 · 43 萬保本結清 → 轉現金備用',
+                            'Phase 3 · ¥430K Settled → Cash Reserve'
+                          )
+                        : tr(
+                            lang,
+                            '阶段三 · 43 万保本五五分（当前）',
+                            '階段三 · 43 萬保本五五分（當前）',
+                            'Phase 3 · ¥430K Protected 50/50 (Active)'
+                          )}
                     </span>
                     <span className="num text-[0.68rem] text-[var(--text-tertiary)]">
-                      {tr(lang, '11/09 起', '11/09 起', 'From Nov 9')}
+                      {citicTrack.transferredToCash
+                        ? '11/09 – 12/28'
+                        : tr(lang, '11/09 起', '11/09 起', 'From Nov 9')}
                     </span>
                   </div>
                   <p className="mt-1.5 text-xs leading-relaxed text-[var(--text-secondary)]">
@@ -645,18 +693,19 @@ export function CapitalJourneyCard({
                           {fmtCurrency(citicTrack.ph3.cost)}
                         </span>{' '}
                         into principal-protected terms (trader posted{' '}
-                        {fmtCurrencyCompact(citicTrack.ph3.managerMargin, lang)} margin); extracted{' '}
+                        {fmtCurrencyCompact(citicTrack.ph3.managerMargin, lang)} margin), extracting{' '}
                         {fmtCurrencyCompact(citicTrack.ph3.extracted, lang)} at 50/50 split for{' '}
                         <span className="num font-semibold text-[var(--up)]">
                           +{fmtCurrency(citicTrack.ph3.retained)}
                         </span>{' '}
                         net realized. After Dec 14 pause, trader topped up{' '}
-                        {fmtCurrencyCompact(citicTrack.ph3.compensation, lang)} to restore active
-                        equity at{' '}
+                        {fmtCurrencyCompact(citicTrack.ph3.compensation, lang)} to restore{' '}
                         <span className="num font-bold text-[var(--text-primary)]">
                           {fmtCurrency(citicTrack.ph3.currentValue)}
                         </span>
-                        .
+                        {citicTrack.transferredToCash
+                          ? ', transferred out on Dec 28 to bank cash reserve.'
+                          : '.'}
                       </>
                     ) : lang === 'zh-hant' ? (
                       <>
@@ -671,11 +720,14 @@ export function CapitalJourneyCard({
                           +{fmtCurrency(citicTrack.ph3.retained)}
                         </span>
                         。12/14 停運後操盤手按約補款{' '}
-                        {fmtCurrencyCompact(citicTrack.ph3.compensation, lang)}，當前在途現值{' '}
+                        {fmtCurrencyCompact(citicTrack.ph3.compensation, lang)}
+                        {citicTrack.transferredToCash ? '回補至 ' : '，當前在途現值 '}
                         <span className="num font-bold text-[var(--text-primary)]">
                           {fmtCurrency(citicTrack.ph3.currentValue)}
                         </span>
-                        。
+                        {citicTrack.transferredToCash
+                          ? '，12/28 已轉出至銀行作為現金備用金留存。'
+                          : '。'}
                       </>
                     ) : (
                       <>
@@ -690,18 +742,24 @@ export function CapitalJourneyCard({
                           +{fmtCurrency(citicTrack.ph3.retained)}
                         </span>
                         。12/14 停运后操盘手按约补款{' '}
-                        {fmtCurrencyCompact(citicTrack.ph3.compensation, lang)}，当前在途现值{' '}
+                        {fmtCurrencyCompact(citicTrack.ph3.compensation, lang)}
+                        {citicTrack.transferredToCash ? '回补至 ' : '，当前在途现值 '}
                         <span className="num font-bold text-[var(--text-primary)]">
                           {fmtCurrency(citicTrack.ph3.currentValue)}
                         </span>
-                        。
+                        {citicTrack.transferredToCash
+                          ? '，12/28 已转出至银行作为现金备用金留存。'
+                          : '。'}
                       </>
                     )}
                   </p>
                 </div>
                 <div className="num border-t border-[var(--border-subtle)] pt-2 text-[0.72rem] flex flex-wrap items-baseline justify-between gap-1">
                   <span className="text-[var(--text-secondary)]">
-                    {tr(lang, '在途', '在途', 'Active')} {fmtCurrency(citicTrack.ph3.currentValue)} +{' '}
+                    {citicTrack.transferredToCash
+                      ? tr(lang, '现金备用', '現金備用', 'Cash Reserve')
+                      : tr(lang, '在途', '在途', 'Active')}{' '}
+                    {fmtCurrency(citicTrack.ph3.currentValue)} +{' '}
                     {tr(lang, '落袋', '落袋', 'Realized')} {fmtCurrency(citicTrack.ph3.retained)}
                   </span>
                   <span className="font-bold text-[var(--up)]">
@@ -989,7 +1047,10 @@ export function CapitalJourneyCard({
             <span className="num font-semibold text-[var(--text-primary)]">
               {fmtCurrency(totalInitial)}
             </span>{' '}
-            → {tr(lang, '当前在途现值', '當前在途現值', 'Active Value')}{' '}
+            →{' '}
+            {citicTrack?.transferredToCash
+              ? tr(lang, '当前持有现值', '當前持有現值', 'Current Holdings')
+              : tr(lang, '当前在途现值', '當前在途現值', 'Active Value')}{' '}
             <span className="num font-semibold text-[var(--text-primary)]">
               {fmtCurrency(totalInTransit)}
             </span>

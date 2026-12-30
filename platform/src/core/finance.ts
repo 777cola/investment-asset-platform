@@ -199,7 +199,11 @@ export function computeProductAnalytics(
   const transitionBase = product.transition?.basePrincipal ?? 0;
   const transitionTranches = product.transition?.tranches || [];
   const calcDisplayNav = (date: string, val: number, unitNav: number): number => {
-    if (transitionBase > 0 && transitionTranches.length > 0) {
+    if (
+      transitionBase > 0 &&
+      transitionTranches.length > 0 &&
+      (product.phases?.length ?? 0) <= 1
+    ) {
       const cumOut = transitionTranches
         .filter((tr) => tr.date <= date)
         .reduce((s, tr) => s + tr.amount, 0);
@@ -290,7 +294,12 @@ export function computeProductAnalytics(
 
   const totalPnl = latestValue + totalWithdrawals - totalDeposits;
   const basePrincipal =
-    product.transition?.basePrincipal ?? (netInvested > 0 ? netInvested : totalDeposits);
+    product.transition?.basePrincipal ??
+    (isClosed || isWindingDown
+      ? totalDeposits
+      : netInvested > 0
+        ? netInvested
+        : totalDeposits);
   const transferredAmount = product.transition?.amount || 0;
   const totalValueWithTransferred = latestValue + transferredAmount;
   const simpleReturn = basePrincipal > 0 ? totalPnl / basePrincipal : 0;
@@ -692,7 +701,8 @@ export function computeProductStageBreakdown(
 
   const priorPeakPrincipal =
     priorPhases.reduce((mx, ph) => Math.max(mx, ph.ownerPrincipal ?? 0), 0) * ratio;
-  const priorAccountEndValue = currentInvested;
+  const priorAccountEndValue =
+    curPhase?.ownerPrincipal != null ? curPhase.ownerPrincipal * ratio : currentInvested;
   const priorAccountLoss = priorAccountEndValue - priorPeakPrincipal;
   const priorAccountLossRate = priorPeakPrincipal > 0 ? priorAccountLoss / priorPeakPrincipal : 0;
   const priorExtracted = priorPhaseDetails.reduce((s, d) => s + d.extractedProfit, 0);
@@ -715,7 +725,11 @@ export function computeProductStageBreakdown(
   const allCycleExtracted = priorExtracted + currentExtracted;
   const allCycleCommission = priorCommission + currentCommission;
   const allCycleRetained = priorRetained + currentRetained;
-  const allCycleTotalValue = currentValuation + allCycleRetained;
+  const effectiveLatestValue =
+    analytics.isClosed && product.transition?.amount
+      ? product.transition.amount * ratio
+      : currentValuation;
+  const allCycleTotalValue = effectiveLatestValue + allCycleRetained;
   const allBase = priorPeakPrincipal > 0 ? priorPeakPrincipal : currentInvested;
   const allCycleNetPnl = allCycleTotalValue - allBase;
   const allCycleNetReturn = allBase > 0 ? allCycleNetPnl / allBase : 0;
