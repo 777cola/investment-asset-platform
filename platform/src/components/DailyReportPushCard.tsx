@@ -419,14 +419,23 @@ export function DailyReportPushCard({
                   )}
                 </span>
               </div>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-3">
                 <a
                   href="https://github.com/settings/personal-access-tokens/new"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1 text-[0.72rem] font-medium text-[var(--brand)] no-underline hover:underline"
                 >
-                  <span>{tr(lang, '去 GitHub 生成 Token', '去 GitHub 產生 Token', 'Create Fine-Grained PAT')}</span>
+                  <span>{tr(lang, '生成 Fine-Grained Token', '產生 Fine-Grained Token', 'Create Fine-Grained PAT')}</span>
+                  <ExternalLink size={11} />
+                </a>
+                <a
+                  href="https://github.com/settings/tokens/new?scopes=public_repo&description=KaiHao+Daily+Report+Sync"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 text-[0.72rem] font-medium text-[var(--text-secondary)] no-underline hover:text-[var(--brand)] hover:underline"
+                >
+                  <span>{tr(lang, '生成 Classic Token (public_repo)', '產生 Classic Token (public_repo)', 'Create Classic Token')}</span>
                   <ExternalLink size={11} />
                 </a>
                 <button
@@ -438,6 +447,15 @@ export function DailyReportPushCard({
                   <X size={14} />
                 </button>
               </div>
+            </div>
+
+            <div className="mb-3 rounded-[8px] border border-[var(--border-subtle)] bg-[var(--surface)] px-3 py-2 text-[0.71rem] leading-relaxed text-[var(--text-secondary)]">
+              {tr(
+                lang,
+                '权限提示：Fine-Grained Token 需在 Repository access 选「Only select repositories → investment-asset-platform」（不要保留默认的 Public Repositories read-only），再把 Repository permissions → Contents 设为 Read and write。若用右侧 Classic Token 链接，直接拉到底生成即可（已自动预勾 public_repo）。',
+                '權限提示：Fine-Grained Token 需在 Repository access 選「Only select repositories → investment-asset-platform」（不要保留預設的 Public Repositories read-only），再把 Repository permissions → Contents 設為 Read and write。若用右側 Classic Token 連結，直接拉到底產生即可（已自動預勾 public_repo）。',
+                'Permission tip: For Fine-Grained PATs, switch Repository access from "Public Repositories (read-only)" to "Only select repositories -> investment-asset-platform", then set Repository permissions -> Contents to "Read and write". Or use the Classic Token link (pre-checks public_repo).'
+              )}
             </div>
 
             <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-[1fr_1.3fr_0.7fr_1.8fr] items-end">

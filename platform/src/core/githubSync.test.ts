@@ -248,11 +248,37 @@ describe('githubSync direct encrypted push & live progress', () => {
     expect(connReadOnly.canPush).toBe(false);
 
     const connOk = await testGitHubConnection(
-      { owner: '777cola', repo: 'investment-asset-platform', branch: 'main', token: 'rw' },
+      { owner: '777cola', repo: 'investment-asset-platform', branch: 'main', token: 'ghp_rw' },
       'en',
-      async () => jsonResponse({ full_name: '777cola/investment-asset-platform', permissions: { push: true } })
+      async () =>
+        new Response(
+          JSON.stringify({ full_name: '777cola/investment-asset-platform', private: false, permissions: { push: true } }),
+          { status: 200, headers: { 'Content-Type': 'application/json', 'x-oauth-scopes': 'public_repo' } }
+        )
     );
     expect(connOk.ok).toBe(true);
     expect(connOk.canPush).toBe(true);
+
+    const connClassicNoScope = await testGitHubConnection(
+      { owner: '777cola', repo: 'investment-asset-platform', branch: 'main', token: 'ghp_noscope' },
+      'zh',
+      async () =>
+        new Response(
+          JSON.stringify({ full_name: '777cola/investment-asset-platform', private: false, permissions: { push: true } }),
+          { status: 200, headers: { 'Content-Type': 'application/json', 'x-oauth-scopes': 'read:user' } }
+        )
+    );
+    expect(connClassicNoScope.ok).toBe(false);
+    expect(connClassicNoScope.canPush).toBe(false);
+    expect(connClassicNoScope.message).toContain('缺少写入权限');
+
+    const connFineGrained = await testGitHubConnection(
+      { owner: '777cola', repo: 'investment-asset-platform', branch: 'main', token: 'github_pat_example' },
+      'zh',
+      async () => jsonResponse({ full_name: '777cola/investment-asset-platform', private: false, permissions: { push: true } })
+    );
+    expect(connFineGrained.ok).toBe(true);
+    expect(connFineGrained.canPush).toBeUndefined();
+    expect(connFineGrained.message).toContain('Only select repositories');
   });
 });

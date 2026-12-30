@@ -88,27 +88,50 @@ export function clearGitHubSyncToken(): void {
 
 class GitHubApiError extends Error {
   status: number;
-  constructor(status: number, message: string) {
+  acceptedPermissions?: string;
+  oauthScopes?: string;
+  constructor(
+    status: number,
+    message: string,
+    meta?: { acceptedPermissions?: string; oauthScopes?: string }
+  ) {
     super(message);
     this.status = status;
+    this.acceptedPermissions = meta?.acceptedPermissions;
+    this.oauthScopes = meta?.oauthScopes;
   }
 }
 
-function formatGitHubError(status: number, bodyMsg: string, lang: Lang): string {
+function formatGitHubError(
+  status: number,
+  bodyMsg: string,
+  lang: Lang,
+  meta?: { acceptedPermissions?: string; oauthScopes?: string }
+): string {
   if (status === 401) {
     return tr(
       lang,
-      'GitHub Token 无效或已过期，请检查或重新生成 Fine-Grained PAT。',
-      'GitHub Token 無效或已過期，請檢查或重新產生 Fine-Grained PAT。',
+      'GitHub Token 无效或已过期，请检查或重新生成 Token。',
+      'GitHub Token 無效或已過期，請檢查或重新產生 Token。',
       'Invalid or expired GitHub Token. Please verify or regenerate your PAT.'
     );
   }
   if (status === 403) {
+    const scopeNote =
+      meta?.oauthScopes !== undefined && meta.oauthScopes !== ''
+        ? tr(
+            lang,
+            `（当前 Token 权限：${meta.oauthScopes}）`,
+            `（目前 Token 權限：${meta.oauthScopes}）`,
+            ` (Current scopes: ${meta.oauthScopes})`
+          )
+        : '';
+    const detail = bodyMsg ? ` [${bodyMsg}]` : '';
     return tr(
       lang,
-      'Token 缺少仓库写入权限，请确保已授予目标仓库的 Contents: Read and write 权限。',
-      'Token 缺少倉庫寫入權限，請確認已授予目標倉庫的 Contents: Read and write 權限。',
-      'Token lacks repository write permission (requires Contents: Read and write).'
+      `Token 缺少仓库写入权限${scopeNote}${detail}。若用 Fine-Grained PAT，请将 Repository access 选为 Only select repositories（勾选本仓库），并在 Repository permissions 中把 Contents 设为 Read and write；若用 Classic Token，请勾选 repo 或 public_repo。`,
+      `Token 缺少倉庫寫入權限${scopeNote}${detail}。若用 Fine-Grained PAT，請將 Repository access 選為 Only select repositories（勾選本倉庫），並在 Repository permissions 中把 Contents 設為 Read and write；若用 Classic Token，請勾選 repo 或 public_repo。`,
+      `Token lacks repository write permission${scopeNote}${detail}. For Fine-Grained PATs, select "Only select repositories" and set Repository permissions -> Contents to "Read and write". For Classic PATs, enable "repo" or "public_repo".`
     );
   }
   if (status === 404) {
@@ -135,12 +158,12 @@ function formatGitHubError(status: number, bodyMsg: string, lang: Lang): string 
   );
 }
 
-async function ghRequest<T>(
+async function ghRequestWithMeta<T>(
   fetchImpl: typeof fetch,
   url: string,
   token: string,
   init: RequestInit = {}
-): Promise<T> {
+): Promise<{ data: T; oauthScopes: string | null; acceptedPermissions: string | null }> {
   const headers: Record<string, string> = {
     Accept: 'application/vnd.github+json',
     'X-GitHub-Api-Version': '2022-11-28',
@@ -157,6 +180,8 @@ async function ghRequest<T>(
     headers,
     cache: 'no-store',
   });
+  const oauthScopes = res.headers?.get?.('x-oauth-scopes') ?? null;
+  const acceptedPermissions = res.headers?.get?.('x-accepted-github-permissions') ?? null;
   const text = await res.text();
   let json: unknown = null;
   if (text) {
@@ -171,9 +196,22 @@ async function ghRequest<T>(
       json && typeof json === 'object' && 'message' in json
         ? String((json as { message?: unknown }).message || '')
         : text.slice(0, 140);
-    throw new GitHubApiError(res.status, apiMsg);
+    throw new GitHubApiError(res.status, apiMsg, {
+      oauthScopes: oauthScopes ?? undefined,
+      acceptedPermissions: acceptedPermissions ?? undefined,
+    });
   }
-  return json as T;
+  return { data: json as T, oauthScopes, acceptedPermissions };
+}
+
+async function ghRequest<T>(
+  fetchImpl: typeof fetch,
+  url: string,
+  token: string,
+  init: RequestInit = {}
+): Promise<T> {
+  const { data } = await ghRequestWithMeta<T>(fetchImpl, url, token, init);
+  return data;
 }
 
 export async function testGitHubConnection(
@@ -191,37 +229,95 @@ export async function testGitHubConnection(
     };
   }
   try {
-    const info = await ghRequest<{
+    const { data: info, oauthScopes } = await ghRequestWithMeta<{
       full_name?: string;
       default_branch?: string;
+      private?: boolean;
       permissions?: { push?: boolean };
-    }>(fetchImpl, `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`, token);
-    const canPush = info.permissions?.push;
-    if (canPush === false) {
+    }>(
+      fetchImpl,
+      `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`,
+      token
+    );
+
+    const repoLabel = info.full_name || `${owner}/${repo}`;
+    if (info.permissions?.push === false) {
       return {
         ok: false,
         canPush: false,
         message: tr(
           lang,
-          `已连接到 ${info.full_name || `${owner}/${repo}`}，但当前 Token 只有只读权限（缺少 Contents 写入权限）。`,
-          `已連線到 ${info.full_name || `${owner}/${repo}`}，但目前 Token 僅有唯讀權限（缺少 Contents 寫入權限）。`,
-          `Connected to ${info.full_name || `${owner}/${repo}`}, but token is read-only (needs Contents write).`
+          `已连接到 ${repoLabel}，但当前账号对该仓库只有只读权限。`,
+          `已連線到 ${repoLabel}，但目前帳號對該倉庫僅有唯讀權限。`,
+          `Connected to ${repoLabel}, but this account only has read-only access.`
         ),
       };
     }
+
+    // Classic PAT (ghp_...) 通过 X-OAuth-Scopes 可直接精确检测是否勾选 repo / public_repo
+    if (oauthScopes !== null) {
+      const scopes = oauthScopes
+        .split(',')
+        .map((s) => s.trim())
+        .filter(Boolean);
+      const hasWriteScope = scopes.includes('repo') || (!info.private && scopes.includes('public_repo'));
+      if (!hasWriteScope) {
+        return {
+          ok: false,
+          canPush: false,
+          message: tr(
+            lang,
+            `已连接到 ${repoLabel}，但当前 Classic Token 缺少写入权限（已有权限：${scopes.join(', ') || '无'}，需要勾选 repo 或 public_repo）。`,
+            `已連線到 ${repoLabel}，但目前 Classic Token 缺少寫入權限（已有權限：${scopes.join(', ') || '無'}，需要勾選 repo 或 public_repo）。`,
+            `Connected to ${repoLabel}, but this Classic Token lacks write scope (has: ${scopes.join(', ') || 'none'}; requires repo or public_repo).`
+          ),
+        };
+      }
+      return {
+        ok: true,
+        canPush: true,
+        message: tr(
+          lang,
+          `连接成功：${repoLabel}（已验证写入权限：${scopes.join(', ')}）`,
+          `連線成功：${repoLabel}（已驗證寫入權限：${scopes.join(', ')}）`,
+          `Connected to ${repoLabel} (write scope verified: ${scopes.join(', ')})`
+        ),
+      };
+    }
+
+    // Fine-Grained PAT (github_pat_...) 在公开仓库上 GET /repos 不会暴露 Contents 写权限，如实提示用户核对勾选
+    if (token.startsWith('github_pat_')) {
+      return {
+        ok: true,
+        canPush: undefined,
+        message: tr(
+          lang,
+          `已连接到 ${repoLabel}。注意：Fine-Grained Token 需在 GitHub 选择「Only select repositories → ${repo}」并将 Repository permissions → Contents 设为 Read and write，否则推送时会报 403。`,
+          `已連線到 ${repoLabel}。注意：Fine-Grained Token 需在 GitHub 選擇「Only select repositories → ${repo}」並將 Repository permissions → Contents 設為 Read and write，否則推送時會報 403。`,
+          `Connected to ${repoLabel}. Note: Fine-Grained PATs must select "Only select repositories -> ${repo}" and set Contents to "Read and write" or push will return HTTP 403.`
+        ),
+      };
+    }
+
     return {
       ok: true,
       canPush: true,
       message: tr(
         lang,
-        `连接成功：${info.full_name || `${owner}/${repo}`}（具备写入权限）`,
-        `連線成功：${info.full_name || `${owner}/${repo}`}（具備寫入權限）`,
-        `Connected to ${info.full_name || `${owner}/${repo}`} (write access verified)`
+        `连接成功：${repoLabel}（具备仓库访问权限）`,
+        `連線成功：${repoLabel}（具備倉庫存取權限）`,
+        `Connected to ${repoLabel} (repository access verified)`
       ),
     };
   } catch (err) {
     if (err instanceof GitHubApiError) {
-      return { ok: false, message: formatGitHubError(err.status, err.message, lang) };
+      return {
+        ok: false,
+        message: formatGitHubError(err.status, err.message, lang, {
+          oauthScopes: err.oauthScopes,
+          acceptedPermissions: err.acceptedPermissions,
+        }),
+      };
     }
     return {
       ok: false,
@@ -466,7 +562,10 @@ export async function syncReportSubscriptionsToGitHub(
     } catch (err) {
       const msg =
         err instanceof GitHubApiError
-          ? formatGitHubError(err.status, err.message, lang)
+          ? formatGitHubError(err.status, err.message, lang, {
+              oauthScopes: err.oauthScopes,
+              acceptedPermissions: err.acceptedPermissions,
+            })
           : tr(
               lang,
               `无法连接 GitHub：${err instanceof Error ? err.message : String(err)}`,
@@ -558,7 +657,10 @@ export async function syncReportSubscriptionsToGitHub(
       }
       const msg =
         err instanceof GitHubApiError
-          ? formatGitHubError(err.status, err.message, lang)
+          ? formatGitHubError(err.status, err.message, lang, {
+              oauthScopes: err.oauthScopes,
+              acceptedPermissions: err.acceptedPermissions,
+            })
           : tr(
               lang,
               `推送提交失败：${err instanceof Error ? err.message : String(err)}`,
