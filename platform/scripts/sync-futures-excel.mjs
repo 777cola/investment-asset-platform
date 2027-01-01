@@ -11,7 +11,7 @@ const localBackupPath = path.join(repoRoot, 'platform', '.local', 'latest.backup
 const legacyLatestPath = path.join(repoRoot, 'data', 'latest.json');
 const latestPath = fs.existsSync(localBackupPath) ? localBackupPath : legacyLatestPath;
 const benchScriptPath = path.join(__dirname, 'sync-futures-benchmarks.py');
-const investDir = '/Users/qjh/Library/Mobile Documents/com~apple~CloudDocs/QI JUNHAO/投资';
+const investDir = process.env.KAIHAO_INVEST_DIR || '/Users/qjh/Library/Mobile Documents/com~apple~CloudDocs/QI JUNHAO/投资';
 
 const FILES = {
   citic: path.join(investDir, '中信期货 大宗商品AI更新.xlsx'),
@@ -550,6 +550,8 @@ function mergeIncremental(existing, parsed) {
 
   let addedValueDays = 0;
   for (const pt of parsed.valueHistory) {
+    // 已清盘产品：结清日之后的空户尘埃余额（如 10.58）不入账本，避免现值非零
+    if (existing.status === 'closed' && existing.closedAt && pt.date > existing.closedAt) continue;
     if (pt.date > maxExistingDate && !existingVhDates.has(pt.date)) {
       existingVh.push(pt);
       existingVhDates.add(pt.date);
@@ -562,6 +564,7 @@ function mergeIncremental(existing, parsed) {
   const txKeys = new Set(existingTx.map((t) => `${t.date}:${t.type}:${Number(t.amount).toFixed(2)}`));
   let addedTxCount = 0;
   for (const tx of parsed.transactions) {
+    if (existing.status === 'closed' && existing.closedAt && tx.date > existing.closedAt) continue;
     const key = `${tx.date}:${tx.type}:${Number(tx.amount).toFixed(2)}`;
     if (tx.date > maxExistingDate && !txKeys.has(key)) {
       existingTx.push(tx);

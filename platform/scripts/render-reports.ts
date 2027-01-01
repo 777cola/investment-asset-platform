@@ -25,6 +25,10 @@ const defaultArchiveRoot =
   '/Users/qjh/Library/Mobile Documents/com~apple~CloudDocs/QI JUNHAO/投资/投资日报与周报';
 
 const CHROME_CANDIDATES = [
+  process.env.CHROME_BIN || '',
+  '/usr/bin/chromium',
+  '/usr/bin/chromium-browser',
+  '/usr/bin/google-chrome',
   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
   '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
   '/Applications/Chromium.app/Contents/MacOS/Chromium',

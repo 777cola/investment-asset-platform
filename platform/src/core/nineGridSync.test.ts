@@ -159,7 +159,7 @@ describe('Nine-grid demo sync & snapshotDate isolation', () => {
     for (const prod of demo.products) {
       const pa = computeProductAnalytics(prod, []);
       const years = deriveDemoAnnualPhases(pa.navSeries);
-      expect(years.map((y) => y.year)).toEqual(['2024', '2025', '2026']);
+      expect(years.map((y) => y.year)).toEqual([...new Set(pa.navSeries.map((pt) => pt.date.slice(0, 4)))]);
 
       const bench = resolveDemoBenchmark(prod, demo.products, 'nineGridEqual', 'zh');
       const fullMetrics = computeDemoQuantMetrics(pa.navSeries, bench.data, bench.exactOnly);
