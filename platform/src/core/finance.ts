@@ -1,4 +1,5 @@
 import {
+  isCountedInterestRecord,
   resolveInvestorRole,
   type CashFlowItem,
   type CommissionRecord,
@@ -13,6 +14,8 @@ import {
   type ProductV2,
   type ProfitRecord,
 } from './schema';
+
+export { isCountedInterestRecord } from './schema';
 
 /* ── 日期计算（纯 UTC 日历日，规避夏令时偏移） ── */
 
@@ -803,7 +806,8 @@ export function computeSegmentedInterest(
   asOfDate: string,
   basisDays = 365
 ): SegmentedInterestSummary {
-  const totalPaid = interestRecords.reduce((s, r) => s + (r.amount || 0), 0);
+  const countedInterest = interestRecords.filter(isCountedInterestRecord);
+  const totalPaid = countedInterest.reduce((s, r) => s + (r.amount || 0), 0);
 
   if (fixedRate == null || fixedRate <= 0 || !fundFlow.length) {
     return {
@@ -913,11 +917,12 @@ export function buildFixedInterestTimeline(
     .sort((a, b) => a.date.localeCompare(b.date));
   if (sortedFlows.length === 0) return [];
 
+  const countedInterest = interestRecords.filter(isCountedInterestRecord);
   const startDate = sortedFlows[0].date;
   const dateSet = new Set<string>([startDate, asOfDate]);
 
   for (const f of sortedFlows) dateSet.add(f.date);
-  for (const r of interestRecords) {
+  for (const r of countedInterest) {
     if (r.date && r.date >= startDate && r.date <= asOfDate) {
       dateSet.add(r.date);
     }
@@ -951,7 +956,7 @@ export function buildFixedInterestTimeline(
         .filter((f) => f.date <= d)
         .reduce((s, f) => s + (f.type === 'deposit' ? f.amount : -f.amount), 0)
     );
-    const paid = interestRecords
+    const paid = countedInterest
       .filter((r) => r.date && r.date <= d)
       .reduce((s, r) => s + (r.amount || 0), 0);
     points.push({
@@ -1458,7 +1463,9 @@ export function computePlatformSummary(data: PlatformDataV2): PlatformSummary {
 
   const totalExtractedProfit = data.profitRecords.reduce((s, r) => s + r.amount, 0);
   const totalCommissionPaid = data.commissionRecords.reduce((s, r) => s + r.amount, 0);
-  const totalInterestPaid = data.interestRecords.reduce((s, r) => s + r.amount, 0);
+  const totalInterestPaid = data.interestRecords
+    .filter(isCountedInterestRecord)
+    .reduce((s, r) => s + r.amount, 0);
   const retainedSurplus = totalExtractedProfit - totalCommissionPaid - totalInterestPaid;
   const retentionRate = totalExtractedProfit > 0 ? retainedSurplus / totalExtractedProfit : 0;
 

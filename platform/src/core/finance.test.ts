@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  buildFixedInterestTimeline,
   buildInvestorPortfolioCurve,
   computeInvestorAnalytics,
   computePlatformSummary,
@@ -119,6 +120,25 @@ describe('computeSegmentedInterest', () => {
     ];
     const res = computeSegmentedInterest(flows, 0.12, [], '2026-04-01', 365);
     expect(res.totalAccrued).toBe(0);
+  });
+
+  it('excludes pass-through records marked excludeFromInterest from paid totals and timeline', () => {
+    const flows = [
+      { id: 'f1', date: '2026-01-01', type: 'deposit' as const, amount: 1_000_000, note: '' },
+    ];
+    const records = [
+      { id: 'i1', investorId: '002', date: '2026-03-27', platform: '银行转账', amount: 55_958, note: '代持私募赎回收益转付（不计入利息）', excludeFromInterest: true },
+      { id: 'i2', investorId: '002', date: '2026-04-29', platform: '平安银行', amount: 17_500, note: '12% 结息' },
+    ];
+    const res = computeSegmentedInterest(flows, 0.12, records, '2026-05-01', 365);
+    expect(res.totalPaid).toBe(17_500);
+    expect(res.unpaidBalance).toBeCloseTo(res.totalAccrued - 17_500, 6);
+
+    const timeline = buildFixedInterestTimeline(flows, 0.12, records, '2026-05-01', 0, 365);
+    const marEnd = timeline.find((pt) => pt.date === '2026-03-31');
+    const mayEnd = timeline.find((pt) => pt.date === '2026-05-01');
+    expect(marEnd?.paid).toBe(0);
+    expect(mayEnd?.paid).toBe(17_500);
   });
 });
 
@@ -251,7 +271,10 @@ describe('computeInvestorAnalytics & portfolio curve', () => {
           valueHistory: [{ date: '2026-06-01', value: 200_000 }],
         },
       ],
-      interestRecords: [{ id: 'i1', investorId: '001', date: '2026-05-01', platform: '银行', amount: 10_000, note: '' }],
+      interestRecords: [
+        { id: 'i1', investorId: '001', date: '2026-05-01', platform: '银行', amount: 10_000, note: '' },
+        { id: 'i2', investorId: '001', date: '2026-05-02', platform: '银行', amount: 55_958, note: '代持转付', excludeFromInterest: true },
+      ],
       commissionRecords: [{ id: 'c1', managerName: 'M', date: '2026-05-01', platform: '银行', amount: 15_000, note: '' }],
       profitRecords: [{ id: 'pr1', productId: 'P1', date: '2026-05-01', amount: 80_000, note: '' }],
       benchmarks: { csi1000: [], cta: [], citicComposite: [], zhongtaiComposite: [] },
@@ -262,6 +285,7 @@ describe('computeInvestorAnalytics & portfolio curve', () => {
     expect(sum.totalRiskValue).toBe(550_000);
     expect(sum.cashReserveValue).toBe(200_000);
     expect(sum.totalAum).toBe(750_000);
+    expect(sum.totalInterestPaid).toBe(10_000);
     expect(sum.retainedSurplus).toBe(55_000);
   });
 });

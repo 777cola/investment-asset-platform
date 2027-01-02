@@ -172,8 +172,16 @@ export const InterestRecordSchema = z.object({
   platform: z.string().min(1),
   amount: z.number().positive(),
   note: z.string().default(''),
+  /** 非利息代持转付标记（如代持私募/理财赎回收益转付）：保留流水留痕，但从全部已发利息、未付应计、图表与利润瀑布中剔除 */
+  excludeFromInterest: z.boolean().optional(),
 });
 export type InterestRecord = z.infer<typeof InterestRecordSchema>;
+
+export function isCountedInterestRecord(
+  record: Pick<InterestRecord, 'excludeFromInterest'>
+): boolean {
+  return record.excludeFromInterest !== true;
+}
 
 export const CommissionRecordSchema = z.object({
   id: z.string().min(1),
@@ -812,6 +820,7 @@ export function upgradeLegacyToV2(raw: Record<string, unknown>): PlatformDataV2 
     platform: String(r.platform ?? ''),
     amount: Number(r.amount) || 0,
     note: String(r.note ?? ''),
+    ...(r.excludeFromInterest === true ? { excludeFromInterest: true } : {}),
   }));
 
   const commissionRecords: CommissionRecord[] = (

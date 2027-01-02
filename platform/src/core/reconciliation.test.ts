@@ -425,6 +425,16 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     expect(momA.closedPositions.find((p) => p.productId === 'NEW-1776613419305')?.totalSubscribedCost).toBeCloseTo(125000, 1);
     expect(momA.closedPositions.find((p) => p.productId === 'NEW-1776613419305')?.totalRedeemedAmount).toBeCloseTo(105250, 1);
 
+    // 校验 002 妈妈 2026-03-27 ¥55,958（INT-NEW-008）保留代持私募赎回收益转付留痕，但从已发利息、未付应计及平台利润瀑布中彻底剔除
+    const passThroughRec = v2.interestRecords.find((r) => r.id === 'INT-NEW-008');
+    expect(passThroughRec).toBeDefined();
+    expect(passThroughRec?.amount).toBe(55958);
+    expect(passThroughRec?.excludeFromInterest).toBe(true);
+    expect(momA.interest.totalPaid).toBeCloseTo(129041.17, 2);
+    expect(momA.interest.unpaidBalance).toBeCloseTo(momA.interest.totalAccrued - 129041.17, 2);
+    expect(summary.totalInterestPaid).toBeCloseTo(134235.3, 2);
+    expect(summary.retainedSurplus).toBeCloseTo(381664 - 115000 - 134235.3, 2);
+
     // 校验 001 戚俊皓：35 万 = 17.5 万基金 + 17.5 万股票（不含中信期货，转投 273,350 至中泰期货）
     const selfA = computeInvestorAnalytics(
       v2.investors.find((i) => i.id === '001')!,
@@ -675,6 +685,38 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     expect(hantMomOverview).toContain('銀行帳戶 · 現金備用金');
     expect(hantMomOverview).toContain('匯出投資日報 PDF');
     expect(hantMomOverview).not.toContain('開發中');
+
+    // 校验 002 妈妈利息流水页在三语下均保留 ¥55,958 代持转付留痕标注，且已发利息 KPI 按剔除后口径（¥129,041.17）呈现
+    const zhMomInterest = renderToStaticMarkup(
+      React.createElement(InvestorPortal, {
+        slice: momSlice,
+        activeTab: 'interest',
+        theme: 'light',
+        lang: 'zh',
+        t,
+      })
+    );
+    expect(zhMomInterest).toContain('¥129,041.17');
+    expect(zhMomInterest).not.toContain('¥184,999.17');
+    expect(zhMomInterest).toContain('代持转付 · 不计入利息');
+    expect(zhMomInterest).toContain('¥55,958');
+
+    const enMomInterest = renderToStaticMarkup(
+      React.createElement(InvestorPortal, {
+        slice: momSlice,
+        activeTab: 'interest',
+        theme: 'light',
+        lang: 'en',
+        t: tEn,
+      })
+    );
+    expect(enMomInterest).toContain('¥129,041.17');
+    expect(enMomInterest).toContain('Pass-Through · Excl. Interest');
+    expect(enMomInterest).toContain('Nominee private-fund redemption gain transfer (excluded from interest)');
+
+    const momDailyModel = buildDailyReportModel(momSlice, { lang: 'zh' });
+    expect(momDailyModel.paidInterest).toBeCloseTo(129041.17, 2);
+    expect(momDailyModel.recentInterests.some((r) => r.amount === 55958)).toBe(false);
 
     const enLoginHtml = renderToStaticMarkup(
       React.createElement(LoginPage, {

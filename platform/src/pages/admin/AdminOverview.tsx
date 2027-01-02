@@ -19,9 +19,10 @@ import {
   visibleRealProducts,
   type ProductStageBreakdown,
 } from '../../core/finance';
-import type { PlatformDataV2, ProductStatus } from '../../core/schema';
+import { isCountedInterestRecord, type PlatformDataV2, type ProductStatus } from '../../core/schema';
 import type { I18nKey, Lang } from '../../i18n/dict';
 import {
+  localizeCommonNote,
   localizeInvestorName,
   localizeManagerName,
   localizePhaseShortLabel,
@@ -52,6 +53,12 @@ export function AdminOverview({
   const [chartLayout, setChartLayout] = useState<'focus' | 'grid'>('focus');
   const [phaseFilters, setPhaseFilters] = useState<Record<string, string>>({});
   const [showWeeklyReport, setShowWeeklyReport] = useState(false);
+
+  const countedInterestCount = useMemo(
+    () => data.interestRecords.filter(isCountedInterestRecord).length,
+    [data.interestRecords]
+  );
+  const excludedInterestCount = data.interestRecords.length - countedInterestCount;
 
   const summary = useMemo(() => computePlatformSummary(data), [data]);
   const riskProducts = useMemo(
@@ -1700,7 +1707,15 @@ export function AdminOverview({
                     -{fmtCurrencyCompact(summary.totalInterestPaid, lang)}
                   </div>
                   <div className="num mt-1 text-xs text-[var(--text-tertiary)]">
-                    {data.interestRecords.length} {tr(lang, '笔', '筆', 'entries')}
+                    {countedInterestCount} {tr(lang, '笔', '筆', 'entries')}
+                    {excludedInterestCount > 0
+                      ? tr(
+                          lang,
+                          ` · 另 ${excludedInterestCount} 笔不计息`,
+                          ` · 另 ${excludedInterestCount} 筆不計息`,
+                          ` · +${excludedInterestCount} excl.`
+                        )
+                      : ''}
                   </div>
                 </div>
               </div>
@@ -1812,7 +1827,15 @@ export function AdminOverview({
                   {t('interestPaid')}
                 </h3>
                 <span className="num text-xs text-[var(--text-tertiary)]">
-                  {data.interestRecords.length} {tr(lang, '笔', '筆', 'entries')}
+                  {countedInterestCount} {tr(lang, '笔', '筆', 'entries')}
+                  {excludedInterestCount > 0
+                    ? tr(
+                        lang,
+                        ` · ${excludedInterestCount} 笔不计息`,
+                        ` · ${excludedInterestCount} 筆不計息`,
+                        ` · ${excludedInterestCount} excl.`
+                      )
+                    : ''}
                 </span>
               </div>
               <div className="max-h-[320px] overflow-auto">
@@ -1827,20 +1850,40 @@ export function AdminOverview({
                   <tbody>
                     {[...data.interestRecords]
                       .sort((a, b) => b.date.localeCompare(a.date))
-                      .map((r) => (
-                        <tr key={r.id}>
-                          <td className="num text-xs text-[var(--text-secondary)]">{r.date}</td>
-                          <td className="text-xs font-medium">
-                            {(() => {
-                              const inv = data.investors.find((i) => i.id === r.investorId);
-                              return inv ? localizeInvestorName(inv.name, lang) : r.investorId;
-                            })()}
-                          </td>
-                          <td className="num text-right text-xs font-semibold text-[var(--brand)]">
-                            -{fmtCurrency(r.amount)}
-                          </td>
-                        </tr>
-                      ))}
+                      .map((r) => {
+                        const isExcluded = !isCountedInterestRecord(r);
+                        return (
+                          <tr
+                            key={r.id}
+                            className={isExcluded ? 'opacity-75' : undefined}
+                            title={r.note ? localizeCommonNote(r.note, lang) : undefined}
+                          >
+                            <td className="num text-xs text-[var(--text-secondary)]">{r.date}</td>
+                            <td className="text-xs font-medium">
+                              <div className="flex flex-wrap items-center gap-1.5">
+                                <span>
+                                  {(() => {
+                                    const inv = data.investors.find((i) => i.id === r.investorId);
+                                    return inv ? localizeInvestorName(inv.name, lang) : r.investorId;
+                                  })()}
+                                </span>
+                                {isExcluded && (
+                                  <span className="inline-flex items-center rounded-[6px] border border-[var(--border-strong)] bg-[var(--surface-3)] px-1.5 py-0.5 text-[0.62rem] font-semibold text-[var(--text-secondary)] kh-squircle">
+                                    {tr(lang, '代持 · 不计息', '代持 · 不計息', 'Excl.')}
+                                  </span>
+                                )}
+                              </div>
+                            </td>
+                            <td
+                              className={`num text-right text-xs font-semibold ${
+                                isExcluded ? 'text-[var(--text-tertiary)]' : 'text-[var(--brand)]'
+                              }`}
+                            >
+                              {isExcluded ? fmtCurrency(r.amount) : `-${fmtCurrency(r.amount)}`}
+                            </td>
+                          </tr>
+                        );
+                      })}
                   </tbody>
                 </table>
               </div>

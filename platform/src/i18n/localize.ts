@@ -262,6 +262,10 @@ const COMMON_NOTE_MAP: Record<string, { hant: string; en: string }> = {
     hant: '九宮格等權配置 9 類資產，每類 ¥100,000，合計 ¥900,000；指數日頻資料，不含稅費，僅作產品演示，不構成投資建議。',
     en: 'Equal-weighted 9-box allocation across 9 asset sleeves (¥100,000 each, ¥900,000 total). Valued daily by benchmark indices, excluding fees and taxes. For demonstration only, not investment advice.',
   },
+  '代持私募赎回收益转付（不计入利息）': {
+    hant: '代持私募贖回收益轉付（不計入利息）',
+    en: 'Nominee private-fund redemption gain transfer (excluded from interest)',
+  },
 };
 
 export function localizeCommonNote(note: string | undefined, lang: Lang): string {

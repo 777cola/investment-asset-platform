@@ -9,9 +9,10 @@ import {
   visibleRealProducts,
 } from '../../core/finance';
 import { generateUniqueId } from '../../core/storage';
-import type { PlatformDataV2 } from '../../core/schema';
+import { isCountedInterestRecord, type PlatformDataV2 } from '../../core/schema';
 import type { I18nKey, Lang } from '../../i18n/dict';
 import {
+  localizeCommonNote,
   localizeInvestorName,
   localizeManagerName,
   localizePhaseLabel,
@@ -37,6 +38,7 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
   const [intPlatform, setIntPlatform] = useState('银行转账');
   const [intAmount, setIntAmount] = useState('');
   const [intNote, setIntNote] = useState('');
+  const [intExcludeFromInterest, setIntExcludeFromInterest] = useState(false);
 
   const realProducts = useMemo(
     () =>
@@ -61,7 +63,12 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
     [realProducts, comProductId]
   );
 
-  const totalInterest = data.interestRecords.reduce((s, r) => s + r.amount, 0);
+  const countedInterestRecords = useMemo(
+    () => data.interestRecords.filter(isCountedInterestRecord),
+    [data.interestRecords]
+  );
+  const excludedInterestCount = data.interestRecords.length - countedInterestRecords.length;
+  const totalInterest = countedInterestRecords.reduce((s, r) => s + r.amount, 0);
   const totalCommission = data.commissionRecords.reduce((s, r) => s + r.amount, 0);
 
   const interestSummaryRows = useMemo(
@@ -99,13 +106,22 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
             platform: intPlatform.trim(),
             amount: amt,
             note: intNote.trim(),
+            ...(intExcludeFromInterest ? { excludeFromInterest: true } : {}),
           },
         ],
       }),
-      tr(lang, '已添加利息发放记录', '已新增利息發放紀錄', 'Interest payout recorded')
+      intExcludeFromInterest
+        ? tr(
+            lang,
+            '已添加代持转付记录（不计入利息）',
+            '已新增代持轉付紀錄（不計入利息）',
+            'Pass-through transfer recorded (excluded from interest)'
+          )
+        : tr(lang, '已添加利息发放记录', '已新增利息發放紀錄', 'Interest payout recorded')
     );
     setIntAmount('');
     setIntNote('');
+    setIntExcludeFromInterest(false);
   };
 
   const handleAddCommission = (e: React.FormEvent) => {
@@ -297,6 +313,22 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                   onChange={(e) => setIntNote(e.target.value)}
                 />
               </div>
+              <label className="flex items-start gap-2 rounded-[8px] border border-[var(--border)] bg-[var(--surface-2)] px-3 py-2 text-xs text-[var(--text-secondary)] cursor-pointer kh-squircle">
+                <input
+                  type="checkbox"
+                  className="mt-0.5 accent-[var(--brand)]"
+                  checked={intExcludeFromInterest}
+                  onChange={(e) => setIntExcludeFromInterest(e.target.checked)}
+                />
+                <span>
+                  {tr(
+                    lang,
+                    '标记为代持转付（保留流水留痕，不计入利息统计）',
+                    '標記為代持轉付（保留流水留痕，不計入利息統計）',
+                    'Mark as nominee pass-through (keep audit trail, exclude from interest)'
+                  )}
+                </span>
+              </label>
               <button type="submit" className="kh-btn kh-btn-primary">
                 <Plus size={15} />
                 <span>{t('save')}</span>
@@ -304,9 +336,21 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
             </form>
 
             <section className="kh-card p-5">
-              <h3 className="mb-3 text-sm font-bold text-[var(--text-primary)]">
-                {t('interestRecordsTitle')} ({data.interestRecords.length})
-              </h3>
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <h3 className="text-sm font-bold text-[var(--text-primary)]">
+                  {t('interestRecordsTitle')} ({countedInterestRecords.length})
+                </h3>
+                {excludedInterestCount > 0 && (
+                  <span className="num text-xs text-[var(--text-tertiary)]">
+                    {tr(
+                      lang,
+                      `另含 ${excludedInterestCount} 笔代持转付（不计息）`,
+                      `另含 ${excludedInterestCount} 筆代持轉付（不計息）`,
+                      `+${excludedInterestCount} pass-through (excl.)`
+                    )}
+                  </span>
+                )}
+              </div>
               <div className="max-h-[380px] overflow-auto">
                 <table className="kh-table">
                   <thead>
@@ -321,53 +365,127 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                   <tbody>
                     {[...data.interestRecords]
                       .sort((a, b) => b.date.localeCompare(a.date))
-                      .map((r) => (
-                        <tr key={r.id}>
-                          <td className="num text-xs">{r.date}</td>
-                          <td className="text-xs font-semibold">
-                            {(() => {
-                              const inv = data.investors.find((i) => i.id === r.investorId);
-                              return inv ? localizeInvestorName(inv.name, lang) : r.investorId;
-                            })()}
-                          </td>
-                          <td className="text-xs text-[var(--text-secondary)]">
-                            {localizePlatformName(r.platform, lang)}
-                          </td>
-                          <td className="num text-right text-xs font-semibold text-[var(--up)]">
-                            +{fmtCurrency(r.amount)}
-                          </td>
-                          <td className="text-right">
-                            <button
-                              type="button"
-                              onClick={() => {
-                                if (
-                                  !confirm(
-                                    tr(
-                                      lang,
-                                      '确认删除该利息记录？',
-                                      '確認刪除該利息紀錄？',
-                                      'Delete this interest record?'
-                                    )
-                                  )
-                                )
-                                  return;
-                                onUpdateData(
-                                  (prev) => ({
-                                    ...prev,
-                                    interestRecords: prev.interestRecords.filter(
-                                      (item) => item.id !== r.id
-                                    ),
-                                  }),
-                                  tr(lang, '已删除利息记录', '已刪除利息紀錄', 'Interest record deleted')
-                                );
-                              }}
-                              className="text-[var(--down)] bg-transparent border-0 cursor-pointer"
+                      .map((r) => {
+                        const isExcluded = !isCountedInterestRecord(r);
+                        return (
+                          <tr key={r.id} className={isExcluded ? 'opacity-80' : undefined}>
+                            <td className="num text-xs">{r.date}</td>
+                            <td className="text-xs font-semibold">
+                              {(() => {
+                                const inv = data.investors.find((i) => i.id === r.investorId);
+                                return inv ? localizeInvestorName(inv.name, lang) : r.investorId;
+                              })()}
+                            </td>
+                            <td className="text-xs text-[var(--text-secondary)]">
+                              <div className="flex flex-col gap-1">
+                                <div className="flex flex-wrap items-center gap-1.5">
+                                  <span>{localizePlatformName(r.platform, lang)}</span>
+                                  {isExcluded && (
+                                    <span className="inline-flex items-center rounded-[6px] border border-[var(--border-strong)] bg-[var(--surface-3)] px-1.5 py-0.5 text-[0.64rem] font-semibold text-[var(--text-secondary)] kh-squircle">
+                                      {tr(
+                                        lang,
+                                        '代持转付 · 不计息',
+                                        '代持轉付 · 不計息',
+                                        'Pass-Through · Excl.'
+                                      )}
+                                    </span>
+                                  )}
+                                </div>
+                                {r.note && (
+                                  <span className="text-[0.68rem] text-[var(--text-tertiary)]">
+                                    {localizeCommonNote(r.note, lang)}
+                                  </span>
+                                )}
+                              </div>
+                            </td>
+                            <td
+                              className={`num text-right text-xs font-semibold ${
+                                isExcluded ? 'text-[var(--text-tertiary)]' : 'text-[var(--up)]'
+                              }`}
                             >
-                              <Trash2 size={13} />
-                            </button>
-                          </td>
-                        </tr>
-                      ))}
+                              {isExcluded ? fmtCurrency(r.amount) : `+${fmtCurrency(r.amount)}`}
+                            </td>
+                            <td className="text-right">
+                              <div className="inline-flex items-center gap-2">
+                                <button
+                                  type="button"
+                                  title={
+                                    isExcluded
+                                      ? tr(
+                                          lang,
+                                          '恢复计入利息',
+                                          '恢復計入利息',
+                                          'Include in interest'
+                                        )
+                                      : tr(
+                                          lang,
+                                          '标记为代持转付（不计息）',
+                                          '標記為代持轉付（不計息）',
+                                          'Mark as non-interest pass-through'
+                                        )
+                                  }
+                                  onClick={() => {
+                                    onUpdateData(
+                                      (prev) => ({
+                                        ...prev,
+                                        interestRecords: prev.interestRecords.map((item) => {
+                                          if (item.id !== r.id) return item;
+                                          if (isExcluded) {
+                                            const { excludeFromInterest: _removed, ...rest } = item;
+                                            return rest;
+                                          }
+                                          return { ...item, excludeFromInterest: true };
+                                        }),
+                                      }),
+                                      isExcluded
+                                        ? tr(lang, '已恢复计入利息', '已恢復計入利息', 'Restored to interest')
+                                        : tr(
+                                            lang,
+                                            '已标记为代持转付（不计息）',
+                                            '已標記為代持轉付（不計息）',
+                                            'Marked as pass-through (excluded)'
+                                          )
+                                    );
+                                  }}
+                                  className="rounded-[6px] border border-[var(--border)] bg-[var(--surface-2)] px-1.5 py-0.5 text-[0.64rem] font-medium text-[var(--text-secondary)] hover:border-[var(--border-strong)] cursor-pointer kh-squircle"
+                                >
+                                  {isExcluded
+                                    ? tr(lang, '恢复计息', '恢復計息', 'Count')
+                                    : tr(lang, '设为不计息', '設為不計息', 'Excl.')}
+                                </button>
+                                <button
+                                  type="button"
+                                  onClick={() => {
+                                    if (
+                                      !confirm(
+                                        tr(
+                                          lang,
+                                          '确认删除该利息记录？',
+                                          '確認刪除該利息紀錄？',
+                                          'Delete this interest record?'
+                                        )
+                                      )
+                                    )
+                                      return;
+                                    onUpdateData(
+                                      (prev) => ({
+                                        ...prev,
+                                        interestRecords: prev.interestRecords.filter(
+                                          (item) => item.id !== r.id
+                                        ),
+                                      }),
+                                      tr(lang, '已删除利息记录', '已刪除利息紀錄', 'Interest record deleted')
+                                    );
+                                  }}
+                                  className="text-[var(--down)] bg-transparent border-0 cursor-pointer"
+                                >
+                                  <Trash2 size={13} />
+                                </button>
+                              </div>
+                            </td>
+                          </tr>
+                        );
+                      })}
                   </tbody>
                 </table>
               </div>

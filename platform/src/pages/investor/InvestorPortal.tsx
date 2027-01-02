@@ -39,7 +39,7 @@ import {
   resolveDemoBenchmark,
   type DemoBenchmarkMode,
 } from '../../core/demoBenchmarks';
-import { resolveInvestorRole, type InvestorSliceV2 } from '../../core/schema';
+import { isCountedInterestRecord, resolveInvestorRole, type InvestorSliceV2 } from '../../core/schema';
 import type { I18nKey, Lang } from '../../i18n/dict';
 import {
   localizeCommonNote,
@@ -217,9 +217,15 @@ export function InvestorPortal({
     };
   }, [allocationSlices, theme]);
 
+  const countedInterestRecords = useMemo(
+    () => interestRecords.filter(isCountedInterestRecord),
+    [interestRecords]
+  );
+  const excludedInterestCount = interestRecords.length - countedInterestRecords.length;
+
   const interestChartOption: EChartsCoreOption = useMemo(() => {
     const pal = getChartPalette(theme);
-    const sorted = [...interestRecords].sort((a, b) => a.date.localeCompare(b.date));
+    const sorted = [...countedInterestRecords].sort((a, b) => a.date.localeCompare(b.date));
     let running = 0;
     const dates: string[] = [];
     const single: number[] = [];
@@ -279,7 +285,7 @@ export function InvestorPortal({
         },
       ],
     };
-  }, [interestRecords, t, theme]);
+  }, [countedInterestRecords, t, theme]);
 
   const catLabel = (cat: string) => {
     const map: Record<string, I18nKey> = {
@@ -2688,11 +2694,29 @@ export function InvestorPortal({
               <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
                 <section className="kh-card p-5 sm:p-6">
                   <h2 className="mb-3 kh-section-title">{t('interestTrendTitle')}</h2>
-                  <EChartBox option={interestChartOption} height={240} />
+                  {countedInterestRecords.length > 0 ? (
+                    <EChartBox option={interestChartOption} height={240} />
+                  ) : (
+                    <div className="py-12 text-center text-sm text-[var(--text-tertiary)]">
+                      {t('noData')}
+                    </div>
+                  )}
                 </section>
 
                 <section className="kh-card p-5 sm:p-6">
-                  <h2 className="mb-3 kh-section-title">{t('interestRecordsTitle')}</h2>
+                  <div className="mb-3">
+                    <h2 className="kh-section-title">{t('interestRecordsTitle')}</h2>
+                    {excludedInterestCount > 0 && (
+                      <p className="mt-1 text-xs text-[var(--text-tertiary)]">
+                        {tr(
+                          lang,
+                          `含 ${excludedInterestCount} 笔代持转付留痕，不计入累计已发利息与待结差额`,
+                          `含 ${excludedInterestCount} 筆代持轉付留痕，不計入累計已發利息與待結差額`,
+                          `Includes ${excludedInterestCount} pass-through transfer(s), excluded from paid & unpaid interest`
+                        )}
+                      </p>
+                    )}
+                  </div>
                   <div className="hidden sm:block max-h-[260px] overflow-auto">
                     <table className="kh-table">
                       <thead>
@@ -2706,44 +2730,85 @@ export function InvestorPortal({
                       <tbody>
                         {[...interestRecords]
                           .sort((a, b) => b.date.localeCompare(a.date))
-                          .map((r) => (
-                            <tr key={r.id}>
-                              <td className="num text-xs text-[var(--text-secondary)]">{r.date}</td>
-                              <td className="text-xs">{localizePlatformName(r.platform, lang)}</td>
-                              <td className="num text-right text-xs font-semibold text-[var(--up)]">
-                                +{fmtCurrency(r.amount)}
-                              </td>
-                              <td className="text-xs text-[var(--text-secondary)]">
-                                {localizeCommonNote(r.note, lang) || '-'}
-                              </td>
-                            </tr>
-                          ))}
+                          .map((r) => {
+                            const isExcluded = !isCountedInterestRecord(r);
+                            return (
+                              <tr key={r.id} className={isExcluded ? 'opacity-80' : undefined}>
+                                <td className="num text-xs text-[var(--text-secondary)]">{r.date}</td>
+                                <td className="text-xs">{localizePlatformName(r.platform, lang)}</td>
+                                <td
+                                  className={`num text-right text-xs font-semibold ${
+                                    isExcluded ? 'text-[var(--text-tertiary)]' : 'text-[var(--up)]'
+                                  }`}
+                                >
+                                  {isExcluded ? fmtCurrency(r.amount) : `+${fmtCurrency(r.amount)}`}
+                                </td>
+                                <td className="text-xs text-[var(--text-secondary)]">
+                                  <div className="flex flex-wrap items-center gap-1.5">
+                                    {isExcluded && (
+                                      <span className="inline-flex items-center rounded-[6px] border border-[var(--border-strong)] bg-[var(--surface-3)] px-1.5 py-0.5 text-[0.66rem] font-semibold text-[var(--text-secondary)] kh-squircle">
+                                        {tr(
+                                          lang,
+                                          '代持转付 · 不计入利息',
+                                          '代持轉付 · 不計入利息',
+                                          'Pass-Through · Excl. Interest'
+                                        )}
+                                      </span>
+                                    )}
+                                    <span>{localizeCommonNote(r.note, lang) || (isExcluded ? '' : '-')}</span>
+                                  </div>
+                                </td>
+                              </tr>
+                            );
+                          })}
                       </tbody>
                     </table>
                   </div>
                   <div className="flex max-h-[300px] flex-col gap-2 overflow-y-auto sm:hidden">
                     {[...interestRecords]
                       .sort((a, b) => b.date.localeCompare(a.date))
-                      .map((r) => (
-                        <div key={`mob-int-${r.id}`} className="kh-subcard p-3 flex flex-col gap-1">
-                          <div className="flex items-center justify-between gap-2">
-                            <span className="num text-xs font-semibold text-[var(--text-primary)]">
-                              {r.date}
-                            </span>
-                            <span className="num whitespace-nowrap text-xs font-bold text-[var(--up)]">
-                              +{fmtCurrency(r.amount)}
-                            </span>
-                          </div>
-                          <div className="flex flex-wrap items-center justify-between gap-1 text-[0.7rem] text-[var(--text-tertiary)]">
-                            <span>{localizePlatformName(r.platform, lang)}</span>
-                            {r.note && (
-                              <span className="text-[var(--text-secondary)]">
-                                {localizeCommonNote(r.note, lang)}
+                      .map((r) => {
+                        const isExcluded = !isCountedInterestRecord(r);
+                        return (
+                          <div
+                            key={`mob-int-${r.id}`}
+                            className={`kh-subcard p-3 flex flex-col gap-1 ${isExcluded ? 'opacity-85' : ''}`}
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <div className="flex flex-wrap items-center gap-1.5">
+                                <span className="num text-xs font-semibold text-[var(--text-primary)]">
+                                  {r.date}
+                                </span>
+                                {isExcluded && (
+                                  <span className="inline-flex items-center rounded-[6px] border border-[var(--border-strong)] bg-[var(--surface-3)] px-1.5 py-0.5 text-[0.64rem] font-semibold text-[var(--text-secondary)] kh-squircle">
+                                    {tr(
+                                      lang,
+                                      '代持转付 · 不计入利息',
+                                      '代持轉付 · 不計入利息',
+                                      'Pass-Through · Excl. Interest'
+                                    )}
+                                  </span>
+                                )}
+                              </div>
+                              <span
+                                className={`num whitespace-nowrap text-xs font-bold ${
+                                  isExcluded ? 'text-[var(--text-tertiary)]' : 'text-[var(--up)]'
+                                }`}
+                              >
+                                {isExcluded ? fmtCurrency(r.amount) : `+${fmtCurrency(r.amount)}`}
                               </span>
-                            )}
+                            </div>
+                            <div className="flex flex-wrap items-center justify-between gap-1 text-[0.7rem] text-[var(--text-tertiary)]">
+                              <span>{localizePlatformName(r.platform, lang)}</span>
+                              {r.note && (
+                                <span className="text-[var(--text-secondary)]">
+                                  {localizeCommonNote(r.note, lang)}
+                                </span>
+                              )}
+                            </div>
                           </div>
-                        </div>
-                      ))}
+                        );
+                      })}
                   </div>
                 </section>
               </div>

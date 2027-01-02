@@ -13,6 +13,7 @@ import {
   type ProductAnalytics,
 } from './finance';
 import {
+  isCountedInterestRecord,
   resolveInvestorRole,
   type BenchmarkSeries,
   type InvestorRole,
@@ -23,6 +24,7 @@ import {
 } from './schema';
 import type { Lang } from '../i18n/dict';
 import {
+  localizeCommonNote,
   localizeInvestorName,
   localizePlatformName,
   localizeProductName,
@@ -554,14 +556,14 @@ export function buildDailyReportModel(
       : 0;
 
   const recentInterests = [...interestRecords]
-    .filter((r) => r.investorId === investor.id)
+    .filter((r) => r.investorId === investor.id && isCountedInterestRecord(r))
     .sort((a, b) => b.date.localeCompare(a.date))
     .slice(0, 4)
     .map((r) => ({
       date: r.date,
       platform: localizePlatformName(r.platform, lang),
       amount: r.amount,
-      note: r.note,
+      note: localizeCommonNote(r.note, lang),
     }));
 
   // 自营 / 总览 / 演示组合曲线与日/周/月指标
@@ -1019,12 +1021,15 @@ export function buildWeeklyReportModel(
   for (const ir of data.interestRecords) {
     if (ir.date >= weekStart && ir.date <= effectiveEnd) {
       const inv = data.investors.find((i) => i.id === ir.investorId);
+      const isPassThrough = !isCountedInterestRecord(ir);
       weeklyEvents.push({
         date: ir.date,
-        category: tr(lang, '投资人派息', '投資人派息', 'Interest Payout'),
+        category: isPassThrough
+          ? tr(lang, '代持转付（非利息）', '代持轉付（非利息）', 'Pass-Through (Non-Interest)')
+          : tr(lang, '投资人派息', '投資人派息', 'Interest Payout'),
         subject: inv ? localizeInvestorName(inv.name, lang) : ir.investorId,
         amount: -ir.amount,
-        note: ir.note,
+        note: localizeCommonNote(ir.note, lang),
       });
     }
   }
