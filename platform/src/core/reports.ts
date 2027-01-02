@@ -706,26 +706,34 @@ export function buildDailyReportModel(
   // 自动生成冷静客观的当日简评（遵循 Author Writing DNA：零破折号、零分号、零反问、零套话）
   const summaryLines: string[] = [];
   if (isProtected) {
+    const isPrepaid = analytics.interest.unpaidBalance < 0;
+    const prepaidAmt = Math.abs(analytics.interest.unpaidBalance);
     if (lang === 'en') {
       summaryLines.push(
         `As of ${asOfDate}, active principal stands at ${fmtCurrency(analytics.netInvested)} under a ${fixedRate ? fmtPct(fixedRate) : 'fixed'} annual principal-protected agreement, accruing ${fmtCurrencyExact(dailyAccruedInterest)} per day.`
       );
       summaryLines.push(
-        `Cumulative accrued interest totals ${fmtCurrency(analytics.interest.totalAccrued)}, with ${fmtCurrency(analytics.interest.totalPaid)} already distributed and ${fmtCurrency(analytics.interest.unpaidBalance)} pending settlement.`
+        isPrepaid
+          ? `Cumulative accrued interest totals ${fmtCurrency(analytics.interest.totalAccrued)}, while ${fmtCurrency(analytics.interest.totalPaid)} has already been distributed, leaving an advance credit of ${fmtCurrency(prepaidAmt)} to offset future interest or reduce principal.`
+          : `Cumulative accrued interest totals ${fmtCurrency(analytics.interest.totalAccrued)}, with ${fmtCurrency(analytics.interest.totalPaid)} already distributed and ${fmtCurrency(analytics.interest.unpaidBalance)} pending settlement.`
       );
     } else if (lang === 'zh-hant') {
       summaryLines.push(
         `截至 ${asOfDate}，在途本金為 ${fmtCurrency(analytics.netInvested)}，按年化 ${fixedRate ? fmtPct(fixedRate) : '固定'} 協議每日計息 ${fmtCurrencyExact(dailyAccruedInterest)}。`
       );
       summaryLines.push(
-        `累計應計利息 ${fmtCurrency(analytics.interest.totalAccrued)}，其中已發放 ${fmtCurrency(analytics.interest.totalPaid)}，待結算應計利息 ${fmtCurrency(analytics.interest.unpaidBalance)}，本息總權益為 ${fmtCurrency(analytics.protectedTotalEquity)}。`
+        isPrepaid
+          ? `累計應計利息 ${fmtCurrency(analytics.interest.totalAccrued)}，此前累計已發放 ${fmtCurrency(analytics.interest.totalPaid)}，超出應計部分 ${fmtCurrency(prepaidAmt)} 記為預付抵扣，可用於抵扣後續利息或提前核減投資額度。`
+          : `累計應計利息 ${fmtCurrency(analytics.interest.totalAccrued)}，其中已發放 ${fmtCurrency(analytics.interest.totalPaid)}，待結算應計利息 ${fmtCurrency(analytics.interest.unpaidBalance)}，本息總權益為 ${fmtCurrency(analytics.protectedTotalEquity)}。`
       );
     } else {
       summaryLines.push(
         `截至 ${asOfDate}，在途本金为 ${fmtCurrency(analytics.netInvested)}，按年化 ${fixedRate ? fmtPct(fixedRate) : '固定'} 保本协议按日计息，今日新增应计利息 ${fmtCurrencyExact(dailyAccruedInterest)}。`
       );
       summaryLines.push(
-        `累计应计利息 ${fmtCurrency(analytics.interest.totalAccrued)}，其中已发放 ${fmtCurrency(analytics.interest.totalPaid)}，未付应计利息 ${fmtCurrency(analytics.interest.unpaidBalance)}，本息总权益为 ${fmtCurrency(analytics.protectedTotalEquity)}。`
+        isPrepaid
+          ? `累计应计利息 ${fmtCurrency(analytics.interest.totalAccrued)}，此前累计已发放 ${fmtCurrency(analytics.interest.totalPaid)}，超出应计部分 ${fmtCurrency(prepaidAmt)} 记为预付抵扣，可用于抵扣后续利息或提前核减投资额度。`
+          : `累计应计利息 ${fmtCurrency(analytics.interest.totalAccrued)}，其中已发放 ${fmtCurrency(analytics.interest.totalPaid)}，未付应计利息 ${fmtCurrency(analytics.interest.unpaidBalance)}，本息总权益为 ${fmtCurrency(analytics.protectedTotalEquity)}。`
       );
     }
   } else {
@@ -1647,7 +1655,21 @@ export function renderDailyReportHtml(model: DailyReportModel): string {
         <div class="kpi-card">
           <div class="kpi-label">${tr(lang, '本息总权益', '本息總權益', 'Total Claim')}</div>
           <div class="kpi-val">${fmtCurrency(model.protectedTotalEquity)}</div>
-          <div class="kpi-sub">${tr(lang, `待结 ${fmtCurrency(model.unpaidInterest)}`, `待結 ${fmtCurrency(model.unpaidInterest)}`, `Unpaid ${fmtCurrency(model.unpaidInterest)}`)}</div>
+          <div class="kpi-sub">${
+            model.unpaidInterest < 0
+              ? tr(
+                  lang,
+                  `已预付抵扣 ${fmtCurrency(Math.abs(model.unpaidInterest))}`,
+                  `已預付抵扣 ${fmtCurrency(Math.abs(model.unpaidInterest))}`,
+                  `Prepaid ${fmtCurrency(Math.abs(model.unpaidInterest))}`
+                )
+              : tr(
+                  lang,
+                  `待结 ${fmtCurrency(model.unpaidInterest)}`,
+                  `待結 ${fmtCurrency(model.unpaidInterest)}`,
+                  `Unpaid ${fmtCurrency(model.unpaidInterest)}`
+                )
+          }</div>
         </div>
       </div>
     `;
@@ -1891,7 +1913,16 @@ export function renderWeeklyReportHtml(model: WeeklyReportModel): string {
         <td class="num" data-label="${tr(lang, '年化', '年化', 'Rate')}">${r.fixedRate ? fmtPct(r.fixedRate) : '—'}</td>
         <td class="num" data-label="${tr(lang, '本金', '本金', 'Principal')}">${fmtCurrency(r.principal)}</td>
         <td class="num" data-label="${tr(lang, '周息成本', '週息成本', 'Wk Cost')}">${fmtCurrency(r.weeklyInterestCost)}</td>
-        <td class="num" data-label="${tr(lang, '未付应计', '未付應計', 'Unpaid')}">${fmtCurrency(r.unpaidInterest)}</td>
+        <td class="num" data-label="${tr(lang, '未付应计', '未付應計', 'Unpaid')}">${
+          r.unpaidInterest < 0
+            ? tr(
+                lang,
+                `预付 ${fmtCurrency(Math.abs(r.unpaidInterest))}`,
+                `預付 ${fmtCurrency(Math.abs(r.unpaidInterest))}`,
+                `Prepaid ${fmtCurrency(Math.abs(r.unpaidInterest))}`
+              )
+            : fmtCurrency(r.unpaidInterest)
+        }</td>
       </tr>
     `
     )

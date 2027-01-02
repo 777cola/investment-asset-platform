@@ -1093,9 +1093,25 @@ export function AdminInvestors({
                     </div>
                   </div>
                   <div className="kh-subcard p-2.5 min-w-0">
-                    <div className="text-[var(--text-tertiary)] leading-snug">{t('unpaidInterest')}</div>
-                    <div className="num mt-1 font-bold text-[var(--orange-500)]">
-                      {fmtCurrencyExact(selectedAnalytics.interest.unpaidBalance)}
+                    <div className="text-[var(--text-tertiary)] leading-snug">
+                      {selectedAnalytics.interest.unpaidBalance < 0
+                        ? tr(lang, '已预付抵扣', '已預付抵扣', 'Prepaid Credit')
+                        : t('unpaidInterest')}
+                    </div>
+                    <div
+                      className="num mt-1 font-bold"
+                      style={{
+                        color:
+                          selectedAnalytics.interest.unpaidBalance > 0
+                            ? 'var(--orange-500)'
+                            : 'var(--up)',
+                      }}
+                    >
+                      {fmtCurrencyExact(
+                        selectedAnalytics.interest.unpaidBalance < 0
+                          ? Math.abs(selectedAnalytics.interest.unpaidBalance)
+                          : selectedAnalytics.interest.unpaidBalance
+                      )}
                     </div>
                   </div>
                 </div>

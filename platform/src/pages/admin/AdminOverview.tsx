@@ -1635,7 +1635,11 @@ export function AdminOverview({
                                       : 'var(--up)',
                               }}
                             >
-                              {row.fixedRate != null ? fmtCurrencyExact(row.unpaidInterest) : '-'}
+                              {row.fixedRate != null
+                                ? row.unpaidInterest < 0
+                                  ? `${tr(lang, '预付', '預付', 'Prepaid')} ${fmtCurrencyExact(Math.abs(row.unpaidInterest))}`
+                                  : fmtCurrencyExact(row.unpaidInterest)
+                                : '-'}
                             </td>
                           </tr>
                         ))}

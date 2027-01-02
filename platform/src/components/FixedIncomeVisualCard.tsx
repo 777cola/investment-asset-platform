@@ -11,6 +11,7 @@ import {
 } from '../core/finance';
 import type { CashFlowItem, InterestRecord } from '../core/schema';
 import type { I18nKey, Lang } from '../i18n/dict';
+import { tr } from '../i18n/localize';
 
 interface FixedIncomeVisualCardProps {
   fundFlow: CashFlowItem[];
@@ -86,7 +87,9 @@ export function FixedIncomeVisualCard({
               ? `<div style="color:${greenColor}">${t('paidInterest')}: <strong>${fmtCurrencyExact(pt.paid)}</strong></div>`
               : '',
             !pt.isForecast
-              ? `<div>${t('unpaidInterest')}: <strong>${fmtCurrencyExact(pt.unpaid)}</strong></div>`
+              ? pt.unpaid < 0
+                ? `<div style="color:${greenColor}">${tr(lang, '已预付抵扣', '已預付抵扣', 'Prepaid Credit')}: <strong>${fmtCurrencyExact(Math.abs(pt.unpaid))}</strong></div>`
+                : `<div>${t('unpaidInterest')}: <strong>${fmtCurrencyExact(pt.unpaid)}</strong></div>`
               : '',
           ]
             .filter(Boolean)
@@ -188,7 +191,7 @@ export function FixedIncomeVisualCard({
         },
       ],
     };
-  }, [t, theme, timeline]);
+  }, [lang, t, theme, timeline]);
 
   const rateCompareOption: EChartsCoreOption = useMemo(() => {
     const pal = getChartPalette(theme);
@@ -346,7 +349,14 @@ export function FixedIncomeVisualCard({
           <div>
             <div className="flex items-center justify-between text-xs">
               <span className="font-semibold text-[var(--text-secondary)]">
-                {t('payoutProgressLabel')} ({paidRatio.toFixed(1)}%)
+                {interestSummary.unpaidBalance < 0
+                  ? `${t('payoutProgressLabel')} (100% · ${tr(
+                      lang,
+                      `已预付抵扣 ${fmtCurrency(Math.abs(interestSummary.unpaidBalance))}`,
+                      `已預付抵扣 ${fmtCurrency(Math.abs(interestSummary.unpaidBalance))}`,
+                      `Prepaid ${fmtCurrency(Math.abs(interestSummary.unpaidBalance))}`
+                    )})`
+                  : `${t('payoutProgressLabel')} (${paidRatio.toFixed(1)}%)`}
               </span>
               <span className="num text-[0.72rem] text-[var(--text-tertiary)]">
                 {fmtCurrency(interestSummary.totalPaid)} /{' '}

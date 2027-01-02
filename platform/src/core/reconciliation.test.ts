@@ -426,12 +426,17 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     expect(momA.closedPositions.find((p) => p.productId === 'NEW-1776613419305')?.totalRedeemedAmount).toBeCloseTo(105250, 1);
 
     // 校验 002 妈妈 2026-03-27 ¥55,958（INT-NEW-008）保留代持私募赎回收益转付留痕，但从已发利息、未付应计及平台利润瀑布中彻底剔除
+    // 同时校验 2027-01-02 沟通纪要与利率统一下调至 3%（追溯全周期重算，多发部分形成预付抵扣）
     const passThroughRec = v2.interestRecords.find((r) => r.id === 'INT-NEW-008');
     expect(passThroughRec).toBeDefined();
     expect(passThroughRec?.amount).toBe(55958);
     expect(passThroughRec?.excludeFromInterest).toBe(true);
+    expect(momInv.fixedRate).toBe(0.03);
+    expect(momInv.rateUpdatedAt).toBe('2027-01-02');
+    expect(momInv.notices.some((n) => n.id === 'NTC-RATE-ADJ-20270102-002')).toBe(true);
     expect(momA.interest.totalPaid).toBeCloseTo(129041.17, 2);
     expect(momA.interest.unpaidBalance).toBeCloseTo(momA.interest.totalAccrued - 129041.17, 2);
+    expect(momA.interest.unpaidBalance).toBeLessThan(0);
     expect(summary.totalInterestPaid).toBeCloseTo(134235.3, 2);
     expect(summary.retainedSurplus).toBeCloseTo(381664 - 115000 - 134235.3, 2);
 
@@ -686,7 +691,7 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
     expect(hantMomOverview).toContain('匯出投資日報 PDF');
     expect(hantMomOverview).not.toContain('開發中');
 
-    // 校验 002 妈妈利息流水页在三语下均保留 ¥55,958 代持转付留痕标注，且已发利息 KPI 按剔除后口径（¥129,041.17）呈现
+    // 校验 002 妈妈利息流水页在三语下均保留 ¥55,958 代持转付留痕标注，且按 3% 重算后显示预付抵扣与沟通纪要
     const zhMomInterest = renderToStaticMarkup(
       React.createElement(InvestorPortal, {
         slice: momSlice,
@@ -696,8 +701,10 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
         t,
       })
     );
+    expect(zhMomInterest).toContain('3.00%');
     expect(zhMomInterest).toContain('¥129,041.17');
     expect(zhMomInterest).not.toContain('¥184,999.17');
+    expect(zhMomInterest).toContain('已预付抵扣');
     expect(zhMomInterest).toContain('代持转付 · 不计入利息');
     expect(zhMomInterest).toContain('¥55,958');
 
@@ -710,13 +717,41 @@ describe('Real latest.json v1 -> v2 migration, vault production audit & i18n SSR
         t: tEn,
       })
     );
+    expect(enMomInterest).toContain('3.00%');
     expect(enMomInterest).toContain('¥129,041.17');
+    expect(enMomInterest).toContain('Prepaid Credit');
     expect(enMomInterest).toContain('Pass-Through · Excl. Interest');
     expect(enMomInterest).toContain('Nominee private-fund redemption gain transfer (excluded from interest)');
 
+    const zhMomNotices = renderToStaticMarkup(
+      React.createElement(InvestorPortal, {
+        slice: momSlice,
+        activeTab: 'notices',
+        theme: 'light',
+        lang: 'zh',
+        t,
+      })
+    );
+    expect(zhMomNotices).toContain('保本协议利率调整沟通纪要（统一调至年化 3%）');
+
+    const enMomNotices = renderToStaticMarkup(
+      React.createElement(InvestorPortal, {
+        slice: momSlice,
+        activeTab: 'notices',
+        theme: 'light',
+        lang: 'en',
+        t: tEn,
+      })
+    );
+    expect(enMomNotices).toContain('Principal-Protected Rate Adjustment Memo (Unified to 3% p.a.)');
+
     const momDailyModel = buildDailyReportModel(momSlice, { lang: 'zh' });
     expect(momDailyModel.paidInterest).toBeCloseTo(129041.17, 2);
+    expect(momDailyModel.unpaidInterest).toBeLessThan(0);
     expect(momDailyModel.recentInterests.some((r) => r.amount === 55958)).toBe(false);
+    const momDailyHtml = renderDailyReportHtml(momDailyModel);
+    expect(momDailyHtml).toContain('已预付抵扣');
+    expect(momDailyHtml).not.toContain('未付应计利息 -¥');
 
     const enLoginHtml = renderToStaticMarkup(
       React.createElement(LoginPage, {

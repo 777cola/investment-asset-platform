@@ -1297,7 +1297,10 @@ export function InvestorPortal({
 
                   <div className="p-5">
                     <div className="kh-label">
-                      {t('accruedInterest')} / {t('unpaidInterest')}
+                      {t('accruedInterest')} /{' '}
+                      {analytics.interest.unpaidBalance < 0
+                        ? tr(lang, '已预付抵扣', '已預付抵扣', 'Prepaid Credit')
+                        : t('unpaidInterest')}
                     </div>
                     <div className="num mt-2 text-[1.6rem] font-extrabold tracking-[-0.02em] text-[var(--up)] leading-none">
                       {fmtCurrencyExact(analytics.interest.totalAccrued)}
@@ -1316,7 +1319,9 @@ export function InvestorPortal({
                               : 'var(--up)',
                         }}
                       >
-                        {t('unpaidInterest')} {fmtCurrency(analytics.interest.unpaidBalance)}
+                        {analytics.interest.unpaidBalance < 0
+                          ? `${tr(lang, '已预付抵扣', '已預付抵扣', 'Prepaid')} ${fmtCurrency(Math.abs(analytics.interest.unpaidBalance))}`
+                          : `${t('unpaidInterest')} ${fmtCurrency(analytics.interest.unpaidBalance)}`}
                       </span>
                     </div>
                   </div>
@@ -2590,7 +2595,11 @@ export function InvestorPortal({
                 </div>
               </div>
               <div className="p-5">
-                <div className="kh-label">{t('unpaidInterest')}</div>
+                <div className="kh-label">
+                  {analytics.interest.unpaidBalance < 0
+                    ? tr(lang, '已预付抵扣', '已預付抵扣', 'Prepaid Credit')
+                    : t('unpaidInterest')}
+                </div>
                 <div
                   className="num mt-2 text-2xl font-extrabold leading-none"
                   style={{
@@ -2598,8 +2607,22 @@ export function InvestorPortal({
                       analytics.interest.unpaidBalance > 0 ? 'var(--orange-500)' : 'var(--up)',
                   }}
                 >
-                  {fmtCurrencyExact(analytics.interest.unpaidBalance)}
+                  {fmtCurrencyExact(
+                    analytics.interest.unpaidBalance < 0
+                      ? Math.abs(analytics.interest.unpaidBalance)
+                      : analytics.interest.unpaidBalance
+                  )}
                 </div>
+                {analytics.interest.unpaidBalance < 0 && (
+                  <div className="mt-1.5 text-[0.7rem] text-[var(--text-tertiary)]">
+                    {tr(
+                      lang,
+                      '可抵扣后续利息或提前核减额度',
+                      '可抵扣後續利息或提前核減額度',
+                      'Offsets future interest or principal'
+                    )}
+                  </div>
+                )}
               </div>
             </section>
 

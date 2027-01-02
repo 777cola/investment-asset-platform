@@ -230,7 +230,9 @@ export function AdminPayouts({ data, onUpdateData, lang, t }: AdminPayoutsProps)
                           className="num text-right font-bold"
                           style={{ color: seg.unpaidBalance > 0 ? 'var(--orange-500)' : 'var(--up)' }}
                         >
-                          {fmtCurrencyExact(seg.unpaidBalance)}
+                          {seg.unpaidBalance < 0
+                            ? `${tr(lang, '预付', '預付', 'Prepaid')} ${fmtCurrencyExact(Math.abs(seg.unpaidBalance))}`
+                            : fmtCurrencyExact(seg.unpaidBalance)}
                         </td>
                       </tr>
                     ))}
